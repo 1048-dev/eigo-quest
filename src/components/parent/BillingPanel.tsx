@@ -23,9 +23,12 @@ function returnedFromCheckout(): "success" | "cancel" | null {
   return v === "success" || v === "cancel" ? v : null;
 }
 
-export function BillingPanel({ guard, onLoaded }: { guard: Guard; onLoaded?: (b: BillingInfo | null) => void }) {
-  const [info, setInfo] = useState<BillingInfo | null>(null);
-  const [loaded, setLoaded] = useState(false);
+/** initial: はじめの 状態（テストが サーバーで 描くため。ふだんは わたさない） */
+export function BillingPanel({ guard, onLoaded, initial }: { guard: Guard; onLoaded?: (b: BillingInfo | null) => void; initial?: BillingInfo | null | "failed" }) {
+  const [info, setInfo] = useState<BillingInfo | null>(initial && initial !== "failed" ? initial : null);
+  const [loaded, setLoaded] = useState(initial !== undefined);
+  /** 改善ループ 56: プランが 読めなかった（まえは「料金はかかっていません」と 出た。課金を はじめた あとに、はらって いる 方にも そう 見える） */
+  const [failed, setFailed] = useState(initial === "failed");
   const [busy, setBusy] = useState<"checkout" | "portal" | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [returned] = useState(returnedFromCheckout);
@@ -34,6 +37,7 @@ export function BillingPanel({ guard, onLoaded }: { guard: Guard; onLoaded?: (b:
     const r = await apiGet("/api/billing/status", BillingStatusResponseSchema);
     const b = r.ok ? r.data.billing : null;
     setInfo(b);
+    setFailed(!r.ok);
     setLoaded(true);
     onLoaded?.(b);
   }, [onLoaded]);
@@ -71,6 +75,11 @@ export function BillingPanel({ guard, onLoaded }: { guard: Guard; onLoaded?: (b:
       </p>
       {!loaded ? (
         <p className="mt-1 text-xs text-[var(--ink-2)]">読み込んでいます…</p>
+      ) : failed ? (
+        <p className="mt-1 text-xs text-[var(--ink-2)]">
+          ご利用プランを読み込めませんでした。
+          <button type="button" className="ml-1 min-h-10 font-bold underline underline-offset-4" onClick={() => { setLoaded(false); void load(); }}>もう一度読み込む</button>
+        </p>
       ) : !enabled ? (
         <p className="mt-1 text-xs text-[var(--ink-2)]">{FREE_PLAN_TEXT_JA}</p>
       ) : (

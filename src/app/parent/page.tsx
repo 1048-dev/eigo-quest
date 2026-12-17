@@ -227,7 +227,7 @@ function ParentPage() {
         </div>
         {children.length === 0 && !showAdd && <p className="card p-4 text-sm">まだお子さまが登録されていません。「お子さまを追加」から登録してください。</p>}
         {children.map((c, i) => (
-          <ChildCard key={`${c.id}-${c.nickname}-${c.schoolGrade}-${c.dailyLessonLimit}-${c.avatarCharacter}`} child={c} index={i} birthYear={birthYears.get(c.id) ?? null} guard={guard} onChanged={refresh} />
+          <ChildCard key={`${c.id}-${c.nickname}-${c.schoolGrade}-${c.dailyLessonLimit}-${c.avatarCharacter}`} child={c} index={i} birthYear={birthYears.get(c.id) ?? null} guard={guard} onChanged={refresh} lineAvailable={me?.lineLoginAvailable ?? false} />
         ))}
       </section>
 
@@ -280,7 +280,7 @@ function ParentPage() {
       <section className="card p-4" aria-labelledby="line-monthly-title">
         <h2 id="line-monthly-title" className="rpg-title text-lg">LINE で学習レポート</h2>
         <div className="mt-2">
-          <LineMonthlyPanel key={String(me?.parent?.lineLinked ?? false)} guard={guard} linked={me?.parent?.lineLinked ?? false} />
+          <LineMonthlyPanel key={String(me?.parent?.lineLinked ?? false)} guard={guard} linked={me?.parent?.lineLinked ?? false} available={me?.lineLoginAvailable ?? false} />
         </div>
       </section>
 

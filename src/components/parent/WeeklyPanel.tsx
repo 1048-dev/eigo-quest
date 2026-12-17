@@ -27,7 +27,8 @@ export function WeekStrip({ week }: { week: WeeklyDigestView }) {
             className={`flex flex-col items-center rounded-lg border py-1 text-xs font-bold ${isToday ? "border-[var(--volt)]" : "border-[var(--gold)]/30"} ${studied ? "bg-[var(--ok)]/20" : "bg-black/20"}`}>
             <span className="text-[var(--on-dark-2)]">{isToday ? "今日" : d.weekdayJa}</span>
             <span aria-hidden="true" className="text-base leading-tight">{studied ? "●" : "・"}</span>
-            <span className="tabular-nums text-[var(--ink-2)]">{d.lessons > 0 ? `${d.lessons}回` : "—"}</span>
+            {/* 改善ループ 56: 復習クエストや テストだけの 日は「●」と「—」で、した のか して いない のか わからなかった */}
+            <span className="whitespace-nowrap tabular-nums text-[var(--ink-2)]">{d.lessons > 0 ? `${d.lessons}回` : d.tests > 0 ? <span className="text-[10px]">テスト</span> : "—"}</span>
           </li>
         );
       })}
@@ -106,7 +107,8 @@ export function WeeklyPanel({ week, newWords }: { week: WeeklyDigestView; newWor
   );
 }
 
-export function ReportLinks({ childId, reports }: { childId: string; reports: NonNullable<ChildOverview["reports"]> }) {
+/** lineAvailable: LINE と 連携できる（改善ループ 56: まえは LINE が まだ 設定されて いない ときも「LINE と連携すると…自動で届きます」と 出て いた） */
+export function ReportLinks({ childId, reports, lineAvailable = false }: { childId: string; reports: NonNullable<ChildOverview["reports"]>; lineAvailable?: boolean }) {
   if (reports.months.length === 0 && !reports.workbook) return null;
   return (
     <section className="mt-3 rounded-xl border border-[var(--gold)]/30 bg-black/20 p-3 text-sm" aria-label="学習レポートとワークブック">
@@ -134,7 +136,7 @@ export function ReportLinks({ childId, reports }: { childId: string; reports: No
           </li>
         )}
       </ul>
-      <p className="mt-1.5 text-xs text-[var(--ink-2)]">印刷してお使いいただけます。LINE と連携すると、毎月はじめに自動で届きます。</p>
+      <p className="mt-1.5 text-xs text-[var(--ink-2)]">印刷してお使いいただけます。{lineAvailable && "LINE と連携すると、毎月はじめに自動で届きます。"}</p>
     </section>
   );
 }

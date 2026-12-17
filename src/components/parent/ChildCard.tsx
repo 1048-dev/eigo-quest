@@ -30,13 +30,15 @@ export function formatStudyDate(d: string | null, today = new Date()): string {
   return `${Number(m[2])}月${Number(m[3])}日${rel ? `（${rel}）` : ""}`;
 }
 
-export function ChildCard({ child, index, birthYear: initialBirthYear, guard, onChanged }: {
+export function ChildCard({ child, index, birthYear: initialBirthYear, guard, onChanged, lineAvailable = false }: {
   child: ChildOverview;
   index: number;
   birthYear: number | null;
   guard: Guard;
   /** childId: 読みなおした あとに 見せる お子さま */
   onChanged: (msg?: string, childId?: string) => void;
+  /** LINE と 連携できる（サーバーに 設定が ある） */
+  lineAvailable?: boolean;
 }) {
   const [mode, setMode] = useState<"view" | "edit" | "remove">("view");
   const [nickname, setNickname] = useState(child.nickname);
@@ -185,7 +187,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
         )}
       </div>
 
-      {child.reports && <ReportLinks childId={child.id} reports={child.reports} />}
+      {child.reports && <ReportLinks childId={child.id} reports={child.reports} lineAvailable={lineAvailable} />}
 
       <button type="button" onClick={() => setShowSkills((v) => !v)} aria-expanded={showSkills} className="mt-3 w-full rounded-xl border border-[var(--sky)]/60 bg-[var(--sky)]/10 py-2 text-sm font-black text-[var(--sky)] hover:bg-[var(--sky)]/20">
         6つの力のレーダーを{showSkills ? "閉じる ▲" : "見る ▼"}

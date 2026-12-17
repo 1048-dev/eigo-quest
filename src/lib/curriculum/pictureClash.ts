@@ -261,6 +261,7 @@ storm=🌨
 portrait=👨‍👩‍👧
 rainwater=💧 🚿
 emergency kit=🔦 🔋
+costume=🧙 👻 🧚 👸 🤴
 `;
 
 let table: Map<string, ReadonlySet<string>> | null = null;

@@ -74,6 +74,10 @@ export function companionLine(i: CompanionInput): CompanionLine {
     const tip = i.weakestSkill === "VOCABULARY" && !arenaSurelyOpen(i.lessonsCleared) ? VOCABULARY_TIP_EARLY : SKILL_TIPS[i.weakestSkill];
     return { mood: "worried", text: k(tip[0], tip[1]) };
   }
+  // 改善ループ 56: 7日めからは まいにち おなじ ことばで、きょう なにを するか いわなかった → きょうの レッスンも いう
+  if (i.streakDays >= 7 && c?.type === "LESSON") {
+    return { mood: "happy", text: k(`${i.streakDays}日れんぞくビリ！${name}はほんものの冒険者ビリ！今日は Lesson ${c.lessonNo} を探検するビリ！`, `${i.streakDays}にち れんぞくビリ！${name}は ほんものの ぼうけんしゃビリ！きょうは Lesson ${c.lessonNo} を たんけん するビリ！`) };
+  }
   if (i.streakDays >= 7) {
     return { mood: "happy", text: k(`${i.streakDays}日れんぞくビリ！${name}はほんものの冒険者ビリ！`, `${i.streakDays}にち れんぞくビリ！${name}は ほんものの ぼうけんしゃビリ！`) };
   }

@@ -67,6 +67,10 @@ function haruPose(s: RecapSegment): Pose {
   return s.en ? "point" : "idle";
 }
 
+/** 改善ループ 56: もう おくった あとに もういちど みた とき。まえは 1回めの「🪙 +5」が また 出て、2回 もらえた ように 見えた */
+export const recapAgain = (r: RecapWatchedResponse | null): RecapWatchedResponse | null =>
+  r && r.coinsAwarded > 0 ? { ...r, coinsAwarded: 0, alreadyToday: true, messageJa: "きょうの まとめコインは もう もらったよ。また あしたね！" } : r;
+
 export function RecapPlayer({ script, offline = false, initial }: { script: RecapScript; offline?: boolean; initial?: RecapInitial }) {
   const segs = script.segments;
   const [index, setIndex] = useState(initial?.index ?? 0);
@@ -93,7 +97,7 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
   };
 
   const reportWatched = useCallback(async () => {
-    if (reportedRef.current) return;
+    if (reportedRef.current) { setReward(recapAgain); return; }
     reportedRef.current = true;
     const r = await apiPost(`/api/recap/${script.lessonNo}/watched`, RecapWatchedResponseSchema, {}, { timeoutMs: SAVE_TIMEOUT_MS });
     // 通信に失敗しても「見たね！」は出す（まとめはおまけ・ゲートではない）

@@ -301,7 +301,7 @@ function formatDateTime(iso: string | null): string {
  *  - 「今月のPDFを今すぐ送る」（10分に1回・24時間に3回まで）
  *  - 公式アカウントをブロック中なら その案内。LINE の送信が未設定なら「準備中」と動作確認用のリンク
  */
-export function LineMonthlyPanel({ guard, linked }: { guard: Guard; linked: boolean }) {
+export function LineMonthlyPanel({ guard, linked, available = true }: { guard: Guard; linked: boolean; available?: boolean }) {
   const [status, setStatus] = useState<LineMonthlyStatus | null>(null);
   const [busy, setBusy] = useState<"toggle" | "send" | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -330,6 +330,10 @@ export function LineMonthlyPanel({ guard, linked }: { guard: Guard; linked: bool
     return () => clearInterval(t);
   }, [nextAt]);
 
+  // 改善ループ 56: 連携の ボタンが 出せない ときに「連携すると…受け取れます」と いわない
+  if (!linked && !available) {
+    return <p className="text-xs text-[var(--ink-2)]">LINE での受け取りは準備中です。学習レポートと 1か月ワークブック（PDF）は、お子さまのカードの「学習レポート・ワークブック」から開けます。</p>;
+  }
   if (!linked) {
     return <p className="text-xs text-[var(--ink-2)]">LINE と連携すると、毎月の学習レポートと 1か月ワークブック（PDF）を LINE で受け取れます。</p>;
   }
