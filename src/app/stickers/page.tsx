@@ -28,7 +28,8 @@ export default function StickersPage() {
   const kana = useKanaMode();
   const [cleared, setCleared] = useState<Set<number> | null>(null);
   const [offline, setOffline] = useState(false);
-  const [stickers, setStickers] = useState<Sticker[]>([]);
+  /** null = よみこみちゅう */
+  const [stickers, setStickers] = useState<Sticker[] | null>(null);
   const [picked, setPicked] = useState<Sticker | null>(null);
   const [showAll, setShowAll] = useState(false);
 
@@ -47,10 +48,13 @@ export default function StickersPage() {
 
   useEffect(() => () => stopSpeech(), []); // はなれた あとに ことばが なりつづけない
 
-  if (!cleared) return <p className="rpg-title p-8 text-center text-xl">シールちょうを ひらいているよ…</p>;
+  // 改善ループ 55: 一覧が マップより おそい・とどかない ときに「あつめた シール：0まい」と ぜんぶ「まだ」に 見えて いた
+  if (!cleared || !stickers) return <p className="rpg-title p-8 text-center text-xl">シールちょうを ひらいているよ…</p>;
 
   // 改善ループ 26: ログインした 子に「0こ・🔒」の 画面を 見せない（きろくが きえた ように 見えた）
   if (offline && hasAccountMark()) return <AwayCard testId="page-away" note="いままでの きろくは ちゃんと のこって いるよ。" back={{ href: "/map", label: "マップへ" }} />;
+
+  if (stickers.length === 0) return <AwayCard testId="load-failed" note="シールちょうを よみこめなかったよ。あつめた シールは ちゃんと のこって いるよ。" back={{ href: "/map", label: "マップへ" }} />;
 
   const got = stickers.filter((s) => cleared.has(s.lessonNo));
   const byLesson = new Map(stickers.map((s) => [s.lessonNo, s]));

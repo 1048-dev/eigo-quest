@@ -4,7 +4,7 @@
  * 🎵 きく（ぜんぶ 読み上げ）／🗣️ まねっこ（1行 きいたら「きみの ばん」で まねする）。さいごまで やったら 1日1回 スタンプ（＋ コイン）。
  * run10 P3: ページから 分けた（npm run check:render が チャンツ ぜんぶを サーバーで 描いて たしかめる）。
  */
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import { ReadAlongText, useReadAloud } from "@/components/library/ReadAlong";
 import { OfflineNote } from "@/components/common/OfflineNote";
@@ -28,6 +28,8 @@ export function ChantView({ chant, state, initial }: { chant: Chant; state: Libr
   const [mode, setMode] = useState<"listen" | "echo" | null>(initial?.mode ?? null);
   const [result, setResult] = useState<FinishResult | null>(initial?.result ?? null);
   const reader = useReadAloud(chant.lines, slow ? 0.75 : 1);
+  /** なん回めの「きく・まねっこ」か */
+  const turn = useRef(0);
 
   if (!isUnlocked(chant, state.reachedLesson)) {
     return (
@@ -40,11 +42,16 @@ export function ChantView({ chant, state, initial }: { chant: Chant; state: Libr
   }
 
   const start = async (m: "listen" | "echo") => {
+    // 改善ループ 55:「きみの ばん」の 間に とめて すぐ もういちど おすと、まえの ぶんが あとから おわって「きみの ばん！」の あんないが きえた
+    const id = ++turn.current;
     setMode(m);
     setResult(null);
     const completed = await reader.play(0, { echo: m === "echo" });
+    if (turn.current !== id) return;
     setMode(null);
-    if (completed) setResult(await finishActivity({ kind: "chant", id: chant.id, finished: true }, null, state.offline));
+    if (!completed) return;
+    const r = await finishActivity({ kind: "chant", id: chant.id, finished: true }, null, state.offline);
+    if (turn.current === id) setResult(r);
   };
 
   return (

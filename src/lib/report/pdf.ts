@@ -7,7 +7,7 @@
  */
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import { wordsHeadlineJa, type MonthlyReport } from "./monthlyReport";
+import { shortMonthJa, wordsHeadlineJa, type MonthlyReport } from "./monthlyReport";
 import { recallNoteJa } from "./recallNote";
 
 export type ReportEngine = "pdf-lib" | "basic";
@@ -102,7 +102,8 @@ function layoutReport(c: Canvas, r: MonthlyReport): void {
 
   // 数字のカード
   const stats: [string, string][] = [
-    ["今月のレッスン", `${r.lessonsThisMonth} 回`],
+    // 改善ループ 55: まえは「今月のレッスン」。11月の レポートは 12月に ひらくので、12月の 数に 見えた（下の「来月の 予定」も 1月に 見えた）
+    [`${shortMonthJa(r.month)}のレッスン`, `${r.lessonsThisMonth} 回`],
     ["学習した日", `${r.studyDaysThisMonth} 日`],
     ["連続日数", `${r.streakDays} 日`],
     ["最長連続", `${r.longestStreak} 日`],
@@ -116,7 +117,7 @@ function layoutReport(c: Canvas, r: MonthlyReport): void {
     c.text(x + 10, y - 33, value, 17, BLUE);
   });
   y -= 70;
-  para(`これまでに ${r.lessonsDone} / ${r.totalLessons} レッスン ・ 合格したテスト（今月） ${r.testsPassedThisMonth} ・ いまのワールド ${r.world}「${r.worldNameJa}」`, 9.5);
+  para(`これまでに ${r.lessonsDone} / ${r.totalLessons} レッスン ・ 合格したテスト（${shortMonthJa(r.month)}） ${r.testsPassedThisMonth} ・ いまのワールド ${r.world}「${r.worldNameJa}」`, 9.5);
   // run7: いまの ステージ・レベル、学校の英語
   para(`ステージ${r.stage}「${r.stageNameJa}」（${r.level}） ・ ${r.schoolLineJa}`, 9.5);
 
@@ -139,13 +140,13 @@ function layoutReport(c: Canvas, r: MonthlyReport): void {
   if (r.weakSkills.length) para(`力: ${r.weakSkills.map((x) => x.labelJa).join("、")}`, 9.5, 10);
   if (r.weakItems.length) para(`忘れかけの ことば: ${r.weakItems.map((x) => (x.ja ? `${x.text}（${x.ja}）` : x.text)).join("　")}`, 9.5, 10);
 
-  heading(r.nextLessonNo ? `来月の 予定（Lesson ${r.nextLessonNo} から）` : "来月の 予定（すべてのレッスンを終えました）");
+  heading(r.nextLessonNo ? `これからの 予定（Lesson ${r.nextLessonNo} から）` : "これからの 予定（すべてのレッスンを終えました）");
   for (const t of r.nextTopics.slice(0, 6)) para(`・Lesson ${t.lessonNo}〜　${t.topicJa}（${t.titleJa}）`, 9.5, 10);
   if (r.nextPhonics.length) para(`フォニックス: ${r.nextPhonics.slice(0, 6).join("　")}`, 9.5, 10);
 
   heading("おうちの方へ");
   para(r.commentJa, 10, 10);
-  para("同封の「1か月ワークブック」は、これから進む 20 レッスンと連動しています。1日1枚を目安に、アプリのあとで取り組んでください。", 8.5, 10, GREY);
+  para("「1か月ワークブック」（このレポートと同じ画面から開けます）は、これから進む 20 レッスンと連動しています。1日1枚を目安に、アプリのあとで取り組んでください。", 8.5, 10, GREY);
   const footer = "Eigo Quest 学習レポート";
   c.text(A4_W / 2 - c.width(footer, 8) / 2, 24, footer, 8, GREY);
 }

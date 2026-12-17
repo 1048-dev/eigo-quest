@@ -249,7 +249,7 @@ export function commentFor(s: Pick<ReportSummary, "lessonsThisMonth" | "studyDay
 }
 
 /** "2026-11" → "11月" */
-const shortMonthJa = (month: string) => `${Number(month.slice(5))}月`;
+export const shortMonthJa = (month: string) => `${Number(month.slice(5))}月`;
 
 /** いちばん 大きく 見せる 数（PDF・LINE・ダウンロードページで おなじ）。plus は その月に ふえた 数（0 や 古い 記録では なし） */
 export function wordsHeadlineJa(s: Pick<ReportSummary, "month" | "wordsLearned" | "wordsThisMonth">): { label: string; value: string; plus: string | null } {

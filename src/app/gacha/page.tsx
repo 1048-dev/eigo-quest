@@ -20,7 +20,8 @@ import { hasAccountMark } from "@/lib/auth/accountMark";
 import { CollectionResponseSchema, GachaResponseSchema, type CollectionResponse, type GachaResponse } from "@/lib/api/contracts";
 import { GACHA_RULES } from "@/lib/domain/config";
 import { MONSTERS, MONSTER_COUNT, RARITIES, RARITY_STYLE, resolveMonster, type Rarity } from "@/lib/game/monsters";
-import { useK } from "@/lib/kana/KanaMode";
+import { useK, useKanaMode } from "@/lib/kana/KanaMode";
+import { summonedLine } from "@/lib/game/companion";
 
 type Filter = "ALL" | Rarity;
 
@@ -37,6 +38,7 @@ export default function GachaPage() {
   const [filter, setFilter] = useState<Filter>("ALL");
   const [selected, setSelected] = useState<string | null>(null);
   const k = useK();
+  const kana = useKanaMode();
 
   const load = useCallback(async () => {
     const r = await apiGet("/api/monsters", CollectionResponseSchema);
@@ -100,7 +102,7 @@ export default function GachaPage() {
       <OfflineNote show={offline} note={k("おためし召喚は きろくされないよ", "おためし しょうかんは きろくされないよ")} />
 
       <div className="flex items-center justify-between gap-2">
-        <CompanionBubble className="flex-1" size={56} line={{ mood: "excited", text: got ? (RARITY_STYLE[got.rarity].stars >= 3 ? k("すごいビリ！！ものすごく強いモンスターが来たビリ！", "すごいビリ！！ものすごく つよい モンスターが きたビリ！") : k("新しいなかまビリ！英単語もいっしょに覚えるビリ！", "あたらしい なかまビリ！えいたんごも いっしょに おぼえるビリ！")) : k("魔法陣にコインをささげると、モンスターが召喚されるビリ！", "まほうじんに コインを ささげると、モンスターが しょうかん されるビリ！") }} />
+        <CompanionBubble className="flex-1" size={56} line={{ mood: "excited", text: got ? summonedLine({ stars: RARITY_STYLE[got.rarity].stars, isNew: !!result?.isNew, kana }) : k("魔法陣にコインをささげると、モンスターが召喚されるビリ！", "まほうじんに コインを ささげると、モンスターが しょうかん されるビリ！") }} />
       </div>
       <div className="flex justify-end"><CoinBadge coins={col.coins} /><span className="ml-2 rounded-full border-2 border-[#3a2270] bg-[radial-gradient(120%_90%_at_50%_0%,#e9d6ff,#8a55e8_45%,#2c0f66)] px-3 py-1 text-sm font-black text-white shadow-[0_0_14px_rgba(138,85,232,.6)]">🎟️ ×{col.rareTickets}</span></div>
 

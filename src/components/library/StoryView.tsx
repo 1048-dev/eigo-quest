@@ -4,7 +4,7 @@
  * よむ（読み聞かせ＋ことばの ハイライト）→ 3問クイズ → けっか（1日1回 スタンプ＋コイン）。
  * run10 P3: ページから 分けた（npm run check:render が 100 の おはなし ぜんぶを サーバーで 描いて たしかめる）。
  */
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import { ReadAlongText, useReadAloud } from "@/components/library/ReadAlong";
 import { StoryQuiz } from "@/components/library/StoryQuiz";
@@ -34,6 +34,7 @@ export function StoryView({ story, state, initial }: { story: Story; state: Libr
   const [grade, setGrade] = useState<StoryGrade | null>(initial?.grade ?? null);
   const [result, setResult] = useState<FinishResult | null>(initial?.result ?? null);
   const [round, setRound] = useState(0);
+  const roundNow = useRef(0);
   const reader = useReadAloud(story.lines, slow ? 0.75 : 1);
 
   if (!isUnlocked(story, state.reachedLesson)) {
@@ -53,13 +54,17 @@ export function StoryView({ story, state, initial }: { story: Story; state: Libr
     const g = gradeStory(story, answers);
     setGrade(g);
     setPhase("result");
-    setResult(await finishActivity({ kind: "story", id: story.id, answers }, story, state.offline));
+    // 改善ループ 55: よわい 電波で まって いる あいだに「もういちど よむ」→ まえの 回の ことばが つぎの けっかに 出た
+    const id = roundNow.current;
+    const r = await finishActivity({ kind: "story", id: story.id, answers }, story, state.offline);
+    if (roundNow.current === id) setResult(r);
   };
 
   const again = () => {
     reader.stop();
     setGrade(null);
     setResult(null);
+    roundNow.current++;
     setRound((r) => r + 1);
     setPhase("read");
   };

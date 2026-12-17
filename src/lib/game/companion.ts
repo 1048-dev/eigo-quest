@@ -88,6 +88,14 @@ export function companionLine(i: CompanionInput): CompanionLine {
   return { mood: "happy", text: k(`いつでもアリーナでコインをかせげるビリ！いまは ${i.coins} コイン持ってるビリ。`, `いつでも アリーナで コインを かせげるビリ！いまは ${i.coins} コイン もってるビリ。`) };
 }
 
+/** 召喚（ガチャ）で モンスターが 出た ときの ひとこと。改善ループ 55: まえは 2かいめの モンスターにも「あたらしい なかま」と いって いた */
+export function summonedLine(i: { stars: number; isNew: boolean; kana: boolean }): string {
+  const k = (kanji: string, kana: string) => (i.kana ? kana : kanji);
+  if (i.stars >= 3) return k("すごいビリ！！ものすごく強いモンスターが来たビリ！", "すごいビリ！！ものすごく つよい モンスターが きたビリ！");
+  if (i.isNew) return k("新しいなかまビリ！英単語もいっしょに覚えるビリ！", "あたらしい なかまビリ！えいたんごも いっしょに おぼえるビリ！");
+  return k("また会えたビリ！英単語をもう一度きいてみようビリ！", "また あえたビリ！えいたんごを もういちど きいてみようビリ！");
+}
+
 /** オフラインモード（内蔵データで表示中）のセリフ。こわがらせず、そのまま遊べることを伝える */
 export const OFFLINE_LINE: CompanionLine = {
   mood: "happy",
