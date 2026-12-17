@@ -103,7 +103,7 @@ type Creator = { create: (a: unknown) => Promise<unknown> };
 async function seedFamily() {
   const c = db.client();
   await (c.parent as Creator).create({ data: { id: "pA", email: "a@example.com", passwordHash: "x", pinHash: "x", lineUserId: LINE_A } });
-  await (c.user as Creator).create({ data: { id: "kA", parentId: "pA", nickname: "はる", friendCode: "FC-kA", streakDays: 2, longestStreak: 5 } });
+  await (c.user as Creator).create({ data: { id: "kA", parentId: "pA", nickname: "はる", friendCode: "FC-kA", streakDays: 2, longestStreak: 5, createdAt: new Date("2026-10-15T03:00:00Z") } }); // 11月分を 受けとる子（改善ループ 48: その月の あとに 登録した子には 送らない）
 }
 
 // ---------------------------------------------------------------------------

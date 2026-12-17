@@ -319,6 +319,17 @@ export function LineMonthlyPanel({ guard, linked }: { guard: Guard; linked: bool
     return () => { alive = false; };
   }, [guard, linked]);
 
+  // 改善ループ 48: 「次に送れる時刻」を すぎたら ボタンを もどす（まえは ページを 読みなおすまで 押せない まま だった）
+  const nextAt = status?.nextAllowedAt ?? null;
+  useEffect(() => {
+    if (!nextAt) return;
+    const open = () => {
+      if (Date.now() >= new Date(nextAt).getTime()) setStatus((s) => (s && s.nextAllowedAt === nextAt ? { ...s, nextAllowedAt: null } : s));
+    };
+    const t = setInterval(open, 15_000);
+    return () => clearInterval(t);
+  }, [nextAt]);
+
   if (!linked) {
     return <p className="text-xs text-[var(--ink-2)]">LINE と連携すると、毎月の学習レポートと 1か月ワークブック（PDF）を LINE で受け取れます。</p>;
   }

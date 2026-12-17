@@ -50,11 +50,17 @@ interface Canvas {
 export function wrapLines(s: string, size: number, width: number, measure: (t: string, size: number) => number): string[] {
   const lines: string[] = [];
   let cur = "";
-  for (const ch of clean(s)) {
-    if (cur && measure(cur + ch, size) > width) {
+  const add = (part: string) => {
+    if (cur && measure(cur + part, size) > width) {
       lines.push(cur);
-      cur = ch === " " ? "" : ch;
-    } else cur += ch;
+      cur = part === " " ? "" : part;
+    } else cur += part;
+  };
+  // 改善ループ 48: 英語の ことば・数字は とちゅうで 行を かえない（まえは「忘れかけの ことば」の sandwich が「sand」と「wich」に わかれた）。
+  // 1行に 入らない ながい ものだけ 1文字ずつ
+  for (const part of clean(s).match(/[!-~]+|[^!-~]/gu) ?? []) {
+    if (part.length > 1 && measure(part, size) > width) for (const ch of part) add(ch);
+    else add(part);
   }
   if (cur) lines.push(cur);
   return lines;

@@ -81,7 +81,7 @@ async function seedParent(id: string, over: Record<string, unknown> = {}) {
 }
 async function seedChild(id: string, parentId: string, nickname: string, lessons: [number, string][] = [], over: Record<string, unknown> = {}) {
   const c = db.client();
-  await (c.user as Creator).create({ data: { id, parentId, nickname, friendCode: `FC-${id}`, streakDays: 3, longestStreak: 9, createdAt: new Date(NOW.getTime() - 1000 + db.table("user").length), ...over } });
+  await (c.user as Creator).create({ data: { id, parentId, nickname, friendCode: `FC-${id}`, streakDays: 3, longestStreak: 9, createdAt: new Date(NOW.getTime() - 60 * 86_400_000 + db.table("user").length), ...over } }); // 10月に 登録（改善ループ 48: その月の あとに 登録した子には 送らない）
   for (const [lessonNo, day] of lessons) {
     await (c.lessonProgress as { create: (a: unknown) => Promise<unknown> }).create({ data: { userId: id, lessonNo, status: "COMPLETED", completedOn: day, completedAt: new Date(`${day}T09:00:00Z`) } });
   }

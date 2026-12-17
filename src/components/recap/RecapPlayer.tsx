@@ -16,8 +16,8 @@ import { apiPost, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
 import { RecapWatchedResponseSchema, type RecapWatchedResponse } from "@/lib/api/contracts";
 import { focusLabel } from "@/lib/curriculum/phonicsButtons";
 import { recapProgress, speakerLabelJa, type RecapScript, type RecapSegment } from "@/lib/recap/script";
-import { speakItem, speakSentences, stopSpeech as stopAllSpeech } from "@/lib/speech/tts";
-import { browserSynth } from "@/lib/speech/voice";
+import { prefetchSpeech, speakItem, speakSentences, stopSpeech as stopAllSpeech } from "@/lib/speech/tts";
+import { browserSynth, speechSentences } from "@/lib/speech/voice";
 import { onAway, useKeepAwake } from "@/lib/device/away";
 
 export type RecapPhase = "speak" | "repeat" | "gap";
@@ -38,7 +38,20 @@ const sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, Math.max(0,
 /** onend が来ないブラウザがあるので、読み上げには上限時間をつける */
 const withTimeout = (p: Promise<void>, ms: number) => Promise.race([p.then(() => true), sleep(ms).then(() => false)]);
 
-const RECAP_AWAY_JA = "さいごまで みたね！ でんぱが とどかなくて コインは まだだよ。つながってから もういちど みてね。";
+/**
+ * 改善ループ 48: 1行の 声を まつ 上限。まえは 4秒（みじかい ことば）で とめて いたので、よわい 電波では mp3 が とどく まえに きれ、
+ * ブラウザの 声に かわる（ttsAudio の noDataMs・10秒）まえに つぎの 行へ → まとめが ずっと 無音だった。声の ほうが 自分で おわるので、これは 保険だけ。
+ * ブラウザの 声が ない（LINE の 中の ブラウザ など）ときは かわりが ないので、8秒 ＋ 読む 時間で 字だけ すすむ
+ */
+export const recapVoiceCapMs = (speakMs: number, hasBrowserVoice: boolean): number => Math.round(hasBrowserVoice ? 25_000 + speakMs * 4 : 8_000 + speakMs * 2.5);
+
+/** 改善ループ 48: つぎの 3つの 声を さきに とる（1つの 行に 文が いくつか あれば 文ごと。speakSentences と おなじ わけかた） */
+export function recapAheadTexts(segs: readonly Pick<RecapSegment, "en">[], index: number): string[] {
+  const next = segs.slice(index + 1).flatMap((s) => (s.en ? [s.en] : [])).slice(0, 3);
+  return [...new Set(next.flatMap((en) => { const parts = speechSentences(en, "en"); return parts.length > 1 ? parts : [en]; }))];
+}
+
+const RECAP_AWAY_JA ="さいごまで みたね！ でんぱが とどかなくて コインは まだだよ。つながってから もういちど みてね。";
 
 const SPEAKER_ID: Record<string, CharacterId> = { haru: "haru", riko: "riko", kiko: "kiko", birimo: "birimo" };
 const speakerId = (name?: string): CharacterId | undefined => (name ? SPEAKER_ID[name.toLowerCase()] : undefined);
@@ -86,6 +99,8 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
     // 通信に失敗しても「見たね！」は出す（まとめはおまけ・ゲートではない）
     // 改善ループ 41: とどかなかった ときは、もういちど みれば また おくる（まえは この 画面では 二度と おくらず、コインが 入らないことも 出なかった。サーバーは 1日1回なので 2回 おくっても だいじょうぶ）
     if (isUnreachable(r) && !offline) { reportedRef.current = false; setReward({ ...r.data, messageJa: RECAP_AWAY_JA }); return; }
+    // 改善ループ 48: サーバーには とどいたが きろく できなかった（DB が いっしゅん とまった・こみあって いる）ときも、もういちど みれば おくる
+    if (!r.ok || !r.data.saved) reportedRef.current = false;
     setReward(r.data);
   }, [script.lessonNo, offline]);
 
@@ -108,7 +123,8 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
       if (useVoice) {
         // run15 C: この 端末で えらんだ 速さ（ふつう 1.0）
         // 改善ループ 23: 文ごとの エマ先生の 声（まえは さいごの「Great job! See you tomorrow!」が いつも 機械の 声）
-        const ended = await withTimeout(speakSentences(s.en!), Math.max(4000, s.speakMs * 2.5));
+        prefetchSpeech(recapAheadTexts(segs, i));
+        const ended = await withTimeout(speakSentences(s.en!), recapVoiceCapMs(s.speakMs, synthRef.current));
         if (!alive()) return;
         if (!ended) stopAllSpeech(); // つぎの 行と かさならない ように
         // トークつきの行は、日本語を読む時間を少しだけ確保

@@ -139,21 +139,32 @@ type Fetch = (input: string, init?: RequestInit) => Promise<Response>;
 /**
  * push メッセージを送る。失敗しても例外にしない（ログ・DB には失敗の種類だけ残す。トークンは出さない）。
  * X-Line-Retry-Key を付けるので、同じ retryKey で送り直しても二重には届かない。
+ * 改善ループ 48: 返事が来ない・LINE の 5xx は、同じ retryKey で すぐ 1回だけ送り直す。まえは LINE が受け付けたのに返事だけ届かないと FAILED になり、
+ * 次の日の実行が（新しい key で）もう1通 送っていた。待つのは1回 PUSH_TIMEOUT_MS まで（まえは上限がなく、1人で 全員の時間を使い切るおそれ）
  */
+export const PUSH_TIMEOUT_MS = 10_000;
+
 export async function pushMessage(
   cfg: LineMessagingConfig, to: string, messages: unknown[], opts: { fetchImpl?: Fetch; retryKey?: string } = {},
 ): Promise<PushResult> {
   if (!cfg.accessToken) return { ok: false, status: 0, reason: "NOT_CONFIGURED" };
-  const fetchImpl = opts.fetchImpl ?? fetch;
+  const retryKey = opts.retryKey ?? randomUUID();
+  const first = await pushOnce(cfg, to, messages, retryKey, opts.fetchImpl ?? fetch);
+  if (first.ok || (first.status !== 0 && first.status < 500)) return first;
+  return pushOnce(cfg, to, messages, retryKey, opts.fetchImpl ?? fetch);
+}
+
+async function pushOnce(cfg: LineMessagingConfig, to: string, messages: unknown[], retryKey: string, fetchImpl: Fetch): Promise<PushResult> {
   try {
     const res = await fetchImpl(LINE_PUSH_URL, {
       method: "POST",
       headers: {
         "content-type": "application/json",
         authorization: `Bearer ${cfg.accessToken}`,
-        "x-line-retry-key": opts.retryKey ?? randomUUID(),
+        "x-line-retry-key": retryKey,
       },
       body: JSON.stringify({ to, messages }),
+      signal: AbortSignal.timeout(PUSH_TIMEOUT_MS),
     });
     if (res.ok) return { ok: true, status: res.status };
     // 409 = 同じ retry key ですでに受け付けずみ（二重送信にはならない）

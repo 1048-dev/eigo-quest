@@ -144,7 +144,7 @@ export type ParentDeliveryStatus = "sent" | "dry-run" | "failed" | "skipped";
 export interface ParentDeliveryResult {
   parentId: string;
   status: ParentDeliveryStatus;
-  /** skipped / failed / dry-run の理由（"NO_CHILDREN" | "NOT_LINKED" | "NOT_FRIEND" | "DISABLED" | "ALREADY_SENT" | "NOT_CONFIGURED" | "DRY_RUN_FLAG" | "HTTP_400: ..." など） */
+  /** skipped / failed / dry-run の理由（"NO_CHILDREN" | "NOT_LINKED" | "NOT_FRIEND" | "DISABLED" | "ALREADY_SENT" | "NOT_YET_REGISTERED" | "NOT_CONFIGURED" | "DRY_RUN_FLAG" | "HTTP_400: ..." など） */
   reason?: string;
   month: string;
   children: { childId: string; childName: string; url: string; files: DeliveryFile[] }[];
@@ -169,9 +169,19 @@ export async function deliverToParent(
   if (!parent.lineUserId && (real || !opts.allowUnlinkedDryRun)) return { ...base, reason: "NOT_LINKED" };
   if (real && parent.lineFriend === false) return { ...base, reason: "NOT_FRIEND" };
 
-  let children = await prisma.user.findMany({ where: { parentId }, select: { id: true, nickname: true }, orderBy: { createdAt: "asc" } });
+  let children = await prisma.user.findMany({ where: { parentId }, select: { id: true, nickname: true, createdAt: true }, orderBy: { createdAt: "asc" } });
   if (children.length === 0) return { ...base, reason: "NO_CHILDREN" };
   if (trigger === "MONTHLY" && !opts.force) {
+    // 改善ループ 48: その月が おわってから 登録した子に「レッスン 0回」の レポートを送らない（1/2 に登録 → 1/3 に 12月分が届いていた）。
+    // おためしの きろくを ひきついで その月の レッスンが ある子には送る（おうちの方の ページの「先月」と おなじ きまり）
+    const isNew = (c: { createdAt: Date }) => monthOf(c.createdAt) > month;
+    const fresh = children.filter(isNew).map((c) => c.id);
+    if (fresh.length > 0) {
+      const rows = await prisma.lessonProgress.findMany({ where: { userId: { in: fresh }, status: "COMPLETED", completedOn: monthDayRange(month) }, select: { userId: true } });
+      const studied = new Set(rows.map((r) => r.userId));
+      children = children.filter((c) => !isNew(c) || studied.has(c.id));
+      if (children.length === 0) return { ...base, reason: "NOT_YET_REGISTERED" };
+    }
     const sent = await prisma.reportDelivery.findMany({ where: { parentId, month, trigger: "MONTHLY", status: "SENT" }, select: { childId: true } });
     const done = new Set(sent.map((s) => s.childId));
     children = children.filter((c) => !done.has(c.id));
