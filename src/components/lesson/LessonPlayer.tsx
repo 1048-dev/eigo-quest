@@ -144,7 +144,15 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   }, [screenKey]);
   const next = (more: AnswerLog[] = []) => { setLogs((l) => [...l, ...more]); setStep((s) => s + 1); };
 
+  // 改善ループ 40: よわい 電波で「レッスン クリア！」を 2回 おすと 2回 おくり、あとから 来た「もう クリアずみ・+0」で コインの 数が きえて いた。
+  // おくって いる あいだは 2回めを うけない（state は つぎに かくまで かわらない ので ref）・「きろくを おくっているよ…」の 画面に する
+  const sending = useRef(false);
   const finish = async (more: AnswerLog[], speedBest: number, conversationFinished = false, opts: { prevLogs?: AnswerLog[]; localOnly?: boolean; retry?: boolean } = {}) => {
+    if (sending.current) return;
+    sending.current = true;
+    try { await sendFinish(more, speedBest, conversationFinished, opts); } finally { sending.current = false; }
+  };
+  const sendFinish = async (more: AnswerLog[], speedBest: number, conversationFinished: boolean, opts: { prevLogs?: AnswerLog[]; localOnly?: boolean; retry?: boolean }) => {
     const all = [...(opts.prevLogs ?? logs), ...more];
     setLogs(all);
     setSaving(true);
@@ -236,6 +244,15 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         <Link href="/map" className="btn btn-primary mt-4 w-full">マップへもどる</Link>
         {/* run16 B: おうちの方の ご意見（いちばん 下・小さく。子どもが まちがえて おしにくい ように） */}
         <FeedbackButton page="lesson_end" lessonNo={lesson.lessonNo} />
+      </div>
+    );
+  }
+
+  if (saving) {
+    return (
+      <div className="card rpg-rivets p-6 text-center" data-testid="lesson-saving" aria-live="polite">
+        <div className="flex justify-center" aria-hidden><StandingFigure id="birimo" mood="excited" height={100} /></div>
+        <p className="font-title mt-2 text-xl text-[var(--gold-dark)]">きろくを おくっているよ…</p>
       </div>
     );
   }

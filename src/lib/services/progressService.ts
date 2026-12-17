@@ -139,6 +139,8 @@ async function touchStreak(tx: Tx, userId: string, today: string): Promise<Rewar
 // ---------------------------------------------------------------------------
 /** 改善ループ 4: 「もういちど おくる」（retry）で、まえの きろくと おなじ ものと みなす 時間 */
 const RETRY_WINDOW_MS = 6 * 3600_000;
+/** 改善ループ 40: クリアして すぐ（1分 いない）に おなじ レッスンが また とどいた ＝ おなじ ものが 2回 おくられた（レッスンは 1分では おわらない） */
+const DOUBLE_SEND_MS = 60_000;
 
 /** retry: まえに おくったが 返事が とどかなかった。もう きろくずみなら、2回 きろくせず その ときの ごほうびを かえす */
 export async function completeLesson(userId: string, lessonNo: number, input: { quizScore: number; speedListeningBest?: number; logs: AnswerLog[]; conversationFinished?: boolean; retry?: boolean }, now = new Date()) {
@@ -157,7 +159,7 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
     const prev = await tx.lessonProgress.findUnique({ where: { userId_lessonNo: { userId, lessonNo } } });
     const alreadyCompleted = prev?.status === "COMPLETED";
     const nextTest = (gateTestAfterLesson(lessonNo) ?? reviewQuestFor(lessonNo))?.id;
-    if (input.retry && alreadyCompleted && prev?.completedAt && now.getTime() - prev.completedAt.getTime() < RETRY_WINDOW_MS) {
+    if (alreadyCompleted && prev?.completedAt && now.getTime() - prev.completedAt.getTime() < (input.retry ? RETRY_WINDOW_MS : DOUBLE_SEND_MS)) {
       const rows = await tx.coinLedger.findMany({ where: { userId, refType: { in: ["lesson", "conversation"] }, refId: `${lessonNo}` }, orderBy: { amount: "desc" }, select: { amount: true, reason: true } });
       return { ok: true as const, reward: rewardFromLessonLedger(rows), streakReward: await sentStreakReward(tx, userId, prev.completedOn ?? today, prev.completedAt), nextTest };
     }

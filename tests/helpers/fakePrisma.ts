@@ -141,6 +141,11 @@ export class FakeDb {
         rows().push(row);
         return this.project(model, row, select);
       },
+      createMany: async ({ data }: { data: Row[] }) => {
+        log("createMany", { data });
+        for (const d of data) rows().push({ id: randomUUID(), createdAt: new Date(), ...(DEFAULTS[model]?.() ?? {}), ...d });
+        return { count: data.length };
+      },
       findUnique: async ({ where, select }: { where: Where; select?: Record<string, unknown> }) => {
         const r = rows().find((x) => matches(x, where));
         return r ? this.project(model, r, select) : null;

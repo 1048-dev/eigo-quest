@@ -5,7 +5,7 @@
  *  - 3回 以上 話したら 1日1回 スタンプ（＋ コイン）
  * run10 P3: ページから 分けた（npm run check:render が テーマ ぜんぶを サーバーで 描いて たしかめる）。
  */
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import { ConversationStep, type ConversationInitial } from "@/components/lesson/ConversationStep";
 import { OfflineNote } from "@/components/common/OfflineNote";
@@ -38,10 +38,18 @@ export function TalkView({ theme, state, initial, onLeave }: { theme: TalkTheme;
     );
   }
 
+  // 改善ループ 40: 「おわる ▶」を 2回 おすと、あとの「もう もらったよ」で「スタンプ ゲット！🪙+」が きえて いた → おくって いる あいだは 1回だけ
+  const sending = useRef(false);
+  const [saving, setSaving] = useState(false);
   const onDone = async (turns: number) => {
     if (turns === 0) { onLeave?.(); return; }
-    const r = await finishActivity({ kind: "talk", id: theme.id, turns }, null, state.offline);
-    setResult({ ...r, turns });
+    if (sending.current) return;
+    sending.current = true;
+    setSaving(true);
+    try {
+      const r = await finishActivity({ kind: "talk", id: theme.id, turns }, null, state.offline);
+      setResult({ ...r, turns });
+    } finally { sending.current = false; setSaving(false); }
   };
 
   return (
@@ -60,6 +68,8 @@ export function TalkView({ theme, state, initial, onLeave }: { theme: TalkTheme;
             <Link href="/library" className="btn btn-primary w-full">としょかんへ もどる</Link>
           </div>
         </div>
+      ) : saving ? (
+        <p className="card p-6 text-center font-black" aria-live="polite" data-testid="talk-saving">きろくしているよ…</p>
       ) : (
         <ConversationStep
           key={round}
