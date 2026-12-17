@@ -9,6 +9,7 @@
  */
 import { z } from "zod";
 import { AVATAR_CHARACTERS } from "@/lib/domain/avatars";
+import { clipUnits } from "@/lib/domain/clipAnswer";
 
 // ---------------------------------------------------------------------------
 // 部品
@@ -556,9 +557,9 @@ export const YearlySubmitRequestSchema = z.object({
   stage: z.coerce.number().int().min(1).max(5).catch(1),
   answers: z.object({
     choices: z.record(z.string().max(20), z.number().int().min(0).max(9)).catch({}),
-    speaking: z.record(z.string().max(20), z.string().transform((s) => s.slice(0, 400))).catch({}),
-    writingText: z.string().transform((s) => s.slice(0, 1200)).optional().catch(undefined),
-    writingWords: z.array(z.string().transform((s) => s.slice(0, 30))).max(5).optional().catch(undefined),
+    speaking: z.record(z.string().max(20), z.string().transform((s) => clipUnits(s, 400))).catch({}),
+    writingText: z.string().transform((s) => clipUnits(s, 1200)).optional().catch(undefined),
+    writingWords: z.array(z.string().transform((s) => clipUnits(s, 30))).max(5).optional().catch(undefined),
   }).catch({ choices: {}, speaking: {} }),
 });
 export type YearlySubmitRequest = z.input<typeof YearlySubmitRequestSchema>;

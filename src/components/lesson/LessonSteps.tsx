@@ -267,7 +267,8 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
     if (res && isUnreachable(res)) away.current = true;
     // run10 P4: サーバーに とどかない（電波が ない など）ときは この 端末で ルール採点する
     // （まえは いつも「うまく採点できなかったよ」＝ ざんねん に なっていた）
-    const r = !res || isUnreachable(res) ? localGrade(target.text, text) : res.data;
+    // 改善ループ 49: サーバーが ことわった とき（合い言葉の 期限ぎれ など）も おなじ（まえは「❌ ざんねん：うまく さいてん できなかったよ」で、まちがいの きろくに なった）
+    const r = !res?.ok ? localGrade(target.text, text) : res.data;
     setRes(r);
     setLogs((l) => [...l, { itemId: target.id, skill: "WRITING", questionType: "spell", correct: r.verdict === "PASS", answer: text }]);
   };

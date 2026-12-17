@@ -156,7 +156,7 @@ describe("電波が ない ときの 書きとり（run10 P4 で 見つけた）
   });
   it("SchoolExpressions は つながらない とき localGrade を つかう", () => {
     const src = readFileSync(path.join(ROOT, "src/components/lesson/LessonSteps.tsx"), "utf8");
-    expect(src).toMatch(/isUnreachable\(res\) \? localGrade\(target\.text, text\) : res\.data/);
+    expect(src).toMatch(/!res\?\.ok \? localGrade\(target\.text, text\) : res\.data/);
   });
 });
 

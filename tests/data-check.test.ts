@@ -62,7 +62,7 @@ describe("データの 確認: 見つける 力（わざと こわした デー�
   it("スペル: 打てない 文字・お手本どおりで 合格・全角でも 合格", () => {
     expect(spellingProblems("I'm Ken.", { text: "I'm Ken." })).toEqual([]);
     expect(spellingProblems("café", { text: "café" }).join()).toMatch(/打てない/);
-    expect(spellingProblems("Hi ― Ken", { text: "Hi ― Ken" }).join()).toMatch(/打てない/);
+    expect(spellingProblems("Hi ★ Ken", { text: "Hi ★ Ken" }).join()).toMatch(/打てない/); // 改善ループ 49: ― は「-」で 打てる
   });
   it("フォニックス: 正解の つづりが ことばに ない・大文字の 正解を 見つける", () => {
     const ph = getItem(itemsOfLesson(getLesson(1)!).find((i) => i.kind === "PHONICS")!.id)!;

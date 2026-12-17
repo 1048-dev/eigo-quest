@@ -47,6 +47,13 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
   const [limit, setLimit] = useState<string>(child.dailyLessonLimit ? String(child.dailyLessonLimit) : "");
   /** サーバーに 入って いる 回数（えらんだ だけの 値では ない） */
   const [savedLimit, setSavedLimit] = useState<number | null>(child.dailyLessonLimit);
+  // 改善ループ 49: ページが しずかに 読みなおされて、べつの 端末で かえた 回数が とどいたら あわせる
+  const [seenLimit, setSeenLimit] = useState<number | null>(child.dailyLessonLimit);
+  if (seenLimit !== child.dailyLessonLimit) {
+    setSeenLimit(child.dailyLessonLimit);
+    setSavedLimit(child.dailyLessonLimit);
+    setLimit(child.dailyLessonLimit ? String(child.dailyLessonLimit) : "");
+  }
   const [showSkills, setShowSkills] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -64,6 +71,14 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
     else { setError(r.error ?? "保存できませんでした。"); setLimit(savedLimit ? String(savedLimit) : ""); }
   };
 
+  /** 改善ループ 49: ひらく たびに いまの 登録に そろえる（まえは ページを ひらいた ときの まま で、子どもが じぶんで かえた キャラクターが、名前を なおしただけで もとに もどった） */
+  const resetForm = () => {
+    setNickname(child.nickname);
+    setGrade(child.schoolGrade ?? 1);
+    setAvatar(initialAvatar);
+    setBirthYear(initialBirthYear ? String(initialBirthYear) : "");
+  };
+
   const saveEdit = async (ev: FormEvent) => {
     ev.preventDefault();
     setError(null);
@@ -72,7 +87,8 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
     const by = birthYear.trim();
     if (by && !/^(20\d{2})$/.test(by)) { setError("生まれ年は西暦4けたで入力してください（空欄でもかまいません）。"); return; }
     setBusy(true);
-    const body = { nickname: name, schoolGrade: grade, birthYear: by ? Number(by) : null, avatarCharacter: avatar };
+    // かえた ときだけ 送る（この ページを ひらいて いる あいだに、子どもが じぶんの 端末で かえた キャラクターを もどさない）
+    const body = { nickname: name, schoolGrade: grade, birthYear: by ? Number(by) : null, ...(avatar !== initialAvatar ? { avatarCharacter: avatar } : {}) };
     const r = await sendJson("PATCH", `/api/children/${encodeURIComponent(child.id)}`, ChildResponseSchema, body);
     setBusy(false);
     if (!guard(r)) return;
@@ -188,7 +204,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
 
       {mode === "view" && (
         <div className="mt-2 flex gap-2">
-          <button type="button" className="btn btn-ghost flex-1 !px-2 !py-2 text-sm" onClick={() => { setMode("edit"); setError(null); setOk(null); }}>編集</button>
+          <button type="button" className="btn btn-ghost flex-1 !px-2 !py-2 text-sm" onClick={() => { resetForm(); setMode("edit"); setError(null); setOk(null); }}>編集</button>
           <button type="button" className="btn btn-ghost flex-1 !px-2 !py-2 text-sm btn-danger-text" onClick={() => { setMode("remove"); setRemoveStep(1); setError(null); setOk(null); }}>削除</button>
         </div>
       )}
@@ -203,7 +219,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
           <TextField label="生まれ年（西暦・任意）" inputMode="numeric" placeholder="例：2018" maxLength={4} value={birthYear} onChange={(e) => setBirthYear(e.target.value.normalize("NFKC").replace(/\D/g, ""))} />
           <div className="flex gap-2">
             <button type="submit" className="btn btn-coin flex-1 !py-2" disabled={busy}>保存</button>
-            <button type="button" className="btn btn-ghost flex-1 !py-2" onClick={() => { setMode("view"); setNickname(child.nickname); setGrade(child.schoolGrade ?? 1); setAvatar(initialAvatar); setBirthYear(initialBirthYear ? String(initialBirthYear) : ""); setError(null); }}>やめる</button>
+            <button type="button" className="btn btn-ghost flex-1 !py-2" onClick={() => { setMode("view"); resetForm(); setError(null); }}>やめる</button>
           </div>
         </form>
       )}

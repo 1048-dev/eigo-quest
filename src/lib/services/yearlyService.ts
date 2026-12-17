@@ -5,6 +5,7 @@
  *  - 保護者向け: 子どもの さいしんの 結果と 前回からの のび
  */
 import type { Prisma } from "@prisma/client";
+import { clipUnits } from "@/lib/domain/clipAnswer";
 import { prisma } from "@/lib/db";
 import { localDate } from "@/lib/domain/dates";
 import { redactPersonalInfo } from "@/lib/conversation/engine";
@@ -97,9 +98,9 @@ export type YearlySubmitResult =
 /** 保存する こたえ（個人情報を ふせぎ、長さを きる） */
 function storedDetail(result: YearlyResult): YearlyResultDetail & { scaled: YearlyResult["scaled"] } {
   const speaking: YearlyResultDetail["speaking"] = {};
-  for (const [id, s] of Object.entries(result.detail.speaking)) speaking[id] = { ...s, text: redactPersonalInfo(s.text).slice(0, 300) };
+  for (const [id, s] of Object.entries(result.detail.speaking)) speaking[id] = { ...s, text: clipUnits(redactPersonalInfo(s.text), 300) };
   const w = result.detail.writing;
-  const writingText = w.text.replace(/\S+@\S+/g, "***").replace(/https?:\/\/\S+/gi, "***").replace(/\d[\d\- ]{6,}\d/g, "***").slice(0, 1200);
+  const writingText = clipUnits(w.text.replace(/\S+@\S+/g, "***").replace(/https?:\/\/\S+/gi, "***").replace(/\d[\d\- ]{6,}\d/g, "***"), 1200);
   return { choices: result.detail.choices, speaking, writing: { ...w, text: writingText }, scaled: result.scaled };
 }
 

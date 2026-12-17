@@ -6,6 +6,7 @@
  */
 import { prisma } from "@/lib/db";
 import type { EnglishReportRequest } from "@/lib/api/contracts";
+import { clipUnits } from "@/lib/domain/clipAnswer";
 
 export const ENGLISH_REPORT_STATUSES = ["open", "fixed", "wontfix"] as const;
 export type EnglishReportStatus = (typeof ENGLISH_REPORT_STATUSES)[number];
@@ -14,8 +15,8 @@ export type EnglishReportStatus = (typeof ENGLISH_REPORT_STATUSES)[number];
 export function cleanText(s: string | undefined, max: number): string | undefined {
   if (s === undefined) return undefined;
   // eslint-disable-next-line no-control-regex
-  const t = s.replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, "").trim().slice(0, max);
-  return t || undefined;
+  const t = s.replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, "").trim();
+  return clipUnits(t, max) || undefined;
 }
 
 export async function saveEnglishReport(input: EnglishReportRequest, userId: string | null, now = new Date()): Promise<{ created: boolean }> {

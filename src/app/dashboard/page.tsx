@@ -43,8 +43,12 @@ export default function DashboardPage() {
       setOffline(true);
     });
     void load();
-    const id = setInterval(load, 30_000); // 学習中もリアルタイムに更新（忘却で少しずつ下がるのも見える）
-    return () => { alive = false; clearInterval(id); };
+    // 学習中もリアルタイムに更新（忘却で少しずつ下がるのも見える）
+    // 改善ループ 49: 見て いない あいだは 読みに いかない（うしろの タブが 一晩 DB を よびつづけて いた）。もどったら すぐ 読む
+    const id = setInterval(() => { if (!document.hidden) void load(); }, 30_000);
+    const onVisible = () => { if (!document.hidden) void load(); };
+    document.addEventListener("visibilitychange", onVisible);
+    return () => { alive = false; clearInterval(id); document.removeEventListener("visibilitychange", onVisible); };
   }, []);
 
   if (!d) return <p className="rpg-title p-8 text-center text-xl">ステータスを よみこみちゅう…</p>;

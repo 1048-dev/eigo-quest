@@ -51,7 +51,7 @@ export function recapAheadTexts(segs: readonly Pick<RecapSegment, "en">[], index
   return [...new Set(next.flatMap((en) => { const parts = speechSentences(en, "en"); return parts.length > 1 ? parts : [en]; }))];
 }
 
-const RECAP_AWAY_JA ="さいごまで みたね！ でんぱが とどかなくて コインは まだだよ。つながってから もういちど みてね。";
+const RECAP_AWAY_JA = "さいごまで みたね！ でんぱが とどかなくて コインは まだだよ。つながってから もういちど みてね。";
 
 const SPEAKER_ID: Record<string, CharacterId> = { haru: "haru", riko: "riko", kiko: "kiko", birimo: "birimo" };
 const speakerId = (name?: string): CharacterId | undefined => (name ? SPEAKER_ID[name.toLowerCase()] : undefined);

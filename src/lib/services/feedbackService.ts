@@ -8,6 +8,7 @@
  */
 import { prisma } from "@/lib/db";
 import { FEEDBACK_MESSAGE_MAX, type FeedbackRequest } from "@/lib/api/contracts";
+import { clipUnits } from "@/lib/domain/clipAnswer";
 import { cleanText } from "@/lib/services/englishReportService";
 import { deviceFromUserAgent, type FeedbackDevice } from "@/lib/feedback/device";
 
@@ -62,9 +63,8 @@ export function cleanMessage(s: string | undefined): string | undefined {
     .map((line) => cleanText(line, FEEDBACK_MESSAGE_MAX) ?? "")
     .join("\n")
     .replace(/\n{3,}/g, "\n\n")
-    .trim()
-    .slice(0, FEEDBACK_MESSAGE_MAX);
-  return t || undefined;
+    .trim();
+  return clipUnits(t, FEEDBACK_MESSAGE_MAX) || undefined;
 }
 
 export async function listFeedback(opts: { since?: Date; limit?: number } = {}) {
