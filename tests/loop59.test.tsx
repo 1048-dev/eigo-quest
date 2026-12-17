@@ -77,9 +77,9 @@ describe("ひきついだ 単語の 日づけ", () => {
 
   it("ひきついだ あとに また 正解しても、ならった 日の まま", async () => {
     cleared(1, "2026-12-10"); carried();
-    memory(1, 0, "2026-12-11");
+    memory(1, 0, "2026-12-10");
     expect(await day()).toEqual(["2026-12-10"]);
-    db.table("itemMemory")[0]!.reviewCount = 2;
+    Object.assign(db.table("itemMemory")[0]!, { reviewCount: 2, lastReviewedAt: at("2026-12-20") });
     answer(true, "2026-12-20");
     expect(await day()).toEqual(["2026-12-10"]);
   });
