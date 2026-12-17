@@ -43,6 +43,9 @@ async function main() {
     await page.reload({ waitUntil: "domcontentloaded" });
     await page.getByTestId("lesson-resume-go").click();
     await page.getByTestId("teacher-start").waitFor();
+    await page.waitForTimeout(4000); // エマ先生の 絵が とどくまで
+    const broken = await page.evaluate(() => Array.from(document.images).filter((i) => i.currentSrc && (!i.complete || i.naturalWidth === 0)).length);
+    check(broken === 0, `とどいて いない 絵 ${broken}`);
     await page.screenshot({ path: ".tmp/loop39/prod-teacher-resume.png" });
     await page.getByTestId("teacher-start").click();
     await page.waitForTimeout(150);
