@@ -164,18 +164,24 @@ export class FakeDb {
         return (take ? list.slice(0, take) : list).map((r) => this.project(model, r, select));
       },
       /** by は 1つの 列・_min と _max だけ（loadLearnedWords・kana-mode が つかう 形） */
-      groupBy: async ({ by, where, _min, _max }: { by: string[]; where?: Where; _min?: Record<string, boolean>; _max?: Record<string, boolean> }) => {
+      groupBy: async ({ by, where, _min, _max, _sum, orderBy, take }: { by: string[]; where?: Where; _min?: Record<string, boolean>; _max?: Record<string, boolean>; _sum?: Record<string, boolean>; orderBy?: { _sum?: Record<string, "asc" | "desc"> }; take?: number }) => {
         const out = new Map<unknown, Row>();
         for (const r of rows().filter((x) => matches(x, where))) {
           const key = r[by[0]!];
-          const g = out.get(key) ?? { [by[0]!]: key, _min: {}, _max: {} };
+          const g = out.get(key) ?? { [by[0]!]: key, _min: {}, _max: {}, _sum: {} };
           const min = g._min as Row;
           for (const f of Object.keys(_min ?? {})) if (min[f] == null || cmp(r[f], min[f]) < 0) min[f] = r[f];
           const max = g._max as Row;
           for (const f of Object.keys(_max ?? {})) if (max[f] == null || cmp(r[f], max[f]) > 0) max[f] = r[f];
+          const sum = g._sum as Row;
+          for (const f of Object.keys(_sum ?? {})) sum[f] = ((sum[f] as number) ?? 0) + ((r[f] as number) ?? 0);
           out.set(key, g);
         }
-        return [...out.values()];
+        let list = [...out.values()];
+        const [sortField, dir] = Object.entries(orderBy?._sum ?? {})[0] ?? [];
+        if (sortField) list.sort((a, b) => cmp((a._sum as Row)[sortField], (b._sum as Row)[sortField]) * (dir === "desc" ? -1 : 1));
+        if (take) list = list.slice(0, take);
+        return list;
       },
       count: async ({ where }: { where?: Where } = {}) => rows().filter((x) => matches(x, where)).length,
       update: async ({ where, data, select }: { where: Where; data: Row; select?: Record<string, unknown> }) => {

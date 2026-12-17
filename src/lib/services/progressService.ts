@@ -506,12 +506,13 @@ export async function getRanking(userId: string, scope: "national" | "friends", 
     return withRanks(users.map((u) => ({ userId: u.id, nickname: u.nickname, value: u.streakDays, avatar: u.avatarCharacter })));
   }
   const weekAgo = new Date(now.getTime() - 7 * 86_400_000);
+  // 改善ループ 61: おためしから ひきついだ コインは「こんしゅうの コイン」に 入れない（まえは 20日 おためしで あそんだ 子が
+  // 登録した 週に、おためしの あいだの コインが ぜんぶ「こんしゅう」に 入った）。おためしの 子を のぞく まえに 200人で 切らない（おためしの 端末が 多いと 登録した 子が きえる ことが あった）
   const rows = await prisma.coinLedger.groupBy({
     by: ["userId"],
-    where: { amount: { gt: 0 }, createdAt: { gte: weekAgo }, ...(friendIds ? { userId: { in: friendIds } } : {}) },
+    where: { amount: { gt: 0 }, reason: { not: "TRIAL_CARRY_OVER" }, createdAt: { gte: weekAgo }, ...(friendIds ? { userId: { in: friendIds } } : {}) },
     _sum: { amount: true },
     orderBy: { _sum: { amount: "desc" } },
-    take: 200,
   });
   const users = await prisma.user.findMany({ where: { id: { in: rows.map((r) => r.userId) }, ...visible }, select: { id: true, nickname: true, avatarCharacter: true } });
   return withRanks(rows.flatMap((r) => {
