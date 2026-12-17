@@ -1,9 +1,9 @@
 # English lint: all
 
-- 日付: 2026-12-16
+- 日付: 2026-12-17
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
 - しらべた 文字列: 198381（1743 ユニット）
-- 結果: **error 0 / warn 506 / info 713**
+- 結果: **error 0 / warn 523 / info 713**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -17,7 +17,7 @@
 | near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 18 |
 | punctuation | 0 | 321 | 0 |
-| sentence-length | 0 | 41 | 0 |
+| sentence-length | 0 | 58 | 0 |
 | stiff-phrase | 0 | 15 | 115 |
 | uk-word | 0 | 74 | 22 |
 | wasei-eigo | 0 | 2 | 0 |
@@ -132,6 +132,18 @@
 ### L0297 — Earth Quiz Show
 - **info** contraction `conversation.lines[4].en` — "What is" → "what's"?
 
+### L0312 — Because I Like Bread
+- **warn** sentence-length `school.expressions[0].en` — 10 words > 8 (stage 1): "I want to be a baker because I like bread."  
+  > I want to be a baker because I like bread.
+- **warn** sentence-length `school.expressions[2].en` — 10 words > 8 (stage 1): "I want to be a writer because I like stories."  
+  > I want to be a writer because I like stories.
+- **warn** sentence-length `conversation.lines[4].en` — 10 words > 8 (stage 1): "I want to be a writer because I like stories."  
+  > I want to be a writer because I like stories.
+- **warn** sentence-length `conversation.rolePlay.turns[4].answers[0].en` — 10 words > 8 (stage 1): "I want to be a writer because I like stories."  
+  > I want to be a writer because I like stories.
+- **warn** sentence-length `conversation.rolePlay.turns[4].answers[1].en` — 10 words > 8 (stage 1): "I want to be a baker because I like bread."  
+  > I want to be a baker because I like bread.
+
 ### L0314 — When I'm Older
 - **warn** sentence-length `school.expressions[1].en` — 9 words > 8 (stage 1): "When I'm older, I want to be a teacher."  
   > When I'm older, I want to be a teacher.
@@ -147,6 +159,14 @@
   > When I'm older, I want to be a pilot.
 - **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
+### L0315 — Dream Radio Interview
+- **warn** sentence-length `school.expressions[0].en` — 10 words > 8 (stage 1): "I want to be a singer because I like music."  
+  > I want to be a singer because I like music.
+- **warn** sentence-length `conversation.rolePlay.turns[3].answers[0].reply.en` — 10 words > 8 (stage 1): "I want to be a singer because I love music!"  
+  > I want to be a singer because I love music!
+- **warn** sentence-length `conversation.rolePlay.turns[4].answers[1].en` — 10 words > 8 (stage 1): "I want to be a singer because I like music."  
+  > I want to be a singer because I like music.
+
 ### L0317 — In Junior High School
 - **warn** sentence-length `conversation.lines[0].en` — 10 words > 8 (stage 1): "I want to study English hard in junior high school."  
   > I want to study English hard in junior high school.
@@ -158,14 +178,38 @@
 - **warn** sentence-length `conversation.lines[1].en` — 9 words > 8 (stage 1): "They practice after school, even on the hottest days!"  
   > They practice after school, even on the hottest days!
 
+### L0320 — Club Posters
+- **warn** sentence-length `school.expressions[0].en` — 11 words > 8 (stage 1): "I want to join the tennis team because I like tennis."  
+  > I want to join the tennis team because I like tennis.
+- **warn** sentence-length `conversation.lines[1].en` — 11 words > 8 (stage 1): "I want to join the tennis team because I like tennis."  
+  > I want to join the tennis team because I like tennis.
+- **warn** sentence-length `conversation.rolePlay.turns[5].answers[0].en` — 11 words > 8 (stage 1): "I want to join the tennis team because I like tennis."  
+  > I want to join the tennis team because I like tennis.
+- **warn** sentence-length `conversation.rolePlay.turns[5].answers[1].en` — 11 words > 8 (stage 1): "I want to join the art club because I like drawing."  
+  > I want to join the art club because I like drawing.
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
 ### L0323 — Because You Were Kind
 - **warn** sentence-length `conversation.lines[2].en` — 10 words > 8 (stage 1): "Because you were kind to me on my first day."  
   > Because you were kind to me on my first day.
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
+### L0326 — My Dream Speech
+- **warn** sentence-length `conversation.lines[2].en` — 13 words > 8 (stage 1): "My dream is to be a teacher because I want to teach children."  
+  > My dream is to be a teacher because I want to teach children.
+- **warn** sentence-length `conversation.rolePlay.turns[3].answers[0].reply.en` — 13 words > 8 (stage 1): "My dream is to be a teacher because I want to teach children."  
+  > My dream is to be a teacher because I want to teach children.
+- **warn** sentence-length `conversation.rolePlay.turns[4].answers[0].en` — 11 words > 8 (stage 1): "My dream is to be a vet because I love animals."  
+  > My dream is to be a vet because I love animals.
+- **warn** sentence-length `conversation.rolePlay.turns[4].answers[1].en` — 11 words > 8 (stage 1): "My dream is to be a teacher because I like children."  
+  > My dream is to be a teacher because I like children.
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
 ### L0329 — City of Dreams Review
 - **warn** sentence-length `conversation.lines[3].en` — 11 words > 8 (stage 1): "I want to join the art club in junior high school."  
   > I want to join the art club in junior high school.
+- **warn** sentence-length `conversation.rolePlay.turns[3].answers[1].en` — 10 words > 8 (stage 1): "I want to be a baker because I like bread."  
+  > I want to be a baker because I like bread.
 
 ### L0331 — I Am a New Student.
 - **info** contraction `conversation.lines[1].en` — "I am" → "I'm"?
@@ -2311,9 +2355,6 @@
 ### L0313 — I Practice Every Day
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
-### L0320 — Club Posters
-- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
-
 ### L0321 — Thank You for Your Help
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
@@ -2322,9 +2363,6 @@
 
 ### L0325 — Thank-You Party
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
-
-### L0326 — My Dream Speech
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0333 — Are You Ready?
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
@@ -3086,7 +3124,7 @@
 - "blue like the sea" ×1 (L0184) vs "blue, like the sea" ×1 (L0290)
 - "january, February, March, April" ×1 (L0186) vs "january, February, March, April," ×1 (chant:c-10)
 - "that's all, thank you" ×1 (L0219) vs "that's all. Thank you" ×1 (L0825)
-- "bow and say thank you" ×10 (L0219, L0298, L0520, …) vs "bow and say, Thank you" ×3 (L1001, L1180, L1191)
+- "bow and say thank you" ×10 (L0219, L0298, L0520, …) vs "bow and say, “Thank you!”" ×3 (L1001, L1180, L1191)
 - "bow like this" ×1 (L0221) vs "bow. Like this" ×1 (L0297)
 - "wow. I want to see it" ×4 (L0221, L0222, L0303, …) vs "wow, I want to see it" ×1 (L0286)
 - "wow. Lucky you" ×1 (L0232) vs "wow, lucky you" ×1 (L0372)
@@ -3100,7 +3138,7 @@
 - "yes. It really is" ×1 (L0510) vs "yes, it really is" ×1 (L0753)
 - "whisper thank you" ×1 (L0537) vs "whisper, "Thank you" ×1 (L0651)
 - "yes, that's right" ×5 (L0544, L0546, L0694, …) vs "yes. That's right" ×2 (L0724, L0736)
-- "rub your tummy and say yum" ×1 (L0582) vs "rub your tummy and say, Yum" ×1 (L1174)
+- "rub your tummy and say yum" ×1 (L0582) vs "rub your tummy and say, “Yum!”" ×1 (L1174)
 - "hello everyone welcome to our show" ×1 (L0598) vs "hello, everyone. Welcome to our show" ×1 (L0598)
 - "yes, loud and clear" ×5 (L0606, L0607, L0630, …) vs "yes. Loud and clear" ×1 (L0780)
 - "dear Ms. Emma, How are you" ×1 (L0621) vs "dear Ms. Emma, how are you" ×1 (L0621)
@@ -3112,5 +3150,5 @@
 - "let's try that scene again. From the top" ×1 (L0770) vs "let's try that scene again from the top" ×1 (L0770)
 - "take a deep breath. In and out" ×1 (L0773) vs "take a deep breath, in and out" ×1 (L1113)
 - "yes. Thank you" ×1 (L0998) vs "yes, thank you" ×1 (L1071)
-- "put your hand on your heart and say thank you" ×2 (L1112, L1169) vs "put your hand on your heart and say, Thank you" ×1 (L1010)
+- "put your hand on your heart and say thank you" ×2 (L1112, L1169) vs "put your hand on your heart and say, “Thank you!”" ×1 (L1010)
 - "six years ago. I didn't know any English. How was that" ×1 (L1194) vs "six years ago, I didn't know any English. How was that" ×1 (L1194)
