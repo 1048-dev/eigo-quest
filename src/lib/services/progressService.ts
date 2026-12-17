@@ -4,7 +4,7 @@
  */
 import type { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
-import { learnedWordsOf, type LearnedWords } from "@/lib/report/learnedWords";
+import { learnedWordsOf, unclearItemIds, type LearnedWords } from "@/lib/report/learnedWords";
 import { ALL_ITEMS, ASSESSMENTS, TOTAL_LESSONS, gateTestAfterLesson, getAssessment, getItem, itemsInRange, reviewQuestFor } from "@/lib/curriculum";
 import { buildTestQuestions, hashSeed, type Question } from "@/lib/curriculum/questions";
 import { COIN_RULES, CURRICULUM_RULES, MEMORY_RULES } from "@/lib/domain/config";
@@ -406,11 +406,17 @@ export async function loadLearnedWords(userId: string): Promise<LearnedWords> {
     prisma.itemResponse.groupBy({ by: ["itemId"], where: { userId, questionType: "speak_self" } }),
     prisma.itemMemory.findMany({ where: { userId }, select: { itemId: true, reviewCount: true, lapses: true, lastReviewedAt: true } }),
   ]);
-  return learnedWordsOf({
+  const rows = {
     firstCorrect: first.flatMap((r) => (r._min.createdAt ? [{ itemId: r.itemId, at: r._min.createdAt }] : [])),
     selfReported: new Set(self.map((r) => r.itemId)),
     memories,
-  });
+  };
+  // 改善ループ 47: ひきついだ 単語に「いえたよ」が ついた ときだけ、この子の こたえを 読んで たしかめる
+  const unclear = unclearItemIds(rows);
+  const ownResponses = unclear.length > 0
+    ? await prisma.itemResponse.findMany({ where: { userId, itemId: { in: unclear } }, select: { itemId: true, correct: true, createdAt: true } })
+    : [];
+  return learnedWordsOf({ ...rows, ownResponses });
 }
 
 export async function getDashboard(userId: string, now = new Date()) {
@@ -449,6 +455,11 @@ async function familyAndFriends(userId: string): Promise<string[]> {
   return [...new Set([userId, ...siblings.map((s) => s.id), ...friends.map((f) => f.friendId)])];
 }
 
+/** 改善ループ 47: おなじ 数は おなじ 順位（1・1・3）。まえは きょうだいが おなじ 日数でも 🥇 と 🥈 に わかれた。rows は 大きい じゅん */
+function withRanks<T extends { value: number }>(rows: T[]): (T & { rank: number })[] {
+  return rows.map((r) => ({ ...r, rank: rows.findIndex((x) => x.value === r.value) + 1 }));
+}
+
 export async function getRanking(userId: string, scope: "national" | "friends", metric: "coins" | "streak", now = new Date()) {
   const friendIds = scope === "friends" ? await familyAndFriends(userId) : undefined;
   // 端末ごとの おためし学習者（run5）は 全国ランキングに のせない（自分だけは見える）
@@ -456,7 +467,7 @@ export async function getRanking(userId: string, scope: "national" | "friends", 
   if (metric === "streak") {
     // きのう・きょう べんきょうした 子だけ（改善ループ 5: まえは やめた 子の 古い れんぞくが ずっと 上に のこった）
     const users = await prisma.user.findMany({ where: { ...(friendIds ? { id: { in: friendIds } } : {}), ...visible, lastStudyDate: { gte: localDate(new Date(now.getTime() - 86_400_000)) } }, orderBy: { streakDays: "desc" }, take: 50, select: { id: true, nickname: true, streakDays: true, avatarCharacter: true } });
-    return users.map((u, i) => ({ rank: i + 1, userId: u.id, nickname: u.nickname, value: u.streakDays, avatar: u.avatarCharacter }));
+    return withRanks(users.map((u) => ({ userId: u.id, nickname: u.nickname, value: u.streakDays, avatar: u.avatarCharacter })));
   }
   const weekAgo = new Date(now.getTime() - 7 * 86_400_000);
   const rows = await prisma.coinLedger.groupBy({
@@ -467,10 +478,10 @@ export async function getRanking(userId: string, scope: "national" | "friends", 
     take: 200,
   });
   const users = await prisma.user.findMany({ where: { id: { in: rows.map((r) => r.userId) }, ...visible }, select: { id: true, nickname: true, avatarCharacter: true } });
-  return rows.flatMap((r) => {
+  return withRanks(rows.flatMap((r) => {
     const u = users.find((x) => x.id === r.userId);
     return u ? [{ userId: r.userId, nickname: u.nickname, value: r._sum.amount ?? 0, avatar: u.avatarCharacter }] : [];
-  }).slice(0, 50).map((r, i) => ({ rank: i + 1, ...r }));
+  }).slice(0, 50));
 }
 
 export { itemsInRange };

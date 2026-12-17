@@ -22,6 +22,38 @@ export interface LearnedWordRows {
   selfReported: ReadonlySet<string>;
   /** 記憶（1問ごとの きろくが ない、ひきついだ 項目の ため） */
   memories: readonly { itemId: string; reviewCount: number; lapses: number; lastReviewedAt: Date }[];
+  /** 改善ループ 47: selfReported の 項目の、この子 じしんの こたえ ぜんぶ（unclearItemIds で えらんだ 項目だけで よい） */
+  ownResponses?: readonly { itemId: string; correct: boolean; createdAt: Date }[];
+}
+
+/** じこしんこくが あって 正解の きろくが ない のに、記憶には 正解が ある 項目（ひきついだ 単語 かも しれない） */
+export function unclearItemIds(rows: Pick<LearnedWordRows, "firstCorrect" | "selfReported" | "memories">): string[] {
+  const seen = new Set(rows.firstCorrect.map((r) => r.itemId));
+  return rows.memories.filter((m) => rows.selfReported.has(m.itemId) && !seen.has(m.itemId) && m.reviewCount > m.lapses).map((m) => m.itemId);
+}
+
+/**
+ * 改善ループ 47: ひきついだ 単語で「いえたよ」を 1回 おすと、「おぼえた たんご」から きえて いた（数が へる）。
+ * 記憶は 1回の おくりもの（おなじ createdAt）ごとに 1つ すすみ、ぜんぶ 正解の ときだけ 正解に なる。
+ * 記憶の 正解が この子 じしんの こたえの ぶんより 多ければ、のこりは おためしで 正解した ぶん。
+ * かえすのは 項目 → この子が さいしょに こたえた 日（ひきついだ 日は のこって いないので、うごかない 日づけを つかう）
+ */
+function carriedCorrect(rows: LearnedWordRows): Map<string, Date> {
+  const byItem = new Map<string, Map<number, boolean>>();
+  for (const r of rows.ownResponses ?? []) {
+    const times = byItem.get(r.itemId) ?? new Map<number, boolean>();
+    const t = r.createdAt.getTime();
+    times.set(t, (times.get(t) ?? true) && r.correct);
+    byItem.set(r.itemId, times);
+  }
+  const out = new Map<string, Date>();
+  for (const m of rows.memories) {
+    const times = byItem.get(m.itemId);
+    if (!times) continue;
+    const own = [...times.values()].filter(Boolean).length;
+    if (m.reviewCount - m.lapses > own) out.set(m.itemId, new Date(Math.min(...times.keys())));
+  }
+  return out;
 }
 
 export function learnedWordsOf(rows: LearnedWordRows): LearnedWords {
@@ -36,9 +68,11 @@ export function learnedWordsOf(rows: LearnedWordRows): LearnedWords {
   };
   const seen = new Set<string>();
   for (const r of rows.firstCorrect) { seen.add(r.itemId); add(r.itemId, r.at); }
+  const carried = carriedCorrect(rows);
   for (const m of rows.memories) {
-    if (seen.has(m.itemId) || rows.selfReported.has(m.itemId) || m.reviewCount <= m.lapses) continue;
-    add(m.itemId, m.lastReviewedAt);
+    if (seen.has(m.itemId) || m.reviewCount <= m.lapses) continue;
+    const at = rows.selfReported.has(m.itemId) ? carried.get(m.itemId) : m.lastReviewedAt;
+    if (at) add(m.itemId, at);
   }
   return out;
 }

@@ -180,7 +180,7 @@ const NO_CHILD: ChildProgressState = { completedLessons: new Set(), passedTests:
  * どちらか片方だけでも よい（もう ひきついだ方は null で わたす）。
  *  - レッスン・テスト: 両方を あわせて、子どもが まだ持っていない分（日付は 早い方）
  *  - コイン: ブラウザの分は 上限で おさえる（手で書きかえられるので）＋ DB の分は そのまま
- *  - れんぞく: 子ども・ブラウザ・DB の 大きい方
+ *  - れんぞく: 子ども・ブラウザ・DB の 大きい方（改善ループ 47: DB の ぶんも とぎれて いたら かぞえない。いちばん長い 記録には のこる）
  *  - 記憶: 子どもに無い項目だけ。DB の記憶を そのまま コピー、のこりは ブラウザの さいごの答えから
  *  - モンスター: DB の分を たす
  */
@@ -209,7 +209,9 @@ export function planDeviceTrialMerge(
   const browserCoins = browser ? planTrialMerge(NO_CHILD, browser, catalog, now, today).coins : 0;
   const dbCoins = db && Number.isFinite(db.coins) ? Math.max(0, Math.floor(db.coins)) : 0;
 
-  const streakDays = Math.max(base.streak.streakDays, db?.streakDays ?? 0);
+  // 改善ループ 47: もう とぎれた おためしの れんぞくが、子どもが きょう べんきょうして いると「いま」の れんぞくに なって いた
+  const dbStreak = db && base.streak.lastStudyDate ? currentStreak(db, base.streak.lastStudyDate) : 0;
+  const streakDays = Math.max(base.streak.streakDays, dbStreak);
   const streak = {
     streakDays,
     longestStreak: Math.max(base.streak.longestStreak, db?.longestStreak ?? 0, streakDays),

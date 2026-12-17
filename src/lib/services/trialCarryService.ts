@@ -188,10 +188,8 @@ export async function carryOverTrial(
           },
         });
       }
-      for (const m of plan.memories) {
-        const { itemId, ...data } = m;
-        await tx.itemMemory.create({ data: { userId, itemId, ...data } });
-      }
+      // 改善ループ 47: まとめて 1回で 書く（まえは 1つずつ。長い おためしは 数百こ に なり、トランザクションの 20秒を こえる おそれが あった）
+      if (plan.memories.length > 0) await tx.itemMemory.createMany({ data: plan.memories.map((m) => ({ ...m, userId })) });
       for (const m of plan.monsters) {
         await tx.userMonster.upsert({
           where: { userId_monsterId: { userId, monsterId: m.monsterId } },
