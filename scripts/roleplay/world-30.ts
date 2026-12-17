@@ -654,7 +654,7 @@ export const WORLD_30: LessonRolePlay[] = [
     ]),
     T("Should you write gonna in your report?", "レポートに ゴナって かいても いいの かな？", [
       ["No. We say gonna with friends, but we write going to.", "ううん。ともだちとは ゴナって いうけど、かく ときは ゴーイング トゥって かくよ。", "Exactly! You're a word expert!", "そのとおり！ ことばの はかせ だね！"],
-      ["No! I'll write going to in my report.", "ううん！ レポートには ゴーイング トゥって かくよ。", "Yes! That's the best way.", "うん！ それが いちばん いいね。"],
+      ["No! I'll write going to in my report.", "ううん！ レポートには ゴーイング トゥって かくよ。", "Right! That's the best way.", "そう！ それが いちばん いいね。"],
     ]),
   ], ["I'm gonna miss you! I mean, I'm going to miss you!", "アイム ゴナ ミス ユー！ つまり、さびしく なるって こと！"]),
 

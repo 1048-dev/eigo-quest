@@ -227,7 +227,7 @@ export const WORLD_02: LessonRolePlay[] = [
     ]),
     T("Look at the big shark! Can it fly?", "おおきな サメを みて！ とべる？", [
       ["No, it can't!", "ううん、とべない！", "Ha ha! Right!", "あはは！ そうだね！"],
-      ["No! It can swim.", "ううん！ およげるよ。", "Yes! So fast!", "うん！ すごく はやい！"],
+      ["No! It can swim.", "ううん！ およげるよ。", "Right! So fast!", "そう！ すごく はやい！"],
     ]),
     T("And a frog! Can it swim?", "それと カエル！ およげる？", [
       ["Yes, it can.", "うん、およげる。", "Splash! Look!", "ピチャッ！ みて！"],

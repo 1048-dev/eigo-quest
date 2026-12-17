@@ -439,7 +439,7 @@ export const WORLD_31: LessonRolePlay[] = [
       ["I think Japan's first railway opened in 1872.", "にほんで さいしょの てつどうは 1872ねんに ひらかれたと おもう。", "That's right! About 150 years ago.", "そのとおり！ やく 150ねん まえよ。"],
     ]),
     T("Walking was slow. But was it all bad?", "あるくのは ゆっくり だった。でも わるい こと ばかり だったかな？", [
-      ["No. People could see beautiful places on the way.", "ううん。とちゅうで きれいな ばしょを みられたよ。", "Yes! Mountains, rivers, and little villages.", "そう！ やまや かわや ちいさな むら。"],
+      ["No. People could see beautiful places on the way.", "ううん。とちゅうで きれいな ばしょを みられたよ。", "Right! Mountains, rivers, and little villages.", "そう！ やまや かわや ちいさな むら。"],
       ["Not at all! They could see mountains and rivers.", "そんな こと ないよ！ やまや かわが みられたもん。", "That's right! Every day was an adventure.", "そのとおり！ まいにちが ぼうけん だったのね。"],
     ]),
   ], ["Before and after both have good points. Choo, choo!", "まえも あとも、どっちにも いい ところが あるね。シュッシュ ポッポ！"]),

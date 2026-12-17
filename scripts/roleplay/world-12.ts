@@ -157,7 +157,7 @@ export const WORLD_12: LessonRolePlay[] = [
       ["No, I can't. Can you help me?", "ううん、つかえない。てつだって くれる？", "Sure! Let's try together!", "いいよ！ いっしょに やろう！"],
     ]),
     T("Look! This robot can dance! Can you make a robot?", "みて！ この ロボット、おどれるよ！ ロボットは つくれる？", [
-      ["No, I can't. It's too hard!", "ううん、つくれない。むずかしすぎる！", "Me too! Let's learn here!", "ぼくも！ ここで ならおう！"],
+      ["No, I can't. It's too hard!", "ううん、つくれない。むずかしすぎる！", "That's OK! Let's learn here!", "だいじょうぶ！ ここで ならおう！"],
       ["Yes, I can! I can make a paper robot.", "うん、つくれる！ かみの ロボットなら つくれるよ。", "Cool! Show me later!", "かっこいい！ あとで みせて！"],
     ]),
     T("Now the cooking club! Can you cook?", "こんどは りょうりぶ！ りょうりは できる？", [

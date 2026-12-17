@@ -324,7 +324,7 @@ export const WORLD_22: LessonRolePlay[] = [
     ]),
     T("Did the villagers run away?", "むらの ひとたちは にげたの？", [
       ["No! The children cheered.", "ううん！ こどもたちが よろこんで さけんだの。", "Hooray for Ember!", "エンバー、ばんざい！"],
-      ["No. Everyone was happy!", "ううん。みんな よろこんだの！", "Yes! Nobody was scared!", "そう！ だれも こわがらなかったね！"],
+      ["No. Everyone was happy!", "ううん。みんな よろこんだの！", "Right! Nobody was scared!", "そう！ だれも こわがらなかったね！"],
     ]),
     T("What did you think of the ending?", "おわりかたは どう おもった？", [
       ["The ending was happy!", "しあわせな おわりかた だった！", "I think so, too!", "わたしも そう おもう！"],

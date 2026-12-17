@@ -282,7 +282,7 @@ export const WORLD_18: LessonRolePlay[] = [
     ]),
     T("Are you as strong as a gorilla?", "ゴリラと おなじくらい ちからもち？", [
       ["No. I'm not as strong as a gorilla.", "ううん。ゴリラほど つよく ないよ。", "Gorillas are super strong!", "ゴリラって ものすごく つよいもんね！"],
-      ["No! A gorilla is stronger than me.", "ううん！ ゴリラは わたしより つよいよ。", "Yes! Gorillas are so strong!", "そう！ ゴリラって すごく つよいの！"],
+      ["No! A gorilla is stronger than me.", "ううん！ ゴリラは わたしより つよいよ。", "Right! Gorillas are so strong!", "そう！ ゴリラって すごく つよいの！"],
     ]),
     T("But look at that turtle. Are you faster than a turtle?", "でも あの カメを みて。きみは カメより はやい？", [
       ["Yes! I'm faster than a turtle.", "うん！ カメより はやいよ。", "Ha ha! Yes, you are!", "あはは！ そうだね！"],

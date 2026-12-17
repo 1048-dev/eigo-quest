@@ -308,7 +308,7 @@ export const WORLD_17: LessonRolePlay[] = [
     ]),
     T("Do astronauts take baths?", "うちゅうひこうしは おふろに はいるの？", [
       ["No. They can't take a bath.", "ううん。おふろには はいれないよ。", "Right! They use wet towels!", "そのとおり！ ぬれた タオルを つかうんだ！"],
-      ["No! The water floats!", "ううん！ みずが うくから！", "Yes! Water balls everywhere!", "そう！ みずの たまが あちこちに！"],
+      ["No! The water floats!", "ううん！ みずが うくから！", "Right! Water balls everywhere!", "そう！ みずの たまが あちこちに！"],
     ]),
     T("No baths! Could you live there?", "おふろ なし！ きみは そこで くらせる？", [
       ["No! I love baths!", "むり！ おふろ だいすき！", "Me too! Bath time is the best!", "ぼくも！ おふろの じかんは さいこう！"],

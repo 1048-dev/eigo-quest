@@ -22,6 +22,13 @@ describe("かいわの はじめの 画面と 子どもの こたえ", () => {
     expect(hidden.filter((r) => !r.c.aiTask.goalJa.trim()).map((r) => r.no)).toEqual([]);
   });
 
+  it("子どもの「No!」に あいてが「Yes!」と うなずかない（英語では Right!）", () => {
+    // No の あとで べつの ことを いった・きいた ところだけ（lunch is fun・it's exciting・Is it sweet?・Can you smell the sea?）
+    const OK = new Set([194, 627, 698, 1002, 1052, 1071, 1077, 1142, 1143, 1161, 1196]);
+    const bad = rows.flatMap((r) => r.rp.turns.flatMap((t) => t.answers.filter((a) => /^No\b/.test(a.en) && /^Yes\b/.test(a.reply.en)).map((a) => ({ no: r.no, en: `${a.en} → ${a.reply.en}` }))));
+    expect(bad.filter((b) => !OK.has(b.no))).toEqual([]);
+  });
+
   it("1年の こたえに「わたし／ぼく」が ない・どの 学年にも「ぼくたち」が ない（どの 子も えらぶ）", () => {
     const answers = rows.flatMap((r) => r.rp.turns.flatMap((t) => t.answers.map((a) => ({ no: r.no, ja: a.ja }))));
     // 「なんぼん たおれた？」の「たお」などに かからない ように、わたし・ぼく だけ

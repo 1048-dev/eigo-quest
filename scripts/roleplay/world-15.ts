@@ -527,8 +527,8 @@ export const WORLD_15: LessonRolePlay[] = [
       ["It's so big!", "すごく おおきい！", "Yes! It goes over the hill!", "うん！ おかの うえまで つづいてる！"],
     ]),
     T("Look at the sky now. Is it dark?", "いまの そらを みて。くらい？", [
-      ["No! The sky is getting brighter.", "ううん！ そらが あかるく なってきた。", "Yes! The clouds are going away!", "うん！ くもが きえて いく！"],
-      ["No, it isn't. It's blue now!", "ううん、くらくない。もう あおいよ！", "Yes! A blue sky again!", "うん！ また あおぞらだ！"],
+      ["No! The sky is getting brighter.", "ううん！ そらが あかるく なってきた。", "Right! The clouds are going away!", "そう！ くもが きえて いく！"],
+      ["No, it isn't. It's blue now!", "ううん、くらくない。もう あおいよ！", "Right! A blue sky again!", "そう！ また あおぞらだ！"],
     ]),
     T("Why is there a rainbow? Is it magic?", "どうして にじが あるの？ まほう かな？", [
       ["No! The sun is shining on the raindrops.", "ううん！ たいようが あめつぶを てらしてるの。", "Oh! You know a lot!", "へえ！ よく しってるね！"],

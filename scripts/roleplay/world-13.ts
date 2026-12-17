@@ -696,11 +696,11 @@ export const WORLD_13: LessonRolePlay[] = [
     ]),
     T("Does he make boats?", "あの ひとは ふねを つくるの？", [
       ["No. He doesn't make boats. He fixes them.", "ううん。ふねは つくらないよ。なおすんだよ。", "Right! You remember!", "そのとおり！ よく おぼえてるね！"],
-      ["No! He fixes boats.", "ううん！ ふねを なおすんだよ。", "Yes! He uses a hammer!", "そう！ かなづちを つかうんだ！"],
+      ["No! He fixes boats.", "ううん！ ふねを なおすんだよ。", "Right! He uses a hammer!", "そう！ かなづちを つかうんだ！"],
     ]),
     T("And the baker gets up at four. Does she sleep late?", "それから パンやさんは 4じに おきる。おそくまで ねてる？", [
       ["No. She doesn't sleep late.", "ううん。おそくまで ねないよ。", "Right! She's an early bird!", "そのとおり！ はやおきさんだね！"],
-      ["No! She gets up at four!", "ううん！ 4じに おきるよ！", "Yes! Bread for everyone!", "そう！ みんなの ために パンを やくんだ！"],
+      ["No! She gets up at four!", "ううん！ 4じに おきるよ！", "Right! Bread for everyone!", "そう！ みんなの ために パンを やくんだ！"],
     ]),
     T("Who else do you remember? Tell me!", "ほかに だれを おぼえてる？ おしえて！", [
       ["The lighthouse keeper! She checks the lamp.", "とうだいもりさん！ あかりを しらべるよ。", "Yes! Every night!", "そう！ まいばん！"],

@@ -131,7 +131,7 @@ export const WORLD_35: LessonRolePlay[] = [
   L(1026, "riko", [
     T("Let's pretend I'm Amara. Some older students take the ball every day. The younger children just watch. Is that fair?", "わたしは アマラって ことに しよう。うえの がくねんの こたちが まいにち ボールを とって いくの。したの こたちは みて いる だけ。それって こうへい？", [
       ["No, I don't think so.", "ううん、そうは おもわない。", "I don't think so, either.", "わたしも そう おもわないわ。"],
-      ["No, I don't think so. The ball is for everyone.", "ううん、そうは おもわない。ボールは みんなの もの だよ。", "Yes! It's the school's ball.", "そう！ がっこうの ボール だものね。"],
+      ["No, I don't think so. The ball is for everyone.", "ううん、そうは おもわない。ボールは みんなの もの だよ。", "Right! It's the school's ball.", "そう！ がっこうの ボール だものね。"],
     ]),
     T("Why not?", "どうして そう おもうの？", [
       ["Because it's not fair if only some people can play.", "いちぶの ひとしか あそべないのは こうへいじゃ ないから。", "I agree. Everyone should get a chance.", "さんせい。みんなに チャンスが あるべきよね。"],
