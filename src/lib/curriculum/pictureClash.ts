@@ -268,6 +268,7 @@ homework=${BOOKS}
 hot=🍵 ☕ 🥵 🍜
 rain,rainy=🌨 ⛈ ☔ 💧
 wind,windy,breeze=🌫 🌬
+notebook,notepad=🗒
 `;
 
 let table: Map<string, ReadonlySet<string>> | null = null;
