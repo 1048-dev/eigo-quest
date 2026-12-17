@@ -10,7 +10,7 @@
  *  - Vercel では scripts/vercel-build.mjs が next build の 前に ひらく。1つでも ちがえば ビルドを 失敗に する（本番は 前の まま のこる）。
  */
 import { createHash } from "node:crypto";
-import { closeSync, existsSync, linkSync, mkdirSync, openSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync, writeSync } from "node:fs";
+import { closeSync, existsSync, linkSync, mkdirSync, openSync, readFileSync, readdirSync, renameSync, rmSync, statSync, statfsSync, writeFileSync, writeSync } from "node:fs";
 import path from "node:path";
 
 export const PACK_DIR = "tts-packs";
@@ -145,4 +145,74 @@ export function linkTtsCopies(root = ".") {
     linked++; freed += Number(a.size);
   }
   return { linked, already, skipped, freed };
+}
+
+/** 改善ループ 37: パックの 中身の 名簿（パックの 外に おく。packTts は しらない ファイルを けす ので） */
+export const NAMES_FILE = path.join(".data", "tts-pack-names.json");
+
+/** 名簿から パックを つくる。mp3 が ない・大きさが ちがう ときは null */
+function rebuildPack(root, list) {
+  const files = [];
+  for (const [name, size] of list) {
+    const f = path.join(root, AUDIO_DIR, name);
+    if (!NAME.test(name) || !existsSync(f) || statSync(f).size !== size) return null;
+    files.push([name, readFileSync(f)]);
+  }
+  return encodePack(files);
+}
+
+/**
+ * 改善ループ 37: デプロイの とき いがいは パック（2.4 GB）を 手元に おかない。中身は public/tts/audio と おなじ もの なので、
+ * 「1 バイトも ちがわない パックを つくりなおせる」と たしかめた ものだけ けす（ちがえば のこす）。index.json と mp3 は けさない。
+ */
+export function slimPacks(root = ".") {
+  const index = readPackIndex(root);
+  const namesFile = path.join(root, NAMES_FILE);
+  const names = existsSync(namesFile) ? JSON.parse(readFileSync(namesFile, "utf8")) : {};
+  const ok = [];
+  let kept = 0, freed = 0;
+  for (const p of index.packs) {
+    const file = path.join(root, PACK_DIR, p.file);
+    if (!existsSync(file)) continue;
+    let list = null;
+    try { list = packNames(file); } catch { /* こわれた パックは さわらない */ }
+    const again = list && rebuildPack(root, list);
+    if (!again || sha256(again) !== p.sha256) { kept++; continue; }
+    names[p.sha256] = list;
+    ok.push(file); freed += p.bytes;
+  }
+  // 名簿を 書いて 読みなおしてから けす（とちゅうで きれても もどせる）
+  const live = Object.fromEntries(index.packs.filter((p) => names[p.sha256]).map((p) => [p.sha256, names[p.sha256]]));
+  const text = JSON.stringify(live);
+  mkdirSync(path.dirname(namesFile), { recursive: true });
+  writeFileSync(`${namesFile}.tmp`, text);
+  if (readFileSync(`${namesFile}.tmp`, "utf8") !== text) throw new Error("パックの 名簿が 書けない（ディスク）");
+  renameSync(`${namesFile}.tmp`, namesFile);
+  for (const f of ok) rmSync(f);
+  return { removed: ok.length, kept, freed };
+}
+
+/**
+ * けした パックを もとに もどす（sha256 が おなじ ときだけ。おなじ なので Vercel は 送りなおさない）。
+ * もどせない もの（mp3 が かわった）は packTts が つくりなおす。ディスクが たりない ときは はじめる まえに とめる。
+ */
+export function restorePacks(root = ".", { marginBytes = 50e6, freeBytes } = {}) {
+  const namesFile = path.join(root, NAMES_FILE);
+  const missing = readPackIndex(root).packs.filter((p) => !existsSync(path.join(root, PACK_DIR, p.file)));
+  if (!missing.length) return { restored: 0, lost: 0 };
+  const need = missing.reduce((a, p) => a + p.bytes, 0);
+  const st = freeBytes === undefined ? statfsSync(path.resolve(root)) : null;
+  const free = freeBytes ?? st.bavail * st.bsize;
+  if (free < need + marginBytes) throw new Error(`ディスクが たりない: パックに ${Math.round(need / 1e6)} MB いる・のこり ${Math.round(free / 1e6)} MB`);
+  const names = existsSync(namesFile) ? JSON.parse(readFileSync(namesFile, "utf8")) : {};
+  let restored = 0, lost = 0;
+  for (const p of missing) {
+    const buf = names[p.sha256] && rebuildPack(root, names[p.sha256]);
+    if (!buf || sha256(buf) !== p.sha256) { lost++; continue; }
+    const file = path.join(root, PACK_DIR, p.file);
+    writeFileSync(`${file}.tmp`, buf);
+    renameSync(`${file}.tmp`, file);
+    restored++;
+  }
+  return { restored, lost };
 }
