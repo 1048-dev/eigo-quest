@@ -538,7 +538,7 @@ export const WORLD_05: LessonRolePlay[] = [
 
   L(148, "birimo", [
     T("This is my week! I like Saturdays. What day do you like?", "ぼくの 1しゅうかんだよ！ ぼくは どようびが すき。きみは なんようびが すき？", [
-      ["I like Saturdays, too!", "わたしも どようびが すき！", "Yay! Saturday friends!", "やった！ どようび なかま！"],
+      ["I like Saturdays, too!", "おなじ！ どようびが すき！", "Yay! Saturday friends!", "やった！ どようび なかま！"],
       ["I like Fridays.", "きんようびが すき。", "Fridays are fun!", "きんようび、たのしいよね！"],
       ["I like 〇〇.", "〇〇 が すき。", "Nice!", "いいね！"],
     ]),

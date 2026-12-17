@@ -29,7 +29,14 @@ import { useKeepAwake } from "@/lib/device/away";
 /** 日本語の 文の 中の あいての 名まえ（改善ループ 25: まえは「Haruと おはなし」。1・2年は ローマ字を 読めない・めあての 文は「ハル」） */
 export const NAME_JA: Record<ConversationCharacter, string> = { haru: "ハル", riko: "リコ", kiko: "キコ", birimo: "ビリモ" };
 
-/** お手本を 読む とき: 〇〇 を ぬく（「I'm 〇〇.」→「I'm.」） */
+/**
+ * 改善ループ 37: 「ばめん」は まえの ステップで きいた かいわの もの なので、はなす あいてで ない 子の 名まえが 入って いる ことが ある
+ * （「おみせの 人は ビリモ」なのに ハルが てんいん・「リコの はっぴょう」なのに ハル）→ その ときは 出さない（めあてに あいてが 書いて ある）
+ */
+export const sceneFits = (sceneJa: string, character: ConversationCharacter) =>
+  !Object.values(NAME_JA).some((n) => n !== NAME_JA[character] && sceneJa.includes(n));
+
+/** お手本を 読む とき:〇〇 を ぬく（「I'm 〇〇.」→「I'm.」） */
 const spokenModel = (en: string) => en.split(NAME_SLOT).join("").replace(/\s+([.!?,])/g, "$1");
 
 export interface Bubble extends ConversationTurn { ja?: string }
@@ -279,7 +286,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
       <div className="card p-6 text-center">
         <p className="font-title text-lg">💬 {name}と おはなし しよう！</p>
         <div className="my-3 flex justify-center"><StandingFigure id={character} pose="wave" height={150} /></div>
-        <p className="text-sm text-[var(--ink-2)]">ばめん：{conv.sceneJa}</p>
+        {sceneFits(conv.sceneJa, character) && <p className="text-sm text-[var(--ink-2)]">ばめん：{conv.sceneJa}</p>}
         <p className="mt-2 rounded-lg bg-[var(--surface)] p-3 font-bold">🎯 {conv.aiTask.goalJa}</p>
         <p className="mt-2 text-xs text-[var(--ink-2)]">{micOk ? "🎤 で えいごを はなしてね。ことばを タップしても いいよ。" : noTyping ? "ことばを タップして こたえてね。" : "ことばを タップするか、キーボードで いれてね。"}</p>
         {coinNote && <p className="mt-2 text-sm font-black text-[var(--coin)]">{coinNote}</p>}

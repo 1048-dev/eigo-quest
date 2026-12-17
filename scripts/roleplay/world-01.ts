@@ -186,9 +186,9 @@ export const WORLD_01: LessonRolePlay[] = [
       ["Eyes!", "め！", "OK! Two big eyes!", "うん！ おおきな めが 2つ！"],
     ]),
     T("Now point to your face. What's this?", "こんどは じぶんの かおを ゆびさして。これ なあに？", [
-      ["This is my nose.", "これは わたしの はな。", "Yes! Your nose!", "そう！ きみの はな！"],
-      ["This is my mouth.", "これは わたしの くち。", "Yes! Your mouth! Say ahh!", "そう！ くち！ あーん！"],
-      ["This is my 〇〇.", "これは わたしの 〇〇。", "Oh, I see!", "なるほど！"],
+      ["This is my nose.", "これは じぶんの はな。", "Yes! Your nose!", "そう！ きみの はな！"],
+      ["This is my mouth.", "これは じぶんの くち。", "Yes! Your mouth! Say ahh!", "そう！ くち！ あーん！"],
+      ["This is my 〇〇.", "これは じぶんの 〇〇。", "Oh, I see!", "なるほど！"],
     ]),
     T("Look at my picture. Big eyes! Do you like it?", "わたしの え、みて。おおきな め！ すき？", [
       ["Yes! Funny face!", "うん！ おもしろい かお！", "Ha ha! Thank you!", "あはは！ ありがとう！"],
@@ -229,7 +229,7 @@ export const WORLD_01: LessonRolePlay[] = [
 
   L(15, "kiko", [
     T("Let's play 'Emma says'! Who goes first?", "「エマせんせいが いいました」ゲームを しよう！ だれから？", [
-      ["My turn!", "わたしの ばん！", "OK! You go first!", "いいよ！ きみから どうぞ！"],
+      ["My turn!", "じぶんの ばん！", "OK! You go first!", "いいよ！ きみから どうぞ！"],
       ["You first, Kiko!", "キコから どうぞ！", "Thank you! But you go first!", "ありがとう！ でも きみから どうぞ！"],
     ]),
     T("Your turn! Tell me what to do!", "きみの ばん！ なにを するか いってね！", [

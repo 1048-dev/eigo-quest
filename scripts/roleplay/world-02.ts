@@ -58,7 +58,7 @@ export const WORLD_02: LessonRolePlay[] = [
     ]),
     T("I like reading, too. Your turn!", "わたしは よむのも すき。きみの ばん！", [
       ["I like swimming.", "およぐのが すき。", "Splash! That's nice!", "バシャッ！ いいね！"],
-      ["I like reading, too!", "わたしも よむのが すき！", "Let's read together!", "いっしょに よもう！"],
+      ["I like reading, too!", "おなじ！ よむのが すき！", "Let's read together!", "いっしょに よもう！"],
     ]),
     T("Let's draw together! Here you are.", "いっしょに かこう！ はい、どうぞ。", [
       ["Thank you!", "ありがとう！", "You're welcome! Let's draw a flower!", "どういたしまして！ はなを かこう！"],
@@ -77,7 +77,7 @@ export const WORLD_02: LessonRolePlay[] = [
       ["What animal do you like, Haru?", "ハルは どんな どうぶつが すき？", "Penguins! They're cute!", "ペンギン！ かわいいよ！"],
     ]),
     T("Look, a koala! I like koalas, too!", "みて、コアラ！ コアラも すき！", [
-      ["Me too! They're cute!", "わたしも！ かわいいよね！", "Koala friends!", "コアラ なかま！"],
+      ["Me too! They're cute!", "おなじ！ かわいいよね！", "Koala friends!", "コアラ なかま！"],
       ["They look sleepy!", "ねむそう！", "Ha ha! Big yawn!", "あはは！ おおきな あくび！"],
     ]),
   ], ["Animals are the best!", "どうぶつって さいこう！"]),
@@ -104,7 +104,7 @@ export const WORLD_02: LessonRolePlay[] = [
 
   L(36, "kiko", [
     T("Snack time! I want a cookie. What do you want?", "おやつの じかん！ わたしは クッキーが ほしい。きみは なにが ほしい？", [
-      ["I want a cookie, too.", "わたしも クッキーが ほしい。", "OK! Two cookies!", "いいよ！ クッキー 2つ！"],
+      ["I want a cookie, too.", "おなじ！ クッキーが ほしい。", "OK! Two cookies!", "いいよ！ クッキー 2つ！"],
       ["I want candy.", "あめが ほしい。", "OK! Candy for you!", "いいよ！ あめね！"],
       ["I want a donut.", "ドーナツが ほしい。", "OK! A big donut!", "いいよ！ おおきな ドーナツ！"],
     ]),
@@ -299,7 +299,7 @@ export const WORLD_02: LessonRolePlay[] = [
       ["This is the bathroom.", "ここは おふろ。", "It's so clean!", "とっても きれい！"],
     ]),
     T("Where is your room?", "きみの へやは どこ？", [
-      ["Here! This is my room.", "ここ！ これが わたしの へや。", "Cool! I like your room!", "かっこいい！ きみの へや すき！"],
+      ["Here! This is my room.", "ここ！ これが じぶんの へや。", "Cool! I like your room!", "かっこいい！ きみの へや すき！"],
       ["It's here! Come in!", "ここだよ！ はいって！", "Wow! So many toys!", "わあ！ おもちゃが いっぱい！"],
     ]),
   ], ["Thank you! I love your house!", "ありがとう！ きみの おうち、すてき！"]),
@@ -320,7 +320,7 @@ export const WORLD_02: LessonRolePlay[] = [
     ]),
     T("Thank you! Let's go to school!", "ありがとう！ がっこうに いこう！", [
       ["OK! Let's go!", "うん！ いこう！", "Hurry, hurry!", "いそいで、いそいで！"],
-      ["Wait! Where is my cap?", "まって！ わたしの ぼうしは どこ？", "Ha ha! It's on your head!", "あはは！ きみの あたまの うえ！"],
+      ["Wait! Where is my cap?", "まって！ じぶんの ぼうしは どこ？", "Ha ha! It's on your head!", "あはは！ きみの あたまの うえ！"],
     ]),
   ], ["We're ready for school!", "がっこうへ いく じゅんび できた！"]),
 
@@ -525,7 +525,7 @@ export const WORLD_02: LessonRolePlay[] = [
       ["Let's fly a kite!", "たこあげ しよう！", "OK! Up, up, up!", "いいよ！ たかく たかく！"],
     ]),
     T("I like winter. Your turn!", "わたしは ふゆが すき。きみの ばん！", [
-      ["I like winter, too!", "わたしも ふゆが すき！", "Yay! Snow friends!", "やった！ ゆき なかま！"],
+      ["I like winter, too!", "おなじ！ ふゆが すき！", "Yay! Snow friends!", "やった！ ゆき なかま！"],
       ["I like summer.", "なつが すき。", "Ha ha! It's cold now!", "あはは！ いまは さむいよ！"],
       ["I like 〇〇.", "〇〇が すき。", "Oh, nice!", "へえ、いいね！"],
     ]),

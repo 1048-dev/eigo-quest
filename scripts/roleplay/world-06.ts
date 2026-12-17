@@ -176,8 +176,8 @@ export const WORLD_06: LessonRolePlay[] = [
       ["Five cherries!", "さくらんぼ 5つ！", "Wow! Five cherries!", "わあ！ さくらんぼ 5つ！"],
     ]),
     T("Look at my parfait! It's so tall. Show me yours!", "わたしの パフェ みて！ とっても たかいよ。きみのも みせて！", [
-      ["This is my dream parfait.", "これが わたしの ゆめの パフェ。", "Wow! It's so pretty!", "わあ！ とっても きれい！"],
-      ["This is my parfait. It's sweet and cold.", "これが わたしの パフェ。あまくて つめたいよ。", "It looks so yummy!", "とっても おいしそう！"],
+      ["This is my dream parfait.", "これが ゆめの パフェ。", "Wow! It's so pretty!", "わあ！ とっても きれい！"],
+      ["This is my parfait. It's sweet and cold.", "これが じぶんの パフェ。あまくて つめたいよ。", "It looks so yummy!", "とっても おいしそう！"],
     ]),
     T("Let's draw one more! What do you want now?", "もう 1つ かこう！ こんどは なにが ほしい？", [
       ["I want strawberries and jelly.", "いちごと ゼリーが ほしい。", "Pink and red! So cute!", "ピンクと あか！ かわいい！"],
@@ -372,7 +372,7 @@ export const WORLD_06: LessonRolePlay[] = [
     ]),
     T("I take a bath at eight. What about you?", "ぼくは 8じに おふろに はいるよ。きみは？", [
       ["I take a bath at seven.", "7じに おふろに はいる。", "Nice and warm!", "あったかくて いいね！"],
-      ["Me too! I take a bath at eight.", "わたしも！ 8じに おふろに はいる。", "Same time! Splash!", "おなじ じかんだね！ バシャッ！"],
+      ["Me too! I take a bath at eight.", "おなじ！ 8じに おふろに はいる。", "Same time! Splash!", "おなじ じかんだね！ バシャッ！"],
     ]),
     T("It's nine o'clock. I'm sleepy. Are you sleepy?", "9じだよ。ねむいなあ。きみも ねむい？", [
       ["Yes. I go to bed.", "うん。もう ねる。", "Me too! Time for bed!", "ぼくも！ ねる じかんだ！"],
@@ -396,7 +396,7 @@ export const WORLD_06: LessonRolePlay[] = [
     ]),
     T("I go home at four. Then I do my homework. How about you?", "わたしは 4じに かえるの。それから しゅくだい。きみは？", [
       ["I go home and play.", "いえに かえって あそぶ。", "Playing is the best!", "あそぶのが いちばん！"],
-      ["I do my homework, too.", "わたしも しゅくだいを する。", "Homework buddies!", "しゅくだい なかまだね！"],
+      ["I do my homework, too.", "おなじ。しゅくだいを する。", "Homework buddies!", "しゅくだい なかまだね！"],
     ]),
   ], ["What a fun day! Thanks for telling me!", "たのしい 1にちだね！ おしえて くれて ありがとう！"]),
 
@@ -421,9 +421,9 @@ export const WORLD_06: LessonRolePlay[] = [
 
   L(172, "birimo", [
     T("Let's make a story! I'm a hungry bear. What are you?", "おはなしを つくろう！ ぼくは はらぺこの クマ。きみは なに？", [
-      ["I'm a rabbit.", "わたしは うさぎ。", "A rabbit! Hop, hop!", "うさぎ！ ぴょん ぴょん！"],
-      ["I'm a monkey.", "わたしは さる。", "A monkey! So funny!", "さる！ おもしろい！"],
-      ["I'm a 〇〇.", "わたしは 〇〇。", "Wow! A cool animal!", "わあ！ すてきな どうぶつ！"],
+      ["I'm a rabbit.", "うさぎだよ。", "A rabbit! Hop, hop!", "うさぎ！ ぴょん ぴょん！"],
+      ["I'm a monkey.", "さるだよ。", "A monkey! So funny!", "さる！ おもしろい！"],
+      ["I'm a 〇〇.", "〇〇 だよ。", "Wow! A cool animal!", "わあ！ すてきな どうぶつ！"],
     ]),
     T("I'm hungry! What do you do first?", "おなか すいた！ まず なにを する？", [
       ["First, I eat a carrot.", "まず、にんじんを たべる。", "Crunch, crunch!", "ポリ ポリ！"],
@@ -508,7 +508,7 @@ export const WORLD_06: LessonRolePlay[] = [
       ["I like 〇〇.", "〇〇 が すき。", "Oh, I see!", "そうなんだ！"],
     ]),
     T("Good! How do you end your speech?", "いいね！ スピーチの さいごは どう する？", [
-      ["This is my favorite place.", "ここが わたしの おきにいりの ばしょです。", "Wow! What a speech!", "わあ！ すてきな スピーチ！"],
+      ["This is my favorite place.", "ここが おきにいりの ばしょです。", "Wow! What a speech!", "わあ！ すてきな スピーチ！"],
       ["This is my favorite place. Thank you for listening!", "ここが おきにいりの ばしょです。きいて くれて ありがとう！", "Clap, clap, clap!", "パチ パチ パチ！"],
     ]),
     T("Listen to my speech! This is the lunchroom. I like eating!", "ぼくの スピーチを きいて！ ここは ランチルーム。たべるのが すき！", [
@@ -532,7 +532,7 @@ export const WORLD_06: LessonRolePlay[] = [
     ]),
     T("I like lunchtime best! How about you?", "ぼくは きゅうしょくの じかんが いちばん すき！ きみは？", [
       ["I like P.E. best!", "たいいくが いちばん すき！", "Me too! Running is fun!", "ぼくも！ はしるの たのしい！"],
-      ["I like lunchtime, too!", "わたしも きゅうしょくの じかんが すき！", "Yay! Lunch buddies!", "やった！ きゅうしょく なかま！"],
+      ["I like lunchtime, too!", "おなじ！ きゅうしょくの じかんが すき！", "Yay! Lunch buddies!", "やった！ きゅうしょく なかま！"],
     ]),
   ], ["What a fun school day!", "たのしい がっこうの 1にちだね！"]),
 
@@ -576,8 +576,8 @@ export const WORLD_06: LessonRolePlay[] = [
 
   L(180, "birimo", [
     T("It's showtime! Show me your favorite place!", "ショーの はじまり！ きみの おきにいりの ばしょを みせて！", [
-      ["Welcome to my favorite place! It's the library.", "わたしの おきにいりの ばしょへ ようこそ！ としょしつだよ。", "The library! I like books!", "としょしつ！ ほん、すき！"],
-      ["Welcome to my favorite place! It's the gym.", "わたしの おきにいりの ばしょへ ようこそ！ たいいくかんだよ。", "The gym! Let's play!", "たいいくかん！ あそぼう！"],
+      ["Welcome to my favorite place! It's the library.", "おきにいりの ばしょへ ようこそ！ としょしつだよ。", "The library! I like books!", "としょしつ！ ほん、すき！"],
+      ["Welcome to my favorite place! It's the gym.", "おきにいりの ばしょへ ようこそ！ たいいくかんだよ。", "The gym! Let's play!", "たいいくかん！ あそぼう！"],
     ]),
     T("Wow! How do I get there?", "わあ！ どうやって いくの？", [
       ["Go straight. Then, turn left.", "まっすぐ いって。それから、ひだりに まがって。", "Straight, then left! OK!", "まっすぐ、それから ひだり！ わかった！"],

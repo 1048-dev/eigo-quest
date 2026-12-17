@@ -24,7 +24,7 @@ export const WORLD_03: LessonRolePlay[] = [
   L(62, "haru", [
     T("Let's play the name game! Catch the ball! What's your name?", "なまえゲームを しよう！ ボールを とって！ きみの なまえは？", [
       ["I'm 〇〇.", "〇〇です。", "Nice name! Throw it back!", "いい なまえ！ なげかえして！"],
-      ["My name is 〇〇.", "わたしの なまえは 〇〇。", "Cool name! Throw it back!", "かっこいい なまえ！ なげかえして！"],
+      ["My name is 〇〇.", "なまえは 〇〇 です。", "Cool name! Throw it back!", "かっこいい なまえ！ なげかえして！"],
     ]),
     T("Thanks! I'm Haru. Nice to meet you!", "ありがとう！ ぼくは ハル。はじめまして！", [
       ["Nice to meet you, too.", "こちらこそ、はじめまして。", "Great! Here comes the ball again!", "よし！ また ボール いくよ！"],
@@ -112,7 +112,7 @@ export const WORLD_03: LessonRolePlay[] = [
 
   L(67, "kiko", [
     T("Whew! We ran a lot! I'm tired. How about you?", "ふう！ たくさん はしったね！ わたしは つかれた。きみは？", [
-      ["Me too. I'm tired.", "わたしも。つかれた。", "Let's sit down here.", "ここに すわろう。"],
+      ["Me too. I'm tired.", "おなじ。つかれた。", "Let's sit down here.", "ここに すわろう。"],
       ["I'm sleepy.", "ねむい。", "Big yawn! Ha ha!", "おおきな あくび！ あはは！"],
       ["I'm hot!", "あつい！", "Me too! Let's rest in the shade.", "わたしも！ ひかげで やすもう。"],
     ]),
@@ -125,7 +125,7 @@ export const WORLD_03: LessonRolePlay[] = [
       ["Look! It's under the bench!", "みて！ ベンチの したに ある！", "Yay! There it is!", "やった！ あった！"],
     ]),
     T("I'm happy now! How about you?", "もう うれしい！ きみは？", [
-      ["Me too. I'm happy!", "わたしも。うれしい！", "Yay! Happy friends!", "やった！ にこにこ ともだち！"],
+      ["Me too. I'm happy!", "おなじ。うれしい！", "Yay! Happy friends!", "やった！ にこにこ ともだち！"],
       ["I'm happy! Let's play!", "うれしい！ あそぼう！", "Hooray! Let's play tag!", "やったあ！ おにごっこ しよう！"],
     ]),
   ], ["Let's play again after the break!", "やすんだら また あそぼうね！"]),
@@ -242,7 +242,7 @@ export const WORLD_03: LessonRolePlay[] = [
       ["Yes! Let's play!", "うん！ やろう！", "OK! Here I go!", "よし！ いくよ！"],
     ]),
     T("I have scissors! What do you have?", "わたしは チョキ！ きみは？", [
-      ["Rock! I win!", "グー！ わたしの かち！", "Oh no! You win!", "あーん！ きみの かち！"],
+      ["Rock! I win!", "グー！ かった！", "Oh no! You win!", "あーん！ きみの かち！"],
       ["Paper! You win!", "パー！ リコの かち！", "Yay! I win!", "やった！ わたしの かち！"],
       ["Scissors! One more time!", "チョキ！ もう いっかい！", "A tie! One more time!", "あいこ！ もう いっかい！"],
     ]),
@@ -251,7 +251,7 @@ export const WORLD_03: LessonRolePlay[] = [
       ["OK! This time I win!", "いいよ！ こんどは かつよ！", "Ha ha! Rock, paper, scissors, one, two, three!", "あはは！ じゃん けん ぽん！"],
     ]),
     T("I have paper! What do you have?", "わたしは パー！ きみは？", [
-      ["Scissors! I win!", "チョキ！ わたしの かち！", "Oh no! You win again!", "あーん！ また きみの かち！"],
+      ["Scissors! I win!", "チョキ！ かった！", "Oh no! You win again!", "あーん！ また きみの かち！"],
       ["Rock! You win!", "グー！ リコの かち！", "Yay! I win this time!", "やった！ こんどは わたしの かち！"],
       ["Paper! One more time!", "パー！ もう いっかい！", "Another tie! Ha ha!", "また あいこ！ あはは！"],
     ]),
@@ -402,13 +402,13 @@ export const WORLD_03: LessonRolePlay[] = [
   L(83, "kiko", [
     T("Let's make a salad! I like tomatoes. Your turn!", "サラダを つくろう！ わたしは トマトが すき。きみの ばん！", [
       ["I like carrots.", "にんじんが すき。", "Crunch, crunch! Carrots are good!", "ポリ ポリ！ にんじん おいしいね！"],
-      ["I like tomatoes, too!", "わたしも トマトが すき！", "Yay! Tomato friends!", "やった！ トマト なかま！"],
+      ["I like tomatoes, too!", "おなじ！ トマトが すき！", "Yay! Tomato friends!", "やった！ トマト なかま！"],
       ["I like 〇〇.", "〇〇が すき。", "Oh, nice!", "いいね！"],
     ]),
     T("I don't like onions. How about you?", "わたしは たまねぎが すきじゃない。きみは？", [
-      ["I don't like onions, either.", "わたしも たまねぎ すきじゃない。", "Ha ha! Same!", "あはは！ おなじ！"],
-      ["Really? I like onions!", "ほんとう？ わたしは たまねぎ すき！", "Wow! You can have my onions!", "わあ！ わたしの たまねぎ あげる！"],
-      ["I don't like carrots.", "わたしは にんじんが すきじゃない。", "Oh! Then I can eat your carrots!", "えっ！ じゃあ きみの にんじん たべちゃう！"],
+      ["I don't like onions, either.", "おなじ。たまねぎ、すきじゃない。", "Ha ha! Same!", "あはは！ おなじ！"],
+      ["Really? I like onions!", "ほんとう？ たまねぎ、すきだよ！", "Wow! You can have my onions!", "わあ！ わたしの たまねぎ あげる！"],
+      ["I don't like carrots.", "にんじんが すきじゃない。", "Oh! Then I can eat your carrots!", "えっ！ じゃあ きみの にんじん たべちゃう！"],
     ]),
     T("Let's try a little onion together!", "いっしょに たまねぎを ちょっと たべてみよう！", [
       ["Hmm... It's OK!", "うーん… まあまあ！", "Ha ha! Good try!", "あはは！ よく がんばった！"],
@@ -474,8 +474,8 @@ export const WORLD_03: LessonRolePlay[] = [
       ["I like 〇〇.", "〇〇が すき。", "Yum! Draw it on your card!", "おいしそう！ カードに かこう！"],
     ]),
     T("I don't like spiders! How about you?", "ぼくは クモが すきじゃない！ きみは？", [
-      ["I don't like spiders, either!", "わたしも クモ すきじゃない！", "Ha ha! Same here!", "あはは！ おなじだね！"],
-      ["I like spiders!", "わたしは クモ すき！", "Really? Wow, you're brave!", "ほんとう？ わあ、ゆうきが あるね！"],
+      ["I don't like spiders, either!", "おなじ！ クモ、すきじゃない！", "Ha ha! Same here!", "あはは！ おなじだね！"],
+      ["I like spiders!", "クモ、すきだよ！", "Really? Wow, you're brave!", "ほんとう？ わあ、ゆうきが あるね！"],
     ]),
     T("Our cards are done! Let's show the class! Ready?", "カードが できた！ クラスに みせよう！ いい？", [
       ["Yes! Let's go!", "うん！ いこう！", "Yay! Let's go!", "やった！ いこう！"],

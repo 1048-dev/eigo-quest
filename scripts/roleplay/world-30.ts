@@ -175,7 +175,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["They put out fires and save people!", "ひを けして、ひとを たすけるよ！", "Yes! They're real heroes.", "うん！ ほんものの ヒーロー だね。"],
     ]),
     T("Which job do you think is the most important?", "どの しごとが いちばん たいせつだと おもう？", [
-      ["I think doctors have the most important job because they keep us healthy.", "ぼくたちを げんきに して くれるから、おいしゃさんの しごとが いちばん たいせつだと おもう。", "I see your point! But every helper is important.", "その かんがえ、わかるよ！ でも どの しごとも たいせつ なんだ。"],
+      ["I think doctors have the most important job because they keep us healthy.", "わたしたちを げんきに して くれるから、おいしゃさんの しごとが いちばん たいせつだと おもう。", "I see your point! But every helper is important.", "その かんがえ、わかるよ！ でも どの しごとも たいせつ なんだ。"],
       ["I think firefighters have the most important job because they save lives.", "いのちを すくうから、しょうぼうしさんの しごとが いちばん たいせつだと おもう。", "They do! They're very brave.", "そうだね！ とても ゆうかん だもん。"],
       ["I think 〇〇 have the most important job because they help people.", "ひとを たすけるから、〇〇 の しごとが いちばん たいせつだと おもう。", "Good reason! Every helper is important.", "いい りゆう！ どの しごとも たいせつ なんだ。"],
     ]),
@@ -665,7 +665,7 @@ export const WORLD_30: LessonRolePlay[] = [
     ]),
     T("What's the main idea?", "いちばん だいじな ことは なに？", [
       ["The main idea is that robots can help nature.", "いちばん だいじな ことは、ロボットが しぜんを たすけられる ことだよ。", "Yes! That's the main idea.", "そう！ それが いちばん だいじな ことだね。"],
-      ["Robots can plant trees for us.", "ロボットが ぼくたちの かわりに きを うえて くれるんだ。", "Right! Robots help nature.", "そう！ ロボットが しぜんを たすけるんだ。"],
+      ["Robots can plant trees for us.", "ロボットが わたしたちの かわりに きを うえて くれるんだ。", "Right! Robots help nature.", "そう！ ロボットが しぜんを たすけるんだ。"],
     ]),
     T("Ask me a question about the article!", "きじの こと、しつもん してみて！", [
       ["Where did the robot plant the trees?", "ロボットは どこに きを うえたの？", "Good question! Let's look.", "いい しつもん！ みて みよう。"],

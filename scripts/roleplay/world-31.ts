@@ -407,8 +407,8 @@ export const WORLD_31: LessonRolePlay[] = [
       ["I'm sorry. We got lost in the corridor.", "ごめんなさい。かいろうで まよっちゃったの。", "It's a long corridor. That happens!", "ながい かいろう だからね。よく ある ことだよ！"],
     ]),
     T("Your friend is just arriving. Tell your friend what happened!", "きみの ともだちが いま ついたよ。なにが あったか ともだちに おしえて！", [
-      ["When we arrived, the show had already started.", "ぼくたちが ついた とき、ショーは もう はじまって いたよ。", "That's right. The pianist is playing now.", "そのとおり。いま ピアニストが ひいて いるよ。"],
-      ["When we arrived, the show had already started. Let's hurry!", "ぼくたちが ついた とき、ショーは もう はじまって いたよ。いそごう！", "Yes, but walk slowly in the theater.", "うん、でも げきじょうの なかでは ゆっくり あるいてね。"],
+      ["When we arrived, the show had already started.", "わたしたちが ついた とき、ショーは もう はじまって いたよ。", "That's right. The pianist is playing now.", "そのとおり。いま ピアニストが ひいて いるよ。"],
+      ["When we arrived, the show had already started. Let's hurry!", "わたしたちが ついた とき、ショーは もう はじまって いたよ。いそごう！", "Yes, but walk slowly in the theater.", "うん、でも げきじょうの なかでは ゆっくり あるいてね。"],
     ]),
     T("When you came in, was it bright?", "きみたちが はいった とき、あかるかった？", [
       ["No. The lights had already gone down.", "ううん。あかりは もう くらく なって いたよ。", "Right. Watch your step.", "そのとおり。あしもとに きを つけてね。"],

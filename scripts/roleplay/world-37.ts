@@ -220,8 +220,8 @@ export const WORLD_37: LessonRolePlay[] = [
       ["A tiny mouse ran out with a lantern!", "ちいさな ネズミが ランタンを もって はしって きた！", "A mouse like me? Ha ha!", "ぼく みたいな ネズミ？ あはは！"],
     ]),
     T("Now let's switch! You're Nib, and I'm a scared traveler. Creak, creak! Oh no! What's that sound?", "こんどは こうたい！ きみが ニブで、ぼくが こわがりの りょこうしゃ。ギシッ、ギシッ！ ひゃっ！ あの おとは なに？", [
-      ["It's the floor creaking under our feet.", "ぼくたちの あしの したで ゆかが きしんで いる おと だよ。", "Phew! Thanks, Nib. I feel better now.", "ふう！ ありがとう、ニブ。あんしん したよ。"],
-      ["Don't worry! It's the floor creaking under our feet.", "しんぱい ないよ！ ぼくたちの あしの したで ゆかが きしんで いる おと だよ。", "Oh, just the floor! Thank you, Nib.", "なんだ、ゆか だったのか！ ありがとう、ニブ。"],
+      ["It's the floor creaking under our feet.", "わたしたちの あしの したで ゆかが きしんで いる おと だよ。", "Phew! Thanks, Nib. I feel better now.", "ふう！ ありがとう、ニブ。あんしん したよ。"],
+      ["Don't worry! It's the floor creaking under our feet.", "しんぱい ないよ！ わたしたちの あしの したで ゆかが きしんで いる おと だよ。", "Oh, just the floor! Thank you, Nib.", "なんだ、ゆか だったのか！ ありがとう、ニブ。"],
     ]),
     T("Let's switch back! I'm Nib again. Now let's write a new scene. The ice on the river breaks, and the fish jump. Something is missing!", "また こうたい！ ぼくは また ニブ。こんどは あたらしい ばめんを かこう。かわの こおりが われて、さかなが はねる。なにか たりないね！", [
       ["Let's add a sound word here. How about Splash?", "ここに おとの ことばを たそう。バシャン！は どう？", "Splash! Perfect! I can hear the fish.", "バシャン！ ぴったり！ さかなの おとが きこえるよ。"],
