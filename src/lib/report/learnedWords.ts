@@ -24,12 +24,24 @@ export interface LearnedWordRows {
   memories: readonly { itemId: string; reviewCount: number; lapses: number; lastReviewedAt: Date }[];
   /** 改善ループ 47: selfReported の 項目の、この子 じしんの こたえ ぜんぶ（unclearItemIds で えらんだ 項目だけで よい） */
   ownResponses?: readonly { itemId: string; correct: boolean; createdAt: Date }[];
+  /** 改善ループ 59: クリアした レッスン → その日（ひきついだ 子だけ）。ひきついだ 単語は ならった レッスンの 日に かぞえる */
+  lessonDays?: ReadonlyMap<number, string>;
 }
 
 /** じこしんこくが あって 正解の きろくが ない のに、記憶には 正解が ある 項目（ひきついだ 単語 かも しれない） */
 export function unclearItemIds(rows: Pick<LearnedWordRows, "firstCorrect" | "selfReported" | "memories">): string[] {
   const seen = new Set(rows.firstCorrect.map((r) => r.itemId));
   return rows.memories.filter((m) => rows.selfReported.has(m.itemId) && !seen.has(m.itemId) && m.reviewCount > m.lapses).map((m) => m.itemId);
+}
+
+/** 改善ループ 59: この子が はじめて 正解した 日より まえに クリアした レッスンの 項目（おためしで もう 正解して いた かも しれない） */
+export function earlierLessonItemIds(rows: Pick<LearnedWordRows, "firstCorrect" | "memories" | "lessonDays">): string[] {
+  const first = new Map(rows.firstCorrect.map((r) => [r.itemId, localDate(r.at)]));
+  return rows.memories.flatMap((m) => {
+    const own = first.get(m.itemId);
+    const lesson = rows.lessonDays?.get(getItem(m.itemId)?.lessonNo ?? 0);
+    return own && lesson && lesson < own ? [m.itemId] : [];
+  });
 }
 
 /**
@@ -58,21 +70,24 @@ function carriedCorrect(rows: LearnedWordRows): Map<string, Date> {
 
 export function learnedWordsOf(rows: LearnedWordRows): LearnedWords {
   const out = new Map<string, string>();
-  const add = (itemId: string, at: Date) => {
+  // 改善ループ 59: ひきついだ 単語は ならった レッスンの 日（おためしの 日）。まえは ひきついだ あとに また 正解すると、その日の「あたらしい たんご」に もう 1回 はいった
+  const add = (itemId: string, at: Date, carriedOver = false) => {
     const item = getItem(itemId);
     if (item?.kind !== "WORD") return;
     const word = item.text.trim().toLowerCase();
-    const day = localDate(at);
+    const answered = localDate(at);
+    const lesson = carriedOver ? rows.lessonDays?.get(item.lessonNo) : undefined;
+    const day = lesson && lesson < answered ? lesson : answered;
     const had = out.get(word);
     if (!had || day < had) out.set(word, day);
   };
   const seen = new Set<string>();
-  for (const r of rows.firstCorrect) { seen.add(r.itemId); add(r.itemId, r.at); }
   const carried = carriedCorrect(rows);
+  for (const r of rows.firstCorrect) { seen.add(r.itemId); add(r.itemId, r.at, carried.has(r.itemId)); }
   for (const m of rows.memories) {
     if (seen.has(m.itemId) || m.reviewCount <= m.lapses) continue;
     const at = rows.selfReported.has(m.itemId) ? carried.get(m.itemId) : m.lastReviewedAt;
-    if (at) add(m.itemId, at);
+    if (at) add(m.itemId, at, true);
   }
   return out;
 }

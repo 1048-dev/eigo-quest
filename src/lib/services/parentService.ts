@@ -18,7 +18,7 @@ import { defaultAvatarForNewChild, isAvatarCharacter, type AvatarCharacter } fro
 import { AUTH_LIMITS, type Child, type ChildOverview, type ParentSettings } from "@/lib/api/contracts";
 import { dummyHash, hashSecret, verifySecret } from "@/lib/auth/password";
 import { learnedBetween } from "@/lib/report/learnedWords";
-import { computeUserMastery, loadLearnedWords } from "@/lib/services/progressService";
+import { computeUserMastery, loadLearnedWords, loadLessonDays } from "@/lib/services/progressService";
 import { dailyLimitFor, parseParentSettings, withDailyLimit } from "@/lib/services/dailyLimit";
 import { deleteDeliveriesForChildren } from "@/lib/services/monthlyDeliveryService";
 import { getChildYearly } from "@/lib/services/yearlyService";
@@ -277,7 +277,7 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
   const settings = parseParentSettings(parent?.settings);
   const today = localDate(now);
   return Promise.all(children.map(async (c) => {
-    const [{ result, completedLessons }, words, yearly, attempts] = await Promise.all([
+    const [{ result, completedLessons }, words, yearly, attempts, lessonDays] = await Promise.all([
       computeUserMastery(c.id, now),
       loadLearnedWords(c.id),
       // 力だめしは おまけの 表示。読めなくても ようすの 一覧は 出す
@@ -287,6 +287,7 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
         where: { userId: c.id, takenOn: { gte: shiftDay(today, -(WEEK_DAYS * 2 - 1)), lte: today } },
         select: { assessmentId: true, passed: true, takenOn: true },
       }),
+      loadLessonDays(c.id, shiftDay(today, -(WEEK_DAYS - 1)), today),
     ]);
     const lessonsDone = completedLessons.size;
     const lessonsToday = [...completedLessons.values()].filter((d) => d === today).length;
@@ -312,7 +313,7 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
       wordsLearned: words.size,
       wordsThisWeek: learnedBetween(words, shiftDay(today, -(WEEK_DAYS - 1)), today),
       yearly,
-      week: buildWeeklyDigest({ completedLessons, attempts, today }),
+      week: buildWeeklyDigest({ completedLessons, attempts, lessonDays, today }),
       reports: reportLinks(completedLessons, now, c.createdAt),
     };
   }));

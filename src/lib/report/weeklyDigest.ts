@@ -39,7 +39,7 @@ export interface WeeklyLearned {
 
 export interface WeeklyDigest {
   /** 古い 日 → 今日 の 7日 */
-  days: { date: string; weekdayJa: string; lessons: number; tests: number }[];
+  days: { date: string; weekdayJa: string; lessons: number; tests: number; /** クリアずみの レッスンの おさらいだけを した 日 */ review: boolean }[];
   lessonsThisWeek: number;
   lessonsLastWeek: number;
   studyDaysThisWeek: number;
@@ -169,6 +169,8 @@ export function weeklyCommentJa(d: Pick<WeeklyDigest, "lessonsThisWeek" | "lesso
 export function buildWeeklyDigest(input: {
   completedLessons: ReadonlyMap<number, string>;
   attempts: readonly { passed: boolean; takenOn: string; assessmentId: string }[];
+  /** 改善ループ 59: レッスンを した 日（クリアずみの レッスンの おさらいも） */
+  lessonDays?: ReadonlySet<string>;
   today: string;
 }): WeeklyDigest {
   const { completedLessons, attempts, today } = input;
@@ -190,7 +192,8 @@ export function buildWeeklyDigest(input: {
 
   const days = Array.from({ length: WEEK_DAYS }, (_, i) => {
     const date = shiftDay(start, i);
-    return { date, weekdayJa: weekdayOf(date), lessons: lessonCount.get(date) ?? 0, tests: testCount.get(date) ?? 0 };
+    const lessons = lessonCount.get(date) ?? 0;
+    return { date, weekdayJa: weekdayOf(date), lessons, tests: testCount.get(date) ?? 0, review: lessons === 0 && !!input.lessonDays?.has(date) };
   });
 
   // あたらしい 順（いま 習って いる ところが 上）
@@ -203,7 +206,7 @@ export function buildWeeklyDigest(input: {
   const base = {
     lessonsThisWeek: thisWeek.length,
     lessonsLastWeek,
-    studyDaysThisWeek: days.filter((d) => d.lessons > 0 || d.tests > 0).length,
+    studyDaysThisWeek: days.filter((d) => d.lessons > 0 || d.tests > 0 || d.review).length,
   };
   return {
     days,

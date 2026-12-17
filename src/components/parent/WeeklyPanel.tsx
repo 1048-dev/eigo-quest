@@ -19,16 +19,16 @@ export function WeekStrip({ week }: { week: WeeklyDigestView }) {
   return (
     <ol className="grid grid-cols-7 gap-1" aria-label="この7日間の学習">
       {week.days.map((d, i) => {
-        const studied = d.lessons > 0 || d.tests > 0;
+        const studied = d.lessons > 0 || d.tests > 0 || d.review;
         const isToday = i === week.days.length - 1;
-        const label = `${Number(d.date.slice(5, 7))}月${Number(d.date.slice(8, 10))}日（${d.weekdayJa}）${studied ? `レッスン${d.lessons}回${d.tests ? `・テスト${d.tests}回` : ""}` : "学習なし"}`;
+        const label = `${Number(d.date.slice(5, 7))}月${Number(d.date.slice(8, 10))}日（${d.weekdayJa}）${studied ? [d.lessons > 0 && `レッスン${d.lessons}回`, d.review && "レッスンの復習", d.tests > 0 && `テスト${d.tests}回`].filter(Boolean).join("・") : "学習なし"}`;
         return (
           <li key={d.date} aria-label={label} title={label}
             className={`flex flex-col items-center rounded-lg border py-1 text-xs font-bold ${isToday ? "border-[var(--volt)]" : "border-[var(--gold)]/30"} ${studied ? "bg-[var(--ok)]/20" : "bg-black/20"}`}>
             <span className="text-[var(--on-dark-2)]">{isToday ? "今日" : d.weekdayJa}</span>
             <span aria-hidden="true" className="text-base leading-tight">{studied ? "●" : "・"}</span>
             {/* 改善ループ 56: 復習クエストや テストだけの 日は「●」と「—」で、した のか して いない のか わからなかった */}
-            <span className="whitespace-nowrap tabular-nums text-[var(--ink-2)]">{d.lessons > 0 ? `${d.lessons}回` : d.tests > 0 ? <span className="text-[10px]">テスト</span> : "—"}</span>
+            <span className="whitespace-nowrap tabular-nums text-[var(--ink-2)]">{d.lessons > 0 ? `${d.lessons}回` : d.tests > 0 ? <span className="text-[10px]">テスト</span> : d.review ? <span className="text-[10px]">復習</span> : "—"}</span>
           </li>
         );
       })}

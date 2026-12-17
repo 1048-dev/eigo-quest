@@ -4,7 +4,7 @@
  */
 import type { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
-import { learnedWordsOf, unclearItemIds, type LearnedWords } from "@/lib/report/learnedWords";
+import { earlierLessonItemIds, learnedWordsOf, unclearItemIds, type LearnedWords } from "@/lib/report/learnedWords";
 import { ALL_ITEMS, ASSESSMENTS, TOTAL_LESSONS, gateTestAfterLesson, getAssessment, getItem, itemsInRange, reviewQuestFor } from "@/lib/curriculum";
 import { buildTestQuestions, hashSeed, type Question } from "@/lib/curriculum/questions";
 import { COIN_RULES, CURRICULUM_RULES, MEMORY_RULES } from "@/lib/domain/config";
@@ -422,22 +422,37 @@ export async function computeUserMastery(userId: string, now = new Date()) {
 
 /** 改善ループ 31: おぼえた たんご（1回は 正解した 単語 → はじめての 日）。レポート・おうちの方の ページだけが つかう */
 export async function loadLearnedWords(userId: string): Promise<LearnedWords> {
-  const [first, self, memories] = await Promise.all([
+  const [first, self, memories, carry] = await Promise.all([
     prisma.itemResponse.groupBy({ by: ["itemId"], where: { userId, correct: true, questionType: { not: "speak_self" } }, _min: { createdAt: true } }),
     prisma.itemResponse.groupBy({ by: ["itemId"], where: { userId, questionType: "speak_self" } }),
     prisma.itemMemory.findMany({ where: { userId }, select: { itemId: true, reviewCount: true, lapses: true, lastReviewedAt: true } }),
+    prisma.coinLedger.findFirst({ where: { userId, reason: "TRIAL_CARRY_OVER" }, select: { id: true } }),
   ]);
+  // 改善ループ 59: おためしを ひきついだ 子だけ、レッスンの 日も 読む
+  const lessons = carry ? await prisma.lessonProgress.findMany({ where: { userId, status: "COMPLETED" }, select: { lessonNo: true, completedOn: true } }) : [];
   const rows = {
+    lessonDays: new Map(lessons.flatMap((l) => (l.completedOn ? [[l.lessonNo, l.completedOn] as const] : []))),
     firstCorrect: first.flatMap((r) => (r._min.createdAt ? [{ itemId: r.itemId, at: r._min.createdAt }] : [])),
     selfReported: new Set(self.map((r) => r.itemId)),
     memories,
   };
   // 改善ループ 47: ひきついだ 単語に「いえたよ」が ついた ときだけ、この子の こたえを 読んで たしかめる
-  const unclear = unclearItemIds(rows);
+  const unclear = [...new Set([...unclearItemIds(rows), ...earlierLessonItemIds(rows)])];
   const ownResponses = unclear.length > 0
     ? await prisma.itemResponse.findMany({ where: { userId, itemId: { in: unclear } }, select: { itemId: true, correct: true, createdAt: true } })
     : [];
   return learnedWordsOf({ ...rows, ownResponses });
+}
+
+/**
+ * 改善ループ 59: from 〜 to（"YYYY-MM-DD"）に レッスンを さいごまで やった 日（クリアずみの レッスンの「おさらい」も）。
+ * lessonProgress は はじめて クリアした 日だけなので、おさらいだけの 日は「連続」と「最終学習」に 入るのに、「学習した日」に 入らなかった。
+ * 1回の おくりものは おなじ createdAt なので、createdAt で まとめて 読む（テストの こたえは attemptId が ある）
+ */
+export async function loadLessonDays(userId: string, from: string, to: string): Promise<Set<string>> {
+  const t = (day: string, add: number) => new Date(Date.parse(`${day}T00:00:00Z`) + add * 86_400_000);
+  const rows = await prisma.itemResponse.groupBy({ by: ["createdAt"], where: { userId, attemptId: null, createdAt: { gte: t(from, -1), lt: t(to, 2) } } });
+  return new Set(rows.map((r) => localDate(r.createdAt)).filter((d) => d >= from && d <= to));
 }
 
 export async function getDashboard(userId: string, now = new Date()) {

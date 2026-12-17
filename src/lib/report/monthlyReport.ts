@@ -87,6 +87,8 @@ export interface ReportInput {
   completedLessons: ReadonlyMap<number, string>;
   /** その月のテストの記録（ふつうのテスト・アリーナ・お宝） */
   attempts: readonly { assessmentId: string; passed: boolean; takenOn: string; source?: string }[];
+  /** 改善ループ 59: レッスンを した 日（クリアずみの レッスンの おさらいも。ほかの 月の 日が 入って いても よい） */
+  lessonDays?: ReadonlySet<string>;
   mastery: MasteryResult;
   /** おぼえた たんご（単語 → はじめて 正解した 日） */
   words: LearnedWords;
@@ -157,7 +159,7 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
 
   const lessonDays = [...completedLessons.values()].filter((d) => inMonth(d, month));
   const monthAttempts = attempts.filter((a) => inMonth(a.takenOn, month));
-  const studyDays = new Set([...lessonDays, ...monthAttempts.map((a) => a.takenOn)]);
+  const studyDays = new Set([...lessonDays, ...monthAttempts.map((a) => a.takenOn), ...[...(input.lessonDays ?? [])].filter((d) => inMonth(d, month))]);
 
   const lessonsDone = completedLessons.size;
   const masteryList = SKILLS.map((skill) => ({ skill, labelJa: SKILL_LABELS_JA[skill], score: mastery.scores[skill] ?? 0 }));
@@ -267,6 +269,8 @@ export function commentFor(s: Pick<ReportSummary, "lessonsThisMonth" | "studyDay
   // 「この1週間」と おなじ めやす（7日の うち 5日・3日）
   const rate = span && span.days > 0 ? s.studyDaysThisMonth / span.days : 0;
   const praise = s.studyDaysThisMonth >= 20 || (s.studyDaysThisMonth >= 5 && rate >= 5 / 7) ? "ほぼ毎日の学習、すばらしいです！"
+    // 改善ループ 59: 100日 れんぞくの 子でも、月の はじめの 1・2日は「少しずつ」だった
+    : span?.justStarted && s.studyDaysThisMonth < 3 && rate >= 5 / 7 ? "よいスタートです！"
     : s.studyDaysThisMonth >= 10 || (s.studyDaysThisMonth >= 3 && rate >= 3 / 7) ? "よいペースで続けられています。"
       : "少しずつ前に進んでいます。";
   const tip = weakestLabel ? `「${weakestLabel}」がまだ伸びしろです。1か月ワークブックや復習クエストで、お子さまといっしょに声に出して練習してみてください。` : "";
