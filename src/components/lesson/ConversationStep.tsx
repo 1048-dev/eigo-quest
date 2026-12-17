@@ -10,6 +10,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { LearningItemDef, LessonConversation } from "@/lib/domain/types";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { apiPost, isUnreachable } from "@/lib/api/client";
+import { hasJapanese, KEYBOARD_HINT_JA, normalizeInput } from "@/lib/grading/localGrader";
 import { ConversationResponseSchema, type ConversationResponse } from "@/lib/api/contracts";
 import {
   GENERIC_CONVERSATION, buildSuggestions, conversationTtsLines, normalizeWords, scriptedReply, starterLine, targetStem, usedTargets,
@@ -41,6 +42,17 @@ export const sceneFits = (sceneJa: string, character: ConversationCharacter) =>
 
 /** お手本を 読む とき:〇〇 を ぬく（「I'm 〇〇.」→「I'm.」） */
 const spokenModel = (en: string) => en.split(NAME_SLOT).join("").replace(/\s+([.!?,])/g, "$1");
+
+/**
+ * 改善ループ 51: キーボードで 書いた ことば。まえは 日本語の まま おくると だまって いた のと おなじ あつかいで、
+ * わけを いわずに 1回ぶん つかって いた（全角の「Ｉ ｌｉｋｅ ｄｏｇｓ」も）。
+ *  - 全角・「。」などは 半角に そろえる
+ *  - 日本語が ある → キーボードの かえかたを しらせる。おなじ ものを もう 1回 おくったら おくる（かえられない 子も すすめる）
+ */
+export function typedLine(text: string, warned: string | null): { send: string } | { warn: string } {
+  const t = normalizeInput(text).slice(0, 200);
+  return hasJapanese(t) && warned !== t ? { warn: t } : { send: t };
+}
 
 export interface Bubble extends ConversationTurn { ja?: string }
 
@@ -136,6 +148,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
    * （フォーカスが はずれた ときに けすと「おくる」を おす しゅんかんに ボタンが うごいて おせない）
    */
   const [typedOnce, setTypedOnce] = useState(false);
+  const [kanaWarned, setKanaWarned] = useState<string | null>(null);
   const listenRef = useRef<{ stop: () => void } | null>(null);
   const endRef = useRef<HTMLDivElement | null>(null);
   const alive = useRef(true);
@@ -225,6 +238,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setText("");
     setHeardNothing(false);
     setNeedSlot(false);
+    setKanaWarned(null);
     const history: ConversationTurn[] = bubbles.map(({ role, text: t }) => ({ role, text: t }));
     setBubbles((b) => [...b, { role: "child", text: said }]);
     const r = away.current ? null : await apiPost(endpoint.url, ConversationResponseSchema, { ...endpoint.body, history, childText: said });
@@ -405,7 +419,13 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
               </div>
             </div>
           )}
-          {!(noTyping && suggestions.length > 0) && <form className="flex flex-wrap gap-2" onSubmit={(e) => { e.preventDefault(); stopMic(); void send(text); }}>
+          {!(noTyping && suggestions.length > 0) && <form className="flex flex-wrap gap-2" onSubmit={(e) => {
+            e.preventDefault();
+            const line = typedLine(text, kanaWarned);
+            if ("warn" in line) { setKanaWarned(line.warn); return; }
+            stopMic();
+            void send(line.send);
+          }}>
             {typedOnce && lastAi && (
               <button type="button" data-testid="conv-last-line" className="w-full rounded-lg border border-[#7a4e0c]/40 bg-white/90 px-2 py-1 text-left text-sm text-[#2a1a03]"
                 onClick={() => { stopMic(); void say(lastAi.text); }} aria-label={`${name}: ${lastAi.text}（もういちど きく）`}>
@@ -419,6 +439,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
               placeholder="えいごで かいてね" aria-label="えいごで かく" autoComplete="off" autoCapitalize="off" autoCorrect="off" spellCheck={false} lang="en" enterKeyHint="send"
             />
             <button className="btn btn-primary" type="submit" disabled={busy || !text.trim()}>おくる</button>
+            {kanaWarned && hasJapanese(text) && <p className="w-full text-sm font-bold text-[var(--ng)]" role="alert">⌨️ {KEYBOARD_HINT_JA}</p>}
           </form>}
           {childTurns >= 2 && <button className="min-h-10 w-full text-sm text-[var(--ink-2)] underline" onClick={finish}>ここで おわりにする</button>}
         </div>

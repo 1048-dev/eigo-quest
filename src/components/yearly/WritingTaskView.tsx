@@ -2,6 +2,7 @@
 /**
  * 力だめしの「書く」: ステージ1 は 絵を みて ことばを 3 つ、ステージ2 以上は 文・メールの 返事・意見文。
  */
+import { hasJapanese, KEYBOARD_HINT_JA } from "@/lib/grading/localGrader";
 import { englishWords } from "@/lib/yearly/scoring";
 import { speakItem } from "@/lib/speech/tts";
 import type { WritingTask } from "@/lib/yearly/types";
@@ -11,6 +12,11 @@ export function wordOptions(task: WritingTask, i: number): string[] {
   const all = [...new Set((task.items ?? []).map((x) => x.answer))];
   const shift = all.length ? (i + 1) % all.length : 0;
   return [...all.slice(shift), ...all.slice(0, shift)];
+}
+
+/** 改善ループ 51: 力だめしは 1年に 1回。日本語の キーボードの まま 書くと、しらせが なく 0点に なって いた */
+export function KeyboardHint({ text }: { text: string }) {
+  return hasJapanese(text) ? <span className="mt-1 block text-sm font-bold text-[var(--ng)]" role="status" data-testid="yearly-kana-hint">⌨️ {KEYBOARD_HINT_JA}</span> : null;
 }
 
 export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
@@ -75,6 +81,7 @@ export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
                   className="mt-1 w-full rounded-lg border border-[var(--gold)]/40 bg-black/30 p-2 text-xl font-black tracking-wider"
                   aria-label={`${i + 1}つめの ことば`}
                 />
+                <KeyboardHint text={words[i] ?? ""} />
               </span>
             </label>
           ))}
@@ -93,6 +100,7 @@ export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
             className="w-full rounded-xl border border-[var(--gold)]/40 bg-black/30 p-2 text-base leading-relaxed"
             aria-label="英語で 書こう"
           />
+          <KeyboardHint text={text} />
           <span className="mt-1 block text-right text-xs font-bold text-[var(--ink-2)] tabular-nums">
             {count} 語{task.minWords ? `（めやす ${task.minWords}〜${task.maxWords} 語）` : ""}
           </span>

@@ -10,6 +10,7 @@ import { isSpeechRecognitionSupported, listenFree, type Listening } from "@/lib/
 import { speak, stopSpeech } from "@/lib/speech/tts";
 import { joinSpoken } from "@/lib/yearly/audio";
 import type { SpeakingPrompt, YearlyTest } from "@/lib/yearly/types";
+import { KeyboardHint } from "@/components/yearly/WritingTaskView";
 
 export function SpeakingTask({ prompt, character, stage, value, onChange }: {
   prompt: SpeakingPrompt;
@@ -117,6 +118,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
           className="mt-1 w-full rounded-xl border border-[var(--gold)]/40 bg-black/30 p-2 text-base"
           placeholder={supported ? "🎤 で 話すと ここに 出るよ" : "I like ..."}
         />
+        <KeyboardHint text={value} />
       </label>
       )}
     </div>

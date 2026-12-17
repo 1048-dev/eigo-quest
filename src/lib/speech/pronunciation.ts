@@ -25,6 +25,13 @@ export const spokenOk = (value: string): boolean => {
   return value === SELF_SPOKEN || (Number.isFinite(s) && s >= SPOKEN_PASS);
 };
 
+/**
+ * 改善ループ 51: アリーナの はつおんの きろく用の 点（レッスンの speakScore と おなじ 考え: いえた ＝ その点・だめ ＝ 0・いえたよ！ ＝ 0.6）。
+ * まえは「いえたよ！」だけに 点が ついて いて、マイクで じょうずに いえた ぶんが「発音」の 力に はいらなかった
+ */
+export const spokenLogScore = (value: string): number =>
+  value === SELF_SPOKEN ? SELF_SPOKEN_SCORE : spokenOk(value) ? Math.min(1, Number(value)) : 0;
+
 const words = (s: string) => s.toLowerCase().replace(/[^a-z' ]/g, " ").split(/\s+/).filter(Boolean);
 const starsOf = (score: number): 1 | 2 | 3 => (score >= 0.85 ? 3 : score >= 0.6 ? 2 : 1);
 

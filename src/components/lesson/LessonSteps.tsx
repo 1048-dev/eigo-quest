@@ -15,7 +15,7 @@ import { QuestionView, type AnswerEvent } from "@/components/test/QuestionView";
 import { SpeakCheck } from "@/components/speech/SpeakCheck";
 import { speakLog } from "@/lib/speech/speakCheck";
 import { apiPost, isUnreachable } from "@/lib/api/client";
-import { gradeLocally } from "@/lib/grading/localGrader";
+import { gradeLocally, hasJapanese, KEYBOARD_HINT_JA } from "@/lib/grading/localGrader";
 import dynamic from "next/dynamic";
 import type { TimelineLesson } from "@/lib/teacher/timeline";
 import type { TeacherPlace } from "@/components/teacher/VirtualClassroom";
@@ -257,18 +257,22 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
   const target = core[k];
 
   const [checking, setChecking] = useState(false);
+  const [kanaHint, setKanaHint] = useState(false);
   /** 改善ループ 40: いちど とどかなかったら、のこりは すぐ この 端末で 採点（まえは 1つごとに 8秒 なにも おきなかった） */
   const away = useRef(false);
   const check = async () => {
-    if (checking || !text.trim()) return;
+    // 改善ループ 51: もう ⭕ の こたえで Enter を なんども おすと、そのたびに「正解」の きろくが ふえて いた
+    if (checking || !text.trim() || res?.verdict === "PASS") return;
+    // 改善ループ 51: キーボードが 日本語の まま → かえかたを しらせる だけ（テストと おなじ。まえは 書く ちからの「まちがい」として きろくして いた）
+    if (hasJapanese(text)) { setKanaHint(true); return; }
     setChecking(true);
-    const res = away.current ? null : await apiPost("/api/grade/written", GradeResponseSchema, { itemId: target.id, answer: text });
+    const got = away.current ? null : await apiPost("/api/grade/written", GradeResponseSchema, { itemId: target.id, answer: text });
     setChecking(false);
-    if (res && isUnreachable(res)) away.current = true;
+    if (got && isUnreachable(got)) away.current = true;
     // run10 P4: サーバーに とどかない（電波が ない など）ときは この 端末で ルール採点する
     // （まえは いつも「うまく採点できなかったよ」＝ ざんねん に なっていた）
     // 改善ループ 49: サーバーが ことわった とき（合い言葉の 期限ぎれ など）も おなじ（まえは「❌ ざんねん：うまく さいてん できなかったよ」で、まちがいの きろくに なった）
-    const r = !res?.ok ? localGrade(target.text, text) : res.data;
+    const r = !got?.ok ? localGrade(target.text, text) : got.data;
     setRes(r);
     setLogs((l) => [...l, { itemId: target.id, skill: "WRITING", questionType: "spell", correct: r.verdict === "PASS", answer: text }]);
   };
@@ -290,12 +294,13 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
           {mode === "word" && <button type="button" className="btn mt-1 bg-[var(--surface)] text-sm" onClick={() => playItemAudio(audioKeyOf(target.id), target.text)}>🔊 きく</button>}
           {/* 改善ループ 7: キーボードの「かくてい・Enter」でも さいてん */}
           <form onSubmit={(e) => { e.preventDefault(); void check(); }}>
-          <input value={text} maxLength={ANSWER_MAX} lang="en" enterKeyHint="done" onChange={(e) => { setText(e.target.value); setRes(null); }} className="mt-2 w-full rounded-xl border-y-4 border-double border-[var(--ink-2)]/40 bg-[var(--bg)] p-3 text-xl" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} disabled={checking}
+          <input value={text} maxLength={ANSWER_MAX} lang="en" enterKeyHint="done" onChange={(e) => { setText(e.target.value); setRes(null); if (kanaHint && !hasJapanese(e.target.value)) setKanaHint(false); }} className="mt-2 w-full rounded-xl border-y-4 border-double border-[var(--ink-2)]/40 bg-[var(--bg)] p-3 text-xl" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} disabled={checking}
             aria-label={`「${target.ja}」を えいごで かく`} {...(process.env.E2E === "1" ? { "data-e2e-answer": target.text } : {})} />
-          {res && <p className={`mt-2 font-bold ${res.verdict === "PASS" ? "text-[var(--ok)]" : res.verdict === "RETRY" ? "text-[var(--coin)]" : "text-[var(--ng)]"}`}>{res.verdict === "PASS" ? "⭕ ごうかく" : res.verdict === "RETRY" ? "🟡 さいちょうせん" : "❌ ざんねん"}：{res.feedbackJa}</p>}
+          {kanaHint && <p className="mt-2 text-sm font-bold text-[var(--ng)]" role="alert">⌨️ {KEYBOARD_HINT_JA}</p>}
+          {res && <p className={`mt-2 font-bold ${res.verdict === "PASS" ? "text-[var(--ok)]" : res.verdict === "RETRY" ? "text-[var(--coin)]" : "text-[var(--ng)]"}`}>{res.verdict === "PASS" ? "⭕ ごうかく" : res.verdict === "RETRY" ? "🟡 さいちょうせん" : "❌ ざんねん"}：{res.feedbackJa.replace(/^ざんねん！/, "")}</p>}
           <div className="mt-3 flex gap-2">
-            <button type="submit" className="btn btn-coin flex-1" disabled={checking || !text.trim()}>{checking ? "さいてんちゅう…" : "さいてん"}</button>
-            {res && <button type="button" className="btn flex-1 bg-[var(--surface)]" onClick={() => { setK(k + 1); setText(""); setRes(null); }}>つぎ</button>}
+            <button type="submit" className="btn btn-coin flex-1" disabled={checking || !text.trim() || res?.verdict === "PASS"}>{checking ? "さいてんちゅう…" : "さいてん"}</button>
+            {res && <button type="button" className="btn flex-1 bg-[var(--surface)]" disabled={checking} onClick={() => { setK(k + 1); setText(""); setRes(null); }}>つぎ</button>}
           </div>
           </form>
         </div>

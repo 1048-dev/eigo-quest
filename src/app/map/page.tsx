@@ -73,7 +73,11 @@ export default function MapPage() {
         if (hasAccountMark()) { setAway(d); return; }
       }
       // かわって いなければ そのまま（場所が うごかない ように）
-      setData((prev) => (visit > 0 && JSON.stringify(prev) === JSON.stringify(d) ? prev : d));
+      // 改善ループ 51: コインや 名前だけ かわった ときも、ステージは おなじ ものを つかう（まえは もどった ときに 画面が マップまで うごいた）
+      setData((prev) => {
+        if (visit === 0 || !prev || JSON.stringify(prev.nodes) !== JSON.stringify(d.nodes)) return d;
+        return JSON.stringify(prev) === JSON.stringify(d) ? prev : { ...d, nodes: prev.nodes };
+      });
       setOffline(!!d.offline);
       if (!d.offline) rememberLearner(d.learnerRef);
     });

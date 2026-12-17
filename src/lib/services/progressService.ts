@@ -18,7 +18,7 @@ import { listArenas, type ArenaMode } from "@/lib/domain/arena";
 import type { AttemptSource, MemoryState, ResponseLog, Skill } from "@/lib/domain/types";
 import { gradeWritten } from "@/lib/grading/aiGrader";
 import type { Strictness, Verdict } from "@/lib/grading/localGrader";
-import { SELF_SPOKEN, SELF_SPOKEN_SCORE, spokenOk } from "@/lib/speech/pronunciation";
+import { SELF_SPOKEN, spokenLogScore, spokenOk } from "@/lib/speech/pronunciation";
 import { checkDailyLessonLimit } from "@/lib/services/dailyLimit";
 import { startedRecently } from "@/lib/services/stepReachService";
 
@@ -258,7 +258,7 @@ export async function submitTest(
     feedback.push(fb);
     // 改善ループ 50: マイクなしの「いえたよ！」は レッスンと おなじ speak_self（「おぼえた たんご」に かぞえない）
     const self = q.type === "speak" && ans?.value === SELF_SPOKEN;
-    logs.push({ itemId: q.itemId, skill: q.skill, questionType: self ? "speak_self" : q.type, correct: fb.correct, ...(self ? { score: SELF_SPOKEN_SCORE } : {}), responseMs: ans?.responseMs, playbackRate: q.playbackRate, answer: ans?.value });
+    logs.push({ itemId: q.itemId, skill: q.skill, questionType: self ? "speak_self" : q.type, correct: fb.correct, ...(q.type === "speak" ? { score: spokenLogScore(ans?.value ?? "") } : {}), responseMs: ans?.responseMs, playbackRate: q.playbackRate, answer: ans?.value });
   }
   const score = feedback.filter((f) => f.correct).length / Math.max(1, questions.length);
   const passed = score >= a.passRate;
