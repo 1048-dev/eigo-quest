@@ -18,6 +18,7 @@ import { pickCurrent } from "@/lib/domain/progression";
 import { worldName } from "@/lib/game/worlds";
 import { useKanaMode } from "@/lib/kana/KanaMode";
 import { worldSrc } from "@/lib/art/renderedArt";
+import { scrollBehavior } from "@/lib/device/motion";
 import { AncientTree, At, Crystals, Fern, Fog, Motes, TempleGate } from "@/components/scene/CinematicScenery";
 import { ReliefWallArt } from "@/components/scene/CarvedLetters";
 import { PropImage as PropImageNow, propHeight } from "@/components/scene/PropImage";
@@ -304,14 +305,15 @@ const STATUS_JA: Record<StageNode["status"], string> = { CLEARED: "クリアし�
 const TYPE_JA: Record<StageNode["type"], string> = { LESSON: "レッスン", CHECK: "ふくしゅうクエスト", MINI: "まとめテスト", BOSS: "BOSS ボステスト" }; // 門に 見える 文字「BOSS」も 入れる（WCAG 2.5.3）
 export const stageLabelJa = (n: Pick<StageNode, "type" | "status" | "lessonNo">): string => `${TYPE_JA[n.type]} ${n.lessonNo}（${STATUS_JA[n.status]}）`;
 
-/** あそべない ステージを おした ときの ことば（あそべる ときは null） */
-export function stageTapNote(n: Pick<StageNode, "type" | "status">): string | null {
-  if (n.status === "WAIT_TOMORROW") return "🌙 この ふくしゅうクエストは あした ひらくよ！ きょうは つぎの レッスンに すすめるよ";
+/** あそべない ステージを おした ときの ことば（あそべる ときは null）。nextLesson: きょう まだ すすめる レッスンが あるか */
+export function stageTapNote(n: Pick<StageNode, "type" | "status">, nextLesson = true): string | null {
+  if (n.status === "WAIT_TOMORROW") return `🌙 この ふくしゅうクエストは あした ひらくよ！${nextLesson ? " きょうは つぎの レッスンに すすめるよ" : ""}`;
   if (n.status !== "LOCKED") return null;
   return n.type === "LESSON" ? "🔒 まだ ひらいて いないよ。「ここ！」の ステージから じゅんばんに すすもう" : "🔒 ここまでの レッスンを クリアすると ひらくよ";
 }
 
-export function WorldMap({ nodes, autoScroll = true }: { nodes: StageNode[]; autoScroll?: boolean }) {
+/** dayDone: おうちの方の「1日の 回数」を つかいきった（あたらしい レッスンは あした） */
+export function WorldMap({ nodes, autoScroll = true, dayDone = false }: { nodes: StageNode[]; autoScroll?: boolean; dayDone?: boolean }) {
   const allNodes = useMemo(() => nodes ?? [], [nodes]);
   const [extra, setExtra] = useState({ before: 0, after: 0 });
   const range = visibleWorldRange(allNodes, extra);
@@ -327,7 +329,7 @@ export function WorldMap({ nodes, autoScroll = true }: { nodes: StageNode[]; aut
           ▲ まえの ワールドも みる（ワールド{Math.max(range.first, range.from - WORLD_STEP)}〜）
         </button>
       )}
-      <MapSvg nodes={shown} current={pickCurrent(allNodes)} scrollKey={allNodes} autoScroll={autoScroll} />
+      <MapSvg nodes={shown} current={pickCurrent(allNodes)} scrollKey={allNodes} autoScroll={autoScroll} nextLesson={!dayDone && allNodes.some((n) => n.type === "LESSON" && n.status === "AVAILABLE")} />
       {range.to < range.last && (
         <button type="button" className={more} onClick={() => setExtra((e) => ({ ...e, after: e.after + WORLD_STEP }))}>
           ▼ さきの ワールドを のぞく（〜ワールド{Math.min(range.last, range.to + WORLD_STEP)}）
@@ -338,7 +340,7 @@ export function WorldMap({ nodes, autoScroll = true }: { nodes: StageNode[]; aut
   );
 }
 
-function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll }: { nodes: StageNode[]; current: StageNode | null; scrollKey: unknown; autoScroll: boolean }) {
+function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll, nextLesson }: { nodes: StageNode[]; current: StageNode | null; scrollKey: unknown; autoScroll: boolean; nextLesson: boolean }) {
   const router = useRouter();
   const kana = useKanaMode();
   const artNear = useContext(MapArtNear);
@@ -355,13 +357,13 @@ function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll }: { nodes: S
 
   // 現在地へ スクロールするのは マップの データが かわったときだけ（「まえの ワールドも みる」で もどされないように）
   useEffect(() => {
-    if (autoScroll) currentRef.current?.scrollIntoView({ block: "center", behavior: "smooth" });
+    if (autoScroll) currentRef.current?.scrollIntoView({ block: "center", behavior: scrollBehavior() });
   }, [scrollKey, autoScroll]);
 
   const path = pts.map((p, i) => (i === 0 ? `M${p.x},${p.y}` : `Q${(pts[i - 1].x + p.x) / 2 + (i % 2 ? 30 : -30)},${(pts[i - 1].y + p.y) / 2} ${p.x},${p.y}`)).join(" ");
 
   const open = (n: StageNode) => {
-    const why = stageTapNote(n);
+    const why = stageTapNote(n, nextLesson);
     if (why) return setNote({ text: why });
     stopPendingMapArt();
     if (n.type === "LESSON") return router.push(`/lesson/${n.lessonNo}`);

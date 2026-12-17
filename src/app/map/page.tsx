@@ -118,6 +118,7 @@ export default function MapPage() {
     lessonsCleared,
     current: cur,
     hasTreasureAlert: !!alert?.alert,
+    dayDone: data.dayDone,
     hour: new Date().getHours(),
     kana,
   });
@@ -168,7 +169,8 @@ export default function MapPage() {
               <p className="text-base font-black leading-snug">{QUEST[cur.type].text(cur.lessonNo, k)}</p>
             </div>
           </div>
-          {cur.status === "WAIT_TOMORROW" ? (
+          {/* 改善ループ 52: 1日の 回数を つかいきった 子。まえは「しゅっぱつ！」を おすと「きょうは ここまで」の 画面だった */}
+          {cur.status === "WAIT_TOMORROW" || (cur.type === "LESSON" && data.dayDone) ? (
             <span className="text-sm font-bold text-[var(--ink-2)]">あしたまで<br />まってね 🌙</span>
           ) : (
             <Link className={`btn shrink-0 whitespace-nowrap px-4 ${cur.type === "BOSS" ? "btn-berry" : "btn-primary"}`}
@@ -225,7 +227,7 @@ export default function MapPage() {
 
       <div className="overflow-hidden rounded-[24px] border-4 border-[var(--gold)] shadow-[0_6px_0_var(--gold-deep),0_14px_28px_rgba(0,0,0,.45)]">
         {/* 改善ループ 2: はじめての 子は 上から 見せる（まえは マップの 1ばんまで 自動で 下がり、エマせんせいの「はじめての きみへ」が 見えなかった） */}
-        <WorldMap nodes={nodes} autoScroll={lessonsCleared > 0} />
+        <WorldMap nodes={nodes} autoScroll={lessonsCleared > 0} dayDone={data.dayDone} />
       </div>
 
       <AnnouncementsPanel />

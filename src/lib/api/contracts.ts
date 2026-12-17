@@ -111,6 +111,8 @@ export const MapResponseSchema = z.object({
   learnerRef: z.string().optional().catch(undefined),
   /** FINAL 8: 課金が 有効で、おためしが おわり 申し込みが ない（子どもは あたらしく あそべない。記録は のこる） */
   planLocked: z.boolean().optional().catch(undefined),
+  /** 改善ループ 52: おうちの方の「1日の 回数」を つかいきった（あたらしい レッスンは あした） */
+  dayDone: z.boolean().optional().catch(undefined),
 });
 export type MapResponse = z.output<typeof MapResponseSchema>;
 

@@ -217,7 +217,8 @@ function trackedByBrowser(text: string, rate: number, onWord: (index: number) =>
   u.lang = "en-US";
   u.rate = rate;
   u.voice = pickNaturalVoice(synth.getVoices(), "en");
-  u.onstart = () => step(0, false);
+  // 改善ループ 52: 声が 1.2秒より おそく はじまると、下の 保険の ハイライトと 2つ いっしょに すすんで いた → はじめから 1つで
+  u.onstart = () => { if (timer) clearTimeout(timer); step(0, false); };
   u.onboundary = (e) => {
     if (e.name && e.name !== "word") return;
     gotBoundary = true;

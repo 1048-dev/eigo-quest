@@ -17,6 +17,8 @@ export interface CompanionInput {
   /** マップの現在ノード */
   current?: { type: "LESSON" | "CHECK" | "MINI" | "BOSS"; status: string; lessonNo: number } | null;
   hasTreasureAlert?: boolean;
+  /** 改善ループ 52: おうちの方の「1日の 回数」を つかいきった */
+  dayDone?: boolean;
   /** ダッシュボード用: いちばん低い力 */
   weakestSkill?: Skill | null;
   /** 0〜23 */
@@ -49,6 +51,9 @@ export function companionLine(i: CompanionInput): CompanionLine {
   const c = i.current;
   if (c?.status === "WAIT_TOMORROW") {
     return { mood: "sleepy", text: k(`今日の冒険はここまでビリ…。あしたの復習クエストに一発合格すると30コインもらえるビリ！`, `きょうの ぼうけんは ここまでビリ…。あしたの ふくしゅうクエストに 1かいで ごうかく すると 30コイン もらえるビリ！`) };
+  }
+  if (c?.type === "LESSON" && i.dayDone) {
+    return { mood: "sleepy", text: k(`今日のレッスンはここまでビリ！よくがんばったビリ。またあした探検しようビリ！`, `きょうの レッスンは ここまでビリ！よく がんばったビリ。また あした たんけん しようビリ！`) };
   }
   if (c?.type === "BOSS") {
     return { mood: "excited", text: k(`ついにボスのいる遺跡ビリ！1〜${c.lessonNo}の総まとめ、みんなの力をあわせてたおすビリ！`, `ついに ボスの いる いせきビリ！1〜${c.lessonNo}の そうまとめ、みんなの ちからを あわせて たおすビリ！`) };

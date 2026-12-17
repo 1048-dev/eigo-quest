@@ -13,7 +13,7 @@ import { mergeRewards, nextStreak, rewardForConversation, rewardForLesson, rewar
 import { buildStageMap, canStartLesson, canTakeGateTest } from "@/lib/domain/progression";
 import { updateMemory } from "@/lib/domain/memory";
 import { computeMastery } from "@/lib/domain/mastery";
-import { decideTreasureAlert, findForgettingLessons } from "@/lib/domain/treasureAlert";
+import { dayRng, decideTreasureAlert, findForgettingLessons } from "@/lib/domain/treasureAlert";
 import { listArenas, type ArenaMode } from "@/lib/domain/arena";
 import type { AttemptSource, MemoryState, ResponseLog, Skill } from "@/lib/domain/types";
 import { gradeWritten } from "@/lib/grading/aiGrader";
@@ -279,7 +279,9 @@ export async function submitTest(
     }
     const prevAttempts = a.kind === "TREASURE" ? [] : await tx.testAttempt.findMany({ where: { userId, assessmentId: a.id } });
     const arenaPlaysToday = a.kind === "ARENA" ? await tx.testAttempt.count({ where: { userId, source: "ARENA", takenOn: today } }) : 0;
-    const reward = rewardForTest({
+    // 改善ループ 52: おたからの ごほうびは 1回だけ（まえは べつの タブに のこった おなじ おたからを だすと、また 2ばいの コイン）
+    const treasureDone = a.kind === "TREASURE" && (await tx.reviewAlert.findFirst({ where: { id: input.reviewAlertId ?? "", userId } }))?.status === "CLEARED";
+    const reward = treasureDone ? NO_REWARD : rewardForTest({
       kind: a.kind,
       passed,
       score,
@@ -346,7 +348,7 @@ async function gradeQuestion(q: Question, value: string, strictness: Strictness)
 // ---------------------------------------------------------------------------
 // お宝復習アラート（ログイン時に呼ぶ）
 // ---------------------------------------------------------------------------
-export async function getOrCreateTreasureAlert(userId: string, now = new Date(), rng: () => number = Math.random) {
+export async function getOrCreateTreasureAlert(userId: string, now = new Date(), rng?: () => number) {
   const today = localDate(now);
   const todays = await prisma.reviewAlert.findFirst({ where: { userId, offeredOn: today }, orderBy: { createdAt: "desc" } });
   if (todays) {
@@ -355,7 +357,7 @@ export async function getOrCreateTreasureAlert(userId: string, now = new Date(),
   const [memories, { completedLessons }] = await Promise.all([loadMemories(userId), loadProgress(userId)]);
   const current = Math.max(0, ...completedLessons.keys()) + 1;
   const candidates = findForgettingLessons(ALL_ITEMS, memories, current, now);
-  const decision = decideTreasureAlert({ candidates, alreadyOfferedToday: false, rng });
+  const decision = decideTreasureAlert({ candidates, alreadyOfferedToday: false, rng: rng ?? dayRng(hashSeed(`treasure:${userId}:${today}`)) });
   if (!decision.show || !decision.candidate) return { show: false };
 
   const alert = await prisma.reviewAlert.create({

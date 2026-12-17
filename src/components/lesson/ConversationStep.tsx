@@ -26,6 +26,7 @@ import { StandingFigure } from "@/components/characters/StandingArt";
 import { COIN_RULES } from "@/lib/domain/config";
 import { KANA_MAX_LESSON } from "@/lib/kana";
 import { playUncut, useKeepAwake } from "@/lib/device/away";
+import { scrollBehavior } from "@/lib/device/motion";
 
 /** 日本語の 文の 中の あいての 名まえ（改善ループ 25: まえは「Haruと おはなし」。1・2年は ローマ字を 読めない・めあての 文は「ハル」） */
 export const NAME_JA: Record<ConversationCharacter, string> = { haru: "ハル", riko: "リコ", kiko: "キコ", birimo: "ビリモ" };
@@ -156,7 +157,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   const away = useRef(false);
 
   useEffect(() => { setMicOk(isSpeechRecognitionSupported()); }, []);
-  useEffect(() => { endRef.current?.scrollIntoView?.({ behavior: "smooth", block: "nearest" }); }, [bubbles.length]);
+  useEffect(() => { endRef.current?.scrollIntoView?.({ behavior: scrollBehavior(), block: "nearest" }); }, [bubbles.length]);
   useEffect(() => { alive.current = true; return () => { alive.current = false; listenRef.current?.stop(); stopSpeech(); }; }, []);
 
   useKeepAwake(started && !done);

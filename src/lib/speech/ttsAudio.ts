@@ -132,7 +132,7 @@ export function unlockTtsAudio(): void {
     a.muted = true;
     a.src = silentWav();
     const p = a.play();
-    if (p && typeof p.then === "function") p.then(() => { a.pause(); a.muted = false; }, () => { a.muted = false; unlocked = false; });
+    if (p && typeof p.then === "function") p.then(() => { if (!current) { a.pause(); a.muted = false; } }, () => { if (!current) a.muted = false; unlocked = false; });
   } catch {
     a.muted = false;
     unlocked = false;
@@ -143,6 +143,13 @@ if (hasWindow()) {
   const once = () => { unlockTtsAudio(); void loadTtsManifest(); };
   window.addEventListener("pointerdown", once, { once: true, capture: true });
   window.addEventListener("keydown", once, { once: true, capture: true });
+  // 改善ループ 52: 指の pointerdown は ブラウザの「タップ」に ならない（HTML の きまりでは 指を はなした とき）。音を けした ままの
+  // 再生は それでも せいこう するので「もう ゆるされた」と おもい、つぎの 声が とめられる おそれが ある → さいしょの click で もういちど
+  const onClick = () => {
+    if (!current) { unlocked = false; unlockTtsAudio(); }
+    window.removeEventListener("click", onClick, true);
+  };
+  window.addEventListener("click", onClick, true);
 }
 
 /** いま ならして いる 声を とめる */

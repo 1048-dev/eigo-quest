@@ -48,6 +48,19 @@ export function findForgettingLessons(
   return out.sort((a, b) => a.avgRetrievability - b.avgRetrievability);
 }
 
+/**
+ * 改善ループ 52: 「きょう 出すか」は 子どもと 日で きまる（1つめの 数だけ）。まえは マップを ひらく たびに 60% で きめなおして いたので、
+ * なんども マップに もどる 日は ほぼ かならず 出て、「毎回 出さない」に なって いなかった
+ */
+export function dayRng(seed: number): () => number {
+  let first = true;
+  return () => {
+    if (!first) return Math.random();
+    first = false;
+    return (seed % 1000) / 1000;
+  };
+}
+
 export function decideTreasureAlert(args: {
   candidates: AlertCandidate[];
   alreadyOfferedToday: boolean;
