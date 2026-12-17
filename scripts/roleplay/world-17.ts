@@ -392,7 +392,7 @@ export const WORLD_17: LessonRolePlay[] = [
     ]),
     T("My dream is to go to space. What's your biggest dream?", "ぼくの ゆめは うちゅうに いく こと。きみの いちばん おおきな ゆめは？", [
       ["My dream is to be happy!", "わたしの ゆめは しあわせに なる こと！", "That's the best dream!", "それは さいこうの ゆめ だね！"],
-      ["My dream is to make many friends.", "わたしの ゆめは ともだちを たくさん つくる こと。", "Me too! Let's be friends forever!", "ぼくも！ ずっと ともだち でいようね！"],
+      ["My dream is to make many friends.", "わたしの ゆめは ともだちを たくさん つくる こと。", "Wonderful! Let's be friends forever!", "すばらしい！ ずっと ともだち でいようね！"],
     ]),
   ], ["Let's make our dreams come true!", "ゆめを かなえようね！"]),
 

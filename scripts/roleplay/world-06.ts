@@ -531,7 +531,7 @@ export const WORLD_06: LessonRolePlay[] = [
       ["I go to the gym.", "たいいくかんへ いく。", "Basketball! Cool!", "バスケ！ かっこいい！"],
     ]),
     T("I like lunchtime best! How about you?", "ぼくは きゅうしょくの じかんが いちばん すき！ きみは？", [
-      ["I like P.E. best!", "たいいくが いちばん すき！", "Me too! Running is fun!", "ぼくも！ はしるの たのしい！"],
+      ["I like P.E. best!", "たいいくが いちばん すき！", "Cool! Running is fun!", "かっこいい！ はしるの たのしいよね！"],
       ["I like lunchtime, too!", "おなじ！ きゅうしょくの じかんが すき！", "Yay! Lunch buddies!", "やった！ きゅうしょく なかま！"],
     ]),
   ], ["What a fun school day!", "たのしい がっこうの 1にちだね！"]),

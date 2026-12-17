@@ -254,7 +254,7 @@ export const WORLD_12: LessonRolePlay[] = [
   L(341, "haru", [
     T("Junior high kids are busy! What time do you get up?", "ちゅうがくせいは いそがしいんだ！ きみは なんじに おきる？", [
       ["I get up at six thirty.", "6じはんに おきるよ。", "Wow, early!", "わあ、はやいね！"],
-      ["I get up at seven.", "7じに おきるよ。", "Me too!", "ぼくも！"],
+      ["I get up at seven.", "7じに おきるよ。", "That's a nice time!", "ちょうど いい じかんだね！"],
     ]),
     T("What time do you eat breakfast?", "なんじに あさごはんを たべる？", [
       ["I eat breakfast at seven.", "7じに あさごはんを たべるよ。", "Nice! Breakfast is important!", "いいね！ あさごはんは だいじ！"],
@@ -672,7 +672,7 @@ export const WORLD_12: LessonRolePlay[] = [
 
   L(358, "riko", [
     T("Look at our photo album! What's your best memory?", "わたしたちの アルバムを みて！ いちばんの おもいでは なに？", [
-      ["My best memory is camp.", "いちばんの おもいでは キャンプ。", "Me too! Camp was so fun!", "わたしも！ キャンプ、たのしかったね！"],
+      ["My best memory is camp.", "いちばんの おもいでは キャンプ。", "Yes! Camp was so fun!", "そう！ キャンプ、たのしかったね！"],
       ["My best memory is sports day.", "いちばんの おもいでは うんどうかい。", "Yes! You ran so fast!", "そう！ とても はやく はしったね！"],
       ["My best memory is the school festival.", "いちばんの おもいでは がくえんさい。", "Yes! The stage show was great!", "そう！ ステージショー、すてきだったね！"],
     ]),

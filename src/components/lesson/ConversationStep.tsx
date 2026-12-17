@@ -32,9 +32,12 @@ export const NAME_JA: Record<ConversationCharacter, string> = { haru: "ハル", 
 /**
  * 改善ループ 37: 「ばめん」は まえの ステップで きいた かいわの もの なので、はなす あいてで ない 子の 名まえが 入って いる ことが ある
  * （「おみせの 人は ビリモ」なのに ハルが てんいん・「リコの はっぴょう」なのに ハル）→ その ときは 出さない（めあてに あいてが 書いて ある）
+ * 改善ループ 38: 「パンやさんは エマせんせい」「ピポを あんない」「エマ先生と ビデオ通話」も おなじ（はなすのは ハルたち）。
+ * エマ先生の 話を する だけ（「エマせんせいの かぎを さがそう」など）は そのまま 出す
  */
+const OTHER_SPEAKER = /ピポ|エマ(?:せんせい|先生)(?:と|が(?! ?いいました)|の (?:めいっこ|ごっこ|たんじょうび)|）)/;
 export const sceneFits = (sceneJa: string, character: ConversationCharacter) =>
-  !Object.values(NAME_JA).some((n) => n !== NAME_JA[character] && sceneJa.includes(n));
+  !OTHER_SPEAKER.test(sceneJa) && !Object.values(NAME_JA).some((n) => n !== NAME_JA[character] && sceneJa.includes(n));
 
 /** お手本を 読む とき:〇〇 を ぬく（「I'm 〇〇.」→「I'm.」） */
 const spokenModel = (en: string) => en.split(NAME_SLOT).join("").replace(/\s+([.!?,])/g, "$1");
