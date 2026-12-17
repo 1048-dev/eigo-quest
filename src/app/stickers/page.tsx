@@ -83,11 +83,12 @@ export default function StickersPage() {
       )}
       {worlds.map((w) => {
         const start = (w - 1) * PER_WORLD + 1;
-        const slots = Array.from({ length: PER_WORLD }, (_, i) => start + i);
+        // 改善ループ 60: シールが ある レッスンまで（ワールド27 は 781〜800。まえは 801〜810 が クリアしても ずっと「まだ」で、数は 30/30）
+        const slots = Array.from({ length: PER_WORLD }, (_, i) => start + i).filter((n) => n <= VARIETY_LAST_LESSON);
         const have = slots.filter((n) => cleared.has(n)).length;
         return (
           <section key={w} className="card p-4" aria-label={`ワールド${w} の シール`}>
-            <h2 className="font-title text-base text-[var(--gold-dark)]">ワールド{w}：{worldName(w, kana)}<span className="ml-2 text-xs text-[var(--ink-2)]">{have}/{PER_WORLD}</span></h2>
+            <h2 className="font-title text-base text-[var(--gold-dark)]">ワールド{w}：{worldName(w, kana)}<span className="ml-2 text-xs text-[var(--ink-2)]">{have}/{slots.length}</span></h2>
             <ul className="mt-3 grid grid-cols-5 gap-2 sm:grid-cols-6">
               {slots.map((n) => {
                 const s = byLesson.get(n);

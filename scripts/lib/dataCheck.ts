@@ -324,7 +324,8 @@ export function testProblems(v: TestVariant, now = new Date("2026-11-27T09:00:00
       const allowed = typesFor(it, v.arenaMode === "SPEAKING" || v.arenaMode === "MIXED");
       const modeOk = v.arenaMode === "LISTENING" ? LISTENING_TYPES.has(q.type) : v.arenaMode === "WRITING" ? q.type === "spell" || q.type === "expression_choose" : v.arenaMode === "SPEAKING" ? q.type === "speak" : true;
       // モードに あう 形式が ない 項目（PHONICS の スピーキングなど）は ふつうの 形式に もどる
-      const fallback = !modeOk && !allowed.some((t) => (v.arenaMode === "LISTENING" ? LISTENING_TYPES.has(t) : v.arenaMode === "WRITING" ? t === "spell" || t === "expression_choose" : t === "speak")) && typesFor(it, false).includes(q.type);
+      // 改善ループ 60: リスニング・ひっきの アリーナは、あう 項目だけを えらぶので もどらない
+      const fallback = !modeOk && v.arenaMode !== "LISTENING" && v.arenaMode !== "WRITING" && !allowed.some((t) => (v.arenaMode === "LISTENING" ? LISTENING_TYPES.has(t) : v.arenaMode === "WRITING" ? t === "spell" || t === "expression_choose" : t === "speak")) && typesFor(it, false).includes(q.type);
       if (!modeOk && !fallback) out.push(`${where} ${q.id}: ${v.arenaMode} に ${q.type}`);
     }
     out.push(...questionProblems(q, where));

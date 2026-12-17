@@ -206,6 +206,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
             <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>
           )}
           {result.unlocksLesson && <p className="mt-2 font-bold">🔓 Lesson {result.unlocksLesson} がひらいた！</p>}
+          {/* 改善ループ 60: ボスで アリーナも ひらくのに、どこにも 出なかった（はじめて ひらく L30 の 子は きづかない） */}
+          {kind === "BOSS" && result.unlocksLesson && !offline && <p className="mt-1 font-bold">🏟️ あたらしい ふくしゅうアリーナも ひらいた！</p>}
           {offline && <div className="mt-3"><OfflineNote show note="こんかいの きろくと コインは のこらないよ" /></div>}
         </div>
 

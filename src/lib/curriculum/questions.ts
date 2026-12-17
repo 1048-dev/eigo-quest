@@ -999,10 +999,33 @@ function onlyFresh(list: readonly LearningItemDef[], used: Set<string>): Learnin
   });
 }
 
+/** アリーナの モードに あう 形式（ミックス・はつおんは きまりなし） */
+const MODE_TYPES: Partial<Record<ArenaMode, readonly QuestionType[]>> = {
+  LISTENING: ["listen_choose", "tpr_reflex", "phonics_sound"],
+  WRITING: ["spell", "expression_choose"],
+};
+
+/** じゅんばんを かえずに count こ えらぶ。wanted に あう ものを（あるだけ）半分 いじょう 入れる */
+function atLeastHalf(ranked: readonly LearningItemDef[], count: number, wanted: (i: LearningItemDef) => boolean): LearningItemDef[] {
+  const must = new Set(ranked.filter(wanted).slice(0, Math.ceil(count / 2)));
+  let rest = count - must.size;
+  return ranked.filter((i) => must.has(i) || rest-- > 0);
+}
+
 export function buildTestQuestions(a: AssessmentDef, o: BuildTestOptions): Question[] {
   const rng = seededRng(o.seed);
   const pool = itemsInRange(a.rangeStart, a.rangeEnd);
   const allowSpeak = o.arenaMode === "SPEAKING" || o.arenaMode === "MIXED";
+  // run19 P1: テストを うける 子の 段階は 範囲の さいごの レッスンで きめる（ボス 1〜390 は 2年生の テスト）。
+  // タイプ（spell）は 1・2年は なし、3・4年は アリーナの「ひっき」（れんしゅう）だけ。まとめ・ボスの 合否を つづりで きめない
+  const opts: TypesForOptions = { band: gradeBand(a.rangeEnd), practice: o.arenaMode === "WRITING" };
+  // 改善ループ 60: モードに あう 項目から えらぶ。まえは ぜんぶの 項目から えらんで いたので、「ひっき」の 12もんの うち
+  // 書く もんだいは 1つ くらい（のこりは きく・めいれい・フォニックス）、「リスニング」の 4つに 1つは きく もんだいで なかった
+  const fit = a.kind === "ARENA" && o.arenaMode ? MODE_TYPES[o.arenaMode] : undefined;
+  const fits = fit ? pool.filter((i) => typesFor(i, false, opts).some((t) => fit.includes(t))) : pool;
+  const from = fits.length >= a.questionCount ? fits : pool;
+  const canSpell = (i: LearningItemDef) => typesFor(i, false, opts).includes("spell");
+  const take = (ranked: LearningItemDef[]) => (o.arenaMode === "WRITING" ? atLeastHalf(ranked, a.questionCount, canSpell) : ranked.slice(0, a.questionCount));
 
   let chosen: LearningItemDef[];
   if (o.fixedItemIds?.length) {
@@ -1011,32 +1034,29 @@ export function buildTestQuestions(a: AssessmentDef, o: BuildTestOptions): Quest
     chosen = askedItems(pool, o.askedKeys, o.askedKeys!.length)!.slice(0, a.questionCount);
   } else if (a.kind === "ARENA" && (o.memories || o.askedKeys?.length)) {
     // えらぶ ときに つかう 乱数の 数は 記憶に よらない（1項目 1こ）→ 問題だけ 入れかえても、選択肢の ならびは 出題と おなじ
-    const picked = pickArenaItems(pool, o.memories ?? new Map(), a.questionCount, o.now ?? new Date(), rng);
+    const picked = take(pickArenaItems(from, o.memories ?? new Map(), from.length, o.now ?? new Date(), rng));
     chosen = askedItems(pool, o.askedKeys, picked.length) ?? picked;
   } else {
     // 範囲内の各レッスンから均等に、学校頻出項目を優先して抽出
-    const lessons = [...new Set(pool.map((i) => i.lessonNo))];
+    const lessons = [...new Set(from.map((i) => i.lessonNo))];
     const perLesson = Math.max(1, Math.ceil(a.questionCount / lessons.length));
     const used = new Set<string>();
     chosen = lessons.flatMap((n) => {
-      const li = pool.filter((i) => i.lessonNo === n);
+      const li = from.filter((i) => i.lessonNo === n);
       const core = shuffle(li.filter((i) => i.schoolCore), rng);
       const rest = shuffle(li.filter((i) => !i.schoolCore), rng);
       const out: LearningItemDef[] = [];
       for (const i of [...core, ...rest]) if (out.length < perLesson) out.push(...onlyFresh([i], used));
       return out;
     });
-    chosen = shuffle(chosen, rng).slice(0, a.questionCount);
+    chosen = take(shuffle(chosen, rng));
   }
 
-  // run19 P1: テストを うける 子の 段階は 範囲の さいごの レッスンで きめる（ボス 1〜390 は 2年生の テスト）。
-  // タイプ（spell）は 1・2年は なし、3・4年は アリーナの「ひっき」（れんしゅう）だけ。まとめ・ボスの 合否を つづりで きめない
-  const band = gradeBand(a.rangeEnd);
-  const opts: TypesForOptions = { band, practice: o.arenaMode === "WRITING" };
   return chosen.map((item, idx) => {
     let types = typesFor(item, allowSpeak, opts);
-    if (o.arenaMode === "LISTENING") types = types.filter((t) => ["listen_choose", "tpr_reflex", "phonics_sound"].includes(t));
-    if (o.arenaMode === "WRITING") types = types.filter((t) => t === "spell" || t === "expression_choose");
+    const modeTypes = o.arenaMode && MODE_TYPES[o.arenaMode];
+    if (modeTypes) types = types.filter((t) => modeTypes.includes(t));
+    if (o.arenaMode === "WRITING" && types.includes("spell")) types = ["spell"]; // 改善ループ 60: 書ける ものは 書く
     if (o.arenaMode === "SPEAKING") types = ["speak"];
     // モードに あう 形式が ない（リスニングで 学校の 表現 など）→ ふつうの 形式。リスニングの ときは タイプに しない
     if (types.length === 0) types = typesFor(item, false, opts).filter((t) => o.arenaMode !== "LISTENING" || t !== "spell");
