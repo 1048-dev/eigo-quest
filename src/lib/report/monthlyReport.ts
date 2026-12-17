@@ -15,7 +15,7 @@ import { getItem, getLesson, TOTAL_LESSONS } from "@/lib/curriculum";
 import { levelOfLesson, monthPackOfLesson, schoolGradeCompleted, stageDef, stageOfLesson, type MonthPack } from "@/lib/curriculum/stages";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
 import { currentStreak } from "@/lib/domain/coins";
-import { localDate } from "@/lib/domain/dates";
+import { daysBetween, localDate } from "@/lib/domain/dates";
 import { SKILL_LABELS_JA, weakSkillsOf, type MasteryResult } from "@/lib/domain/mastery";
 import { SKILLS, type Skill } from "@/lib/domain/types";
 import { learnedBetween, type LearnedWords } from "./learnedWords";
@@ -227,22 +227,47 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
     nextLessonNo: next,
     nextTopics,
     nextPhonics: phonics,
-    commentJa: commentFor(summary, weakSkills[0]?.labelJa ?? null),
+    commentJa: commentFor(summary, weakSkills[0]?.labelJa ?? null, monthSpan(month, localDate(now), [...completedLessons.values()], studyDays)),
   };
 }
 
-/** 保護者への ひとこと（数字から決める。ほめる → 次の一歩の順） */
-export function commentFor(s: Pick<ReportSummary, "lessonsThisMonth" | "studyDaysThisMonth" | "streakDays" | "lessonsDone" | "totalLessons">, weakestLabel: string | null): string {
+/** 月が はじまって すぐ（この日 まで）は、まだ レッスンが 0回でも「ありませんでした」と いわない */
+const MONTH_START_DAYS = 7;
+
+/**
+ * 改善ループ 58: その月に「学習できた 日」の 数。
+ *  - はじめの レッスンより まえ・これからの 日は かぞえない。きょう まだ して いなければ、きょうも かぞえない
+ *  - justStarted: その月が はじまった ばかり（いまの 月の 1〜7日）
+ */
+export function monthSpan(month: string, today: string, lessonDays: readonly string[], studyDays: ReadonlySet<string>): { days: number; justStarted: boolean } {
+  const ongoing = inMonth(today, month);
+  const lastDay = new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5)), 0)).getUTCDate();
+  const end = ongoing ? today : `${month}-${lastDay}`;
+  const first = lessonDays.reduce((a, b) => (b < a ? b : a), end);
+  const start = first > `${month}-01` ? first : `${month}-01`;
+  const days = daysBetween(start, end) + (ongoing && !studyDays.has(today) ? 0 : 1);
+  return { days: Math.max(0, days), justStarted: ongoing && Number(today.slice(8)) <= MONTH_START_DAYS };
+}
+
+/**
+ * 保護者への ひとこと（数字から決める。ほめる → 次の一歩の順）。
+ * 改善ループ 58: まえは 日数だけで きめたので、12/19 に はじめて まいにち した 子の 12月や、月の はじめの 子に「少しずつ」、
+ * 13日 れんぞくの 子の 1月1日に「この月はレッスンがありませんでした。…再開してみましょう」と 出た（「この1週間」は「ほぼ毎日」）→ 学習できた 日の うちの 割合も 見る
+ */
+export function commentFor(s: Pick<ReportSummary, "lessonsThisMonth" | "studyDaysThisMonth" | "streakDays" | "lessonsDone" | "totalLessons">, weakestLabel: string | null, span?: { days: number; justStarted: boolean }): string {
   if (s.lessonsDone >= s.totalLessons) return "すべてのレッスンを終えました。復習アリーナで、にがてな所をくり返すと、さらに定着します。";
   if (s.lessonsThisMonth === 0) {
     return s.lessonsDone === 0
       ? "まだレッスンを始めていません。1日1レッスン（25〜30分ほど）から、いっしょに始めてみましょう。"
       // 改善ループ 54: テストや復習だけの月（ボスに なんども 挑戦・アリーナ）も「レッスンがありませんでした。再開してみましょう」だった（週の ほうは ループ 50 で なおした）
       : s.studyDaysThisMonth > 0 ? `この月は、テストや復習に${s.studyDaysThisMonth}日取り組みました。習ったことを思い出す、大切な学習です。`
+      : span?.justStarted ? "新しい月が始まりました。この月のレッスンは、これからです。1日1レッスンを目安に進めていきましょう。"
       : "この月はレッスンがありませんでした。前に習ったことを忘れないうちに、1日1レッスンから再開してみましょう。";
   }
-  const praise = s.studyDaysThisMonth >= 20 ? "ほぼ毎日の学習、すばらしいです！"
-    : s.studyDaysThisMonth >= 10 ? "よいペースで続けられています。"
+  // 「この1週間」と おなじ めやす（7日の うち 5日・3日）
+  const rate = span && span.days > 0 ? s.studyDaysThisMonth / span.days : 0;
+  const praise = s.studyDaysThisMonth >= 20 || (s.studyDaysThisMonth >= 5 && rate >= 5 / 7) ? "ほぼ毎日の学習、すばらしいです！"
+    : s.studyDaysThisMonth >= 10 || (s.studyDaysThisMonth >= 3 && rate >= 3 / 7) ? "よいペースで続けられています。"
       : "少しずつ前に進んでいます。";
   const tip = weakestLabel ? `「${weakestLabel}」がまだ伸びしろです。1か月ワークブックや復習クエストで、お子さまといっしょに声に出して練習してみてください。` : "";
   return praise + tip;

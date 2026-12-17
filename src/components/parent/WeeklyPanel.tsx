@@ -43,7 +43,8 @@ export function WeeklyPanel({ week, newWords }: { week: WeeklyDigestView; newWor
       <div className="mt-2"><WeekStrip week={week} /></div>
       <p className="mt-2 text-sm">
         <span className="whitespace-nowrap font-black">レッスン {week.lessonsThisWeek}回</span>
-        <span className="whitespace-nowrap text-xs text-[var(--ink-2)]">（{trendJa(week.lessonsThisWeek, week.lessonsLastWeek)}）</span>
+        {/* 改善ループ 58: 登録した ばかりの お子さまに「0回（先週と同じ）」と 出て いた */}
+        {week.lessonsThisWeek + week.lessonsLastWeek > 0 && <span className="whitespace-nowrap text-xs text-[var(--ink-2)]">（{trendJa(week.lessonsThisWeek, week.lessonsLastWeek)}）</span>}
         <span className="whitespace-nowrap">・学習した日 <span className="font-black">{week.studyDaysThisWeek}日</span></span>
         {week.testsPassedThisWeek > 0 && <span className="whitespace-nowrap">・合格したテスト <span className="font-black">{week.testsPassedThisWeek}</span></span>}
       </p>

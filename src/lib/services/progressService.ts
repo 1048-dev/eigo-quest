@@ -61,6 +61,14 @@ export async function getStageMap(userId: string, now = new Date()) {
   return { ...map, arenas: listArenas(ASSESSMENTS, passedTests) };
 }
 
+/** 改善ループ 58: 「きょうの クエスト」が、いちど おちた 復習クエストか（ビリモが「一発クリアで30コイン」と いわない ため）。わからない ときは false */
+export async function questTried(userId: string, current: { type: string; status: string; assessmentId?: string } | null): Promise<boolean> {
+  if (current?.type !== "CHECK" || current.status !== "AVAILABLE" || !current.assessmentId) return false;
+  try {
+    return (await prisma.testAttempt.count({ where: { userId, assessmentId: current.assessmentId } })) > 0;
+  } catch { return false; }
+}
+
 // ---------------------------------------------------------------------------
 // 解答ログ → 記憶モデル更新
 // ---------------------------------------------------------------------------

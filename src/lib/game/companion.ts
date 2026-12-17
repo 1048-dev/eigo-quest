@@ -18,6 +18,8 @@ export interface CompanionInput {
   /** マップの現在ノード */
   current?: { type: "LESSON" | "CHECK" | "MINI" | "BOSS"; status: string; lessonNo: number } | null;
   hasTreasureAlert?: boolean;
+  /** 改善ループ 58: きょうの 復習クエストに いちど ちょうせんして、まだ ごうかく して いない（「1かいで クリア」の 30コインは もう ない） */
+  questTried?: boolean;
   /** 改善ループ 52: おうちの方の「1日の 回数」を つかいきった */
   dayDone?: boolean;
   /** ダッシュボード用: いちばん低い力 */
@@ -66,6 +68,9 @@ export function companionLine(i: CompanionInput): CompanionLine {
   }
   if (c?.type === "MINI") {
     return { mood: "cheer", text: k(`宝箱のまとめテストビリ！何回でもちょうせんできるから、こわくないビリ。`, `たからばこの まとめテストビリ！なんかいでも ちょうせん できるから、こわくないビリ。`) };
+  }
+  if (c?.type === "CHECK" && i.questTried) {
+    return { mood: "cheer", text: k(`Lesson ${c.lessonNo} の復習クエストにもう一度ちょうせんビリ！こんどはきっとできるビリ！`, `Lesson ${c.lessonNo} の ふくしゅうクエストに もういちど ちょうせんビリ！こんどは きっと できるビリ！`) };
   }
   if (c?.type === "CHECK") {
     return { mood: "cheer", text: k(`Lesson ${c.lessonNo} の復習クエストビリ！おぼえてるかな？一発クリアで30コイン、いちばんお得ビリ！`, `Lesson ${c.lessonNo} の ふくしゅうクエストビリ！おぼえてるかな？1かいで クリアすると 30コイン、いちばん おとくビリ！`) };

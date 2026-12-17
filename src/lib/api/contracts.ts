@@ -113,6 +113,8 @@ export const MapResponseSchema = z.object({
   planLocked: z.boolean().optional().catch(undefined),
   /** 改善ループ 52: おうちの方の「1日の 回数」を つかいきった（あたらしい レッスンは あした） */
   dayDone: z.boolean().optional().catch(undefined),
+  /** 改善ループ 58: 「きょうの クエスト」の 復習クエストに いちど ちょうせんして、まだ ごうかく して いない */
+  questTried: z.boolean().optional().catch(undefined),
 });
 export type MapResponse = z.output<typeof MapResponseSchema>;
 

@@ -119,6 +119,7 @@ export default function MapPage() {
     current: cur,
     hasTreasureAlert: !!alert?.alert,
     dayDone: data.dayDone,
+    questTried: data.questTried,
     hour: new Date().getHours(),
     kana,
   });

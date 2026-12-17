@@ -4,7 +4,7 @@ import { isAvatarCharacter } from "@/lib/domain/avatars";
 import { prisma } from "@/lib/db";
 import { currentStreak } from "@/lib/domain/coins";
 import { localDate } from "@/lib/domain/dates";
-import { getStageMap } from "@/lib/services/progressService";
+import { getStageMap, questTried } from "@/lib/services/progressService";
 import { checkDailyLessonLimit } from "@/lib/services/dailyLimit";
 import { jsonOk, withOffline } from "@/lib/api/server";
 import { offlineMap } from "@/lib/offline";
@@ -23,5 +23,6 @@ export const GET = withOffline("map", async () => {
     // 改善ループ 52: 0 ＝ まだ やって いない レッスン（きょうの 回数だけ 見る）。わからない ときは いままで どおり「しゅっぱつ！」
     checkDailyLessonLimit(userId, 0).catch(() => ({ ok: true as const })),
   ]);
-  return jsonOk({ nodes: map.nodes, current: map.current, arenas: map.arenas, user: user && { nickname: user.nickname, coins: user.coins, streakDays: currentStreak(user, localDate(new Date())), avatar: isAvatarCharacter(user.avatarCharacter) ? user.avatarCharacter : null }, learnerRef: learnerRefOf(learner), ...(access ? {} : { planLocked: true }), ...(limit.ok ? {} : { dayDone: true }) } satisfies MapResponse);
+  const tried = await questTried(userId, map.current);
+  return jsonOk({ nodes: map.nodes, current: map.current, arenas: map.arenas, user: user && { nickname: user.nickname, coins: user.coins, streakDays: currentStreak(user, localDate(new Date())), avatar: isAvatarCharacter(user.avatarCharacter) ? user.avatarCharacter : null }, learnerRef: learnerRefOf(learner), ...(access ? {} : { planLocked: true }), ...(limit.ok ? {} : { dayDone: true }), ...(tried ? { questTried: true } : {}) } satisfies MapResponse);
 }, () => offlineMap());
