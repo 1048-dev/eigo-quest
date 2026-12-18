@@ -19,7 +19,7 @@ import { daysBetween, localDate } from "@/lib/domain/dates";
 import { SKILL_LABELS_JA, weakSkillsOf, type MasteryResult } from "@/lib/domain/mastery";
 import { SKILLS, type Skill } from "@/lib/domain/types";
 import { learnedBetween, type LearnedWords } from "./learnedWords";
-import { countPassedTests } from "./weeklyDigest";
+import { countPassedTests, shortTopicJa } from "./weeklyDigest";
 import { WORLD_COUNT, worldName } from "@/lib/game/worlds";
 
 // ---------------------------------------------------------------------------
@@ -181,9 +181,12 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
     for (let n = next; n < next + planCount && n <= TOTAL_LESSONS; n++) {
       const l = getLesson(n);
       if (!l) continue;
-      if (!seenTopic.has(l.school.topic) && nextTopics.length < MAX_TOPICS) {
-        seenTopic.add(l.school.topic);
-        nextTopics.push({ lessonNo: n, topicJa: l.school.topic, titleJa: l.titleJa });
+      // 改善ループ 83: おうちの方の「この1週間」と おなじ 短い 単元名。まえは そのままで、PDF に 英文の 見出しと
+      // 「。」の あとの おはなしの 文（「にじの はしの 上で ゆうじょうフェスティバル。あおと あいいろが もどる」）まで 出て いた
+      const topicJa = shortTopicJa(l.school.topic);
+      if (!seenTopic.has(topicJa) && nextTopics.length < MAX_TOPICS) {
+        seenTopic.add(topicJa);
+        nextTopics.push({ lessonNo: n, topicJa, titleJa: l.titleJa });
       }
       for (const f of l.phonics.focus) if (!phonics.includes(f) && phonics.length < MAX_PHONICS) phonics.push(f);
     }

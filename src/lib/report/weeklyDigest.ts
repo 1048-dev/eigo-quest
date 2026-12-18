@@ -102,12 +102,15 @@ function weekdayOf(day: string): string {
  * 学校の 単元を 保護者向けに 短く する。
  *  - 「The wind is blowing.：いま おきている こと（…）」→ 英文の 見出し（ローマ字を ふくむ 前半）を のぞく
  *  - 「まとめ：わたしの 1しゅうかん…」は そのまま（前半が 日本語）
+ *  - 改善ループ 83: 前半に 日本語が ある もの（「5W1H のしつもん：Who ～?」「3にんしょう たんすうの -s：…」）も そのまま。
+ *    まえは 英字が 1つでも あると 前半を けして、のこりが「Who ～? / What ～?」と 英語 だけに なった（L351〜353・L362）
  *  - 2文め いこう（「。」の あと）は のぞく
  */
 export function shortTopicJa(topic: string): string {
   let t = topic.trim();
   const i = t.indexOf("：");
-  if (i > 0 && /[A-Za-z]/.test(t.slice(0, i))) t = t.slice(i + 1).trim();
+  const head = i > 0 ? t.slice(0, i) : "";
+  if (i > 0 && /[A-Za-z]/.test(head) && !/[\u3040-\u30ff\u4e00-\u9fff]/.test(head)) t = t.slice(i + 1).trim();
   const j = t.indexOf("。");
   if (j > 0) t = t.slice(0, j);
   return t || topic.trim();
