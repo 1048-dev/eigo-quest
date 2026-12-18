@@ -28,6 +28,21 @@ const negative = (w: readonly string[]) => w.some((x) => NEGATIVE.has(x));
 const SLOT_WORD = new RegExp(`${NAME_SLOT}[A-Za-z'’]*`, "g");
 const withoutSlot = (s: string) => s.replace(SLOT_WORD, " ").replace(/\s+([.!?,])/g, "$1");
 
+/**
+ * 改善ループ 85: 🎤 で きこえた とおりの 文を ふきだしに 出す ときの 見た目だけ ととのえる。
+ * 認識は「hello i'm ken」の ように 小文字・おわりの 「.」なしで かえる ことが ある → 文の はじめと I を 大文字・おわりに「.」。
+ * ことばは かえない（英字 だけの 文。日本語が まざる ときは そのまま）。
+ */
+export function tidySpoken(raw: string): string {
+  const s = raw.trim().replace(/\s+/g, " ");
+  if (!s || !/^[A-Za-z0-9 '’,.!?-]+$/.test(s)) return s;
+  const t = s
+    .replace(/\bi(?=$|[\s,.!?]|['’](?:m|ll|ve|d)\b)/g, "I")
+    .replace(/^[a-z]/, (c) => c.toUpperCase());
+  if (/[.!?]$/.test(t)) return t;
+  return /^(?:what|where|when|who|whose|which|why|how|do|does|did|are|can|could|will|would|may|shall|have|has)\b/i.test(t) ? `${t}?` : `${t}.`;
+}
+
 export function pickHeard(options: readonly string[], transcripts: readonly string[]): HeardPick {
   const first = transcripts.find((t) => t.trim()) ?? "";
   const words = options.map((o) => speechWords(withoutSlot(o)));

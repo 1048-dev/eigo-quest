@@ -17,7 +17,7 @@ import {
   type ConversationCharacter, type ConversationTurn,
 } from "@/lib/conversation/engine";
 import { NAME_SLOT, buildRolePlay } from "@/lib/conversation/roleplay";
-import { pickHeard } from "@/lib/conversation/heard";
+import { pickHeard, tidySpoken } from "@/lib/conversation/heard";
 import { oneVoice, prefetchSpeech, speakSentences, stopSpeech, type VoiceGroup } from "@/lib/speech/tts";
 import { speechSentences } from "@/lib/speech/voice";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
@@ -292,7 +292,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     listenRef.current = null;
     setListening(false);
     setInterim("");
-    if (o.kind === "heard" && o.transcript && !incomplete) { setMicTries(0); setNeedSlot(false); void send(o.transcript); return; }
+    if (o.kind === "heard" && o.transcript && !incomplete) { setMicTries(0); setNeedSlot(false); void send(tidySpoken(o.transcript)); return; }
     // 改善ループ 45: 電話・ロックで きれた → なにも なかった ことに（もどったら 🎤 を もういちど おせる）
     if (o.kind === "away") return;
     // 改善ループ 9:「I'm 〇〇.」の 〇〇（なまえ・こたえ）を いわなかった → 「きこえなかった」では なく 〇〇 を いれてと いう（お手本は よまない）

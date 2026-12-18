@@ -5,6 +5,22 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { z } from "zod";
 import { apiGet, apiRequest, isUnreachable } from "@/lib/api/client";
+import { tidySpoken } from "@/lib/conversation/heard";
+
+describe("かいわの 🎤 で きこえた 文の 見た目", () => {
+  it("文の はじめ・I を 大文字・おわりに「.」か「?」", () => {
+    expect(tidySpoken("hello i'm ken")).toBe("Hello I'm ken.");
+    expect(tidySpoken("i want to thank my grandpa")).toBe("I want to thank my grandpa.");
+    expect(tidySpoken("i like it and i'll play")).toBe("I like it and I'll play.");
+    expect(tidySpoken("what is it")).toBe("What is it?");
+    expect(tidySpoken("We visited a big castle.")).toBe("We visited a big castle.");
+  });
+  it("ことばは かえない（hi・ink は そのまま）・日本語が あれば そのまま", () => {
+    expect(tidySpoken("hi it is ink")).toBe("Hi it is ink.");
+    expect(tidySpoken("いぬ dog")).toBe("いぬ dog");
+    expect(tidySpoken("  ")).toBe("");
+  });
+});
 
 afterEach(() => { vi.unstubAllGlobals(); });
 
