@@ -483,7 +483,7 @@ export const WORLD_33: LessonRolePlay[] = [
     ]),
     T("Every class is on the playground now. What should we ask the teachers?", "どの クラスも こうていに でたよ。せんせいたちに なんて きく？", [
       ["Is everyone here?", "みんな いますか？", "The teachers are counting now.", "せんせいたちが いま かぞえてるよ。"],
-      ["Teachers, is everyone here?", "せんせいたち、みんな いますか？", "Let's wait for their answer.", "こたえを まとう。"],
+      ["Teachers, is everyone here?", "せんせいたち、みんな いますか？", "Let's wait for their answer.", "こたえを まって みよう。"],
     ]),
     T("Now let's switch! You're a teacher, and I'm the host. Is everyone here?", "こんどは こうたい！ きみが せんせいで、ぼくが しかい。みんな いますか？", [
       ["Yes, everyone is here!", "はい、みんな います！", "Wonderful! Look, the fourth window of the Safety Lantern is shining!", "すばらしい！ みて、セーフティ・ランタンの 4つめの まどが ひかってる！"],

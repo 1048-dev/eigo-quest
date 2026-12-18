@@ -8,7 +8,6 @@ const w = (n: number) => readFileSync(`content/curriculum/worlds/world-${String(
 describe("かなで よみまちがえる 日本語", () => {
   const cases: [number, string, string][] = [
     // [world, もう ない 文, いまの 文]
-    [7, "7がつ なのか", "たんじょうびは 7がつ 7にち。"], // なのか ＝「〜なのか？」と よめる（L187）
     [13, "もぞもぞ。すを つくるよ。", "クモの すを つくるよ。"], // す ＝ 巣・酢（L368）
     [14, "パン、よし！かった！", "ぼくたちの かち！"], // かった ＝ 買った（かいもの の 場面。L395）
     [14, "calf（こうし）", "calf（うしの あかちゃん）"], // こうし ＝ 先生・格子（L398）
@@ -33,6 +32,17 @@ describe("かなで よみまちがえる 日本語", () => {
     const t = w(n);
     expect(t).not.toContain(gone);
     expect(t).toContain(now);
+  });
+
+  it("ロールプレイの なおしは 台本（scripts/roleplay）にも（L579・L580・L980・L1002）", () => {
+    const rp = (n: number) => readFileSync(`scripts/roleplay/world-${n}.ts`, "utf8");
+    expect(rp(20)).not.toContain("ゆきの ぞう");
+    expect(rp(33)).toContain("こたえを まって みよう。");
+    expect(rp(34)).toContain("ひざしが まぶしいんです。");
+  });
+
+  it("ひづけの とくべつな よみ（7がつ なのか）は きまりどおり のこす（L187）", () => {
+    expect(w(7)).toContain("たんじょうびは 7がつ なのか。");
   });
 
   it("crust の ちかく は「ちかい」では ないと 1回 いう（L962）", () => {

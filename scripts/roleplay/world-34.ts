@@ -287,7 +287,7 @@ export const WORLD_34: LessonRolePlay[] = [
     ]),
     T("Oh, the sun is very bright now. What else can I do?", "あら、ひざしが とても まぶしく なりましたね。ほかに なにを しましょうか？", [
       ["Would you mind closing the curtains?", "カーテンを しめて もらえますか？", "Not at all. There you go.", "もちろん。どうぞ。"],
-      ["Would you mind closing the curtains? The sun is in my eyes.", "カーテンを しめて もらえますか？ ひが めに はいるんです。", "Not at all. Is that better?", "もちろん。これで どうですか？"],
+      ["Would you mind closing the curtains? The sun is in my eyes.", "カーテンを しめて もらえますか？ ひざしが まぶしいんです。", "Not at all. Is that better?", "もちろん。これで どうですか？"],
     ]),
     T("Now let's switch! You're Mr. Lee, and I'm the guest. Would you mind opening the window?", "こんどは こうたい！ きみが リーさんで、わたしが おきゃくさん。まどを あけて もらえますか？", [
       ["No, not at all. There you go.", "ええ、もちろん。どうぞ。", "Thank you! Ah, fresh air!", "ありがとう！ ああ、きもちいい くうき！"],

@@ -212,7 +212,7 @@ export const WORLD_20: LessonRolePlay[] = [
     ]),
     T("Will there be snow, too?", "ゆきも あるかな？", [
       ["Yes! There will be snow bears!", "うん！ ゆきの くまが あるよ！", "Snow bears? So cute!", "ゆきの くま？ かわいい！"],
-      ["Yes! There will be snow sculptures!", "うん！ ゆきの ぞうが あるよ！", "I want to see them!", "みて みたい！"],
+      ["Yes! There will be snow sculptures!", "うん！ ゆきの ちょうこくが あるよ！", "I want to see them!", "みて みたい！"],
     ]),
     T("What will the weather be like?", "てんきは どう なるかな？", [
       ["It will be very cold.", "すごく さむく なるよ。", "Oh no! I don't like the cold!", "えー！ さむいのは にがて！"],
@@ -243,7 +243,7 @@ export const WORLD_20: LessonRolePlay[] = [
     ]),
     T("And the winter light festival? What will there be?", "ふゆの ひかりの おまつりは？ なにが あるの？", [
       ["There will be lights all over the town.", "まちじゅうに あかりが ともるよ。", "So bright!", "すごく あかるい！"],
-      ["There will be snow sculptures!", "ゆきの ぞうが あるよ！", "Snow sculptures! So cool!", "ゆきの ぞう！ かっこいい！"],
+      ["There will be snow sculptures!", "ゆきの ちょうこくが あるよ！", "Snow sculptures! So cool!", "ゆきの ちょうこく！ かっこいい！"],
     ]),
     T("That was a great show! What do you say to everyone?", "すてきな ショー だったね！ みんなに なんて いう？", [
       ["Thank you for listening!", "きいて くれて ありがとう！", "Everyone is clapping!", "みんな はくしゅ してるよ！"],
