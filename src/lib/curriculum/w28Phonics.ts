@@ -127,7 +127,10 @@ export function loanWhy(q: LoanQuestion): string {
   const rule: Record<LoanRule, string> = {
     shi: "「し」は si では なく shi と かく。",
     tsu: "「つ」は tu では なく tsu と かく。",
-    fu: "「ふ」は hu では なく fu と かく。",
+    // 改善ループ 73: tofu の まちがい toufu（のばす おと）も 解説に（L816・L820 の 問題で toufu が ならぶ）
+    fu: q.word === "tofu"
+      ? "「ふ」は hu では なく fu と かく。のばす おと（とう）は u を かかずに to と かく。"
+      : "「ふ」は hu では なく fu と かく。",
     ji: q.answer.includes("ja") ? "「じゃ」は zya・jya では なく ja と かく。" : "「じ」は zi では なく ji と かく。",
     m: "p の まえの「ん」は n では なく m と かく（tempura）。",
     long: `のばす おと（${q.word === "judo" ? "じゅう・どう" : "とう"}）は u を かかずに みじかく かく。`,

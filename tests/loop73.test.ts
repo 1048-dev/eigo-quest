@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { forSinceOf, forSinceWhy } from "@/lib/curriculum/w27Phonics";
+import { loanOf, loanWhy } from "@/lib/curriculum/w28Phonics";
 
 // 改善ループ 73: for／since の 解説（L791〜809）。内容レビュー findings-27 の L807・L809 の しらせ
 describe("for／since の 解説", () => {
@@ -16,5 +17,15 @@ describe("for／since の 解説", () => {
     expect(w).not.toContain("I've ～ の 文");
     expect(w).toContain("I've・has");
     expect(forSinceWhy(forSinceOf("since yesterday")!)).toContain("from は「ずっと 〜して いる」の 文");
+  });
+});
+
+// 改善ループ 73: L816 tofu の つづりの 問題。まちがいの toufu（のばす おと）が 解説に なかった
+describe("tofu の 解説", () => {
+  it("toufu が まちがいの わけ（のばす おと）も いう", () => {
+    const q = loanOf("tofu")!;
+    expect(q.wrong).toContain("toufu");
+    expect(loanWhy(q)).toContain("u を かかずに to");
+    expect(loanWhy(loanOf("futon")!)).not.toContain("のばす おと");
   });
 });
