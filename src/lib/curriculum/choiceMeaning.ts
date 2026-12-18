@@ -66,6 +66,9 @@ const SYNONYM_GROUPS: readonly (readonly string[])[] = [
   // まちがいとして 出ていた。先生は おなじ レッスンで「Same story, two ways!」と 2つを おなじ いみと おしえて いる
   ["hewasscaredsoheranaway", "heranawaybecausehewasscared"],
   ["かれはこわかっただからにげたんだ", "かれはこわかったからにげたんだ"],
+  // 改善ループ 80: L1115 で weather report（天気予報）の いみの 問題に forecast の「よほう」が まちがいとして 出ていた。
+  // 天気の はなしの なかでは 子どもには おなじ（どちらを えらんでも まちがいと いえない）
+  ["天気予報", "てんきよほう", "よほう", "予報"],
 ];
 
 /** 文の おわりの ことば（「かにだよ。」と「かに？」は 語尾 だけ ちがう おなじ ことば） */
