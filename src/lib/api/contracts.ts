@@ -341,6 +341,8 @@ export const TestSubmitResponseSchema = z.object({
   })),
   reward: RewardSchema,
   unlocksLesson: z.number().nullable().catch(null),
+  /** 改善ループ 89: まえにも ごうかくして いた（unlocksLesson は もう ひらいて いる・「ひらいた！」と いわない） */
+  alreadyPassed: z.boolean().optional().catch(undefined),
   /** ok:false の 理由（"OTHER_CHILD" = はじめた 子と ちがう 子が えらばれて いる） */
   code: z.string().optional().catch(undefined),
   dayDone: z.boolean().optional().catch(undefined),

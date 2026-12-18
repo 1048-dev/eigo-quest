@@ -35,6 +35,7 @@ export const POST = withOffline<{ params: Promise<{ assessmentId: string }> }>("
     feedback: r.feedback.map((f) => ({ questionId: f.questionId, correct: f.correct, verdict: f.verdict, feedbackJa: f.feedbackJa, explanationJa: f.explanationJa, correctAnswer: f.correctAnswer })),
     reward: publicReward(mergeRewards(r.reward, r.streakReward)),
     unlocksLesson: r.unlocksLesson,
+    alreadyPassed: r.alreadyPassed,
     trial: learner.kind !== "child",
   } satisfies TestSubmitResponse);
 }, async (req, { params }) => {

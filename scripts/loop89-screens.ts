@@ -74,6 +74,9 @@ async function main() {
       const { parent, api } = await family("a");
       // 54 クリアずみの レッスン 5 を もういちど（ミオ・1年・L5 まで・mini-1-5 ごうかくずみ）
       const mio = await kid(parent.id, "ミオ", 1, 5);
+      // ほんとうの 子と おなじ: はじめての クリアで かいわの +5 は もう もらった・きょうは もう べんきょうした（れんぞくの コインなし）
+      await db.coinLedger.createMany({ data: [1, 2, 3, 4, 5].map((n) => ({ userId: mio.id, amount: 5, reason: "CONVERSATION_FINISHED" as const, multiplier: 1, refType: "conversation", refId: `${n}`, idempotencyKey: `${mio.id}:conversation:${n}:CONVERSATION_FINISHED:0` })) });
+      await db.user.update({ where: { id: mio.id }, data: { lastStudyDate: day(0) } });
       await api.post(`/api/children/${mio.id}/select`, { data: {} });
       {
         const before = (await db.user.findUnique({ where: { id: mio.id } }))!.coins;
@@ -117,9 +120,12 @@ async function main() {
         check(!/つぎのレッスンへ/.test(text), `52 1日 1回:「つぎのレッスンへ」${/つぎのレッスンへ/.test(text) ? "出た" : "出ない"}`);
         await page.screenshot({ path: path.join(OUT, "daylimit-result.png"), fullPage: true });
         await page.goto(`${server.base}/map`, { waitUntil: "domcontentloaded" });
-        const wait = await page.getByText(/あしたまで/).first().waitFor({ timeout: 60_000 }).then(() => true, () => false);
-        const go = await page.getByRole("link", { name: "しゅっぱつ！" }).count();
-        check(wait && go === 0, `52 1日 1回: マップが「あしたまで まってね」${wait ? "あり" : "なし"}・「しゅっぱつ！」${go}`);
+        await page.getByText("きょうの クエスト").first().waitFor({ timeout: 60_000 }).catch(() => {});
+        // ふくしゅうクエスト（テスト）は 1日の 回数に かぞえない → 「しゅっぱつ！」が あれば テストへ。あたらしい レッスンへ さそわない
+        const quest = (await page.locator("p:text(\"きょうの クエスト\")").locator("xpath=../..").innerText().catch(() => "")).replace(/\s+/g, " ");
+        const toLesson = await page.locator("a[href^=\"/lesson/\"]").evaluateAll((as) => as.filter((a) => /しゅっぱつ/.test(a.textContent ?? "")).length);
+        const waitShown = await page.getByText(/あしたまで/).count();
+        check(toLesson === 0 && (waitShown > 0 || /ふくしゅう/.test(quest)), `52 1日 1回: マップの きょうの クエスト「${quest.slice(0, 60)}」・あたらしい レッスンへの「しゅっぱつ！」${toLesson}・「あしたまで」${waitShown}`);
         const r7 = await api.get("/api/lessons/7");
         const t7 = await r7.text();
         check(/DAILY_LIMIT/.test(t7), `52 /api/lessons/7 → ${r7.status()}・DAILY_LIMIT ${/DAILY_LIMIT/.test(t7) ? "あり" : "なし"}`);

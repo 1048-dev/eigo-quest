@@ -292,7 +292,8 @@ export async function submitTest(
         kind: a.kind, passed: sent.passed, score: sent.score, isFirstAttempt: sent.isFirstAttempt, alreadyPassed: false,
         arenaPlaysToday: sent.coinsAwarded >= COIN_RULES.arenaPlay ? 0 : COIN_RULES.arenaFullRewardPlaysPerDay, viaTreasureAlert: a.kind === "TREASURE",
       });
-      return { ok: true as const, score: sent.score, passed: sent.passed, passRate: a.passRate, feedback, reward, streakReward: await sentStreakReward(tx, userId, sent.takenOn, sent.createdAt), unlocksLesson: await opens(sent.passed) };
+      return { ok: true as const, score: sent.score, passed: sent.passed, passRate: a.passRate, feedback, reward, streakReward: await sentStreakReward(tx, userId, sent.takenOn, sent.createdAt), unlocksLesson: await opens(sent.passed),
+        alreadyPassed: (await tx.testAttempt.count({ where: { userId, assessmentId: assessmentRowId, passed: true, createdAt: { lt: sent.createdAt } } })) > 0 };
     }
     const prevAttempts = a.kind === "TREASURE" ? [] : await tx.testAttempt.findMany({ where: { userId, assessmentId: a.id } });
     // 改善ループ 62: 「1にち 5かい まで」は コインが もらえた 回だけ かぞえる（まえは 6わり に とどかず 0コインの 回も かぞえ、
@@ -324,7 +325,8 @@ export async function submitTest(
     const studied = source === "NORMAL" || (source === "ARENA" ? score >= CURRICULUM_RULES.arenaCoinMinScore : passed);
     const streakReward = studied ? await touchStreak(tx, userId, today) : NO_REWARD;
     await grantReward(tx, userId, streakReward, "streak", today);
-    return { ok: true as const, score, passed, passRate: a.passRate, feedback, reward, streakReward, unlocksLesson: await opens(passed) };
+    // 改善ループ 89: まえに ごうかくして いた（つぎの レッスンは もう ひらいて いる）→ 画面で「ひらいた！」と いわない
+    return { ok: true as const, score, passed, passRate: a.passRate, feedback, reward, streakReward, unlocksLesson: await opens(passed), alreadyPassed: prevAttempts.some((p) => p.passed) };
   });
 }
 
