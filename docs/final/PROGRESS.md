@@ -2794,3 +2794,23 @@
 
 ### ほか
 - けした もの: なし。サーバーは stop-check-servers で とめた。
+
+
+## 2026-12-19 改善ループ 89（**なおして 本番に 出した**）
+
+### どこまで できたか
+- C: の あき 約 6.1 GB。QA（種 2026121989 の 60 レッスン ＋ 12 テスト）と AFTER-DISK.md の 2 の 表の 54・52・49 の 行を した。**本番は ループ 89**（`npm run deploy:prod`・10.6分）。`verify:prod` **75/75**・`loop40-doubletap --prod` NG 0。
+
+### なおした もの（くわしくは `BACKLOG.md`）
+- ごうかくずみの まとめテスト・ボスを もういちど → つぎの レッスンを まだ クリアして いない 子に「🔓 Lesson 6 がひらいた！」「アリーナも ひらいた！」と また いって いた → はじめて ごうかくした ときだけ（返事に `alreadyPassed`。「Lesson 6 へ すすむ」は のこす。src/lib/services/progressService.ts・submit の route・contracts・src/components/test/TestRunner.tsx・tests/loop89.test.tsx）。
+
+### たしかめた こと
+- QA **72/72（1回めで）**。`QA-loop89.md`。
+- あたらしい 道具 `scripts/loop89-screens.ts`（確認用 DB 5544・390px・音なし）: なおす 前の ビルドで NG 4（アプリ 1・道具の きめつけ 3）→ なおした あとの ビルドで **18/18 OK**（クリアずみの L5 を もういちど・ごうかくずみの mini-1-5 を もういちど・1日 1回・べつの 画面で キャラクターを かえた あとの「編集」）。
+- check:all **14/14 PASS（1回めで・87分）**: vitest 3,800/3,800・E2E 345 OK・WebKit／Firefox・bundle /lesson 230/230 kB。
+
+### のこり
+- AFTER-DISK.md の 2 の 表の のこり（53・51・50・48 など）・声を つくりなおす なおし（クレジット 0）。
+
+### ほか
+- けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。サーバーは stop-check-servers で とめた。コミット aef0f4f の 文の「17/17」は 18/18 の まちがい。
