@@ -2,7 +2,7 @@
 
 - 日付: 2026-12-18
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
-- しらべた 文字列: 198471（1746 ユニット）
+- しらべた 文字列: 198473（1746 ユニット）
 - 結果: **error 0 / warn 523 / info 713**
 
 ルールの いみは docs/english-style-guide.md §11。
