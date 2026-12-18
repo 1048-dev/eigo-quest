@@ -31,3 +31,19 @@ describe("Take your time と You don't have to hurry", () => {
     for (const q of target) expect(q.choices ?? []).toHaveLength(4);
   });
 });
+
+describe("Get well soon と I hope you feel better soon（L785）", () => {
+  it("きまり: おなじ いみの 組", () => {
+    expect(meaningClash("Get well soon!", "I hope you feel better soon.")).not.toBeNull();
+    expect(meaningClash("はやく げんきに なってね！", "はやく よく なると いいね。")).not.toBeNull();
+  });
+
+  it("L785 の クイズで 2つが おなじ 問題に ならばない・選択肢は 4つ", () => {
+    const qs = buildLessonFlow(getLesson(785)!).flatMap((s) => (s.kind === "quiz" ? s.questions : []));
+    for (const q of qs) {
+      const all = (q.choices ?? []).map((c) => c.label).join(" | ");
+      expect(/get well soon/i.test(all) && /feel better soon/i.test(all)).toBe(false);
+      if (q.type === "expression_choose") expect(q.choices ?? []).toHaveLength(4);
+    }
+  });
+});
