@@ -41,10 +41,31 @@ export function coerce<S extends z.ZodTypeAny>(schema: S, raw: unknown): z.outpu
   throw new Error("contract schema must accept an empty object");
 }
 
+/** 中身を よむ。とどいた かたまり ごとに onChunk（ストリームが よめない ときは text()） */
+async function readBody(res: Response, onChunk: () => void): Promise<string> {
+  const reader = res.body && typeof res.body.getReader === "function" && typeof TextDecoder !== "undefined" ? res.body.getReader() : null;
+  if (!reader) return res.text();
+  const dec = new TextDecoder();
+  let out = "";
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    onChunk();
+    out += dec.decode(value, { stream: true });
+  }
+  return out + dec.decode();
+}
+
 /** 1回分のリクエスト（タイムアウト付き）。例外は投げない */
 async function requestOnce<S extends z.ZodTypeAny>(url: string, schema: S, init: RequestInit | undefined, timeoutMs: number): Promise<ApiResult<z.output<S>>> {
   const ctrl = typeof AbortController !== "undefined" ? new AbortController() : undefined;
-  const timer = ctrl ? setTimeout(() => ctrl.abort(), timeoutMs) : undefined;
+  let timer = ctrl ? setTimeout(() => ctrl.abort(), timeoutMs) : undefined;
+  /** 改善ループ 85: 中身が とどきつづけて いる あいだは 時間ぎれに しない（とまってから timeoutMs で あきらめる） */
+  const keepAlive = () => {
+    if (!ctrl || timer === undefined) return;
+    clearTimeout(timer);
+    timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  };
   let res: Response;
   try {
     res = await fetch(url, {
@@ -59,9 +80,11 @@ async function requestOnce<S extends z.ZodTypeAny>(url: string, schema: S, init:
 
   // 改善ループ 41: 時間ぎれは 中身を 読みおわるまで。まえは はじめの 返事（ヘッダー）が 来た ところで タイマーを とめて いたので、
   // 中身の とちゅうで 電波が とまると ずっと まちつづけ、「きろくを おくっているよ…」「かんがえちゅう…」の まま うごかなかった
+  // 改善ループ 85: ただし 中身が すこしずつ とどいて いる あいだは まつ。まえは 中身ぜんぶを 8秒で よめないと あきらめたので、
+  // よわい 電波（Slow 3G）では /api/map（約 260 KB）が 2回とも とちゅうで きれて、マップが ひらかなかった
   let text = "";
   try {
-    text = await res.text();
+    text = await readBody(res, keepAlive);
   } catch {
     text = "";
   } finally {
