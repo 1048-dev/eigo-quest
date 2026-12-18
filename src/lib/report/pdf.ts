@@ -41,7 +41,7 @@ function clean(s: unknown): string {
 // ---------------------------------------------------------------------------
 // 描画の手順（どちらのエンジンでも同じレイアウト）
 // ---------------------------------------------------------------------------
-interface Canvas {
+export interface Canvas {
   text(x: number, y: number, s: string, size: number, rgb?: RGB): void;
   rect(x: number, y: number, w: number, h: number, rgb: RGB): void;
   width(s: string, size: number): number;
@@ -66,18 +66,34 @@ export function wrapLines(s: string, size: number, width: number, measure: (t: s
   return lines;
 }
 
-function layoutReport(c: Canvas, r: MonthlyReport): void {
+/**
+ * 改善ループ 84: 1ページに 入らない ときの つめかた（0 = ふだん）。まえは あふれた 行を だまって 省いて いたので、
+ * 「忘れかけの ことば」が ながい 月は いちばん 大事な「おうちの方へ」の ことば（L334〜 など 1,200 この うち 188 の 始まり）や
+ * ワークブックの 案内（500）が PDF に 出なかった。下の 段ほど リストを 小さく・短く する。
+ */
+const FIT_LEVELS = [
+  { list: 9.5, lead: 1.6, topics: 6, weak: 6, phonics: 6, bar: 19 },
+  { list: 8.5, lead: 1.45, topics: 6, weak: 6, phonics: 6, bar: 17 },
+  { list: 8.5, lead: 1.4, topics: 4, weak: 4, phonics: 6, bar: 16 },
+  { list: 8, lead: 1.35, topics: 3, weak: 3, phonics: 4, bar: 15 },
+] as const;
+
+/** レイアウトする。dropped = 1ページに 入らず 省いた 行が ある */
+export function layoutReport(c: Canvas, r: MonthlyReport, level = 0): { dropped: boolean } {
+  const fit = FIT_LEVELS[Math.max(0, Math.min(FIT_LEVELS.length - 1, level))]!;
+  let dropped = false;
   let y = A4_H - MARGIN;
-  const para = (s: string, size = 10, indent = 0, rgb: RGB = INK) => {
+  const para = (s: string, size = 10, indent = 0, rgb: RGB = INK, lead = 1.6) => {
     for (const line of wrapLines(s, size, A4_W - 2 * MARGIN - indent, (t, z) => c.width(t, z))) {
-      if (y < MARGIN + 24) return; // 1ページに おさめる（あふれた分は省く）
+      if (y < MARGIN + 24) { dropped = true; return; } // 1ページに おさめる（あふれた分は省く）
       c.text(MARGIN + indent, y, line, size, rgb);
-      y -= size * 1.6;
+      y -= size * lead;
     }
   };
+  const item = (s: string) => para(s, fit.list, 10, INK, fit.lead);
   const heading = (s: string) => {
     y -= 8;
-    if (y < MARGIN + 40) return;
+    if (y < MARGIN + 40) { dropped = true; return; }
     c.rect(MARGIN, y - 3, 4, 15, COIN);
     c.text(MARGIN + 11, y, s, 12.5, INK);
     y -= 21;
@@ -130,25 +146,34 @@ function layoutReport(c: Canvas, r: MonthlyReport): void {
     c.rect(barX, y - 2, barW, 10, TRACK);
     if (score > 0) c.rect(barX, y - 2, Math.max(4, (barW * score) / 100), 10, score >= 60 ? BLUE : COIN);
     c.text(barX + barW + 8, y, String(Math.round(score)), 9.5, INK);
-    y -= 19;
+    y -= fit.bar;
   }
 
   para(`全体では ${recallNoteJa(r.overall)}。復習すると、また上がります。${UNASKED_NOTE_JA}`, 8.5, 10, GREY);
 
   heading("にがて（伸びしろ）");
   if (r.weakSkills.length === 0 && r.weakItems.length === 0) para("まだ学習の記録が少ないため、にがての判定はこれからです。", 9.5, 10, GREY);
-  if (r.weakSkills.length) para(`力: ${r.weakSkills.map((x) => x.labelJa).join("、")}`, 9.5, 10);
-  if (r.weakItems.length) para(`忘れかけの ことば: ${r.weakItems.map((x) => (x.ja ? `${x.text}（${x.ja}）` : x.text)).join("　")}`, 9.5, 10);
+  if (r.weakSkills.length) item(`力: ${r.weakSkills.map((x) => x.labelJa).join("、")}`);
+  if (r.weakItems.length) item(`忘れかけの ことば: ${r.weakItems.slice(0, fit.weak).map((x) => (x.ja ? `${x.text}（${x.ja}）` : x.text)).join("　")}`);
 
   heading(r.nextLessonNo ? `これからの 予定（Lesson ${r.nextLessonNo} から）` : "これからの 予定（すべてのレッスンを終えました）");
-  for (const t of r.nextTopics.slice(0, 6)) para(`・Lesson ${t.lessonNo}〜　${t.topicJa}（${t.titleJa}）`, 9.5, 10);
-  if (r.nextPhonics.length) para(`フォニックス: ${r.nextPhonics.slice(0, 6).join("　")}`, 9.5, 10);
+  for (const t of r.nextTopics.slice(0, fit.topics)) item(`・Lesson ${t.lessonNo}〜　${t.topicJa}（${t.titleJa}）`);
+  if (r.nextPhonics.length) item(`フォニックス: ${r.nextPhonics.slice(0, fit.phonics).join("　")}`);
 
   heading("おうちの方へ");
   para(r.commentJa, 10, 10);
   para("「1か月ワークブック」（このレポートと同じ画面から開けます）は、これから進む 20 レッスンと連動しています。1日1枚を目安に、アプリのあとで取り組んでください。", 8.5, 10, GREY);
   const footer = "Eigo Quest 学習レポート";
   c.text(A4_W / 2 - c.width(footer, 8) / 2, 24, footer, 8, GREY);
+  return { dropped };
+}
+
+/** 1ページに ぜんぶ 入る いちばん ゆったりした 段で レイアウトする（どの 段でも 入らなければ いちばん つめた 段） */
+export function layoutReportFitted(c: Canvas, r: MonthlyReport): { level: number; dropped: boolean } {
+  const dry: Canvas = { text: () => {}, rect: () => {}, width: (s, z) => c.width(s, z) };
+  let level = 0;
+  while (level < FIT_LEVELS.length - 1 && layoutReport(dry, r, level).dropped) level++;
+  return { level, dropped: layoutReport(c, r, level).dropped };
 }
 
 // ---------------------------------------------------------------------------
@@ -175,7 +200,7 @@ export async function renderReportWithPdfLib(r: MonthlyReport, opts: { fontFile?
   const font = await doc.embedFont(fontBytes, { subset: true });
   const page = doc.addPage([A4_W, A4_H]);
   const color = (c: RGB) => rgb(c[0], c[1], c[2]);
-  layoutReport({
+  layoutReportFitted({
     text: (x, y, s, size, c = INK) => { if (s) page.drawText(s, { x, y, size, font, color: color(c) }); },
     rect: (x, y, w, h, c) => page.drawRectangle({ x, y, width: w, height: h, color: color(c) }),
     width: (s, size) => font.widthOfTextAtSize(s, size),
@@ -229,7 +254,7 @@ export function wrapForWidth(s: string, size: number, width: number): string[] {
 
 export function basicReportPdf(r: MonthlyReport): Buffer {
   const ops: string[] = [];
-  layoutReport({
+  layoutReportFitted({
     text: (x, y, s, size, c = INK) => ops.push(`${c.join(" ")} rg BT /F1 ${size} Tf ${x.toFixed(2)} ${y.toFixed(2)} Td <${hex(s)}> Tj ET`),
     rect: (x, y, w, h, c) => ops.push(`${c.join(" ")} rg ${x.toFixed(2)} ${y.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)} re f`),
     width: approxWidth,
