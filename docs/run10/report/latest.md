@@ -1,26 +1,13 @@
 # check:all レポート（さいごの 実行）
 
-- 日時: 2026-12-18T11:56:53.233Z
-- コミット: f0a3a05 改善ループ 86: QA の きろく（60 レッスン ＋ 12 テスト 68/72 → おちた 4 つは やりなおしで 4/4・テスト 178/（コミット前の 変更あり）
-- コマンド: `npm run check:all`
-- けっか: **PASS**（14 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 86m28s
+- 日時: 2026-12-18T16:09:12.381Z
+- コミット: 2005e0e 改善ループ 87: 320px の 画面の 道具（アリーナの「アンブラ・ドラゴン」1行・解約の LINE の 行・4年の ひっきの 入力欄。ぜん（コミット前の 変更あり）
+- コマンド: `npm run check:all -- --only vitest`
+- けっか: **PASS**（1 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 5m00s
 
 | # | name | result | count | time | note |
 |---|---|---|---|---|---|
-| 1 | english:lint（ぜんぶ） | ✅ PASS | 198473 strings / 1746 units・error 0 warn 523 info 713 | 23s |  |
-| 2 | tsc | ✅ PASS | 0 errors | 24s |  |
-| 3 | vitest | ✅ PASS | 3796 passed / 3796 tests（203 files） | 4m40s |  |
-| 4 | next build | ✅ PASS | 102 routes | 8m29s |  |
-| 5 | データの 確認（Phase 2） | ✅ PASS | レッスン 1,200・テスト 2,719・問題 442,929・おはなし 100・力だめし 5・問題の ある データ 0 | 3m34s |  |
-| 6 | 絵文字（Unicode 14+・おなじ 絵・文字・絵にできない ことば） | ✅ PASS | レッスン 1,200・ことばとうごき 9,614・テスト 2,719・問題 256,020・絵を えらぶ 問題 35,196・としょかんと力だめし 144・ファイル 495・問題 0 | 3m26s |  |
-| 7 | 画面の 描画（Phase 3） | ✅ PASS | レッスン 1,200・テスト 3,035・おはなし 100・力だめし 5・描画 381,169・問題 0 | 3m00s |  |
-| 8 | DB 停止の スモーク | ✅ PASS | 125 OK / 0 NG | 6m33s |  |
-| 9 | E2E（本物の DB・Phase 4） | ✅ PASS | worlds 40/40・checks 345 OK / 0 NG・1944s | 33m55s |  |
-| 10 | アクセシビリティ（axe） | ✅ PASS | 29 pages・critical/serious 0・moderate/minor 0 | 1m54s |  |
-| 11 | 小1〜2 の 画面に 漢字が ない（run20 D） | ✅ PASS | 45 screens・kanji 0・errors 0・L500 ok | 2m23s |  |
-| 12 | ちがう ブラウザ（WebKit・Firefox） | ✅ PASS | 14 scenarios・fail 0（webkit,firefox） | 14m51s |  |
-| 13 | 内部リンク | ✅ PASS | 4247 URLs（画面 32）・broken 0・crawl errors 0 | 2m48s |  |
-| 14 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 203/230 kB・/lesson/[lessonNo] 230/230 kB | 5s |  |
+| 1 | vitest | ✅ PASS | 3798 passed / 3798 tests（204 files） | 4m57s |  |
 
 ## JS の 大きさ（First Load JS）
 
