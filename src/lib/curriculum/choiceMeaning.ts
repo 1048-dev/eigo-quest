@@ -62,6 +62,10 @@ const SYNONYM_GROUPS: readonly (readonly string[])[] = [
   // 改善ループ 70: L633 で writer の いみの 問題に「ちょしゃ・さくしゃ」（author の いみ）が まちがいとして 出ていた。
   // 「さっか」と「さくしゃ」は 子どもには おなじ（どちらを えらんでも まちがいと いえない）
   ["さっか", "さくしゃ", "ちょしゃ"],
+  // 改善ループ 71: L647 で「かれは こわかった。だから にげたんだ。」の 問題に He ran away because he was scared. が
+  // まちがいとして 出ていた。先生は おなじ レッスンで「Same story, two ways!」と 2つを おなじ いみと おしえて いる
+  ["hewasscaredsoheranaway", "heranawaybecausehewasscared"],
+  ["かれはこわかっただからにげたんだ", "かれはこわかったからにげたんだ"],
 ];
 
 /** 文の おわりの ことば（「かにだよ。」と「かに？」は 語尾 だけ ちがう おなじ ことば） */
