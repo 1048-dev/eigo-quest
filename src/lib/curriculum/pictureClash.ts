@@ -269,6 +269,7 @@ hot=🍵 ☕ 🥵 🍜
 rain,rainy=🌨 ⛈ ☔ 💧
 wind,windy,breeze=🌫 🌬
 notebook,notepad=🗒
+ring,rings=🪐
 `;
 
 let table: Map<string, ReadonlySet<string>> | null = null;
