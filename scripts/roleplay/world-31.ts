@@ -618,7 +618,7 @@ export const WORLD_31: LessonRolePlay[] = [
   ], ["Tick, tock! Only one more gear to go!", "チク、タク！ あと ギアは 1つ だけ！"]),
 
   L(926, "riko", [
-    T("Let's pretend I'm Professor Nib. Squeak! Welcome to my library. Here is Stella Moss's biography. What was her biggest challenge?", "わたしは ニブせんせいって ことに しよう。チュー！ わたしの としょしつへ ようこそ。これが ステラ・モスの でんき。ステラの いちばん おおきな こんなんは なんだった？", [
+    T("Let's pretend I'm Professor Nib. Squeak! Welcome to my library. Here is Stella Moss's biography. What was her biggest challenge?", "わたしは ニブせんせいって ことに しよう。チュー！ わたしの としょしつへ ようこそ。これが ステラ・モスの「でんき」。ステラの いちばん おおきな こんなんは なんだった？", [
       ["Many people said girls couldn't be scientists.", "おんなのこは かがくしゃに なれないって、たくさんの ひとが いったの。", "Yes. That was very unfair.", "そう。それは とても ふこうへい だったわね。"],
       ["Her family was poor, so she studied with library books.", "いえが まずしかったから、としょかんの ほんで べんきょう したの。", "That was hard, too. Many people also said girls couldn't be scientists.", "それも たいへん だったわね。おんなのこは かがくしゃに なれないって いう ひとも たくさん いたの。"],
       ["Her first telescope broke.", "さいしょの ぼうえんきょうが こわれたの。", "That was hard, too. But she built a new one!", "それも たいへん だったわね。でも あたらしいのを つくったのよ！"],
@@ -628,8 +628,8 @@ export const WORLD_31: LessonRolePlay[] = [
       ["I think she never gave up on her dream.", "ステラは ゆめを ぜったいに あきらめなかった ことだと おもう。", "I think so, too! That's the main idea.", "わたしも そう おもう！ それが いちばん いいたい ことね。"],
     ]),
     T("Now let's switch! You're the professor, and I'm the student. What do you say first?", "こんどは こうたい！ きみが せんせいで、わたしが せいと。さいしょに なんて いう？", [
-      ["Read the biography. What was her biggest challenge?", "でんきを よんで ください。ステラの いちばん おおきな こんなんは なんでしたか？", "OK! Let me think.", "はい！ かんがえて みます。"],
-      ["Welcome! Read the biography. What was her biggest challenge?", "ようこそ！ でんきを よんで ください。ステラの いちばん おおきな こんなんは なんでしたか？", "OK! I'm reading now.", "はい！ いま よんで います。"],
+      ["Read the biography. What was her biggest challenge?", "「でんき」を よんで ください。ステラの いちばん おおきな こんなんは なんでしたか？", "OK! Let me think.", "はい！ かんがえて みます。"],
+      ["Welcome! Read the biography. What was her biggest challenge?", "ようこそ！ 「でんき」を よんで ください。ステラの いちばん おおきな こんなんは なんでしたか？", "OK! I'm reading now.", "はい！ いま よんで います。"],
     ]),
     T("I think her first telescope broke. That was hard! Now ask me one more question!", "さいしょの ぼうえんきょうが こわれた ことだと おもいます。たいへん でした！ じゃあ、もう 1つ しつもんを して ください。", [
       ["What is the main idea?", "いちばん いいたい ことは なんですか？", "She never stopped trying. She kept her dream!", "ステラは ずっと ちょうせんを つづけたの。ゆめを すてなかったのよ！"],

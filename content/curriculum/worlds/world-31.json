@@ -16195,15 +16195,15 @@
       "world": 31,
       "reviewed": "run9",
       "title": "A Biography to Read",
-      "titleJa": "でんきを よもう",
+      "titleJa": "「でんき」を よもう",
       "school": {
         "grade": "高校初級",
-        "topic": "Read the biography. What was her biggest challenge?：ニブ先生の ちいさな としょしつで、ステラ・モスの みじかい でんきを よむ",
+        "topic": "Read the biography. What was her biggest challenge?：ニブ先生の ちいさな としょしつで、ステラ・モスの みじかい「でんき」を よむ",
         "grammar": "What was her biggest challenge? ― ～. / What is the main idea? ― ～.",
         "expressions": [
           {
             "en": "Read the biography. What was her biggest challenge?",
-            "ja": "でんきを よんでね。かのじょの いちばん 大きな こんなんは なんだった？",
+            "ja": "「でんき」を よんでね。かのじょの いちばん 大きな こんなんは なんだった？",
             "core": true
           },
           {
@@ -16216,7 +16216,7 @@
           }
         ],
         "testPoints": [
-          "みじかい でんきを よみ、What was her biggest challenge? / What is the main idea? に こたえられる",
+          "みじかい「でんき」を よみ、What was her biggest challenge? / What is the main idea? に こたえられる",
           "ふりかえり（-y の discovery、the 19th century、struct の instruction、-ist の novelist、port の report）"
         ]
       },
@@ -16301,12 +16301,12 @@
       "teacherScript": "Hello, everyone! Last time, we said, I'd like to talk about my hero. Today, Professor Nib takes us to his little library at the end of the corridor. He pulls out a thin blue book and says, Squeak! This is a short biography of Stella Moss. Remember, her story is made up, but it is like the lives of many real scientists. Then he says, Read the biography. What was her biggest challenge? Say it with me. Read the biography. What was her biggest challenge? Very good! A biography is the story of a person's life. Let's read it together. \"Stella Moss: A Life Among the Stars. Stella Moss was born in 1890 in a small village near the mountains. When she was ten, she loved looking at the stars. She made a telescope from old glasses lenses. Her family was poor, so she could not buy many books. Instead, she studied hard with books from the library. In 1920, she became an astronomer. Her life was not easy. Many people said girls could not be scientists, and her first telescope broke. Still, she never gave up. In 1931, she discovered a comet, and people called it Moss's Comet. Later, she opened a free star school for children. Today, many children look up at the night sky and dream, just like Stella did.\" What was her biggest challenge? Many people said girls couldn't be scientists. What is the main idea? She never gave up on her dream. Is this a fact or an opinion? Stella opened a free star school. In the story, it's a fact. Now, phonics. Let's review. Discovery. Discover plus y makes a noun. Stella's discovery was a comet. The 19th century. That's the eighteen hundreds. Instruction. Struct means build, so instructions help you build step by step. Novelist. Ist means a person, so a novelist writes novels. Report. Port means carry. Next time, it's the History Quiz Show!",
       "conversation": {
         "scene": "Reading Stella Moss's biography in Professor Nib's library",
-        "sceneJa": "ニブ先生の としょしつで、ステラ・モスの でんきを よむ",
+        "sceneJa": "ニブ先生の としょしつで、ステラ・モスの「でんき」を よむ",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Read the biography. What was her biggest challenge?",
-            "ja": "でんきを よんでね。かのじょの いちばん 大きな こんなんは なんだった？"
+            "ja": "「でんき」を よんでね。かのじょの いちばん 大きな こんなんは なんだった？"
           },
           {
             "speaker": "Kiko",
@@ -16340,7 +16340,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが ニブ先生の やくを するよ。ニブ先生と ステラ・モスの でんきに ついて はなそう。What was her biggest challenge? や What is the main idea? に じぶんの ことばで こたえよう",
+          "goalJa": "リコが ニブ先生の やくを するよ。ニブ先生と ステラ・モスの「でんき」に ついて はなそう。What was her biggest challenge? や What is the main idea? に じぶんの ことばで こたえよう",
           "starterEn": "Let's pretend I'm Professor Nib. Squeak! Welcome to my library. Here is Stella Moss's biography. What was her biggest challenge?",
           "targetExpressions": [
             "Read the biography. What was her biggest challenge?",
@@ -16354,7 +16354,7 @@
             {
               "partner": {
                 "en": "Let's pretend I'm Professor Nib. Squeak! Welcome to my library. Here is Stella Moss's biography. What was her biggest challenge?",
-                "ja": "わたしは ニブせんせいって ことに しよう。チュー！ わたしの としょしつへ ようこそ。これが ステラ・モスの でんき。ステラの いちばん おおきな こんなんは なんだった？"
+                "ja": "わたしは ニブせんせいって ことに しよう。チュー！ わたしの としょしつへ ようこそ。これが ステラ・モスの「でんき」。ステラの いちばん おおきな こんなんは なんだった？"
               },
               "answers": [
                 {
@@ -16415,7 +16415,7 @@
               "answers": [
                 {
                   "en": "Read the biography. What was her biggest challenge?",
-                  "ja": "でんきを よんで ください。ステラの いちばん おおきな こんなんは なんでしたか？",
+                  "ja": "「でんき」を よんで ください。ステラの いちばん おおきな こんなんは なんでしたか？",
                   "reply": {
                     "en": "OK! Let me think.",
                     "ja": "はい！ かんがえて みます。"
@@ -16423,7 +16423,7 @@
                 },
                 {
                   "en": "Welcome! Read the biography. What was her biggest challenge?",
-                  "ja": "ようこそ！ でんきを よんで ください。ステラの いちばん おおきな こんなんは なんでしたか？",
+                  "ja": "ようこそ！ 「でんき」を よんで ください。ステラの いちばん おおきな こんなんは なんでしたか？",
                   "reply": {
                     "en": "OK! I'm reading now.",
                     "ja": "はい！ いま よんで います。"
@@ -16523,7 +16523,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Read a short biography. Find the biggest challenge and the main idea. Read the biography. What was her biggest challenge?",
-            "subtitleJa": "きょうの ゴール。みじかい でんきを よもう。いちばん 大きな こんなんと、いちばん いいたい ことを 見つけよう。「でんきを よんでね。かのじょの いちばん 大きな こんなんは なんだった？」",
+            "subtitleJa": "きょうの ゴール。みじかい「でんき」を よもう。いちばん 大きな こんなんと、いちばん いいたい ことを 見つけよう。「『でんき』を よんでね。かのじょの いちばん 大きな こんなんは なんだった？」",
             "subtitleEn": "Today's goal. Read a short biography. Find the biggest challenge and the main idea. Read the biography. What was her biggest challenge?",
             "gesture": "point",
             "slide": {
@@ -16740,7 +16740,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. Read the biography. What was her biggest challenge?",
-            "subtitleJa": "まねして いってね。「でんきを よんでね。かのじょの いちばん 大きな こんなんは なんだった？」",
+            "subtitleJa": "まねして いってね。「『でんき』を よんでね。かのじょの いちばん 大きな こんなんは なんだった？」",
             "subtitleEn": "Repeat after me. Read the biography. What was her biggest challenge?",
             "gesture": "nod",
             "slide": {
@@ -16835,7 +16835,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Wonderful reading! You can read a biography, find the biggest challenge, and tell the main idea. Never give up on your dream! Next, go and talk with Riko! See you!",
-            "subtitleJa": "すばらしい よみかた！ でんきを よんで、いちばん 大きな こんなんを 見つけて、いちばん いいたい ことを いえるね。ゆめを あきらめないでね！ このあと リコちゃんと おはなし してね！ バイバイ！",
+            "subtitleJa": "すばらしい よみかた！「でんき」を よんで、いちばん 大きな こんなんを 見つけて、いちばん いいたい ことを いえるね。ゆめを あきらめないでね！ このあと リコちゃんと おはなし してね！ バイバイ！",
             "subtitleEn": "Wonderful reading! You can read a biography, find the biggest challenge, and tell the main idea. Never give up on your dream! Next, go and talk with Riko! See you!",
             "gesture": "clap",
             "slide": {
@@ -17161,7 +17161,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, quiz fans! Last time, we read Stella's biography. Today, Old Tock opens a door with bright lights. Ding, ding! It's the quiz hall!",
-            "subtitleJa": "こんにちは、クイズ ファンの みんな！ まえの かいは、ステラの でんきを よんだね。きょうは オールド・トックが ピカピカ ひかる とびらを あけるよ。ピンポーン！ クイズの ホールだ！",
+            "subtitleJa": "こんにちは、クイズ ファンの みんな！ まえの かいは、ステラの「でんき」を よんだね。きょうは オールド・トックが ピカピカ ひかる とびらを あけるよ。ピンポーン！ クイズの ホールだ！",
             "subtitleEn": "Hello, quiz fans! Last time, we read Stella's biography. Today, Old Tock opens a door with bright lights. Ding, ding! It's the quiz hall!",
             "gesture": "wave",
             "slide": {
