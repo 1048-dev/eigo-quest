@@ -32,10 +32,10 @@ const BIO: Record<string, { parts: string; ja: string; definition: string; wrong
   bioluminescent: { parts: "bio（いのち）＋ luminescent（ひかる）", ja: "生きものが 自分で ひかる", definition: "able to make its own light, like a lanternfish", wrong: ["biodegradable", "antibiotic"] },
   biodiversity: { parts: "bio（いのち）＋ diversity（いろいろ）", ja: "生きものの 多様性（いろいろな 生きものが いる こと）", definition: "the many different kinds of living things in one place", wrong: ["biofuel", "biographer"] },
   biosphere: { parts: "bio（いのち）＋ sphere（きゅう）", ja: "せいぶつけん（生きものが いる ちきゅうの ぶぶん）", definition: "all the parts of the Earth where living things can be found", wrong: ["antibiotic", "biomimicry"] },
-  biographer: { parts: "bio（いのち）＋ graph（かく）＋ er（人）", ja: "でんきを かく 人", definition: "a person who writes the story of someone's life", wrong: ["biosphere", "biofuel"] },
+  biographer: { parts: "bio（いのち）＋ graph（かく）＋ er（人）", ja: "でんき（人の 一生を かいた 本）を かく 人", definition: "a person who writes the story of someone's life", wrong: ["biosphere", "biofuel"] },
   antibiotic: { parts: "anti（はんたい）＋ bio（いのち）＋ tic", ja: "こうせいぶっしつ（ばいきんを やっつける くすり）", definition: "a medicine that kills bacteria and helps sick people get better", wrong: ["biofuel", "biome"] },
   biodegradable: { parts: "bio（いのち）＋ degrade（ばらばらに なる）＋ able（できる）", ja: "小さな 生きものの 力で 自然に 分解される", definition: "able to break down naturally with the help of tiny living things", wrong: ["bioluminescent", "biographer"] },
-  symbiosis: { parts: "sym（いっしょに）＋ bio（いのち）＋ sis", ja: "きょうせい（いっしょに 生きて たすけあう こと）", definition: "two different living things living together and helping each other", wrong: ["biodiversity", "antibiotic"] },
+  symbiosis: { parts: "sym（いっしょに）＋ bio（いのち）＋ sis（こと）", ja: "きょうせい（いっしょに 生きて たすけあう こと）", definition: "two different living things living together and helping each other", wrong: ["biodiversity", "antibiotic"] },
   biomimicry: { parts: "bio（いのち）＋ mimicry（まね）", ja: "生きものの まね（自然の アイデアを 発明に いかす こと）", definition: "copying ideas from nature to make new inventions", wrong: ["symbiosis", "biography"] },
   biofuel: { parts: "bio（いのち）＋ fuel（ねんりょう）", ja: "植物などから つくる ねんりょう", definition: "fuel made from plants or other living things", wrong: ["antibiotic", "biosphere"] },
 };
@@ -62,7 +62,7 @@ export function bioDisplay(q: BioQuestion): string {
 }
 
 export function bioWhy(q: BioQuestion): string {
-  return `${q.answer} は ${q.parts}で「${q.ja}」。bio は ギリシャ語で「いのち」。biology（せいぶつがく）・biography（でんき）・bioluminescent（自分で ひかる）の ように、いのちに かんけいする ことばに つくよ。`;
+  return `${q.answer} は ${q.parts}で「${q.ja}」。bio は ギリシャ語で「いのち」。biology（せいぶつがく）・biography（人の 一生を かいた 本・でんき）・bioluminescent（自分で ひかる）の ように、いのちに かんけいする ことばに つくよ。`;
 }
 
 // ---------------------------------------------------------------------------
