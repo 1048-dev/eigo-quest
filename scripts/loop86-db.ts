@@ -134,6 +134,30 @@ async function main() {
         await page.screenshot({ path: path.join(OUT, `parent-${w}.png`), fullPage: true });
         await ctx.close();
       }
+      // 子どもの 画面（320px）: 55 あたらしい 子の アリーナ・60 L800 を こえた 子の シールちょう・57 ステータス
+      const yui = await kid("ユイ", 1, 0);
+      const riku = await kid("リク", 5, 800);
+      const shots: [string, string, string][] = [[yui.id, "/arena", "arena-new"], [yui.id, "/dashboard", "status-new"], [riku.id, "/stickers", "stickers-800"], [riku.id, "/dashboard", "status-800"]];
+      for (const [id, url, name] of shots) {
+        await post(`/api/children/${id}/select`, {});
+        const ctx = await browser.newContext({ viewport: { width: 320, height: 700 }, isMobile: true, hasTouch: true, locale: "ja-JP", timezoneId: "Asia/Tokyo", storageState: await api.storageState() });
+        const page = await ctx.newPage();
+        const errors: string[] = [];
+        page.on("pageerror", (e) => errors.push(e.message.slice(0, 160)));
+        page.on("response", (r) => { if (r.status() >= 500) errors.push(`${r.status()} ${new URL(r.url()).pathname}`); });
+        await page.goto(`${server.base}${url}`, { waitUntil: "load" });
+        await page.waitForTimeout(5000);
+        const text = await page.locator("body").innerText();
+        if (name === "arena-new") check(/Lesson 30 のボス/.test(text) && /マップへ/.test(text), "55 あたらしい 子の アリーナに「Lesson 30 のボス」と「マップへ」");
+        if (name === "stickers-800") {
+          const w27 = await page.locator("section[aria-label='ワールド27 の シール'] h2").textContent().catch(() => null);
+          check(!!w27 && /(\d+)\/\1/.test(w27), `60 L800 の 子の シールちょう ワールド27「${w27?.trim()}」`);
+        }
+        const wide = await page.evaluate(() => document.documentElement.scrollWidth);
+        check(wide <= 320 && errors.length === 0, `${url}（${name}）320px はみ出し ${wide}px・エラー ${errors.join(" | ") || "なし"}`);
+        await page.screenshot({ path: path.join(OUT, `${name}-320.png`) });
+        await ctx.close();
+      }
     } finally { await browser.close(); }
   } finally {
     await api.dispose();

@@ -72,9 +72,10 @@ export default function DashboardPage() {
       <StatusBoard playerName={user.nickname} avatar={user.avatar} coins={user.coins} streakDays={user.streakDays}
         lessonsCleared={d.lessonsCompleted} totalLessons={d.totalLessons} line={line}
         extra={[
-          { label: k("ぜんぶの 力", "ぜんぶの ちから"), value: `${d.overall}%` },
-          { label: k("学校の テスト", "がっこうの テスト"), value: `${scores.SCHOOL_TEST}%` },
-          { label: k("すすんだ ところ", "すすんだ ところ"), value: `${d.coverage}%` },
+          // 改善ループ 86: 「67.2 %」が 320px で「%」だけ 2行めに → 整数で
+          { label: k("ぜんぶの 力", "ぜんぶの ちから"), value: `${Math.round(d.overall)}%` },
+          { label: k("学校の テスト", "がっこうの テスト"), value: `${Math.round(scores.SCHOOL_TEST ?? 0)}%` },
+          { label: k("すすんだ ところ", "すすんだ ところ"), value: `${Math.round(d.coverage)}%` },
         ]} />
 
       <section className="card rpg-rivets relative mt-12 p-4">

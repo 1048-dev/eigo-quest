@@ -45,10 +45,11 @@ export function StatusBoard({ playerName, avatar, coins, streakDays, lessonsClea
   return (
     <section className="rpg-wood p-3" aria-label="ステータスボード">
       <div className="lt-stack flex items-start justify-between gap-2">
-        <div className="lt-grow flex items-center gap-2">
+        <div className="lt-grow flex min-w-0 flex-1 items-center gap-2">
           <Portrait id={hero} size={64} ring={CHARACTERS[hero].color} />
-          <div>
-            <p className="font-title whitespace-nowrap text-[11px] text-[var(--volt)]">Lv.{lv.level} {heroTitle(lessonsCleared)}</p>
+          {/* 改善ループ 86: L800 いじょうの「Lv.161 ことばの ゆうしゃ」で 320px の 画面から 🔥 が はみ出した → ことばの あいだで 2行に */}
+          <div className="min-w-0">
+            <p className="font-title text-[11px] text-[var(--volt)]"><span className="whitespace-nowrap">Lv.{lv.level}</span> {heroTitle(lessonsCleared)}</p>
             <p className="text-xl font-black leading-tight">{playerName}</p>
             <div className="mt-1 flex -space-x-2">
               {AVATAR_CHARACTERS.filter((id) => id !== hero).map((id) => <Portrait key={id} id={id} size={30} ring={CHARACTERS[id].color} className="drop-shadow" />)}
@@ -68,7 +69,7 @@ export function StatusBoard({ playerName, avatar, coins, streakDays, lessonsClea
           {extra.map((e) => (
             <div key={e.label} className="rounded-xl border-2 border-[var(--gold)]/60 bg-black/25 px-2 py-1.5 text-center">
               <dt className="text-[11px] font-bold leading-tight text-[var(--on-dark-2)]">{e.label}</dt>
-              <dd className="font-title text-lg text-[var(--volt)] tabular-nums">{e.value}</dd>
+              <dd className="font-title whitespace-nowrap text-lg text-[var(--volt)] tabular-nums">{e.value}</dd>
             </div>
           ))}
         </dl>
