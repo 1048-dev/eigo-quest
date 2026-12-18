@@ -679,7 +679,7 @@
           },
           {
             "en": "What is the thinnest layer? ― The crust. It's like the skin of an apple.",
-            "ja": "いちばん うすい そうは どれ？ ― ちかく だよ。りんごの かわみたいなんだ。"
+            "ja": "いちばん うすい そうは どれ？ ― 「ちかく」だよ。りんごの かわみたいなんだ。"
           },
           {
             "en": "The inner core is about as hot as the surface of the sun.",
@@ -782,7 +782,7 @@
           {
             "speaker": "Birimo",
             "en": "The crust. It's like the skin of an apple. We live on it.",
-            "ja": "ちかく だよ。りんごの かわみたいなんだ。わたしたちは その うえに すんで いるの。"
+            "ja": "「ちかく」だよ。りんごの かわみたいなんだ。わたしたちは その うえに すんで いるの。"
           },
           {
             "speaker": "Kiko",
@@ -1063,7 +1063,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru asks, What is the thinnest layer? The crust. It's like the skin of an apple. Kiko asks, And what's in the very center? The inner core.",
-            "subtitleJa": "ハルくんが きくよ。「いちばん うすい そうは どれ？」「ちかく だよ。りんごの かわみたいなんだ。」 キコちゃん「じゃあ、まんなかには なにが あるの？」「ないかく だよ。」",
+            "subtitleJa": "ハルくんが きくよ。「いちばん うすい そうは どれ？」「『ちかく』だよ。りんごの かわみたいなんだ。」 キコちゃん「じゃあ、まんなかには なにが あるの？」「ないかく だよ。」",
             "subtitleEn": "Haru asks, What is the thinnest layer? The crust. It's like the skin of an apple. Kiko asks, And what's in the very center? The inner core.",
             "gesture": "open_hands",
             "slide": {
@@ -1200,7 +1200,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "What is the thinnest layer? The crust. It's like the skin of an apple.",
-            "subtitleJa": "「いちばん うすい そうは どれ？ ― ちかく だよ。りんごの かわみたいなんだ。」",
+            "subtitleJa": "「いちばん うすい そうは どれ？ ― 「ちかく」だよ。りんごの かわみたいなんだ。」",
             "subtitleEn": "What is the thinnest layer? The crust. It's like the skin of an apple.",
             "gesture": "nod",
             "slide": {
@@ -1335,7 +1335,7 @@
         },
         {
           "en": "Pour in the vinegar slowly.",
-          "ja": "すを ゆっくり いれて。",
+          "ja": "すっぱい すを ゆっくり いれて。",
           "action": "カップを かたむけて そっと そそぐ まね",
           "emoji": "🧪"
         },
@@ -1389,7 +1389,7 @@
         },
         {
           "en": "vinegar",
-          "ja": "す",
+          "ja": "す（りょうりに つかう すっぱい えき）",
           "emoji": "🧪",
           "abstract": true
         }
@@ -1427,7 +1427,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "That's right, Riko. Now, pour in the vinegar slowly and step back!",
-            "ja": "そのとおりよ、リコ。さあ、すを ゆっくり いれて、うしろに さがって！"
+            "ja": "そのとおりよ、リコ。さあ、すっぱい すを ゆっくり いれて、うしろに さがって！"
           },
           {
             "speaker": "Haru",
@@ -1546,7 +1546,7 @@
             {
               "partner": {
                 "en": "Let's switch back! I'm Dr. Mori again. Now, pour in the vinegar slowly and step back! What happens?",
-                "ja": "もとに もどろう！ わたしは また モリ はかせ。さあ、すを ゆっくり いれて、うしろに さがって！ どう なった？"
+                "ja": "もとに もどろう！ わたしは また モリ はかせ。さあ、すっぱい すを ゆっくり いれて、うしろに さがって！ どう なった？"
               },
               "answers": [
                 {
@@ -1767,7 +1767,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Let's move! Put on your safety glasses. Now pour in the vinegar slowly. Slowly, slowly.",
-            "subtitleJa": "からだを うごかそう！ ほごめがねを かけて。こんどは すを ゆっくり いれて。ゆっくり、ゆっくり。",
+            "subtitleJa": "からだを うごかそう！ ほごめがねを かけて。こんどは すっぱい すを ゆっくり いれて。ゆっくり、ゆっくり。",
             "subtitleEn": "Let's move! Put on your safety glasses. Now pour in the vinegar slowly. Slowly, slowly.",
             "gesture": "mime",
             "slide": {
@@ -2587,7 +2587,7 @@
         "expressions": [
           {
             "en": "The earth's crust moves slowly.",
-            "ja": "ちきゅうの ちかくは ゆっくり うごいて いるんだ。",
+            "ja": "ちきゅうの「ちかく」は ゆっくり うごいて いるんだ。",
             "core": true
           },
           {
@@ -2649,7 +2649,7 @@
       "vocab": [
         {
           "en": "plate",
-          "ja": "プレート（ちかくの 大きな かけら）",
+          "ja": "プレート（ちきゅうの そとがわの 大きな かけら）",
           "emoji": "🧩",
           "core": true,
           "abstract": true
@@ -2689,7 +2689,7 @@
           {
             "speaker": "Riko",
             "en": "They're huge pieces of the crust. The earth's crust moves slowly.",
-            "ja": "ちかくの とても 大きな かけらだよ。ちきゅうの ちかくは ゆっくり うごいて いるんだ。"
+            "ja": "「ちかく」の とても 大きな かけらだよ。ちきゅうの「ちかく」は ゆっくり うごいて いるんだ。"
           },
           {
             "speaker": "Kiko",
@@ -2756,7 +2756,7 @@
               "answers": [
                 {
                   "en": "They're huge pieces of the crust. The earth's crust moves slowly.",
-                  "ja": "ちかくの とても おおきな かけら です。ちきゅうの ちかくは ゆっくり うごいて います。",
+                  "ja": "「ちかく」の とても おおきな かけら です。ちきゅうの「ちかく」は ゆっくり うごいて います。",
                   "reply": {
                     "en": "It moves? I can't feel it at all!",
                     "ja": "うごいてるの？ ぜんぜん かんじないよ！"
@@ -2764,7 +2764,7 @@
                 },
                 {
                   "en": "The earth's crust moves slowly. Plates are huge pieces of the crust.",
-                  "ja": "ちきゅうの ちかくは ゆっくり うごいて います。プレートは ちかくの とても おおきな かけら です。",
+                  "ja": "ちきゅうの「ちかく」は ゆっくり うごいて います。プレートは 「ちかく」の とても おおきな かけら です。",
                   "reply": {
                     "en": "Huge pieces! So the ground is like a big puzzle.",
                     "ja": "おおきな かけら！ じめんは おおきな パズル みたい なんだね。"
@@ -2904,7 +2904,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Give a short talk about the earth. The earth's crust moves slowly. Let's show what we learned!",
-            "subtitleJa": "きょうの ゴール。ちきゅうに ついて みじかい はっぴょうを しよう。「ちきゅうの ちかくは ゆっくり うごいて いるんだ。」 まなんだ ことを みせよう！",
+            "subtitleJa": "きょうの ゴール。ちきゅうに ついて みじかい はっぴょうを しよう。「ちきゅうの『ちかく』は ゆっくり うごいて いるんだ。」 まなんだ ことを みせよう！",
             "subtitleEn": "Today's goal. Give a short talk about the earth. The earth's crust moves slowly. Let's show what we learned!",
             "gesture": "point",
             "slide": {
@@ -2919,7 +2919,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Plate. A huge piece of the earth's crust, like a puzzle piece. Plate!",
-            "subtitleJa": "plate。パズルの ピースみたいな、ちきゅうの ちかくの とても 大きな かけら。プレート！",
+            "subtitleJa": "plate。パズルの ピースみたいな、ちきゅうの「ちかく」の とても 大きな かけら。プレート！",
             "subtitleEn": "Plate. A huge piece of the earth's crust, like a puzzle piece. Plate!",
             "gesture": "mime",
             "slide": {
@@ -2983,7 +2983,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko stands up. Hello, everyone! Today I'll talk about plates. Haru asks, What are plates? They're huge pieces of the crust. The earth's crust moves slowly.",
-            "subtitleJa": "リコちゃんが たちあがるよ。「みなさん、こんにちは！ きょうは プレートの はなしを します。」 ハルくん「プレートって なに？」「ちかくの とても 大きな かけらだよ。ちきゅうの ちかくは ゆっくり うごいて いるんだ。」",
+            "subtitleJa": "リコちゃんが たちあがるよ。「みなさん、こんにちは！ きょうは プレートの はなしを します。」 ハルくん「プレートって なに？」「『ちかく』の とても 大きな かけらだよ。ちきゅうの「ちかく」は ゆっくり うごいて いるんだ。」",
             "subtitleEn": "Riko stands up. Hello, everyone! Today I'll talk about plates. Haru asks, What are plates? They're huge pieces of the crust. The earth's crust moves slowly.",
             "gesture": "open_hands",
             "slide": {
@@ -3125,7 +3125,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. The earth's crust moves slowly.",
-            "subtitleJa": "まねして いってね。「ちきゅうの ちかくは ゆっくり うごいて いるんだ。」",
+            "subtitleJa": "まねして いってね。「ちきゅうの『ちかく』は ゆっくり うごいて いるんだ。」",
             "subtitleEn": "Repeat after me. The earth's crust moves slowly.",
             "gesture": "nod",
             "slide": {
@@ -3529,7 +3529,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hi, friends! Last time, Riko gave a great talk. The earth's crust moves slowly. Today, Dr. Mori meets us at the entrance of the earthquake corner.",
-            "subtitleJa": "やあ、みんな！ まえの かいは リコちゃんが すてきな はっぴょうを したね。「ちきゅうの ちかくは ゆっくり うごいて いる。」 きょうは モリ はかせが じしんコーナーの いりぐちで まって いるよ。",
+            "subtitleJa": "やあ、みんな！ まえの かいは リコちゃんが すてきな はっぴょうを したね。「ちきゅうの『ちかく』は ゆっくり うごいて いる。」 きょうは モリ はかせが じしんコーナーの いりぐちで まって いるよ。",
             "subtitleEn": "Hi, friends! Last time, Riko gave a great talk. The earth's crust moves slowly. Today, Dr. Mori meets us at the entrance of the earthquake corner.",
             "gesture": "wave",
             "slide": {

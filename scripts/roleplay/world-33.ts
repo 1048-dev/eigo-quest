@@ -71,7 +71,7 @@ export const WORLD_33: LessonRolePlay[] = [
       ["No. Volcanoes can also send out ash, rocks, and gas.", "ううん。かざんは かざんばいや いわや ガスも だすんです。", "Ash, rocks, and gas? That sounds scary!", "かざんばいと いわと ガス？ こわそう！"],
       ["Not only lava! Volcanoes can also send out ash, rocks, and gas.", "ようがん だけじゃ ないよ！ かざんは かざんばいや いわや ガスも だすんです。", "Wow, so many things come out!", "わあ、いろいろな ものが でて くるんだね！"],
     ]),
-    T("Let's switch back! I'm Dr. Mori again. Now, pour in the vinegar slowly and step back! What happens?", "もとに もどろう！ わたしは また モリ はかせ。さあ、すを ゆっくり いれて、うしろに さがって！ どう なった？", [
+    T("Let's switch back! I'm Dr. Mori again. Now, pour in the vinegar slowly and step back! What happens?", "もとに もどろう！ わたしは また モリ はかせ。さあ、すっぱい すを ゆっくり いれて、うしろに さがって！ どう なった？", [
       ["Whoa! Our volcano is erupting!", "わあっ！ わたしたちの かざんが ふんか してる！", "Yes! Look at the red foam!", "そう！ あかい あわを みて！"],
       ["The red foam is flowing down like lava!", "あかい あわが ようがん みたいに ながれおちてる！", "Just like real lava! What a great experiment!", "ほんものの ようがん みたい！ すてきな じっけん！"],
     ]),
@@ -107,8 +107,8 @@ export const WORLD_33: LessonRolePlay[] = [
       ["Yes! I'm ready. Today I'll talk about plates.", "うん！ じゅんび できたよ。きょうは プレートの はなしを します。", "Wonderful! I'm all ears.", "すばらしい！ しっかり きくよ。"],
     ]),
     T("So, what are plates?", "じゃあ、プレートって なに？", [
-      ["They're huge pieces of the crust. The earth's crust moves slowly.", "ちかくの とても おおきな かけら です。ちきゅうの ちかくは ゆっくり うごいて います。", "It moves? I can't feel it at all!", "うごいてるの？ ぜんぜん かんじないよ！"],
-      ["The earth's crust moves slowly. Plates are huge pieces of the crust.", "ちきゅうの ちかくは ゆっくり うごいて います。プレートは ちかくの とても おおきな かけら です。", "Huge pieces! So the ground is like a big puzzle.", "おおきな かけら！ じめんは おおきな パズル みたい なんだね。"],
+      ["They're huge pieces of the crust. The earth's crust moves slowly.", "「ちかく」の とても おおきな かけら です。ちきゅうの「ちかく」は ゆっくり うごいて います。", "It moves? I can't feel it at all!", "うごいてるの？ ぜんぜん かんじないよ！"],
+      ["The earth's crust moves slowly. Plates are huge pieces of the crust.", "ちきゅうの「ちかく」は ゆっくり うごいて います。プレートは 「ちかく」の とても おおきな かけら です。", "Huge pieces! So the ground is like a big puzzle.", "おおきな かけら！ じめんは おおきな パズル みたい なんだね。"],
     ]),
     T("Do you have a question for me? I'm an earth scientist!", "ぼくに なにか しつもん ある？ ぼくは ちきゅうの かがくしゃ だよ！", [
       ["Yes! How fast do plates move?", "うん！ プレートは どのくらいの はやさで うごくの？", "Very slowly! As slowly as your fingernails grow.", "とても ゆっくり！ つめが のびるのと おなじ くらい。"],
