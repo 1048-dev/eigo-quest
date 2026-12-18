@@ -7,6 +7,9 @@ export function tidyNestedParens(text: string): string {
   let t = text;
   // 2回まで（（（ … ）…）…） の ような ことは ないが、念のため
   for (let i = 0; i < 2 && t.includes("（（"); i++) t = t.replace(/（（([^（）]*)）\s*/g, "（$1 ");
+  // 改善ループ 71: おわりで かさなる「magnetism（じき（じしゃくの ちから））」→「magnetism（じき・じしゃくの ちから）」。
+  // 「autograph（auto ＋ graph（かく））」の ような パーツの いみ（＋ が ある）は そのまま
+  t = t.replace(/（([^（）＋+]+)（([^（）]+)））/g, "（$1・$2）");
   // 改善ループ 3: 「すわって。」。→「すわって」。
   return t.replace(/ ）/g, "）").replace(/。」。/g, "」。");
 }

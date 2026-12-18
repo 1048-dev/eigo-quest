@@ -208,7 +208,7 @@ describe("FINAL 3: ワールド21〜25（L601〜750・4年生）", () => {
     // base が ない ment の ことば でも おちない（ほかの わなの 文も つくる ため）
     expect(() => mentWhy({ base: null, answer: "moment", meaning: "しゅんかん", trap: "weak-ment" } as never)).not.toThrow();
     expect(mentWhy({ base: "ship", baseMeaning: "おくる", answer: "shipment", meaning: "はっそう", trap: "no-double" } as never)).toContain("おわりの p は かさねずに");
-    const star = yAdjWhy({ base: "star", baseMeaning: "ほし", answer: "starry", meaning: "ほしの いっぱいの", trap: "double" } as never);
+    const star = yAdjWhy({ base: "star", baseMeaning: "ほし", answer: "starry", meaning: "ほしが いっぱいの", trap: "double" } as never);
     expect(star).toContain("さいごの r を かさねて");
     expect(star).not.toContain("みじかい");
     // レッスンの コツ（write は e で おわって いるから r だけ）と おなじ

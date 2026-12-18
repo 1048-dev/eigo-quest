@@ -229,7 +229,7 @@ const YADJ: Record<string, { base: string; baseMeaning: string; meaning: string;
   sunny: { base: "sun", baseMeaning: "たいよう", meaning: "はれた", wrong: ["suny", "sunney"] },
   muddy: { base: "mud", baseMeaning: "どろ", meaning: "どろだらけの", wrong: ["mudy", "muddey"] },
   spotty: { base: "spot", baseMeaning: "てん・しみ", meaning: "てんてんの", wrong: ["spoty", "spottey"] },
-  starry: { base: "star", baseMeaning: "ほし", meaning: "ほしの いっぱいの", wrong: ["stary", "starrey"] },
+  starry: { base: "star", baseMeaning: "ほし", meaning: "ほしが いっぱいの", wrong: ["stary", "starrey"] },
 };
 
 export interface YAdjQuestion {

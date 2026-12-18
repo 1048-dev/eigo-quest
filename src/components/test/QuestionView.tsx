@@ -11,6 +11,7 @@ import { matchSpeech } from "@/lib/speech/speechMatch";
 import { isAway, onAway } from "@/lib/device/away";
 import { hasJapanese, KEYBOARD_HINT_JA } from "@/lib/grading/localGrader";
 import { ANSWER_MAX } from "@/lib/domain/clipAnswer";
+import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 
 export interface AnswerEvent {
   value: string;
@@ -137,7 +138,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
         </div>
       ) : null}
 
-      {q.display && <p className={`my-4 text-center font-black ${displayTextClass(q.display)}`}>{q.display}</p>}
+      {q.display && <p className={`my-4 text-center font-black ${displayTextClass(tidyNestedParens(q.display))}`}>{tidyNestedParens(q.display)}</p>}
       {q.audioText && q.type !== "speak" && (
         <div className="text-center">
           <button className="btn bg-[var(--surface)]" onClick={() => playItemAudio(q.audioKey, q.audioText!, q.playbackRate ?? 1)} aria-label={q.hintAudio && !disabled ? "ヒントを きく" : "もういちど きく"}>🔊 {q.hintAudio && !disabled ? "ヒント" : "もういちど"}</button>
