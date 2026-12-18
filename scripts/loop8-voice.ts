@@ -124,7 +124,8 @@ async function main() {
     const c = await child(n - 1);
     await jump(c.page, n, "conversation");
     await c.page.getByRole("button", { name: "▶ はじめる" }).click({ timeout: 20_000 });
-    const chips = c.page.locator("div.flex-wrap.gap-2 > button > span:first-child");
+    // 改善ループ 85: ループ 25 から 候補は <div>（候補 ＋ 🔊）の 中 → 🔊（data-hear）でない ボタンの 1つめの span
+    const chips = c.page.locator("div.flex-wrap.gap-2 > div > button:not([data-hear]) > span:first-child");
     await chips.first().waitFor({ timeout: 10_000 });
     const shown = (await chips.allTextContents()).map((s) => s.trim());
     console.log(`   候補: ${shown.join(" ｜ ")}`);
