@@ -2710,3 +2710,25 @@
 
 ### ほか
 - けした もの: `.next-e2e`・`.next/cache`（つくりなおせる）。サーバーは のこって いない（stop-check-servers で 0）。docker の eq-check-db は Docker の 中が 読みとり専用で けせない（まえから）。
+
+
+## 2026-12-18 改善ループ 85（**なおして 本番に 出した**）
+
+### どこまで できたか
+- C: の あき 約 9 GB。AFTER-DISK.md の 1 の 4〜7 と 3 の 4 を した。**本番は ループ 85**（`npm run deploy:prod`・10.5分）。`verify:prod` **75/75**・`loop40-doubletap --prod` NG 0。
+
+### なおした もの（くわしくは `BACKLOG.md`）
+- **Slow 3G で マップが ひらかない**: `/api/map`（約 260 KB）を 8秒で 読みきれないと 時間ぎれ（ループ 41 の きめ）→ 2回とも きれて「つながらない」。中身が とどきつづけて いる あいだは タイマーを のばす（とまったら 8秒で あきらめるのは そのまま。src/lib/api/client.ts）。slow3g マップ 185秒→20.1秒・レッスン 43.1→14.3秒。tests/loop85.test.ts。
+- かいわの 🎤 の 文の 見た目（tidySpoken・「hello i'm ken」→「Hello I'm ken.」）。
+- 道具: loop8-voice の 候補の さがしかた（ループ 25 の 画面に あわせる）。
+
+### たしかめた こと
+- loop26-signal pagesAway 10/10・loop8-voice 10/10・loop19-slownet 2/2・qa-play 72/72（60 レッスン ＋ 12 テスト）。
+- check:all **14/14 PASS（1回めで・90分）**: vitest 3,796/3,796・E2E 345 OK・WebKit／Firefox 14・bundle /lesson 230/230 kB。
+- 本番の エラーの ログ（3日）: verify:prod の テスト だけ。`api:map` の P1017・P2024 なし。
+
+### のこり
+- AFTER-DISK.md の 2 の 表・`/api/map` を みじかく する（候補）・声を つくりなおす なおし（クレジット 0）。
+
+### ほか
+- けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。`.tmp/map85.ts` は しらべる 道具（ファイルを 書かない）。
