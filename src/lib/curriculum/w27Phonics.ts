@@ -179,10 +179,12 @@ export function forSinceWhy(q: ForSinceQuestion): string {
   const sense = q.focus === "for"
     ? `for ＋ ながさ（${q.rest}）で「〜の あいだ ずっと」。`
     : `since ＋ はじまった とき（${q.rest}）で「〜から ずっと」。`;
+  // つよく いう れいは その 問題の ことばで（a は よわい まま: for a WEEK）
+  const loud = q.rest.replace(/^(a |an )?(.*)$/, (_m, art: string | undefined, body: string) => `${art ?? ""}${body.toUpperCase()}`);
   const rhythm = q.focus === "for"
-    ? `よむ ときは for を よわく みじかく「ファ」、${q.rest} を つよく いう（for TEN YEARS）。`
+    ? `よむ ときは for を よわく みじかく「ファ」、${q.rest} を つよく いう（for ${loud}）。`
     : `よむ ときは since を かるく、${q.rest} を つよく いう。`;
-  return `${q.phrase}。${sense}${rhythm}from は I've ～ の 文では つかわない（from ～ to ～ の ときに つかう）。`;
+  return `${q.phrase}。${sense}${rhythm}from は「ずっと 〜して いる」の 文（I've・has ～ など）では つかわない（from ～ to ～ の ときに つかう）。`;
 }
 
 // ---------------------------------------------------------------------------
