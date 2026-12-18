@@ -2754,3 +2754,24 @@
 
 ### ほか
 - けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。サーバーは stop-check-servers で とめた。`.tmp/map86.ts` は しらべる 道具（ひみつは 出さない）。
+
+
+## 2026-12-18〜19 改善ループ 87（**なおして 本番に 出した**）
+
+### どこまで できたか
+- C: の あき 約 7.2 GB。QA（種 2026121887 の 60 レッスン ＋ 12 テスト）と 320px の 画面の 確認を した。**本番は ループ 87**（`npm run deploy:prod`・9.5分）。`verify:prod` **75/75**・`loop40-doubletap --prod` NG 0。
+
+### なおした もの（くわしくは `BACKLOG.md`）
+- おうちの方の「解約・退会」の「やめる前に」: LINE と 連携して いない 家にも「毎月の LINE の配信は…で止められます」と 出て いた → 連携ずみの ときだけ（src/components/parent/CancelFlow.tsx・tests/loop87.test.tsx）。
+- あたらしい 1年生の アリーナで「アンブラ・／ドラゴン」と 名前が 2行に わかれて いた（320px）→ 1行に（src/components/arena/ArenaList.tsx）。
+
+### たしかめた こと
+- QA **71/72** → おちた L1184（PC の あき メモリ 5 MB の とき）は やりなおしで **1/1**。`QA-loop87.md`・`QA-loop87-retry.md`。
+- あたらしい 道具 `scripts/loop87-screens.ts`（320px・確認用 DB 5544・音なし）: アリーナの 名前が 1行・解約に LINE の 行が ない・4年の アリーナ「ひっき」の 入力欄が 画面の 中 → **ぜんぶ OK**。
+- check:all（88分）: **13/14 が 1回めで PASS**。vitest は 3,798/3,798 とおったが PC の 重さで worker の 時間切れ 2 → vitest だけ やりなおしで PASS（**わけた 実行**・`checkall-loop87-run1.md`）。bundle /lesson 230/230 kB。
+
+### のこり
+- AFTER-DISK.md の 2 の 表の のこり（チャンツ・ガチャ・3G の シールちょう など）・声を つくりなおす なおし（クレジット 0）。
+
+### ほか
+- けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。サーバーは stop-check-servers で とめた。
