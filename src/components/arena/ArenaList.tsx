@@ -51,7 +51,7 @@ export function ArenaList({ arenas, offline }: { arenas: MapResponse["arenas"]; 
         <div className="card rpg-rivets relative mt-10 flex items-center gap-3 p-5">
           <PeekMonster id="mon-006" size={64} />
           <MonsterFigure id="mon-006" size={64} />
-          <p className="font-bold">Lesson 30 のボス「アンブラ・ドラゴン」を たおすと、アリーナが ひらくよ！</p>
+          <p className="font-bold">Lesson 30 のボス<span className="whitespace-nowrap">「アンブラ・ドラゴン」</span>を たおすと、アリーナが ひらくよ！</p>
         </div>
       )}
       {none && <Link href="/map" className="btn btn-primary block text-center">マップへ ▶</Link>}

@@ -30,7 +30,8 @@ export const CANCEL_REASONS_JA = [
 
 type Step = "intro" | "reason" | "delete";
 
-export function CancelFlow({ guard, usePin, onDeleted }: { guard: Guard; usePin: boolean; onDeleted: () => void }) {
+/** lineLinked: LINE と 連携ずみ（改善ループ 87: まえは LINE の ない 家にも「LINE の配信は…で止められます」と 出て いた） */
+export function CancelFlow({ guard, usePin, onDeleted, lineLinked = false }: { guard: Guard; usePin: boolean; onDeleted: () => void; lineLinked?: boolean }) {
   const [step, setStep] = useState<Step>("intro");
   const [reason, setReason] = useState<string>("");
   const [note, setNote] = useState("");
@@ -63,7 +64,7 @@ export function CancelFlow({ guard, usePin, onDeleted }: { guard: Guard; usePin:
               {subscribed && <li>月額プランだけをやめる（記録は残す）ときは、上の「お支払いの管理・解約」から解約できます。期間の終わりまでお使いいただけます。</li>}
               <li>しばらくお休みしても、レッスンの記録やコインは消えません。いつでも続きから再開できます。</li>
               <li>1日のレッスン回数は、お子さまのカードの「1日のレッスン回数」で制限できます。</li>
-              <li>毎月の LINE の配信は「LINE で学習レポート」で止められます。</li>
+              {lineLinked && <li>毎月の LINE の配信は「LINE で学習レポート」で止められます。</li>}
               <li>お子さま1人だけの記録を消すときは、そのお子さまのカードの「削除」を使ってください。</li>
             </ul>
           </div>

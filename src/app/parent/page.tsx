@@ -303,7 +303,7 @@ function ParentPage() {
 
       <section id="cancel" className="card scroll-mt-4 p-4" aria-labelledby="delete-title">
         <h2 id="delete-title" className="rpg-title text-lg">ご利用プラン・解約・退会</h2>
-        <div className="mt-2"><CancelFlow guard={guard} usePin={!hasPassword} onDeleted={() => { notifyAccountChanged(); setPhase("deleted"); }} /></div>
+        <div className="mt-2"><CancelFlow guard={guard} usePin={!hasPassword} lineLinked={me?.parent?.lineLinked ?? false} onDeleted={() => { notifyAccountChanged(); setPhase("deleted"); }} /></div>
       </section>
 
       <div className="text-center">
