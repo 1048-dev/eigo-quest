@@ -51,6 +51,14 @@ export function recapAheadTexts(segs: readonly Pick<RecapSegment, "en">[], index
   return [...new Set(next.flatMap((en) => { const parts = speechSentences(en, "en"); return parts.length > 1 ? parts : [en]; }))];
 }
 
+/**
+ * 改善ループ 90: さいせいが はじまって すぐの「とめる」は きかない。
+ * ページを ひらいて 0.7秒で じどうで はじまる → その しゅんかんに「▶ さいせい」を おすと、おなじ 場所の ボタンが もう「⏸ とめる」で、
+ * はじまった ばかりの まとめが 0:00 で とまって いた（3G で JS が とどく まえの「▶ さいせい」を おした 子も。scripts/loop90-screens.ts）
+ */
+export const RECAP_TAP_GUARD_MS = 600;
+export const ignoreStopTap = (startedAt: number, now: number): boolean => now - startedAt < RECAP_TAP_GUARD_MS;
+
 const RECAP_AWAY_JA = "さいごまで みたね！ でんぱが とどかなくて コインは まだだよ。つながってから もういちど みてね。";
 
 const SPEAKER_ID: Record<string, CharacterId> = { haru: "haru", riko: "riko", kiko: "kiko", birimo: "birimo" };
@@ -91,6 +99,8 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
   const soundRef = useRef(true);
   const synthRef = useRef(true);
   const reportedRef = useRef(false);
+  /** さいごに さいせいを はじめた 時刻（すぐの「とめる」を きかない ため） */
+  const runStartedRef = useRef(-Infinity);
 
   const stopSpeech = () => {
     stopAllSpeech();
@@ -111,6 +121,7 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
   const run = useCallback(async (from: number) => {
     const token = ++runRef.current;
     const alive = () => runRef.current === token;
+    runStartedRef.current = performance.now();
     setPlaying(true);
     setFinished(false);
     for (let i = from; i < segs.length; i++) {
@@ -155,6 +166,8 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
     stopSpeech();
     setPlaying(false);
   };
+  /** 「⏸ とめる」の ボタン（はじまって すぐは きかない） */
+  const tapStop = () => { if (!ignoreStopTap(runStartedRef.current, performance.now())) pause(); };
   const resume = () => void run(indexRef.current);
   // 改善ループ 7: 画面が かくれたら とめて、もどったら その 行から（まえは 見て いない あいだに さいごまで すすんだ）
   useKeepAwake(playing);
@@ -251,7 +264,7 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
           <span className="text-xs font-bold text-[var(--on-dark-2)]">{fmt(progress * script.totalMs)} / {fmt(script.totalMs)}</span>
           <div className="ml-auto flex gap-2">
             {playing
-              ? <button className="btn btn-primary px-4 py-2" onClick={pause} aria-label="とめる">⏸ とめる</button>
+              ? <button className="btn btn-primary px-4 py-2" onClick={tapStop} aria-label="とめる">⏸ とめる</button>
               : <button className="btn btn-coin px-4 py-2" onClick={finished ? replay : resume} aria-label="さいせい">▶ {finished ? "もういちど" : "さいせい"}</button>}
             <button className="btn btn-primary px-3 py-2" onClick={replay} aria-label="さいしょから">↺</button>
             {soundSupported && <button className="btn btn-primary px-3 py-2" onClick={toggleMute} aria-label={muted ? "おとを だす" : "おとを けす"}>{muted ? "🔇" : "🔊"}</button>}

@@ -263,7 +263,7 @@ async function main() {
           await page.getByText(/が かんがえちゅう…/).waitFor({ state: "hidden", timeout: 30_000 });
         }
         await clear.click();
-        await playLesson(page, N, kinds.slice(ic + 1), oracle);
+        if (kinds.length > ic + 1) await playLesson(page, N, kinds.slice(ic + 1), oracle);
         const title = ((await page.locator("div.rpg-rivets h2").first().textContent({ timeout: 60_000 })) ?? "").trim();
         check(title === `Lesson ${N} クリア！`, `51 L${N}:「${title}」`);
         await page.waitForTimeout(1500);
@@ -327,9 +327,28 @@ async function main() {
         let mp3 = 0;
         page.on("response", (r) => { if (/\/tts\/.*\.mp3/.test(r.url()) && r.status() < 400) mp3++; });
         const t0 = Date.now();
-        await page.getByRole("button", { name: "さいせい" }).click();
+        // じどうで はじまった しゅんかん（ボタンが「⏸ とめる」に かわった すぐ）に おなじ 場所を タップ →（ループ 90 の なおし）とまらない
+        await page.waitForFunction(() => !!document.querySelector('[aria-label="とめる"]'), null, { polling: 30, timeout: 60_000 });
+        await page.evaluate(() => (document.querySelector('[aria-label="とめる"]') as HTMLButtonElement | null)?.click());
+        await page.waitForTimeout(2000);
+        const still = await page.locator('[aria-label="とめる"]').count();
+        check(still === 1, `48 じどう再生の しゅんかんの タップで とまらない（「とめる」${still ? "のまま" : "→ ▶ さいせい（とまった）"}）`);
+        if (!still) await page.getByRole("button", { name: "さいせい" }).click();
         const done = page.getByRole("heading", { name: "さいごまで みたね！" });
-        await done.waitFor({ timeout: 15 * 60_000 });
+        // 20秒ごとに すすみぐあいを 出す（止まった ときに どこか わかる ように）
+        for (let i = 0; i < 45 && !(await done.isVisible().catch(() => false)); i++) {
+          await done.waitFor({ timeout: 20_000 }).catch(() => undefined);
+          const st = await page.evaluate(`(() => {
+            const t = [...document.querySelectorAll("span,p,div")].map((e) => e.childElementCount === 0 ? (e.textContent || "").trim() : "").find((s) => /^\\d+:\\d\\d \\/ \\d+:\\d\\d$/.test(s)) || "?";
+            const a = window.__aud || [];
+            const last = a[a.length - 1];
+            const btn = document.querySelector('[aria-label="とめる"]') ? "⏸" : document.querySelector('[aria-label="さいせい"]') ? "▶" : "?";
+            return t + " " + btn + " 再生 " + a.length + (last ? " さいご " + last.src.slice(-16) + (last.t1 ? " おわり" : " なりちゅう") : "");
+          })()`).catch((e) => String(e).slice(0, 80));
+          console.log(`  48 ${Math.round((Date.now() - t0) / 1000)}秒: ${st}`);
+        }
+        if (!(await done.isVisible().catch(() => false))) await page.screenshot({ path: path.join(OUT, "recap-3g-stuck.png"), fullPage: true });
+        await done.waitFor({ timeout: 5_000 });
         const secs = Math.round((Date.now() - t0) / 1000);
         await page.waitForTimeout(1500);
         const aud = (await page.evaluate("window.__aud")) as { src: string; t0: number; t1: number }[];
@@ -340,8 +359,10 @@ async function main() {
         const open1 = aud.filter((a) => !a.t1).length;
         check(aud.length > 0 && mp3 > 0, `48 3G の まとめ（${secs}秒）: mp3 の 再生 ${aud.length}・とどいた mp3 ${mp3}・ブラウザの 声 ${synth}`);
         check(overlap === 0, `48 声が かさならない（かさなり ${overlap}・おわりの ない 再生 ${open1}）`);
+        // 3G では「みた」の きろく（POST）の 返事が おそい → コインの 文を まつ
+        await page.getByText(/コイン \+5|もう もらった|でんぱが とどかなくて/).first().waitFor({ timeout: 60_000 }).catch(() => undefined);
         const text = await page.locator("body").innerText();
-        check(/🪙 ?\+?5|コイン/.test(text), `48 さいごの カード: ${text.match(/.{0,20}(コイン|🪙).{0,20}/)?.[0] ?? "コインの 文 なし"}`);
+        check(/コイン \+5/.test(text), `48 さいごの カード: ${text.match(/.{0,20}(コイン|🪙).{0,20}/)?.[0] ?? "コインの 文 なし"}`);
         check(errors.length === 0, `48 エラー ${errors.join(" | ") || "なし"}`);
         await page.screenshot({ path: path.join(OUT, "recap-3g-done.png"), fullPage: true });
         await ctx.close();
