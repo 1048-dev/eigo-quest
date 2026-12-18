@@ -151,7 +151,8 @@ export function renderCase(c: RenderCase): string[] {
 // ---------------------------------------------------------------------------
 
 const noop = () => {};
-const qExpect = (q: Question) => [q.promptJa, q.display, ...(q.choices ?? []).map((c) => c.label)];
+// 改善ループ 84: 問題の 見出しは ループ 71 から 画面で かっこの かさなりを なおして 出す（QuestionView の tidyNestedParens）
+const qExpect = (q: Question) => [q.promptJa, q.display ? tidyNestedParens(q.display) : q.display, ...(q.choices ?? []).map((c) => c.label)];
 
 /** ReadAlongText に わたす 読みあげの 状態（音は ださない） */
 const readerAt = (lineIdx: number, wordIdx: number, playing = lineIdx >= 0, yourTurn = false): ReadAloud =>
