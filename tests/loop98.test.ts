@@ -33,6 +33,32 @@ describe("内容レビューの のこり（ループ 98）", () => {
     expect(t).toContain("\"en\": \"That's true, but I don't like the bugs.\"");
   });
 
+  it("L562: あいての リコは キコの きかい（そらに え）を じぶんの と いわない", () => {
+    for (const t of [w(19), rp(19)]) {
+      expect(t).not.toContain("Mine can paint pictures in the sky.");
+      expect(t).toContain("Mine can fold my clothes. Now you ask me!");
+    }
+  });
+
+  it("L801: Hold your hands together（だれかと 手を つなぐ いみに しない）", () => {
+    const t = w(27);
+    expect(t).not.toMatch(/[Hh]old your hands(?! together)/);
+    expect(t).toContain("Hold your hands together. You feel worried.");
+  });
+
+  it("L828: かいわでは さきに マフラーを 見つける（目あての 文は そのまま）", () => {
+    const t = w(28);
+    expect(t).toContain("There's the scarf! Look! A baby bird is sleeping in it.");
+    expect(t).toContain("\"en\": \"Look! A baby bird is sleeping in it.\""); // school.expressions など
+  });
+
+  it("L892: gotta の もとの かたちは have got to", () => {
+    const t = w(30);
+    expect(t).not.toContain("かく ときは got to");
+    expect(t).not.toContain("In writing, use got to");
+    expect(t).toContain("かく ときは have got to・kind of と かこう。");
+  });
+
   it("L1134: 引用符は “ ”（アメリカ英語）", () => {
     const t = w(38);
     expect(t).not.toContain("'I never gave up,'");

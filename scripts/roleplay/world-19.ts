@@ -528,7 +528,7 @@ export const WORLD_19: LessonRolePlay[] = [
       ["It can also fold my clothes!", "ふくを たたむ ことも できるよ！", "Wow! So helpful!", "わあ！ すごく たすかる！"],
       ["It can also sing songs!", "うたを うたう ことも できるよ！", "Ha ha! A singing machine!", "あはは！ うたう きかい！"],
     ]),
-    T("Mine can paint pictures in the sky. Now you ask me!", "わたしのは そらに えを かけるの。こんどは きみが きいてみて！", [
+    T("Mine can fold my clothes. Now you ask me!", "わたしのは ふくを たためるの。こんどは きみが きいてみて！", [
       ["What else can it do?", "ほかに なにが できるの？", "It can play music, too!", "おんがくも ならせるよ！"],
       ["Does it have wings?", "はねは あるの？", "Yes! It has big rainbow wings!", "うん！ おおきな にじいろの はねが あるよ！"],
     ]),
