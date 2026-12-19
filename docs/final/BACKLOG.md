@@ -2,6 +2,31 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 97（2026-12-20）— **ロールプレイ・かいわの すじが とおらない ところ（内容レビューの 1票・客観で 英語＝声も かわる もの）を なおし、声を つくった**
+
+C: の あき 約 11 GB。QA: 種 2026122097 の 60 レッスン ＋ 12 テスト（`QA-loop97.md`）→ **QA_RESULT**。
+ループ 96 の「つぎに する こと」どおり、`node .tmp/find78.mjs 1`（`.tmp/find97.txt`）の **OBJ（客観）** の うち、英語（声）も かわる ものを 1つずつ 見て えらんだ（`.tmp/fix97.mjs`・レッスンの 中で ぴったり 同じ 文 か 文の 一部を おきかえ、台本 scripts/roleplay の L(n) の 中も）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **L73（1年）ボールを かぞえる: こたえ「Twelve balls.」を えらぶと、つぎの ターンが「Fourteen…」で 13 が とぶ** | world-03.json ＋ 台本 | 低〜中（1年の かず） | なおした（Let's count! Thirteen balls. ／ かぞえよう！ 13こ。） |
+| 2 | **L585 よてい（ランタンの あと）の しつもんに「うみで およぐ」「はまべで あそぶ」** — レッスンの クイズの こたえ（ランタンを つくる）と ちがう。turn 4 の「Then, we swim.」も | world-20.json ＋ 台本 | 中（クイズと くいちがう） | なおした（We're going to make lanterns. ほか 10 か所） |
+| 3 | **L736 なぞなぞ: まちがいの「いす」でも「Good answer!」と とびらが あく** | world-25.json ＋ 台本 | 中 | なおした（Good guess! But we eat on a table. It's a table!） |
+| 4 | **L812 アイノ（フィンランド）が しつもんに「You tell me!」と こたえない**（2つの こたえ とも） | world-28.json ＋ 台本 | 低〜中 | なおした（In Finland, we take off our shoes, too!） |
+| 5 | **L1163 わけあい だな: 「バナナが 食べきれなかったら たなに おいて」** — たべかけは おけない（この レッスンの きまり）。先生の 声・字幕にも | world-39.json | 中（食べものの あんぜん） | なおした（If you don't want your banana ／ バナナが いらなかったら） |
+| 6 | **L1031 だれも いって いない「やくわり（responsibilities）」を オリーブが「どういう いみ？」と きく** | world-35.json（lines・スライド） | 低〜中 | なおした（リコの 文に And we have responsibilities, too. を たした） |
+| 7 | **L910 しつもん した 子に「You have a good memory!」** ／ **L809「わたしも つかれた」なのに 英語に too が ない** | world-31・27.json ＋ 台本 | 低 | なおした（Good question! ／ I'm a little tired, too.） |
+| 8 | **L701 ムーン・レイクへ いきたい → レインボー・ラインを あんない**（レインボー・ラインは レインボー・フォールズいき）／ **L479 おうさまは さいしょから やさしい のに「さいごは やさしかった」** | world-24・16.json ＋ 台本 | 低 | なおした（Rainbow Falls ／ He was happy in the end.） |
+| 9 | **L551「ゴーグルを つける？ かみ ないけど！」**（かみの けは べつの きまり）／ **L1140 なにも いわれて いないのに「Wait, really?」** | world-19・38.json | 低 | なおした（I'm a robot! ／ Wait!） |
+| 10 | しらせ どおりに しなかった もの | — | — | **L188 の My birthday is July 3rd.**（キコの たんじょうびは L187・L190 では 12/8 だが、この 文は この レッスンの 目あての 文で 15 か所に ある → のこす）。L607「(Birimo is talking, but there is no sound.)」は 場面の 文として のこす（ほかの ト書き (whispering) は もう 声で 読まない）。L1058 は いまの こたえ（Look! …）で すじが とおる。L324・L530・L653・L674・L1153・2票の もの は まえの きめごと どおり |
+
+声: `tts:generate -- --reserve 20000` で **19 文**（失敗 0・709 クレジット）→ のこり（記録の 計算）**242,692**・1,200/1,200 レッスン・manifest 86,782 文。AUDIT_RESULT
+テスト: tests/loop97.test.ts（15）。
+
+### つぎの ループの さいしょに する こと
+- 内容レビューの のこり（`node .tmp/find78.mjs 1`）の OBJ で まだ 見て いない もの: L116 hotdog（2票）・L125 What's for breakfast?・L134 げつようび・L139 Now I ask you!・L434・L849・L870・L846・L857・L1134 の ' → "（こたえ ぜんぶ）・L77 Cross your arms（先生の 声も）。かえたら `--reserve 20000` → `loop24-voice-audit`。
+- WebKit の 無音の じゅんび（data: の WAV）の 件は ループ 92 の まま（iPhone の 報告まち）。
+
 ## ループ 96（2026-12-20）— **L201 いこうの 先生の 声の 文（機械が 読みまちがえる つづり）と、かなで まよう 日本語を なおし、声を つくりなおした**
 
 C: の あき 約 10 GB。QA: 種 2026122096 の 60 レッスン ＋ 12 テスト（`QA-loop96.md`）→ **72/72（1回めで）**。
