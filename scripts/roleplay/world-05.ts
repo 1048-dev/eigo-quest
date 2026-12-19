@@ -364,7 +364,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["What time is it in London?", "ロンドンは いま なんじ？", "It's eleven o'clock. It's night!", "11じ。よるだよ！"],
       ["What time is it in London, Kiko?", "キコ、ロンドンは いま なんじ？", "Let's look! Eleven o'clock at night!", "みてみよう！ よるの 11じ！"],
     ]),
-    T("Now I ask you! Look at the Sydney clock. What time is it?", "こんどは わたしが きくね！ シドニーの とけいを みて。なんじ？", [
+    T("My turn to ask! Look at the Sydney clock. What time is it?", "こんどは わたしが きくね！ シドニーの とけいを みて。なんじ？", [
       ["It's ten o'clock.", "10じだよ。", "Yes! It's morning in Sydney!", "そう！ シドニーは あさだよ！"],
       ["It's ten o'clock! Good morning, Sydney!", "10じ！ おはよう、シドニー！", "Ha ha! Good morning!", "あはは！ おはよう！"],
     ]),

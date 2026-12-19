@@ -4388,7 +4388,7 @@ describe("カリキュラム: ワールド38 の決まりごと（こころの�
     };
     for (const [n, s] of Object.entries(want)) expect(core(Number(n)), `L${n}`).toBe(s);
     expect(core(1124)).toMatch(/^Let's make up\. Friends\?/);
-    expect(core(1134)).toMatch(/^'I never gave up,' she told me/);
+    expect(core(1134)).toMatch(/^“I never gave up,” she told me/); // 改善ループ 98: アメリカ英語の 引用符
     expect(core(1135)).toMatch(/^Our guest today is /);
     expect(core(1139)).toMatch(/That must be hard.*I should have /);
   });

@@ -8396,7 +8396,7 @@
         ],
         "testPoints": [
           "Who's winning? と きいて、The red team is. で こたえられる",
-          "every + one → everyone の ような 複合語が よめる"
+          "every + one → everyone の ような 2つの ことばが くっついた ことばが よめる"
         ]
       },
       "tpr": [
@@ -8497,8 +8497,8 @@
           },
           {
             "speaker": "Birimo",
-            "en": "Oh! Now the blue team is winning! Who's winning now?",
-            "ja": "あっ！こんどは 青チームが かってる！いまは どっち？"
+            "en": "Oh! Now the blue team is winning! Pull, red team!",
+            "ja": "あっ！こんどは 青チームが かってる！がんばれ、赤チーム！"
           },
           {
             "speaker": "Kiko",
@@ -8771,15 +8771,15 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Haru grunts, Pull, Riko! We can win! Birimo gasps. Oh! Now the blue team is winning! Who's winning now? At last, Kiko says, The red team won! Congratulations, red team! And everyone claps for the blue team, too. Good game!",
-            "subtitleJa": "ハルくん「ひいて、リコちゃん！ かてるよ！」 ビリモ「あっ！ こんどは 青チームが かってる！ いまは どっち？」 さいごに キコちゃん「赤チームの かち！ 赤チーム、おめでとう！」 そして みんな 青チームにも はくしゅ。いい しあい！",
-            "subtitleEn": "Haru grunts, Pull, Riko! We can win! Birimo gasps. Oh! Now the blue team is winning! Who's winning now? At last, Kiko says, The red team won! Congratulations, red team! And everyone claps for the blue team, too. Good game!",
+            "say": "Haru grunts, Pull, Riko! We can win! Birimo gasps. Oh! Now the blue team is winning! Pull, red team! At last, Kiko says, The red team won! Congratulations, red team! And everyone claps for the blue team, too. Good game!",
+            "subtitleJa": "ハルくん「ひいて、リコちゃん！ かてるよ！」 ビリモ「あっ！ こんどは 青チームが かってる！ がんばれ、赤チーム！」 さいごに キコちゃん「赤チームの かち！ 赤チーム、おめでとう！」 そして みんな 青チームにも はくしゅ。いい しあい！",
+            "subtitleEn": "Haru grunts, Pull, Riko! We can win! Birimo gasps. Oh! Now the blue team is winning! Pull, red team! At last, Kiko says, The red team won! Congratulations, red team! And everyone claps for the blue team, too. Good game!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
               "items": [
                 "Pull, Riko! We can win!",
-                "Oh! Now the blue team is winning! Who's winning now?",
+                "Oh! Now the blue team is winning! Pull, red team!",
                 "The red team won! Congratulations, red team!"
               ],
               "emoji": "🏆"

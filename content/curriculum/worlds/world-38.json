@@ -15318,11 +15318,11 @@
       "titleJa": "インタビュー記事を 書こう",
       "school": {
         "grade": "高校中級",
-        "topic": "'I never gave up,' she told me.：村の 新聞に のせる インタビュー記事を 書く。見出し・はじめ・引用（'～,' she told me.）",
-        "grammar": "'～,' she told me. / Which quote should we use? ― Let's use ～. / What's a good headline? ― How about ～?",
+        "topic": "“I never gave up,” she told me.：村の 新聞に のせる インタビュー記事を 書く。見出し・はじめ・引用（“～,” she told me.）",
+        "grammar": "“～,” she told me. / Which quote should we use? ― Let's use ～. / What's a good headline? ― How about ～?",
         "expressions": [
           {
-            "en": "'I never gave up,' she told me.",
+            "en": "“I never gave up,” she told me.",
             "ja": "「わたしは けっして あきらめなかった」と おばあさんは わたしに 話して くれた。",
             "core": true
           },
@@ -15336,7 +15336,7 @@
           }
         ],
         "testPoints": [
-          "'～,' she told me. の かたちで 人の ことばを 引用して、インタビュー記事を 書ける",
+          "“～,” she told me. の かたちで 人の ことばを 引用して、インタビュー記事を 書ける",
           "せいかくの ことばの おわり -ful・-ive・-ous（playful、attentive、humorous）"
         ]
       },
@@ -15407,12 +15407,12 @@
         },
         {
           "en": "quotation marks",
-          "ja": "いんようふ（' ' や「」の しるし）",
+          "ja": "いんようふ（“ ” や「」の しるし）",
           "emoji": "🔊",
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, What was your childhood like? Today, we're turning our interview into an article for the Heatherbrook Village News, a little newspaper that is pinned up outside the village shop every Friday. I explain how an article works. First, you need a headline that catches the reader's eye. Next, an opening that tells who, what and where. Then you share the most interesting parts of the story, with quotes. A quote is the exact words that someone said. In writing, we put those words inside quotation marks and say who said them. Riko reads her favorite quote from our notes. Grandma Rowan said, I never gave up. I write it on the board with quotation marks. 'I never gave up,' she told me. Say it with me. 'I never gave up,' she told me. Perfect! Let's read the article we wrote together. \"From Lambs to Legends: Meet Grandma Rowan. Everyone in Heatherbrook knows Grandma Rowan, the kind shepherd in the woolly hat. But did you know she was once the animal doctor for the whole highlands? As a girl, she dreamed of caring for animals. Her school was three hills away, and she walked there every day. 'The wind tried to push me home, but I kept walking,' she laughed. When she failed an important exam, she wanted to quit. Her supportive teacher helped her try again. 'I never gave up,' she told me. Today she is retired, but she still looks after her sheep, with help from her playful sheepdog, Biscuit. Her advice for children? 'Be attentive to animals and people. They will tell you what they need.'\" Where is the Village News pinned up? Outside the village shop. What is Grandma Rowan's advice? Be attentive to animals and people. Birimo wants to add a joke at the bottom of the page. He writes, Biscuit would like everyone to know that he is the real boss of the farm. We all laugh, and I say we can keep it. Now, phonics. Playful ends in -ful. It means full of play, like Biscuit chasing his tail. Attentive ends in -ive. An attentive person pays close attention. Humorous ends in -ous. A humorous person makes people laugh, just like Birimo! Next time, it's the big Interview Show at the village hall!",
+      "teacherScript": "Hello, everyone! Last time, we said, What was your childhood like? Today, we're turning our interview into an article for the Heatherbrook Village News, a little newspaper that is pinned up outside the village shop every Friday. I explain how an article works. First, you need a headline that catches the reader's eye. Next, an opening that tells who, what and where. Then you share the most interesting parts of the story, with quotes. A quote is the exact words that someone said. In writing, we put those words inside quotation marks and say who said them. Riko reads her favorite quote from our notes. Grandma Rowan said, I never gave up. I write it on the board with quotation marks. “I never gave up,” she told me. Say it with me. “I never gave up,” she told me. Perfect! Let's read the article we wrote together. \"From Lambs to Legends: Meet Grandma Rowan. Everyone in Heatherbrook knows Grandma Rowan, the kind shepherd in the woolly hat. But did you know she was once the animal doctor for the whole highlands? As a girl, she dreamed of caring for animals. Her school was three hills away, and she walked there every day. 'The wind tried to push me home, but I kept walking,' she laughed. When she failed an important exam, she wanted to quit. Her supportive teacher helped her try again. “I never gave up,” she told me. Today she is retired, but she still looks after her sheep, with help from her playful sheepdog, Biscuit. Her advice for children? 'Be attentive to animals and people. They will tell you what they need.'\" Where is the Village News pinned up? Outside the village shop. What is Grandma Rowan's advice? Be attentive to animals and people. Birimo wants to add a joke at the bottom of the page. He writes, Biscuit would like everyone to know that he is the real boss of the farm. We all laugh, and I say we can keep it. Now, phonics. Playful ends in -ful. It means full of play, like Biscuit chasing his tail. Attentive ends in -ive. An attentive person pays close attention. Humorous ends in -ous. A humorous person makes people laugh, just like Birimo! Next time, it's the big Interview Show at the village hall!",
       "conversation": {
         "scene": "The friends choose a quote and a headline for their article",
         "sceneJa": "記事に のせる 引用と 見出しを みんなで きめる",
@@ -15429,7 +15429,7 @@
           },
           {
             "speaker": "Haru",
-            "en": "Good idea. Let's write it like this. 'I never gave up,' she told me.",
+            "en": "Good idea. Let's write it like this. “I never gave up,” she told me.",
             "ja": "いいね。こう 書こう。「わたしは けっして あきらめなかった」と おばあさんは わたしに 話して くれた。"
           },
           {
@@ -15459,10 +15459,10 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが ブラムさんの やくを するよ。ブラムさんは 村の 新聞の へんしゅう長。いっしょに ローワンおばあさんの インタビュー記事を 考えよう。'～,' she told me. の かたちで ことばを 引用しよう。ブラムさんが「Why is that quote important?」と きいたら りゆうを いおう。見出しの アイデアに「Hmm, I'm not sure.」と いったら べつの 案を 出そう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ブラムさんの やくを するよ。ブラムさんは 村の 新聞の へんしゅう長。いっしょに ローワンおばあさんの インタビュー記事を 考えよう。“～,” she told me. の かたちで ことばを 引用しよう。ブラムさんが「Why is that quote important?」と きいたら りゆうを いおう。見出しの アイデアに「Hmm, I'm not sure.」と いったら べつの 案を 出そう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Mr. Bram, the editor of the village newspaper. Our article about Grandma Rowan needs a strong quote. Which quote should we use?",
           "targetExpressions": [
-            "'I never gave up,' she told me.",
+            "“I never gave up,” she told me.",
             "Which quote should we use? ― Let's use the one about her exam.",
             "What's a good headline? ― How about From Lambs to Legends?"
           ]
@@ -15501,7 +15501,7 @@
               },
               "answers": [
                 {
-                  "en": "'I never gave up,' she told me.",
+                  "en": "“I never gave up,” she told me.",
                   "ja": "「わたしは けっして あきらめなかった」と おばあさんは わたしに いった。",
                   "reply": {
                     "en": "Perfect! Those quotation marks make it strong.",
@@ -15623,7 +15623,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "'I never gave up,' she told me.",
+          "“I never gave up,” she told me.",
           "Which quote should we use? ― Let's use the one about her exam. / What's a good headline? ― How about From Lambs to Legends?",
           "playful・attentive・humorous"
         ]
@@ -15654,7 +15654,7 @@
             "slide": {
               "title": "Goal",
               "items": [
-                "'I never gave up,' she told me.",
+                "“I never gave up,” she told me.",
                 "Which quote should we use? ― Let's use the one about her exam.",
                 "What's a good headline? ― How about From Lambs to Legends?"
               ],
@@ -15736,7 +15736,7 @@
               "title": "Talk",
               "items": [
                 "Which quote should we use? ― Let's use the one about her exam.",
-                "'I never gave up,' she told me.",
+                "“I never gave up,” she told me.",
                 "I love that quote, because it shows how strong she is."
               ],
               "emoji": "💬"
@@ -15769,7 +15769,7 @@
             "slide": {
               "title": "Point",
               "items": [
-                "'～,' she told me. / Which quote should we use? ― Let's use ～. / What's a good headline? ― How about ～?"
+                "“～,” she told me. / Which quote should we use? ― Let's use ～. / What's a good headline? ― How about ～?"
               ],
               "emoji": "💡"
             },
@@ -15874,7 +15874,7 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "'I never gave up,' she told me."
+                "“I never gave up,” she told me."
               ],
               "emoji": "🎤"
             },
@@ -15970,7 +15970,7 @@
             "slide": {
               "title": "Today's wrap-up",
               "items": [
-                "'I never gave up,' she told me.",
+                "“I never gave up,” she told me.",
                 "Which quote should we use? ― Let's use the one about her exam.",
                 "What's a good headline? ― How about From Lambs to Legends?"
               ],

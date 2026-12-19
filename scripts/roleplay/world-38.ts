@@ -607,7 +607,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Let's use the one about her long walk to school.", "がっこうまでの ながい みちの ことばを つかおう。", "That one is fun, too. But the exam one is stronger. Let's use that!", "それも おもしろいね。でも しけんの ことばの ほうが つよい。そっちを つかおう！"],
     ]),
     T("How should we write her words in the article?", "きじには おばあさんの ことばを どう かこうか？", [
-      ["'I never gave up,' she told me.", "「わたしは けっして あきらめなかった」と おばあさんは わたしに いった。", "Perfect! Those quotation marks make it strong.", "かんぺき！ いんようふで つよく なるね。"],
+      ["“I never gave up,” she told me.", "「わたしは けっして あきらめなかった」と おばあさんは わたしに いった。", "Perfect! Those quotation marks make it strong.", "かんぺき！ いんようふで つよく なるね。"],
       ["We can put her words inside quotation marks.", "おばあさんの ことばを いんようふの なかに いれれば いいよ。", "Right. Her own words are the strongest.", "そのとおり。ほんにんの ことばが いちばん つよい。"],
     ]),
     T("Why is that quote important?", "どうして その いんようが だいじ なんだい？", [

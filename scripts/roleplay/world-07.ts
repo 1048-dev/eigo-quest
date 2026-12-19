@@ -523,7 +523,7 @@ export const WORLD_07: LessonRolePlay[] = [
       ["She works at a school.", "がっこうで はたらいているよ。", "Right! Our school!", "そのとおり！ ぼくたちの がっこう！"],
       ["At our school by the sea!", "うみの そばの わたしたちの がっこう！", "Yes! I'll write that down!", "そう！ かいて おくね！"],
     ]),
-    T("Now I ask you! What do you do?", "こんどは ぼくが きくね！ なんの おしごとを してるの？", [
+    T("My turn to ask! What do you do?", "こんどは ぼくが きくね！ なんの おしごとを してるの？", [
       ["I'm a student.", "しょうがくせいだよ。", "Me too! Ha ha!", "ぼくも！ あはは！"],
       ["I'm a student. I love my school!", "しょうがくせいだよ。がっこうが だいすき！", "Me too! Great answer!", "ぼくも！ いい こたえ！"],
     ]),

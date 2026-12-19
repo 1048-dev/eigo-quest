@@ -221,7 +221,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["That's true. I love summer festivals!", "そうだね。なつの おまつり だいすき！", "Me too! The fireworks are so pretty!", "ぼくも！ はなびが すごく きれい！"],
     ]),
     T("Lots of people don't like summer bugs. Why do you think that is?", "なつの むしが いやな ひとは おおいね。どうしてだと おもう？", [
-      ["Because they bite me at night.", "よるに さされる から。", "Oh, mosquitoes! That's a good point.", "ああ、カだね！ それは たしかに。"],
+      ["Because they bite me at night.", "よるに さされる から。", "Oh, mosquitoes! That's a good point.", "ああ、カの ことだね！ それは たしかに。"],
       ["Because I'm scared of big bugs.", "おおきな むしが こわい から。", "Big bugs? Yes, they're scary.", "おおきな むし？ うん、こわいね。"],
     ]),
     T("Every season has good parts and hard parts. What do you like best about summer?", "どの きせつにも いい ところと たいへんな ところが あるね。なつの どこが いちばん すき？", [

@@ -538,7 +538,7 @@ export const WORLD_04: LessonRolePlay[] = [
       ["What color do you like?", "なにいろが すき？", "I like green! Frogs are green!", "みどりが すき！ カエルは みどりだもん！"],
       ["What animal do you like?", "どんな どうぶつが すき？", "I like pandas!", "パンダが すき！"],
     ]),
-    T("Now I ask you! What color do you like?", "こんどは ぼくが きくね！ なにいろが すき？", [
+    T("My turn to ask! What color do you like?", "こんどは ぼくが きくね！ なにいろが すき？", [
       ["I like green.", "みどりが すき。", "Me too!", "ぼくも！"],
       ["I like blue.", "あおが すき。", "Blue is cool!", "あお、かっこいい！"],
       ["I like 〇〇.", "〇〇 が すき。", "Nice color!", "いい いろだね！"],
