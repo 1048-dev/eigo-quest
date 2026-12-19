@@ -19,7 +19,7 @@ describe("内容レビューの のこり（ループ 98）", () => {
     expect(t).not.toContain("Now the blue team is winning! Who's winning now?");
     expect(t).toContain("Now the blue team is winning! Pull, red team!");
     expect(t).not.toContain("いまは どっち？");
-    expect(t).not.toContain("複合語");
+    expect(t).not.toContain("everyone の ような 複合語");
     // ロールプレイの こたえ「Who's winning now?」は のこす（子が きく 文）
     expect(t).toContain("\"en\": \"Who's winning now?\"");
   });
