@@ -22,7 +22,7 @@ export const QUESTION_CARD = "div.card.p-5:has(> p.text-center.font-bold)";
 export const CHOICE_BUTTONS = "div.grid-cols-2 > button, div.grid-cols-2 > [data-testid=choice-with-audio] > button:first-child";
 
 /** 1 問 こたえる（選択式は 正解の 選択肢の じゅんばんで おす・スペルは 入力・発音は にせものの マイクに いわせる） */
-async function answerKnown(page: Page, q: Question | undefined, wrong = false): Promise<{ type: string; answer: string; late: boolean; ms: number }> {
+export async function answerKnown(page: Page, q: Question | undefined, wrong = false): Promise<{ type: string; answer: string; late: boolean; ms: number }> {
   const card = page.locator(QUESTION_CARD).first();
   await card.waitFor({ timeout: T });
   const handle = await card.elementHandle();

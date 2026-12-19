@@ -398,7 +398,10 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
         await btn(say, /いってみる/).click();
         // run15 E: ふつうの ビルドの ロケーターは「いってみる」ボタンが ある 部品 → おした あと ボタンが きえて 見つからなく なる。
         // ほしは speak-check の 部品で まつ
-        await page.getByTestId("speak-check").first().getByText("⭐⭐⭐").waitFor({ timeout: T });
+        // 改善ループ 92: マイクを ことわった 子（loop92-screens の 47）は ⭐ では なく「いえたよ！」が 出る → それも おす
+        const fbAfter = page.locator('[data-testid="speak-self"], [data-testid="speak-next"]').first();
+        await page.getByTestId("speak-check").first().getByText("⭐⭐⭐").or(fbAfter).first().waitFor({ timeout: T });
+        if (await settleSpeakFallback(page)) selfDone++;
         await btn(page, "つぎの ことば ▶").click();
       }
       await waitText(page, "🎤✨");

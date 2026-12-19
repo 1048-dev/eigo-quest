@@ -223,21 +223,55 @@ export function playTtsUrl(url: string, rate = 1): TtsPlayback {
   };
   current = me;
   a.muted = false;
-  a.src = prefetchedSrc(url);
+  const first = prefetchedSrc(url);
+  /** 改善ループ 92: blob: で ならせなかったら、ふつうの URL で 1回 だけ もういちど */
+  let viaBlob = first.startsWith("blob:");
+  let attempt = 0;
+  let fellBackAt = 0;
   a.playbackRate = rate;
   a.defaultPlaybackRate = rate;
   (a as HTMLAudioElement & { preservesPitch?: boolean }).preservesPitch = true;
+  const fallBack = (): boolean => {
+    if (!viaBlob || started || finished || stopped) return false;
+    viaBlob = false;
+    blobBroken = true;
+    fellBackAt = Date.now();
+    pinned.delete(url);
+    prefetched.delete(url);
+    begin(url);
+    return true;
+  };
+  const begin = (src: string) => {
+    const n = ++attempt;
+    a.src = src;
+    a.playbackRate = rate;
+    arm();
+    // blob: は この 端末の 中の データ。2.5秒 たっても なにも よめない（readyState 0）なら ならせない ブラウザ
+    // （Windows の WebKit は エラーも 出さず 10秒 だまって いた）
+    if (viaBlob) setTimeout(() => { if (n === attempt && !held && a.readyState === 0) fallBack(); }, BLOB_STALL_MS);
+    try {
+      const p = a.play();
+      if (p && typeof p.then === "function") {
+        p.then(() => { if (n === attempt) started = true; }, (e: unknown) => {
+          if (n !== attempt || pausedError(e)) return;
+          if (!fallBack()) finish(false);
+        });
+      } else started = true;
+    } catch {
+      if (!fallBack()) finish(false);
+    }
+  };
   a.onended = () => finish(true);
-  a.onerror = () => finish(started && a.currentTime > 0.3);
+  a.onerror = () => {
+    // ふつうの URL で もういちど した あと、はじまる まえの しっぱいは play() の 返事で わかる。
+    // まえの blob: の エラーが あとから とどく ことも ある → ここでは おわりに しない
+    // （とまった ままに なっても 保険の タイマーが おわらせる）
+    if (attempt > 1 && (!started || Date.now() - fellBackAt < 1000)) return;
+    if (fallBack()) return;
+    finish(started && a.currentTime > 0.3);
+  };
   a.onloadedmetadata = () => { stalled = false; a.playbackRate = rate; if (!held) arm(); };
-  arm();
-  try {
-    const p = a.play();
-    if (p && typeof p.then === "function") p.then(() => { started = true; }, (e: unknown) => { if (!pausedError(e)) finish(false); });
-    else started = true;
-  } catch {
-    finish(false);
-  }
+  begin(first);
   return {
     done,
     stop: me.stop,
@@ -260,6 +294,15 @@ export function playTtsUrl(url: string, rate = 1): TtsPlayback {
  */
 const prefetched = new Map<string, string>();
 const prefetching = new Set<string>();
+/**
+ * 改善ループ 92: blob: の 音を ならせない ブラウザが ある（Windows の WebKit は ふつうの URL の mp3 は ならせるが、おなじ mp3 の
+ * blob: は NotSupportedError。エマ先生が ずっと だまり、保険の タイマーで すすんで いた）。いちど だめだったら、その あとは ふつうの URL。
+ * さきに とる のは つづける（HTTP の キャッシュに のる）
+ */
+let blobBroken = false;
+export const BLOB_STALL_MS = 2500;
+/** テスト用 */
+export const ttsBlobBroken = () => blobBroken;
 // 改善ループ 20: ことばの 音も さきに とる（1 こ 10〜30 KB）ので 6 → 16
 const KEEP_PREFETCHED = 16;
 /**
@@ -294,7 +337,7 @@ export function prefetchTts(url: string | null, opts: { keep?: boolean } = {}): 
   prefetching.add(url);
   void fetch(url, { credentials: "same-origin" })
     .then(async (r) => {
-      if (!canBlob || !r.ok || !/audio|mpeg/.test(r.headers.get("content-type") ?? "")) return;
+      if (!canBlob || blobBroken || !r.ok || !/audio|mpeg/.test(r.headers.get("content-type") ?? "")) return;
       // #<もとの パス>: blob: の URL を よむ ときは # の あとを 見ない。どの 文か（.mp3）が src で わかる ように のこす（確認の 道具も つかう）
       const src = `${URL.createObjectURL(await r.blob())}#${url}`;
       if (opts.keep || wantPin.has(url)) { pinned.set(url, src); dropOld(pinned, KEEP_PINNED); }
@@ -305,4 +348,4 @@ export function prefetchTts(url: string | null, opts: { keep?: boolean } = {}): 
 }
 
 /** さきに とって ある なら その blob: の URL（なければ そのまま） */
-export const prefetchedSrc = (url: string): string => pinned.get(url) ?? prefetched.get(url) ?? url;
+export const prefetchedSrc = (url: string): string => (blobBroken ? url : pinned.get(url) ?? prefetched.get(url) ?? url);

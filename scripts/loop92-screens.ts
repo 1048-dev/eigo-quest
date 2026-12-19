@@ -15,10 +15,11 @@ import path from "node:path";
 import { PrismaClient } from "@prisma/client";
 import { devices, request, type APIRequestContext, type Page } from "playwright";
 import { chromium, webkit, LAUNCH_OPTS } from "./lib/browserLaunch";
-import { FAKE_MEDIA, playLesson } from "./lib/e2eRobot";
-import { lessonOracle } from "./lib/prodRobot";
+import { FAKE_MEDIA, playLesson, waitArmed, type LessonOracle } from "./lib/e2eRobot";
+import { CHOICE_BUTTONS, QUESTION_CARD, answerKnown, lessonOracle } from "./lib/prodRobot";
+import type { Question } from "@/lib/curriculum/questions";
 import { hashSecret } from "@/lib/auth/password";
-import { ALL_ITEMS, getLesson } from "@/lib/curriculum";
+import { ALL_ITEMS, ASSESSMENTS, getLesson } from "@/lib/curriculum";
 import { buildLessonFlow } from "@/lib/curriculum/questions";
 import { localDate } from "@/lib/domain/dates";
 import { argOf, ensureServer } from "./lib/checkServer";
@@ -45,15 +46,21 @@ const AUDIO_LOG = `(() => {
   const P = HTMLMediaElement.prototype;
   const play = P.play;
   P.play = function () {
-    const rec = { src: String(this.currentSrc || this.src || "").slice(-60), t0: performance.now(), t1: 0, ok: false, err: "", muted: !!this.muted, vol: this.volume };
+    const full = String(this.src || this.currentSrc || "");
+    const rec = { src: full.startsWith("data:") ? "data:" : full.slice(-60), t0: performance.now(), t1: 0, tPlay: 0, ok: false, err: "", muted: !!this.muted, vol: this.volume };
     window.__aud.push(rec);
     const end = () => { if (!rec.t1) rec.t1 = performance.now(); };
-    this.addEventListener("playing", () => { rec.ok = true; }, { once: true });
-    this.addEventListener("ended", end, { once: true });
-    this.addEventListener("pause", end, { once: true });
-    this.addEventListener("error", () => { rec.err = rec.err || "media-error"; end(); }, { once: true });
+    // おなじ <audio> を つかいまわす ので、いまの src が この きろくの ときだけ
+    const mine = () => String(this.src || "") === full;
+    rec.ev = [];
+    for (const k of ["loadstart", "loadedmetadata", "playing", "error", "emptied", "abort"]) this.addEventListener(k, () => { if (rec.ev.length < 8) rec.ev.push(k + (mine() ? "" : "*") + "@" + Math.round(performance.now() - rec.t0)); });
+    this.addEventListener("playing", () => { if (mine() && !rec.ok) { rec.ok = true; rec.tPlay = performance.now(); } });
+    this.addEventListener("ended", () => { if (mine()) end(); });
+    this.addEventListener("pause", () => { if (mine()) end(); });
+    this.addEventListener("error", () => { if (mine() && !rec.err) { rec.err = "media-error"; end(); } });
+    this.addEventListener("emptied", () => { if (!mine()) end(); });
     const p = play.apply(this, arguments);
-    if (p && p.catch) p.catch((e) => { rec.err = String((e && e.name) || e); end(); });
+    if (p && p.then) p.then(() => { rec.ev.push("resolved@" + Math.round(performance.now() - rec.t0)); }, (e) => { rec.err = String((e && e.name) || e); rec.ev.push("rejected@" + Math.round(performance.now() - rec.t0)); end(); });
     return p;
   };
   const s = window.speechSynthesis;
@@ -63,7 +70,7 @@ const AUDIO_LOG = `(() => {
 
 let ng = 0;
 const check = (ok: boolean, what: string) => { if (!ok) ng++; console.log(`${ok ? "✔" : "✖"} ${what}`); };
-type Aud = { src: string; t0: number; t1: number; ok: boolean; err: string; muted: boolean; vol: number };
+type Aud = { src: string; t0: number; t1: number; tPlay: number; ev?: string[]; ok: boolean; err: string; muted: boolean; vol: number };
 
 async function main() {
   mkdirSync(OUT, { recursive: true });
@@ -83,13 +90,18 @@ async function main() {
       const cleared = 9;
       const u = await db.user.create({ data: { parentId: parent.id, nickname: "ソラ", schoolGrade: 1, friendCode: `L92W-${stamp % 100000}`, coins: 120, streakDays: 2, longestStreak: 3, lastStudyDate: day(-1) } });
       await db.lessonProgress.createMany({ data: Array.from({ length: cleared }, (_, n) => ({ userId: u.id, lessonNo: n + 1, status: "COMPLETED" as const, completedAt: new Date(Date.now() - 3 * 86_400_000), completedOn: day(-3), quizScore: 0.9, speedListeningBest: 0.8 })) });
+      const gates = ASSESSMENTS.filter((a) => (a.kind === "MINI" || a.kind === "BOSS" || a.kind === "DAILY_CHECK") && a.rangeEnd <= cleared);
+      await db.testAttempt.createMany({ data: gates.map((a) => ({ userId: u.id, assessmentId: a.id, source: "NORMAL" as const, score: 0.9, passed: true, isFirstAttempt: true, takenOn: day(-3), createdAt: new Date(Date.now() - 3 * 86_400_000) })) });
       const api = await request.newContext({ baseURL: server.base });
       apis.push(api);
       check((await api.post("/api/auth/login", { data: { email, password } })).status() === 200, "52 ログイン");
       check((await api.post(`/api/children/${u.id}/select`, { data: {} })).status() === 200, "52 子どもを えらぶ");
+      // WebKit は http://localhost の Secure cookie を おくらない（本番は https）→ 道具の ときだけ Secure を はずす
+      const state = await api.storageState();
+      state.cookies = state.cookies.map((c) => ({ ...c, secure: false }));
       const browser = await webkit.launch();
       try {
-        const ctx = await browser.newContext({ ...devices["iPhone 13"], locale: "ja-JP", timezoneId: "Asia/Tokyo", storageState: await api.storageState() });
+        const ctx = await browser.newContext({ ...devices["iPhone 13"], locale: "ja-JP", timezoneId: "Asia/Tokyo", storageState: state });
         ctx.setDefaultTimeout(60_000);
         await ctx.addInitScript({ content: FAKE_MEDIA });
         await ctx.addInitScript({ content: AUDIO_LOG });
@@ -99,30 +111,44 @@ async function main() {
         page.on("crash", () => { crashed = true; });
         page.on("pageerror", (e) => errors.push(e.message.slice(0, 160)));
         page.on("response", (r) => { if (r.status() >= 500) errors.push(`${r.status()} ${new URL(r.url()).pathname}`); });
+        const ttsRes: string[] = [];
+        page.on("response", (r) => { const p = new URL(r.url()).pathname; if (p.includes("/tts/")) ttsRes.push(`${r.status()}:${p.slice(-30)}:${r.headers()["content-type"] ?? ""}`); });
         await page.goto(`${server.base}/map`, { waitUntil: "domcontentloaded", timeout: 120_000 });
         await page.addStyleTag({ content: NAV_OFF }).catch(() => {});
         const go = page.getByRole("link", { name: /しゅっぱつ/ }).first();
         const goShown = await go.waitFor({ timeout: 90_000 }).then(() => true, () => false);
         check(goShown, `52 マップに「しゅっぱつ！」`);
         await go.tap();
-        await page.waitForURL(new RegExp(`/lesson/${cleared + 1}`), { timeout: 90_000 });
+        await page.waitForURL(/\/lesson\/\d+/, { timeout: 90_000 });
+        const at = new URL(page.url()).pathname;
+        check(at === `/lesson/${cleared + 1}`, `52 しゅっぱつ → ${at}（/lesson/${cleared + 1} の はず）`);
         const start = page.getByTestId("teacher-start");
         await start.waitFor({ timeout: 90_000 });
         await page.waitForTimeout(1500);
-        const before = (await page.evaluate("window.__aud.length + window.__synth.length")) as number;
+        const before = (await page.evaluate("window.__aud.filter((a) => !a.src.startsWith('data:')).length + window.__synth.length")) as number;
+        const tapAt = (await page.evaluate("performance.now()")) as number;
         await start.tap();
-        await page.waitForFunction("window.__aud.filter((a) => a.ok || a.err).length >= 2", null, { timeout: 60_000 }).catch(() => undefined);
+        // mp3 が 2つ ならせるまで。先生の 1つめの パートは 10秒 くらい
+        await page.waitForFunction("window.__aud.filter((a) => a.src !== 'data:' && a.ok).length >= 2 || window.__synth.length > 0", null, { timeout: 60_000 }).catch(() => undefined);
         await page.waitForTimeout(1500);
-        const aud = (await page.evaluate("window.__aud")) as Aud[];
+        // data: の みじかい 無音は 声の じゅんび（iPhone で さいしょの タップの ときに ならす）→ かぞえない
+        const all = (await page.evaluate("window.__aud")) as Aud[];
+        for (const a of all) console.log(`   audio ${a.src.startsWith("data:") ? "data:（無音の じゅんび）" : a.src} ok=${a.ok} err=${a.err || "-"} muted=${a.muted} t0=${Math.round(a.t0 - tapAt)} ${(a.ev ?? []).join(" ")}`);
+        console.log(`   /tts/ の 返事: ${ttsRes.join(" ") || "なし"}`);
+        const aud = all.filter((a) => !a.src.startsWith("data:"));
         const synth = (await page.evaluate("window.__synth")) as { t: number; text: string }[];
         const first = aud[0];
         const firstSynth = synth[0];
         const firstIsMp3 = !!first && /\.mp3|\/tts\//.test(first.src) && (!firstSynth || firstSynth.t > first.t0);
-        check(before === 0, `52「はじめる」まえは 声 0（${before}）`);
+        check(before === 0, `52「はじめる」まえは 声 0（${before}・無音の じゅんび ${all.length - aud.length}）`);
         check(firstIsMp3, `52 さいしょの 声: ${first ? `…${first.src.slice(-40)}` : "なし"}${firstSynth ? `・ブラウザの 声「${firstSynth.text}」` : "・ブラウザの 声 0"}`);
-        check(!!first && first.ok && !first.err, `52 さいしょの mp3 が ならせた（playing ${first?.ok}・ことわり ${first?.err || "なし"}）`);
+        // blob: が ならせない ブラウザでは ふつうの URL に かわる（ループ 92 の なおし）→ さいしょに「きこえた」mp3 まで の 時間を みる
+        const heard = aud.find((a) => a.ok);
+        const delay = heard ? Math.round(heard.tPlay - tapAt) : -1;
+        check(!!heard && delay >= 0 && delay < 5000, `52「はじめる」から さいしょに mp3 が ながれる まで ${delay} ms（${heard ? (heard.src.includes("blob:") || /^[0-9a-f-]+#/.test(heard.src) ? "blob:" : "ふつうの URL") : "ながれない"}）`);
         const played = aud.filter((a) => a.ok).length;
-        check(played >= 2 && aud.every((a) => !a.err || a.err === "AbortError"), `52 つづけて mp3 ${played} こ（ぜんぶ ${aud.length}・ことわり ${aud.filter((a) => a.err).map((a) => a.err).join(",") || "なし"}）`);
+        const badErr = aud.filter((a) => a.err && a.err !== "AbortError" && !/#\/tts\//.test(a.src));
+        check(played >= 2 && badErr.length === 0, `52 つづけて mp3 ${played} こ（ぜんぶ ${aud.length}・ことわり ${aud.filter((a) => a.err).map((a) => `${a.err}${/#\/tts\//.test(a.src) ? "(blob:)" : ""}`).join(",") || "なし"}）`);
         await page.screenshot({ path: path.join(OUT, "webkit-teacher.png") });
         check(!crashed && errors.length === 0, `52 crash ${crashed}・エラー ${errors.join(" | ") || "なし"}`);
         await ctx.close();
@@ -193,7 +219,37 @@ async function main() {
         await ctx.addInitScript({ content: "window.__e2eDeny = true;" });
         await page.goto(`${server.base}/lesson/${N}`, { waitUntil: "domcontentloaded" });
         await page.addStyleTag({ content: NAV_OFF }).catch(() => {});
-        const p2 = await playLesson(page, N, kinds, oracle);
+        // ひきついだ 記憶が あるので、もういちどの クイズには ふくしゅうの 問題が まざる（きまり どおり）→ 知らない 問題は どれかを おす
+        const queue: Question[] = buildLessonFlow(getLesson(N)!).flatMap((s) => (s.kind === "quiz" ? s.questions : s.kind === "speed_listening" ? s.rounds.flatMap((r) => r.questions) : []));
+        let ptr = 0, extra = 0;
+        const lenient: LessonOracle = {
+          ...oracle,
+          answer: async (pg: Page) => {
+            const card = pg.locator(QUESTION_CARD).first();
+            await card.waitFor({ timeout: 30_000 }).catch(() => undefined);
+            const prompt = ((await card.locator("> p").first().textContent().catch(() => "")) ?? "").trim();
+            const labels = ((await card.locator(CHOICE_BUTTONS).allTextContents().catch(() => [])) ?? []).map((s) => s.replace(/\s+/g, ""));
+            const fits = (q?: Question) => !!q && q.promptJa.trim() === prompt && (!q.choices?.length || !labels.length || q.choices.every((c, i) => (labels[i] ?? "").includes(c.label.replace(/\s+/g, ""))));
+            for (let j = ptr; j < Math.min(queue.length, ptr + 4); j++) if (fits(queue[j])) { ptr = j + 1; return answerKnown(pg, queue[j]); }
+            extra++;
+            const t0 = Date.now();
+            if (await card.getByLabel("えいごで かいてね").isVisible().catch(() => false)) {
+              await card.getByLabel("えいごで かいてね").fill("zzz");
+              await card.getByRole("button", { name: "こたえる" }).click();
+            } else if (await card.getByRole("button", { name: /いってみる|いえたよ/ }).first().isVisible().catch(() => false)) {
+              await card.getByRole("button", { name: /いってみる|いえたよ/ }).first().click();
+              await card.getByRole("button", { name: "いえたよ！" }).click({ timeout: 10_000 }).catch(() => undefined);
+            } else {
+              await waitArmed(card);
+              await card.locator(CHOICE_BUTTONS).first().click({ timeout: 10_000 }).catch(() => undefined);
+            }
+            await card.waitFor({ state: "detached", timeout: 20_000 }).catch(() => undefined);
+            return { type: "review", answer: "?", late: false, ms: Date.now() - t0 };
+          },
+        };
+        // native: マイクが ことわられて いる ので、はつおんは「いえたよ！」・かいわは タップで すすむ
+        const p2 = await playLesson(page, N, kinds, lenient, { native: true });
+        console.log(`   もういちどの クイズに まざった ふくしゅうの 問題 ${extra}`);
         const pron = p2.steps.find((s) => s.kind === "pronunciation")?.detail ?? "";
         check(/いえたよ/.test(pron), `47 はつおん: ${pron}`);
         check(p2.resultTitle.length > 0, `47 もういちど L${N}:「${p2.resultTitle}」`);
