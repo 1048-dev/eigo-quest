@@ -2853,3 +2853,24 @@
 ### ほか
 - けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。サーバーは stop-check-servers で とめた。
 - メモ: stop-check-servers は「確認用 サーバー 0」。Docker の 古い いれもの eq-check-db は Docker Desktop の ディスクが 読みとり専用で けせなかった（うごいて いない・確認用 DB は embedded-postgres〈.tmp\check-pg〉で うごいた。ループ 90 まえから おなじ）。
+
+## 2026-12-19 改善ループ 92（**なおして 本番に 出した**）
+
+### どこまで できたか
+- C: の あき 約 5.9 GB。QA（種 2026121992 の 60 レッスン ＋ 12 テスト）と AFTER-DISK.md の 2 の 表の さいごの 2行（52 WebKit・47）を した。**これで 2 の 表は ぜんぶ おわり**。**本番は ループ 92**（`npm run deploy:prod`・8.5分）。`verify:prod` **75/75**・`loop40-doubletap --prod` NG 0。
+
+### なおした もの（くわしくは `BACKLOG.md`）
+- **WebKit（iPhone 13 の まね）で「はじめる」を おしても エマ先生の 声が 1つも ながれなかった**（字幕だけ 保険の タイマーで すすむ）。さきに とった mp3（blob: の URL）を この WebKit は NotSupportedError で ことわる（アプリなしの ページでも おなじ。ふつうの URL の mp3 は ならせる）→ blob: で ならせなかったら おなじ 声を ふつうの URL で すぐ もういちど・その あとは ふつうの URL だけ（src/lib/speech/ttsAudio.ts・tests/loop92.test.ts）。ふつうの ブラウザは いままで どおり。ほんとうの iPhone が おなじ かは わからない（そなえ）。
+
+### たしかめた こと
+- QA **72/72（1回めで）**。`QA-loop92.md`。
+- あたらしい 道具 `scripts/loop92-screens.ts`（確認用 DB 5544・音なし）→ なおした あとの ビルドで **ぜんぶ OK**: WebKit で マップ →「しゅっぱつ！」→ /lesson/10 →「はじめる」から 声まで 1.6秒（さいしょは mp3・ブラウザの 声 0・crash なし）・おためしで L1 → 登録 → ひきつぎ → マイクを ことわって L1 を もういちど（「いえたよ！」4回）→「おぼえた たんご」4 → 4 こ（へらない）・DB に speak_self。
+- 道具の まちがい（WebKit は http の Secure cookie を おくらない・声の きろくが まえの src を 見て いた・答えの 表の つかいまわし）は 道具を なおした。ロボットは マイクを ことわった ときの「いえたよ！」も おす ように（qa-play には かわり なし）。
+- check:all **14/14 PASS（1回めで・78分）**: vitest 3,813/3,813・E2E 345 OK・WebKit／Firefox 14・bundle /lesson 230/230 kB。
+
+### のこり
+- 声を つくりなおす なおし（クレジット 0）。WebKit の 無音の じゅんび（data: の WAV）も ことわられる が、ほんとうの iPhone では ならせる はず（報告が あれば mp3 の 無音に）。
+
+### ほか
+- けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。サーバーは stop-check-servers で とめた（確認用 サーバー 0。Docker の 古い eq-check-db は まえと おなじく 読みとり専用で けせない・うごいて いない）。
+- とちゅうで TaskStop した check:bundle の next build が のこって `.next` が こわれた → ビルドしなおした（メモ: TaskStop しても 子の プロセスは のこる）。
