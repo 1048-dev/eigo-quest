@@ -305,7 +305,8 @@ export function lintEntry(e: TextEntry, words: WordChecker, isAllowedIn?: LintOp
   // 句読点（ASCII）
   // 改善ループ 35: かいわの 引用の “…”（そろって いる もの）だけ ゆるす。声では よまない しるし（voice.ts）。まっすぐな " は mp3 の 名前に 入る ので かえると 声が なくなる
   // 改善ループ 36: めいれい（tpr）と 表現の 引用も おなじ
-  const unpaired = /^(conversation\.|teacher\.|tpr\[|school\.expressions\[)/.test(e.path) ? t.replace(/“[^“”]+”/g, "") : t;
+  // 改善ループ 98: 文の かたち（school.grammar）も（L1134「“～,” she told me.」は 引用符を ならう レッスン）
+  const unpaired = /^(conversation\.|teacher\.|tpr\[|school\.expressions\[|school\.grammar$)/.test(e.path) ? t.replace(/“[^“”]+”/g, "") : t;
   if (/[’‘“”]/.test(unpaired)) add("punctuation", "error", "curly quotes → straight ' \"");
   if (/[！？。、，．：；]/.test(t)) add("punctuation", "error", "full-width punctuation in English");
   if (/…/.test(t)) add("punctuation", "warn", `"…" → "..."`);
