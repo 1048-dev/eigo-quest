@@ -135,7 +135,9 @@ async function main() {
         const n = [...byDay].filter(([x]) => x.startsWith(month)).reduce((s, [, c]) => s + c, 0);
         writeFileSync(path.join(out, `${kid.name}-${month}.pdf`), (await renderReportPdf(rep)).bytes);
         writeFileSync(path.join(out, `${kid.name}-${month}.json`), JSON.stringify(rep, null, 1));
-        check(`${kid.name} レポート ${month}`, rep.monthLabelJa === want && rep.lessonsThisMonth === n && o.reports!.months.some((m) => m.month === month), `${rep.monthLabelJa} レッスン ${rep.lessonsThisMonth}（ほんとう ${n}）・学習 ${rep.studyDaysThisMonth}日・合格 ${rep.testsPassedThisMonth}・${rep.commentJa}`);
+        check(`${kid.name} レポート ${month}`, rep.monthLabelJa === want && rep.lessonsThisMonth === n && o.reports!.months.some((m) => m.month === month)
+          // 改善ループ 93: 1・2年（ここの 子は みんな L400 まで）に「筆記・スペル」を にがてと いわない
+          && !rep.weakSkills.some((w) => w.skill === "WRITING") && !o.weakestSkills.some((w) => w.skill === "WRITING"),`${rep.monthLabelJa} レッスン ${rep.lessonsThisMonth}（ほんとう ${n}）・学習 ${rep.studyDaysThisMonth}日・合格 ${rep.testsPassedThisMonth}・${rep.commentJa}`);
       }
     }
   } finally {

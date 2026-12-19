@@ -72,11 +72,18 @@ export const WEAK_BELOW = 90;
  * まえは scores の ひくい じゅんに いつも 3つ。scores は まだ きかれて いない 項目を 0 と かぞえ、日が たつと さがるので、
  * 30日 ぜんぶ 正解した 子にも「フォニックスが にがて」と 出て いた → ほんとうに まちがえた 力だけ（正答率）
  */
-export function weakSkillsOf(r: Pick<MasteryResult, "scores" | "accuracy">): Skill[] {
+export function weakSkillsOf(r: Pick<MasteryResult, "scores" | "accuracy">, opts: { farthestLesson?: number } = {}): Skill[] {
   const acc = r.accuracy;
-  if (!acc) return [...SKILLS].sort((a, b) => r.scores[a] - r.scores[b]);
-  return SKILLS.filter((s) => acc[s] < WEAK_BELOW).sort((a, b) => acc[a] - acc[b]);
+  // 改善ループ 93: 1・2年（L1〜400）は 書く・タイプする 問題が ない（run19 の きまり）。それでも たんごの 項目は WRITING も もつので、
+  // 意味の 問題を まちがえた 1年の 子の 月の レポートに「筆記・スペル」がまだ伸びしろです と 出て いた → 3年の レッスンに 来るまで 出さない
+  const skills = opts.farthestLesson != null && !writingTaught(opts.farthestLesson) ? SKILLS.filter((s) => s !== "WRITING") : SKILLS;
+  if (!acc) return [...skills].sort((a, b) => r.scores[a] - r.scores[b]);
+  return skills.filter((s) => acc[s] < WEAK_BELOW).sort((a, b) => acc[a] - acc[b]);
 }
+
+/** 書く（スペル・書きとり）が はじまる のは 3年（L401〜）。lessonNo: クリアした いちばん 先の レッスン */
+export const WRITING_FROM_LESSON = 401;
+export const writingTaught = (lessonNo: number) => lessonNo >= WRITING_FROM_LESSON;
 
 export function itemMastery(mem: MemoryState | undefined, now: Date): number {
   if (!mem) return 0;

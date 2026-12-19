@@ -291,7 +291,7 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
     ]);
     const lessonsDone = completedLessons.size;
     const lessonsToday = [...completedLessons.values()].filter((d) => d === today).length;
-    const weakestSkills = lessonsDone === 0 ? [] : weakSkillsOf(result)
+    const weakestSkills = lessonsDone === 0 ? [] : weakSkillsOf(result, { farthestLesson: Math.max(0, ...completedLessons.keys()) })
       .slice(0, 3)
       .map((skill) => ({ skill, labelJa: SKILL_LABELS_JA[skill], score: result.scores[skill] }));
     return {

@@ -163,7 +163,7 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
 
   const lessonsDone = completedLessons.size;
   const masteryList = SKILLS.map((skill) => ({ skill, labelJa: SKILL_LABELS_JA[skill], score: mastery.scores[skill] ?? 0 }));
-  const weakSkills = lessonsDone === 0 ? [] : weakSkillsOf(mastery).slice(0, 2).map((skill) => masteryList.find((m) => m.skill === skill)!);
+  const weakSkills = lessonsDone === 0 ? [] : weakSkillsOf(mastery, { farthestLesson: Math.max(0, ...completedLessons.keys()) }).slice(0, 2).map((skill) => masteryList.find((m) => m.skill === skill)!);
 
   const weakItems = lessonsDone === 0 ? [] : mastery.weakestItemIds
     .map((id) => getItem(id))
