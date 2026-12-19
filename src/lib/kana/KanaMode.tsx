@@ -16,6 +16,7 @@ import { hasAccountMark } from "@/lib/auth/accountMark";
 import { ACCOUNT_EVENT } from "@/lib/auth/client";
 import { readLocalProgress } from "@/lib/offline/localProgress";
 import { currentLessonFrom, isKanaLesson } from "./index";
+import { isParentPath } from "./parentPaths";
 
 export interface KanaModeValue {
   /** true = ひらがな・カタカナ だけ（小1・小2） */
@@ -31,10 +32,8 @@ const KanaModeContext = createContext<KanaModeValue>(OUTSIDE);
 const STORE_KEY = "eigo-quest:kana-mode:v1";
 const PARENT_VALUE: KanaModeValue = { kana: false, currentLesson: 0 };
 
-/** 保護者が つかう 画面（かなモードに しない）。だれが あそぶ？（/who）・スタート（/welcome）は 子どもも 見るので ふくめない */
-export const PARENT_PATHS = ["/parent", "/admin", "/login", "/register", "/forgot-password", "/forgot-pin", "/reset-password", "/verify-email",
-  "/setup-pin", "/d", "/terms", "/privacy", "/tokushoho", "/guide"];
-export const isParentPath = (path: string) => PARENT_PATHS.some((p) => path === p || path.startsWith(`${p}/`));
+/** 保護者が つかう 画面（かなモードに しない）。改善ループ 91: parentPaths.ts へ（api/client.ts からも つかう） */
+export { PARENT_PATHS, isParentPath } from "./parentPaths";
 
 // サーバーでの 描画では useLayoutEffect が 警告を 出すので useEffect に する
 const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;

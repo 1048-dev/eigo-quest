@@ -229,7 +229,8 @@ async function main() {
         const n = await db.user.count({ where: { parentId: fb.parent.id, nickname: "ナナ" } });
         const all = await db.user.count({ where: { parentId: fb.parent.id } });
         check(posts >= 2 && n === 1 && all === 2, `42 もういちど → 「ナナ」${n}人・お子さま ぜんぶで ${all}人（おくった 回数 ${posts}）`);
-        const cards = await page.getByText("ナナ", { exact: true }).count();
+        check(/通信がうまくいきませんでした/.test(errText), `42 おとなの 文（ループ 91 の なおし）:「${errText.slice(0, 30)}」`);
+        const cards = await page.getByText(/^ナナ\s*さん$/).count();
         check(cards >= 1, `42 ページに「ナナ」（${cards}）`);
         await page.screenshot({ path: path.join(OUT, "add-child-retry.png"), fullPage: true });
         check(errors.length === 0, `42 エラー ${errors.join(" | ") || "なし"}`);
@@ -331,6 +332,8 @@ async function main() {
           await page.screenshot({ path: path.join(OUT, "lesson-resend.png") });
           if (got) await resend.click();
         }
+        // 「きろくを おくっているよ…」の あいだも h2 が ある → クリアの 見出しを まつ
+        await page.locator("div.rpg-rivets h2").filter({ hasText: "クリア！" }).first().waitFor({ timeout: 60_000 }).catch(() => undefined);
         const title = ((await page.locator("div.rpg-rivets h2").first().textContent({ timeout: 60_000 })) ?? "").trim();
         check(title === `Lesson ${N} クリア！`, `41 L${N}:「${title}」（きろくを おくった 回数 ${completes}）`);
         await page.waitForTimeout(1500);

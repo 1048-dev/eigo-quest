@@ -6,6 +6,7 @@
  */
 import type { z } from "zod";
 import { ErrorBodySchema } from "./contracts";
+import { isParentPath } from "@/lib/kana/parentPaths";
 
 export interface ApiResult<T> {
   /** 契約どおりの形（失敗時はデフォルト値で埋めたもの） */
@@ -17,8 +18,14 @@ export interface ApiResult<T> {
   error: string | null;
 }
 
-const NETWORK_ERROR = "つうしんが うまく いかなかったよ。すこし まって もう いっかい ためしてね。";
-const SERVER_ERROR = "サーバーで もんだいが おきたよ。じかんを おいて ためしてね。";
+const NETWORK_ERROR_KID = "つうしんが うまく いかなかったよ。すこし まって もう いっかい ためしてね。";
+const SERVER_ERROR_KID = "サーバーで もんだいが おきたよ。じかんを おいて ためしてね。";
+/** 改善ループ 91: 保護者の 画面（おうちの方・ログイン・登録 など）では おとなの 文で（まえは おうちの方の ページにも 子どもむけの「〜よ。」が 出た） */
+export const NETWORK_ERROR_ADULT = "通信がうまくいきませんでした。電波のよい場所で、少し待ってからもう一度お試しください。";
+export const SERVER_ERROR_ADULT = "サーバーで問題が起きました。時間をおいてもう一度お試しください。";
+const onParentPage = () => typeof window !== "undefined" && !!window.location && isParentPath(window.location.pathname);
+const networkError = () => (onParentPage() ? NETWORK_ERROR_ADULT : NETWORK_ERROR_KID);
+const serverError = () => (onParentPage() ? SERVER_ERROR_ADULT : SERVER_ERROR_KID);
 
 /** レスポンス本文を安全にJSONとして読む（空・壊れたJSONは undefined） */
 export function parseJsonSafely(text: string): unknown {
@@ -75,7 +82,7 @@ async function requestOnce<S extends z.ZodTypeAny>(url: string, schema: S, init:
     });
   } catch {
     if (timer) clearTimeout(timer);
-    return { data: coerce(schema, undefined), ok: false, status: 0, error: NETWORK_ERROR };
+    return { data: coerce(schema, undefined), ok: false, status: 0, error: networkError() };
   }
 
   // 改善ループ 41: 時間ぎれは 中身を 読みおわるまで。まえは はじめの 返事（ヘッダー）が 来た ところで タイマーを とめて いたので、
@@ -95,11 +102,11 @@ async function requestOnce<S extends z.ZodTypeAny>(url: string, schema: S, init:
 
   if (!res.ok) {
     const body = ErrorBodySchema.safeParse(raw ?? {});
-    const msg = (body.success && body.data.error) || (res.status >= 500 ? SERVER_ERROR : NETWORK_ERROR);
+    const msg = (body.success && body.data.error) || (res.status >= 500 ? serverError() : networkError());
     return { data, ok: false, status: res.status, error: msg };
   }
   if (raw === undefined) {
-    return { data, ok: false, status: res.status, error: SERVER_ERROR };
+    return { data, ok: false, status: res.status, error: serverError() };
   }
   return { data, ok: true, status: res.status, error: null };
 }
