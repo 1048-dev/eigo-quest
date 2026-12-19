@@ -689,7 +689,7 @@ export const WORLD_10: LessonRolePlay[] = [
   ], ["You're ready for the show! Great voice!", "はっぴょうの じゅんび ばっちり！ いい こえ！"]),
 
   L(299, "kiko", [
-    T("Let's walk around the island! Look, fishing boats! Do you like fish?", "しまを さんぽしよう！ みて、りょうせん！ きみは さかな すき？", [
+    T("Let's walk around the island! Look, fishing boats! Do you like fish?", "しまを さんぽしよう！ みて、りょうしさんの ふね！ きみは さかな すき？", [
       ["Yes! In Japan, people eat a lot of fish.", "うん！ にほんでは さかなを たくさん たべるよ。", "That's right! Sushi, yum!", "そのとおり！ すし、おいしい！"],
       ["No. I like meat.", "ううん。おにくが すき。", "Meat is yummy, too!", "おにくも おいしいよね！"],
     ]),

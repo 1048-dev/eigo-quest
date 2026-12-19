@@ -95,7 +95,7 @@ export const WORLD_18: LessonRolePlay[] = [
     ]),
     T("Look! The biggest picture! It's a blue whale. What do you think?", "みて！ いちばん おおきな え！ シロナガスクジラだよ。どう おもう？", [
       ["It's heavier than an elephant!", "ゾウより おもいよ！", "Yes! It's the heaviest animal!", "そう！ いちばん おもい どうぶつ なの！"],
-      ["Wow! It's so big and heavy!", "わあ！ すごく おおきくて おもそう！", "Yes! It's heavier than many elephants!", "そう！ ゾウ なんとう ぶんよりも おもいの！"],
+      ["Wow! It's so big and heavy!", "わあ！ すごく おおきくて おもそう！", "Yes! It's heavier than many elephants!", "そう！ ぞう なんとう ぶんよりも おもいの！"],
     ]),
   ], ["The museum is so much fun!", "はくぶつかんって すごく たのしいね！"]),
 
@@ -401,7 +401,7 @@ export const WORLD_18: LessonRolePlay[] = [
   L(527, "kiko", [
     T("We're going to cross the rope bridge now. It's a little scary! What should we remember?", "これから つりばしを わたるよ。ちょっと こわい！ なにに きを つけたら いい？", [
       ["Be careful! Hold the rope.", "きを つけて！ ロープを もってね。", "Yes! With both hands!", "そう！ りょうてでね！"],
-      ["Walk slowly!", "ゆっくり あるこう！", "Right! Step by step.", "そうだね！ 1ぽずつ。"],
+      ["Walk slowly!", "ゆっくり あるこう！", "Right! Step by step.", "そうだね！ いっぽずつ。"],
     ]),
     T("Birimo wants to run on the bridge! What can you tell him?", "ビリモが はしの うえを はしりたいって！ なんて いって あげる？", [
       ["Don't run! Walk slowly.", "はしらないで！ ゆっくり あるいて。", "Good! He's walking now.", "いいね！ いまは あるいてるよ。"],

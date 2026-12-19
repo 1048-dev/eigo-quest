@@ -578,7 +578,7 @@ export const WORLD_19: LessonRolePlay[] = [
       ["They can be wheels!", "タイヤに なるよ！", "Wheels! For a toy car!", "タイヤ！ おもちゃの くるまに！"],
       ["Bottle caps can be eyes!", "キャップは めに なるよ！", "Eyes! For a robot!", "め！ ロボットに！"],
     ]),
-    T("I thought it was trash. But it's treasure! What should we make first?", "ゴミだと おもってた。でも たからもの だね！ まず なにを つくろう？", [
+    T("I thought it was trash. But it's treasure! What should we make first?", "ごみだと おもってた。でも たからもの だね！ まず なにを つくろう？", [
       ["We can remake it into a toy car!", "おもちゃの くるまに つくりかえられるよ！", "Yes! Vroom, vroom!", "うん！ ブーン、ブーン！"],
       ["Let's make a robot! This box can be the body.", "ロボットを つくろう！ この はこが からだに なるよ。", "Yes! A recycled robot!", "うん！ リサイクル ロボット！"],
     ]),

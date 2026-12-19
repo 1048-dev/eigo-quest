@@ -542,7 +542,7 @@ export const WORLD_08: LessonRolePlay[] = [
       ["No, we don't. We don't have a zoo.", "ううん、ないよ。どうぶつえんは ないよ。", "Oh! No lions, then!", "そっか！ ライオンは いないんだね！"],
       ["Yes! We have a small zoo.", "うん！ ちいさな どうぶつえんが あるよ。", "A small zoo! Cute!", "ちいさな どうぶつえん！ かわいい！"],
     ]),
-    T("We don't have a candy shop! That's sad! What don't you have?", "ぼくの まちには おかしやさんが ないんだ！ かなしい！ きみの まちには なにが ない？", [
+    T("We don't have a candy shop! That's sad! What doesn't your town have?", "ぼくの まちには おかしやさんが ないんだ！ かなしい！ きみの まちには なにが ない？", [
       ["We don't have a big stadium.", "おおきな スタジアムが ないよ。", "Oh! No big games, then.", "そっか！ おおきな しあいは ないんだね。"],
       ["We don't have an amusement park.", "ゆうえんちが ないよ。", "Oh no! No roller coasters!", "ええっ！ ジェットコースターも ないんだ！"],
       ["We don't have 〇〇.", "〇〇 が ないよ。", "Oh, I see!", "そうなんだ！"],

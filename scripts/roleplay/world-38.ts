@@ -485,7 +485,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["OK! Whoa, that's super sour!", "うん！ わあ、すっごく すっぱい！", "Ho ho! Gooseberries surprise everyone.", "ほっほっ！ グーズベリーには みんな びっくり するんだよ。"],
     ]),
     T("They're quite sour, aren't they? Would you like some more, dear?", "なかなか すっぱい だろう？ もう すこし どう だい？", [
-      ["No, thank you. It's a bit sour for me.", "ううん、いいです。わたしには ちょっと すっぱいの。", "That's OK. No problem at all.", "いいんだよ。ぜんぜん かまわないよ。"],
+      ["No, thank you. It's a bit sour for me.", "ううん、けっこうです。わたしには ちょっと すっぱいの。", "That's OK. No problem at all.", "いいんだよ。ぜんぜん かまわないよ。"],
       ["No, thanks. Could I have some water instead?", "ううん、だいじょうぶ。かわりに おみずを もらえる？", "Of course, dear. Here's some water.", "もちろん。はい、おみず だよ。"],
     ]),
     T("Now let's switch! You're Grandma Rowan, and I'm a guest. Offer me some juice!", "こんどは こうたい！ きみが ローワンおばあさんで、ぼくが おきゃくさん。ジュースを すすめて みて！", [
