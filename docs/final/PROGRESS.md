@@ -2938,3 +2938,28 @@
 
 ### ほか
 - けした もの: なし（deploy:prod が いつもの とおり 声の パック 2.6 GB を けした）。サーバーは stop-check-servers で とめた（確認用 サーバー 0。Docker の 古い eq-check-db は まえと おなじく 読みとり専用で けせない・うごいて いない）。
+
+## 2026-12-20 改善ループ 96（**先生の 声の 読みを なおして 本番に 出した**）
+
+### どこまで できたか
+- C: の あき 約 10 GB。ループ 95 の「つぎに する こと」どおり、内容レビューの しらせ（`npx tsx .tmp/hom76.ts` → `.tmp/hom96.txt` 61 こ）を 1つずつ 見て、えらんで なおした（`.tmp/fix96.mjs`・レッスン＋キーの みちで ばしょを きめ、CRLF の ファイルは CRLF の まま）。
+- 声: `npm run tts:generate -- --reserve 20000`（--quota-used は つけない）で **44 文 ＋ 2 文**（失敗 0・2,796 クレジット）→ のこり（記録の 計算）**243,401**・1,200/1,200 レッスン・manifest 86,763 文。
+- **本番は ループ 96**（`npm run deploy:prod`・9.4分）。`verify:prod` **75/75**・`loop40-doubletap --prod` NG 0・`loop19-prod-voice --lessons 207,308,390,470,700,1088` **6/6**。
+
+### なおした もの（くわしくは `BACKLOG.md`）
+- 先生の 声の 文: つくった つづり（Aw-t・zhun・Tur-non・Een・NOL・Say sul・El-e-va-tor・Stom-ach-ache）・ローマ字 Itadakimasu・小文字 1字（l・t's・i n g・w h・a s h）・2つに きこえる 文（Add too・iz・sayed・tion words・by ～ing）を ほんとうの ことばか 大文字の 文字の 名前に（L207〜L1099・約 45 文）。L207 の 字幕は つづりを 見せる ため ea / oa の まま。
+- かなで まよう 日本語: L140「ふん」→「〜ふん」・L147「はな」→「おはな」・L273「1にちじゅう」・L299「りょうせん」・L416「市場の」・L527「1ぽずつ」・L514・L564・L169・L769。ロールプレイ L232・L1129（いいです → けっこうです）。台本 scripts/roleplay にも。
+- しらせ どおりに しなかった もの: L187「7がつ なのか」（ループ 76 の ひづけの きまり）・L839／L840「かんがえる灯台」（ワールド 29 の 名前）・L911「でんき」（ループ 77）・**L324**（could を ならう レッスンで こたえが「I could …」→ check:all の data・vitest で わかって もどした）。L308・L390 は 英語だけの セグメントに かなを 入れて しまった（teacher.test）→「A, say, ed.」「Which word gets an extra beat at the end?」に。
+- tests/loop96.test.ts（28）。
+
+### たしかめた こと
+- QA（種 2026122096 の 60 レッスン ＋ 12 テスト）**72/72（1回めで）**。`QA-loop96.md`。
+- 声の しらべ `loop24-voice-audit` 86,653 こ・よめない 0。きょうの 声（`.tmp/audit96.mjs`）無音・みじかすぎ・ながすぎ・音われ 0。
+- check:all: 1回めは **12/14**（84分・E2E 345 OK・WebKit／Firefox 14・links 4,247・bundle /lesson 230/230 kB。vitest 4・data 3 が 上の L324・L308 の せい）→ なおして `--only english-lint,tsc,vitest,build,data,emoji,render,kana-ui` **PASS**（vitest 3,848/3,848・data 問題 0）。レポートは `checkall-loop96-full.md`・`checkall-loop96-rerun.md`。
+
+### のこり
+- 内容レビューの のこり（`node .tmp/find78.mjs 1` → 736 こ・ぜんぶ 1票・OBJ 135）。
+- WebKit の 無音の じゅんび（data: の WAV）は iPhone の 報告まち。
+
+### ほか
+- けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。サーバーは stop-check-servers で とめた（確認用 サーバー 0。Docker の 古い eq-check-db は まえと おなじく 読みとり専用で けせない・うごいて いない）。
