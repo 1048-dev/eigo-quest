@@ -123,7 +123,10 @@ describe("月間レポートの中身", () => {
     const r = R.buildMonthlyReport({ child, month: "2026-11", completedLessons: new Map([[1, "2026-11-02"]]), attempts: [], mastery: mastery(), words: new Map(), now: NOW });
     expect(r.mastery.map((m) => m.skill)).toEqual(["SCHOOL_TEST", "PHONICS", "LISTENING", "SPEAKING", "VOCABULARY", "WRITING"]);
     expect(r.mastery.find((m) => m.skill === "SPEAKING")!.labelJa).toBe("発音");
-    expect(r.weakSkills.map((w) => w.skill)).toEqual(["SPEAKING", "WRITING"]);
+    // 改善ループ 93: L1 の 子（1年）には 書く 問題が ないので WRITING（40）は にがてに しない → つぎに ひくい PHONICS（50）
+    expect(r.weakSkills.map((w) => w.skill)).toEqual(["SPEAKING", "PHONICS"]);
+    const g3 = R.buildMonthlyReport({ child, month: "2026-11", completedLessons: new Map([[401, "2026-11-02"]]), attempts: [], mastery: mastery(), words: new Map(), now: NOW });
+    expect(g3.weakSkills.map((w) => w.skill)).toEqual(["SPEAKING", "WRITING"]);
     expect(r.weakItems).toHaveLength(6);
     expect(r.weakItems[0]).toMatchObject({ text: ALL_ITEMS[0]!.text, lessonNo: ALL_ITEMS[0]!.lessonNo });
     expect(r.commentJa).toContain("発音");
