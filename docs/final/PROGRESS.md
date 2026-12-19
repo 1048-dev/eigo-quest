@@ -2874,3 +2874,24 @@
 ### ほか
 - けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。サーバーは stop-check-servers で とめた（確認用 サーバー 0。Docker の 古い eq-check-db は まえと おなじく 読みとり専用で けせない・うごいて いない）。
 - とちゅうで TaskStop した check:bundle の next build が のこって `.next` が こわれた → ビルドしなおした（メモ: TaskStop しても 子の プロセスは のこる）。
+
+## 2026-12-19 改善ループ 93（**なおして 本番に 出した**）
+
+### どこまで できたか
+- C: の あき 約 5.8 GB。QA（種 2026121993 の 60 レッスン ＋ 12 テスト）と、家族の はじめの 35日の シミュレーション（`scripts/loop27-firstmonth.ts`・12/20 → 1/23）を いまの コードで もういちど した。**本番は ループ 93**（`npm run deploy:prod`・8.5分）。`verify:prod` **75/75**・`loop40-doubletap --prod` NG 0。
+
+### なおした もの（くわしくは `BACKLOG.md`）
+- **1・2年の 子の 月の レポートの ひとこと・おうちの方の カードの「伸ばしたい力」に「筆記・スペル」が 出て いた**（1年の にがてな 子の シミュレーションで「「筆記・スペル」がまだ伸びしろです」）。1・2年は 書く 問題が ない が、たんごの 項目が WRITING の 力も もつ ため、意味の まちがいが かぞえられて いた → クリアした いちばん 先の レッスンが L400 まで なら WRITING を にがてに しない（src/lib/domain/mastery.ts の weakSkillsOf・parentService・monthlyReport・tests/loop93.test.ts・シミュレーションにも しらべを 足した）。
+- **さきに とった 声（blob:）が NotAllowedError（まだ タップで ゆるされて いない・iPhone の きまり）で ことわられると、ループ 92 の なおしが「blob: が ならせない ブラウザ」と きめて、その タブでは ずっと さきに とった 声を つかわなく なる**（3G で 声の あいだが あく）→ NotAllowedError は blob: の せいに しない（src/lib/speech/ttsAudio.ts・tests/loop92.test.ts に 1つ）。コードを 読んで 見つけた。
+
+### たしかめた こと
+- QA **72/72（1回めで）**。`QA-loop93.md`。
+- シミュレーション 15/15（なおした あとは 3人 とも「フォニックス定着度」）。本番の エラーの きろく（4日）は 確認の 道具の テストの エラー だけ・ご意見 0。
+- check:all: 1回めは 13/14（81分）。おちた vitest 1つは tests/line-monthly.test.ts が まえの きまり（L1 の 子に WRITING）を まって いた → テストを あたらしい きまりに（L401 では WRITING が 出る ことも たしかめる）→ `check:all --only tsc,vitest` で **PASS（3,818/3,818）**。レポートは `checkall-loop93-full.md`・`checkall-loop93-vitest.md`。src は 2回めの あいだ かえて いない。
+
+### のこり
+- 声を つくりなおす なおし（クレジット 0）。WebKit の 無音の じゅんび（data: の WAV）は iPhone の 報告まち。
+- つぎは `scripts/loop5-months.ts`（なんか月も つかった 家族）を いまの コードで。
+
+### ほか
+- けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。サーバーは stop-check-servers で とめた（確認用 サーバー 0）。
