@@ -720,7 +720,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["Are you OK, Granny Capy?", "だいじょうぶ、カピーおばあちゃん？", "Not really. My knees hurt a little.", "あんまり。ひざが すこし いたいの。"],
     ]),
     T("What should I do?", "どう したら いいかしら？", [
-      ["I'm a little tired, too. You should rest. Let's both sit down.", "わたしも ちょっと つかれた。おばあちゃんは やすんだ ほうが いいよ。ふたりで すわろう。", "Yes, let's rest together.", "そうね、いっしょに やすみましょう。"],
+      ["I'm a little tired. You should rest. Let's both sit down.", "わたし、ちょっと つかれた。おばあちゃんは やすんだ ほうが いいよ。ふたりで すわろう。", "Yes, let's rest together.", "そうね、いっしょに やすみましょう。"],
       ["Let's sit down here by the spring.", "いずみの そばに すわろう。", "Good idea. Thank you.", "いい かんがえ。ありがとう。"],
     ]),
     T("This is nice. Oh! Look up at the sky!", "ここは いいわね。あら！ そらを みて！", [

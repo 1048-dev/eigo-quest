@@ -2067,7 +2067,7 @@
 - **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
 ### L0073 — How Many Balls?
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0074 — Rock, Paper, Scissors!
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
@@ -2536,7 +2536,7 @@
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0585 — Host Family Day
-- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0588 — Practice, Practice!
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
