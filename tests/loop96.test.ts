@@ -12,11 +12,11 @@ describe("先生の 声で 読みまちがえる 文字（L201〜）", () => {
     [7, "T, oa, s, t, toast. T, ea, ch, teach. C, oa, ch, coach. Your turn! Read, toast", "T, oh, s, t, toast. T, ee, ch, teach."], // L207（say。字幕は つづりの まま）
     [9, "Er, ir, ur, all the same!", "E R, I R, U R, all the same!"], // L253
     [10, "We eat it together at school. Itadakimasu! school lunch は", "We eat it together at school. いただきます！ school lunch は"], // L278
-    [11, "A, sayed.", "A, セイド."], // L308
+    [11, "A, sayed.", "A, say, ed."], // L308（英語だけの セグメント なので かなは つかわない）
     [11, "l は よまないよ。", "L は よまないよ。"], // L321
     [12, "Itadakimasu! lunch は", "いただきます！ lunch は"], // L3xx
     [13, "ch でも es!", "C H でも E S!"], // L367
-    [13, "ends with iz?", "ends with イズ?"], // L390
+    [13, "ends with iz?", "Which word gets an extra beat at the end?"], // L390（英語だけの セグメント）
     [16, "Aw-t", "Thought, caught. Ought. Rode, oh. Knew, ooh."], // L467〜470
     [17, "Zhun", "S I O N says the sound in television."], // L490・L495・L506 ほか
     [19, "Say sul.", "The T is silent. Whistle."], // L554
@@ -65,7 +65,8 @@ describe("かなで まよう 日本語（L140〜L1129）", () => {
     const rp = (n: number) => readFileSync(`scripts/roleplay/world-${String(n).padStart(2, "0")}.ts`, "utf8");
     expect(rp(8)).toContain("What doesn't your town have?");
     expect(rp(10)).toContain("みて、りょうしさんの ふね！");
-    expect(rp(11)).toContain("What can you do now because of her?");
+    // L324 の「What could you do because of her?」は could の レッスン（こたえが I could …）なので のこす
+    expect(rp(11)).toContain("What could you do because of her?");
     expect(rp(18)).toContain("いっぽずつ");
     expect(rp(19)).toContain("ごみだと おもってた");
     expect(rp(38)).toContain("ううん、けっこうです。");

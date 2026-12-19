@@ -586,7 +586,7 @@ export const WORLD_11: LessonRolePlay[] = [
       ["Thank you for your kind words.", "やさしい ことばを ありがとう。", "Nice! She will love it!", "いいね！ きっと よろこぶよ！"],
       ["Thank you for teaching us.", "おしえて くれて ありがとう。", "Great! I'll write it big!", "いいね！ おおきく かくね！"],
     ]),
-    T("Now write about you! What can you do now because of her?", "こんどは きみの こと！ せんせいの おかげで なにが できた？", [
+    T("Now write about you! What could you do because of her?", "こんどは きみの こと！ せんせいの おかげで なにが できた？", [
       ["Because of you, I could speak English.", "せんせいの おかげで、えいごが はなせたよ。", "Wow! That's a great message!", "わあ！ すてきな メッセージ！"],
       ["Because of you, I could read English books.", "せんせいの おかげで、えいごの ほんが よめたよ。", "Amazing!", "すごい！"],
       ["Because of you, I could 〇〇.", "せんせいの おかげで、〇〇 が できたよ。", "Oh, nice!", "いいね！"],
