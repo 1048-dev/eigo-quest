@@ -128,7 +128,9 @@ export function rewardForStreak(newStreakDays: number): Reward {
   const d = Math.floor(newStreakDays);
   if (d <= 0) return finalize([]);
   const coins = [award(Math.min(d, C.streakDailyMax), "STREAK_BONUS", [`${d}日れんぞく！まいにちボーナス`, `${d}にち れんぞく！まいにちボーナス`])];
-  if (d % C.streakBonusEvery === 0) coins.push(award(C.streakBonus, "STREAK_BONUS", [`${d}日連続ボーナス！`, `${d}にち れんぞく ボーナス！`]));
+  // 改善ループ 94: まえは「7にち れんぞく！まいにちボーナス」と「7にち れんぞく ボーナス！」が ならび、おなじ ことを 2回 いって いる ように 見えた
+  const weeks = d / C.streakBonusEvery;
+  if (d % C.streakBonusEvery === 0) coins.push(award(C.streakBonus, "STREAK_BONUS", [`${weeks}週間 たっせいボーナス！`, `${weeks}しゅうかん たっせい ボーナス！`]));
   let tickets = 0;
   if (d % C.streakBigBonusEvery === 0) {
     coins.push(award(C.streakBigBonus, "STREAK_BONUS", [`${d}日連続！だいボーナス！`, `${d}にち れんぞく！だいボーナス！`]));
