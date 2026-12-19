@@ -111,6 +111,30 @@ describe("改善ループ 92: blob: の 音を ならせない ブラウザ", ()
     } finally { FakeAudio.prototype.play = orig; }
   });
 
+  it("改善ループ 93: blob: が NotAllowedError（まだ タップで ゆるされて いない）→ blob: は こわれて いない あつかい", async () => {
+    const t = await load();
+    const orig = FakeAudio.prototype.play;
+    let allow = false;
+    FakeAudio.prototype.play = function (this: FakeAudio) {
+      FakeAudio.plays.push(this.src.startsWith("blob:") ? "blob" : this.src);
+      return allow ? Promise.resolve() : Promise.reject(Object.assign(new Error("x"), { name: "NotAllowedError" }));
+    };
+    try {
+      t.prefetchTts("/tts/audio/n.mp3");
+      await wait();
+      const p = t.playTtsUrl("/tts/audio/n.mp3");
+      expect(await p.done).toBe(false);
+      expect(FakeAudio.plays).toEqual(["blob"]);
+      expect(t.ttsBlobBroken()).toBe(false);
+      // タップの あとは さきに とった blob: の まま ならせる
+      allow = true;
+      FakeAudio.plays = [];
+      t.playTtsUrl("/tts/audio/n.mp3");
+      await wait();
+      expect(FakeAudio.plays).toEqual(["blob"]);
+    } finally { FakeAudio.prototype.play = orig; }
+  });
+
   it("ふつうの URL でも ならせない ときは おわりに する（もういちどは しない）", async () => {
     const t = await load();
     const orig = FakeAudio.prototype.play;

@@ -254,6 +254,9 @@ export function playTtsUrl(url: string, rate = 1): TtsPlayback {
       if (p && typeof p.then === "function") {
         p.then(() => { if (n === attempt) started = true; }, (e: unknown) => {
           if (n !== attempt || pausedError(e)) return;
+          // 改善ループ 93: NotAllowedError は「まだ タップで ゆるされて いない」（iPhone の きまり）で、blob: の せいでは ない。
+          // ここで blobBroken に すると、その あと ずっと さきに とった 声を つかわず 3G で また だまる → もういちどは しない
+          if ((e as { name?: string } | null)?.name === "NotAllowedError") { finish(false); return; }
           if (!fallBack()) finish(false);
         });
       } else started = true;
