@@ -2963,3 +2963,34 @@
 
 ### ほか
 - けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。サーバーは stop-check-servers で とめた（確認用 サーバー 0。Docker の 古い eq-check-db は まえと おなじく 読みとり専用で けせない・うごいて いない）。
+
+## 2026-12-20 改善ループ 97（**ロールプレイの すじを なおして 本番に 出した**）
+
+### どこまで できたか
+- C: の あき 約 11 GB。ループ 96 の「つぎに する こと」どおり、内容レビューの しらせ（`node .tmp/find78.mjs 1` → `.tmp/find97.txt`）の **OBJ（客観）で 英語＝声も かわる もの** を 1つずつ 見て えらび、`.tmp/fix97.mjs` で なおした（レッスンの 中で ぴったり 同じ 文・文の 一部を おきかえ、台本 scripts/roleplay の L(n) の 中も）。
+- 声: `npm run tts:generate -- --reserve 20000`（--quota-used は つけない）で **19 文**（失敗 0・709 クレジット）→ のこり（記録の 計算）**242,692**・1,200/1,200 レッスン・manifest 86,782 文。
+- **本番は ループ 97**（`npm run deploy:prod`・8.5分）。`verify:prod` **75/75**・`loop40-doubletap --prod` NG 0・`loop19-prod-voice --lessons 73,551,585,812,1031,1163` **6/6**。
+
+### なおした もの（くわしくは `BACKLOG.md`）
+- L73（1年）こたえ「Twelve balls.」の あと「Fourteen…」で 13 が とぶ → Let's count! Thirteen balls.
+- L585 ランタンの あとの よていに「うみで およぐ」「はまべで あそぶ」「Then, we swim.」→ ランタンを つくる（レッスンの クイズの こたえと あわせた）。
+- L736 まちがいの「いす」で「Good answer!」→ Good guess! But we eat on a table. It's a table!
+- L812 アイノが「You tell me!」で こたえない → In Finland, we take off our shoes, too!
+- L1163 たべかけの バナナを わけあい だなに → If you don't want your banana（先生の 声・字幕も）。
+- L1031 まだ だれも いって いない「やくわり」を きく → リコの 文に And we have responsibilities, too.
+- L910 Good question!・L701 Rainbow Falls・L479 He was happy in the end.・L551 I'm a robot!・L1140 Wait!
+- L809: はじめ 英語に too を たしたが、英語が この レッスンの 目標の 文 だったので（check:all の vitest・data で わかった）英語は もどし、日本語を「わたし、ちょっと つかれた」に。
+- しらせ どおりに しなかった もの: L188 の「My birthday is July 3rd.」（レッスンの 目あての 文・15 か所）・L607 の ト書きの 文・L1058（いまの こたえで すじが とおる）。
+- tests/loop97.test.ts（15）。
+
+### たしかめた こと
+- QA（種 2026122097 の 60 レッスン ＋ 12 テスト）**72/72（1回めで）**。`QA-loop97.md`。
+- 声の しらべ `loop24-voice-audit` 86,652 こ・よめない 0。きょうの 19 こ（`.tmp/audit97.mjs`）無音・みじかすぎ・ながすぎ・音われ 0。
+- check:all: 1回めは **13/14**（77分・E2E 345 OK・WebKit／Firefox 14・links 4,247・bundle /lesson 230/230 kB。vitest 3 が L809 の せい）→ なおして `--only english-lint,tsc,vitest,build,data,emoji,render,kana-ui` **PASS**（vitest 3,863/3,863）。レポートは `checkall-loop97-full.md`・`checkall-loop97-rerun.md`。
+
+### のこり
+- 内容レビューの OBJ で まだ 見て いない もの（L116 hotdog・L125・L134・L139・L434・L846・L849・L857・L870・L1134 の 引用符・L77 Cross your arms）。BACKLOG の「つぎに する こと」。
+- WebKit の 無音の じゅんび（data: の WAV）は iPhone の 報告まち。
+
+### ほか
+- けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。サーバーは stop-check-servers で とめた（確認用 サーバー 0。Docker の 古い eq-check-db は まえと おなじく 読みとり専用で けせない・うごいて いない）。

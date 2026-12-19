@@ -4,7 +4,7 @@ PLAN の「After the list」改善ループ。ループごとに QA（サンプ�
 
 ## ループ 97（2026-12-20）— **ロールプレイ・かいわの すじが とおらない ところ（内容レビューの 1票・客観で 英語＝声も かわる もの）を なおし、声を つくった**
 
-C: の あき 約 11 GB。QA: 種 2026122097 の 60 レッスン ＋ 12 テスト（`QA-loop97.md`）→ **QA_RESULT**。
+C: の あき 約 11 GB。QA: 種 2026122097 の 60 レッスン ＋ 12 テスト（`QA-loop97.md`）→ **72/72（1回めで）**。**本番は ループ 97**（verify:prod 75/75）。
 ループ 96 の「つぎに する こと」どおり、`node .tmp/find78.mjs 1`（`.tmp/find97.txt`）の **OBJ（客観）** の うち、英語（声）も かわる ものを 1つずつ 見て えらんだ（`.tmp/fix97.mjs`・レッスンの 中で ぴったり 同じ 文 か 文の 一部を おきかえ、台本 scripts/roleplay の L(n) の 中も）。
 
 | # | もんだい | どこ | 重さ | じょうたい |
@@ -15,12 +15,13 @@ C: の あき 約 11 GB。QA: 種 2026122097 の 60 レッスン ＋ 12 テス�
 | 4 | **L812 アイノ（フィンランド）が しつもんに「You tell me!」と こたえない**（2つの こたえ とも） | world-28.json ＋ 台本 | 低〜中 | なおした（In Finland, we take off our shoes, too!） |
 | 5 | **L1163 わけあい だな: 「バナナが 食べきれなかったら たなに おいて」** — たべかけは おけない（この レッスンの きまり）。先生の 声・字幕にも | world-39.json | 中（食べものの あんぜん） | なおした（If you don't want your banana ／ バナナが いらなかったら） |
 | 6 | **L1031 だれも いって いない「やくわり（responsibilities）」を オリーブが「どういう いみ？」と きく** | world-35.json（lines・スライド） | 低〜中 | なおした（リコの 文に And we have responsibilities, too. を たした） |
-| 7 | **L910 しつもん した 子に「You have a good memory!」** ／ **L809「わたしも つかれた」なのに 英語に too が ない** | world-31・27.json ＋ 台本 | 低 | なおした（Good question! ／ I'm a little tired, too.） |
+| 7 | **L910 しつもん した 子に「You have a good memory!」** ／ **L809「わたしも つかれた」なのに 英語に too が ない** | world-31・27.json ＋ 台本 | 低 | なおした（Good question! ／ L809 は はじめ 英語に too を たしたが、英語が この レッスンの 目標の 文〈I'm a little tired. You should rest.〉なので check:all の vitest・data で おちた → 英語は もどし、日本語を「わたし、ちょっと つかれた」に） |
 | 8 | **L701 ムーン・レイクへ いきたい → レインボー・ラインを あんない**（レインボー・ラインは レインボー・フォールズいき）／ **L479 おうさまは さいしょから やさしい のに「さいごは やさしかった」** | world-24・16.json ＋ 台本 | 低 | なおした（Rainbow Falls ／ He was happy in the end.） |
 | 9 | **L551「ゴーグルを つける？ かみ ないけど！」**（かみの けは べつの きまり）／ **L1140 なにも いわれて いないのに「Wait, really?」** | world-19・38.json | 低 | なおした（I'm a robot! ／ Wait!） |
 | 10 | しらせ どおりに しなかった もの | — | — | **L188 の My birthday is July 3rd.**（キコの たんじょうびは L187・L190 では 12/8 だが、この 文は この レッスンの 目あての 文で 15 か所に ある → のこす）。L607「(Birimo is talking, but there is no sound.)」は 場面の 文として のこす（ほかの ト書き (whispering) は もう 声で 読まない）。L1058 は いまの こたえ（Look! …）で すじが とおる。L324・L530・L653・L674・L1153・2票の もの は まえの きめごと どおり |
 
-声: `tts:generate -- --reserve 20000` で **19 文**（失敗 0・709 クレジット）→ のこり（記録の 計算）**242,692**・1,200/1,200 レッスン・manifest 86,782 文。AUDIT_RESULT
+声: `tts:generate -- --reserve 20000` で **19 文**（失敗 0・709 クレジット）→ のこり（記録の 計算）**242,692**・1,200/1,200 レッスン・manifest 86,782 文。`loop24-voice-audit` 86,652 こ よめない 0・きょうの 19 こ（`.tmp/audit97.mjs`）無音・みじかすぎ・ながすぎ・音われ 0。
+check:all: 1回めは **13/14**（77分・E2E 345 OK・WebKit／Firefox 14・links 4,247・bundle /lesson 230/230 kB。vitest 3 が L809 の せい）→ なおして `--only english-lint,tsc,vitest,build,data,emoji,render,kana-ui` **PASS**（vitest 3,863/3,863）。本番: `deploy:prod` 8.5分・`verify:prod` 75/75・`loop19-prod-voice --lessons 73,551,585,812,1031,1163` 6/6・`loop40-doubletap --prod` NG 0。
 テスト: tests/loop97.test.ts（15）。
 
 ### つぎの ループの さいしょに する こと
