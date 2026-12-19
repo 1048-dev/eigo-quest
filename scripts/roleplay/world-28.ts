@@ -41,8 +41,8 @@ export const WORLD_28: LessonRolePlay[] = [
       ["Moi, Aino! We take off our shoes at the front door.", "モイ、アイノ！ げんかんで くつを ぬぐんだよ。", "At the door? In my family, we take off our shoes, too!", "ドアの ところで？ ぼくの いえでも くつを ぬぐよ！"],
     ]),
     T("Let's compare our homes. Ask me a question!", "おたがいの いえを くらべよう。しつもん して！", [
-      ["Is it the same or different?", "おなじ？ それとも ちがう？", "Good question! You tell me!", "いい しつもん！ きみが こたえて！"],
-      ["So, is it the same or different in Finland?", "じゃあ、フィンランドでは おなじ？ ちがう？", "In Finland? You tell me!", "フィンランドで？ きみが こたえて！"],
+      ["Is it the same or different?", "おなじ？ それとも ちがう？", "Good question! In Finland, we take off our shoes, too!", "いい しつもん！ フィンランドでも くつを ぬぐよ！"],
+      ["So, is it the same or different in Finland?", "じゃあ、フィンランドでは おなじ？ ちがう？", "In Finland? We take off our shoes, too!", "フィンランドで？ ぼくたちも くつを ぬぐよ！"],
     ]),
     T("We both take off our shoes at home. Is it the same or different?", "どっちも いえで くつを ぬぐね。おなじ？ それとも ちがう？", [
       ["It's the same!", "おなじだね！", "Yes! We're alike!", "そう！ にてるね！"],

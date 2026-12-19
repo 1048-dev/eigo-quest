@@ -246,7 +246,7 @@ export const WORLD_31: LessonRolePlay[] = [
     ]),
     T("Now let's switch! I'm the guide. This is the old pot. Do you have any questions?", "こんどは こうたい！ わたしが ガイド。これは ふるい つぼです。なにか しつもんは ありますか？", [
       ["Yes! When was it found?", "はい！ それは いつ みつかったんですか？", "It was found in the 20th century. You're a good listener!", "20せいきに みつかりました。よく きいて いたね！"],
-      ["Yes! When was this castle built?", "はい！ この おしろは いつ たてられたんですか？", "It was built in 1600. You have a good memory!", "1600ねんに たてられました。よく おぼえて いるね！"],
+      ["Yes! When was this castle built?", "はい！ この おしろは いつ たてられたんですか？", "It was built in 1600. Good question!", "1600ねんに たてられました。いい しつもん ですね！"],
     ]),
   ], ["Listen! Old Tock is chiming. The second golden gear is in the map!", "きいて！ オールド・トックが なってる。2つめの きんいろの ギアが ちずに はまったよ！"]),
 

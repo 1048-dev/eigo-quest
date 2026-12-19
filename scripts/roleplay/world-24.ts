@@ -264,7 +264,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("Where do you want to go?", "どこに いきたい ですか？", [
       ["I want to go to the Rainbow Line. How can I get there?", "レインボー・ラインに いきたいです。どうやって いけますか？", "Go up those stairs. It's platform 12.", "あの かいだんを のぼって ください。12ばんせん です。"],
-      ["I want to go to Moon Lake. Which train goes there?", "ムーン・レイクに いきたいです。どの れっしゃが いきますか？", "Take the Rainbow Line on platform 12.", "12ばんせんの レインボー・ラインに のって ください。"],
+      ["I want to go to Rainbow Falls. Which train goes there?", "レインボー・フォールズに いきたいです。どの れっしゃが いきますか？", "Take the Rainbow Line on platform 12.", "12ばんせんの レインボー・ラインに のって ください。"],
     ]),
     T("Now let's switch! You're the staff. Excuse me. I'm lost!", "こんどは こうたい しよう！ きみが えきいんさん。すみません。みちに まよいました！", [
       ["Don't worry. Where do you want to go?", "だいじょうぶ ですよ。どこに いきたい ですか？", "I want to go to the Rainbow Line.", "レインボー・ラインに いきたいです。"],

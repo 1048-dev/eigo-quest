@@ -716,7 +716,7 @@ export const WORLD_16: LessonRolePlay[] = [
     ]),
     T("Now ask me about the story stone!", "こんどは おはなしの いしに ついて きいて！", [
       ["Did you like the story?", "おはなしは すきだった？", "Yes! It was a happy story!", "うん！ しあわせな おはなし だったね！"],
-      ["Did you like the king?", "おうさまは すきだった？", "Yes! He was kind in the end.", "うん！ さいごは やさしかったね。"],
+      ["Did you like the king?", "おうさまは すきだった？", "Yes! He was happy in the end.", "うん！ さいごは しあわせ だったね。"],
     ]),
   ], ["We have so many memories here! Goodbye, ruins!", "ここには たくさんの おもいでが あるね！ さようなら、いせき！"]),
 

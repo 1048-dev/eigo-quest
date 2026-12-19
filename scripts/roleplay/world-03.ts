@@ -224,7 +224,7 @@ export const WORLD_03: LessonRolePlay[] = [
   L(73, "haru", [
     T("Let's clean up the balls. How many balls in the basket?", "ボールを かたづけよう。かごに ボールは いくつ？", [
       ["Thirteen balls.", "13こ。", "Thirteen! We need twenty.", "13こ！ 20こ いるんだ。"],
-      ["Twelve balls.", "12こ。", "Twelve! We need twenty.", "12こ！ 20こ いるんだ。"],
+      ["Let's count! Thirteen balls.", "かぞえよう！ 13こ。", "Thirteen! We need twenty.", "13こ！ 20こ いるんだ。"],
     ]),
     T("Here are more balls! Keep counting!", "ボールが まだ あるよ！ かぞえつづけて！", [
       ["Fourteen, fifteen, sixteen!", "14、15、16！", "Yes! Keep going!", "そう！ つづけて！"],

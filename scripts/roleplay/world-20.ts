@@ -362,12 +362,12 @@ export const WORLD_20: LessonRolePlay[] = [
       ["It will be delicious!", "おいしく なるよ！", "Yes! I'm hungry already!", "うん！ もう おなかが すいた！"],
     ]),
     T("After we make lanterns, what are we going to do?", "ランタンを つくった あとは なにを するの？", [
-      ["We're going to swim in the sea.", "うみで およぐよ。", "Swimming! Don't forget your towel!", "およぐんだね！ タオルを わすれないでね！"],
-      ["We're going to play on the beach.", "はまべで あそぶよ。", "Yes! Let's build a sand castle!", "うん！ すなの おしろを つくろう！"],
+      ["We're going to make lanterns.", "ランタンを つくるよ。", "Lanterns! For the festival!", "ランタン！ おまつりに つかうんだね！"],
+      ["We're going to make lanterns for the festival.", "おまつりの ランタンを つくるよ。", "Yes! It will be fun!", "うん！ たのしく なるね！"],
     ]),
     T("Can you tell me our plan? Use first and then!", "ぼくたちの よていを おしえて くれる？ まず と それから を つかってね！", [
       ["Sure! First, we buy fish. Then, we cook.", "いいよ！ まず、さかなを かう。それから、りょうりする。", "Perfect! That's easy to understand!", "ばっちり！ わかりやすいね！"],
-      ["OK! First, we cook. Then, we swim.", "いいよ！ まず、りょうりする。それから、およぐ。", "Great! What a busy day!", "いいね！ いそがしい いちにち だね！"],
+      ["OK! First, we cook. Then, we make lanterns.", "いいよ！ まず、りょうりする。それから、ランタンを つくる。", "Great! What a busy day!", "いいね！ いそがしい いちにち だね！"],
     ]),
     T("That sounds like a great day. Are you ready?", "すてきな いちにちに なりそう。じゅんびは いい？", [
       ["Yes! It will be fun!", "うん！ たのしく なるよ！", "Let's go to the market!", "いちばへ いこう！"],
