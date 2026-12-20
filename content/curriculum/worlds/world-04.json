@@ -436,7 +436,7 @@
           {
             "kind": "tpr",
             "lang": "mix",
-            "say": "Let's move! Stand up straight. せすじを ぴんと のばして。Step forward. まえに 1ぽ、すすんでね。",
+            "say": "Let's move! Stand up straight. せすじを ぴんと のばして。Step forward. まえに いっぽ、すすんでね。",
             "subtitleJa": "うごこう！ せすじを のばして たって。まえに 1ぽ すすんで。",
             "subtitleEn": "Let's move! Stand up straight. Step forward.",
             "gesture": "mime",
@@ -878,7 +878,7 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal. What do you want? N, please. ほしい ものは「もじ ＋ please」で たのめるよ。もらったら Thank you!",
+            "say": "Today's goal. What do you want? N, please. ほしい ものは、もじの あとに please を つけて たのめるよ。もらったら Thank you!",
             "subtitleJa": "きょうの ゴール：「なにが ほしい？」「N を ください」。ほしい ものは もじ ＋ please で たのめるよ。もらったら「ありがとう」！",
             "subtitleEn": "Today's goal. What do you want? N, please. Thank you!",
             "gesture": "point",
@@ -957,9 +957,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Haru has cards. What do you want, Kiko? Q, please! Q is for queen. Here you are. ハルくんが「なにが ほしい？」と きくと、キコちゃんは Q を えらんだよ。",
+            "say": "Haru has cards. What do you want, Kiko? Kiko says, Q, please! Q is for queen. Haru says, Here you are. ハルくんが「なにが ほしい？」と きくと、キコちゃんは Q を えらんだよ。",
             "subtitleJa": "ハル「キコは なにが ほしい？」キコ「Q を ください！」ハル「はい、どうぞ。」",
-            "subtitleEn": "Haru has cards. What do you want, Kiko? / Q, please! Q is for queen. / Here you are.",
+            "subtitleEn": "Haru has cards. What do you want, Kiko? / Kiko says, Q, please! Q is for queen. Haru says, / Here you are.",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
@@ -1177,7 +1177,7 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Thank you! Here you are. と わたされたら、えがおで Thank you だね。Perfect! You're a card master!",
+            "say": "Thank you! が せいかい。Here you are. と わたされたら、えがおで Thank you だね。Perfect! You're a card master!",
             "subtitleJa": "こたえは Thank you.「はい、どうぞ」と わたされたら、えがおで「ありがとう」。かんぺき！ カードの めいじんだね！",
             "subtitleEn": "Thank you! Here you are. Thank you. Perfect! You're a card master!",
             "gesture": "clap",
@@ -1488,7 +1488,7 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal. Find letters and say, I see a T. みつけた もじを I see a で つたえよう。Where is the S? と きかれたら、Here! だよ。",
+            "say": "Today's goal. Find letters and say, I see a T. みつけた もじを I see a... で つたえよう。Where is the S? と きかれたら、Here! だよ。",
             "subtitleJa": "きょうの ゴール：もじを みつけて「T が みえるよ」と いおう。「S は どこ？」と きかれたら「ここ！」。",
             "subtitleEn": "Today's goal. Find letters and say, I see a T. Where is the S? Here!",
             "gesture": "point",
@@ -1567,7 +1567,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "In the cable car, Riko says, Look at the signs! I see a T. Haru says, T is for taxi. I see a B. B is for bus! ふたりとも、みつけた もじを I see a で いったね。",
+            "say": "In the cable car, Riko says, Look at the signs! I see a T. Haru says, T is for taxi. I see a B. B is for bus! ふたりとも、みつけた もじを I see a... で いったね。",
             "subtitleJa": "リコ「かんばんを みて！ T が みえる。」ハル「T は taxi の T。B も みえるよ。B は bus の B！」",
             "subtitleEn": "Look at the signs! I see a T. / T is for taxi. I see a B. B is for bus!",
             "gesture": "open_hands",
@@ -1769,7 +1769,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn! へやの なかや まどの そとに、もじは あるかな？ みつけたら I see a で いってみよう。",
+            "say": "Your turn! へやの なかや まどの そとに、もじは あるかな？ みつけたら I see a... で いってみよう。",
             "subtitleJa": "あなたの ばん！ へやの なかや まどの そとに もじは ある？ みつけたら I see a ～. で いってみよう。",
             "subtitleEn": "Your turn! I see a...",
             "gesture": "open_hands",
@@ -2380,7 +2380,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn! つくりたい もじを ひとつ きめて、Let's make a で ともだちを さそってみよう。",
+            "say": "Your turn! つくりたい もじを ひとつ きめて、Let's make a... で ともだちを さそってみよう。",
             "subtitleJa": "あなたの ばん！ つくりたい もじを きめて、Let's make a ～. で さそってみよう。",
             "subtitleEn": "Your turn! Let's make a...",
             "gesture": "open_hands",
@@ -2823,9 +2823,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Riko says, A, please. And T, please! Here you are. Thank you! C, A, T. Cat! 3まい そろって、cat が できたね。",
+            "say": "Riko says, A, please. And T, please! Haru says, Here you are. Riko says, Thank you! C, A, T. Cat! 3まい そろって、cat が できたね。",
             "subtitleJa": "リコ「A を ください。T も ください！」ハル「はい、どうぞ。」リコ「ありがとう！ C・A・T で cat！」",
-            "subtitleEn": "A, please. And T, please! / Here you are. / Thank you! C, A, T. Cat!",
+            "subtitleEn": "A, please. And T, please! / Haru says, Here you are. Riko says, / Thank you! C, A, T. Cat!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
@@ -2840,7 +2840,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Kiko says, Meow! K, please, Birimo! ここが ポイント。ほしい もじ ＋ please、わたす ときは Here you are、もらったら Thank you。この 3つで こうかん できるよ。",
+            "say": "Kiko says, Meow! K, please, Birimo! ここが ポイント。ほしい もじの あとに please、わたす ときは Here you are、もらったら Thank you。この 3つで こうかん できるよ。",
             "subtitleJa": "キコ「ニャー！ ビリモ、K を ちょうだい！」ほしい もじ ＋ please、わたす ときは Here you are、もらったら Thank you。",
             "subtitleEn": "Meow! K, please, Birimo! Please. Here you are. Thank you.",
             "gesture": "nod",
@@ -3621,7 +3621,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn! ほし、ハート、まる、さんかく。どれが ほしい？ A と please で はさんで、たのんでみよう。",
+            "say": "Your turn! ほし、ハート、まる、さんかく。どれが ほしい？ A star, please. の ように、たのんでみよう。",
             "subtitleJa": "あなたの ばん！ ほし、ハート、まる、さんかく。どれが ほしい？ A ～, please. で たのんでみよう。",
             "subtitleEn": "Your turn! A..., please.",
             "gesture": "open_hands",
@@ -4044,9 +4044,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Birimo says, Welcome! Stars, hearts and squares! Riko says, Two red hearts, please. Here you are. Two red hearts! かず、いろ、かたちの じゅんばんだね。",
+            "say": "Birimo says, Welcome! Stars, hearts and squares! Riko says, Two red hearts, please. Birimo says, Here you are. Two red hearts! かず、いろ、かたちの じゅんばんだね。",
             "subtitleJa": "ビリモ「いらっしゃい！ ほし、ハート、しかく！」リコ「あかい ハートを 2つ ください。」ビリモ「はい、どうぞ。」",
-            "subtitleEn": "Welcome! Stars, hearts and squares! / Two red hearts, please. / Here you are. Two red hearts!",
+            "subtitleEn": "Welcome! Stars, hearts and squares! / Two red hearts, please. / Birimo says, Here you are. Two red hearts!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
@@ -4661,7 +4661,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Riko says, Glue, please. Kiko says, Here you are. どうぐを かりたい ときも、どうぐの なまえ ＋ please で いいよ。",
+            "say": "Riko says, Glue, please. Kiko says, Here you are. どうぐを かりたい ときも、どうぐの なまえの あとに please で いいよ。",
             "subtitleJa": "リコ「のりを かして。」キコ「はい、どうぞ。」どうぐを かりる ときも、どうぐの なまえ ＋ please。",
             "subtitleEn": "Glue, please. / Here you are.",
             "gesture": "nod",
@@ -5281,7 +5281,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Haru says, Riko, this is for you. It's a plum. Riko says, Thank you, Haru! Let's slide on the sled! It's a で、なにを あげたか つたえられるよ。",
+            "say": "Haru says, Riko, this is for you. It's a plum. Riko says, Thank you, Haru! Let's slide on the sled! It's a... で、なにを あげたか つたえられるよ。",
             "subtitleJa": "ハル「リコ、これ あげる。すももだよ。」リコ「ありがとう、ハル！ そりで すべろう！」It's a ～. で なにを あげたか つたえよう。",
             "subtitleEn": "Riko, this is for you. It's a plum. / Thank you, Haru! Let's slide on the sled!",
             "gesture": "open_hands",
@@ -5872,9 +5872,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Then Kiko comes to me. Ms. Emma! This is for you. It's a thank-you card. Oh, a flag and a heart! Thank you. I like it! わあ、せんせい とっても うれしい！",
+            "say": "Then Kiko comes to me. Kiko says, Ms. Emma! This is for you. It's a thank-you card. I say, Oh, a flag and a heart! Thank you. I like it! わあ、せんせい とっても うれしい！",
             "subtitleJa": "キコ「エマせんせい！ これ どうぞ。ありがとうカードだよ。」せんせい「わあ、はたと ハート！ ありがとう。きにいったよ！」とっても うれしい！",
-            "subtitleEn": "Ms. Emma! This is for you. It's a thank-you card. / Oh, a flag and a heart! Thank you. I like it!",
+            "subtitleEn": "Kiko says, Ms. Emma! This is for you. It's a thank-you card. I say, / Oh, a flag and a heart! Thank you. I like it!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
@@ -5888,7 +5888,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Birimo says, You're welcome! Clap, clap! ここが ポイント。This is for you の あとに、It's a で なんの カードか つたえると、もっと すてきだよ。",
+            "say": "Birimo says, You're welcome! Clap, clap! ここが ポイント。This is for you の あとに、It's a... で なんの カードか つたえると、もっと すてきだよ。",
             "subtitleJa": "ビリモ「どういたしまして！ パチパチ！」This is for you. の あとに It's a ～. で なんの カードか つたえると もっと すてき。",
             "subtitleEn": "You're welcome! Clap, clap! This is for you. It's a...",
             "gesture": "nod",
@@ -6378,7 +6378,7 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal. What's this? It's a crab. きょうは、これ なあに？ と きいて、It's a で こたえる れんしゅう。わからない ときは、I don't know. で だいじょうぶ！",
+            "say": "Today's goal. What's this? It's a crab. きょうは、これ なあに？ と きいて、It's a... で こたえる れんしゅう。わからない ときは、I don't know. で だいじょうぶ！",
             "subtitleJa": "きょうの ゴール：What's this?（これ なあに？）と きいて、It's a ～. で こたえる。わからない ときは I don't know.",
             "subtitleEn": "Today's goal. What's this? It's a crab. I don't know.",
             "gesture": "point",
@@ -6490,7 +6490,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "What's this? は「これ なあに？」。こたえは It's a の あとに、ものの なまえ。わからない ときは、はずかしく ないよ。I don't know. That's OK! みんなで かんがえれば だいじょうぶ。",
+            "say": "What's this? は「これ なあに？」。こたえは It's a... の あとに、ものの なまえ。わからない ときは、はずかしく ないよ。I don't know. That's OK! みんなで かんがえれば だいじょうぶ。",
             "subtitleJa": "ポイント：What's this? ＝「これ なあに？」。こたえは It's a ～. わからない ときは I don't know. で いいよ。",
             "subtitleEn": "What's this? It's a ～. I don't know. That's OK!",
             "gesture": "nod",
@@ -6677,7 +6677,7 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "I don't know! わからない ときは、しょうじきに いえば いいんだよ。なかみが わかったら、It's a で こたえようね。Great thinking!",
+            "say": "I don't know! わからない ときは、しょうじきに いえば いいんだよ。なかみが わかったら、It's a... で こたえようね。Great thinking!",
             "subtitleJa": "こたえは I don't know. わからない ときは しょうじきに。わかったら It's a ～. で こたえよう。よく かんがえたね！",
             "subtitleEn": "I don't know! It's a ～. Great thinking!",
             "gesture": "clap",
@@ -7572,7 +7572,7 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal. Is it a frog? Yes, it is. No, it isn't. きょうは、Is it a で あてる しつもん。そうなら Yes, it is. ちがうなら No, it isn't. だよ。",
+            "say": "Today's goal. Is it a frog? Yes, it is. No, it isn't. きょうは、Is it a... で あてる しつもん。そうなら Yes, it is. ちがうなら No, it isn't. だよ。",
             "subtitleJa": "きょうの ゴール：Is it a ～?（～かな？）で あてる。そうなら Yes, it is. ちがうなら No, it isn't.",
             "subtitleEn": "Today's goal. Is it a frog? Yes, it is. No, it isn't.",
             "gesture": "point",
@@ -9432,7 +9432,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "I'm a rabbit. Hop, hop! でてきたのは、うさぎの キコちゃん。Who are you? I'm a bird. Tweet, tweet! I'm on a twig. ビリモは、えだの うえの とり だね。",
+            "say": "I'm a rabbit. Hop, hop! でてきたのは、うさぎの キコちゃん。ハルくんが きくよ。Who are you? I'm a bird. Tweet, tweet! I'm on a twig. ビリモは、えだの うえの とり だね。",
             "subtitleJa": "キコちゃん「うさぎだよ。ぴょん、ぴょん！」 ハルくん「きみは だれ？」 ビリモ「とりだよ。ピッピッ！ えだの うえに いるよ。」",
             "subtitleEn": "I'm a rabbit. Hop, hop! / Who are you? / I'm a bird. Tweet, tweet! I'm on a twig.",
             "gesture": "open_hands",
@@ -9449,7 +9449,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Who は「だれ」。Who are you? で「あなたは だれ？」。こたえは I'm a の あとに どうぶつの なまえ。あいさつ するなら、Hello, Rabbit! と よびかけてね。",
+            "say": "Who は「だれ」。Who are you? で「あなたは だれ？」。こたえは I'm a rabbit みたいに、さいごに どうぶつの なまえ。あいさつ するなら、Hello, Rabbit! と よびかけてね。",
             "subtitleJa": "ポイント：Who are you? ＝「あなたは だれ？」。こたえは I'm a ～. あいさつは Hello, Rabbit!",
             "subtitleEn": "Who are you? I'm a ～. Hello, Rabbit!",
             "gesture": "nod",
@@ -9929,7 +9929,7 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal. Are you a cat? Yes, I am. No, I'm not. あなたは ねこ？ と きいて、そうなら Yes, I am. ちがうなら No, I'm not. で こたえるよ。",
+            "say": "Today's goal. Are you a cat? Yes, I am. No, I'm not. あなたは ねこ？ と きいて、そうなら Yes, I am. ちがうなら No, I'm not で こたえるよ。",
             "subtitleJa": "きょうの ゴール：Are you a ～?（あなたは ～？）と きく。そうなら Yes, I am. ちがうなら No, I'm not.",
             "subtitleEn": "Today's goal. Are you a cat? Yes, I am. No, I'm not.",
             "gesture": "point",
@@ -10041,7 +10041,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Are you は「あなたは 〜？」。そうなら Yes, I am. ちがうなら No, I'm not. そのあとに I'm a dog. と ほんとうの こたえを いうと、もっと よく つたわるよ。",
+            "say": "Are you は「あなたは 〜？」。そうなら Yes, I am. ちがうなら No, I'm not. そのあとに I'm a dog と ほんとうの こたえを いうと、もっと よく つたわるよ。",
             "subtitleJa": "ポイント：Are you a ～? ＝「あなたは ～？」。Yes, I am. / No, I'm not. ちがう ときは I'm a dog. と つけたそう。",
             "subtitleEn": "Are you a ～? Yes, I am. No, I'm not. I'm a dog.",
             "gesture": "nod",
@@ -10195,7 +10195,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn! Are you a cat? あなたは ねこ？ じぶんの おめんを きめて、Yes, I am. か No, I'm not. で こたえてね。",
+            "say": "Your turn! Are you a cat? あなたは ねこ？ じぶんの おめんを きめて、Yes, I am か No, I'm not で こたえてね。",
             "subtitleJa": "あなたの ばん！ Are you a cat? じぶんの おめんを きめて、Yes, I am. か No, I'm not. で こたえよう。",
             "subtitleEn": "Your turn! Are you a cat? Yes, I am. No, I'm not.",
             "gesture": "open_hands",
@@ -10634,7 +10634,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Guess who! は「だれでしょう？」。クイズを だす ときの あいことば だよ。こたえる ときは Are you a...? さいごに I'm a duck. と しょうたいを あかそう。",
+            "say": "Guess who! は「だれでしょう？」。クイズを だす ときの あいことば だよ。こたえる ときは Are you a...? さいごに I'm a duck と しょうたいを あかそう。",
             "subtitleJa": "ポイント：Guess who! ＝「だれでしょう？」。こたえる ときは Are you a ～? さいごに I'm a duck. と しょうたいを いおう。",
             "subtitleEn": "Guess who! Are you a ～? I'm a duck.",
             "gesture": "nod",
@@ -11210,7 +11210,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Here is a little mouse in the forest. I'm a mouse. Who are you? Hoo, hoo! I'm an owl. Come with me! ふくろうの ハルくんが、いっしょに おいでって さそったよ。",
+            "say": "Here is a little mouse in the forest. ねずみの キコちゃんが きくよ。I'm a mouse. Who are you? Hoo, hoo! I'm an owl. Come with me! ふくろうの ハルくんが、いっしょに おいでって さそったよ。",
             "subtitleJa": "エマせんせい「もりに ちいさな ねずみが いました。」 キコちゃん「ねずみだよ。あなたは だれ？」 ハルくん「ホーホー！ ふくろうだよ。いっしょに おいで！」",
             "subtitleEn": "Here is a little mouse in the forest. / I'm a mouse. Who are you? / Hoo, hoo! I'm an owl. Come with me!",
             "gesture": "open_hands",
@@ -11243,7 +11243,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Come with me! は「いっしょに おいで」。てまねきを しながら いおう。Let's go together. は「いっしょに いこう」。みんなを さそう ときに つかうよ。",
+            "say": "Come with me! は「いっしょに おいで」。てまねきを しながら いおう。Let's go together は、「いっしょに いこう」。みんなを さそう ときに つかうよ。",
             "subtitleJa": "ポイント：Come with me! ＝「いっしょに おいで」（てまねき）。Let's go together. ＝「いっしょに いこう」。",
             "subtitleEn": "Come with me! Let's go together.",
             "gesture": "nod",
@@ -11869,7 +11869,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "げきの ポイント。でてきたら Hello! I'm a frog. と じこしょうかい。Who are you? や Are you a...? で きいて、Yes か No で こたえる。おおきな こえで、なりきろう！",
+            "say": "げきの ポイント。でてきたら Hello! I'm a frog と じこしょうかい。Who are you? や Are you a...? で きいて、Yes か No で こたえる。おおきな こえで、なりきろう！",
             "subtitleJa": "ポイント：でてきたら Hello! I'm a ～. と じこしょうかい。Who are you? / Are you a ～? で きいて、Yes / No で こたえる。",
             "subtitleEn": "Hello! I'm a frog. Who are you? Are you a ～? Yes. No.",
             "gesture": "nod",
@@ -12618,7 +12618,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn. ちかくの ものを みてね。えんぴつ？ かみのけ？ ながかったら It's long. みじかかったら It's short. と いってみよう。",
+            "say": "Your turn. ちかくの ものを みてね。えんぴつ？ かみのけ？ ながかったら It's long、みじかかったら It's short と いってみよう。",
             "subtitleJa": "あなたの ばん。えんぴつや かみのけを みて、It's long. か It's short. で いおう。",
             "subtitleEn": "Your turn. It's long. / It's short.",
             "gesture": "open_hands",
@@ -12667,7 +12667,7 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Great walk! きょうは It's long. と It's short. で どうぶつの ようすが いえたね。s の ブレンドも ばっちり。このあと キコちゃんと おはなし してみてね。See you!",
+            "say": "Great walk! きょうは It's long と It's short で どうぶつの ようすが いえたね。s の ブレンドも ばっちり。このあと キコちゃんと おはなし してみてね。See you!",
             "subtitleJa": "いい おさんぽ！ It's long. と It's short. で ようすが いえたね。s の ブレンドも ばっちり。このあと キコちゃんと おはなし してみてね。またね！",
             "subtitleEn": "Great walk! It's long. / It's short. See you!",
             "gesture": "clap",
@@ -13208,7 +13208,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn. すきな どうぶつを おもいうかべて。おおきい？ ちいさい？ なにいろ？ It's small and brown. みたいに いってみよう。",
+            "say": "Your turn. すきな どうぶつを おもいうかべて。おおきい？ ちいさい？ なにいろ？ It's small and brown みたいに いってみよう。",
             "subtitleJa": "あなたの ばん。すきな どうぶつは おおきい？ ちいさい？ なにいろ？ It's small and brown. みたいに いおう。",
             "subtitleEn": "Your turn. It's small and brown.",
             "gesture": "open_hands",
@@ -13799,7 +13799,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn. すきな どうぶつを ひとつ えらんで。はやい？ ゆっくり？ つよい？ It's fast. みたいに いってみよう。",
+            "say": "Your turn. すきな どうぶつを ひとつ えらんで。はやい？ ゆっくり？ つよい？ It's fast みたいに いってみよう。",
             "subtitleJa": "あなたの ばん。すきな どうぶつを えらんで、It's fast. / It's slow. / It's strong. の どれかで いおう。",
             "subtitleEn": "Your turn. It's fast.",
             "gesture": "open_hands",
@@ -14239,7 +14239,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Haru says, My turn! It's big. It's strong. It's gray. Birimo says, It's an elephant! ヒントは It's を つかって、すこしずつ だすのが コツ。こたえは It's a の あとに どうぶつの なまえ だよ。",
+            "say": "Haru says, My turn! It's big. It's strong. It's gray. Birimo says, It's an elephant! ヒントは It's を つかって、すこしずつ だすのが コツ。こたえは It's a snake みたいに、さいごに どうぶつの なまえ だよ。",
             "subtitleJa": "「ぼくの ばん！ おおきい。つよい。はいいろ。」「ぞうだ！」ヒントは すこしずつ。こたえは It's a ～!",
             "subtitleEn": "My turn! It's big. It's strong. It's gray. / It's an elephant!",
             "gesture": "nod",
@@ -14823,7 +14823,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Haru says, Welcome to the zoo! Follow me. Riko says, This is a swan. It's white. It can swim. Follow me は「ついてきて」。This is a で なまえ、It's で ようす、It can で できる こと だよ。",
+            "say": "Haru says, Welcome to the zoo! Follow me. Riko says, This is a swan. It's white. It can swim. Follow me は「ついてきて」。This is a... で なまえ、It's で ようす、It can で できる こと だよ。",
             "subtitleJa": "「どうぶつえんへ ようこそ！ ついてきて。」「これは はくちょう。しろいよ。およげるよ。」なまえ、ようす、できる ことの じゅんばん。",
             "subtitleEn": "Welcome to the zoo! Follow me. / This is a swan. It's white. It can swim.",
             "gesture": "open_hands",
@@ -14999,8 +14999,8 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn, guide! すきな どうぶつを ひとつ えらんで、This is a、It's、It can の じゅんばんで しょうかい してね。",
-            "subtitleJa": "あなたの ばん、ガイドさん！ すきな どうぶつを えらんで、This is a ～. It's ～. It can ～. で しょうかい しよう。",
+            "say": "Your turn, guide! すきな どうぶつを ひとつ えらんで、This is、It's、It can の じゅんばんで しょうかい してね。",
+            "subtitleJa": "あなたの ばん、ガイドさん！ すきな どうぶつを えらんで、This is ～. It's ～. It can ～. で しょうかい しよう。",
             "subtitleEn": "Your turn, guide!",
             "gesture": "open_hands",
             "slide": {
@@ -15621,7 +15621,7 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz time! 「わたしは ゆうひが すき」は どっち？ I like the sunset. それとも I can swim.",
+            "say": "Quiz time! 「わたしは ゆうひが すき」は どっち？ I like the sunset? それとも I can swim?",
             "subtitleJa": "クイズ！「わたしは ゆうひが すき」は どっち？",
             "subtitleEn": "Quiz time! I like the sunset. / I can swim.",
             "gesture": "think",
@@ -16015,7 +16015,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Kiko says, This is my treasure. It's a rock. It's a heart rock! Birimo says, Wow, a heart! Nice! ただの いしでも、だいじなら たからもの。It's a で なにか、It's で いろや ようす だよ。",
+            "say": "Kiko says, This is my treasure. It's a rock. It's a heart rock! Birimo says, Wow, a heart! Nice! ただの いしでも、だいじなら たからもの。It's a shell で なにか、It's pink で いろや ようす だよ。",
             "subtitleJa": "「わたしの たからものは いし。ハートの いし！」「わあ、ハート！ いいね！」It's a ～. で なにか、It's ～. で いろや ようす。",
             "subtitleEn": "This is my treasure. It's a rock. It's a heart rock! / Wow, a heart! Nice!",
             "gesture": "nod",
@@ -16170,7 +16170,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn. あなたの たからものは なに？ えや おもちゃ でも いいよ。This is my treasure. から はじめて、なにか、なにいろかも いってね。",
+            "say": "Your turn. あなたの たからものは なに？ えや おもちゃ でも いいよ。This is my treasure から はじめて、なにか、なにいろかも いってね。",
             "subtitleJa": "あなたの ばん。えや おもちゃ でも いいよ。This is my treasure. It's a ～. It's ～. で いおう。",
             "subtitleEn": "Your turn. This is my treasure.",
             "gesture": "open_hands",
@@ -16519,7 +16519,7 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal. Cheer for your friends. You can do it! それから、はっぴょうの ときの おねがい、Speak loudly, please. と One more time! が わかるように なろう。",
+            "say": "Today's goal. Cheer for your friends. You can do it! それから、はっぴょうの ときの おねがい、Speak loudly, please と、One more time が わかるように なろう。",
             "subtitleJa": "きょうの ゴール：You can do it! で おうえん しよう。Speak loudly, please. と One more time! も わかるように なろう。",
             "subtitleEn": "Today's goal. Cheer for your friends. You can do it! Speak loudly, please. One more time!",
             "gesture": "point",
@@ -16819,7 +16819,7 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Great practice today! You can do it! で おうえん できたね。Speak loudly, please. も わかったよ。このあと リコちゃんと おはなし してみてね。See you!",
+            "say": "Great practice today! You can do it! で おうえん できたね。Speak loudly, please も わかったよ。このあと リコちゃんと おはなし してみてね。See you!",
             "subtitleJa": "いい れんしゅう だったね！ You can do it! で おうえん できたし、Speak loudly, please. も わかったよ。このあと リコちゃんと おはなし してみてね。またね！",
             "subtitleEn": "Great practice today! You can do it! Speak loudly, please. See you!",
             "gesture": "clap",
@@ -17388,7 +17388,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn. What color do you like? あなたの すきな いろで こたえてね。I like blue. みたいに いってみよう。",
+            "say": "Your turn. What color do you like? あなたの すきな いろで こたえてね。I like blue みたいに いってみよう。",
             "subtitleJa": "あなたの ばん。なにいろが すき？ I like ～. で こたえよう。",
             "subtitleEn": "Your turn. What color do you like? I like blue.",
             "gesture": "open_hands",
@@ -17404,7 +17404,7 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz time! リコちゃんに Do you like snakes? と きいたら、なんて こたえた？ Yes, I do! それとも No, I don't.",
+            "say": "Quiz time! リコちゃんに Do you like snakes? と きいたら、なんて こたえた？ Yes, I do? それとも No, I don't?",
             "subtitleJa": "クイズ！ へびは すき？ と きいたら、リコちゃんの こたえは どっち？",
             "subtitleEn": "Quiz time! Do you like snakes? Yes, I do! / No, I don't.",
             "gesture": "think",
@@ -17803,7 +17803,7 @@
           {
             "kind": "words",
             "lang": "mix",
-            "say": "Presentation. ながい ことばだね。pre-sen-ta-tion。presentation は はっぴょう。Presentation!",
+            "say": "Presentation. ながい ことばだね。ゆっくり いうよ。Presentation. presentation は はっぴょう。Presentation!",
             "subtitleJa": "presentation は「はっぴょう」。ながい ことばは わけて よもう。",
             "subtitleEn": "Presentation. Pre-sen-ta-tion. Presentation!",
             "gesture": "point",

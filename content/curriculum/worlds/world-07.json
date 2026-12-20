@@ -2822,7 +2822,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Here's the order. One, My name is. Two, spell it. Three, I like. この じゅんばんで いうと、かっこいい じこしょうかいに なるよ。",
+            "say": "Here's the order. One, My name is... Two, spell it. Three, I like... この じゅんばんで いうと、かっこいい じこしょうかいに なるよ。",
             "subtitleJa": "じゅんばんの ポイント：1、My name is。2、つづりを いう。3、I like。この じゅんばんで いうと、かっこいい じこしょうかいに なるよ。",
             "subtitleEn": "Here's the order. One, My name is. Two, spell it. Three, I like.",
             "gesture": "nod",
@@ -3930,7 +3930,7 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal: When is your birthday? My birthday is May 5th. 5th は fifth と よむよ。",
+            "say": "Today's goal: When is your birthday? My birthday is May 5th. ファイブ じゃなくて、fifth って いうよ。",
             "subtitleJa": "きょうの ゴール：「たんじょうびは いつ？」「たんじょうびは 5がつ いつか。」 5th は fifth と よむよ。",
             "subtitleEn": "Today's goal: When is your birthday? My birthday is May 5th.",
             "gesture": "point",
@@ -4009,7 +4009,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Interview time! Haru, when is your birthday? Haru grins. My birthday is May 5th. Riko says, My birthday is June 2nd. When is your birthday, Birimo? 2nd は second と よむよ。",
+            "say": "Interview time! Haru, when is your birthday? Haru grins. My birthday is May 5th. Riko says, My birthday is June 2nd. When is your birthday, Birimo? ツー じゃなくて、second って いうよ。",
             "subtitleJa": "インタビューの じかん！「ハル、たんじょうびは いつ？」 ハルくんが にこっ。「5がつ いつか です。」 リコちゃん「わたしは 6がつ ふつか。ビリモの たんじょうびは いつ？」 2nd は second と よむよ。",
             "subtitleEn": "Interview time! Haru, when is your birthday? Haru grins. My birthday is May 5th. Riko says, My birthday is June 2nd. When is your birthday, Birimo?",
             "gesture": "open_hands",
@@ -5247,9 +5247,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Party day! Riko brings a box. Happy birthday, Kiko! This is for you. Thank you! Wow, a cheesecake! Birimo says, Make a wish, Kiko! キコちゃん、とっても うれしそう！",
+            "say": "Party day! Riko brings a box. Happy birthday, Kiko! This is for you. Kiko says, Thank you! Wow, a cheesecake! Birimo says, Make a wish, Kiko! キコちゃん、とっても うれしそう！",
             "subtitleJa": "パーティーの ひ！ リコちゃんが はこを もってくる。「キコ、おめでとう！これ、どうぞ。」「ありがとう！わあ、チーズケーキ！」 ビリモ「キコ、ねがいごとを して！」 キコちゃん、とっても うれしそう！",
-            "subtitleEn": "Party day! Riko brings a box. Happy birthday, Kiko! This is for you. Thank you! Wow, a cheesecake! Birimo says, Make a wish, Kiko!",
+            "subtitleEn": "Party day! Riko brings a box. Happy birthday, Kiko! This is for you. Kiko says, Thank you! Wow, a cheesecake! Birimo says, Make a wish, Kiko!",
             "gesture": "clap",
             "slide": {
               "title": "かいわ",
@@ -6646,9 +6646,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz time! Riko asks, What subject do you like? A, I like science. Or B, Open your textbook. どっちかな？",
+            "say": "Quiz time! Riko asks, What subject do you like? Choice A, I like science. Or choice B, Open your textbook. どっちかな？",
             "subtitleJa": "クイズ！ リコちゃんが「なんの きょうかが すき？」と きいたよ。A「りかが すき。」 B「きょうかしょを ひらいて。」 どっちかな？",
-            "subtitleEn": "Quiz time! Riko asks, What subject do you like? A, I like science. Or B, Open your textbook.",
+            "subtitleEn": "Quiz time! Riko asks, What subject do you like? Choice A, I like science. Or choice B, Open your textbook.",
             "gesture": "think",
             "slide": {
               "title": "クイズ",
@@ -7244,9 +7244,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz time! Kiko asks, What do you have on Tuesday? A, I have P.E. and science. Or B, Pack your bag. どっちが いいかな？",
+            "say": "Quiz time! Kiko asks, What do you have on Tuesday? Choice A, I have P.E. and science. Or choice B, Pack your bag. どっちが いいかな？",
             "subtitleJa": "クイズ！ キコちゃん「かようびは なにが ある？」 A「たいいくと りか。」 B「かばんに いれて。」 どっちが いいかな？",
-            "subtitleEn": "Quiz time! Kiko asks, What do you have on Tuesday? A, I have P.E. and science. Or B, Pack your bag.",
+            "subtitleEn": "Quiz time! Kiko asks, What do you have on Tuesday? Choice A, I have P.E. and science. Or choice B, Pack your bag.",
             "gesture": "think",
             "slide": {
               "title": "クイズ",
@@ -7848,9 +7848,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz time! Haru has P.E. on Friday. Riko asks, Do you have P.E. on Thursday? A, Yes, I do. Or B, No, I don't. かんがえてね。",
+            "say": "Quiz time! Haru has P.E. on Friday. Riko asks, Do you have P.E. on Thursday? Choice A, Yes, I do. Or choice B, No, I don't. かんがえてね。",
             "subtitleJa": "クイズ！ ハルくんの たいいくは きんようび。リコちゃんが「もくようびに たいいくは ある？」と きいたよ。A「うん、ある。」 B「ううん、ない。」 かんがえてね。",
-            "subtitleEn": "Quiz time! Haru has P.E. on Friday. Riko asks, Do you have P.E. on Thursday? A, Yes, I do. Or B, No, I don't.",
+            "subtitleEn": "Quiz time! Haru has P.E. on Friday. Riko asks, Do you have P.E. on Thursday? Choice A, Yes, I do. Or choice B, No, I don't.",
             "gesture": "think",
             "slide": {
               "title": "クイズ",
@@ -8467,9 +8467,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz time! Which one is a real subject? A, My favorite subject is lunch. Or B, My favorite subject is art. どっちかな？",
+            "say": "Quiz time! Which one is a real subject? Choice A, My favorite subject is lunch. Or choice B, My favorite subject is art. どっちかな？",
             "subtitleJa": "クイズ！ ほんとうの きょうかは どっち？ A「いちばんは きゅうしょく。」 B「いちばんは ずこう。」 どっちかな？",
-            "subtitleEn": "Quiz time! Which one is a real subject? A, My favorite subject is lunch. Or B, My favorite subject is art.",
+            "subtitleEn": "Quiz time! Which one is a real subject? Choice A, My favorite subject is lunch. Or choice B, My favorite subject is art.",
             "gesture": "think",
             "slide": {
               "title": "クイズ",
@@ -9088,9 +9088,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz time! See and sea. Same sound or different sound? A, the same. B, different. よく きいてね。",
+            "say": "Quiz time! See and sea. Same sound or different sound? Choice A, the same. Choice B, different. よく きいてね。",
             "subtitleJa": "クイズ！ see と sea。おなじ おと？ ちがう おと？ A「おなじ」。B「ちがう」。よく きいてね。",
-            "subtitleEn": "Quiz time! See and sea. Same sound or different sound? A, the same. B, different.",
+            "subtitleEn": "Quiz time! See and sea. Same sound or different sound? Choice A, the same. Choice B, different.",
             "gesture": "think",
             "slide": {
               "title": "クイズ",
@@ -9472,7 +9472,7 @@
           {
             "kind": "words",
             "lang": "mix",
-            "say": "Can. Make a muscle. I can do it! can は 〜できる。Can!",
+            "say": "Can. Make a muscle. I can do it! can は できる。Can!",
             "subtitleJa": "can。ちからこぶを つくって。わたし、できる！ can は「〜できる」。can！",
             "subtitleEn": "Can. Make a muscle. I can do it! Can!",
             "gesture": "mime",
@@ -9538,7 +9538,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! A new team, O and A. They say oh, like the name of O. The A is quiet. oa は オウ。a は しずか だよ。",
+            "say": "Sound time! A new team, O and A. They say oh, like the name of O. The letter A is quiet. o と a で オウ。a は しずか だよ。",
             "subtitleJa": "おとの じかん！ あたらしい チーム、o と a。o の なまえの おと「オウ」と いうよ。a は しずか。oa は「オウ」。a は しずか だよ。",
             "subtitleEn": "Sound time! A new team, O and A. They say oh, like the name of O. The A is quiet.",
             "gesture": "mime",
@@ -11250,7 +11250,7 @@
           {
             "kind": "words",
             "lang": "mix",
-            "say": "Good at. Thumbs up! You do it really well. good at は 〜が とくい。Good at!",
+            "say": "Good at. Thumbs up! You do it really well. good at は とくい。Good at!",
             "subtitleJa": "good at。いいね！ とても じょうずに できる。good at は「〜が とくい」。good at！",
             "subtitleEn": "Good at. Thumbs up! You do it really well. Good at!",
             "gesture": "mime",
