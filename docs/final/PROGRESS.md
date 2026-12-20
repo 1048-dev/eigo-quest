@@ -3313,3 +3313,27 @@
 
 ### ほか
 - けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。
+
+## 2026-12-21 改善ループ 112（**ロールプレイの やさしさ・学年・おはなしとの くいちがいを 約 120 か所 なおし、声を 42 文 つくった・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 226 MB → 219〜250 MB（ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103〜112 は check:all まち）。
+- 内容レビューの 1票（`.tmp/find111.txt`）の **consistency（121）・kid（59）・level（74）** を `.tmp/sel111.mjs` で ならべ、`.tmp/les112.mjs <n> [grep]`（あたらしい: かいわ・ロールプレイ・ほかの 場所）と `.tmp/ctx111.mjs` で 1つずつ きめた。日本語だけの もの・まえの ループで「しない」と きめた もの・先生の 声に つながる conversation.lines は とばした。
+- `.tmp/fix99.mjs` で あてた（JSON ＋ scripts/roleplay）:
+  - `.tmp/fix112.json`（23・おはなしとの くいちがい）: L92 S is for sun・L207 キコは え・L410 lamb cookies・L811 しろい つるの イリス（aiTask も）・L875 はっぱ・L887 おうちで きめる・L962 はくぶつかん・L1047 Best wishes・L105・L121・L193。
+  - `.tmp/fix112k*.json`（52・子どもに やさしく）: Ha ha!／No! で きらない（L83・L90・L101・L111・L245・L766・L879・L1045）・あぶない ことを ほめない（L333・L994・L542・L1093）・Hi, kitty!・You're smart! → Numbers are fun!・L792 lazy。
+  - `.tmp/fix112l*.json`（43・学年）: 1〜4年に よむ／かく しごと を ださない（L175・L206・L378・L430・L651）・recap の よめたよ → いえたよ（L175〜L210）・目あての 文の かたち（L171・L533・L649）・むずかしい 日本語（ダイグラフ・どうし・ひんど・ちゅうじつさ・きあつけい・はんじ〈字幕 2 も〉・じょうほうげん）。
+- run20 の シミュレーターが 2 つ とめた（L99 の しつもんの かたち・L1045 Hmm.）→ Can I have a card, too?／No, sorry. に して とおした。
+- stickers:index・phrasebook:doc。
+- 声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` 2 回（**27 ＋ 15 文**・ElevenLabs の character-cost 332 ＋ 191・失敗 0）→ のこり（記録の 計算）**176,184**。`loop24-voice-audit` 1,350 こ よめない 0・`.tmp/audit112.mjs` 42 こ 無音・ながさ・音われ 0。
+
+### たしかめた こと
+- tests/loop112.test.ts（5）。tsc OK・vitest **227 ファイル・4,733／4,733 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）。
+- QA・check:all・verify:prod は していない（ディスク）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → `npm run deploy:lean` → verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`。
+- ディスク まちの あいだは `node .tmp/sel111.mjs quiz`（2）・`tts`（13）。これで 内容レビューの 1票は ぜんぶ 見おわる。
+
+### ほか
+- けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり・声の しらべ〈loop24-voice-audit が じぶんで 立てて とじる〉だけ）。

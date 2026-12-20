@@ -2,6 +2,31 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 112（2026-12-21）— **ロールプレイの やさしさ・学年・おはなしとの くいちがいを なおした（内容レビューの 1票 consistency・kid・level から 約 120 か所）・声 42 文（本番は まだ）**
+
+C: の あき 226 MB（はじめ）→ 219〜250 MB（ほかの アプリ）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜111 と おなじ）。
+ループ 111 の「つぎ」の とおり `node .tmp/sel111.mjs consistency`（121）・`kid`（59）・`level`（74）を 1つずつ 見た。ループ 99〜100 で 日本語だけの しらせは 見おわって いる ので、**英語が かわる もの**（と その 日本語）を 中心に、まえの ループで きめた「しない」は そのまま。`.tmp/les112.mjs <n> [grep]`（かいわ・ロールプレイ・ほかの 場所）と `.tmp/ctx111.mjs` で たしかめ、`.tmp/fix99.mjs .tmp/fix112*.json --apply`（JSON ＋ scripts/roleplay）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **子どもの こたえを わらう・「No!」で きる**（Ha ha! Onions!・No! It's a crab!・No, look! It's short! Ha ha!・Good guess, but no!・You're smart!〈きめつけ ほめ〉） | L83・L90・L101・L111・L204・L207・L245・L766・L879・L1045 | 中（子どもが はずかしく なる） | なおした（OK!・Good guess!・Hmm, look again!・Not quite.・Police officers help people, too. But…・Numbers are fun!） |
+| 2 | **あぶない ことを ほめる**（ろうかで Let's run!・くうこうで running to the gate・のこぎりは てぶくろ だけ・ケーキを こっそり Maybe just one tiny bite!） | L333・L994・L542・L1093 | 中 | なおした（Let's go in!・heading to the gate・let's ask a grown-up to help!・a good hero uses it kindly!） |
+| 3 | **1〜4年に よむ・かく しごと**（What's the first line?・Let's write our speeches!・Let's write in our notebooks!・You're a real writer!・reads a report）・ふりかえりの「よめたよ／よみわけ」 | L175・L206・L378・L430・L651・L177〜L210 の recap | 中（run19 の きまり） | なおした（How does it start?・make our speeches・I'll write it in my notebook!・storyteller・いえたよ／ききわけ） |
+| 4 | **おはなしと あわない 事実**（リコの カードは N〜Z なのに B・キコは え なのに math・イリスは しろい つる なのに rainbow bird・はくぶつかん なのに my lab・こたえが lunch〈afternoon は おひるの あと〉） | L92・L121・L207・L811（aiTask も）・L962・L875・L193 | 低〜中 | なおした（S is for sun!・I'm good at drawing!・the white crane・visiting the museum・have a snack・leaves are solar panels・Comparing schedules online） |
+| 5 | **目あての 文の かたちが ぬける**（Ham and cheese!・the slide is big・I will run away fast!） | L171・L533・L649 | 低〜中 | なおした（Then, put on ham and cheese!・bigger・If a dragon comes out, I will run away!） |
+| 6 | **わかりにくい こたえ・ことば**（Yes, I was. No, I wasn't.・How come?・That's so him!・my test〈学校の テスト？〉・It was asleep〈なにが？〉・From, ～〈手紙の むすび〉・Not too much!・Close!〈さかなと カニ〉） | L464・L499・L448・L896・L746・L1047・L887・L105 | 低 | なおした |
+| 7 | **むずかしい 日本語**（ダイグラフ・どうし・ひんど・ちゅうじつさ・きあつけい・1はく・はんじ・じょうほうげん〈L1057 で ならう まえ〉） | L90 recap・L442・L663・L901・L902・L968・L969・L1046（tpr と 字幕 2）・L1053・L1054 | 低 | なおした |
+| 8 | ブランド名に きこえる（Hello, kitty!・I know that one!〈ロボットの ねこ〉）・カードを「ちょうだい」と いう | L107・L226・L99 | 低 | なおした（Hi, kitty!・A robot cat! Cool!・Can I have a card, too?） |
+| 9 | 声: 27 ＋ 15 文 | .data/tts | — | `disk-guard --min 150 -- tts:generate -- --reserve 20000` 2 回（ElevenLabs 332 ＋ 191 クレジット・失敗 0）。`loop24-voice-audit` 1,350 こ よめない 0・`.tmp/audit112.mjs` 42 こ 無音・ながさ・音われ 0。のこり（記録の 計算）**176,184** |
+| 10 | しなかった もの | — | — | conversation.lines／先生の 声に ある もの（L113・L401・L777・L95・L477・L485〜L489 やね）・ループ 98〜100 で きめた もの（L134・L46・L369・L579・L256／L263 わたしも）・testPoints の「かける」（L478・L555・L665・L868・L928）・L958 の タイトル・L761〜L764 の " の tip・L521（もう bigger than に なって いる）・L453／L456／L525（ごっこ なので OK）・L903（もう 1つの こたえと おなじに なる）・L923・L50・L1058（もう おなじ） |
+
+シミュレーター（run20）が 2 つ 見つけた: L99 の Do you have a card for me? に This is for you. は こたえの 形で ない → Can I have a card, too?・L1045 の Is that OK? に Hmm. → No, sorry.
+テスト: tests/loop112.test.ts（5）。vitest **227 ファイル・4,733／4,733 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）・tsc OK。
+
+### つぎの ループの さいしょに する こと
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean`（ループ 103〜112）→ verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`。デプロイの あと L7・L193・L422 の 〇〇 の 🔊 と L4・L1019・L92・L887 の かいわが mp3 で なるか。
+- ディスク まちの あいだは: 内容レビューの 1票で まだ 見て いない タグは `node .tmp/sel111.mjs quiz`（2）・`tts`（13）だけ（ja・objective は ループ 98〜100、en は 111、consistency・kid・level は 112 で 見た）。そのあとは 1票の 読みかえしでは なく、ループ 57〜60 の よう な シミュレーションの 目で。
+
 ## ループ 111（2026-12-21）— **ロールプレイの 英語を アメリカの 子どもの いいかたに（内容レビューの 1票・70 か所）・声 34 文（本番は まだ）**
 
 C: の あき 214 MB（はじめ）→ 205〜213 MB（ほかの アプリ）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜110 と おなじ）。
