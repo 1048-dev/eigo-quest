@@ -208,13 +208,13 @@ export const WORLD_30: LessonRolePlay[] = [
 
   L(879, "kiko", [
     T("Let's pretend I'm Nova. Beep! Let's play Who Am I? I wear a uniform, and I help people. Who am I?", "わたしが ノバの つもりね。ピッ！「わたしは だれでしょう？」を しよう！ わたしは せいふくを きて、ひとを たすけます。わたしは だれ？", [
-      ["Are you a police officer?", "けいさつかんですか？", "Good guess, but no! I put out fires. I'm a firefighter!", "いい よそう、でも ちがうの！ ひを けすのよ。しょうぼうしです！"],
+      ["Are you a police officer?", "けいさつかんですか？", "Good guess! Police officers help people, too. But I put out fires. I'm a firefighter!", "いい よそう！ けいさつかんも ひとを たすけるね。でも わたしは ひを けすのよ。しょうぼうしです！"],
       ["Give me one more hint, please.", "もう 1つ ヒントを ください。", "OK! I put out fires. I'm a firefighter!", "いいよ！ ひを けすのよ。しょうぼうしです！"],
       ["Are you a firefighter?", "しょうぼうしですか？", "That's right! Whoosh! Beep!", "せいかい！ シュー！ ピッ！"],
     ]),
     T("Next one! I get up very early every day. Who am I?", "つぎの もんだい！ わたしは まいにち とても はやく おきます。わたしは だれ？", [
       ["Give me one more hint, please.", "もう 1つ ヒントを ください。", "OK! I make fresh bread. I'm a baker!", "いいよ！ やきたての パンを つくるの。パンやさんです！"],
-      ["Are you a farmer?", "のうかの ひとですか？", "Good guess, but no! I make bread. I'm a baker!", "いい よそう、でも ちがうの！ パンを つくるのよ。パンやさんです！"],
+      ["Are you a farmer?", "のうかの ひとですか？", "Good guess! Farmers get up early, too. But I make bread. I'm a baker!", "いい よそう！ のうかの ひとも はやく おきるね。でも わたしは パンを つくるのよ。パンやさんです！"],
       ["Are you a baker?", "パンやさんですか？", "That's right! Fresh bread for everyone!", "せいかい！ みんなに やきたての パンを！"],
     ]),
     T("Now it's your turn. Give me a quiz!", "こんどは きみの ばん。わたしに クイズを だして！", [

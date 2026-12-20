@@ -73,7 +73,7 @@ export const WORLD_12: LessonRolePlay[] = [
       ["No, he isn't. I don't know him.", "ううん、ちがう。しらない ひと。", "Oh! Let's say hello!", "そっか！ こんにちはって いおう！"],
     ]),
     T("The bell is ringing! Are you excited?", "チャイムが なってる！ わくわく してる？", [
-      ["Yes, I am! Let's go!", "うん、してる！ いこう！", "OK! Let's run!", "よし！ はしろう！"],
+      ["Yes, I am! Let's go!", "うん、してる！ いこう！", "OK! Let's go in!", "よし！ なかに はいろう！"],
       ["Yes, I am. But I'm a little nervous.", "うん。でも ちょっと きんちょう してる。", "Don't worry! I'm with you!", "しんぱい ないよ！ ぼくが いっしょだよ！"],
     ]),
   ], ["Here comes the teacher! Let's sit down!", "せんせいが きたよ！ すわろう！"]),

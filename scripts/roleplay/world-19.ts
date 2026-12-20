@@ -51,7 +51,7 @@ export const WORLD_19: LessonRolePlay[] = [
     ]),
     T("Which tool do you want to use first?", "どの どうぐを さいしょに つかいたい？", [
       ["I want the brush. It's used for painting.", "ふでが いい。いろを ぬるのに つかうの。", "Painting! Let's make something pretty!", "いろぬり！ きれいな ものを つくろう！"],
-      ["I want the saw. It's used for cutting wood.", "のこぎりが いい。きを きるのに つかうの。", "OK! But we need gloves first!", "いいよ！ でも まず てぶくろが いるね！"],
+      ["I want the saw. It's used for cutting wood.", "のこぎりが いい。きを きるのに つかうの。", "OK! But let's ask a grown-up to help!", "いいよ！ でも おとなの ひとに てつだって もらおうね！"],
       ["I want 〇〇.", "〇〇 が いい。", "Good choice! Let's get it!", "いい えらびかた！ とって こよう！"],
     ]),
   ], ["Tools are so useful!", "どうぐって とても べんりだね！"]),
@@ -509,7 +509,7 @@ export const WORLD_19: LessonRolePlay[] = [
       ["It lights up the desk.", "つくえを あかるく するよ。", "Right! Now I can do my homework!", "そのとおり！ これで しゅくだいが できる！"],
     ]),
     T("Now you ask me! Ask about my favorite.", "こんどは きみが きいてみて！ ぼくの いちばん すきな ものを きいて。", [
-      ["What's your favorite invention?", "いちばん すきな はつめいは なに？", "The bike! It makes going to school easier!", "じてんしゃ！ がっこうに いくのが らくに なるよ！"],
+      ["What's your favorite invention?", "いちばん すきな はつめいは なに？", "The bike! It makes going to the park easier!", "じてんしゃ！ こうえんに いくのが らくに なるよ！"],
       ["Haru, what's your favorite invention?", "ハル、いちばん すきな はつめいは なに？", "The bike! It makes trips easier!", "じてんしゃ！ おでかけが らくに なるよ！"],
     ]),
   ], ["Inventions make life better! I want to make one, too!", "はつめいで くらしが よく なるね！ ぼくも つくりたい！"]),

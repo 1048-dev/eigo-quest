@@ -411,7 +411,7 @@ export const WORLD_03: LessonRolePlay[] = [
       ["I don't like carrots.", "にんじんが すきじゃない。", "Oh! Then I can eat your carrots!", "えっ！ じゃあ きみの にんじん たべちゃう！"],
     ]),
     T("Let's try a little onion together!", "いっしょに たまねぎを ちょっと たべてみよう！", [
-      ["Hmm... It's OK!", "うーん… わるくない！", "Ha ha! Good try!", "あはは！ よく がんばった！"],
+      ["Hmm... It's OK!", "うーん… わるくない！", "Yay! Good try!", "やったね！ よく がんばった！"],
       ["No, thank you!", "ううん、だいじょうぶ！", "Ha ha! OK!", "あはは！ わかった！"],
     ]),
     T("Our salad is ready! Do you like it?", "サラダが できた！ すき？", [
@@ -556,9 +556,9 @@ export const WORLD_03: LessonRolePlay[] = [
       ["I like pink and swimming.", "ピンクと すいえいが すき。", "Nice! Pink and swimming!", "いいね！ ピンクと すいえい！"],
     ]),
     T("What food don't you like?", "すきじゃない たべものは？", [
-      ["I don't like onions!", "たまねぎが すきじゃない！", "Ha ha! Onions!", "あはは！ たまねぎ！"],
-      ["I don't like carrots.", "にんじんが すきじゃない。", "Ha ha! Carrots!", "あはは！ にんじん！"],
-      ["I don't like 〇〇.", "〇〇が すきじゃない。", "Ha ha! OK!", "あはは！ わかった！"],
+      ["I don't like onions!", "たまねぎが すきじゃない！", "OK! Onions!", "わかった！ たまねぎ！"],
+      ["I don't like carrots.", "にんじんが すきじゃない。", "OK! Carrots!", "わかった！ にんじん！"],
+      ["I don't like 〇〇.", "〇〇が すきじゃない。", "OK! Thank you!", "わかった！ ありがとう！"],
     ]),
   ], ["Great presentation! Clap, clap!", "すてきな はっぴょう！ パチ パチ！"]),
 ];

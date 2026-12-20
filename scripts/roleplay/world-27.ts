@@ -291,7 +291,7 @@ export const WORLD_27: LessonRolePlay[] = [
     ]),
     T("Do you still practice every week?", "いまも まいしゅう れんしゅう して いるの？", [
       ["Yes! Every Saturday.", "うん！ まいしゅう どようび。", "Every Saturday! Wonderful.", "まいしゅう どようび！ えらいわね。"],
-      ["Yes, but sometimes I'm lazy.", "うん、でも ときどき さぼっちゃう。", "Ha ha! Everyone is lazy sometimes.", "あはは！ だれでも ときどき あるわよ。"],
+      ["Yes, but sometimes I skip it.", "うん、でも ときどき さぼっちゃう。", "Ha ha! Everyone takes a break sometimes.", "あはは！ だれでも ときどき あるわよ。"],
     ]),
     T("Now ask me the same question!", "こんどは わたしに おなじ ことを きいて！", [
       ["What have you done for a long time?", "ずっと つづけて いる ことは なに？", "Good question! I've cooked since I was little.", "いい しつもん！ ちいさい ころから りょうりを して いるのよ。"],

@@ -396,7 +396,7 @@ export const WORLD_26: LessonRolePlay[] = [
       ["Please say, \"I'm free!\"", "「じゆうだ！」って いって ください。", "OK. I'm free.", "わかった。わたしは じゆう。"],
     ]),
     T("Was that good?", "いまの よかった？", [
-      ["No. Say it with feeling!", "ううん。きもちを こめて いって！", "OK! I'm free! I'm free!", "わかった！ わたしは じゆう！ じゆうよ！"],
+      ["Not quite. Say it with feeling!", "もう ちょっと！ きもちを こめて いって！", "OK! I'm free! I'm free!", "わかった！ わたしは じゆう！ じゆうよ！"],
       ["Not yet. How does the princess feel here?", "まだまだ。ここで おひめさまは どんな きもち？", "Oh! Really happy! I'm free! I'm free!", "あっ！ とても うれしい！ わたしは じゆう！ じゆうよ！"],
     ]),
     T("How about that?", "これは どう？", [

@@ -168,7 +168,7 @@ export const WORLD_04: LessonRolePlay[] = [
       ["Thank you. I like it!", "ありがとう。きにいったよ！", "Yay! It's a sled card!", "やった！ そりの カードだよ！"],
       ["Thank you, Kiko!", "ありがとう、キコ！", "You're welcome!", "どういたしまして！"],
     ]),
-    T("Now give your card to me!", "こんどは きみの カードを わたしてね！", [
+    T("Can I have a card, too?", "わたしにも カード くれる？", [
       ["This is for you.", "これ、どうぞ。", "Wow! I like it!", "わあ！ すき！"],
       ["This is for you, Kiko!", "キコ、これ どうぞ！", "For me? Wow!", "わたしに？ わあ！"],
     ]),
@@ -209,12 +209,12 @@ export const WORLD_04: LessonRolePlay[] = [
     ]),
     T("It has legs. It walks like this! Guess again!", "あしが あるよ。こんなふうに あるくよ！ もう いちど あててね！", [
       ["It's a crab!", "カニ！", "Yes! It's a crab!", "あたり！ カニだよ！"],
-      ["It's a spider!", "クモ！", "No! It's a crab! Look!", "ちがう！ カニだよ！ ほら！"],
+      ["It's a spider!", "クモ！", "Good guess! It's a crab! Look!", "おしい！ カニだよ！ ほら！"],
       ["I don't know.", "わからない。", "It's a crab! Look!", "カニだよ！ ほら！"],
     ]),
     T("Now touch this! What's this? It's soft and small.", "こんどは これを さわって！ これ なあに？ やわらかくて ちいさいよ。", [
       ["It's a mouse!", "ねずみ！", "Yes! A little toy mouse!", "あたり！ ちいさな ねずみの おもちゃ！"],
-      ["It's a ball!", "ボール！", "No! It's a toy mouse! Squeak!", "ちがう！ ねずみの おもちゃ！ チュー！"],
+      ["It's a ball!", "ボール！", "Good guess! It's a toy mouse! Squeak!", "おしい！ ねずみの おもちゃ！ チュー！"],
     ]),
   ], ["Mystery boxes are fun!", "なぞの はこって たのしいね！"]),
 
@@ -306,7 +306,7 @@ export const WORLD_04: LessonRolePlay[] = [
 
   L(107, "kiko", [
     T("Look at your mask! Meow? Are you a cat?", "きみの おめん、みて！ ニャー？ きみは ねこ？", [
-      ["Yes, I am.", "うん、そうだよ。", "Hello, kitty! Meow!", "こんにちは、ねこちゃん！ ニャー！"],
+      ["Yes, I am.", "うん、そうだよ。", "Hi, kitty! Meow!", "やあ、ねこちゃん！ ニャー！"],
       ["No, I'm not. I'm a dog.", "ううん、ちがう。いぬだよ。", "Oh! Woof, woof!", "あっ！ ワン ワン！"],
       ["No, I'm not. I'm a 〇〇.", "ううん、ちがう。〇〇 だよ。", "Oh! Cool mask!", "わあ！ かっこいい おめん！"],
     ]),
@@ -390,7 +390,7 @@ export const WORLD_04: LessonRolePlay[] = [
     ]),
     T("Look at my pencil! Long or short?", "わたしの えんぴつを みて！ ながい？ みじかい？", [
       ["It's short.", "みじかい。", "Yes! It's a tiny pencil!", "そう！ ちいさな えんぴつ！"],
-      ["It's long.", "ながい。", "No, look! It's short! Ha ha!", "ちがうよ、みて！ みじかいよ！ あはは！"],
+      ["It's long.", "ながい。", "Hmm, look again! It's short!", "うーん、よく みて！ みじかいよ！"],
     ]),
   ], ["The zoo is so fun!", "どうぶつえんって たのしいね！"]),
 

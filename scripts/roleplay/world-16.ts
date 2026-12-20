@@ -207,7 +207,7 @@ export const WORLD_16: LessonRolePlay[] = [
     ]),
     T("Was it fun?", "たのしかった？", [
       ["Yes! It was a lot of fun.", "うん！ すごく たのしかった。", "Great! Happy weekend!", "よかった！ いい しゅうまつ だったね！"],
-      ["Not really. It was rainy.", "あんまり。あめ だったの。", "Oh no! Rainy days are boring.", "あらら！ あめの ひは たいくつ だよね。"],
+      ["Not really. It was rainy.", "あんまり。あめ だったの。", "Oh no! I hope it's sunny next time!", "あらら！ つぎは はれると いいね！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
       ["Where did you go last weekend?", "せんしゅうまつ どこへ いった？", "I went to the river! I caught a fish!", "かわに いったよ！ さかなを つったんだ！"],

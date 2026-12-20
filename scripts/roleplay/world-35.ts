@@ -593,7 +593,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Olive, could you put a name card on each chair?", "オリーブ、いすの ひとつ ひとつに なふだを おいて もらえる？", "Of course! One card for each chair.", "もちろん！ いす 1つに なふだ 1まい だね。"],
     ]),
     T("Oops! I can't reach the banner, so I'm standing on a chair. Is that OK?", "おっと！ たれまくに てが とどかないから、いすの うえに たって いるんだ。だいじょうぶ かな？", [
-      ["No. Would you mind not standing on the chair?", "ううん。いすの うえに たたないで もらえる？", "You're right. I'm getting down now.", "そうだね。いま おりるよ。"],
+      ["No, sorry. Would you mind not standing on the chair?", "ううん、ごめんね。いすの うえに たたないで もらえる？", "You're right. I'm getting down now.", "そうだね。いま おりるよ。"],
       ["No, not really. Would you mind not standing on the chair? It's not safe.", "ううん、あんまり よく ないよ。いすの うえに たたないで もらえる？ あぶないよ。", "Oh, you're right! Thanks for telling me.", "あっ、そうだね！ おしえて くれて ありがとう。"],
     ]),
     T("Now let's switch! You're Olive, and I'm a helper. Could you put a name card on each chair?", "こんどは こうたい！ きみが オリーブで、ぼくが おてつだいの ひと。いすの ひとつ ひとつに なふだを おいて もらえる？", [

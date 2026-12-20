@@ -120,7 +120,7 @@ export const WORLD_09: LessonRolePlay[] = [
     ]),
     T("Look! I drew a shoe on my card. Why? Guess!", "みて！ カードに くつを かいたよ。なんでだと おもう？ あててね！", [
       ["Because you're good at running!", "はしるのが とくいだから！", "That's right! I'm very fast!", "あたり！ ぼく、すごく はやいんだ！"],
-      ["Because you like shoes?", "くつが すきだから？", "Ha ha! No! I'm good at running!", "あはは！ ちがうよ！ はしるのが とくいなんだ！"],
+      ["Because you like shoes?", "くつが すきだから？", "Ha ha! Good guess! I'm good at running!", "あはは！ おしい！ はしるのが とくいなんだ！"],
     ]),
     T("My favorite food is ramen. What's your favorite food?", "ぼくの すきな たべものは ラーメン。きみの いちばん すきな たべものは？", [
       ["My favorite food is pizza.", "いちばん すきな たべものは ピザ。", "Pizza! Yum!", "ピザ！ おいしいよね！"],

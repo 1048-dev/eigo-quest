@@ -315,7 +315,7 @@ export const WORLD_37: LessonRolePlay[] = [
     ]),
     T("Here's another card. What would you do if you had an invisible cape?", "べつの カードだよ。もし すがたが きえる マントを もって いたら、どう する？", [
       ["I would help people quietly, and nobody would know it was me.", "こっそり ひとを たすけるよ。だれにも わたしだって わからないの。", "You'd be like a secret hero!", "ひみつの ヒーロー みたいだね！"],
-      ["I would sneak into the kitchen and taste the cake!", "こっそり だいどころに いって、ケーキを あじみ する！", "Ha ha! Maybe just one tiny bite!", "あはは！ ちょっと ひとくち だけ ならね！"],
+      ["I would sneak into the kitchen and taste the cake!", "こっそり だいどころに いって、ケーキを あじみ する！", "Ha ha! But remember, a good hero uses it kindly!", "あはは！ でも いい ヒーローは やさしく つかうんだよ！"],
     ]),
     T("Now it's your turn to read a card. Ask me!", "こんどは きみが カードを よむ ばん。ぼくに きいて！", [
       ["What would you do if you found a magic key?", "もし まほうの かぎを みつけたら、どう する？", "If I found a magic key, I would open the biggest library in the world!", "もし まほうの かぎを みつけたら、せかいで いちばん おおきな としょかんを あけるよ！"],

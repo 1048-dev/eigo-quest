@@ -280,8 +280,8 @@ export const WORLD_15: LessonRolePlay[] = [
       ["Yes! Pass the ball!", "うん！ パスして！", "Here you go!", "はい、いくよ！"],
     ]),
     T("Nice stop! Now kick it! The goal is right there!", "ナイス トラップ！ けって！ ゴールは すぐ そこ！", [
-      ["OK! Here I go!", "よし！ いくよ！", "Oh no! The goalkeeper caught it!", "あーあ！ キーパーに とられた！"],
-      ["I'm kicking it!", "けるよ！", "Oh! It hit the post!", "あっ！ ポストに あたった！"],
+      ["OK! Here I go!", "よし！ いくよ！", "Oh no! The goalkeeper caught it! Nice try!", "あーあ！ キーパーに とられた！ おしい！"],
+      ["I'm kicking it!", "けるよ！", "Oh! It hit the post! Nice try!", "あっ！ ポストに あたった！ おしい！"],
     ]),
     T("My turn! I kicked the ball. I missed!", "わたしの ばん！ けったよ。はずれた！", [
       ["Nice try!", "おしい！", "Thanks! Next time!", "ありがとう！ つぎこそ！"],

@@ -490,7 +490,7 @@ export const WORLD_07: LessonRolePlay[] = [
     ]),
     T("It's a person in our town. Guess!", "まちに いる ひとだよ。あててね！", [
       ["Hint, please.", "ヒントを ちょうだい。", "She works at a zoo!", "どうぶつえんで はたらいているよ！"],
-      ["Is it a teacher?", "せんせい かな？", "Not a teacher! Here's a hint. She works at a zoo!", "ちがうよ！ ヒント。どうぶつえんで はたらいているよ！"],
+      ["Is it a teacher?", "せんせい かな？", "Not a teacher! Here's a hint. She works at a zoo!", "せんせいじゃ ないよ！ ヒント。どうぶつえんで はたらいているよ！"],
     ]),
     T("She can feed the animals. What's her job?", "どうぶつに えさを あげるよ。なんの しごと？", [
       ["She is a zookeeper!", "しいくいんさんだ！", "That's right! One point!", "あたり！ 1てん！"],
@@ -556,7 +556,7 @@ export const WORLD_07: LessonRolePlay[] = [
 
   L(207, "kiko", [
     T("Look at the sea! Let's talk about school. What's your favorite subject?", "うみを みて！ がっこうの はなしを しよう。いちばん すきな きょうかは？", [
-      ["My favorite subject is math.", "いちばん すきな きょうかは さんすう。", "Math! You're smart!", "さんすう！ かしこいね！"],
+      ["My favorite subject is math.", "いちばん すきな きょうかは さんすう。", "Math! Numbers are fun!", "さんすう！ かずって たのしいね！"],
       ["My favorite subject is music.", "いちばん すきな きょうかは おんがく。", "Music! La, la, la!", "おんがく！ ラ ラ ラ！"],
       ["My favorite subject is 〇〇.", "いちばん すきな きょうかは 〇〇。", "Oh, nice!", "いいね！"],
     ]),

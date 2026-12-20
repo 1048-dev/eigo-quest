@@ -93,7 +93,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Yes! That's our flight! Gate 23B!", "うん！ わたしたちの びんだ！ 23Bばん ゲート！", "That's right! Gate 23B!", "そのとおり！ 23Bばん ゲート！"],
     ]),
     T("Oh no, your friends were talking. They didn't hear it! Tell them!", "あらら、おともだちは おしゃべり してて きこえなかったみたい！ おしえて あげて！", [
-      ["Did you hear that? Flight 205 is now boarding at gate 23B.", "いまの きこえた？ 205びんは いま 23Bばん ゲートで とうじょう ちゅう だって。", "Perfect! Now they're all running to the gate!", "ばっちり！ みんな ゲートへ はしって いくよ！"],
+      ["Did you hear that? Flight 205 is now boarding at gate 23B.", "いまの きこえた？ 205びんは いま 23Bばん ゲートで とうじょう ちゅう だって。", "Perfect! Now they're all heading to the gate!", "ばっちり！ みんな ゲートへ むかって いくよ！"],
       ["Did you hear that? That's our flight! Let's go!", "いまの きこえた？ わたしたちの びんだよ！ いこう！", "Great! Everyone is grabbing their bags!", "いいね！ みんな にもつを もったよ！"],
     ]),
     T("Now let's switch! You're the announcer, and I'm a traveler. Excuse me, what time does Flight 205 leave?", "こんどは こうたい！ きみが アナウンサーで、わたしが りょこうしゃ。すみません、205びんは なんじに でますか？", [

@@ -393,7 +393,7 @@ export const WORLD_08: LessonRolePlay[] = [
       ["Who is your hero, Riko?", "リコの ヒーローは だれ？", "My grandmother! She can carry big boxes!", "おばあちゃん！ おおきな はこも はこべるの！"],
     ]),
     T("Do you have a hero in cartoons?", "アニメの なかにも ヒーローは いる？", [
-      ["Yes! My hero is a robot cat.", "うん！ ヒーローは ロボットの ねこ。", "Ha ha! I know that one!", "あはは！ しってる！"],
+      ["Yes! My hero is a robot cat.", "うん！ ヒーローは ロボットの ねこ。", "Ha ha! A robot cat! Cool!", "あはは！ ロボットの ねこ！ かっこいい！"],
       ["No, I don't. My hero is my mom.", "ううん。ヒーローは ママ。", "Moms are real heroes!", "ママは ほんとうの ヒーローだね！"],
       ["Yes! My hero is 〇〇.", "うん！ ヒーローは 〇〇。", "Cool hero!", "かっこいい ヒーロー！"],
     ]),

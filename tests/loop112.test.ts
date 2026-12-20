@@ -38,6 +38,32 @@ describe("ループ 112: ロールプレイと おはなしの くいちがい",
     expect(conv(193).sceneJa).toBe("オンラインで じかんわり くらべ");
   });
 
+  it("子どもの こたえを わらわない・No! で きらない・あぶない ことを ほめない（kid の 1票）", () => {
+    const gone: Array<[number, string]> = [
+      [83, "Ha ha! Good try!"],
+      [90, "Ha ha! Onions!"],
+      [99, "Now give your card to me!"],
+      [101, "No! It's a crab!"],
+      [107, "Hello, kitty!"], // ブランド名に きこえる
+      [111, "No, look! It's short! Ha ha!"],
+      [204, "ちがうよ！ ヒント"],
+      [207, "You're smart!"],
+      [226, "I know that one!"],
+      [245, "Ha ha! No!"],
+      [333, "Let's run!"],
+      [459, "Rainy days are boring."],
+      [766, "No. Say it with feeling!"],
+      [792, "lazy"],
+      [879, "Good guess, but no!"],
+      [994, "running to the gate"],
+      [1045, "\"No. Would you mind"], // No, sorry. に（シミュレーターが Is that OK? の こたえは yes/no で はじまる ことを まつ）
+      [1093, "Maybe just one tiny bite!"],
+    ];
+    for (const [n, s] of gone) expect(rp(n), `L${n}`).not.toContain(s);
+    expect(rp(432)).toContain("The goalkeeper caught it! Nice try!");
+    expect(rp(542)).toContain("let's ask a grown-up to help!");
+  });
+
   it("イリスの はじめの 文は ロールプレイと aiTask で おなじ", () => {
     const c = conv(811) as { rolePlay: { turns: Array<{ partner: { en: string } }> }; aiTask: { starterEn: string } };
     expect(c.aiTask.starterEn).toBe(c.rolePlay.turns[0].partner.en);
