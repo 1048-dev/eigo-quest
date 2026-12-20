@@ -2,6 +2,30 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 111（2026-12-21）— **ロールプレイの 英語を アメリカの 子どもの いいかたに（内容レビューの 1票・70 か所）・声 34 文（本番は まだ）**
+
+C: の あき 214 MB（はじめ）→ 205〜213 MB（ほかの アプリ）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜110 と おなじ）。
+ループ 110 の「つぎ」の とおり `node .tmp/find78.mjs 1`（`.tmp/find111.txt`・482 こ）。ループ 96〜100 で OBJ と 日本語の 欄は 見おわって いた ので、こんかいは **まだ 見て いない [en] の しらせ 85 こ**（`.tmp/sel111.mjs en`）を 1つずつ 見た。`.tmp/ctx111.mjs` で いまの 値・おなじ 文が レッスンの どこに あるか・ターンの まえあと・日本語を ならべて きめ、`.tmp/fix99.mjs .tmp/fix111.json --apply`（JSON ＋ scripts/roleplay）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **ふしぜんな 英語**（Lunchtime is soon・My ball is lost・What's this room?・This time I win・Let's kick!・a paper・How much is it all?） | L4・L46・L67・L74・L81・L399・L566 | 中（子どもが まねる 英語） | なおした（It's almost lunchtime!・I lost my ball!・What room is this?・This time I'll win!・Let's kick the ball!・a piece of paper・all together） |
+| 2 | **アメリカ英語で ない／まちがった いいかた**（Break time・famous mistake・kept her dream・Poor you!・the airport staff〈1人〉・Pandas are the winner） | L33・L517・L926・L936・L959・L996・L1006・L1014・L1019 | 中 | なおした（Free time・Pandas win!・a common mistake・held on to her dream・Oh, I'm sorry!・a Baggage Service agent・I work at the airport） |
+| 3 | **はじめの ターンが「Now you ask me!」**（まえに なにも ない・なにを きくか わからない） | L130・L131（aiTask も） | 中（1年） | なおした（Ask me about the weather!・Ask me what day it is!） |
+| 4 | **こたえと あわない あいづち**（Who lives here? に Yes!・Tell me more! が 2かい つづく・Did you write the date? に No!・Thank you for watching に You're welcome） | L106・L625・L665・L780・L954 | 中 | なおした（Oh!・Not yet!・Thank you!・Not always.） |
+| 5 | **おなじ 文が 2かい つづく**（Koalas are so cute! の あとに また Koalas are so cute!） | L251 | 低〜中 | なおした（I want to see koalas!） |
+| 6 | **まちがった 事実・なぞなぞ**（南極は かがくしゃが すこしの あいだ だけ・ページは あるけど 木では ない） | L1141・L1091 | 中 | なおした（to do research・I have many pages, and I am full of stories.） |
+| 7 | **For example の つかいかた**（I like dogs better. For example, …） | L843（5年の 目あて） | 低〜中 | なおした（They're fun. For example, …） |
+| 8 | ことばの えらび（test music and plants・You bring home germs・My hobby is the piano・The wind broke houses・I'm so proud of you〈ともだちが いう〉） | L270・L688・L788・L795・L984 | 低 | なおした |
+| 9 | 声: 34 文（70 文は おなじ よみの 声を つかう） | .data/tts | — | `disk-guard --min 150 -- tts:generate -- --reserve 20000`（ElevenLabs 447 クレジット・失敗 0・C: いちばん 少ない とき 205 MB）。`loop24-voice-audit` 86,692 こ よめない 0・`.tmp/audit111.mjs` 34 こ 0。のこり（記録の 計算）**176,707** |
+| 10 | しなかった もの | — | — | **L610 Really?**（この レッスンの 目あての 文）・**L1197**（はなしの なかみが わからない）・**L699 Just once**（シミュレーターが「time」の こたえを まつ → Just one time.）・**L188 The third!**・L118・L1160・L140・L157 jelly・conversation.lines（先生の 声と つながる: L936・L1006・L1014・L1019 の lines は のこる） |
+
+テスト: tests/loop111.test.ts（3）・docs/phrasebook.md を つくりなおし。vitest **226 ファイル・4,728／4,728 PASS**（`.tmp/vt105.mjs`。shard 4 の phrasebook だけ 1回め おちて、phrasebook:doc の あと PASS）・tsc OK。
+
+### つぎの ループの さいしょに する こと
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean`（ループ 103〜111）→ verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`。デプロイの あと L7・L193・L422 の 〇〇 の 🔊 と L4・L1019 の かいわが mp3 で なるか。
+- ディスク まちの あいだは: `node .tmp/sel111.mjs consistency`（118）・`kid`（60）・`level`（60）の 1票。
+
 ## ループ 110（2026-12-21）— **ロールプレイの 〇〇 の お手本の 🔊 が「I'm ing.」「I have on Monday.」と よんで いた → 〇〇 を「…」（間）に・声 400 文（本番は まだ）**
 
 C: の あき 225 MB（はじめ）→ 213〜217 MB（ほかの アプリ）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜109 と おなじ）。

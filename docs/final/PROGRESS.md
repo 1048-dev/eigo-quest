@@ -3291,3 +3291,25 @@
 
 ### ほか
 - けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。
+
+## 2026-12-21 改善ループ 111（**ロールプレイの 英語 70 か所を なおし、声を 34 文 つくった・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 214 MB → いちばん 少ない とき 205 MB → おわり 205 MB（ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103〜111 は check:all まち）。
+- 内容レビューの 1票（`node .tmp/find78.mjs 1` → `.tmp/find111.txt`・482 こ）の うち、まだ 見て いない **[en] の しらせ 85 こ** を `.tmp/sel111.mjs en` で ならべ、`.tmp/ctx111.mjs`（いまの 値・おなじ 文の ある ところ・ターンの まえあと・日本語）で 1つずつ きめた。
+- `.tmp/fix99.mjs .tmp/fix111.json --apply` で **70 か所**（ロールプレイ・aiTask の 英語と、それに あわせた 日本語）。例: It's almost lunchtime!・I lost my ball!・Pandas win!・a common mistake・held on to her dream・Oh, I'm sorry!・a Baggage Service agent・I work at the airport・Ask me about the weather!（L130 の はじめの ターン）・L1091 の なぞなぞ・L1141 の 南極。
+- L699 Just once. は run20 の シミュレーターが「How many times」への こたえの 形で ないと いった ので Just one time. に（`.tmp/fix111b.json`）。
+- しなかった: L610（目あての 文）・L1197・L188・conversation.lines（先生の 声と つながる）。
+- stickers:index・phrasebook:doc（docs/phrasebook.md が かわった）。
+- 声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` **34 文**（70 文は おなじ よみの 声・ElevenLabs の character-cost 447・失敗 0）→ のこり（記録の 計算）**176,707**。`loop24-voice-audit` 86,692 こ よめない 0・`.tmp/audit111.mjs` 34 こ 無音・ながさ・音われ 0。
+
+### たしかめた こと
+- tests/loop111.test.ts（3）。tsc OK・vitest **226 ファイル・4,728／4,728 PASS**（`.tmp/vt105.mjs`。phrasebook だけ 1回め おちて phrasebook:doc の あと PASS）。
+- QA・check:all・verify:prod は していない（ディスク）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → `npm run deploy:lean` → verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`。
+- ディスク まちの あいだは `node .tmp/sel111.mjs consistency`（118）・`kid`・`level` の 1票。
+
+### ほか
+- けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。
