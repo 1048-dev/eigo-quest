@@ -106,7 +106,7 @@ export const STEPS: Step[] = [
     extraFail: (log) => { const e = englishLintErrors(log); return e === null ? "数が とれない" : e > 0 ? `error ${e}` : null; },
   },
   { name: "tsc", title: "tsc", timeoutSec: 600, cmd: () => ["npx", "tsc", "--noEmit"], count: tscCount },
-  { name: "vitest", title: "vitest", timeoutSec: 1800, cmd: () => ["npx", "vitest", "run"], count: vitestCount },
+  { name: "vitest", title: "vitest", timeoutSec: 1800, cmd: () => ["npx", "vitest", "run", "--maxWorkers=2"], count: vitestCount }, // ループ 119: 4 つ いじょうだと おもい PC で「Timeout calling onTaskUpdate」（テストは ぜんぶ PASS なのに FAIL）
   {
     name: "build", title: "next build", timeoutSec: 1800, cmd: () => [...NEXT_BUILD], count: buildCount,
     extraFail: (log) => (parseBuildRoutes(log).length ? null : "ページの 表が ない"),
