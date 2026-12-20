@@ -3385,3 +3385,27 @@
 
 ### ほか
 - けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり・声の しらべ〈loop24-voice-audit が じぶんで 立てて とじる〉だけ）。
+
+## 2026-12-21 改善ループ 115（**文の なかで よみが きまらない ことば: Close! → Almost! 10 か所・Nice bow!／Bow! は 声だけ bough・L841 suspect を 名詞に・声 6 文・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 243 MB → おわり 238 MB（ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103〜115 は check:all まち）。
+- ループ 114 の「つぎ」の とおり、heteronym を ふくむ みじかい 英語（4 語 まで）を ぜんぶ さがした（`.tmp/het115.mjs` → `.tmp/het115.txt`・231 文）。
+- なおした（`.tmp/fix115.mjs --apply` ＋ のこりの Close! を 同じ おきかえで）:
+  - ロールプレイの おしい！ の へんじ「Close! …」**10 か所** → **「Almost! …」**（world-04・07・10・14・23・24・25・37 の JSON と scripts/roleplay。roleplay:merge で かわり なし）。
+  - `src/lib/speech/voice.ts` の `cleanForSpeech`: 「Nice／Great／Good／Perfect／Beautiful／Lovely bow」＋句読点 と、文の はじめの「Bow」＋句読点 は 声だけ **bough**（L90・L240・L283・L297・L328）。Bow to …・Take a bow・bow tie は そのまま。先生の segment は asRecorded だけ なので かわらない。
+  - **L841 phonics の suspect**（あやしいと おもう＝動詞）が L742 suspect（ようぎしゃ＝名詞）と おなじ mp3 → L841 の 先生の 文・字幕・teacherScript・tipJa を 名詞の いみ（A person who maybe did something wrong.／わるい ことを したかも しれない ひと・ようぎしゃ）に。
+- しらべて そのまま: They're close! など 文の なかで きまる もの・increase・project・object・subject・progress・contest・desert・minute・refuse（ちがう いみの 1語 mp3 が ない）。wind it up（L548）は 耳で きかないと わからない ので のこした。
+- stickers:index（かわり なし）・phrasebook:doc（Almost!）。
+- 声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` **6 文**（ElevenLabs の character-cost 114・失敗 0）→ のこり（記録の 計算）**175,493**。`loop24-voice-audit --since 2026-12-20T20:45` 1,390 こ よめない 0・`.tmp/audit113.mjs` 40 こ 無音・ながさ・音われ 0。
+
+### たしかめた こと
+- tests/loop115.test.ts（5）。tsc OK・vitest **230 ファイル・4,753／4,753 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）。
+- QA・check:all・verify:prod は していない（ディスク）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → `npm run deploy:lean` → verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`・L994／L450／L690／L64／L297／L841 の 声。
+- ディスク まちの あいだは 5 語 いじょうの 文の heteronym（`.tmp/het115.mjs` の 語数を ひろげる）。
+
+### ほか
+- けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり・声の しらべ〈loop24-voice-audit が じぶんで 立てて とじる〉だけ）。

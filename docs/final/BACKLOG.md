@@ -2,6 +2,30 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 115（2026-12-21）— **文の なかで よみが きまらない heteronym（Close!・Nice bow!・suspect）・声 6 文（本番は まだ）**
+
+C: の あき 243 MB（はじめ）→ 238 MB（おわり）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜114 と おなじ）。
+ループ 114 の「つぎ」の とおり、heteronym を ふくむ **みじかい 英語（4 語 まで）** を ぜんぶの レッスン・本・ちからだめし で さがした（`.tmp/het115.mjs` → `.tmp/het115.txt`・231 文）。そのあと「Close! 」で はじまる ながい 文も ぜんぶ。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **ロールプレイの おしい！「Close! It's an owl!」**: 文の はじめの Close! だけ では ちかい /kloʊs/ か しめる /kloʊz/ か きまらない | L114・L413・L680 ほか ぜんぶで 10 の reply.en（world-04・07・10・14・23・24・25・37） | 中 | なおした（Almost! …。JSON ＋ scripts/roleplay・roleplay:merge で かわり なし） |
+| 2 | **「Nice bow!」「That's right! Nice bow!」**（L283・L297）を リボンの /boʊ/ で よむ おそれ | ロールプレイ reply | 低〜中 | なおした（cleanForSpeech: ほめる ことば ＋ bow ＋ 句読点 → bough。声だけ） |
+| 3 | **1語の 文の Bow!**（Bow! Like this!・Hero pose! Wave! Bow!・Shake hands. Bow.・Perfect! Bow, too!） | L90・L240・L297・L328 | 低〜中 | なおした（文の はじめの Bow ＋ 句読点 → Bough。Bow to …・Take a bow・bow tie は そのまま） |
+| 4 | **L841 phonics の suspect（あやしいと おもう＝動詞 /səˈspekt/）が L742 suspect（ようぎしゃ＝名詞 /ˈsʌspekt/）と おなじ mp3** | L841 phonics・先生の 文・tipJa | 中 | なおした（L841 も 名詞「A person who maybe did something wrong.」・わるい ことを したかも しれない ひと・tipJa ようぎしゃ） |
+| 5 | wind it up（/waɪnd/・L548） | L548 tpr・かいわ | 低 | まだ（文の なかで いみが きまる。耳で きかないと わからない・SILENT） |
+| 6 | They're close!・He's very close!・That was close!・So close! | ロールプレイ | — | しらべた: 文の なかで ちかい と きまる → そのまま |
+| 7 | increase（L953 phonics・ふえる）・project・object・subject・progress・contest・desert・minute・refuse | phonics・vocab | — | しらべた: どれも ほかに ちがう いみの 1語 mp3 が ない → そのまま |
+| 8 | 声: 6 文 | .data/tts | — | `disk-guard --min 150 -- tts:generate -- --reserve 20000`（Shake hands. Bough.・Hero pose! Wave! Bough!・L841 の 先生 など。ElevenLabs 114 クレジット・失敗 0。Almost! の 文は おなじ よみの 声が もう あった）。`loop24-voice-audit --since 2026-12-20T20:45` 1,390 こ よめない 0・`.tmp/audit113.mjs` 40 こ 無音・ながさ・音われ 0。のこり（記録の 計算）**175,493** |
+| 9 | 先生の segment の Bow!（Speed challenge! … Bow!）は asRecorded だけ で cleanForSpeech を とおらない | 先生の 声 | 低 | まだ（スピードチャレンジ の なかで おじぎと わかる。かえると 先生の mp3 が 30 こ いじょう かわる） |
+| 10 | ディスク 238 MB → check:all・デプロイ できない（本番は ループ 102） | — | 高 | オーナーまち |
+
+テスト: tests/loop115.test.ts（5）。vitest **230 ファイル・4,753／4,753 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）・tsc OK。stickers:index（かわり なし）・phrasebook:doc（Almost!）。
+
+### つぎの ループの さいしょに する こと
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean`（ループ 103〜115）→ verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`。デプロイの あと L994・L450・L690・L64・L297・L841 の mp3 も。
+- ディスク まちの あいだは: 5 語 いじょうの 文の heteronym（lead・read の かこけい・live の けいようし など）を `.tmp/het115.mjs` の 語数を ひろげて。
+
 ## ループ 114（2026-12-21）— **おなじ つづりで よみが ちがう ことば（present・record・bow・tear）の 声・声 8 文（本番は まだ）**
 
 C: の あき 246 MB（はじめ）→ 244 MB（おわり）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜113 と おなじ）。
