@@ -57,7 +57,7 @@ export const WORLD_20: LessonRolePlay[] = [
 
   L(573, "haru", [
     T("Let's practice saying no kindly. Do you want to go fishing this afternoon?", "やさしく ことわる れんしゅうを しよう。きょうの ごご、つりに いかない？", [
-      ["I'd love to, but I have to help my mom.", "いきたいけど、ママの てつだいを しなきゃ いけないの。", "That's OK. Maybe next time!", "だいじょうぶ。また こんどね！"],
+      ["I'd love to, but I have to help my mom.", "いきたいけど、おかあさんの てつだいを しなきゃ いけないの。", "That's OK. Maybe next time!", "だいじょうぶ。また こんどね！"],
       ["I'd love to, but I have homework.", "いきたいけど、しゅくだいが あるの。", "That's OK! Homework first!", "だいじょうぶ！ しゅくだいが さき だね！"],
       ["I'd love to, but I have 〇〇.", "いきたいけど、〇〇 が あるの。", "That's OK! Thanks for telling me.", "だいじょうぶ！ おしえて くれて ありがとう。"],
     ]),
@@ -76,7 +76,7 @@ export const WORLD_20: LessonRolePlay[] = [
     T("One more! Do you want to eat ten bananas with me?", "もう 1つ！ ぼくと バナナを 10ぽん たべない？", [
       ["I'd love to, but I'm full!", "たべたいけど、おなかが いっぱい！", "Ha ha! OK, maybe next time!", "あはは！ わかった、また こんどね！"],
       ["No, thank you! Ten is too many!", "ううん、いらない！ 10ぽんは おおすぎるよ！", "Ha ha! You're right!", "あはは！ そうだね！"],
-      ["No, sorry, I can't. Maybe next time!", "ううん、ごめんね、むり。また こんどね！", "Ha ha! That's OK!", "あはは！ だいじょうぶ！"],
+      ["No, sorry, I can't. Maybe next time!", "ううん、ごめんね、たべられないの。また こんどね！", "Ha ha! That's OK!", "あはは！ だいじょうぶ！"],
     ]),
   ], ["You can say no so kindly now!", "これで やさしく ことわれるね！"]),
 
@@ -124,7 +124,7 @@ export const WORLD_20: LessonRolePlay[] = [
       ["We hope to see you there!", "あえるのを たのしみに しています！", "Perfect! That's so nice!", "ばっちり！ すごく すてき！"],
       ["Please come and dance with us!", "いっしょに おどりに きてね！", "Fun! Everyone loves dancing!", "たのしそう！ みんな おどるの だいすき！"],
     ]),
-    T("I drew lanterns and the moon. Let's give this card to the fisherman! What do we say?", "ランタンと つきを かいたよ。この カードを りょうしさんに わたそう！ なんて いう？", [
+    T("I drew lanterns and the moon. Let's give this card to the fisherman! What do we say?", "ちょうちんと つきを かいたよ。この カードを りょうしさんに わたそう！ なんて いう？", [
       ["Please come to our festival on Saturday!", "どようびの おまつりに きてね！", "He's smiling! He said yes!", "にこにこ してる！ いくって！"],
       ["This is for you! We hope to see you there!", "これ、どうぞ！ あえるのを たのしみに してるね！", "He's so happy! He'll come!", "すごく よろこんでる！ きて くれるって！"],
     ]),
@@ -377,7 +377,7 @@ export const WORLD_20: LessonRolePlay[] = [
 
   L(586, "riko", [
     T("The dance is on Saturday. But will it rain? What should we do?", "おどりは どようびだよ。でも あめが ふるかな？ どう したら いい？", [
-      ["Let's check the weather.", "てんきを しらべよう。", "Good idea! Oh no, it says rain.", "いい かんがえ！ あっ、あめ だって。"],
+      ["Let's check the weather.", "てんきを たしかめよう。", "Good idea! Oh no, it says rain.", "いい かんがえ！ あっ、あめ だって。"],
       ["Let's look at the weather report!", "てんきよほうを みよう！", "OK! Oh no, it says rain.", "うん！ あっ、あめ だって。"],
     ]),
     T("But the dance is on the beach! What can we do?", "でも おどりは はまべ なのに！ どう する？", [
@@ -553,7 +553,7 @@ export const WORLD_20: LessonRolePlay[] = [
     ]),
     T("Do you think you will be taller?", "せが たかく なると おもう？", [
       ["Yes! I think I will be taller.", "うん！ せが たかく なると おもう。", "Me too! We'll grow a lot!", "ぼくも！ すごく のびるよね！"],
-      ["I think I will be much taller!", "ずっと たかく なると おもう！", "Ha ha! Like a giraffe!", "あはは！ キリン みたいに！"],
+      ["I think I will be much taller!", "ずっと せが たかく なると おもう！", "Ha ha! Like a giraffe!", "あはは！ キリン みたいに！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
       ["What are you going to do?", "なにを する つもり？", "I'm going to learn the drums!", "たいこを ならう つもり！"],
@@ -608,7 +608,7 @@ export const WORLD_20: LessonRolePlay[] = [
       ["You should wear a hat.", "ぼうしを かぶった ほうが いいよ。", "OK! My big hat!", "わかった！ おおきい ぼうし！"],
     ]),
     T("What if I get lost?", "もし まいごに なったら？", [
-      ["You should stay in one place.", "1つの ばしょで まって いた ほうが いいよ。", "OK! And wait for my friends.", "わかった！ ともだちを まつね。"],
+      ["You should stay in one place.", "うごかないで、その ばしょで まって いた ほうが いいよ。", "OK! And wait for my friends.", "わかった！ ともだちを まつね。"],
       ["You have to find a festival helper.", "おまつりの スタッフを さがさなきゃ いけないよ。", "Good! Helpers are kind!", "いいね！ スタッフの ひとは やさしいもんね！"],
     ]),
     T("What about trash?", "ゴミは どう する？", [

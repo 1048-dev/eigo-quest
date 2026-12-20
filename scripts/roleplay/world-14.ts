@@ -306,7 +306,7 @@ export const WORLD_14: LessonRolePlay[] = [
       ["Mix it well with a spoon.", "スプーンで よく まぜて。", "OK! Mix, mix, mix!", "わかった！ まぜ、まぜ、まぜ！"],
     ]),
     T("Then what?", "それから？", [
-      ["Then add some salt. Just a little.", "それから、しおを すこし くわえて。", "Salt? In pancakes? OK!", "しお？ パンケーキに？ わかった！"],
+      ["Then add some salt. Just a little.", "それから、しおを すこし いれて。", "Salt? In pancakes? OK!", "しお？ パンケーキに？ わかった！"],
       ["Then add some sugar.", "それから、さとうを くわえて。", "Yum! Sweet pancakes!", "おいしそう！ あまい パンケーキ！"],
     ]),
     T("My arm is tired! Can I stop?", "うでが つかれた！ やめても いい？", [
@@ -314,9 +314,9 @@ export const WORLD_14: LessonRolePlay[] = [
       ["Let's take turns. I'll mix!", "こうたいしよう。わたしが まぜる！", "Thanks! You're a good friend!", "ありがとう！ やさしいね！"],
     ]),
     T("It's all mixed! What else can we add?", "まぜおわった！ ほかに なにを いれようか？", [
-      ["Then add some chocolate chips!", "それから、チョコチップを くわえて！", "Yum! Chocolate pancakes!", "おいしそう！ チョコの パンケーキ！"],
+      ["Then add some chocolate chips!", "それから、チョコチップを いれて！", "Yum! Chocolate pancakes!", "おいしそう！ チョコの パンケーキ！"],
       ["Put in some blueberries!", "ブルーベリーを いれて！", "Great idea! Berry pancakes!", "いい かんがえ！ ベリーの パンケーキ！"],
-      ["Then add some 〇〇!", "それから、〇〇 を くわえて！", "Sounds yummy!", "おいしそう！"],
+      ["Then add some 〇〇!", "それから、〇〇 を いれて！", "Sounds yummy!", "おいしそう！"],
     ]),
   ], ["Let's cook them now! I can't wait!", "さあ、やこう！ まちきれない！"]),
 
@@ -437,9 +437,9 @@ export const WORLD_14: LessonRolePlay[] = [
       ["Does it have milk in it?", "ぎゅうにゅうは はいってる？", "No, it doesn't!", "ううん、はいって ないよ！"],
     ]),
     T("And what would you like to drink?", "のみものは なにに する？", [
-      ["Orange juice, please.", "オレンジジュースを ください。", "OK! Coming right up!", "かしこまりました！ すぐ もって くるね！"],
+      ["Orange juice, please.", "オレンジジュースを ください。", "OK! Coming right up!", "わかった！ すぐ もって くるね！"],
       ["Water, please.", "おみずを ください。", "Sure! Coming right up!", "いいよ！ すぐ もって くるね！"],
-      ["I'd like 〇〇, please.", "〇〇 を ください。", "OK! Coming right up!", "かしこまりました！ すぐ もって くるね！"],
+      ["I'd like 〇〇, please.", "〇〇 を ください。", "OK! Coming right up!", "わかった！ すぐ もって くるね！"],
     ]),
   ], ["Here's your food! Enjoy!", "おまたせ しました！ めしあがれ！"]),
 
@@ -558,7 +558,7 @@ export const WORLD_14: LessonRolePlay[] = [
     ]),
     T("Let's check more boxes. Ask me again!", "もっと はこを しらべよう。また きいて！", [
       ["Where does this rice come from?", "この おこめは どこから きたの？", "It comes from a farm in the north.", "きたの のうじょうから きたんだ。"],
-      ["Where do these oranges come from?", "この オレンジは どこから きたの？", "They come from warm places, too!", "あたたかい ところから きたんだよ！"],
+      ["Where do these oranges come from?", "この オレンジは どこから きたの？", "They come from warm places, too!", "これも あたたかい ところから きたんだよ！"],
     ]),
     T("How many boxes are there? Thirteen or thirty?", "はこは いくつ ある？ 13？ それとも 30？", [
       ["Thirty! I counted them all.", "30！ ぜんぶ かぞえたよ。", "Wow! Thirty boxes!", "わあ！ 30はこ！"],

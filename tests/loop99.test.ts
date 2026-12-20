@@ -75,6 +75,23 @@ describe("1年の ロールプレイの 日本語（ループ 99）", () => {
     expect(w(13)).toContain("はい、すきです。ねこを 5ひき かっています！");
   });
 
+  it("3年（L403〜L597）: かたい 日本語・ならった 訳と ちがう もの", () => {
+    const t14 = w(14), t15 = w(15), t17 = w(17), t19 = w(19), t20 = w(20);
+    expect(t14).not.toContain("しおを すこし くわえて");
+    expect(t14).toContain("それから、しおを すこし いれて。");
+    expect(t14).toContain("いちばは きょうが さいご。");
+    expect(t15).toContain("なんにんかの 人が こうえんを そうじしています。");
+    expect(t15).toContain("ながめの ことばの おわりの y は「イー」");
+    expect(t17).toContain("スターフォール てんきよほうです。");
+    expect(t17).toContain("one（ひとつ）と won（しあいに かった）");
+    expect(t19).toContain("それから、ネジを まいて。");
+    expect(t19).toContain("まず、サイコロを ふらなきゃ いけないよ。");
+    expect(t20).toContain("いきたいけど、おかあさんの てつだいを しなきゃ いけないの。");
+    expect(t20).toContain("らいねんも バナナが すきで いる つもりです！");
+    expect(rp(14)).toContain("それから、チョコチップを いれて！");
+    expect(rp(19)).toContain("はい！ この かなづちを つかっても いいですか？");
+  });
+
   it("クラクションの「ブッブー」は アプリ ぜんたいで おなじ なので のこす（L104）", () => {
     expect(w(4)).toContain("\"きいて！ ブッブー！ なんだろう？\"");
   });

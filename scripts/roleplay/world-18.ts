@@ -94,7 +94,7 @@ export const WORLD_18: LessonRolePlay[] = [
       ["Maybe! He's very small.", "たぶん！ とても ちいさいもん。", "I think so! He's so light!", "わたしも そう おもう！ すごく かるいの！"],
     ]),
     T("Look! The biggest picture! It's a blue whale. What do you think?", "みて！ いちばん おおきな え！ シロナガスクジラだよ。どう おもう？", [
-      ["It's heavier than an elephant!", "ゾウより おもいよ！", "Yes! It's the heaviest animal!", "そう！ いちばん おもい どうぶつ なの！"],
+      ["It's heavier than an elephant!", "ぞうより おもいよ！", "Yes! It's the heaviest animal!", "そう！ いちばん おもい どうぶつ なの！"],
       ["Wow! It's so big and heavy!", "わあ！ すごく おおきくて おもそう！", "Yes! It's heavier than many elephants!", "そう！ ぞう なんとう ぶんよりも おもいの！"],
     ]),
   ], ["The museum is so much fun!", "はくぶつかんって すごく たのしいね！"]),
@@ -200,7 +200,7 @@ export const WORLD_18: LessonRolePlay[] = [
   ], ["Fruit picking is so fun!", "くだものがりって すごく たのしいね！"]),
 
   L(519, "kiko", [
-    T("Let's talk over dinner. Which do you like better, summer or winter?", "ばんごはんを たべながら はなそう。なつと ふゆ、どっちが すき？", [
+    T("Let's talk over dinner. Which do you like better, summer or winter?", "ゆうごはんを たべながら はなそう。なつと ふゆ、どっちが すき？", [
       ["I like summer better. I can swim!", "なつの ほうが すき。およげるもん！", "Swimming is so fun!", "すいえいって すごく たのしいよね！"],
       ["I like winter better. Snow is pretty!", "ふゆの ほうが すき。ゆきが きれい！", "I love snow, too!", "わたしも ゆき だいすき！"],
     ]),

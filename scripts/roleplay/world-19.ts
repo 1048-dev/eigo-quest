@@ -139,7 +139,7 @@ export const WORLD_19: LessonRolePlay[] = [
       ["Then, fold the corners down.", "それから、かどを したに おって。", "OK! Now it looks pointy!", "よし！ さきが とがったよ！"],
       ["Next, fold the corners to the middle.", "つぎに、かどを まんなかに むけて おって。", "OK! Now it has a point!", "よし！ さきが とがったね！"],
     ]),
-    T("Then, I fold the wings. Like this?", "それから、はねを おるね。こんな かんじ？", [
+    T("Then, I fold the wings. Like this?", "それから、つばさを おるね。こんな かんじ？", [
       ["Yes, that's right!", "うん、あってるよ！", "Yay! My plane is ready!", "やった！ ひこうきが できた！"],
       ["Yes! Nice wings!", "うん！ いい はね！", "Thanks! It's ready!", "ありがとう！ できたよ！"],
     ]),
@@ -182,7 +182,7 @@ export const WORLD_19: LessonRolePlay[] = [
       ["First, put the gears in here.", "まず、ここに はぐるまを いれて。", "OK! Right here! Click!", "よし！ ここだね！ カチッ！"],
     ]),
     T("Next, I put the spring in. What do we do then?", "つぎに、ばねを いれたよ。それから どう する？", [
-      ["Then, wind it up.", "それから、ねじを まいて。", "OK! Turn, turn, turn...", "よし！ まわして、まわして、まわして…"],
+      ["Then, wind it up.", "それから、ネジを まいて。", "OK! Turn, turn, turn...", "よし！ まわして、まわして、まわして…"],
       ["Then, turn the key three times!", "それから、かぎを 3かい まわして！", "OK! One, two, three!", "よし！ 1、2、3！"],
     ]),
     T("It's ready! What's the last step?", "じゅんび できた！ さいごの ステップは？", [
@@ -200,7 +200,7 @@ export const WORLD_19: LessonRolePlay[] = [
   ], ["Great teamwork! Our doll works!", "すてきな チームワーク！ にんぎょうが うごいたね！"]),
 
   L(549, "haru", [
-    T("I turned the key on my car and let it go. But it's not moving! What happened?", "くるまの ねじを まいて てを はなしたんだ。でも うごかない！ どう なったの？", [
+    T("I turned the key on my car and let it go. But it's not moving! What happened?", "くるまの ネジを まいて てを はなしたんだ。でも うごかない！ どう なったの？", [
       ["It didn't work.", "うまく いかなかったね。", "Yeah... I'm so sad.", "うん… すごく かなしい。"],
       ["Oh no! The car is stuck!", "あらら！ くるまが うごかないね！", "Yes, it's stuck. I'm sad.", "うん、うごかない。かなしいな。"],
     ]),
@@ -321,9 +321,9 @@ export const WORLD_19: LessonRolePlay[] = [
 
   L(554, "riko", [
     T("Let's pretend I'm the workshop master. These are my tools. Do you need anything?", "わたしが こうぼうの おやかたの ふりを するね。これは わたしの どうぐ。なにか いる？", [
-      ["Yes! May I use this hammer?", "うん！ この かなづちを つかっても いいですか？", "Sure!", "いいよ！"],
-      ["Yes, please. May I use this saw?", "うん、おねがい。この のこぎりを つかっても いいですか？", "Of course!", "もちろん！"],
-      ["Yes! May I use this 〇〇?", "うん！ この 〇〇 を つかっても いいですか？", "OK!", "いいよ！"],
+      ["Yes! May I use this hammer?", "はい！ この かなづちを つかっても いいですか？", "Sure!", "いいよ！"],
+      ["Yes, please. May I use this saw?", "はい、おねがいします。この のこぎりを つかっても いいですか？", "Of course!", "もちろん！"],
+      ["Yes! May I use this 〇〇?", "はい！ この 〇〇 を つかっても いいですか？", "OK!", "いいよ！"],
     ]),
     T("Be careful with it. Here you are.", "きを つけてね。はい、どうぞ。", [
       ["Thank you!", "ありがとう！", "You're welcome!", "どういたしまして！"],
@@ -381,7 +381,7 @@ export const WORLD_19: LessonRolePlay[] = [
       ["You should sleep a little.", "すこし ねた ほうが いいよ。", "A little nap! Good idea!", "ちょっと おひるね！ いい かんがえ！"],
     ]),
     T("But I want to finish my toy tonight!", "でも こんや おもちゃを しあげたいんだ！", [
-      ["You shouldn't work too late.", "おそくまで はたらかない ほうが いいよ。", "OK, you're right. I can finish it tomorrow.", "うん、そうだね。あした しあげれば いいね。"],
+      ["You shouldn't work too late.", "おそくまで さぎょう しない ほうが いいよ。", "OK, you're right. I can finish it tomorrow.", "うん、そうだね。あした しあげれば いいね。"],
       ["You shouldn't stay up late.", "よふかし しない ほうが いいよ。", "OK. I'll finish it tomorrow.", "わかった。あした しあげるね。"],
     ]),
     T("My throat is dry, too!", "のども からからだよ！", [

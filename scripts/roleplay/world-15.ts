@@ -408,7 +408,7 @@ export const WORLD_15: LessonRolePlay[] = [
     ]),
     T("Now, what's on the right?", "じゃあ、みぎには なにが ある？", [
       ["On the right, they're eating lunch.", "みぎでは、みんなが おひるを たべてる。", "Yum! I'm hungry now!", "おいしそう！ おなかが すいてきた！"],
-      ["On the right, people are playing music.", "みぎでは、ひとたちが えんそう してる。", "Nice! A festival band!", "いいね！ おまつりの バンド！"],
+      ["On the right, people are playing music.", "みぎでは、みんなが えんそう してる。", "Nice! A festival band!", "いいね！ おまつりの バンド！"],
     ]),
     T("Oh! Where is Birimo in the picture?", "あれ！ えの なかの ビリモは どこ？", [
       ["He's not in the picture!", "えの なかに いないよ！", "Ha ha! Maybe he's hiding!", "あはは！ かくれてる のかも！"],
@@ -487,7 +487,7 @@ export const WORLD_15: LessonRolePlay[] = [
       ["Thank you for listening!", "きいて くれて ありがとう！", "Clap, clap! Wonderful!", "パチパチ！ すばらしい！"],
       ["That's my picture. Thank you!", "これが わたしの えです。ありがとう！", "Great job! Clap, clap!", "よく できました！ パチパチ！"],
     ]),
-  ], ["Everyone loved your picture!", "みんな きみの えが だいすき だって！"]),
+  ], ["Everyone loved your picture!", "みんな きみの えが だいすきに なったよ！"]),
 
   L(441, "riko", [
     T("Oh no! Look outside. How's the weather?", "あーあ！ そとを みて。てんきは どう？", [
@@ -701,7 +701,7 @@ export const WORLD_15: LessonRolePlay[] = [
     ]),
     T("Look! The feather is pointing at the map! What do you think?", "みて！ はねが ちずを さしてる！ どう おもう？", [
       ["I think it's a new adventure!", "あたらしい ぼうけんだと おもう！", "Yes! I'm so excited!", "うん！ わくわく する！"],
-      ["It's showing a new place!", "あたらしい ばしょを しめしてる！", "Yes! Let's look at the map!", "うん！ ちずを みよう！"],
+      ["It's showing a new place!", "あたらしい ばしょを おしえてる！", "Yes! Let's look at the map!", "うん！ ちずを みよう！"],
     ]),
     T("Our time here is almost over. How was it?", "ここで すごす じかんも もう すぐ おわり。どう だった？", [
       ["This was so much fun!", "すごく たのしかった！", "Me too! I loved it!", "わたしも！ だいすき だった！"],

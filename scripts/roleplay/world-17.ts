@@ -532,8 +532,8 @@ export const WORLD_17: LessonRolePlay[] = [
       ["Let's call it 〇〇.", "〇〇 って よぼう。", "What a nice name!", "すてきな なまえ！"],
     ]),
     T("I connected these five stars. Ask me about it!", "わたしは この 5つの ほしを つないだよ。きいてみて！", [
-      ["What does it look like?", "なにに みえるの？", "It looks like a cat! A happy cat!", "ネコに みえるの！ にこにこの ネコ！"],
-      ["Is it an animal?", "どうぶつ？", "Yes! It's a cat! A happy cat!", "うん！ ネコ だよ！ にこにこの ネコ！"],
+      ["What does it look like?", "なにに みえるの？", "It looks like a cat! A happy cat!", "ねこに みえるの！ しあわせな ねこ！"],
+      ["Is it an animal?", "どうぶつ？", "Yes! It's a cat! A happy cat!", "うん！ ねこ だよ！ しあわせな ねこ！"],
     ]),
     T("What should I call it?", "なんて なまえに しよう？", [
       ["Let's call it the Happy Cat!", "しあわせ ねこ って よぼう！", "Yes! I love that name!", "うん！ その なまえ だいすき！"],

@@ -148,7 +148,7 @@ export const WORLD_16: LessonRolePlay[] = [
     ]),
     T("The bell sounded beautiful! What was your favorite part?", "かねの おと、きれい だったね！ きみの いちばん すきな ところは？", [
       ["We sang together. It was fun!", "みんなで うたった こと。たのしかった！", "Me too! Singing together is the best!", "わたしも！ みんなで うたうのが さいこう！"],
-      ["I liked the stars.", "ほしが よかった。", "Yes! There were so many stars!", "そう！ ほしが たくさん あったね！"],
+      ["I liked the stars.", "ほしが きれい だった。", "Yes! There were so many stars!", "そう！ ほしが たくさん あったね！"],
     ]),
   ], ["Let's sing again tonight!", "こんやも また うたおうね！"]),
 
