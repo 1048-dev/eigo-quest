@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "calls": 81,
+  "calls": 98,
   "tries": {
     "emma-happy": 1,
     "emma-surprised": 1,
@@ -82,7 +82,20 @@
     "emma-happy-m-e": 1,
     "emma-happy-m-o": 1,
     "emma-happy-m-u": 1,
-    "emma-happy-m-f": 1
+    "emma-happy-m-f": 1,
+    "mouthcard-rest": 1,
+    "mouthcard-th": 1,
+    "mouthcard-f": 2,
+    "mouthcard-l": 3,
+    "mouthcard-r": 1,
+    "mouthcard-s": 1,
+    "mouthcard-sh": 1,
+    "mouthcard-ae": 1,
+    "mouthcard-a": 1,
+    "mouthcard-uh": 1,
+    "mouthcard-w": 1,
+    "mouthcard-y": 2,
+    "mouthcard-b": 1
   },
   "chosen": {},
   "errors": [],

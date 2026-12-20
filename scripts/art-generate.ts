@@ -178,6 +178,8 @@ function buildJobs(p: Prompts): Job[] {
       let aspectRatio: Job["aspectRatio"] = "1:1";
       let cands = 0;
       let ref: string | undefined;
+      // 改善ループ 117: [nocut] = 全身・白い 背景の きまり文を 入れない（フォニックスの 口の アップ など）
+      let nocut = false;
       for (;;) {
         const m = text.match(/^\[([^\]]+)\]\s*/);
         if (!m) break;
@@ -185,10 +187,14 @@ function buildJobs(p: Prompts): Job[] {
         if (/^(1:1|3:4|4:3|16:9)$/.test(tag)) aspectRatio = tag as Job["aspectRatio"];
         else if (/^c\d$/.test(tag)) cands = Number(tag.slice(1));
         else if (tag.startsWith("ref=")) ref = tag.slice(4);
+        else if (tag === "nocut") nocut = true;
         else break;
         text = text.slice(m[0].length);
       }
-      const prompt = ref ? `${need("shared", "reference")} ${text} ${style} ${cutout}` : `${style} ${cutout} ${text}`;
+      const closeRef = "Use the attached image as the character reference: exactly the same character, same face, same skin tone, same lip color and the same rendering style.";
+      const prompt = nocut
+        ? (ref ? `${closeRef} ${text} ${style}` : `${style} ${text}`)
+        : ref ? `${need("shared", "reference")} ${text} ${style} ${cutout}` : `${style} ${cutout} ${text}`;
       if (cands) {
         for (let c = 1; c <= cands; c++) jobs.push({ key: `${key}.c${c}`, group: "characters", prompt, aspectRatio, big: false, candidateOf: key });
       } else {

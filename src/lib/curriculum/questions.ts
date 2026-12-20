@@ -1074,7 +1074,7 @@ export type LessonStep =
   | { kind: "flashcards"; minutes: number; itemIds: string[]; game?: CardGame; findIds?: string[] }
   | { kind: "tpr"; minutes: number; itemIds: string[]; game?: TprGame }
   /** examples: フォーカスごとの ボタンの おてほん（focus と おなじ 順。run8: ブラウザに ワールドごとの 表を のせない ため ここで 作る）。spoken: words の 読み上げ（run10） */
-  | { kind: "phonics"; minutes: number; focus: string[]; words: string[]; tipJa: string; examples?: string[]; spoken?: string[] }
+  | { kind: "phonics"; minutes: number; focus: string[]; words: string[]; tipJa: string; examples?: string[]; spoken?: string[]; sounds?: string[] }
   /**
    * run19 P1: mode = その回の 学年の 段階での「かく」かわりの れんしゅう
    *  - listen（1・2年）: 「おとで えらぼう」— 日本語の いみを 見て、🔊で きいて あう 英文を えらぶ（listen）。タイプなし
@@ -1225,7 +1225,7 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): Less
     { kind: "teacher_video", minutes: 3, script: lesson.teacherScript, ...withTeacherVideo(lesson.lessonNo) },
     flashcardStep([...ids("COMMAND"), ...ids("WORD")], items, variety.cards),
     { kind: "tpr", minutes: 4, itemIds: ids("COMMAND"), ...(variety.tpr === "emma_says" && ids("COMMAND").length >= 2 ? { game: "emma_says" as const } : {}) },
-    { kind: "phonics", minutes: 5, focus: lesson.phonics.focus, words: lesson.phonics.words, tipJa: lesson.phonics.tipJa,
+    { kind: "phonics", minutes: 5, focus: lesson.phonics.focus, words: lesson.phonics.words, tipJa: lesson.phonics.tipJa, sounds: lesson.phonics.sounds,
       examples: lesson.phonics.focus.map((f) => focusExampleWord(f, lesson.phonics.words)),
       // run10: ことばの ボタンで 読み上げる 文字（数・年号は 英語の 読みかた。words と おなじ 順）
       spoken: lesson.phonics.words.map((w) => spokenPhonicsWord(w, lesson.phonics.focus, lesson.phonics.words)) },

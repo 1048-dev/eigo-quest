@@ -9,6 +9,8 @@ import { audioKeyOf, speechAfterAnswer, toPublic } from "@/lib/curriculum/public
 import type { PassageLine, PassageMode, PassageQuestion } from "@/lib/curriculum/passage";
 import { canPicture } from "@/lib/curriculum/emoji";
 import { focusExampleWord, focusLabel, phonicsWordClass } from "@/lib/curriculum/phonicsButtons";
+import { mouthCardsFor } from "@/lib/phonics/mouthCards";
+import { MouthCard } from "@/components/lesson/MouthCard";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { playItemAudio, prefetchSpeech, speak, stopSpeech } from "@/lib/speech/tts";
 import { QuestionView, type AnswerEvent } from "@/components/test/QuestionView";
@@ -124,7 +126,9 @@ export function TprDrill({ items, actions, onDone, initial, older = false }: { i
 // 4. フォニックス（文字と音・ブレンディング）
 // ---------------------------------------------------------------------------
 /** examples: サーバー（または おためしで ワールドを 読んだ あと）が 作った おてほん。なければ ブラウザの 基本の きまりで さがす */
-export function Phonics({ focus, words, tipJa, examples, spoken, onDone, initial }: { focus: string[]; words: string[]; tipJa: string; examples?: string[]; spoken?: string[]; onDone: Done; initial?: { lit?: { word: string; n: number } } }) {
+export function Phonics({ focus, words, tipJa, examples, spoken, sounds, onDone, initial }: { focus: string[]; words: string[]; tipJa: string; examples?: string[]; spoken?: string[]; sounds?: string[]; onDone: Done; initial?: { lit?: { word: string; n: number } } }) {
+  // 改善ループ 117: 口の カード（正面の アップ ＋ よこから の 図・ひらがなの ヒント）。むずかしい 音 だけ・多くて 2 まい
+  const cards = mouthCardsFor(focus, sounds);
   const [lit, setLit] = useState<{ word: string; n: number } | null>(initial?.lit ?? null);
   // 文字の なまえ（シー・エー・ティー）は 読まない。もじを じゅんばんに 光らせてから、ことばを ゆっくり → ふつうの はやさで
   // run10: 数・年号は spoken（英語の 読みかた。1600 → sixteen hundred）で 読む
@@ -148,6 +152,11 @@ export function Phonics({ focus, words, tipJa, examples, spoken, onDone, initial
   return (
     <div className="card p-6">
       <p className="rounded-xl bg-[var(--bg)] p-3 text-sm">💡 {tipJa}</p>
+      {cards.length > 0 && (
+        <div className={`mt-4 grid gap-3 ${cards.length > 1 ? "sm:grid-cols-2" : ""}`}>
+          {cards.map((c) => <MouthCard key={c.key} card={c} />)}
+        </div>
+      )}
       <div className="mt-4 flex flex-wrap justify-center gap-3">
         {focus.map((f, i) => {
           const label = focusLabel(f);

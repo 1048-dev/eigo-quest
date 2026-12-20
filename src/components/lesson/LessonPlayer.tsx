@@ -309,7 +309,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
       {s.kind === "tpr" && (s.game === "emma_says"
         ? <EmmaSays items={byIds(s.itemIds)} lessonNo={lesson.lessonNo} actions={Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]))} onDone={next} />
         : <TprDrill items={byIds(s.itemIds)} actions={Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]))} onDone={next} older={older} />)}
-      {s.kind === "phonics" && <Phonics focus={s.focus} words={s.words} tipJa={s.tipJa} examples={s.examples} spoken={s.spoken} onDone={next} />}
+      {s.kind === "phonics" && <Phonics focus={s.focus} words={s.words} tipJa={s.tipJa} examples={s.examples} spoken={s.spoken} sounds={s.sounds} onDone={next} />}
       {s.kind === "school_expressions" && <SchoolExpressions items={byIds(s.itemIds)} testPoints={s.testPoints} mode={s.mode} listen={s.listen} writeItems={byIds(s.wordItemIds)} onDone={next} />}
       {s.kind === "passage" && <PassageReading mode={s.mode} lines={s.lines} questions={s.questions} onDone={next} />}
       {s.kind === "pronunciation" &&<Pronunciation items={byIds(s.itemIds)} onDone={next} />}

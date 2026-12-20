@@ -15,6 +15,9 @@ import { emmaMouthShape, hasEmmaMouth, MOUTH_SILENT, MOUTH_SOFT } from "@/lib/te
 import { emmaPosePool, pickEmmaPose, type EmmaPhotoPose } from "@/lib/teacher/emmaPose";
 import { envelopeFromSamples, levelAt } from "@/lib/speech/audioEnvelope";
 import { EmmaPhoto } from "@/components/teacher/EmmaAnimated";
+import { Phonics } from "@/components/lesson/LessonSteps";
+import { MOUTH_CARDS, mouthCardsFor } from "@/lib/phonics/mouthCards";
+import { buildLessonFlow } from "@/lib/curriculum/questions";
 
 const ROOT = process.cwd();
 const MOUTH = path.join(ROOT, "public", "art", "characters", "mouth");
@@ -105,6 +108,72 @@ describe("改善ループ 117: 口の かたちを えらぶ", () => {
     }
     expect(env).toContain("OfflineAudioContext");
     expect(player).toContain("loadEnvelope(url)");
+  });
+});
+
+describe("改善ループ 117: フォニックスの 口の カード（D）", () => {
+  const cardsOf = (n: number) => { const p = getLesson(n)!.phonics; return mouthCardsFor(p.focus, p.sounds).map((c) => c.key); };
+
+  it("レッスンの 音で えらぶ（多くて 2 まい・ふりかえりの 多い focus は 出さない）", () => {
+    expect(cardsOf(1)).toEqual(["s", "ae"]);
+    expect(cardsOf(71)).toEqual(["th"]);
+    expect(cardsOf(72)).toEqual(["dh"]);
+    expect(cardsOf(74)).toEqual(["th", "dh"]);
+    expect(cardsOf(16)).toEqual(["r"]);
+    expect(cardsOf(21)).toEqual(["l"]);
+    expect(cardsOf(86)).toEqual(["sh"]); // ch は カード なし
+    expect(cardsOf(30)).toEqual([]); // 26 の 音の ふりかえり
+    expect(cardsOf(441)).toEqual([]); // おわりの y（/i/）は ちがう 音
+    let n = 0;
+    for (let i = 1; i <= 1200; i++) if (cardsOf(i).length) n++;
+    expect(n).toBeGreaterThanOrEqual(50);
+  });
+
+  it("正面の 絵が ある・小さい・ヒントは ひらがな（漢字 なし）", () => {
+    for (const c of Object.values(MOUTH_CARDS)) {
+      for (const f of c.frontFrames) {
+        const file = path.join(ROOT, "public", "art", "phonics", "mouth", `${f}.webp`);
+        expect(existsSync(file), file).toBe(true);
+        expect(statSync(file).size).toBeLessThan(12000);
+      }
+      expect(c.hintJa, c.key).not.toMatch(/[一-龯]/);
+      expect(c.hintJa.length).toBeLessThan(50);
+    }
+  });
+
+  it("よこの 図の 数が 音の きまりに あう（アメリカ英語）", () => {
+    const end = (k: keyof typeof MOUTH_CARDS) => MOUTH_CARDS[k].sideFrames[1];
+    expect(end("th").tip[0]).toBeGreaterThan(87); // した の さきが はの まえ
+    expect(end("dh")).toEqual(end("th"));
+    expect(end("f").lipTeeth && end("v").lipTeeth).toBe(true);
+    expect(Math.hypot(end("l").tip[0] - 80, end("l").tip[1] - 56)).toBeLessThan(2); // うえの はの うら
+    expect(end("r").curl).toBe(true);
+    expect(end("r").tip[0]).toBeLessThan(end("l").tip[0]); // r は どこにも つけない（おく）
+    expect(end("sh").round).toBeGreaterThan(end("s").round);
+    expect(end("w").round).toBe(1);
+    expect(end("a").jaw).toBeGreaterThan(end("uh").jaw);
+    expect(end("ae").jaw).toBeGreaterThan(end("uh").jaw);
+    expect(end("a").body[0]).toBeLessThan(end("ae").body[0]); // /ɑ/ は おく・/æ/ は まえ
+    expect(end("y").body[1]).toBeLessThan(end("ae").body[1]); // /j/ は たかい
+    expect(MOUTH_CARDS.b.sideFrames[0].closed && MOUTH_CARDS.p.sideFrames[0].closed).toBe(true);
+    expect([MOUTH_CARDS.b.voiced, MOUTH_CARDS.p.voiced, MOUTH_CARDS.th.voiced, MOUTH_CARDS.dh.voiced, MOUTH_CARDS.s.voiced, MOUTH_CARDS.v.voiced]).toEqual([true, false, false, true, false, true]);
+  });
+
+  it("Phonics の ステップに カードが 出る（L74: 2 まい・L30: なし）・うごきを へらす CSS", () => {
+    const p74 = getLesson(74)!.phonics;
+    const html = renderToStaticMarkup(createElement(Phonics, { focus: p74.focus, words: p74.words, tipJa: p74.tipJa, sounds: p74.sounds, onDone: () => {} }));
+    expect(html.match(/data-testid="mouth-card"/g)?.length).toBe(2);
+    expect(html).toContain("/art/phonics/mouth/th.webp");
+    const p30 = getLesson(30)!.phonics;
+    expect(renderToStaticMarkup(createElement(Phonics, { focus: p30.focus, words: p30.words, tipJa: p30.tipJa, sounds: p30.sounds, onDone: () => {} }))).not.toContain("mouth-card");
+    const css = readFileSync(path.join(ROOT, "src", "app", "globals.css"), "utf8");
+    expect(css).toMatch(/prefers-reduced-motion: reduce\) \{ \.mouthcard-from \{ animation: none; opacity: 0; \} \.mouthcard-to \{ animation: none; opacity: 1; \} \}/);
+  });
+
+  it("フォニックスの ステップに sounds が わたる", () => {
+    const steps = buildLessonFlow(getLesson(71)!);
+    const ph = steps.find((s) => s.kind === "phonics") as { sounds?: string[] } | undefined;
+    expect(ph?.sounds).toEqual(["/θ/"]);
   });
 });
 

@@ -174,7 +174,8 @@ export async function place(im: Img, cw: number, ch: number, boxW: number, boxH:
 
 async function processAll(): Promise<string[]> {
   // -blink（目を とじた 絵）は scripts/emma-blink-patch.ts が 目の まわりだけ つかう
-  const files = readdirSync(RAW).filter((f) => f.endsWith(".jpg") && !/\.c\d\.jpg$/.test(f) && !f.endsWith("-blink.jpg")).sort();
+  // 改善ループ 117: -m-<shape>（口）は scripts/emma-mouth-patch.ts・mouthcard-（フォニックスの 口の カード）は scripts/mouth-card-process.ts
+  const files = readdirSync(RAW).filter((f) => f.endsWith(".jpg") && !/\.c\d\.jpg$/.test(f) && !f.endsWith("-blink.jpg") && !/-m-[a-z]+\.jpg$/.test(f) && !f.startsWith("mouthcard-")).sort();
   mkdirSync(BEFORE, { recursive: true });
   const done: string[] = [];
   for (const f of files) {
