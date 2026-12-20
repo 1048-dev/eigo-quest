@@ -1,6 +1,6 @@
 # English lint: all
 
-- 日付: 2026-12-19
+- 日付: 2026-12-20
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
 - しらべた 文字列: 198475（1747 ユニット）
 - 結果: **error 0 / warn 523 / info 713**
