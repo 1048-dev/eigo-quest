@@ -54,7 +54,8 @@ function packNames(file) {
 }
 
 /** まだ パックに ない mp3 を パックに 入れる。中身の 大きさが かわった mp3 が あれば、その パックを すてて 入れなおす */
-export function packTts(root = ".", { maxBytes = MAX_BYTES, small = SMALL, minBytes = 500 } = {}) {
+export function packTts(root = ".", { maxBytes = MAX_BYTES, small = SMALL, minBytes = 500, virtual = null } = {}) {
+  // 改善ループ 103: virtual = { sha256: 名簿 }（NAMES_FILE）。けした パックも 手元に ある もの として あつかう（ディスクに もどさない）
   const dir = path.join(root, AUDIO_DIR);
   const sizes = new Map(readdirSync(dir).filter((f) => NAME.test(f)).map((f) => [f, statSync(path.join(dir, f)).size]));
   // ディスクが いっぱいの とき（2026-12-14）0 バイトの mp3 が 16 こ 本番に 出て いた → デプロイの 前に とめる
@@ -66,9 +67,10 @@ export function packTts(root = ".", { maxBytes = MAX_BYTES, small = SMALL, minBy
   index.packs.forEach((p, i) => {
     const file = path.join(root, PACK_DIR, p.file);
     const last = i === index.packs.length - 1;
-    const names = existsSync(file) ? packNames(file) : null;
+    const onDisk = existsSync(file);
+    const names = onDisk ? packNames(file) : (virtual?.[p.sha256] ?? null);
     const fresh = names?.every(([n, size]) => sizes.get(n) === size);
-    const grow = last && names && [...sizes.keys()].length > packed.size + names.length && statSync(file).size < small;
+    const grow = last && names && [...sizes.keys()].length > packed.size + names.length && (onDisk ? statSync(file).size : p.bytes) < small;
     if (!fresh || grow) { rmSync(file, { force: true }); return; }
     names.forEach(([n]) => packed.add(n));
     keep.push(p);
@@ -151,7 +153,7 @@ export function linkTtsCopies(root = ".") {
 export const NAMES_FILE = path.join(".data", "tts-pack-names.json");
 
 /** 名簿から パックを つくる。mp3 が ない・大きさが ちがう ときは null */
-function rebuildPack(root, list) {
+export function rebuildPack(root, list) {
   const files = [];
   for (const [name, size] of list) {
     const f = path.join(root, AUDIO_DIR, name);

@@ -8,6 +8,7 @@
     "build": "next build",
     "vercel-build": "node scripts/vercel-build.mjs",
     "deploy:prod": "node scripts/deploy-prod.mjs",
+    "deploy:lean": "node scripts/deploy-lean.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
