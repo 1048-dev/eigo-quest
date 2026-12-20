@@ -1,11 +1,11 @@
 # run19 QA: スマホで さいごまで あそぶ（scripts/qa-play.ts）
 
-- 日時: 2026-12-20T07:25:06.593Z（47 分・ブラウザ 3 つ）
+- 日時: 2026-12-20T07:25:06.593Z（55 分・ブラウザ 3 つ）
 - ビルド: ふつうの next build（E2E なし・正解の しかけ なし）／ next start ／ 確認用 DB（5544）／ ANTHROPIC_API_KEY なし（かいわは 台本の エンジン）
 - 画面: 390×844（スマホ・タッチ）／ おためしモード（レッスン・テスト ごとに あたらしい おためし学習者。それまでの きろくは DB に 入れる）
 - ロボット: scripts/lib/e2eRobot.ts の playLesson ＋ scripts/lib/prodRobot.ts の lessonOracle / playTestProd。下の メニューは ロボットの ときだけ pointer-events: none
 - テストの 子: 1・2年は 書けない（スペルは まちがえる・1・2年の ゲートに スペルが あれば 失敗）／ 3・4年も スペルは まちがえる（ゲートを スペルで きめない）／ 5・6年は ぜんぶ できる
-- けっか: **8 こ FAIL**（レッスン 45/53・テスト 0/0）
+- けっか: **8 こ FAIL**（レッスン 52/60・テスト 12/12）
 
 | しゅるい | もの | 学年 | けっか | 画面の けっか | くわしく | 秒 |
 |---|---|---|---|---|---|---|
@@ -62,3 +62,22 @@
 | レッスン | L1037 | 6 | **FAIL** | Lesson 1037 クリア！ | ❗正しく こたえたのに ❌ 1: listen_choose=c（7114ms）❌ 「sticky note」は「ふせん」だよ。もういちど きいてみよう！ / ロボットが おそかった tpr_reflex=a（14592ms）❌ brainstorm ＝ アイデアを たくさん 出しあう ⭕19 ⏱1 / teacher_video:パート 26/26 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:11 問（3 ラウンド） / conversation:5 ターン 📷 .tmp/qa-play/QA/fail-L1037-08-09-44.png（📝 .tmp/qa-play/QA/fail-L1037-08-09-44.txt） 🖥 PC（前 3分）: CPU さいだい 100%・あき メモリ さいしょう 41 MB・おくれ さいだい 2983 ms・CPU を つかう もの（全コアの %）: chrome 31%・Claude 5%・node 4% | 236 |
 | レッスン | L1042 | 6 | **FAIL** |  | ❗とちゅうで 止まった: locator.elementHandle: Timeout 30000ms exceeded. / [2m  - waiting for locator('div.card.p-5:has(> p.text-center.font-bold)').first()[22m 📷 .tmp/qa-play/QA/fail-L1042-08-11-53.png（📝 .tmp/qa-play/QA/fail-L1042-08-11-53.txt） 🖥 PC（前 3分）: CPU さいだい 100%・あき メモリ さいしょう 200 MB・おくれ さいだい 7794 ms | 262 |
 | レッスン | L1068 | 6 | PASS | Lesson 1068 クリア！ | ⭕22 / teacher_video:パート 25/25 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 233 |
+| レッスン | L1075 | 6 | PASS | Lesson 1075 クリア！ | ⭕22 / teacher_video:パート 28/28 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 4 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 227 |
+| レッスン | L1079 | 6 | PASS | Lesson 1079 クリア！ | ⭕22 / teacher_video:パート 28/28 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 5 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 118 |
+| レッスン | L1102 | 6 | PASS | Lesson 1102 クリア！ | ⭕22 / teacher_video:パート 28/28 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 152 |
+| レッスン | L1114 | 6 | PASS | Lesson 1114 クリア！ | ⭕22 / teacher_video:パート 29/29 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 136 |
+| レッスン | L1135 | 6 | PASS | Lesson 1135 クリア！ | ⭕22 / teacher_video:パート 28/28 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 4 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 136 |
+| レッスン | L1162 | 6 | PASS | Lesson 1162 クリア！ | ⭕22 / teacher_video:パート 28/28 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 135 |
+| レッスン | L1177 | 6 | PASS | Lesson 1177 クリア！ | ⭕22 / teacher_video:パート 29/29 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 132 |
+| まとめ | mini-256-260 | 2 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 80%） | 15 問（meaning_choose 5・expression_choose 7・listen_choose 1・phonics_sound 1・tpr_reflex 1）・🔓 Lesson 261 がひらいた！ | 21 |
+| ふくしゅう | check-442 | 3 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 80%） | 6 問（phonics_sound 1・expression_choose 1・tpr_reflex 2・meaning_choose 2） | 53 |
+| まとめ | mini-451-455 | 3 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 80%） | 15 問（meaning_choose 6・expression_choose 6・phonics_sound 2・listen_choose 1）・🔓 Lesson 456 がひらいた！ | 30 |
+| ふくしゅう | check-660 | 4 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 80%） | 6 問（phonics_sound 2・expression_choose 2・tpr_reflex 1・meaning_choose 1） | 42 |
+| ボス | boss-1-720 | 4 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 75%） | 30 問（meaning_choose 11・expression_choose 16・listen_choose 3）・🔓 Lesson 721 がひらいた！ | 54 |
+| ふくしゅう | check-748 | 4 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 80%） | 6 問（phonics_sound 2・meaning_choose 1・expression_choose 2・tpr_reflex 1） | 37 |
+| まとめ | mini-761-765 | 4 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 80%） | 15 問（expression_choose 6・meaning_choose 7・phonics_sound 2）・🔓 Lesson 766 がひらいた！ | 23 |
+| ボス | boss-1-780 | 4 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 75%） | 30 問（expression_choose 21・listen_choose 3・meaning_choose 6）・🔓 Lesson 781 がひらいた！ | 78 |
+| アリーナ | arena-811-840 | 5 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 60%） | 12 問（speak 6・spell 1・tpr_reflex 2・expression_choose 2・phonics_sound 1） | 22 |
+| ボス | boss-1-960 | 5 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 75%） | 30 問（spell 14・expression_choose 12・meaning_choose 2・listen_choose 2）・🔓 Lesson 961 がひらいた！ | 47 |
+| アリーナ | arena-1-990 | 5 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 60%） | 12 問（expression_choose 3・listen_choose 3・phonics_sound 1・tpr_reflex 1・speak 4） | 30 |
+| アリーナ | arena-1-1020 | 6 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 60%） | 12 問（phonics_sound 5・expression_choose 3・speak 3・spell 1） | 33 |

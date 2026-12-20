@@ -1,7 +1,7 @@
 /**
  * 改善ループ 24: エマ先生の mp3（約 4.3万 こ）の 中身が おかしく ないかを データで しらべる（音は 鳴らさない）。
  *
- *   npx tsx scripts/loop24-voice-audit.ts [--limit 2000] [--out .tmp/loop24/voice.json]
+ *   npx tsx scripts/loop24-voice-audit.ts [--limit 2000] [--since 2026-12-20T16:50] [--out .tmp/loop24/voice.json]
  *
  * ブラウザの decodeAudioData で 波形に して はかる（再生は しない）:
  *  dur ながさ・lead はじめの 無音・tail おわりの 無音・gap なかの いちばん ながい 無音・speech 声の ある 時間・rms・peak・clip 音われの 割合
@@ -46,6 +46,9 @@ interface M { id: string; error?: string; dur: number; lead: number; tail: numbe
 async function main() {
   let jobs = allTtsJobs(LESSONS, await extraTtsLines()).filter((j) => existsSync(path.join(DIR, `${j.hash}.mp3`)));
   if (LIMIT) jobs = jobs.filter((_, i) => i % Math.ceil(jobs.length / LIMIT) === 0);
+  // 改善ループ 101: --since 2026-12-20T16:50 で その じこく いこうに つくった mp3 だけ（ぜんぶは 30 分いじょう かかる）
+  const SINCE = argOf("since", "");
+  if (SINCE) { const t = Date.parse(SINCE); jobs = jobs.filter((j) => statSync(path.join(DIR, `${j.hash}.mp3`)).mtimeMs >= t); }
   console.log(`mp3 の ある 文: ${jobs.length}`);
   const server = createServer((req, res) => {
     const m = /^\/a\/([0-9a-z]{22})$/.exec(req.url ?? "");
