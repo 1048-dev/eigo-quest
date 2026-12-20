@@ -3431,3 +3431,23 @@
 
 ### ほか
 - けした もの: なし（.tmp の 一覧 画像は じぶんで つくった もの だけ）。サーバー: 立てて いない（Gemini・sharp・vitest・tsc だけ）。
+
+## 2026-12-21 改善ループ 117（**エマ先生の うごき C・D: 話す 口〈7 ポーズ × 口 6・声の 大きさ〉・フォニックスの 口の カード〈正面 ＋ よこ図・15 音〉・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 213 MB → おわり 162 MB（Gemini の 生の 絵 約 30 MB・ほかは ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103〜117 は check:all まち）。
+- PLAN「Update Dec 20 Emma motion」の のこり **C（話す 口）** と **D（フォニックスの 口の カード）** を した。
+- **C**: 話す 時間に どの ポーズが 出るか を はかった（`.tmp/talk117.ts`）→ 上の 7 ポーズで 約 85%。7 × 口 6（small・a・e・o・u・f）を Gemini で「口だけ ちがう 同じ 絵」（`docs/final/art/motion-prompts.md`・42 まい・やりなおし 0）→ `scripts/emma-mouth-patch.ts`（まばたきと おなじ 考え。目と はなで ±4 px あわせ・口の 箱は ポーズで 1 つ・サイトの 絵と ±6 px）→ `public/art/characters/mouth/`（1 まい 約 1.4 KB）＋ `src/lib/art/emmaMouthManifest.ts`。`src/lib/teacher/emmaMouth.ts` が 文字の 口（visemeAt）＋ 声の 大きさ で えらぶ。声の 大きさは `src/lib/speech/audioEnvelope.ts`: おなじ mp3 を fetch して OfflineAudioContext で ほどく だけ（音は でない・<audio> は つなぎかえない＝iPhone の 音に さわらない）。useTeacherPlayer に getLevel。EmmaPhoto の PhotoMouth が 口 6 まいを かさねて 1 まい だけ 見せる（1 秒 14 回 まで・うごきを へらす 設定では しない）。
+- **D**: `src/lib/phonics/mouthCards.ts`（/θ/ /ð/ /f/ /v/ /l/ /r/ /s/ /ʃ/ /æ/ /ɑ/ /ʌ/ /w/ /j/ /b/ /p/・ひらがなの ヒント・こえ／いきだけ・よこ図の 数）・`src/components/lesson/MouthCard.tsx`（正面の アップ ＋ SVG の よこ図・2 コマ・globals.css の mouthcard-from/to）・Phonics の ステップに（focus 2 つ まで・カード 2 まい まで）。正面は Gemini 13 まい（`[nocut]` を art-generate に たした: 全身・白背景の きまり文を 入れない）＋ やりなおし 4（l・y・f が 発音と ちがう・l の 1 回は わたしの 書きまちがい）→ `scripts/mouth-card-process.ts`（240×240・1 まい 約 3 KB）。step に sounds・API の contracts にも sounds。
+- Gemini: **98 / 120 回**（のこり 22）。
+
+### たしかめた こと
+- tests/loop117.test.ts（13: 口の 絵 42 まいの 場所と 大きさ・プロンプト 42 行・話す 時間の 80% いじょう・かたちの えらびかた・大きさの 表・つなぎかえない・EmmaPhoto の 口・カードの えらびかた〈L1 s+æ・L71 th・L74 th+ð・L30 なし・L441 なし〉・ひらがな・よこ図の 数・Phonics に 出る・sounds が とどく）。tsc OK・vitest **232 ファイル・4,779／4,779 PASS**（`.tmp/vt105.mjs`。shard 2 で loop31 の contracts テストが sounds を 見つけた → なおして shard 2 を もういちど）。
+- 絵は 一覧で 1 まいずつ 見た（docs/final/art/emma-mouth-loop117.jpg・mouth-cards-loop117.jpg・mouth-side-loop117.jpg）。ブラウザでは 見て いない（ビルド できない）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → `npm run deploy:lean` → verify:prod・本番で（音なし）ポーズ・まばたき・話す 口・L1／L71／L74 の 口の カード・まえの ループの のこり（burst103・loop19-prod-voice・L994 などの 声）。
+- ディスク まちの あいだは よこ図の 見なおし・so_close を LessonGames に・口の 絵が ない ポーズ（約 15%）。
+
+### ほか
+- けした もの: なし（.tmp の 一覧 画像は じぶんで つくった もの だけ）。サーバー: 立てて いない（Gemini・sharp・vitest・tsc だけ）。
