@@ -430,7 +430,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Yes. Grandma Rowan told me about it.", "うん。ローワンおばあさんが おしえて くれたの。", "Grandma Rowan? Then it must be special.", "ローワンおばあさんが？ それなら とくべつ なのね。"],
       ["Yes! You can see a sea of clouds from up there.", "うん！ そこから くもの うみが みえるんだよ。", "A sea of clouds? That sounds magical.", "くもの うみ？ まほう みたい。"],
     ]),
-    T("But it's longer, and I don't want to miss the sunrise. Why should I go?", "でも ながいし、ひのでを みのがしたく ないの。どうして いく べきなの？", [
+    T("But it's longer, and I don't want to miss the sunrise. Why should I go?", "でも ながいし、ひのでを みのがしたく ないの。どうして ながい みちに するの？", [
       ["Because it's only twenty minutes longer. We'll have time.", "20ぷん ながい だけ だから。まにあうよ。", "Only twenty minutes? OK, that's not so bad.", "20ぷん だけ？ それなら いいかも。"],
       ["Because the view is magical. I'll walk with you.", "けしきが まほう みたい だから。いっしょに あるくよ。", "You'll walk with me? OK, I'll try.", "いっしょに あるいて くれるの？ じゃあ がんばる。"],
     ]),
@@ -494,7 +494,7 @@ export const WORLD_38: LessonRolePlay[] = [
     ]),
     T("I don't really like sour things. I'm sorry!", "すっぱい ものは あまり すきじゃ ないんです。ごめんなさい！", [
       ["That's OK. No problem!", "いいのよ。きに しないで！", "Thank you for understanding!", "わかって くれて ありがとう！"],
-      ["Don't worry. More for me!", "きに しないで。わたしが のんじゃう！", "Ha ha! Enjoy it!", "あはは！ めしあがれ！"],
+      ["Don't worry. More for me!", "きに しないで。わたしが のんじゃう！", "Ha ha! Enjoy it!", "あはは！ どうぞ どうぞ！"],
     ]),
   ], ["Let's switch back! I'm Grandma Rowan again. You said no so kindly, dear!", "また こうたい！ ぼくは また ローワンおばあさん。とても やさしく ことわれたね！"]),
 
@@ -740,7 +740,7 @@ export const WORLD_38: LessonRolePlay[] = [
     ]),
     T("Those were great times. Ask me about mine!", "どれも すてきな じかん だったね。ぼくのも きいて！", [
       ["What was your favorite moment?", "いちばん すきだった ばめんは？", "Playing with Biscuit every morning!", "まいあさ ビスケットと あそんだ こと！"],
-      ["What will you remember most?", "いちばん おぼえて いそうな ことは？", "Biscuit's big brown eyes.", "ビスケットの おおきな ちゃいろい め。"],
+      ["What will you remember most?", "いちばん わすれられない ことは？", "Biscuit's big brown eyes.", "ビスケットの おおきな ちゃいろい め。"],
     ]),
     T("I'm a little quiet today. Can you tell?", "きょうの ぼく、ちょっと しずか でしょ。わかる？", [
       ["Yes. Is everything OK?", "うん。だいじょうぶ？", "Not really. I'm going to miss Biscuit so much.", "あんまり。ビスケットと わかれるのが すごく さみしいんだ。"],

@@ -431,12 +431,12 @@ export const WORLD_31: LessonRolePlay[] = [
       ["I think before the train was built, the trip took ten days.", "きしゃが できる まえは、たびに 10にち かかったと おもう。", "That's right! Ten days on foot.", "そのとおり！ あるいて 10にち。"],
     ]),
     T("Then the railway came. What changed?", "それから てつどうが できたの。なにが かわった？", [
-      ["After the railway opened, the trip took only one day.", "てつどうが ひらかれた あと、たびは たった 1にちに なったよ。", "Yes! What a big change!", "そう！ すごく おおきな かわりかた！"],
-      ["After the railway opened, the trip took only one day. So fast!", "てつどうが ひらかれた あと、たびは たった 1にちに なったよ。すごく はやい！", "So fast! Passengers were so happy.", "ほんとうに はやいね！ じょうきゃくは とても よろこんだの。"],
+      ["After the railway opened, the trip took only one day.", "てつどうが できた あと、たびは たった 1にちに なったよ。", "Yes! What a big change!", "そう！ すごく おおきな かわりかた！"],
+      ["After the railway opened, the trip took only one day. So fast!", "てつどうが できた あと、たびは たった 1にちに なったよ。すごく はやい！", "So fast! Passengers were so happy.", "ほんとうに はやいね！ じょうきゃくは とても よろこんだの。"],
     ]),
-    T("Here's a quiz! When did Japan's first railway open?", "クイズだよ！ にほんで さいしょの てつどうは いつ ひらかれた？", [
-      ["Japan's first railway opened in 1872.", "にほんで さいしょの てつどうは 1872ねんに ひらかれたよ。", "Correct! Squeak, squeak!", "せいかい！ チュー、チュー！"],
-      ["I think Japan's first railway opened in 1872.", "にほんで さいしょの てつどうは 1872ねんに ひらかれたと おもう。", "That's right! About 150 years ago.", "そのとおり！ やく 150ねん まえよ。"],
+    T("Here's a quiz! When did Japan's first railway open?", "クイズだよ！ にほんで さいしょの てつどうは いつ できた？", [
+      ["Japan's first railway opened in 1872.", "にほんで さいしょの てつどうは 1872ねんに できたよ。", "Correct! Squeak, squeak!", "せいかい！ チュー、チュー！"],
+      ["I think Japan's first railway opened in 1872.", "にほんで さいしょの てつどうは 1872ねんに できたと おもう。", "That's right! About 150 years ago.", "そのとおり！ やく 150ねん まえよ。"],
     ]),
     T("Walking was slow. But was it all bad?", "あるくのは ゆっくり だった。でも わるい こと ばかり だったかな？", [
       ["No. People could see beautiful places on the way.", "ううん。とちゅうで きれいな ばしょを みられたよ。", "Right! Mountains, rivers, and little villages.", "そう！ やまや かわや ちいさな むら。"],
@@ -573,7 +573,7 @@ export const WORLD_31: LessonRolePlay[] = [
       ["Hello, Ms. Moss! When did you see your first comet?", "こんにちは、モスさん！ はじめて すいせいを みたのは いつ？", "When I was ten! It was so bright.", "10さいの とき！ とても あかるかったわ。"],
     ]),
     T("Ask me another question!", "もう 1つ しつもん して！", [
-      ["What was the hardest part?", "いちばん たいへん だったのは なに？", "Many people said no to me. But I kept going.", "たくさんの ひとに だめって いわれたの。でも すすみつづけたわ。"],
+      ["What was the hardest part?", "いちばん たいへん だったのは なに？", "Many people said no to me. But I kept going.", "たくさんの ひとに だめって いわれたの。でも がんばりつづけたわ。"],
       ["What did you do when you were ten?", "10さいの とき、なにを したの？", "I made a telescope from old glasses lenses!", "ふるい めがねの レンズで ぼうえんきょうを つくったの！"],
     ]),
     T("Do you have any more questions?", "ほかに しつもんは ある？", [

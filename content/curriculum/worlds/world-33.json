@@ -3947,7 +3947,7 @@
           "confidence",
           "patience"
         ],
-        "tipJa": "-ent で おわる ことばは -ence で ものの なまえに。silent（しずかな）→ silence（しずけさ）、different（ちがう）→ difference（ちがい）、confident（じしんの ある）→ confidence（じしん）、patient（がまんづよい）→ patience（がまん）。おとは ance と おなじ だから、もとの ことばを 思い出そう。"
+        "tipJa": "-ent で おわる ことばは -ence で ものの なまえに。silent（しずかな）→ silence（しずけさ）、different（ちがう）→ difference（ちがい）、confident（じぶんを しんじて いる）→ confidence（じぶんを しんじる きもち）、patient（がまんづよい）→ patience（がまん）。おとは ance と おなじ だから、もとの ことばを 思い出そう。"
       },
       "vocab": [
         {
@@ -5992,7 +5992,7 @@
               "answers": [
                 {
                   "en": "Beep! You should stay inside and keep away from windows.",
-                  "ja": "ピッ！ いえの なかに いて、まどから はなれて いる べき です。",
+                  "ja": "ピッ！ いえの なかに いて、まどから はなれて いた ほうが いいです。",
                   "reply": {
                     "en": "Correct! One point!",
                     "ja": "せいかい！ 1てん！"
@@ -6000,7 +6000,7 @@
                 },
                 {
                   "en": "You should stay inside and keep away from windows!",
-                  "ja": "いえの なかに いて、まどから はなれて いる べき です！",
+                  "ja": "いえの なかに いて、まどから はなれて いた ほうが いいです！",
                   "reply": {
                     "en": "Correct! One point for you!",
                     "ja": "せいかい！ きみに 1てん！"
@@ -6043,7 +6043,7 @@
                   "ja": "たいふうの ときは どう すれば いい？",
                   "reply": {
                     "en": "Beep! You should stay inside and keep away from windows!",
-                    "ja": "ピッ！ いえの なかに いて、まどから はなれて いる べき！"
+                    "ja": "ピッ！ いえの なかに いて、まどから はなれて いた ほうが いい！"
                   }
                 },
                 {
@@ -7296,7 +7296,7 @@
                   "ja": "でぐちが どこに あるか、かならず たしかめよう。",
                   "reply": {
                     "en": "Good! There's a front door and a back door.",
-                    "ja": "いいね！ まえの ドアと うしろの ドアが あるよ。"
+                    "ja": "いいね！ げんかんと うらぐちの ドアが あるよ。"
                   }
                 },
                 {
@@ -7304,7 +7304,7 @@
                   "ja": "まず、でぐちが どこに あるか、かならず たしかめよう。",
                   "reply": {
                     "en": "Yes! Let's find the front door and the back door.",
-                    "ja": "うん！ まえの ドアと うしろの ドアを さがそう。"
+                    "ja": "うん！ げんかんと うらぐちの ドアを さがそう。"
                   }
                 }
               ]
@@ -7312,7 +7312,7 @@
             {
               "partner": {
                 "en": "Oh, look! There's a toy box in front of the back door! What should we do?",
-                "ja": "あっ、みて！ うしろの ドアの まえに おもちゃばこが ある！ どう する？"
+                "ja": "あっ、みて！ うらぐちの ドアの まえに おもちゃばこが ある！ どう する？"
               },
               "answers": [
                 {
@@ -9214,7 +9214,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Your clear plans made it shine. Well done, everyone!",
-            "ja": "みんなの わかりやすい けいかくが ひからせたのね。よく できました！"
+            "ja": "みんなの けいかくが わかりやすかったから ひかったのね。よく できました！"
           }
         ],
         "aiTask": {
@@ -15654,7 +15654,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが まいごの りょこうしゃの やくを するよ。まいごの りょこうしゃを Don't worry. I'll show you the way. で あんしん させよう。Are you OK? と きいて、ひなんじょまで あんないしよう",
+          "goalJa": "ハルが みちに まよった りょこうしゃの やくを するよ。みちに まよった りょこうしゃを Don't worry. I'll show you the way. で あんしん させよう。Are you OK? と きいて、ひなんじょまで あんないしよう",
           "starterEn": "Let's pretend I'm a lost traveler at the volunteer center. Excuse me! Can you help me?",
           "targetExpressions": [
             "Don't worry. I'll show you the way.",
@@ -15668,7 +15668,7 @@
             {
               "partner": {
                 "en": "Let's pretend I'm a lost traveler at the volunteer center. Excuse me! Can you help me?",
-                "ja": "ぼくは ボランティアセンターで まいごに なった りょこうしゃって ことに しよう。すみません！ たすけて くれますか？"
+                "ja": "ぼくは ボランティアセンターで みちに まよった りょこうしゃって ことに しよう。すみません！ たすけて くれますか？"
               },
               "answers": [
                 {
@@ -15716,7 +15716,7 @@
             {
               "partner": {
                 "en": "Now let's switch! You're the lost traveler, and I'm the helper. Are you OK?",
-                "ja": "こんどは こうたい！ きみが まいごの りょこうしゃで、ぼくが おてつだいの ひと。だいじょうぶ？"
+                "ja": "こんどは こうたい！ きみが みちに まよった りょこうしゃで、ぼくが おてつだいの ひと。だいじょうぶ？"
               },
               "answers": [
                 {

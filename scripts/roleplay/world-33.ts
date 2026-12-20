@@ -227,15 +227,15 @@ export const WORLD_33: LessonRolePlay[] = [
       ["Yes! Let's play!", "うん！ やろう！", "OK! Put your hand on the buzzer!", "よし！ はやおし ボタンに てを おいて！"],
     ]),
     T("Question one! What should you do during a typhoon?", "だい 1もん！ たいふうの ときは どう すれば いい？", [
-      ["Beep! You should stay inside and keep away from windows.", "ピッ！ いえの なかに いて、まどから はなれて いる べき です。", "Correct! One point!", "せいかい！ 1てん！"],
-      ["You should stay inside and keep away from windows!", "いえの なかに いて、まどから はなれて いる べき です！", "Correct! One point for you!", "せいかい！ きみに 1てん！"],
+      ["Beep! You should stay inside and keep away from windows.", "ピッ！ いえの なかに いて、まどから はなれて いた ほうが いいです。", "Correct! One point!", "せいかい！ 1てん！"],
+      ["You should stay inside and keep away from windows!", "いえの なかに いて、まどから はなれて いた ほうが いいです！", "Correct! One point for you!", "せいかい！ きみに 1てん！"],
     ]),
     T("Question two! True or false? A tsunami is only one big wave.", "だい 2もん！ まるか ばつか？ つなみは おおきな なみ 1つ だけ。", [
       ["Beep! False! More than one wave can come.", "ピッ！ ばつ！ なみは なんども くる ことが あります。", "Correct! Two points!", "せいかい！ 2てん！"],
       ["False! More than one wave can come.", "ばつ！ なみは なんども くる ことが あります。", "Correct! You're on fire!", "せいかい！ ちょうしが いいね！"],
     ]),
     T("Now you're the quiz master! Ask me a question!", "こんどは きみが もんだいを だす ばん！ わたしに クイズを だして！", [
-      ["What should you do during a typhoon?", "たいふうの ときは どう すれば いい？", "Beep! You should stay inside and keep away from windows!", "ピッ！ いえの なかに いて、まどから はなれて いる べき！"],
+      ["What should you do during a typhoon?", "たいふうの ときは どう すれば いい？", "Beep! You should stay inside and keep away from windows!", "ピッ！ いえの なかに いて、まどから はなれて いた ほうが いい！"],
       ["True or false? A tsunami is only one big wave.", "まるか ばつか？ つなみは おおきな なみ 1つ だけ。", "Beep! False! More than one wave can come!", "ピッ！ ばつ！ なみは なんども くる ことが あるの！"],
       ["What should you do during an earthquake?", "じしんの ときは どう すれば いい？", "Beep! Get under a desk and hold on!", "ピッ！ つくえの したに はいって、しっかり つかまる！"],
     ]),
@@ -275,10 +275,10 @@ export const WORLD_33: LessonRolePlay[] = [
 
   L(972, "birimo", [
     T("Let's pretend I'm Ember. Welcome to the Safety House, safety detectives! What should we check first?", "ぼくは エンバーって ことに しよう。セーフティ・ハウスへ ようこそ、あんぜん たんていさん！ さいしょに なにを たしかめる？", [
-      ["Make sure you know where the exits are.", "でぐちが どこに あるか、かならず たしかめよう。", "Good! There's a front door and a back door.", "いいね！ まえの ドアと うしろの ドアが あるよ。"],
-      ["First, make sure you know where the exits are.", "まず、でぐちが どこに あるか、かならず たしかめよう。", "Yes! Let's find the front door and the back door.", "うん！ まえの ドアと うしろの ドアを さがそう。"],
+      ["Make sure you know where the exits are.", "でぐちが どこに あるか、かならず たしかめよう。", "Good! There's a front door and a back door.", "いいね！ げんかんと うらぐちの ドアが あるよ。"],
+      ["First, make sure you know where the exits are.", "まず、でぐちが どこに あるか、かならず たしかめよう。", "Yes! Let's find the front door and the back door.", "うん！ げんかんと うらぐちの ドアを さがそう。"],
     ]),
-    T("Oh, look! There's a toy box in front of the back door! What should we do?", "あっ、みて！ うしろの ドアの まえに おもちゃばこが ある！ どう する？", [
+    T("Oh, look! There's a toy box in front of the back door! What should we do?", "あっ、みて！ うらぐちの ドアの まえに おもちゃばこが ある！ どう する？", [
       ["Let's move it out of the way.", "じゃまに ならない ところに うごかそう。", "Good idea! Now the exit is clear.", "いい かんがえ！ これで でぐちが すっきり。"],
       ["Move it! The exit must be clear.", "うごかそう！ でぐちは あけて おかないと。", "You're right! Now we can get out fast.", "そのとおり！ これで すぐに そとに でられるね。"],
     ]),
@@ -584,7 +584,7 @@ export const WORLD_33: LessonRolePlay[] = [
   ], ["Helping each other makes a place stronger. Remember that!", "たすけあうと、まちは もっと つよく なるの。おぼえて おいてね！"]),
 
   L(985, "haru", [
-    T("Let's pretend I'm a lost traveler at the volunteer center. Excuse me! Can you help me?", "ぼくは ボランティアセンターで まいごに なった りょこうしゃって ことに しよう。すみません！ たすけて くれますか？", [
+    T("Let's pretend I'm a lost traveler at the volunteer center. Excuse me! Can you help me?", "ぼくは ボランティアセンターで みちに まよった りょこうしゃって ことに しよう。すみません！ たすけて くれますか？", [
       ["Sure! Are you OK?", "いいよ！ だいじょうぶ？", "I'm a little lost. And I don't speak Japanese.", "ちょっと みちに まよったの。それに にほんごが はなせないんだ。"],
       ["Of course! Are you OK?", "もちろん！ だいじょうぶ？", "Not really. I'm a little lost.", "あまり だいじょうぶ じゃ ないんだ。ちょっと みちに まよったの。"],
     ]),
@@ -592,7 +592,7 @@ export const WORLD_33: LessonRolePlay[] = [
       ["Don't worry. I'll show you the way.", "しんぱい しないで。みちを あんない するよ。", "Oh, thank you! You're so kind.", "わあ、ありがとう！ やさしいね。"],
       ["Don't worry. I'll show you the way. It's near the school.", "しんぱい しないで。みちを あんない するよ。がっこうの ちかく だよ。", "Near the school? Thank you!", "がっこうの ちかく？ ありがとう！"],
     ]),
-    T("Now let's switch! You're the lost traveler, and I'm the helper. Are you OK?", "こんどは こうたい！ きみが まいごの りょこうしゃで、ぼくが おてつだいの ひと。だいじょうぶ？", [
+    T("Now let's switch! You're the lost traveler, and I'm the helper. Are you OK?", "こんどは こうたい！ きみが みちに まよった りょこうしゃで、ぼくが おてつだいの ひと。だいじょうぶ？", [
       ["I'm a little lost.", "ちょっと みちに まよったの。", "Don't worry. I'll take you there.", "しんぱい しないで。つれて いって あげる。"],
       ["I'm a little lost. Where is the shelter?", "ちょっと みちに まよったの。ひなんじょは どこ？", "It's near the school. Follow me!", "がっこうの ちかく だよ。ついて きて！"],
     ]),

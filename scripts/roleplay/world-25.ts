@@ -441,7 +441,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["Sure! Click! The huge rock is moving!", "いいよ！ カチッ！ おおきな いわが うごいてる！", "It's opening! Hooray!", "あいて いく！ やったー！"],
       ["OK! Wow, it fits!", "うん！ わあ、ぴったり！", "Yes! The rock is opening!", "ほんとだ！ いわが あいて いく！"],
     ]),
-  ], ["Huge, tiny, giant. You used great words today!", "とても おおきい、とても ちいさい、きょだいな。きょうは すてきな ことばを つかったね！"]),
+  ], ["Huge, tiny, giant. You used great words today!", "huge、tiny、giant。きょうは すてきな ことばを つかったね！"]),
 
   L(739, "kiko", [
     T("Let's practice riddles for the contest! You go first. Give me two easy hints!", "たいかいの ために なぞなぞの れんしゅうを しよう！ きみから どうぞ。かんたんな ヒントを 2つ ちょうだい！", [
@@ -649,7 +649,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["It has no hands! I can't tell the time.", "はりが ない！ じかんが わからないよ。", "No hands! That's two strange things.", "はりが ない！ これで へんな ところ 2つめ。"],
     ]),
     T("The cat is drinking tea. Look at the cup. Is it OK?", "ネコが おちゃを のんでるよ。カップを みて。だいじょうぶ？", [
-      ["No! The cup is upside down!", "だめ！ カップが さかさま！", "Upside down! That's three.", "さかさま！ これで 3つめ。"],
+      ["No! The cup is upside down!", "ううん！ カップが さかさま！", "Upside down! That's three.", "さかさま！ これで 3つめ。"],
       ["No, it isn't. It's upside down!", "ううん。さかさま だよ！", "Upside down! That's three.", "さかさま！ これで 3つめ。"],
     ]),
     T("Look at the bottom left corner. Look at the girl's shoes!", "ひだりしたの すみを みて。おんなのこの くつを みて！", [

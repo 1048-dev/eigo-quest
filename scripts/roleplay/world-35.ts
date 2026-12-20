@@ -135,13 +135,13 @@ export const WORLD_35: LessonRolePlay[] = [
     ]),
     T("Why not?", "どうして そう おもうの？", [
       ["Because it's not fair if only some people can play.", "いちぶの ひとしか あそべないのは こうへいじゃ ないから。", "I agree. Everyone should get a chance.", "さんせい。みんなに チャンスが あるべきよね。"],
-      ["It's not fair if only some people can play. Everyone wants a turn.", "いちぶの ひとしか あそべないのは こうへいじゃ ないよ。みんな じゅんばんが ほしいもの。", "That's true. The little kids want to play, too.", "ほんとうね。ちいさい こたちも あそびたいもの。"],
+      ["It's not fair if only some people can play. Everyone wants a turn.", "いちぶの ひとしか あそべないのは こうへいじゃ ないよ。みんな じぶんの ばんが ほしいもの。", "That's true. The little kids want to play, too.", "ほんとうね。ちいさい こたちも あそびたいもの。"],
     ]),
     T("But the older students got there first. Isn't that OK?", "でも、うえの がくねんの こたちが さきに きたのよ。それなら いいんじゃない？", [
       ["I see your point, but the ball is for the whole school.", "いいたい ことは わかるよ。でも、ボールは がっこう みんなの もの だよ。", "You're right. The whole school shares it.", "そうね。がっこう みんなで つかう ものね。"],
       ["I partly agree. But they shouldn't take it every day.", "ぶぶんてきには さんせい。でも、まいにち とるのは よくないよ。", "Every day is too much. I agree.", "まいにちは やりすぎよね。さんせい。"],
     ]),
-    T("Why do you think the older students keep the ball?", "うえの がくねんの こたちは どうして ボールを ひとりじめ すると おもう？", [
+    T("Why do you think the older students keep the ball?", "うえの がくねんの こたちは どうして ボールを ずっと つかって いると おもう？", [
       ["I think maybe they don't know that other children want to play.", "たぶん、ほかの こたちも あそびたいって しらないんだと おもう。", "Oh! Maybe nobody told them.", "あっ！ だれも つたえて いないのかも。"],
       ["Maybe they don't know that other children want to play. I think we should tell them.", "たぶん、ほかの こたちも あそびたいって しらないんだよ。つたえた ほうが いいと おもう。", "Telling them kindly is a great first step.", "やさしく つたえるのは すてきな さいしょの いっぽね。"],
     ]),
@@ -447,8 +447,8 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Five people did. And three people voted for a new bench.", "5にん だよ。それから、3にんが あたらしい ベンチに とうひょう したよ。", "So twelve, five, and three. Twenty votes in all!", "12、5、3。ぜんぶで 20ぴょう だね！"],
     ]),
     T("So which idea won? And which did you vote for?", "それで、どの アイデアが かったの？ きみは どれに とうひょう したの？", [
-      ["The majority voted for the visitor map. I voted for it, too, because visitors won't get lost.", "かはんすうが ちずに とうひょう したよ。わたしも、まよう ひとが いなく なるから ちずに いれたの。", "A great reason! The map won.", "いい りゆう！ ちずが かったんだね。"],
-      ["The majority voted for the visitor map. I voted for the flowers, because the station looks gray.", "かはんすうが ちずに とうひょう したよ。わたしは、えきが はいいろっぽい から はなに いれたの。", "That's OK! Maybe we can suggest flowers next time.", "だいじょうぶ！ はなは こんど ていあん できるかもね。"],
+      ["The majority voted for the visitor map. I voted for it, too, because visitors won't get lost.", "かはんすうが ちずに とうひょう したよ。わたしも、まよう ひとが いなく なるから ちずに いれたよ。", "A great reason! The map won.", "いい りゆう！ ちずが かったんだね。"],
+      ["The majority voted for the visitor map. I voted for the flowers, because the station looks gray.", "かはんすうが ちずに とうひょう したよ。わたしは、えきが はいいろっぽい から はなに いれたよ。", "That's OK! Maybe we can suggest flowers next time.", "だいじょうぶ！ はなは こんど ていあん できるかもね。"],
     ]),
     T("Now let's switch! You're Leo, and I'm a reporter. Ask me about the flowers!", "こんどは こうたい！ きみが レオで、わたしが きしゃ。はなの ことを きいて！", [
       ["How many people voted for the station flowers?", "えきの はなには なんにんが とうひょう したの？", "Five votes. Flowers are still a great idea!", "5ひょう。はなも やっぱり いい アイデアよ！"],
@@ -479,7 +479,7 @@ export const WORLD_35: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're Mayor Hart, and I'm on the council. Our proposal is to make a map for visitors!", "こんどは こうたい！ きみが ハート しちょうで、ぼくが ぎかいの メンバー。ぼくたちの ていあんは、おとずれる ひとの ための ちずを つくる ことです！", [
       ["Why do you think visitors need a map?", "どうして おとずれる ひとに ちずが いると おもうの ですか？", "Because many people get lost at the station!", "えきで まよう ひとが たくさん いる からです！"],
-      ["Why not use a phone instead?", "かわりに スマートフォンを つかえば いいのでは？", "I see your point, but not everyone has a phone!", "いいたい ことは わかります。でも、みんなが もって いる わけでは ありません！"],
+      ["Why not use a phone instead?", "かわりに スマートフォンを つかえば いいのでは？", "I see your point, but not everyone has a phone!", "いいたい ことは わかります。でも、みんなが スマートフォンを もって いる わけでは ありません！"],
     ]),
     T("Let's switch back! I'm Mayor Hart again. Yes! We will make your map! Oh, look at the Tree of Voices!", "また こうたい！ ぼくが ハート しちょうに もどるね。よし！ きみたちの ちずを つくりましょう！ あっ、こえの きを みて！", [
       ["A fourth golden leaf! Every voice matters!", "4まいめの きんの はっぱ！ みんなの こえが たいせつ！", "Yes! Your voices changed the town.", "そう！ きみたちの こえが まちを かえたんだね。"],

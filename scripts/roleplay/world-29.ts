@@ -43,7 +43,7 @@ export const WORLD_29: LessonRolePlay[] = [
     T("Now I'll ask you. Which animal makes a good pet?", "こんどは わたしが きくね。どの どうぶつが いい ペットに なる？", [
       ["I think cats are great pets because they're calm.", "ねこは おちついてるから、すてきな ペットだと おもう。", "Cats! They're so calm and quiet.", "ねこ！ とても おちついてて しずかだよね。"],
       ["I think rabbits are great pets because they're gentle.", "うさぎは おだやかだから、すてきな ペットだと おもう。", "Rabbits! So soft and gentle.", "うさぎ！ ふわふわで おだやかだよね。"],
-      ["I think 〇〇 are great pets because they're cute.", "〇〇 は かわいいから、すてきな ペットだと おもう。", "Oh, that's a nice choice!", "わあ、いい えらびかた！"],
+      ["I think 〇〇 are great pets because they're cute.", "〇〇 は かわいいから、すてきな ペットだと おもう。", "Oh, that's a nice choice!", "わあ、いい チョイス だね！"],
     ]),
     T("Here's my secret. I think cats are great pets, too, not just dogs! Ask me why!", "ひみつを おしえるね。いぬ だけじゃ なくて、ねこも すてきな ペットだと おもうの！ なぜか きいて みて！", [
       ["Why do you think so?", "どうして そう おもうの？", "Because they sleep quietly next to me.", "わたしの となりで しずかに ねるから。"],
@@ -442,7 +442,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["For example, I can put flags on the boats.", "たとえば、ふねに はたを つけられるよ。", "Flags on the boats! So colorful.", "ふねに はた！ カラフル だね。"],
       ["For example, I can sweep the steps.", "たとえば、かいだんを そうじ できるよ。", "All ninety-nine steps? You're so kind!", "99だん ぜんぶ？ やさしいね！"],
     ]),
-    T("I think the seagulls are the best helpers!", "わたしは カモメが いちばんの てつだいやさんだと おもう！", [
+    T("I think the seagulls are the best helpers!", "わたしは カモメが いちばんの おてつだいさんだと おもう！", [
       ["Could you give me an example?", "れいを あげて くれる？", "Sure! They can fly flags to the top of the rocks.", "いいよ！ はたを もって、いわの てっぺんまで とんで いけるの。"],
       ["Really? Could you give me an example?", "ほんと？ れいを あげて くれる？", "Yes! For example, they can watch the boats from the sky.", "うん！ たとえば、そらから ふねを みはれるの。"],
     ]),

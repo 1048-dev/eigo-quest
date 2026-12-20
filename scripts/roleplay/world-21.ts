@@ -385,7 +385,7 @@ export const WORLD_21: LessonRolePlay[] = [
     ]),
     T("Now you ask me a question!", "こんどは きみが ぼくに しつもんして！", [
       ["What were you doing at seven?", "7じに なにを してたの？", "I was reading a comic book. Really!", "まんがを よんで いたよ。ほんとだよ！"],
-      ["Birimo, what were you doing at seven?", "ビリモ、7じに なにを してたの？", "I was reading a comic book! I promise!", "まんがを よんで いたよ！ やくそく する！"],
+      ["Birimo, what were you doing at seven?", "ビリモ、7じに なにを してたの？", "I was reading a comic book! I promise!", "まんがを よんで いたよ！ ほんとうだってば！"],
     ]),
     T("Look! There's a small feather by the window. What do you think?", "みて！ まどの そばに ちいさな はねが ある。どう おもう？", [
       ["I think a bird ate the pie!", "とりが パイを たべたんだと おもう！", "A bird? Good thinking!", "とり？ いい かんがえ！"],

@@ -373,7 +373,7 @@ export const WORLD_26: LessonRolePlay[] = [
     ]),
     T("And what happens at the end?", "それで、おわりは どう なるの？", [
       ["In the end, they became friends.", "さいごに、みんな ともだちに なりました。", "Friends! What a happy ending!", "ともだち！ しあわせな おわり だね！"],
-      ["In the end, they played music together.", "さいごに、みんなで いっしょに おんがくを ならしました。", "Music together! What a happy ending!", "いっしょに おんがく！ しあわせな おわり だね！"],
+      ["In the end, they played music together.", "さいごに、みんなで いっしょに えんそう しました。", "Music together! What a happy ending!", "いっしょに おんがく！ しあわせな おわり だね！"],
     ]),
     T("This story is amazing! Which part do you like best?", "この おはなし、すばらしい！ どこが いちばん すき？", [
       ["I like the ending best!", "おわりが いちばん すき！", "Me too! It made me smile.", "ぼくも！ にっこり しちゃった。"],

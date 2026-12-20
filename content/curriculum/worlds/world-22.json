@@ -803,7 +803,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "It's about a robot. He loves cooking, but he's very bad at it! It's a funny story.",
-            "ja": "ロボットの おはなし。りょうりが だいすきなのに、とても へたなの！おもしろい おはなしよ。"
+            "ja": "ロボットの おはなし。りょうりが だいすきなのに、とても へたなの！わらえる おはなしよ。"
           }
         ],
         "aiTask": {
@@ -9890,7 +9890,7 @@
         "expressions": [
           {
             "en": "She was sad because she lost her friend.",
-            "ja": "かのじょは ともだちを みうしなったから、かなしかったんだ。",
+            "ja": "かのじょは ともだちが いなく なったから、かなしかったんだ。",
             "core": true
           },
           {
@@ -9986,7 +9986,7 @@
           {
             "speaker": "Riko",
             "en": "She was sad because she lost her friend.",
-            "ja": "ともだちを みうしなったから、かなしかったの。"
+            "ja": "ともだちが いなく なったから、かなしかったの。"
           },
           {
             "speaker": "Haru",
@@ -10182,7 +10182,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Talk about feelings and reasons. Why was Kai sad? She was sad because she lost her friend.",
-            "subtitleJa": "きょうの ゴール。きもちと りゆうを はなそう。「カイは どうして かなしかったの？」「ともだちを みうしなったから、かなしかったんだ。」",
+            "subtitleJa": "きょうの ゴール。きもちと りゆうを はなそう。「カイは どうして かなしかったの？」「ともだちが いなく なったから、かなしかったんだ。」",
             "subtitleEn": "Today's goal. Talk about feelings and reasons. Why was Kai sad? She was sad because she lost her friend.",
             "gesture": "point",
             "slide": {
@@ -10262,7 +10262,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "I ask, Why was Kai sad? Riko says, She was sad because she lost her friend. Haru asks, Rusty? What happened to him? Riko says, There was a dangerous storm. After the storm, he was gone.",
-            "subtitleJa": "わたし「カイは どうして かなしかったの？」 リコちゃん「ともだちを みうしなったから、かなしかったの。」 ハルくん「ラスティ？ なにが あったの？」 リコちゃん「きけんな あらしが あったの。あらしの あと、いなく なっちゃったんだ。」",
+            "subtitleJa": "わたし「カイは どうして かなしかったの？」 リコちゃん「ともだちが いなく なったから、かなしかったの。」 ハルくん「ラスティ？ なにが あったの？」 リコちゃん「きけんな あらしが あったの。あらしの あと、いなく なっちゃったんだ。」",
             "subtitleEn": "I ask, Why was Kai sad? Riko says, She was sad because she lost her friend. Haru asks, Rusty? What happened to him? Riko says, There was a dangerous storm. After the storm, he was gone.",
             "gesture": "open_hands",
             "slide": {
@@ -10297,7 +10297,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the point. Because gives the reason. Sad? Why? Because she lost her friend. Not sure? Start with I think.",
-            "subtitleJa": "ポイント。because は りゆうを いう ことば。かなしい？ どうして？ ともだちを みうしなったから。よく わからない ときは I think で はじめよう。",
+            "subtitleJa": "ポイント。because は りゆうを いう ことば。かなしい？ どうして？ ともだちが いなく なったから。よく わからない ときは I think で はじめよう。",
             "subtitleEn": "Here's the point. Because gives the reason. Sad? Why? Because she lost her friend. Not sure? Start with I think.",
             "gesture": "nod",
             "slide": {
@@ -10420,7 +10420,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "She was sad because she lost her friend.",
-            "subtitleJa": "「ともだちを みうしなったから、かなしかったんだ。」",
+            "subtitleJa": "「ともだちが いなく なったから、かなしかったんだ。」",
             "subtitleEn": "She was sad because she lost her friend.",
             "gesture": "nod",
             "slide": {
@@ -10468,7 +10468,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz time! Kai was sad. What's the reason? A, because she lost her friend. B, because she found a stone. Think!",
-            "subtitleJa": "クイズ！ カイは かなしかった。りゆうは なに？ A ともだちを みうしなったから。B いしを みつけたから。かんがえて！",
+            "subtitleJa": "クイズ！ カイは かなしかった。りゆうは なに？ A ともだちが いなく なったから。B いしを みつけたから。かんがえて！",
             "subtitleEn": "Quiz time! Kai was sad. What's the reason? A, because she lost her friend. B, because she found a stone. Think!",
             "gesture": "think",
             "slide": {
@@ -10484,7 +10484,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A! She was sad because she lost her friend. Because gives the reason. Wonderful thinking!",
-            "subtitleJa": "こたえは A！ ともだちを みうしなったから、かなしかった。because で りゆうを いうんだね。よく かんがえたね！",
+            "subtitleJa": "こたえは A！ ともだちが いなく なったから、かなしかった。because で りゆうを いうんだね。よく かんがえたね！",
             "subtitleEn": "It's A! She was sad because she lost her friend. Because gives the reason. Wonderful thinking!",
             "gesture": "clap",
             "slide": {
@@ -10590,7 +10590,7 @@
       "vocab": [
         {
           "en": "scared",
-          "ja": "こわがって",
+          "ja": "こわがって いる",
           "emoji": "😨",
           "core": true
         },

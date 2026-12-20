@@ -238,7 +238,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["I like the space farmer poster!", "うちゅうで やさいを そだてる ひとの ポスターが すき！", "Ooh! Farming in space! Beep!", "わあ！ うちゅうで のうぎょう！ ピッ！"],
     ]),
     T("In the future, there will be new jobs. What kind of jobs will there be?", "みらいには あたらしい しごとが できるよ。どんな しごとが あると おもう？", [
-      ["In the future, there will be people who take care of robots.", "みらいには ロボットの せわを する ひとが いると おもう。", "Yes! Robots will need doctors, too!", "うん！ ロボットにも おいしゃさんが いるね！"],
+      ["In the future, there will be people who take care of robots.", "みらいには ロボットの せわを する ひとが いると おもう。", "Yes! Robots will need doctors, too!", "うん！ ロボットにも おいしゃさんが ひつように なるね！"],
       ["In the future, there will be people who clean the ocean.", "みらいには うみを きれいに する ひとが いると おもう。", "Good idea! The sea will be so clean.", "いい かんがえ！ うみが とても きれいに なるね。"],
       ["In the future, there will be people who 〇〇.", "みらいには 〇〇 ひとが いると おもう。", "Interesting idea! Beep!", "おもしろい かんがえ！ ピッ！"],
     ]),
@@ -464,7 +464,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["AI can make mistakes, too.", "AIも まちがえる ことが あるんだよ。", "Wow! Beep! Even me!", "そうなんだ！ ピッ！ ぼくも まちがえるかも！"],
       ["The AI Helper made a mistake!", "AIヘルパーが まちがえたんだ！", "Oh no! Silly AI Helper!", "あらら！ おっちょこちょいな AIヘルパー！"],
     ]),
-    T("So, can we still use AI?", "それじゃ、AIは まだ つかって いいの かな？", [
+    T("So, can we still use AI?", "それでも、AIは つかって いいの かな？", [
       ["AI can help us, but we should check the answers.", "AIは やくに たつけど、こたえは たしかめた ほうが いいよ。", "That's right! Check, check, check!", "そのとおり！ たしかめる、たしかめる！"],
       ["Yes, but we should look at books, too.", "うん、でも ほんも みた ほうが いいね。", "Yes! Books are very helpful.", "うん！ ほんは とても やくに たつね。"],
     ]),

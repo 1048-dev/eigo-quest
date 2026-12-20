@@ -61,7 +61,7 @@ export const WORLD_32: LessonRolePlay[] = [
       ["It's so hard! Is the desert all sand?", "すごく かたい！ さばくって ぜんぶ すななの？", "Hard, right? Look around and guess.", "かたいでしょ？ まわりを みて、あてて みて。"],
     ]),
     T("See all those rocks and small stones? So, is the desert all sand?", "いわや ちいさい いしが たくさん みえる？ じゃあ、さばくは ぜんぶ すな かな？", [
-      ["No. Most of the Sahara is rock and gravel.", "ううん。サハラさばくは ほとんどが いわと じゃり なんだ。", "That's right! Gravel means lots of small stones.", "そのとおり！ じゃりは ちいさな いしが たくさん ある ことだよ。"],
+      ["No. Most of the Sahara is rock and gravel.", "ううん。サハラさばくは ほとんどが いわと じゃり なんだ。", "That's right! Gravel means lots of small stones.", "そのとおり！ じゃりは ちいさな いしが たくさん あつまった ものだよ。"],
       ["No! Most of the Sahara is rock and gravel, not sand.", "ううん！ サハラさばくは ほとんどが すなじゃ なくて、いわと じゃり なんだ。", "Right! Sand dunes are only one part.", "あたり！ すなの おかは ほんの いちぶ なんだ。"],
     ]),
     T("Look over there! Palm trees and a pond! Do you know what this place is?", "あそこを みて！ ヤシの きと いけ！ ここが どんな ばしょか しってる？", [
@@ -144,7 +144,7 @@ export const WORLD_32: LessonRolePlay[] = [
     ]),
     T("Here's the oasis! I'm thirsty now. Ask me a question!", "オアシスに ついた！ こんどは のどが かわいたよ。しつもん して！", [
       ["How much water can a camel drink?", "ラクダは どのくらい みずを のめるの？", "Watch me and see! Gulp, gulp, gulp!", "みてて！ ゴクゴク ゴクゴク！"],
-      ["How much water can you drink?", "あなたは どのくらい みずを のめるの？", "Let's see! Gulp, gulp, gulp!", "みてて！ ゴクゴク ゴクゴク！"],
+      ["How much water can you drink?", "ハンフリーは どのくらい みずを のめるの？", "Let's see! Gulp, gulp, gulp!", "みてて！ ゴクゴク ゴクゴク！"],
     ]),
     T("Ahh, I feel great now! How much did I drink, do you think?", "ああ、げんきが でた！ ぼく、どのくらい のんだと おもう？", [
       ["About 100 liters at one time!", "いちどに やく 100リットル！", "That's right! That's about half a bathtub!", "そのとおり！ おふろの はんぶん くらい だよ！"],
@@ -210,10 +210,10 @@ export const WORLD_32: LessonRolePlay[] = [
     ]),
     T("Now look at that white fox! Its ears are tiny. Ask me about it!", "こんどは あの しろい キツネを みて！ みみが ちいさいね。きいて みて！", [
       ["What about the Arctic fox?", "ホッキョクギツネは どう なの？", "It has small ears and thick fur to keep heat in.", "ねつを にがさない ように、ちいさな みみと ぶあつい けが あるの。"],
-      ["Your ears are big. What about the Arctic fox?", "あなたの みみは おおきいね。ホッキョクギツネは どう なの？", "It has small ears to keep heat in. My big ears let heat out!", "ねつを にがさない ように、みみが ちいさいの。わたしの おおきな みみは ねつを にがすんだよ！"],
+      ["Your ears are big. What about the Arctic fox?", "フェンの みみは おおきいね。ホッキョクギツネは どう なの？", "It has small ears to keep heat in. My big ears let heat out!", "ねつを にがさない ように、みみが ちいさいの。わたしの おおきな みみは ねつを にがすんだよ！"],
     ]),
     T("My friend can't see the picture. Can you tell her about the Arctic fox?", "わたしの ともだちには えが みえないの。ホッキョクギツネの こと、おしえて あげて くれる？", [
-      ["Sure! It has small ears and thick fur to keep heat in.", "いいよ！ ねつを にがさない ように、ちいさな みみと ぶあつい けが あるんだよ。", "Thank you! Now she can imagine it.", "ありがとう！ これで あたまに うかぶって。"],
+      ["Sure! It has small ears and thick fur to keep heat in.", "いいよ！ ねつを にがさない ように、ちいさな みみと ぶあつい けが あるんだよ。", "Thank you! Now she can imagine it.", "ありがとう！ これで どんな キツネか わかったって。"],
       ["OK! It has small ears and thick fur to keep heat in. Its ears are tiny!", "うん！ ねつを にがさない ように、ちいさな みみと ぶあつい けが あるんだよ。みみが すごく ちいさいの！", "Tiny ears! She's smiling.", "ちいさな みみ！ わらって いるよ。"],
     ]),
     T("Opposite homes, opposite ears! Which animal do you like best?", "はんたいの すみか、はんたいの みみ！ どの どうぶつが いちばん すき？", [

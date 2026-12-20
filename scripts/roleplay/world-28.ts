@@ -168,7 +168,7 @@ export const WORLD_28: LessonRolePlay[] = [
     ]),
     T("What else is it used for?", "ほかに なにに つかうの？", [
       ["It's used for carrying things.", "ものを はこぶ ために つかうよ。", "For carrying things! Like a bag.", "ものを はこぶ ため！ かばん みたいだね。"],
-      ["You can make a bag with it. Look!", "これで かばんが つくれるよ。みて！", "Wow, a bag! So smart!", "わあ、かばん！ あたまが いい！"],
+      ["You can make a bag with it. Look!", "これで かばんが つくれるよ。みて！", "Wow, a bag! So smart!", "わあ、かばん！ すごい アイデア！"],
     ]),
     T("I have a basket from Kenya. Ask me a question about it!", "ぼくは ケニアの かごを もってるよ。かごの こと しつもん して！", [
       ["What is it used for?", "なにに つかうの？", "It's used for carrying fruit from the market.", "いちばから くだものを はこぶ ために つかうよ。"],

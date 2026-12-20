@@ -472,7 +472,7 @@ export const WORLD_39: LessonRolePlay[] = [
     ]),
     T("Well, I still like my fridge best. Tell me what's good about using more ideas!", "うーん、やっぱり わたしは れいぞうこが いちばん すき。アイデアを いくつも つかうと なにが いいのか おしえて！", [
       ["Our ideas can help each other.", "アイデアどうしが たすけあえるんだよ。", "Help each other? I like the sound of that.", "たすけあう？ すてきな ひびきね。"],
-      ["The fridge saves food, and the poster brings people.", "れいぞうこが たべものを すくって、ポスターが ひとを よぶんだよ。", "Oh, I see. Every idea gets a job!", "そっか。どの アイデアにも やくめが あるのね！"],
+      ["The fridge saves food, and the poster brings people.", "れいぞうこが たべものの むだを へらして、ポスターが ひとを よぶんだよ。", "Oh, I see. Every idea gets a job!", "そっか。どの アイデアにも やくめが あるのね！"],
     ]),
     T("Now let's pretend you're my little brother. You made a robot that eats leftovers. Everyone else's idea has a job now. Is anything missing?", "こんどは きみが わたしの おとうとって ことに しよう。きみは のこりものを たべる ロボットを つくったの。ほかの みんなの アイデアには やくめが できたわ。なにか たりない ものは ある？", [
       ["Yes! What about my robot?", "うん！ ロボットは どう なるの？", "Good question! Let's find a job for it.", "いい しつもん！ やくめを さがして あげよう。"],
@@ -495,7 +495,7 @@ export const WORLD_39: LessonRolePlay[] = [
     ]),
     T("And what are steps two and three?", "それじゃあ、ステップ2と 3は？", [
       ["Step two: we'll make posters. Step three: we'll open the fridge with our families.", "ステップ2、ポスターを つくる。ステップ3、かぞくと いっしょに れいぞうこを ひらく。", "Your families will help, too? Wonderful!", "かぞくも てつだって くれるの？ すてき！"],
-      ["We'll make posters and practice a song. Then we'll open the fridge!", "ポスターを つくって うたを れんしゅう する。それから れいぞうこを ひらくよ！", "A song! That's a fun way to share.", "うた！ たのしい わけあいかた だね。"],
+      ["We'll make posters and practice a song. Then we'll open the fridge!", "ポスターを つくって うたを れんしゅう する。それから れいぞうこを ひらくよ！", "A song! That's a fun way to share.", "うた！ たのしい しらせかた だね。"],
     ]),
     T("Now let's switch! You're Amina, and I'm on the fridge team. Our action plan has three steps. Ask me about it!", "こんどは こうたい！ きみが アミナで、ぼくが れいぞうこ チーム。ぼくたちの こうどう けいかくには 3つの ステップが あるよ。きいて みて！", [
       ["What's step one?", "ステップ1は なに？", "We'll talk to the people at the community center!", "こうみんかんの ひとと はなすんだ！"],
@@ -535,7 +535,7 @@ export const WORLD_39: LessonRolePlay[] = [
 
   L(1162, "riko", [
     T("Let's pretend I'm Orbit. The hall is full of delegates. Are you ready to begin?", "わたしは オービットって ことに しよう。かいぎじょうは だいひょうで いっぱい。はじめる じゅんびは できた？", [
-      ["Yes. I'm a little nervous, but I'm ready.", "うん。ちょっと きんちょう して いるけど、じゅんびは できたよ。", "That's normal. Just look at a friendly face.", "あたりまえの ことよ。やさしい かおを みると いいわ。"],
+      ["Yes. I'm a little nervous, but I'm ready.", "うん。ちょっと きんちょう して いるけど、じゅんびは できたよ。", "That's normal. Just look at a friendly face.", "ふつうの ことよ。やさしい かおを みると いいわ。"],
       ["Yes! I practiced a lot.", "うん！ たくさん れんしゅう したよ。", "Great! You'll do well.", "いいわね！ きっと うまく いくわ。"],
     ]),
     T("OK, the conference starts now. Say your opening words!", "では、かいぎを はじめます。かいかいの ことばを いって！", [

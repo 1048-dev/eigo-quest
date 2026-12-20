@@ -412,7 +412,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["I'm sorry. We'll send someone right away.", "もうしわけ ありません。すぐに だれかを むかわせます。", "Thank you! That's very kind.", "ありがとう！ とても しんせつ ですね。"],
       ["Oh no! I'm sorry. We'll send someone right away.", "たいへん！ もうしわけ ありません。すぐに だれかを むかわせます。", "Thank you so much!", "ほんとうに ありがとう！"],
     ]),
-  ], ["Phew! Help is coming. Let's drink some cold water!", "ふう！ たすけが くるよ。つめたい おみずを のもう！"]),
+  ], ["Phew! Help is coming. Let's drink some cold water!", "ふう！ しゅうりの 人が きて くれるよ。つめたい おみずを のもう！"]),
 
   L(1008, "birimo", [
     T("Let's pretend I'm Sam, the repair person. I looked at your air conditioner. I'm sorry, but we can't fix it until tomorrow.", "ぼくは しゅうりの ひと、サムって ことに しよう。エアコンを みたよ。もうしわけ ないけど、あしたまで なおせないんだ。", [

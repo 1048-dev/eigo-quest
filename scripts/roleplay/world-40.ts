@@ -358,7 +358,7 @@ export const WORLD_40: LessonRolePlay[] = [
 
   L(1184, "birimo", [
     T("Let's pretend I'm the examiner. Oops, my mouth is full of pancake! What's your mumble mumble season?", "ぼくは めんせつかんって ことに しよう。おっと、くちの なかが パンケーキで いっぱい！ いひばん ふきな きへつは？", [
-      ["Sorry. Could you say that again, please?", "ごめんね。もう いちど いって くれる？", "Oops! Let me swallow first.", "おっと！ まず のみこむね。"],
+      ["Sorry. Could you say that again, please?", "すみません。もう いちど いって いただけますか？", "Oops! Let me swallow first.", "おっと！ まず のみこむね。"],
       ["Pardon? I couldn't hear you.", "え？ よく きこえなかった。", "Sorry! Let me swallow first.", "ごめんね！ まず のみこむね。"],
     ]),
     T("OK! What's your favorite season, and why?", "よし！ いちばん すきな きせつは なに？ それと、どうして？", [
@@ -745,7 +745,7 @@ export const WORLD_40: LessonRolePlay[] = [
   ], ["Your speech had an opinion, reasons and an example. Wonderful!", "あなたの スピーチには、いけんと りゆうと れいが あったわ。すばらしい！"]),
 
   L(1199, "kiko", [
-    T("Let's pretend I'm your teacher. Look at all those stars. This is our last night before graduation. How are you feeling tonight?", "わたしは あなたの せんせいって ことに しよう。あの ほしを ぜんぶ みて。そつぎょうしきの まえの さいごの よるね。こんやは どんな きもち？", [
+    T("Let's pretend I'm your teacher. Look at all those stars. This is our last night before graduation. How are you feeling tonight?", "わたしは あなたの せんせいって ことに しよう。ほしが いっぱいね。そつぎょうしきの まえの さいごの よるね。こんやは どんな きもち？", [
       ["A little sad, but excited, too.", "すこし さみしいけど、わくわくも してる。", "It's OK to feel both at the same time.", "どっちも かんじて いいのよ。"],
       ["I'm happy, but I'll miss this star.", "うれしいけど、この ほしと はなれるのは さみしいな。", "This star will miss you, too.", "この ほしも あなたが いなくて さみしく なるわ。"],
     ]),

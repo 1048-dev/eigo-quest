@@ -648,7 +648,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["Because she was scared of your big teeth.", "あなたの おおきな はが こわかったから。", "My teeth? Oh no. It was a misunderstanding!", "わたしの は？ そんな。ごかい だったのね！"],
       ["I think she didn't know you wanted to help.", "あなたが たすけたいって しらなかったんだと おもう。", "Exactly! It was all a misunderstanding.", "そのとおり！ ぜんぶ ごかい だったの。"],
     ]),
-    T("Then the next day, the lamb gave me a basket of apples. Now let's switch! I'm a traveler, and I just heard the wolf's story. Ask me what I think!", "そして つぎの ひ、こひつじは わたしに りんごの かごを くれたの。こんどは こうたい！ わたしは オオカミの はなしを きいた ばかりの りょこうしゃ。わたしが どう おもうか きいて！", [
+    T("Then the next day, the lamb gave me a basket of apples. Now let's switch! I'm a traveler, and I just heard the wolf's story. Ask me what I think!", "そして つぎの ひ、こひつじは わたしに りんごの かごを くれたの。こんどは こうたい！ わたしは オオカミの はなしを きいた ばかりの たびびと。わたしが どう おもうか きいて！", [
       ["Do you believe the wolf?", "オオカミを しんじる？", "Well, I'm not sure. His teeth are so big!", "うーん、わからないわ。はが とても おおきいもの！"],
       ["Do you think the wolf is bad?", "オオカミは わるものだと おもう？", "Maybe not. But I'm not sure!", "ちがうかも。でも わからないわ！"],
     ]),
@@ -702,7 +702,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["Wow! What's that place?", "わあ！ あそこは どこ？", "Let me check my map. Oh! I know! But you tell me first!", "ちずを みて みるね。あっ！ わかった！ でも さきに きみが いって！"],
       ["What's that place? It's so pretty!", "あそこは どこ？ すごく きれい！", "It is! Let me check my map.", "ほんとだね！ ちずを みて みるね。"],
     ]),
-    T("Now let's switch! You're Nib, and I'm a traveler. Look at those hills! What's that place?", "こんどは こうたい！ きみが ニブで、ぼくが りょこうしゃ。あの おかを みて！ あそこは どこ？", [
+    T("Now let's switch! You're Nib, and I'm a traveler. Look at those hills! What's that place?", "こんどは こうたい！ きみが ニブで、ぼくが たびびと。あの おかを みて！ あそこは どこ？", [
       ["That's the Highlands of the Heart.", "あれは こころの こうげん だよ。", "The Highlands of the Heart! It sounds lovely.", "こころの こうげん！ すてきな なまえ だね。"],
       ["That's the Highlands of the Heart. I wonder what stories are waiting there.", "あれは こころの こうげん だよ。どんな おはなしが まって いるのかな。", "Ooh, I want to find out!", "わあ、しりたいな！"],
     ]),

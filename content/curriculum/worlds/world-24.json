@@ -1459,7 +1459,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが えきいんさんの やくを するよ。えきいんさんに きっぷの しゅるいを きかれるよ。One way or round trip? に こたえて、なまえは いわずに なんまい いるかも つたえよう",
+          "goalJa": "ハルが えきいんさんの やくを するよ。えきいんさんに きっぷの しゅるいを きかれるよ。One way or round trip? に こたえて、なんまい いるかも つたえよう（じぶんの なまえは いわなくて OK）",
           "starterEn": "Let's pretend I'm a ticket clerk. Next, please! How can I help you?",
           "targetExpressions": [
             "One way or round trip?",
@@ -13680,7 +13680,7 @@
           },
           {
             "en": "Good night! See you in the morning.",
-            "ja": "おやすみ！また あした の あさね。"
+            "ja": "おやすみ！また あしたの あさね。"
           }
         ],
         "testPoints": [

@@ -401,7 +401,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["It's making shiny paper!", "ぴかぴかの かみを つくってるよ！", "Shiny! I can see my face in it!", "ぴかぴか！ かおが うつってる！"],
       ["It's cutting the paper.", "かみを きってるよ。", "Snip, snip! So fast!", "チョキチョキ！ すごく はやい！"],
     ]),
-    T("We use lots of paper every day. What can we do with old paper?", "ぼくたちは まいにち かみを たくさん つかうよね。ふるい かみは どう できる？", [
+    T("We use lots of paper every day. What can we do with old paper?", "ぼくたちは まいにち かみを たくさん つかうよね。ふるい かみは どう したら いい？", [
       ["We can recycle old paper.", "ふるい かみは リサイクル できるよ。", "Yes! Let's collect our old notebooks.", "そう！ ふるい ノートを あつめよう。"],
       ["We can recycle it and make new paper.", "リサイクルして、あたらしい かみに できるよ。", "Yes! Let's collect our old notebooks.", "そう！ ふるい ノートを あつめよう。"],
     ]),
