@@ -2,6 +2,31 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 110（2026-12-21）— **ロールプレイの 〇〇 の お手本の 🔊 が「I'm ing.」「I have on Monday.」と よんで いた → 〇〇 を「…」（間）に・声 400 文（本番は まだ）**
+
+C: の あき 225 MB（はじめ）→ 213〜217 MB（ほかの アプリ）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜109 と おなじ）。
+ループ 109 の「つぎ」の とおり、先生の segment いがいの 声の 文（conversation・library・word・recap・yearly、86,730 文）を scan109 の パターンで さがした（`.tmp/scan110.ts` → `.tmp/scan110.txt`）。
+いちばん 大きかったのは **ロールプレイの こたえの 候補「〇〇」**: 画面の 🔊・だまった ときの お手本・声の 計画（conversationTtsLines）が 〇〇 を **ぬいて** よんで いた（`.tmp/slot110.ts`: 〇〇 が 文の とちゅう 142・おわり 545、ちがう 文 421）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **〇〇 が 文の とちゅう**: 「I'm 〇〇ing.」→「I'm ing.」・「I have 〇〇 on Wednesday.」→「I have on Wednesday.」・「I want a 〇〇 cake.」→「I want a cake.」 | L7〜L1190（142） | 高（子どもが 🔊 で まねる お手本が まちがった 英語） | **なおした**: `spokenSlotModel`（roleplay.ts）で 〇〇 を「…」に →「I'm…」「I have… on Wednesday.」。「…」は speechSentences で 文を わけない |
+| 2 | **〇〇 が 文の おわり**: 「My favorite food is 〇〇.」→「My favorite food is.」（おわった 文に きこえる） | L1〜L1200（545） | 高 | **なおした**:「My favorite food is…」（つづきを いう 間） |
+| 3 | おなじ 関数を 3 か所で: 画面の 🔊（ConversationStep の spokenModel）・きこえなかった ときの お手本・声の 計画（engine.ts）。ずれると 声が ブラウザの 声に なる | src | 中 | **なおした**: 3 か所 とも `spokenSlotModel`。tests/loop110 が ぜんぶの レッスンで 声の 計画に 入るかを みる |
+| 4 | ことば・ロールプレイの 声の ハイフンの つづり（B-I-R-I-M-O・K-I-K-O・R-I-K-O・H-A-R-U） | L182〜L210（5） | 中 | **なおした**: cleanForSpeech で「K, I, K, O」（ループ 108・109 の 先生の 声と おなじ）。字幕は そのまま |
+| 5 | ことば・としょかんの「Zzz...」（ズズズ） | L130・L132・L172 | 中 | **なおした**: 声だけ「Snore, snore.」（ループ 107 と おなじ）。tug-of-war・T-shirt は かわらない |
+| 6 | 声: 388 ＋ 12 文 | .data/tts | — | `disk-guard --min 150 -- tts:generate -- --reserve 20000`（ElevenLabs 3,513 ＋ 196 クレジット・失敗 0・C: いちばん 少ない とき 213 MB）。`loop24-voice-audit` 400 こ よめない 0・`.tmp/audit110.mjs` 無音・ながさ・音われ 0（「…」の 間 さいだい 0.74 秒）。のこり（記録の 計算）**177,154** |
+| 7 | 「…」の 間が 子どもに「ここに じぶんの ことば」と つたわるか（耳で たしかめて いない・SILENT） | — | 低 | iPhone で きく ときに |
+| 8 | としょかん・会話の まっすぐな "（6,900）は 引用の しるし。cleanForSpeech で よまない ので もんだい なし | — | — | しない |
+| 9 | 会話の「There it is!」「Yes, it is.」「I'd love to!」は ただしい 英語（scan の「とちゅうで きれる」は ほとんど 〇〇 の ぬけ だった） | — | — | しない |
+| 10 | のこり: OK・TV など 大文字の ことば・Hmm／Mmm／Brr／Shh（ElevenLabs は おとと して よむ）は 耳で たしかめて いない | word・conversation | 低 | iPhone で きく ときに |
+
+テスト: tests/loop110.test.ts（5）・tests/loop25 を あたらしい 関数に。vitest **225 ファイル・4,725／4,725 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）・tsc OK。
+
+### つぎの ループの さいしょに する こと
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean`（ループ 103 の src・ループ 104〜110 の 声と src）→ verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`。**ループ 110 は 画面（ConversationStep）も かわった** ので、デプロイの あと L7・L193・L422 の かいわで 〇〇 の 🔊 が mp3 で なるか（ネットワークで）たしかめる。
+- ディスク まちの あいだは: `.tmp/find78.mjs 1` の のこり（1 票の ja／ことば えらび）。
+
 ## ループ 109（2026-12-21）— **6年（L1001〜L1200）の 先生の 声の しらせ（[tts]）を なおし、声を 158 文 つくった（本番は まだ）**
 
 C: の あき 246 MB（はじめ）→ 225〜243 MB（ほかの アプリ）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜108 と おなじ）。

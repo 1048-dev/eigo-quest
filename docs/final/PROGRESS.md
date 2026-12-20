@@ -3269,3 +3269,25 @@
 
 ### ほか
 - けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。
+
+## 2026-12-21 改善ループ 110（**ロールプレイの 〇〇 の お手本の 声を「…」に なおし、声を 400 文 つくった・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 225 MB → いちばん 少ない とき 213 MB → おわり 216 MB（ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103〜110 は check:all まち）。
+- 先生の segment いがいの 声の 文 86,730 を scan109 の パターンで さがした（`.tmp/scan110.ts`）。
+- **ロールプレイの こたえ 〇〇**: 🔊・だまった ときの お手本・声の 計画が 〇〇 を ぬいて「I'm ing.」「I have on Wednesday.」「My favorite food is.」と よんで いた（ちがう 文 421・`.tmp/slot110.ts`・`.tmp/slot110b.ts` で ぜんぶ 見た）。
+  - `src/lib/conversation/roleplay.ts` に `spokenSlotModel`: 〇〇（〇〇ing も）を「…」に →「I'm…」「I have… on Wednesday.」「A… please.」「Once upon a time, … lived here.」。「…」（U+2026）は speechSentences で 文を わけない。
+  - つかう ところ 3 か所（ConversationStep の spokenModel・きこえなかった ときの お手本・engine.ts の conversationTtsLines）を ぜんぶ この 関数に。
+- **声だけの よみ**（cleanForSpeech）: ハイフンの つづり B-I-R-I-M-O・K-I-K-O・R-I-K-O・H-A-R-U → コンマ・Zzz... → Snore, snore.（ループ 107〜109 の 先生の 声と おなじ）。字幕・画面は そのまま。
+- 声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` を 2 回（**388 ＋ 12 文**・ElevenLabs の character-cost 3,513 ＋ 196・失敗 0）→ のこり（記録の 計算）**177,154**。`loop24-voice-audit` 400 こ よめない 0・`.tmp/audit110.mjs` 無音・ながさ・音われ 0（「…」の 間 さいだい 0.74 秒）。
+
+### たしかめた こと
+- tests/loop110.test.ts（5: 〇〇 → …・文が わかれない・ぜんぶの レッスンで 声の 計画に 入る・ハイフン／Zzz・画面も おなじ 関数）。tests/loop25 を あたらしい 関数に。tsc OK・vitest **225 ファイル・4,725／4,725 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）。
+- QA・check:all・verify:prod は していない（ディスク）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → `npm run deploy:lean` → verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`。ループ 110 は 画面（ConversationStep）も かわった ので、L7・L193・L422 の かいわの 〇〇 の 🔊 が mp3 で なるかも。
+- ディスク まちの あいだは `.tmp/find78.mjs 1` の のこり。
+
+### ほか
+- けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。
