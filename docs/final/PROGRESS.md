@@ -3337,3 +3337,26 @@
 
 ### ほか
 - けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり・声の しらべ〈loop24-voice-audit が じぶんで 立てて とじる〉だけ）。
+
+## 2026-12-21 改善ループ 113（**便名の 声を 2けたずつ・L450 live → live show・内容レビューの 1票を ぜんぶ 見おわった・声 26 文・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 249 MB → おわり 246 MB（ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103〜113 は check:all まち）。
+- 内容レビューの 1票の のこり `node .tmp/sel111.mjs quiz`（2）・`tts`（13）を 見た。これで 1票の タグは ぜんぶ 見おわった。
+- **便名の よみ**: かいわ・ことばの 声が Flight 205 を two hundred five と よんで いた（L992〜L1006）。`src/lib/speech/voice.ts` に `flightNumberWords`（205 → two oh five・318 → three eighteen・1120 → eleven twenty・1100 → eleven hundred）、`cleanForSpeech` で「Flight 999／9999」を よみかえる（声だけ）。「hundred」が ある 文（L991 の クイズ）は こたえが わかる ので しない。先生の segment は cleanForSpeech を とおらない（もう ことばで かいて ある）。
+- **ト書きの 行**: 行 まるごと「(…)」は cleanForSpeech で ""（L607 だけ）。`tts.ts` の `oneVoice` は 声に しない 文を かぞえない（かいわの 0.8 の きまりが かわらない ように）。
+- **L450 live**: L791 の live（すむ）と おなじ ttsHash で、どちらかは かならず ちがう よみだった → L450 の vocab を live show／ライブショー（なまの ショー）・スライドも。
+- L1184 mumble mumble → Mmf, what's your mmf season?（JSON ＋ scripts/roleplay/world-40.ts・`roleplay:merge -- 40` で かわり なし）・L1115 forecast の ja を よほう（これからの よそう）・L662 scope の tipJa を「みる・しらべる どうぐ」。L614 (whispering) は もう よんで いなかった。
+- stickers:index・phrasebook:doc（かわり なし）。
+- 声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` **26 文**（70 文は おなじ よみの 声・ElevenLabs の character-cost 537・失敗 0）→ のこり（記録の 計算）**175,647**。`loop24-voice-audit --since 2026-12-20T20:30` 1,376 こ よめない 0・`.tmp/audit113.mjs` 26 こ 無音・ながさ・音われ 0。
+
+### たしかめた こと
+- tests/loop113.test.ts（9）。tsc OK・vitest **228 ファイル・4,742／4,742 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）。
+- QA・check:all・verify:prod は していない（ディスク）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → `npm run deploy:lean` → verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`・L994／L450 の 声。
+- ディスク まちの あいだは おなじ つづりで よみが ちがう ことば（read・wind・tear・close・lead・bow・record・live など）が ちがう いみで おなじ mp3 に なって いないか さがす。
+
+### ほか
+- けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり・声の しらべ〈loop24-voice-audit が じぶんで 立てて とじる〉だけ）。

@@ -2,6 +2,30 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 113（2026-12-21）— **声の よみかた（便名・おなじ つづりの live・ト書き）と 内容レビューの 1票の さいご（quiz 2・tts 13）・声 26 文（本番は まだ）**
+
+C: の あき 249 MB（はじめ）→ 246 MB（おわり）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜112 と おなじ）。
+ループ 112 の「つぎ」の とおり `node .tmp/sel111.mjs quiz`（2）・`tts`（13）を 見た。**これで 内容レビューの 1票は ぜんぶ 見おわった。**
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **かいわの 声が 便名を「two hundred five」「one thousand one hundred twenty」と よむ**（レッスンの めあては two oh five・eleven twenty） | L992・L994・L996・L998・L1006 の かいわ・ことば（Flight 205／318／760／1120） | 中（ならった よみと ちがう 声） | なおした（`cleanForSpeech` で 便名は 2けたずつ〈flightNumberWords〉。声だけ・字幕は そのまま。「hundred」が ある 文〈L991 の クイズ〉は こたえが わかる ので そのまま。先生の segment は もう ことばで かいて ある） |
+| 2 | **L450 live（ライブの /laɪv/）と L791 live（すむ /lɪv/）が おなじ mp3**（ttsHash が おなじ → どちらかは かならず ちがう よみ） | L450 vocab・スライド | 中 | なおした（L450 の ことばを live show／ライブショー〈なまの ショー〉に。先生の 声は もともと Live show!） |
+| 3 | 行 まるごとの ト書き「(Birimo is talking, but there is no sound.)」を 声で よむ | L607 conversation.lines | 低 | なおした（`cleanForSpeech` → ""・声の 計画に 入らない・`oneVoice` は 声に しない 文を かぞえない） |
+| 4 | 「mumble mumble」を ことばと して よむ（台本は Mmf） | L1184 starterEn・ロールプレイ | 低 | なおした（Mmf, what's your mmf season?・scripts/roleplay/world-40.ts も） |
+| 5 | weather report（天気予報）と forecast（よほう）が クイズで おなじ こたえに 見える | L1115 vocab | 低 | なおした（よほう（これからの よそう）） |
+| 6 | scope＝「みる どうぐ」なのに stethoscope は きく どうぐ | L662 tipJa | 低 | なおした（みる・しらべる どうぐ・きいて しらべる） |
+| 7 | (whispering) を よむ | L614 | — | もう なおって いた（ループ 1 の ト書きの きまり） |
+| 8 | 声: 26 文 | .data/tts | — | `disk-guard --min 150 -- tts:generate -- --reserve 20000`（ElevenLabs 537 クレジット・失敗 0）。`loop24-voice-audit --since 2026-12-20T20:30` 1,376 こ よめない 0・`.tmp/audit113.mjs` 26 こ 無音・ながさ・音われ 0。のこり（記録の 計算）**175,647** |
+| 9 | のこり: w16Phonics の サイレント e の ことばに live（/lɪv/ は れいがい）が ある | src/lib/curriculum/w16Phonics.ts | 低 | まだ（つぎ） |
+| 10 | ディスク 250 MB → check:all・デプロイ できない（本番は ループ 102） | — | 高 | オーナーまち |
+
+テスト: tests/loop113.test.ts（9）。vitest **228 ファイル・4,742／4,742 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）・tsc OK。
+
+### つぎの ループの さいしょに する こと
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean`（ループ 103〜113）→ verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`。デプロイの あと L994 の かいわ（two oh five の mp3）・L450 の live show も。
+- ディスク まちの あいだは: おなじ つづりで よみが ちがう ことば（live・read・wind・tear・close・lead・bow・record など）が おなじ mp3 に なって いないか ぜんぶ さがす（ループ 113 の #2 と おなじ もんだい）・#9。
+
 ## ループ 112（2026-12-21）— **ロールプレイの やさしさ・学年・おはなしとの くいちがいを なおした（内容レビューの 1票 consistency・kid・level から 約 120 か所）・声 42 文（本番は まだ）**
 
 C: の あき 226 MB（はじめ）→ 219〜250 MB（ほかの アプリ）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜111 と おなじ）。
