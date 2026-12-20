@@ -5,10 +5,10 @@
  */
 import type { Metadata } from "next";
 import Link from "next/link";
-import { isDbUp } from "@/lib/db";
 import { recallNoteJa } from "@/lib/report/recallNote";
 import { summaryLinesJa, wordsHeadlineJa } from "@/lib/report/monthlyReport";
-import { deliveryFileFor, findDeliveryByToken } from "@/lib/services/monthlyDeliveryService";
+import { lookupDeliveryLink } from "@/lib/services/deliveryLink";
+import { deliveryFileFor } from "@/lib/services/monthlyDeliveryService";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
@@ -33,20 +33,16 @@ function Notice({ title, children }: { title: string; children: React.ReactNode 
 
 export default async function DownloadPage({ params }: { params: Promise<{ token: string }> }) {
   const { token } = await params;
-  if (!(await isDbUp())) {
+  // 改善ループ 103: isDbUp() で 見きらない（コールドスタートで「ただいま表示できません」に なって いた）
+  const found = await lookupDeliveryLink(token);
+  if (found.state === "down") {
     return (
       <Notice title="学習レポート">
         <p className="font-bold">ただいま表示できません。しばらくしてからもう一度お試しください。</p>
       </Notice>
     );
   }
-  let view = null;
-  try {
-    view = await findDeliveryByToken(token);
-  } catch {
-    view = null;
-  }
-  if (!view) {
+  if (found.state === "gone") {
     return (
       <Notice title="リンクが使えません">
         <p className="font-bold">このリンクは有効期限（30日）が切れているか、正しくありません。</p>
@@ -55,6 +51,7 @@ export default async function DownloadPage({ params }: { params: Promise<{ token
       </Notice>
     );
   }
+  const view = found.view;
   const s = view.summary;
   const words = s ? wordsHeadlineJa(s) : null;
   const expires = new Intl.DateTimeFormat("ja-JP", { timeZone: process.env.APP_TIMEZONE || "Asia/Tokyo", month: "long", day: "numeric" }).format(view.expiresAt);

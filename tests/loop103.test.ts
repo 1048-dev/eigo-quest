@@ -3,7 +3,11 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
+
+const marks = vi.hoisted(() => ({ down: 0 }));
+vi.mock("@/lib/db", () => ({ prisma: {}, isDbUp: async () => false, markDbDown: () => { marks.down++; } }));
+const { lookupDeliveryLink } = await import("@/lib/services/deliveryLink");
 // @ts-expect-error 型の ない mjs
 import { packTts, readPackIndex, slimPacks, rebuildPack, NAMES_FILE } from "../scripts/lib/ttsPack.mjs";
 // @ts-expect-error 型の ない mjs
@@ -45,6 +49,48 @@ describe("けした パックを ある もの として パックを ふやす�
     slimPacks(root);
     const r = packTts(root, { maxBytes: 700_000, small: 100 });
     expect(r.made).toBe(3);
+  });
+});
+
+describe("LINE の PDF リンク（/d/<token>）は isDbUp で 見きらない", () => {
+  const view = { id: "d1", childName: "はる" } as never;
+  const connErr = Object.assign(new Error("Can't reach database server"), { code: "P1001" });
+  const noWait = async () => {};
+  afterEach(() => { marks.down = 0; vi.unstubAllEnvs(); });
+
+  it("isDbUp が false（コールドスタート）でも じかに さがして 出す", async () => {
+    vi.stubEnv("DATABASE_URL", "postgres://x");
+    expect(await lookupDeliveryLink("t", { find: async () => view, wait: noWait })).toEqual({ state: "ok", view });
+    expect(await lookupDeliveryLink("t", { find: async () => null, wait: noWait })).toEqual({ state: "gone" });
+  });
+
+  it("つながらない エラーは 1 回 まって やりなおす・2 回 つづけば「ただいま」", async () => {
+    vi.stubEnv("DATABASE_URL", "postgres://x");
+    let n = 0;
+    const waits: number[] = [];
+    const flaky = async () => { if (n++ === 0) throw connErr; return view; };
+    expect(await lookupDeliveryLink("t", { find: flaky, wait: async (ms) => { waits.push(ms); } })).toEqual({ state: "ok", view });
+    expect(waits).toEqual([1500]);
+    expect(marks.down).toBe(0);
+    expect(await lookupDeliveryLink("t", { find: async () => { throw connErr; }, wait: noWait })).toEqual({ state: "down" });
+    expect(marks.down).toBe(1);
+  });
+
+  it("ほかの エラーは まえと おなじ「リンクが使えません」・DATABASE_URL が ない ときは「ただいま」", async () => {
+    vi.stubEnv("DATABASE_URL", "postgres://x");
+    const err = vi.spyOn(console, "error").mockImplementation(() => {});
+    expect(await lookupDeliveryLink("t", { find: async () => { throw new TypeError("x"); }, wait: noWait })).toEqual({ state: "gone" });
+    err.mockRestore();
+    vi.stubEnv("DATABASE_URL", "");
+    expect(await lookupDeliveryLink("t", { find: async () => view, wait: noWait })).toEqual({ state: "down" });
+  });
+
+  it("ページと ファイルの ルートは isDbUp を つかわない", () => {
+    for (const f of ["src/app/d/[token]/page.tsx", "src/app/d/[token]/[file]/route.ts"]) {
+      const src = readFileSync(f, "utf8");
+      expect(src, f).not.toMatch(/await isDbUp\(|import \{[^}]*isDbUp/);
+      expect(src, f).toMatch(/lookupDeliveryLink\(token\)/);
+    }
   });
 });
 

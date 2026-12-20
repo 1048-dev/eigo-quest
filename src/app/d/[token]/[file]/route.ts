@@ -1,6 +1,7 @@
 import { isDbConnectionError } from "@/lib/api/server";
-import { isDbUp, markDbDown } from "@/lib/db";
-import { deliveryFileFor, findDeliveryByToken, renderDeliveryReport } from "@/lib/services/monthlyDeliveryService";
+import { markDbDown } from "@/lib/db";
+import { lookupDeliveryLink } from "@/lib/services/deliveryLink";
+import { deliveryFileFor, renderDeliveryReport } from "@/lib/services/monthlyDeliveryService";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -29,8 +30,10 @@ const safeName = (name: string) => name.replace(/[^A-Za-z0-9._-]/g, "_");
 export async function GET(req: Request, { params }: { params: Promise<{ token: string; file: string }> }) {
   const { token, file } = await params;
   try {
-    if (!(await isDbUp())) return text("ただいま表示できません。しばらくしてからもう一度お試しください。", 503);
-    const view = await findDeliveryByToken(token);
+    // 改善ループ 103: isDbUp() で 見きらない（コールドスタートで 503 に なって いた）
+    const found = await lookupDeliveryLink(token);
+    if (found.state === "down") return text("ただいま表示できません。しばらくしてからもう一度お試しください。", 503);
+    const view = found.state === "ok" ? found.view : null;
     const target = view ? deliveryFileFor(view, file) : null;
     if (!view || !target) return text("このリンクは有効期限が切れているか、正しくありません。", 404);
     if (target.kind === "workbook") {
