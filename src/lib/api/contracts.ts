@@ -212,7 +212,7 @@ const LessonStepSchema = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("flashcards"), minutes: num(4), itemIds: safeArray(z.string()),
     game: z.enum(["cards", "mystery", "find"]).optional().catch(undefined), findIds: z.array(z.string()).optional().catch(undefined) }),
   z.object({ kind: z.literal("tpr"), minutes: num(4), itemIds: safeArray(z.string()), game: z.enum(["drill", "emma_says"]).optional().catch(undefined) }),
-  z.object({ kind: z.literal("phonics"), minutes: num(5), focus: safeArray(z.string()), words: safeArray(z.string()), tipJa: str(), examples: z.array(z.string()).optional(), spoken: z.array(z.string()).optional() }),
+  z.object({ kind: z.literal("phonics"), minutes: num(5), focus: safeArray(z.string()), words: safeArray(z.string()), tipJa: str(), examples: z.array(z.string()).optional(), spoken: z.array(z.string()).optional(), sounds: z.array(z.string()).optional() }),
   z.object({
     kind: z.literal("school_expressions"), minutes: num(4), itemIds: safeArray(z.string()), testPoints: safeArray(z.string()),
     // run19 P1: 学年の 段階ごとの「かく」かわりの れんしゅう（listen = おとで えらぶ・word = ことば 1つ・sentence = 文）
