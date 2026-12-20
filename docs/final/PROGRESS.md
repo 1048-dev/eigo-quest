@@ -3079,3 +3079,26 @@
 
 ### ほか
 - けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。サーバーは stop-check-servers で とめた（確認用 サーバー 0。Docker の 古い eq-check-db は まえと おなじく 読みとり専用で けせない・うごいて いない）。
+
+## 2026-12-20〜21 改善ループ 101・102（**1・2年の 先生の 声の つなげよみを かなの おとに・check:all 14/14・デプロイは C: の あき が たりず まだ**）
+
+### どこまで できたか
+- ループ 101 は check:all の E2E が PC の おもさ（CPU 100%・あき メモリ 269 MB）で 8 NG の まま とちゅうで きれて いた（PROGRESS に かかれて いなかった ので ここに まとめる。なおした ものは `BACKLOG.md` の ループ 101: L1〜L60 の「/s/, /s/」「c, a, t. cat!」を かなの おとに・声 83 文＋つくりなおし 1）。
+- ループ 102: ループ 101 の「つぎに する こと」どおり、L61〜L360 の 先生の 声の つなげよみを `.tmp/blend102.mjs <from> <to> [--apply]` で かなの おとに（L61〜L200 74・L201〜L360 45・L381／L382 は 英語だけの きまりなので つづりを よまない 英語に・L182 の /eɪ/ → エイ）。英語だけの セグメント 17 こ（W12 まで）は lang を "mix" に した。
+- 声: `tts:generate -- --reserve 20000` で 122 文（5,183 クレジット・失敗 0）→ のこり（記録の 計算）**232,705**。`loop24-voice-audit --since 2026-12-20T21:30` 121 こ よめない 0・`.tmp/audit102.mjs` 無音・ながさ・音われ 0。
+- **本番は ループ 100 の まま**（下の「ほか」）。
+
+### たしかめた こと
+- QA（種 2026122102 の 60 レッスン ＋ 12 テスト・`.tmp/pick102.ts`・ブラウザ 2）**71/72** → L372（声を つくって いた 12:49 UTC に ロボットが 7〜10 秒 おそかった）を ブラウザ 1 つで **2/2**。`QA-loop102.md`・`QA-loop102-retry.md`。
+- tests/loop102.test.ts（603）。はじめ 7 こ おちた: 6 こは 音節わけ（Sat-ur-day・Ap, ple）を テストが ひろって いた → どの かたまりにも 母音が ある ものは ゆるす／1 こは L182 の /eɪ/（なおした）。
+- check:all **14/14 PASS（1回めで・90分）**: vitest 4,673/4,673・E2E 345 OK / 0 NG（ループ 101 の 8 NG は PC の おもさ だった）・DB 停止 125・axe 29 ページ 0・漢字 45 画面 0・WebKit／Firefox 14・links 4,247・bundle /lesson 230/230 kB。`checkall-loop102-full.md`。
+
+### のこり（つぎの ループの さいしょに）
+- **デプロイ**: C: の あきが 4 GB くらい に なったら `node scripts/disk-guard.mjs --min 300 --log .tmp/guard.csv -- npm run deploy:prod`（パックを もどすのに 約 2.6〜2.8 GB つかう）。そのあと verify:prod・`loop40-doubletap --prod`・`loop19-prod-voice --lessons 1,61,151,213,241,381`。src は ループ 100 の あと かわって いない（content と tests だけ）ので check:all は やりなおさなくて よい。
+- WebKit の 無音の じゅんび（data: の WAV）は iPhone の 報告まち。
+
+### ほか
+- C: の あき: はじめ 4.1 GB → QA・声の あと 3.2 GB。4 GB を きって いたので まって（3〜3.7 GB を いったり きたり・ほかの アプリ）、つくりなおせる `.next`（400 MB）を けして 4,061 MB に して から check:all（disk-guard 700 MB・いちばん 少ない とき 2,461 MB）。
+- デプロイ: `.next-e2e`・`.next/cache` を けして 3,020 MB から deploy:prod（disk-guard 300 MB）→ 声の パック 1,310 こを もどした ところで **217 MB** に なり disk-guard が とめた（Vercel には まだ なにも おくって いない・本番は ループ 100 の まま）。すぐ `deploy:prod -- --slim` で パック（2,583 MB）を けした → 2.6 GB。`.next` も けしたが あきは 3.0 → 2.85 GB と へりつづけた ので、この ループでは デプロイ しない ことに した。
+- けした もの: `.next`・`.next-e2e`・`.next/cache`（ビルドで つくりなおせる）・声の パック（deploy:prod が つくりなおす。.data/tts は さわって いない）。
+- サーバー: QA・check:all の サーバーは それぞれ じぶんで とめた（下の stop-check-servers で たしかめた）。
