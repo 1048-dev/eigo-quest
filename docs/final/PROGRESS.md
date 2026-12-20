@@ -3195,3 +3195,27 @@
 
 ### ほか
 - けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。
+
+## 2026-12-21 改善ループ 107（**4年の 先生の 声の しらせ〈[tts]〉を なおし、声を 84 文 つくった・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 1.5 GB → とちゅう **200 MB**（ほかの アプリ。わたしは 大きな ものを 書いて いない）→ おわり 267 MB。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103 の isDbUp の なおし・ループ 104〜107 の 声は check:all まち）。
+- 4年（L601〜L800）の [tts] しらせ 86（say 73 ＋ 字幕 13）: `node .tmp/tts105.mjs 601 800 - .tmp/tts107-g4.txt` → `.tmp/fix107.mjs 601 800 --apply`（fix106 と おなじ・subtitleEn だけ）。73 こ あてた（L701 の Vvv は ループ 104 の sss／zzz／fff と おなじ なので しない）。
+  - OVERRIDE: L690（Sci-en-tif-ic の ハイフン → Scientific!）・L691／L718（CAN, a, da・A, MER, i, ca → Canada, strong at the start. America, strong on mer.）・L720（Australia. The second part, tra, is strong.）・L757（Interes-ted → Listen to the end of interested.）・L767（Hel-lo → Hello, nice and slow.〈ループ 106 の L598 と おなじ〉）・L772（It's fun to act in costumes. And, It's hard to say my lines.）・L785（Start with, I hope you...）。
+  - あたらしく NOSUB: 大文字の つよい ところ・11:00・HELLO の レッスン 17 セグメントは 字幕（subtitleEn）を かえない（目で 見る ため）。
+- tests/loop107 の パターンで おなじ かたちの のこり 11 こ → `.tmp/fix107b.mjs`（Zzz → Snore, snore・Yaaawn → Yawn!／Ahh!・L767 の HELLO → Hello!!〈字幕は HELLO〉・L703 の z の おとは zzz, zzz）。10:15 などは 声が ただしく よむ ので そのまま。
+- stickers:index・phrasebook:doc（かわり なし）。subtitleJa の かわり 0 を git diff で たしかめた。
+- 声: `tts:generate -- --reserve 20000` **84 文**（ElevenLabs の character-cost 6,094・失敗 0）→ のこり（記録の 計算）**206,269**。1 回めは disk-guard（--min 300）が あき 200 MB で はじめなかった → vitest の あと 274 MB で `--min 150`（いちばん 少ない とき 266 MB）。`loop24-voice-audit --since 2026-12-20T18:55` よめない 0・`.tmp/audit107.mjs` 84 こ 無音・ながさ・音われ 0。
+
+### たしかめた こと
+- tests/loop107.test.ts（5）。tsc OK・vitest **222 ファイル・4,711／4,711 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）。
+- QA・check:all・verify:prod は していない（ディスク）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → `npm run deploy:lean` → verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 131,452,556,605,672,770`。
+- ディスク まちの あいだは 5年（`node .tmp/tts105.mjs 801 1000 - .tmp/tts108-g5.txt` → `.tmp/fix107.mjs 801 1000`、OVERRIDE・NOSUB を かきかえる → tests の パターンで のこりを さがす）。
+- C: が 300 MB を きる ことが ある。声づくりは かならず disk-guard で。
+- WebKit の 無音の じゅんび（data: の WAV）は iPhone の 報告まち。
+
+### ほか
+- けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。

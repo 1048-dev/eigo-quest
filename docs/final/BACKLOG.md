@@ -2,6 +2,32 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 107（2026-12-21）— **4年（L601〜L800）の 先生の 声の しらせ（[tts]）を なおし、声を 84 文 つくった（本番は まだ）**
+
+C: の あき 1.5 GB（はじめ）→ とちゅう 200〜270 MB（ほかの アプリ。わたしは 大きな ものを 書いて いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜106 と おなじ）。
+`node .tmp/tts105.mjs 601 800 - .tmp/tts107-g4.txt` → 4年の [tts] しらせ 86（say 73 ＋ 字幕 13）。`.tmp/fix107.mjs 601 800 --apply`（fix106 と おなじ・subtitleEn だけ。あたらしく NOSUB: 字幕の 大文字の つよい ところ・11:00・HELLO は 目で 見る ため のこす）。73 こ あてた（L701 の Vvv は sss／zzz／fff と おなじ なので しない）。
+そのあと tests/loop107 が おなじ かたちの のこり 11 こを 見つけた → `.tmp/fix107b.mjs`（Zzz → Snore, snore・Yaaawn → Yawn／Ahh・HELLO → Hello!!・L703 の z の おとは zzz）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **つよい ところの 大文字**（SCI・PHO・TOG・GRAPH・LEC・TRIC・OL・MAG・PER・CAN・MER・IT・MEX・TRA・FOOT・KEY・DOOR…）→ 声が もじで よむ／IT を アイティー・GET を ハードな g | L671〜L675・L691・L717・L718・L720・L731・L733・L734 | 高（4年の アクセントの まんなか） | 小文字・「strong at the start／strong on mer」・energetic は jet。字幕は 大文字の まま |
+| 2 | **モデルの 文が エマ じしんの ことばに きこえる**（Hold on, please.・I'm sorry.・You're on mute.・Let me show you my room.・It's OK, Pip.） | L603〜L620（10） | 高（でんわ の ワールドの はじめ） | Say,・We say,・Birimo answers,・Kiko calls Riko and says, |
+| 3 | **ことばの 名前が 文に とけこむ**（Could you is soft・Why don't you is・What's wrong is・Let me show you starts・Add by and how you go） | L602・L604・L612・L637・L645・L711・L712・L782・L798 | 中 | 「,」・The question,・Start with,・words with in, |
+| 4 | **? ! の あとの かけら**（Who's there? in a deep voice.・I'm free! with a big smile.・Help! in the dark.） | L762・L766・L770 | 中 | ようすを まえに（ask in a deep voice, Who's there?） |
+| 5 | **とちゅうで きれる 文**（It's fun to, and, It's hard to.・I usually go to bed at, and…・There's a, and・I hope you, and then） | L615・L720・L747・L749・L772・L776・L785・L787 | 中 | ... や ぜんぶの れいぶん（I usually go to bed at nine.） |
+| 6 | **いびき・あくび・大声**（Zzz・Yaaawn・HELLO） | L618・L626・L641・L642・L746・L758・L767・L784・L797・L799 | 中 | Snore, snore・Yawn!／Ahh!・Hello!! |
+| 7 | **かけら・子音・もじ**（A-wake・Gi-ant・Hel… lo…・Nt, nt・P, p・id・ic・before I C・Im.） | L657・L660・L672・L690・L702・L711・L757・L767・L771 | 中 | Soft start, strong wake・Puh, puh・the ick ending・Im, like in impossible・Hello, nice and slow |
+| 8 | **11:00**（イレブン ハンドレッド）・**It's／Its**（声で おなじ）・Watch!（みて！に きこえる）・Remember the whole world | L695・L704・L743・L629 | 中 | eleven o'clock（字幕は 11:00）・They sound the same, but look at the mark・Look at your watch!・Look back at World 21。10:15 などは 声が ただしく よむ ので そのまま |
+| 9 | 声: 84 文 | .data/tts | — | `tts:generate -- --reserve 20000`（ElevenLabs 6,094 クレジット・失敗 0）。disk-guard は C: が 200 MB で 1 回め はじめず → vitest の あと 274 MB・`--min 150` で（いちばん 少ない とき 266 MB）。`loop24-voice-audit --since 2026-12-20T18:55` よめない 0・`.tmp/audit107.mjs` 84 こ 0。のこり（記録の 計算）**206,269** |
+| 10 | のこり: 5・6年の [tts] しらせ（5年 159・6年 117）・2年 3 | — | — | つぎは 5年（L801〜L1000） |
+
+テスト: tests/loop107.test.ts（5）。vitest 222 ファイル・4,711／4,711 PASS（`.tmp/vt105.mjs`）・tsc OK。
+
+### つぎの ループの さいしょに する こと
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean`（ループ 103 の src・ループ 104〜107 の 声）→ verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 131,452,556,605,672,770`。
+- **C: が 300 MB を きる ことが ある**（ループ 107）。声づくりも disk-guard を つかう。
+- ディスク まちの あいだは 5年: `node .tmp/tts105.mjs 801 1000 - .tmp/tts108-g5.txt` → `.tmp/fix107.mjs 801 1000`（OVERRIDE・NOSUB を 5年 ように かきかえる）→ tests の パターンで のこりを さがす。
+
 ## ループ 106（2026-12-21）— **3年（L401〜L600）の 先生の 声の しらせ（[tts]）を なおし、声を 72 文 つくった・ループ 105 の 字幕の まちがい 7 こを もどした（本番は まだ）**
 
 C: の あき 1.8 GB（はじめ）→ 1.7 GB。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜105 と おなじ）。
