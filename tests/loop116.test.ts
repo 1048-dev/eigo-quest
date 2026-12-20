@@ -135,7 +135,8 @@ describe("EmmaPhoto", () => {
     const html = renderToStaticMarkup(createElement(EmmaPhoto, { gesture: "clap", pool: emmaReactionPool(false), seed: 0 }));
     // 立ち絵 1 まい ＋ まばたきの 目 1 まい
     expect(html.match(/<img /g)?.length).toBe(2);
-    expect(html.match(/\/art\/characters\/emma-[a-z_]+\.webp/g)?.length).toBe(1);
+    // React の SSR は <link rel="preload"> も 出すので src= だけ かぞえる
+    expect(html.match(/src="\/art\/characters\/emma-[a-z_]+\.webp"/g)?.length).toBe(1);
     expect(html).toContain('data-pose="so_close"');
     expect(html).toContain("/art/characters/emma-so_close.webp");
   });
