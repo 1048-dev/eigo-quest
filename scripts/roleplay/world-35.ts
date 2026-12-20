@@ -640,7 +640,7 @@ export const WORLD_35: LessonRolePlay[] = [
     ]),
     T("How does your letter end?", "てがみは どう おわるの ですか？", [
       ["I look forward to hearing from you.", "おへんじを たのしみに して います。", "What a polite ending!", "とても ていねいな おわりかた ですね！"],
-      ["I look forward to hearing from you. From, The Children's Council.", "おへんじを たのしみに して います。こども ぎかい より。", "Very nice! I'll write back soon.", "とても すてき！ すぐに へんじを かきますね。"],
+      ["I look forward to hearing from you. Best wishes, The Children's Council.", "おへんじを たのしみに して います。こども ぎかい より。", "Very nice! I'll write back soon.", "とても すてき！ すぐに へんじを かきますね。"],
     ]),
     T("Now let's pretend I'm your teacher. Before you send the letter, do you have any questions?", "こんどは わたしが せんせいって ことに しよう。てがみを おくる まえに、なにか しつもんは ある？", [
       ["Yes. Do I write my address?", "はい。じゅうしょは かきますか？", "Good question! Your address is private, so no.", "いい しつもん！ じゅうしょは ひみつ だから、かかなくて いいよ。"],

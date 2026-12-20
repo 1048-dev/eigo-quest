@@ -486,7 +486,7 @@ export const WORLD_14: LessonRolePlay[] = [
       ["Yay! Would you like some dessert?", "やった！ デザートは いかが？", "Yes, please! I love dessert!", "うん、おねがい！ デザート だいすき！"],
     ]),
     T("What dessert do you have?", "どんな デザートが あるの？", [
-      ["Try these sheep cookies!", "この ひつじの クッキー たべてみて！", "So cute! Thank you!", "かわいい！ ありがとう！"],
+      ["Try these lamb cookies!", "この こひつじの クッキー たべてみて！", "So cute! Thank you!", "かわいい！ ありがとう！"],
       ["Try this fruit jelly!", "この フルーツゼリー たべてみて！", "Yum! I love jelly!", "おいしそう！ ゼリー だいすき！"],
     ]),
     T("Thank you! I'm full now. Bye!", "ありがとう！ もう おなか いっぱい。バイバイ！", [

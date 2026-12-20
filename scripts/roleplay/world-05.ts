@@ -13,7 +13,7 @@ export const WORLD_05: LessonRolePlay[] = [
     ]),
     T("Click! Now the sun is high. It's afternoon! What do we say?", "カチッ！ おひさまが たかいね。ごごだよ！ なんて いう？", [
       ["Good afternoon.", "こんにちは。", "Yes! Good afternoon!", "そう！ こんにちは！"],
-      ["Good afternoon, Haru!", "こんにちは、ハル！", "Good afternoon! Let's eat lunch!", "こんにちは！ おひるごはんを たべよう！"],
+      ["Good afternoon, Haru!", "こんにちは、ハル！", "Good afternoon! Let's have a snack!", "こんにちは！ おやつを たべよう！"],
     ]),
     T("Click! Now it's dark. Look at the moon! What do we say?", "カチッ！ くらく なったよ。つきを みて！ なんて いう？", [
       ["Good night.", "おやすみ。", "Right! Good night!", "そのとおり！ おやすみ！"],

@@ -40,7 +40,7 @@ export const WORLD_04: LessonRolePlay[] = [
       ["Sure! Here's M.", "いいよ！ M を どうぞ。", "Thank you! I love M!", "ありがとう！ M、だいすき！"],
     ]),
     T("Do you want one more card?", "もう 1まい ほしい？", [
-      ["Yes! B, please.", "うん！ B を ください。", "Here you are! B is for bear!", "はい、どうぞ！ B は bear の B！"],
+      ["Yes! S, please.", "うん！ S を ください。", "Here you are! S is for sun!", "はい、どうぞ！ S は sun の S！"],
       ["No, thank you.", "ううん、だいじょうぶ。", "OK! Let's line them up!", "わかった！ ならべよう！"],
     ]),
   ], ["Our cards look great!", "カード、すてきだね！"]),
@@ -276,7 +276,7 @@ export const WORLD_04: LessonRolePlay[] = [
     ]),
     T("Push the button and ask!", "ボタンを おして きいてね！", [
       ["Is it a crab?", "カニ かな？", "That's right! One point!", "あたり！ 1てん！"],
-      ["Is it a fish?", "さかな かな？", "Close! It's a crab!", "おしい！ カニだよ！"],
+      ["Is it a fish?", "さかな かな？", "Good try! It's a crab!", "おしい！ カニだよ！"],
     ]),
     T("Question two! It's yellow. It's long. It's yummy!", "だい2もん！ きいろくて ながくて おいしい！", [
       ["Is it a banana?", "バナナ かな？", "Yes! Another point!", "あたり！ また 1てん！"],

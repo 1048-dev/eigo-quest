@@ -111,7 +111,7 @@ export const WORLD_30: LessonRolePlay[] = [
     ]),
     T("Wow, look at these trees! What is this place?", "わあ、この きを みて！ ここは どこ？", [
       ["This is a park that has solar trees.", "ここは ソーラーツリーが ある こうえんです。", "Solar trees? So cool! Beep!", "ソーラーツリー？ かっこいい！ ピッ！"],
-      ["This is Solar Tree Park! The trees are made of solar panels.", "ここは ソーラーツリーこうえんです！ きが ソーラーパネルで できて いるんです。", "Wow! They look so shiny!", "わあ！ すごく ぴかぴか してる！"],
+      ["This is Solar Tree Park! Their leaves are solar panels.", "ここは ソーラーツリーこうえんです！ はっぱが ソーラーパネルなんです。", "Wow! They look so shiny!", "わあ！ すごく ぴかぴか してる！"],
     ]),
     T("Why do you like this park?", "どうして この こうえんが すきなの？", [
       ["I like it because the trees give shade.", "きが ひかげを つくって くれるから すきです。", "Shade is nice on a hot day!", "あつい ひは ひかげが うれしいね！"],
@@ -423,7 +423,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["I think we need breaks because 〇〇.", "〇〇 だから、やすみが ひつようだと おもう。", "I see! Good reason.", "なるほど！ いい りゆう だね。"],
     ]),
     T("Do you have a question for me? I know a lot about screens!", "わたしに しつもんは ある？ がめんの こと、よく しってるよ！", [
-      ["Yes! How much screen time is OK?", "うん！ がめんは どれくらい みて いいの？", "Not too much! And every twenty minutes, look far away. Beep!", "みすぎは だめ！ それから 20ぷん ごとに とおくを みてね。ピッ！"],
+      ["Yes! How much screen time is OK?", "うん！ がめんは どれくらい みて いいの？", "It's different for every family. Make a plan with your family! And every twenty minutes, look far away. Beep!", "おうちに よって ちがうよ。おうちの ひとと きまりを つくってね！ それから 20ぷん ごとに とおくを みてね。ピッ！"],
       ["Yes! Are screens bad for sleep?", "うん！ がめんは ねむりに よくないの？", "A little. Turn them off before bed. Beep!", "すこしね。ねる まえには けしてね。ピッ！"],
     ]),
     T("We've looked at screens for a long time. What should we do now?", "ずっと がめんを みてたね。いまから なにを したら いい？", [

@@ -52,7 +52,7 @@ export const WORLD_33: LessonRolePlay[] = [
       ["Sure! The crust, the mantle, the outer core, and the inner core.", "いいよ！ ちかく、マントル、がいかく、それから ないかく。", "Perfect! You're a real earth scientist!", "かんぺき！ ほんものの ちきゅう かがくしゃ だね！"],
       ["Yes! Crust, mantle, outer core, inner core!", "うん！ ちかく、マントル、がいかく、ないかく！", "Great! From the outside to the center!", "すばらしい！ そとがわから まんなかまで！"],
     ]),
-  ], ["Thank you for visiting my lab! The earth is full of surprises.", "わたしの けんきゅうしつに きて くれて ありがとう！ ちきゅうは びっくりで いっぱい ね。"]),
+  ], ["Thank you for visiting the museum! The earth is full of surprises.", "はくぶつかんに きて くれて ありがとう！ ちきゅうは びっくりで いっぱい ね。"]),
 
   L(963, "kiko", [
     T("Let's pretend I'm Dr. Mori. Welcome to the science room! Here's our model volcano. What do you want to know?", "わたしは モリ はかせって ことに しよう。じっけんしつへ ようこそ！ これが もけいの かざん だよ。なにが しりたい？", [

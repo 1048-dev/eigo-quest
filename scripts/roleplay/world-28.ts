@@ -9,7 +9,7 @@ import { L, T, type LessonRolePlay } from "./helpers";
 
 export const WORLD_28: LessonRolePlay[] = [
   L(811, "kiko", [
-    T("Let's pretend I'm Iris, the rainbow bird. I take care of this bridge. Hello, traveler! Say hello to me!", "わたしが にじの とりの イリスって ことに しよう。この はしを まもって いるの。こんにちは、たびの ひと！ あいさつ して！", [
+    T("Let's pretend I'm Iris, the white crane. I take care of this bridge. Hello, traveler! Say hello to me!", "わたしが しろい つるの イリスって ことに しよう。この はしを まもって いるの。こんにちは、たびの ひと！ あいさつ して！", [
       ["Hello, Iris! What a beautiful bridge!", "こんにちは、イリス！ なんて きれいな はし！", "Thank you! I'm so happy you came.", "ありがとう！ きて くれて とても うれしい。"],
       ["Hi, Iris! It's nice to meet you!", "こんにちは、イリス！ はじめまして！", "Nice to meet you, too! I'm so happy you came.", "こちらこそ、はじめまして！ きて くれて とても うれしい。"],
     ]),

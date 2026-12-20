@@ -572,7 +572,7 @@ export const WORLD_07: LessonRolePlay[] = [
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
       ["What's your favorite subject?", "いちばん すきな きょうかは？", "My favorite subject is art! I have art on Tuesday.", "いちばん すきなのは ずこう！ かようびに あるよ。"],
-      ["What are you good at?", "なにが とくい？", "I'm good at math!", "さんすうが とくい！"],
+      ["What are you good at?", "なにが とくい？", "I'm good at drawing!", "えを かくのが とくい！"],
     ]),
     T("Look! Dolphins! Can you see them?", "みて！ イルカ！ みえる？", [
       ["Yes, I can! So cute!", "うん、みえる！ かわいい！", "They're jumping! Splash!", "ジャンプしてる！ ザブーン！"],
