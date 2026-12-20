@@ -149,6 +149,9 @@ export function flightNumberWords(d: string): string {
   return d;
 }
 
+/** 改善ループ 114: 1語だけ よむ ときの おなじ 音の つづり（bow /baʊ/・tear /tɪr/） */
+const HOMOPHONE_SPELLING: Record<string, string> = { bow: "bough", tear: "tier" };
+
 /**
  * 読み上げる 前に 記号・絵文字を とる（声で「スラッシュ」「アスタリスク」などと 読まない）。
  * ～ ― は 間（ま）に する。文の 区切り（. ! ? 。！？、,）は のこす。
@@ -171,6 +174,12 @@ export function cleanForSpeech(text: string, lang: "en" | "ja" = "en"): string {
     if (!/hundred/i.test(t)) t = t.replace(/\b([Ff]light) (\d{3,4})\b/g, (_, f: string, d: string) => `${f} ${flightNumberWords(d)}`);
     // 改善ループ 113: 行 まるごとの ト書き「(Birimo is talking, but there is no sound.)」は 声に しない
     if (/^\s*\([^()]*\)\s*$/.test(t)) return "";
+    // 改善ループ 114: 1語だけの bow（おじぎ）・tear（なみだ）は おなじ 音の つづりで よむ（bow＝リボン・tear＝やぶる の 音に ならない ように）。
+    // 教材の 1語だけの bow／tear は ぜんぶ おじぎ・なみだ（.tmp/het114c.mjs）
+    t = t.replace(/^(\s*)(bow|tear)([.!?]?\s*)$/i, (_, a: string, w: string, b: string) => {
+      const s = HOMOPHONE_SPELLING[w.toLowerCase()]!;
+      return a + (w[0] === w[0].toUpperCase() ? s[0].toUpperCase() + s.slice(1) : s) + b;
+    });
   }
   return stripSymbols(stripStressMarkup(t))
     .replace(/[～〜]+/g, pause)
