@@ -11,6 +11,7 @@ import { canPicture } from "@/lib/curriculum/emoji";
 import { focusExampleWord, focusLabel, phonicsWordClass } from "@/lib/curriculum/phonicsButtons";
 import { mouthCardsFor } from "@/lib/phonics/mouthCards";
 import { MouthCard } from "@/components/lesson/MouthCard";
+import { EmmaReact } from "@/components/lesson/EmmaReact";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { playItemAudio, prefetchSpeech, speak, stopSpeech } from "@/lib/speech/tts";
 import { QuestionView, type AnswerEvent } from "@/components/test/QuestionView";
@@ -243,7 +244,7 @@ export function ListenPicks({ items, picks, onDone, initial }: { items: Learning
               </div>
             ))}
           </div>
-          {res && <p className={`mt-2 font-bold ${res.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{res.ok ? "⭕ せいかい！" : "❌ おしい！ みどりの わくが こたえだよ。もういちど きいてみよう"}</p>}
+          {res && <div className="mt-2 flex items-center gap-3"><EmmaReact ok={res.ok} seed={k} size={56} /><p className={`font-bold ${res.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{res.ok ? "⭕ せいかい！" : "❌ おしい！ みどりの わくが こたえだよ。もういちど きいてみよう"}</p></div>}
           {res && k + 1 < picks.length && <button className="btn mt-3 w-full bg-[var(--surface)]" onClick={() => { setK(k + 1); setRes(null); }}>つぎ</button>}
         </div>
       )}
@@ -467,7 +468,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
             {...(process.env.E2E === "1" && c.id === q.answer ? { "data-e2e-correct": "1" } : {})}>{c.label}</button>
         ))}
       </div>
-      {flash && <p className={`mt-3 text-center font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p>}
+      {flash && <div className="mt-3 flex items-center justify-center gap-3"><EmmaReact ok={flash.ok} seed={qi} /><p className={`min-w-0 font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p></div>}
       {flash && !flash.ok && <button type="button" className="btn btn-primary mt-3 w-full" onClick={() => goOn.current?.()}>わかった ▶</button>}
     </div>
   );
@@ -535,7 +536,7 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
     <div>
       {title && <p className="mb-2 text-center font-black">{title}</p>}
       <QuestionView key={q.id} q={shown} onAnswer={answer} disabled={!!flash} reveal={flash && !flash.ok ? q.answer : undefined} e2eAnswer={process.env.E2E === "1" ? q.answer : undefined} />
-      {flash && <p className={`card mt-3 p-3 text-center font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p>}
+      {flash && <div className="card mt-3 flex items-center justify-center gap-3 p-3"><EmmaReact ok={flash.ok} seed={i} /><p className={`min-w-0 font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p></div>}
       {flash && !flash.ok && <button type="button" className="btn btn-primary mt-3 w-full" onClick={() => goOn.current?.()} data-testid="quiz-go-on">わかった ▶</button>}
     </div>
   );
