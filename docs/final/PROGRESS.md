@@ -2994,3 +2994,33 @@
 
 ### ほか
 - けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。サーバーは stop-check-servers で とめた（確認用 サーバー 0。Docker の 古い eq-check-db は まえと おなじく 読みとり専用で けせない・うごいて いない）。
+
+## 2026-12-20 改善ループ 98（**内容レビューの 客観（OBJ）を 見おわり、英語の まちがいを なおして 本番に 出した**）
+
+### どこまで できたか
+- C: の あき 約 10〜11 GB。ループ 97 の「つぎに する こと」の 11 レッスン（L77・L116・L125・L134・L139・L434・L846・L849・L857・L870・L1134）を 1つずつ 見て、えらんで なおした（`.tmp/fix98.mjs`）。そのあと `node .tmp/find78.mjs 1`（`.tmp/find98.txt` 696 こ・OBJ 98）で まだ 見て いなかった OBJ も 見て なおした（`.tmp/fix98b.mjs`・1つの みちだけ かえる `path:` つき）。
+- 声: `npm run tts:generate -- --reserve 20000`（--quota-used は つけない）で **13 文 ＋ 7 文**（失敗 0・約 1,290 クレジット）→ のこり（記録の 計算）**241,402**・1,200/1,200 レッスン・manifest 約 86,800 文。
+- **本番は ループ 98**（`npm run deploy:prod`・9.8分）。`verify:prod` **75/75**・`loop40-doubletap --prod` NG 0・`loop19-prod-voice --lessons 119,434,801,828,892,1134` **6/6**。
+
+### なおした もの（くわしくは `BACKLOG.md`）
+- L1134（6年・引用符を ならう）: 'I never gave up,' she told me.（イギリス式）→ “I never gave up,” she told me.（アプリの ほかの 引用と おなじ “ ”。声は 引用符を よまない）。L1135 の teacherScript も。english-lint は school.grammar の そろった “…” も ゆるす ように（scripts/lib/englishLint.ts）。
+- L892（6年）: 「かく ときは got to」→ have got to（tipJa・testPoints・先生の 声）。
+- L801: Hold your hands. → Hold your hands together.（tpr・先生の 声 2 文）。
+- L562: あいての リコの「Mine can paint pictures in the sky.」（キコの きかい）→ Mine can fold my clothes.
+- L434: ビリモの「青チームが かってる！ いまは どっち？」→ がんばれ、赤チーム！（Pull, red team!）・testPoints の「複合語」を かなに。
+- L828: かいわだけ There's the scarf! を まえに（目あての 文は そのまま）。L870: He → Captain Pell。L119・L139・L205: Now I ask you! → My turn to ask!。L849: 「カだね」→「カの ことだね」。
+- しらせ どおりに しなかった もの: L77 Cross your arms（○×の うごきの 名前として ほかの レッスンでも つかう）・L116 hotdog（フォニックスの くっつく ことば）・L125（L121 で ならう かたち）・L134（くいちがい なし）・L846・L849 の ハルの 文（目あての 文）・L857・L316・L360・L581・L614・L1051／L1079 の「都」（6年）。
+- tests/loop98.test.ts（10）・tests/curriculum.test.ts の L1134 の 文。
+
+### たしかめた こと
+- QA（種 2026122098 の 60 レッスン ＋ 12 テスト）**72/72（1回めで）**。`QA-loop98.md`。
+- 声の しらべ `loop24-voice-audit` 86,652 こ・よめない 0。きょうの 20 こ（`.tmp/audit98.mjs`）無音・みじかすぎ・ながすぎ・音われ 0。
+- さきに `check:all --only english-lint,vitest,data,emoji,kana-ui` で english-lint の error 1（L1134 の school.grammar の “ ”）を 見つけて なおした。
+- check:all **14/14 PASS（1回めで・82分50秒）**: vitest 3,873/3,873・E2E 345 OK・DB 停止 125・axe 29 ページ 0・漢字 45 画面 0・WebKit／Firefox 14・links 4,247・bundle /lesson 230/230 kB。レポートは `checkall-loop98-full.md`。
+
+### のこり
+- 内容レビューの OBJ は ぜんぶ 見た。のこりは 1票の 日本語・ことばえらび と 学年の きまりの もの（L478 Read your diary aloud・L657・L685 の 日記）。
+- WebKit の 無音の じゅんび（data: の WAV）は iPhone の 報告まち。
+
+### ほか
+- けした もの: なし（deploy:prod が いつもの とおり 声の パックを けした）。サーバーは stop-check-servers で とめた（確認用 サーバー 0。Docker の 古い eq-check-db は まえと おなじく 読みとり専用で けせない・うごいて いない）。
