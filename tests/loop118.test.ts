@@ -63,6 +63,16 @@ describe("改善ループ 118: クイズの あとの エマ先生", () => {
     expect(none).not.toContain("emma-react");
   });
 
+  it("話す 口の 絵: point_up・present を たして 9 ポーズ（話す 時間の 約 93%）", async () => {
+    const { EMMA_MOUTH } = await import("@/lib/art/emmaMouthManifest");
+    const { hasEmmaMouth } = await import("@/lib/teacher/emmaMouth");
+    expect(hasEmmaMouth("point_up")).toBe(true);
+    expect(hasEmmaMouth("present")).toBe(true);
+    expect(Object.keys(EMMA_MOUTH).length).toBe(9);
+    const html = renderToStaticMarkup(createElement((await import("@/components/teacher/EmmaAnimated")).EmmaPhoto, { gesture: "talk", pool: ["present"], seed: 0, talking: true, getViseme: () => "a" as never }));
+    expect(html).toContain("/art/characters/mouth/emma-present-a.webp");
+  });
+
   it("LessonSteps の 3 か所（ListenPicks・PassageReading・QuizRun）で つかう", () => {
     const src = readFileSync(path.join(ROOT, "src/components/lesson/LessonSteps.tsx"), "utf8");
     expect(src.match(/<EmmaReact /g)?.length).toBe(3);

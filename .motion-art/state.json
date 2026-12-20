@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "calls": 98,
+  "calls": 110,
   "tries": {
     "emma-happy": 1,
     "emma-surprised": 1,
@@ -95,7 +95,19 @@
     "mouthcard-uh": 1,
     "mouthcard-w": 1,
     "mouthcard-y": 2,
-    "mouthcard-b": 1
+    "mouthcard-b": 1,
+    "emma-point_up-m-small": 1,
+    "emma-point_up-m-a": 1,
+    "emma-point_up-m-e": 1,
+    "emma-point_up-m-o": 1,
+    "emma-point_up-m-f": 1,
+    "emma-point_up-m-u": 1,
+    "emma-present-m-small": 1,
+    "emma-present-m-a": 1,
+    "emma-present-m-e": 1,
+    "emma-present-m-o": 1,
+    "emma-present-m-u": 1,
+    "emma-present-m-f": 1
   },
   "chosen": {},
   "errors": [],

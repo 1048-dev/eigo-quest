@@ -9,5 +9,7 @@ export const EMMA_MOUTH: Readonly<Record<string, { x: number; y: number; w: numb
   nod: { x: 206, y: 148, w: 79, h: 73 },
   "open_hands": { x: 191, y: 148, w: 80, h: 72 },
   point: { x: 225, y: 151, w: 79, h: 75 },
+  "point_up": { x: 206, y: 149, w: 79, h: 72 },
+  present: { x: 137, y: 147, w: 79, h: 74 },
   think: { x: 206, y: 148, w: 79, h: 75 },
 };

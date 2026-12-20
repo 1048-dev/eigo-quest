@@ -25,7 +25,8 @@ const POSES = Object.keys(EMMA_MOUTH);
 
 describe("改善ループ 117: エマ先生の 口の 絵", () => {
   it("7 ポーズ × 口 6 の 小さな 絵が あり、大きさが 一覧の 箱と おなじ", async () => {
-    expect(POSES.sort()).toEqual(["book", "goodbye", "happy", "nod", "open_hands", "point", "think"]);
+    // 改善ループ 118: point_up・present を たして 9 ポーズ
+    expect(POSES.sort()).toEqual(["book", "goodbye", "happy", "nod", "open_hands", "point", "point_up", "present", "think"]);
     expect([...EMMA_MOUTH_SHAPES]).toEqual(["small", "a", "e", "o", "u", "f"]);
     for (const pose of POSES) {
       const box = EMMA_MOUTH[pose];
@@ -45,7 +46,7 @@ describe("改善ループ 117: エマ先生の 口の 絵", () => {
 
   it("プロンプト 42 行・Gemini は 120 回 まで", () => {
     const md = readFileSync(path.join(ROOT, "docs", "final", "art", "motion-prompts.md"), "utf8");
-    expect(md.match(/^- `emma-[a-z_]+-m-[a-z]+`:/gm)?.length).toBe(42);
+    expect(md.match(/^- `emma-[a-z_]+-m-[a-z]+`:/gm)?.length).toBe(54); // 改善ループ 118: 42 → 54
     const state = path.join(ROOT, ".motion-art", "state.json");
     if (existsSync(state)) expect(JSON.parse(readFileSync(state, "utf8")).calls).toBeLessThanOrEqual(120);
   });
@@ -189,7 +190,8 @@ describe("改善ループ 117: EmmaPhoto の 口", () => {
     for (const props of [
       { gesture: "talk" as const, pool: ["book"] as EmmaPhotoPose[], talking: false, getViseme: v },
       { gesture: "talk" as const, pool: ["book"] as EmmaPhotoPose[], talking: true },
-      { gesture: "talk" as const, pool: ["present"] as EmmaPhotoPose[], talking: true, getViseme: v },
+      // 改善ループ 118: present には 口の 絵が できた → 口の 絵が ない idle で
+      { gesture: "talk" as const, pool: ["idle"] as EmmaPhotoPose[], talking: true, getViseme: v },
     ]) {
       const html = renderToStaticMarkup(createElement(EmmaPhoto, { seed: 0, ...props }));
       expect(html).not.toContain("data-mouth=");
