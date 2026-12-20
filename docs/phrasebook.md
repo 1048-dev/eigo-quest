@@ -464,7 +464,7 @@ id: `handing`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Here it is. | 1+ | L149 | 37 / 7 / 9 / 10 / 0 |  |  |
-| Here you go. | 2+ | L392 | 0 / 80 / 4 / 4 / 5 | ✓ auto-fix | Casual. Stage 1 keeps one form. |
+| Here you go. | 2+ | L392 | 0 / 81 / 4 / 4 / 5 | ✓ auto-fix | Casual. Stage 1 keeps one form. |
 
 ## Inviting and suggesting（さそう・ていあんする）
 
