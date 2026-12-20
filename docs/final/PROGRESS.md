@@ -3102,3 +3102,27 @@
 - デプロイ: `.next-e2e`・`.next/cache` を けして 3,020 MB から deploy:prod（disk-guard 300 MB）→ 声の パック 1,310 こを もどした ところで **217 MB** に なり disk-guard が とめた（Vercel には まだ なにも おくって いない・本番は ループ 100 の まま）。すぐ `deploy:prod -- --slim` で パック（2,583 MB）を けした → 2.6 GB。`.next` も けしたが あきは 3.0 → 2.85 GB と へりつづけた ので、この ループでは デプロイ しない ことに した。
 - けした もの: `.next`・`.next-e2e`・`.next/cache`（ビルドで つくりなおせる）・声の パック（deploy:prod が つくりなおす。.data/tts は さわって いない）。
 - サーバー: QA・check:all の サーバーは それぞれ じぶんで とめた（下の stop-check-servers で たしかめた）。
+
+## 2026-12-21 改善ループ 103（**ディスクを つかわない デプロイ `deploy:lean` で ループ 101・102 を 本番に・本番の DB チェックの 503 を 見つけて なおした〈本番は まだ〉**）
+
+### どこまで できたか
+- C: の あき: はじめ 2.8 GB → おわり 1.6 GB（ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・QA・check:all は しなかった。
+- **デプロイの しかたを かえた**: `npm run deploy:prod` は けした 声の パック（2.6 GB）を ディスクに もどして vercel CLI に わたす ので、3.5 GB いじょう いる。あたらしい `npm run deploy:lean`（scripts/deploy-lean.mjs・scripts/lib/vercelFiles.mjs）は、パックを 名簿（.data/tts-pack-names.json）から 1 つずつ メモリで つくって SHA1 を 出し、Vercel の API（/v13/deployments・/v2/files）に 一覧を わたして、Vercel に ない ファイル だけ 送る。トークンは vercel CLI の ログイン（auth.json）を よむ・出さない。ディスクに 書くのは あたらしい パック だけ（packTts に `virtual` を たした）。
+  - `node scripts/deploy-lean.mjs --compare` で 本番（ループ 100）の 一覧と くらべた: パック 1,318 の うち 1,309 が おなじ・本番だけ 0・ちがいは ループ 101・102 の content／docs／tests と あたらしい パック だけ。
+  - デプロイ（9.6分・送った ファイル 52 こ）→ **本番は ループ 102**（dpl_7Jg6u7…・aliases 2）。Vercel の ビルドログと ソース一覧を ループ 100（CLI）と くらべて、ちがいは あたらしい ファイル だけ。
+- 本番の 確認: `loop19-prod-voice --lessons 1,61,151,213,241,381` **6/6**・`loop40-doubletap --prod` NG 0・verify:prod **71/74**（3 回 おなじ: ダウンロードページに「ただいま表示できません」）→ 4 回め **73/75**（ダウンロードページは OK・/api/health が 503）。
+
+### 見つけて なおした もの（**本番には まだ 出して いない**）
+- **isDbUp() が 本番で あたらしい DB 接続の とき 1.5 秒で 見きる**: しばらく つかわれて いない インスタンス（2分 いじょう まえに つながった きり・grace が きかない）で、Supabase の プーラーへの 接続に 1.5 秒 いじょう かかると「つながらない」→ /api/health 503・/d/<token> 「ただいま表示できません」。`.tmp/burst103.mjs 12`（いっしょに 12 回）で 3 回 503（どれも 約 2.0 秒）。手元から 本番 DB への さいしょの SELECT 1 は 0.9 秒（`.tmp/cold103.mts`）。
+  → src/lib/db.ts: 1.5 秒は「2分 いないに つながった」とき と「エラーの あと（markDbDown・failed）」だけ。ほかは 6 秒。おなじ インスタンスで いっしょの 確認は 1 つの SELECT 1 を まつ（dbHealthPending）。tests/db-health.test.ts（＋2・2 つ 更新）。
+- **/d/<token>（LINE の PDF リンク）**: さきに isDbUp() を 見て いた・DB の エラーも「リンクが使えません」に して いた → `lookupDeliveryLink`（src/lib/services/deliveryLink.ts）: じかに さがし、つながらない エラーは 1.5 秒 まって 1 回 やりなおす。ページと /d/<token>/<file> の ルート。
+- tests/loop103.test.ts（9）。tsc OK・vitest **218 ファイル・4,684/4,684 PASS**（--maxWorkers=2）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら **`npm run deploy:lean`**（deploy:prod は もう いらない）→ verify:prod・`node .tmp/burst103.mjs 12`（503 が 0 か）・`node .tmp/probe103.mjs 6`。
+- QA（60 レッスン ＋ 12 テスト）は ビルドが いる ので ディスク まち。
+- WebKit の 無音の じゅんび（data: の WAV）は iPhone の 報告まち。
+
+### ほか
+- けした もの: なし（.next は もともと なかった）。deploy:lean が あたらしい パック 9 こ（約 18 MB）を tts-packs/ に 書いた（つぎの `deploy:prod -- --slim` で けせる）。
+- サーバー: わたしは next の サーバーを 立てて いない（verify:prod・prod-voice・doubletap は 本番に つなぐ だけ・ブラウザは 音なし headless）。
