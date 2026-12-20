@@ -2,6 +2,32 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 108（2026-12-21）— **5年（L801〜L1000）の 先生の 声の しらせ（[tts]）を なおし、声を 166 文 つくった（本番は まだ）**
+
+C: の あき 266 MB（はじめ）→ 241〜259 MB（ほかの アプリ）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜107 と おなじ）。
+`node .tmp/tts105.mjs 801 1000 - .tmp/tts108-g5.txt` → 5年の [tts] しらせ 159（say ＋ 字幕）。`.tmp/fix108.mjs 801 1000 --apply`（fix107 と おなじ・subtitleEn だけ。あたらしく ハイフンの 1もじずつ〈I-B-L-E・I-M・R-E・O-R〉は コンマ〈I, B, L, E〉に・まっすぐな " は つかわない）。127 こ あてた（L803 F L O U R は ループ 104 と おなじ なので しない・L861 の モデルの 文 2 こは expressions と おなじ なので しない）。
+話し手を たした ところは subtitleJa・台本で たしかめた（`.tmp/ja108.mjs`）。L988 の Riko asks・L984 の Kiko asks は 台本に ないので I ask／We ask に。
+そのあと `.tmp/scan108.mjs` が おなじ かたちの のこり 39 こを 見つけた → `.tmp/fix108b.mjs`（**レビューは 小文字の a だけ しらせて いた が、1もじずつの 小文字 ぜんぶ を 大文字に**・ic → ick・For／And／To is tiny → The word…・So that tells → The words so that tell・Bow. → Bow down.）。tests/loop108 が L844 seg18・L895 seg1 の One reason is that. と 字幕 3 こを 見つけて なおした。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **1もじずつの つづりの 小文字**（a, l・w, a, r, d・a, n, c, e の a が「アッ」・E r が ためらい・I c が I see）| L902〜L997（約 45） | 高（5年の 語の かたちの まんなか） | 大文字 ＋ コンマ（A, L・W, A, R, D・E, R・I, C） |
+| 2 | **ことばの おわりだけ**（ible・ic・al・de・Re・Im を「アル」「レイ」「アイム」と よむ） | L861〜L870・L881〜L890・L913〜L922・L945 | 高 | I, B, L, E・the ick ending・A, L・D, E・R, E・I, M |
+| 3 | **1つの 声で 2〜3 人の せりふ**（たずねた 人が じぶんで こたえる・エマが いう ように きこえる） | L802・L816・L845〜L859・L873〜L885・L962〜L988（約 35） | 高（ストーリーの いみが かわる） | Birimo says,・Riko stands up and says, など。台本に ない 人は 入れない |
+| 4 | **ことばの 名まえが 文に とけこむ**（For is tiny・So that tells・Not fixes・But joins・I think tells・gets had・Use and.） | L805〜L869・L917・L932〜L959・L972 | 中 | The word for・The words so that tell |
+| 5 | **文の とちゅうの ?**（How can we help? asks…・Why is it so weak? asks…・How about you? passes…） | L841・L851・L981・L987 | 中 | The question, … ・To ask for a job, say, … |
+| 6 | **とちゅうで きれる 文**（One reason is that.・What do you mean by?・This is.・part of.・but.） | L820・L844・L866〜L869・L895・L942 | 中 | ... ・ぜんぶの 文（This is a shrine.） |
+| 7 | **In ＋ れいぶん ＋ , X is weak**（In Can I ask a question, can is…） | L835〜L840 | 中 | れいぶんを さきに。Here, can is weak. |
+| 8 | **ひとつの ことばが 2つの よみ**（Bow! → ボウ・Well. → えーと・No, really → エマが No・Usb を U S B と よむ と A と B が おなじ） | L892・L895・L916・L919・L924・L945・L951 | 中 | Bow down・A well・Actually,・yoos-bub |
+| 9 | 声: 166 文 | .data/tts | — | `disk-guard --min 150 -- tts:generate -- --reserve 20000`（ElevenLabs 13,709 クレジット・失敗 0・C: いちばん 少ない とき 241 MB）。`loop24-voice-audit` よめない 0・`.tmp/audit108.mjs` 166 こ 0。のこり（記録の 計算）**192,560** |
+| 10 | のこり: 5年の 2 文字の 大文字の つよめ（SO・DO・CAN）は 声で もじに なるか 耳で たしかめて いない・6年の [tts] しらせ 117・2年 3 | L851〜L856 ほか | 低 | iPhone で きく ときに。つぎは 6年（L1001〜L1200） |
+
+テスト: tests/loop108.test.ts（5）。vitest 223 ファイル・4,716／4,716 PASS（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）・tsc OK。
+
+### つぎの ループの さいしょに する こと
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean`（ループ 103 の src・ループ 104〜108 の 声）→ verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 452,605,672,852,936,962`。
+- ディスク まちの あいだは 6年: `node .tmp/tts105.mjs 1001 1200 - .tmp/tts109-g6.txt` → `.tmp/fix108.mjs 1001 1200`（OVERRIDE・NOSUB を 6年 ように かきかえる・話し手は `.tmp/ja108.mjs` で 台本を 見る）→ `.tmp/scan108.mjs`（27〜34 を 34〜40 に）で のこりを さがす。
+
 ## ループ 107（2026-12-21）— **4年（L601〜L800）の 先生の 声の しらせ（[tts]）を なおし、声を 84 文 つくった（本番は まだ）**
 
 C: の あき 1.5 GB（はじめ）→ とちゅう 200〜270 MB（ほかの アプリ。わたしは 大きな ものを 書いて いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜106 と おなじ）。

@@ -3219,3 +3219,29 @@
 
 ### ほか
 - けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。
+
+## 2026-12-21 改善ループ 108（**5年の 先生の 声の しらせ〈[tts]〉を なおし、声を 166 文 つくった・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 266 MB → いちばん 少ない とき 241 MB → おわり 248 MB（ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103 の isDbUp の なおし・ループ 104〜108 の 声は check:all まち）。
+- 5年（L801〜L1000）の [tts] しらせ 159: `node .tmp/tts105.mjs 801 1000 - .tmp/tts108-g5.txt` → `.tmp/fix108.mjs 801 1000 --apply`（fix107 と おなじ・subtitleEn だけ）。**127 こ** あてた。
+  - fix108 で あたらしく: ハイフンの 1もじずつ（I-B-L-E・I-M・R-E・O-R）は コンマ（I, B, L, E）に・まっすぐな " が ある 案は つかわない。
+  - OVERRIDE: L803（F L O U R は ループ 104 と おなじ → しない）・L861 seg13／14（モデルの 文 → しない）・L861 seg1（Cats sleep a lot. That's a fact.）・L862（Say, It's just my opinion. That makes…）・L811（e-ne-ru-gi → Only the first part is strong.）・L881／L890（the ick ending）・L920（A, L）・L954（O, U, N, T）・L984（Kiko asks は 台本に ない → We ask）・L988（Riko asks は 台本に ない → Then I ask）。
+  - 話し手を たした ところは `.tmp/ja108.mjs` で subtitleJa を 見て たしかめた（L962〜L968 は ビリモが モリ はかせ／エンバーの やく）。
+  - NOSUB: L830 seg9（字幕の I WANT to SWIM in the SEA は 目で 見る ため のこす）。
+- **おなじ かたちの のこり**: `.tmp/scan108.mjs` で 5年 ぜんぶを さがし、`.tmp/fix108b.mjs --apply` で **39 こ**（1もじずつの 小文字 24 セグメント → 大文字・ic だけ 3 → ick・L885 LEC／TAS → strong on lec／tass・For／And／To is tiny 7 → The word…・So that tells 2・L819 Bow. → Bow down.・L996 V-I-S）。そのあと tests/loop108 が L844 seg18・L895 seg1（One reason is that. → ...）と 字幕 3 こ（L844・L867・L961）を 見つけ、手で なおした。
+- stickers:index・phrasebook:doc（かわり なし）。subtitleJa の かわり 0 を git diff で たしかめた。
+- 声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` **166 文**（ElevenLabs の character-cost 13,709・失敗 0）→ のこり（記録の 計算）**192,560**。`loop24-voice-audit` よめない 0・`.tmp/audit108.mjs` 166 こ 無音・ながさ・音われ 0。
+- のこした もの: 5年の 2 もじの 大文字の つよめ（I DO agree・You are SO right・Not CAN, but kun）は 声が もじで よむか 耳で たしかめて いない（SILENT）。BACKLOG #10。
+
+### たしかめた こと
+- tests/loop108.test.ts（5）。tsc OK・vitest **223 ファイル・4,716／4,716 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）。
+- QA・check:all・verify:prod は していない（ディスク）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → `npm run deploy:lean` → verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 452,605,672,852,936,962`。
+- ディスク まちの あいだは 6年（`node .tmp/tts105.mjs 1001 1200 - .tmp/tts109-g6.txt` → `.tmp/fix108.mjs 1001 1200`、OVERRIDE・NOSUB を かきかえる → `.tmp/scan108.mjs` の world を 34〜40 に して のこりを さがす）。
+- WebKit の 無音の じゅんび（data: の WAV）は iPhone の 報告まち。
+
+### ほか
+- けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。
