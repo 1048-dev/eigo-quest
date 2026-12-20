@@ -9,7 +9,7 @@
  * - 子どもの名前などの個人情報は くりかえさない（オウム返ししない）。
  */
 import type { LessonConversation } from "@/lib/domain/types";
-import { CLOSING_DEFAULT, NAME_SLOT, OTHER_DEFAULT, buildRolePlay, splitPairedTarget, type RolePlay, type RolePlayLine } from "./roleplay";
+import { CLOSING_DEFAULT, NAME_SLOT, OTHER_DEFAULT, buildRolePlay, splitPairedTarget, spokenSlotModel, type RolePlay, type RolePlayLine } from "./roleplay";
 
 export const MAX_CONVERSATION_TURNS = 6;
 /** run20: ロールプレイ台本（4〜6 ターン）の ときの さいだい（だまった ときの お手本の ぶん 2 ターン よゆう） */
@@ -530,7 +530,8 @@ export function conversationTtsLines(conv: LessonConversation, character: Conver
     if (model && !model.includes(NAME_SLOT)) out.push(`Say, "${model}"`);
     // きこえなかった ときの お手本（ConversationStep の mic: 〇〇 は 読まない）
     // 改善ループ 25: 候補の 🔊（きく）は どの こたえも
-    for (const c of s.child) if (c) out.push(c.replace(NAME_SLOT, "").replace(/\s+([.!?,])/g, "$1"));
+    // 改善ループ 110: 〇〇 は「…」（間）に（ConversationStep の spokenModel と おなじ）
+    for (const c of s.child) if (c) out.push(spokenSlotModel(c));
   }
   add(rp.closing);
   add(withoutLeadingPraise(rp.closing));

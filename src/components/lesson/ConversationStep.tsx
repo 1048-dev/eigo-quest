@@ -16,7 +16,7 @@ import {
   GENERIC_CONVERSATION, buildSuggestions, conversationTtsLines, normalizeWords, scriptedReply, starterLine, targetStem, usedTargets,
   type ConversationCharacter, type ConversationTurn,
 } from "@/lib/conversation/engine";
-import { NAME_SLOT, buildRolePlay } from "@/lib/conversation/roleplay";
+import { NAME_SLOT, buildRolePlay, spokenSlotModel } from "@/lib/conversation/roleplay";
 import { pickHeard, tidySpoken } from "@/lib/conversation/heard";
 import { oneVoice, prefetchSpeech, speakSentences, stopSpeech, type VoiceGroup } from "@/lib/speech/tts";
 import { speechSentences } from "@/lib/speech/voice";
@@ -41,8 +41,8 @@ const OTHER_SPEAKER = /ピポ|エマ(?:せんせい|\u5148\u751f)(?:と|が(?! ?
 export const sceneFits = (sceneJa: string, character: ConversationCharacter) =>
   !OTHER_SPEAKER.test(sceneJa) && !Object.values(NAME_JA).some((n) => n !== NAME_JA[character] && sceneJa.includes(n));
 
-/** お手本を 読む とき:〇〇 を ぬく（「I'm 〇〇.」→「I'm.」） */
-const spokenModel = (en: string) => en.split(NAME_SLOT).join("").replace(/\s+([.!?,])/g, "$1");
+/** お手本を 読む とき:〇〇 は「…」（間）に する（「I'm 〇〇.」→「I'm…」・改善ループ 110） */
+const spokenModel = spokenSlotModel;
 
 /**
  * 改善ループ 51: キーボードで 書いた ことば。まえは 日本語の まま おくると だまって いた のと おなじ あつかいで、

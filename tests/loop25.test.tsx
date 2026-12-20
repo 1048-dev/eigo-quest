@@ -18,7 +18,7 @@ import { matchSpeech } from "@/lib/speech/speechMatch";
 import { ConversationStep } from "@/components/lesson/ConversationStep";
 import { getLesson } from "@/lib/curriculum";
 import { conversationTtsLines, pickConversationPartner } from "@/lib/conversation/engine";
-import { buildRolePlay } from "@/lib/conversation/roleplay";
+import { buildRolePlay, spokenSlotModel } from "@/lib/conversation/roleplay";
 
 vi.mock("next/font/google", () => ({ M_PLUS_Rounded_1c: () => ({ variable: "font" }) }));
 
@@ -138,7 +138,7 @@ describe("かいわの こたえを きく", () => {
     const conv = getLesson(1)!.conversation!;
     const who = pickConversationPartner(1, conv);
     const lines = new Set(conversationTtsLines(conv, who, 1));
-    for (const s of buildRolePlay(1, conv, who).steps) for (const c of s.child) expect(lines.has(c.replace("〇〇", "").replace(/\s+([.!?,])/g, "$1")), c).toBe(true);
+    for (const s of buildRolePlay(1, conv, who).steps) for (const c of s.child) expect(lines.has(spokenSlotModel(c)), c).toBe(true);
   });
   it("候補 1つずつに 🔊（きく）が ある", () => {
     const html = renderToStaticMarkup(

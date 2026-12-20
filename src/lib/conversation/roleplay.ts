@@ -17,6 +17,25 @@ import { CHARACTER_NAME, concreteTarget, pickConversationPartner, usedTargets, t
 /** 子どもの なまえを 入れる ところ（タップの 候補に だけ 出る） */
 export const NAME_SLOT = "〇〇";
 
+/**
+ * 改善ループ 110: 〇〇 の ある お手本を 声で よむ とき、〇〇 を「…」（間）に する。
+ * まえは 〇〇 を ぬいて いた ので「I'm 〇〇ing.」→「I'm ing.」・「I have 〇〇 on Monday.」→「I have on Monday.」・
+ * 「My favorite food is 〇〇.」→「My favorite food is.」（おわった 文に きこえる）と よんで いた。
+ * 〇〇ing の ように 〇〇 に くっついた つづりも いっしょに「…」。「…」は speechSentences で 文を わけない。
+ */
+export function spokenSlotModel(en: string): string {
+  if (!en.includes(NAME_SLOT)) return en;
+  return en
+    .replace(/\s*〇〇[A-Za-z'’]*(?:[.,](?=\s|$))?/g, "…")
+    .replace(/\s+…/g, "…")
+    .replace(/…+/g, "…")
+    .replace(/,…/g, ", …")
+    .replace(/…\s+([.!?])/g, "…$1")
+    .replace(/…(?=[A-Za-z])/g, "… ")
+    .replace(/\s+([.!?,])/g, "$1")
+    .trim();
+}
+
 export interface RolePlayLine { en: string; ja: string }
 
 export interface RolePlayStep {
