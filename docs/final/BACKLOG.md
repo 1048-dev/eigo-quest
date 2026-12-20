@@ -2,6 +2,30 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 116（2026-12-21）— **エマ先生の うごき A・B（ポーズ 16 まい ふやして 23・ばめんで えらぶ・まばたき）（本番は まだ）**
+
+C: の あき 235 MB（はじめ）→ 206 MB（おわり）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜115 と おなじ）。
+**PLAN の「Update Dec 20 Emma motion」（オーナーの ねがい・つぎの ループの おもな しごと）が ループ 103〜115 で まだ 1つも されて いなかった** ので、今回から それを する。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **エマ先生の ポーズが 7 まい だけ・同じ 絵が くりかえし 出て ロボットの よう**（オーナーの ねがい A） | public/art/characters | 高（オーナーの ねがい） | なおした: Gemini で 16 まい（happy・surprised・laugh・listen〈耳に 手〉・fist_pump・high_five・head_tilt・book・point_up・shh・so_close・encourage・think_hard・goodbye・cheer・present）。顔・髪・ジャケットは 同じ（run17 の emma-idle を 参考画像に）。16 まい ぜんぶ 1回めで 合格（指・うでの 数・顔を 1 まいずつ 見た） |
+| 2 | ポーズを ばめんで えらぶ・同じ ポーズが つづけて 出ない | src/lib/teacher/emmaPose.ts（あたらしい）・VirtualClassroom | 高 | なおした: あいさつ → wave/happy/high_five・フォニックス → listen/shh/point_up・ともだちの かいわ → book・こどもが いう ばん → listen/encourage/nod・クイズ → think/think_hard/head_tilt・まとめ → goodbye・おわり → cheer/goodbye。パートの 番号で きめて、まえと 同じ なら つぎの もの |
+| 3 | 「いってみよう」の あとに エマ先生が なにも しない | VirtualClassroom | 中 | なおした: いえた → clap/cheer/fist_pump/high_five/happy・いえなかった → so_close（おしい！）/encourage を 2.2 秒 |
+| 4 | まえは 7 まいを ぜんぶ かさねて よみこんで いた（23 まいに すると 23 まい よむ） | EmmaPhoto | 中（よわい 電波） | なおした: いまの 絵と まえの 絵の 2 まい だけ。あたらしい 絵が よめるまで まえの 絵を 出す（1 まい 約 20 KB） |
+| 5 | **まばたき が ない**（3DCG の 絵は 目が ずっと ひらいた まま。オーナーの ねがい B） | EmmaPhoto・globals.css | 高 | なおした: 23 ポーズ ぜんぶ Gemini で「目を とじた だけ」の 同じ 絵（23 まい）→ `scripts/emma-blink-patch.ts` が もとの 絵との ちがいから 目の 帯 だけ を 切りだし（まゆ・口が すこし かわっても 入れない・サイトの 絵と ±6 px で あわせる）、1 まい 1 KB いかの 小さな 絵 ＋ `emmaBlinkManifest.ts`。CSS で 9.6 秒に 3 回（1 回は 2 回 つづけて・約 150ms）。うごきを へらす 設定では しない |
+| 6 | 画像の 回数 | .motion-art/state.json | — | この ねがい だけの 上限 120 回（`art-generate --run motion`。FINAL の 80 回とは べつ）の うち **39 回**（ポーズ 16・まばたき 23）。やりなおし 0 |
+| 7 | C: 口の かたち（音の 大きさで 8〜10 の 口）| — | 高 | **まだ**（つぎ。まばたきと 同じ しかたで「口だけ ちがう 同じ 絵」→ 口の 帯を 切りだす が つかえそう。のこり 81 回） |
+| 8 | D: フォニックスの 口の カード（正面 ＋ よこから の 図・2〜3 コマ・1・2年は かな の ヒント）| — | 高 | **まだ** |
+| 9 | so_close は いまは「いってみよう」で いえなかった とき だけ。クイズ（LessonGames）の まちがいでは エマの 顔（まるい 絵）の まま | LessonGames | 低 | まだ |
+| 10 | ディスク 206 MB → check:all・デプロイ できない（本番は ループ 102） | — | 高 | オーナーまち |
+
+テスト: tests/loop116.test.ts（13）。vitest **231 ファイル・4,766／4,766 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）・tsc OK。ブラウザでは まだ 見て いない（ビルド できない）。一覧: docs/final/art/emma-motion-poses-loop116.jpg・docs/final/art/emma-blink-loop116.jpg。
+
+### つぎの ループの さいしょに する こと
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean`（ループ 103〜116）→ verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`。デプロイの あと 本番の 授業で エマ先生の ポーズが かわる・まばたき する ことを 画面で（音なし）。
+- ディスク まちの あいだは エマ C（口の かたち）: `docs/final/art/motion-prompts.md` に「口だけ ちがう 同じ 絵」（idle・open_hands・present・happy など 話す ポーズ × 口 4〜5）→ blink と 同じ 切りだし → Web Audio の 音の 大きさで えらぶ。つぎに D（口の カード）。
+
 ## ループ 115（2026-12-21）— **文の なかで よみが きまらない heteronym（Close!・Nice bow!・suspect）・声 6 文（本番は まだ）**
 
 C: の あき 243 MB（はじめ）→ 238 MB（おわり）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜114 と おなじ）。

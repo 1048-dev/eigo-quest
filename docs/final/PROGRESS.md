@@ -3409,3 +3409,25 @@
 
 ### ほか
 - けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり・声の しらべ〈loop24-voice-audit が じぶんで 立てて とじる〉だけ）。
+
+## 2026-12-21 改善ループ 116（**エマ先生の うごき A・B: ポーズ 16 まい ふやして 23・ばめんで えらぶ・まばたき・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 235 MB → おわり 206 MB（Gemini の 生の 絵 約 13 MB・ほかは ほかの アプリ）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103〜116 は check:all まち）。
+- PLAN を 読みなおし、**「Update Dec 20 Emma motion」（12/20 23:22 に 書かれた オーナーの ねがい）が ループ 103〜115 で 1つも されて いなかった** ことに 気づいた → 今回の おもな しごと に した。
+- **A ポーズ**: `scripts/art-generate.ts` に `--run motion`（.motion-art/・docs/final/art/motion-prompts.md・上限 120 回・FINAL の 80 回とは べつ）。run17 の emma-idle を 参考画像に 16 ポーズ → 1 まいずつ 全身と 上半身の アップで 顔・指・うでを 見て ぜんぶ 合格。`scripts/final-art-process.ts --motion` で 470×800 の WebP（1 まい 約 20 KB・顔の 大きさと 場所が 23 まい そろう）。一覧の `src/lib/art/emmaMotionManifest.ts`（artManifest.ts は python が 書く ので さわらない）。.motion-art/raw は git に 入れない（.gitignore・state.json だけ）。
+- **ばめんで えらぶ**: `src/lib/teacher/emmaPose.ts`（emmaPosePool・pickEmmaPose・emmaReactionPool）。VirtualClassroom が パートの しゅるい・ようす（話す／こどもの ばん／おわり）で なかまを きめ、パートの 番号で 1 つ・まえと 同じ なら つぎ。「いってみよう」の あと 2.2 秒 ほめる／おしい！。EmmaPhoto は いまと まえの 2 まい だけ よむ（まえは 7 まい ぜんぶ）。SVG の 先生（絵が ない とき）は いままで どおり。
+- **B まばたき**: 23 ポーズ ぜんぶ「目を とじた だけ」の 絵を Gemini で（ちがいは ほぼ 目だけ だった。happy・think_hard は 口・まゆも すこし）→ `scripts/emma-blink-patch.ts`: 同じ 切りぬきで 470×800 に → ちがいの 行の 山（目）の まわり だけ（まゆ・口は 入れない）→ サイトの 絵と ±6 px で あわせる（run17 の 6 まいは 1 px ずれ）→ ふちを ぼかした 小さな 絵（public/art/characters/blink/・23 まい あわせて 約 20 KB）＋ `src/lib/art/emmaBlinkManifest.ts`。CSS `emma-pblink`（9.6 秒に 3 回・1 回は 2 回 つづけて）・prefers-reduced-motion では しない。一覧で 23 まい ぜんぶ まゆの 二重・ずれ なし を 見た。
+- Gemini: **39 / 120 回**（ポーズ 16・まばたき 23・やりなおし 0）。のこり 81 回は C（口）と D（口の カード）に。
+
+### たしかめた こと
+- tests/loop116.test.ts（13: ファイル 23 まい 470×800・一覧と プロンプトが そろう・120 回の 上限・ばめんの なかま・L1/L300/L700/L1100 の 授業で つづけて 同じ ポーズ なし ＆ 10 しゅるい いじょう・EmmaPhoto が よむ 絵は 1 まい・まばたき 23 まい の 場所と 大きさ・reduced-motion）。tsc OK・vitest **231 ファイル・4,766／4,766 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）。
+- ブラウザでは 見て いない（ビルド できない）。絵の かさなりは sharp で サイトと 同じ 位置に かさねた 一覧で 見た（docs/final/art/emma-blink-loop116.jpg・emma-motion-poses-loop116.jpg）。
+- まちがい: 1 回 テストが 1 つ おちた まま コミット（7512279。パイプで 終了コードが 見えなかった）→ つぎの コミットで なおした。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → `npm run deploy:lean` → verify:prod・本番の 授業で ポーズと まばたきを 画面で（音なし）・まえの ループの のこり（burst103・loop19-prod-voice・L994 などの 声）。
+- ディスク まちの あいだは エマ C（口の かたち。blink と 同じ「口だけ ちがう 同じ 絵」→ 帯の 切りだし・Web Audio の 音量で えらぶ）→ D（フォニックスの 口の カード）。
+
+### ほか
+- けした もの: なし（.tmp の 一覧 画像は じぶんで つくった もの だけ）。サーバー: 立てて いない（Gemini・sharp・vitest・tsc だけ）。
