@@ -16,7 +16,7 @@ export const WORLD_37: LessonRolePlay[] = [
     ]),
     T("Look around. The walls are bookshelves, and the hedges have paper leaves! Do you know why this maze is special?", "まわりを みて。かべは ほんだなで、いけがきには かみの はっぱが ついてる！ この めいろが どうして とくべつか しってる？", [
       ["Yes! Every path in this maze tells a story.", "うん！ この めいろの みちは どれも おはなしを かたるんだ。", "That's right! Each path is a different tale.", "そのとおり！ みちごとに ちがう おはなしが あるんだ。"],
-      ["Yes! I think the paths are made of stories!", "うん！ みちが おはなしで できて いるんだと おもう！", "Close! Each path tells a different tale.", "おしい！ みちごとに ちがう おはなしを かたるんだよ。"],
+      ["Yes! I think the paths are made of stories!", "うん！ みちが おはなしで できて いるんだと おもう！", "Almost! Each path tells a different tale.", "おしい！ みちごとに ちがう おはなしを かたるんだよ。"],
     ]),
     T("Here's my Storybook. Look at the end. Do you have a question?", "これが ぼくの ものがたりの ほん。さいごの ほうを みて。なにか しつもんは ある？", [
       ["Yes. Why are the last six pages blank?", "うん。どうして さいごの 6ページは まっしろ なの？", "They're waiting for the secrets of stories. Will you help me find them?", "おはなしの ひみつを まって いるんだ。いっしょに さがして くれる？"],

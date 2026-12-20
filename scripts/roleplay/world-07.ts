@@ -423,7 +423,7 @@ export const WORLD_07: LessonRolePlay[] = [
     ]),
     T("Look at the woman with the bread! What's her job?", "パンを もった あの ひとを みて！ なんの しごと？", [
       ["She is a baker.", "パンやさんだよ。", "Yes! The bread smells good!", "そう！ パンの いい におい！"],
-      ["She is a cook.", "コックさんだよ。", "Close! She is a baker!", "おしい！ パンやさんだよ！"],
+      ["She is a cook.", "コックさんだよ。", "Almost! She is a baker!", "おしい！ パンやさんだよ！"],
     ]),
     T("Look! Here comes Ms. Emma! What's her job?", "みて！ エマせんせいが きたよ！ なんの しごと？", [
       ["She is a teacher!", "せんせいだよ！", "That's right!", "そのとおり！"],

@@ -562,7 +562,7 @@ export const WORLD_14: LessonRolePlay[] = [
     ]),
     T("How many boxes are there? Thirteen or thirty?", "はこは いくつ ある？ 13？ それとも 30？", [
       ["Thirty! I counted them all.", "30！ ぜんぶ かぞえたよ。", "Wow! Thirty boxes!", "わあ！ 30はこ！"],
-      ["Thirteen boxes!", "13はこ！", "Close! There are thirty!", "おしい！ 30はこ だよ！"],
+      ["Thirteen boxes!", "13はこ！", "Almost! There are thirty!", "おしい！ 30はこ だよ！"],
     ]),
   ], ["Food comes from all over the world!", "たべものは せかいじゅうから くるんだね！"]),
 
@@ -622,7 +622,7 @@ export const WORLD_14: LessonRolePlay[] = [
     T("Welcome to the riddle contest! It's red and round. You eat it in summer. Guess!", "なぞなぞ コンテストへ ようこそ！ あかくて まるい。なつに たべるよ。あててみて！", [
       ["Is it a watermelon?", "すいか？", "No! A watermelon is green outside. It's a tomato!", "ちがう！ すいかの そとは みどりだよ。こたえは トマト！"],
       ["Is it a tomato?", "トマト？", "Yes! You got it!", "あたり！ よく わかったね！"],
-      ["Is it a cherry?", "さくらんぼ？", "Close! But it's bigger. It's a tomato!", "おしい！ もっと おおきいよ。こたえは トマト！"],
+      ["Is it a cherry?", "さくらんぼ？", "Almost! But it's bigger. It's a tomato!", "おしい！ もっと おおきいよ。こたえは トマト！"],
     ]),
     T("Here's another one. It's long and yellow. Monkeys love it. What is it?", "もう 1つ。ながくて きいろい。サルが だいすき。なーんだ？", [
       ["It's a banana!", "バナナ！", "That's right! Easy one!", "あたり！ かんたんだったね！"],

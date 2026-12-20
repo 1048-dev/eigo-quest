@@ -197,7 +197,7 @@ export const WORLD_04: LessonRolePlay[] = [
     ]),
     T("Now I have a card for you! Guess! What is it?", "ぼくも きみに カードが あるよ！ あててね！ なにかな？", [
       ["It's a flower card!", "おはなの カード！", "Yes! A flower card for you!", "あたり！ きみに おはなの カード！"],
-      ["It's a heart card!", "ハートの カード！", "Close! It's a flower card!", "おしい！ おはなの カードだよ！"],
+      ["It's a heart card!", "ハートの カード！", "Almost! It's a flower card!", "おしい！ おはなの カードだよ！"],
     ]),
   ], ["Thank-you cards make people happy!", "ありがとうカードで みんな にこにこ！"]),
 
@@ -443,7 +443,7 @@ export const WORLD_04: LessonRolePlay[] = [
     ]),
     T("One more from me! It's small. It's brown. It can fly. Hoo, hoo!", "もう ひとつ だすね！ ちいさくて ちゃいろ。とべるよ。ホー ホー！", [
       ["It's an owl!", "フクロウ！", "That's right!", "あたり！"],
-      ["It's a bird!", "とり！", "Close! It's an owl!", "おしい！ フクロウだよ！"],
+      ["It's a bird!", "とり！", "Almost! It's an owl!", "おしい！ フクロウだよ！"],
     ]),
     T("Wow! One more from you?", "すごい！ もう ひとつ だしてくれる？", [
       ["OK! It's pink. It's round. It says oink!", "いいよ！ ピンクで まるい。ブーって なくよ！", "I know! It's a pig!", "わかった！ ぶただ！"],

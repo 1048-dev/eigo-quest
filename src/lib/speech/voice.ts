@@ -180,6 +180,10 @@ export function cleanForSpeech(text: string, lang: "en" | "ja" = "en"): string {
       const s = HOMOPHONE_SPELLING[w.toLowerCase()]!;
       return a + (w[0] === w[0].toUpperCase() ? s[0].toUpperCase() + s.slice(1) : s) + b;
     });
+    // 改善ループ 115: 文の なかでも「Nice bow!」「Bow! Like this!」「Wave! Bow!」「Bow, too!」の ように
+    // bow が 1語の 文・ほめる ことばの あと だけの ときは 前後から いみが きまらない → おなじ 音の bough（教材の bow は ぜんぶ おじぎ）
+    t = t.replace(/\b(Nice|Great|Good|Perfect|Beautiful|Lovely) bow(?=[.!?,])/g, "$1 bough")
+      .replace(/(^|[.!?]\s+)Bow(?=[!.?,])/g, "$1Bough");
   }
   return stripSymbols(stripStressMarkup(t))
     .replace(/[～〜]+/g, pause)

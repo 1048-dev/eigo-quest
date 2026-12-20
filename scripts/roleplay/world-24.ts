@@ -716,7 +716,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("Here's the map. Can you guess how long it takes to go home?", "ちずが あるよ。おうちに かえるのに どのくらい かかるか あてられる？", [
       ["Yes! It takes one day.", "うん！ 1にち かかるよ。", "Yes! Just one day!", "そう！ たった 1にち！"],
-      ["Sure! It takes about two days.", "いいよ！ だいたい ふつか かかるよ。", "Close! It's just one day!", "おしい！ たった 1にち だよ！"],
+      ["Sure! It takes about two days.", "いいよ！ だいたい ふつか かかるよ。", "Almost! It's just one day!", "おしい！ たった 1にち だよ！"],
     ]),
   ], ["We traveled so far together! What a trip!", "いっしょに とおくまで たびを したね！ すごい たび だった！"]),
 

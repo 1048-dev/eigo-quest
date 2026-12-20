@@ -280,7 +280,7 @@ id: `encouragement`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Don't give up! / Keep going! / Keep trying! / Almost! / So close! / Take your time. | 1+ | L9 | 13 / 129 / 82 / 23 / 54 |  |  |
+| Don't give up! / Keep going! / Keep trying! / Almost! / So close! / Take your time. | 1+ | L9 | 17 / 131 / 85 / 23 / 55 |  |  |
 | Break a leg! | 3+ | L773 | 0 / 0 / 38 / 0 / 0 | ✓ | Idiom before a show (L773). |
 
 **Avoid**

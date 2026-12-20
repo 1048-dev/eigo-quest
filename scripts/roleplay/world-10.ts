@@ -138,7 +138,7 @@ export const WORLD_10: LessonRolePlay[] = [
     ]),
     T("Here's a kiwi! Where is it from? Guess!", "キウイが あるよ！ どこから きたと おもう？ あててね！", [
       ["It's from New Zealand.", "ニュージーランドから だよ。", "That's right! New Zealand has lots of kiwis!", "あたり！ ニュージーランドには キウイが いっぱい！"],
-      ["It's from Australia?", "オーストラリアから？", "Close! It's from New Zealand. It's near Australia!", "おしい！ ニュージーランドから だよ。オーストラリアの ちかくなの！"],
+      ["It's from Australia?", "オーストラリアから？", "Almost! It's from New Zealand. It's near Australia!", "おしい！ ニュージーランドから だよ。オーストラリアの ちかくなの！"],
     ]),
     T("Let's find the countries on the map! Where is Ghana?", "ちずで くにを さがそう！ ガーナは どこ？", [
       ["It's in Africa.", "アフリカに あるよ。", "Yes! It's far from Japan.", "そう！ にほんから とおいね。"],

@@ -481,7 +481,7 @@ export const WORLD_23: LessonRolePlay[] = [
     ]),
     T("My turn! It's soft and sweet, and it's made from milk and sugar. What is it?", "ぼくの ばん！ やわらかくて あまくて、ぎゅうにゅうと さとうから できてるよ。なーんだ？", [
       ["It's pudding!", "プリン！", "Yes! Yummy pudding!", "せいかい！ おいしい プリン！"],
-      ["It's ice cream!", "アイスクリーム！", "Close! It's pudding!", "おしい！ プリン だよ！"],
+      ["It's ice cream!", "アイスクリーム！", "Almost! It's pudding!", "おしい！ プリン だよ！"],
     ]),
   ], ["Mystery boxes are so much fun!", "なぞの はこって すごく たのしい！"]),
 
