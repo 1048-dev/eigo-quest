@@ -2,6 +2,30 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 114（2026-12-21）— **おなじ つづりで よみが ちがう ことば（present・record・bow・tear）の 声・声 8 文（本番は まだ）**
+
+C: の あき 246 MB（はじめ）→ 244 MB（おわり）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜113 と おなじ）。
+ループ 113 の「つぎ」の とおり、heteronym（read・wind・tear・close・lead・bow・record・live・present・object・project・subject・desert・minute・row など 約 60 語）を ぜんぶの vocab・tpr・phonics・スライド・本・ちからだめし で さがした（`.tmp/het114.mjs`・`.tmp/het114b.mjs`〈おなじ en で ja が ちがう 452 語〉・`.tmp/het114c.mjs`〈1語だけで よまれる 場所〉・`.tmp/ph114.mjs`〈phonics の 先生の 文〉）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **L690 present（はっぴょうする /prɪˈzent/）が 名詞 present（プレゼント /ˈprezənt/・L28 ほか 7 レッスン）と おなじ mp3** | L690 vocab・スライド | 中（ちがう よみ） | なおした（to present。先生の 声は もともと To present.） |
+| 2 | **L665 record（きろくする /rɪˈkɔːrd/）が L515 record（きろく /ˈrekərd/）と おなじ mp3** | L665 vocab・スライド | 中 | なおした（to record。先生の 声も To record.） |
+| 3 | 本「The Very Long Voice Message」の record（ろくおんする）も 名詞と おなじ 声 | content/library/stories-3.json | 中 | なおした（to record） |
+| 4 | 1語だけの bow（おじぎ /baʊ/）を 声が リボンの /boʊ/ で よむ おそれ（L29・L61・L64・L283・L780・L1069・L1180。教材の 1語の bow は ぜんぶ おじぎ） | 声（cleanForSpeech） | 低〜中 | なおした（声だけ「bough」〈おなじ 音〉・字幕は bow。文の なかは そのまま） |
+| 5 | 1語だけの tear（なみだ /tɪr/）を やぶる /ter/ で よむ おそれ | L1192 | 低〜中 | なおした（声だけ「tier」） |
+| 6 | read（phonics L191・L1191・L1196）・row・wind・object・project・subject・desert・minute・does・use | phonics・vocab | — | しらべた: どれも いみが 1つ だけ・ふつうの よみ（read /riːd/・project 名詞）→ そのまま |
+| 7 | ループ 113 #9: w16Phonics の DROP_E に live | src/lib/curriculum/w16Phonics.ts | — | もんだい なし（ed の つづりの きまり〈live → lived〉で、よみの 一覧では ない） |
+| 8 | 声: 8 文 | .data/tts | — | `disk-guard --min 150 -- tts:generate -- --reserve 20000`（Bough.・bough・to present・to record・tier など。ElevenLabs 40 クレジット・失敗 0）。`loop24-voice-audit --since 2026-12-20T20:45` 1,384 こ よめない 0・`.tmp/audit113.mjs` 34 こ 無音・ながさ・音われ 0。のこり（記録の 計算）**175,607** |
+| 9 | 文の なかの heteronym（I read it yesterday など）は 声の モデルが 文から きめる。1語だけの もの いがいは 見て いない | — | 低 | まだ（耳で きかないと わからない・SILENT） |
+| 10 | ディスク 245 MB → check:all・デプロイ できない（本番は ループ 102） | — | 高 | オーナーまち |
+
+テスト: tests/loop114.test.ts（6）。vitest **229 ファイル・4,748／4,748 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）・tsc OK。stickers:index・phrasebook:doc（かわり なし）。
+
+### つぎの ループの さいしょに する こと
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean`（ループ 103〜114）→ verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`。デプロイの あと L994（two oh five）・L450 live show・L690 to present・L64 bough の mp3 も。
+- ディスク まちの あいだは: ロールプレイ・本の 1語だけの こたえ（Close!・Live!・Lead! など）が いみと ちがう よみに ならないか（`.tmp/het114c.mjs` を conversation の 文字列にも）。
+
 ## ループ 113（2026-12-21）— **声の よみかた（便名・おなじ つづりの live・ト書き）と 内容レビューの 1票の さいご（quiz 2・tts 13）・声 26 文（本番は まだ）**
 
 C: の あき 249 MB（はじめ）→ 246 MB（おわり）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜112 と おなじ）。

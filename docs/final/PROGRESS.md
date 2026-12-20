@@ -3360,3 +3360,28 @@
 
 ### ほか
 - けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり・声の しらべ〈loop24-voice-audit が じぶんで 立てて とじる〉だけ）。
+
+## 2026-12-21 改善ループ 114（**おなじ つづりで よみが ちがう ことば: present・record を to ～ に・bow／tear は 声だけ bough／tier・声 8 文・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 246 MB → おわり 244 MB（ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103〜114 は check:all まち）。
+- ループ 113 の「つぎ」の とおり heteronym を さがした: `.tmp/het114.mjs`（約 60 語 × en/ja の くみ）・`.tmp/het114b.mjs`（おなじ vocab の en で ja が ちがう 452 語。ほとんど いいかえ）・`.tmp/het114c.mjs`（1語だけで よまれる 文字列〈vocab・tpr・phonics・スライド・本・ちからだめし〉）・`.tmp/ph114.mjs`（phonics の 先生の 文）。
+- なおした（`.tmp/fix114.mjs` ＋ 手で 1 か所）:
+  - L690 vocab present（はっぴょうする）→ **to present**・スライドも（名詞 present プレゼント L28 など 7 レッスンと おなじ ttsHash だった）。
+  - L665 vocab record（きろくする）→ **to record**・スライドも（L515 record きろく と おなじ ttsHash）。
+  - content/library/stories-3.json の record（ろくおんする）→ **to record**（ファイルの かたちを くずさない ように Edit で）。
+  - `src/lib/speech/voice.ts` の `cleanForSpeech`: 文字列 まるごと bow／tear（＋ . ! ?）は 声だけ **bough／tier**（おなじ 音）。教材の 1語の bow は ぜんぶ おじぎ・tear は なみだ だけ（テストで まもる）。文の なか（Take a bow.）は そのまま。
+- read（phonics）・row・wind・object・project・subject・desert・minute・does・use は いみが 1つ だけ → そのまま。ループ 113 #9（w16Phonics の live）は ed の つづりの きまりで もんだい なし。
+- stickers:index・phrasebook:doc（かわり なし）。
+- 声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` **8 文**（ElevenLabs の character-cost 40・失敗 0）→ のこり（記録の 計算）**175,607**。`loop24-voice-audit --since 2026-12-20T20:45` 1,384 こ よめない 0・`.tmp/audit113.mjs` 34 こ 無音・ながさ・音われ 0。
+
+### たしかめた こと
+- tests/loop114.test.ts（6）。tsc OK・vitest **229 ファイル・4,748／4,748 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）。
+- QA・check:all・verify:prod は していない（ディスク）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → `npm run deploy:lean` → verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`・L994／L450／L690／L64 の 声。
+- ディスク まちの あいだは ロールプレイ・本の 1語だけの こたえ（Close!・Live! など）も heteronym を しらべる。
+
+### ほか
+- けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり・声の しらべ〈loop24-voice-audit が じぶんで 立てて とじる〉だけ）。
