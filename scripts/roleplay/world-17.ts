@@ -453,7 +453,7 @@ export const WORLD_17: LessonRolePlay[] = [
     ]),
     T("I want to go to the moon. Ask me why!", "わたしは つきに いきたいな。どうしてか きいて！", [
       ["Why?", "どうして？", "Because it's close! I can come home for dinner!", "ちかい から！ ばんごはんに かえって こられるもん！"],
-      ["The moon? How come?", "つき？ なんで？", "It's close! I can come home for dinner!", "ちかいの！ ばんごはんに かえって こられるもん！"],
+      ["Why the moon?", "どうして つきなの？", "It's close! I can come home for dinner!", "ちかいの！ ばんごはんに かえって こられるもん！"],
     ]),
     T("Why do you want to go to space?", "きみは どうして うちゅうに いきたいの？", [
       ["Because I want to see the stars.", "ほしを みたい から。", "Wow! So many stars in space!", "わあ！ うちゅうには ほしが いっぱい！"],

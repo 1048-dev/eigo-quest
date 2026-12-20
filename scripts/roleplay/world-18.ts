@@ -548,7 +548,7 @@ export const WORLD_18: LessonRolePlay[] = [
       ["Yes! I found one!", "うん！ 1つ みつけた！", "Nice! Let's look closely.", "いいね！ よく みて みよう。"],
     ]),
     T("Look at the slide. In picture A, it's small. What about picture B?", "すべりだいを みて。Aの えでは ちいさい。Bの えは どう？", [
-      ["In picture B, the slide is big.", "Bの えでは、すべりだいが おおきい。", "Yes! That's one difference!", "そう！ それが 1つめの ちがい！"],
+      ["In picture B, the slide is bigger.", "Bの えでは、すべりだいの ほうが おおきい。", "Yes! That's one difference!", "そう！ それが 1つめの ちがい！"],
       ["In picture B, it's bigger!", "Bの えでは、もっと おおきい！", "Right! One difference!", "そうだね！ 1つめの ちがい！"],
     ]),
     T("Now look at the dog. What's different?", "こんどは いぬを みて。なにが ちがう？", [

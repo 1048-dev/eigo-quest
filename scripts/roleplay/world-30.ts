@@ -644,7 +644,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["Sure! \"I'm gonna try it!\" means \"I'm going to try it.\"", "いいよ！「アイム ゴナ トライ イット」は「アイム ゴーイング トゥ トライ イット」って いう いみだよ。", "Perfect! You got it!", "ばっちり！ わかってるね！"],
       ["OK! Gonna means going to.", "うん！ ゴナは ゴーイング トゥの こと。", "Yes, that's right!", "そう、そのとおり！"],
     ]),
-    T("I'm done with my test! Do you wanna play a robot game?", "テスト おわり！ ドゥ ユー ワナ プレイ ア ロボット ゲーム？", [
+    T("I'm done testing my robot arm! Do you wanna play a robot game?", "ロボットアームの テスト おわり！ ドゥ ユー ワナ プレイ ア ロボット ゲーム？", [
       ["Sure! I'm gonna win!", "いいよ！ アイム ゴナ ウィン！", "Ha ha! We'll see!", "あはは！ どうかな！"],
       ["Yes! Wanna means want to, right?", "うん！ ワナは ウォント トゥの こと だよね？", "Right! Do you want to play? Same thing!", "そう！ あそびたい？ って いう いみ！"],
     ]),

@@ -331,7 +331,7 @@ export const WORLD_16: LessonRolePlay[] = [
       ["Wow! Look at the view!", "わあ！ けしきを みて！", "It's so beautiful!", "すごく きれい！"],
     ]),
     T("Were you tired? Were you scared?", "つかれた？ こわかった？", [
-      ["Yes, I was. No, I wasn't.", "うん、つかれた。ううん、こわく なかった。", "Tired but brave! Great!", "つかれたけど ゆうきが あったね！ すごい！"],
+      ["Yes, I was tired. But I wasn't scared.", "うん、つかれた。でも こわく なかった。", "Tired but brave! Great!", "つかれたけど ゆうきが あったね！ すごい！"],
       ["Yes, I was tired!", "うん、つかれた！", "Me too! My legs hurt!", "わたしも！ あしが いたい！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [

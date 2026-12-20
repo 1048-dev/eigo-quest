@@ -621,7 +621,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["No. It can't be Ken.", "ちがう。ケンの はずが ない。", "Right! What about the cat?", "そうだね！ ネコは どう？"],
       ["No, it isn't. He was painting!", "ちがうよ。えを かいてたんだ！", "Right! What about the cat?", "そうだね！ ネコは どう？"],
     ]),
-    T("It was asleep all day. Was it the cat?", "1にちじゅう ねむってたよ。ネコ だった？", [
+    T("The cat was asleep all day. Was it the cat?", "ネコは 1にちじゅう ねむってたよ。ネコ だった？", [
       ["No. It can't be the cat, either.", "ちがう。ネコの はずも ない。", "Right! So, who is left?", "そうだね！ じゃあ、のこってるのは だれ？"],
       ["No, it wasn't. It was sleeping!", "ちがうよ。ねむってたもん！", "Right! So, who is left?", "そうだね！ じゃあ、のこってるのは だれ？"],
     ]),

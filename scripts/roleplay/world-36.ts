@@ -66,7 +66,7 @@ export const WORLD_36: LessonRolePlay[] = [
       ["I think the reason why it's dark is that sunlight can't reach this deep.", "くらい りゆうは、ひの ひかりが こんなに ふかくまで とどかない から だと おもいます。", "Great thinking! You're right.", "よく かんがえたね！ そのとおり。"],
     ]),
     T("How do you know?", "どうして わかったの？", [
-      ["The depth chart says so.", "ふかさの ひょうに そう かいて ある から です。", "Good! Charts are great sources.", "いいね！ ひょうは いい じょうほうげん だよ。"],
+      ["The depth chart says so.", "ふかさの ひょうに そう かいて ある から です。", "Good! Charts are great sources.", "いいね！ ひょうは しらべるのに とても やくに たつよ。"],
       ["I read it on a sign in the hall.", "ホールの かんばんで よみました。", "Nice! Signs can teach us a lot.", "いいね！ かんばんからも たくさん まなべるね。"],
     ]),
     T("Now let's read the chart together. How far does sunlight reach?", "じゃあ、いっしょに ひょうを よもう。ひの ひかりは どこまで とどくのかな？", [
@@ -94,7 +94,7 @@ export const WORLD_36: LessonRolePlay[] = [
     ]),
     T("Why don't they get crushed?", "どうして つぶれないの？", [
       ["Because many of them have soft bodies and no air sacs.", "おおくは からだが やわらかくて、くうきの ふくろが ない から です。", "Excellent! So the pressure doesn't crush them.", "すばらしい！ だから すいあつで つぶれないのね。"],
-      ["Because many of them have soft bodies and no air sacs. The card says so.", "おおくは からだが やわらかくて、くうきの ふくろが ない から です。カードに そう かいて あります。", "Good reading! The card is a great source.", "よく よめたわね！ カードは いい じょうほうげんよ。"],
+      ["Because many of them have soft bodies and no air sacs. The card says so.", "おおくは からだが やわらかくて、くうきの ふくろが ない から です。カードに そう かいて あります。", "Good reading! The card is a great source.", "よく よめたわね！ カードは とても たよりに なるのよ。"],
     ]),
     T("Some of them have really big eyes. Why do you think they have big eyes?", "なかには とても おおきな めを もつ ものも いるの。どうして だと おもう？", [
       ["I think big eyes help them catch tiny bits of light.", "おおきな めは、ちいさな ひかりを とらえるのに やくだつと おもう。", "Great thinking! It's so dark down here.", "よく かんがえたわね！ ここは とても くらいもの。"],

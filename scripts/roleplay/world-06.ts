@@ -411,7 +411,7 @@ export const WORLD_06: LessonRolePlay[] = [
     ]),
     T("And then? Ham or cheese?", "そのあとは？ ハム？ チーズ？", [
       ["Then, put on the cheese.", "それから、チーズを のせよう。", "Yum! Yellow cheese!", "おいしそう！ きいろい チーズ！"],
-      ["Ham and cheese!", "ハムと チーズ！", "Both! Yummy!", "りょうほう！ おいしそう！"],
+      ["Then, put on ham and cheese!", "それから、ハムと チーズを のせよう。", "Both! Yummy!", "りょうほう！ おいしそう！"],
     ]),
     T("Look! Our sandwich is ready! What do we do now?", "みて！ サンドイッチが できた！ つぎは どう する？", [
       ["Let's eat!", "たべよう！", "Yum! It's so good!", "おいしい！ さいこう！"],
@@ -482,7 +482,7 @@ export const WORLD_06: LessonRolePlay[] = [
       ["It's about a little cat.", "ちいさな ねこの おはなし。", "A cat! I love cats!", "ねこ！ ねこ だいすき！"],
       ["It's about a big dog.", "おおきな いぬの おはなし。", "A dog! Woof, woof!", "いぬ！ ワン ワン！"],
     ]),
-    T("Turn the page! What's the first line?", "ページを めくって！ さいしょは なんて かいてある？", [
+    T("Turn the page! How does it start?", "ページを めくって！ さいしょは どう はじまる？", [
       ["Once upon a time.", "むかし むかし。", "Ooh! I like it!", "わあ！ いいね！"],
       ["Once upon a time, in a big park.", "むかし むかし、おおきな こうえんで。", "A park! Fun!", "こうえん！ たのしそう！"],
     ]),

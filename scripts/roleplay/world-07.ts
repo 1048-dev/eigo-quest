@@ -530,7 +530,7 @@ export const WORLD_07: LessonRolePlay[] = [
   ], ["Our newspaper is going to be great!", "すてきな しんぶんに なりそう！"]),
 
   L(206, "riko", [
-    T("Let's write our speeches! First, say your name!", "スピーチを かこう！ まず なまえを いって！", [
+    T("Let's make our speeches! First, say your name!", "スピーチを つくろう！ まず なまえを いって！", [
       ["Hello! My name is 〇〇.", "こんにちは！ なまえは 〇〇 です。", "Great start!", "いい はじまり！"],
       ["My name is 〇〇.", "なまえは 〇〇 です。", "Nice and loud!", "おおきな こえ！ いいね！"],
     ]),

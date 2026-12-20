@@ -470,7 +470,7 @@ export const WORLD_22: LessonRolePlay[] = [
     ]),
     T("I think a dragon is inside the book! If a dragon comes out, what will you do?", "ほんの なかに ドラゴンが いると おもう！ もし ドラゴンが でて きたら、どう する？", [
       ["If a dragon comes out, I will say hello!", "もし ドラゴンが でて きたら、こんにちはって いうよ！", "Ha ha! I hope it's Ember!", "あはは！ エンバーだと いいな！"],
-      ["I will run away fast!", "はやく にげるよ！", "Ha ha! Me too!", "あはは！ ぼくも！"],
+      ["If a dragon comes out, I will run away!", "もし ドラゴンが でて きたら、にげるよ！", "Ha ha! Me too!", "あはは！ ぼくも！"],
     ]),
     T("OK! Where should we look for the key?", "よし！ どこで かぎを さがそうか？", [
       ["Let's look in the Picture Book Room!", "えほんの へやで さがそう！", "Good idea! Picture books are full of feelings!", "いい かんがえ！ えほんは きもちで いっぱい だね！"],
@@ -526,7 +526,7 @@ export const WORLD_22: LessonRolePlay[] = [
       ["\"Don't be scared,\" said the bird.", "「こわがらないで」と とりは いった。", "So kind!", "やさしいね！"],
       ["\"Follow me,\" whispered the bird.", "「ついて きて」と とりは ささやいた。", "A quiet bird! Nice!", "しずかな とり！ いいね！"],
     ]),
-  ], ["What a fun story! You're a real writer!", "たのしい おはなし！ ほんものの さっか みたい！"]),
+  ], ["What a fun story! You're a real storyteller!", "たのしい おはなし！ おはなしづくりの 名人だね！"]),
 
   L(652, "birimo", [
     T("Let's play Who Said It! Here's line one. \"Thank you for saving me.\" Who said it?", "「だれの セリフ？」ゲームを しよう！ 1つめの セリフ だよ。「たすけて くれて ありがとう」。だれが いった？", [

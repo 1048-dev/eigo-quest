@@ -64,6 +64,34 @@ describe("ループ 112: ロールプレイと おはなしの くいちがい",
     expect(rp(542)).toContain("let's ask a grown-up to help!");
   });
 
+  it("学年に あわせる（level の 1票: 1〜4年に よむ・かく しごとを ださない・むずかしい ことば）", () => {
+    const L = (n: number) => JSON.stringify(LESSONS.find((l) => l.lessonNo === n));
+    const gone: Array<[number, string]> = [
+      [175, "What's the first line?"],
+      [206, "Let's write our speeches!"],
+      [378, "Let's write in our notebooks!"],
+      [430, "each child reads an animal"],
+      [448, "That's so him!"],
+      [499, "How come?"],
+      [651, "You're a real writer!"],
+      [896, "I'm done with my test!"],
+      [901, "どうしに"],
+      [902, "どうしが"],
+      [968, "ひんど"],
+      [969, "ちゅうじつさ"],
+      [1046, "はんじ"],
+      [1053, "じょうほうげん"],
+      [1054, "じょうほうげん"],
+    ];
+    for (const [n, s] of gone) expect(L(n), `L${n}`).not.toContain(s);
+    // ふりかえりの ひとこと（先生の 声は「よめたね」の まま）
+    const recap = (n: number) => JSON.stringify((LESSONS.find((l) => l.lessonNo === n) as { recap?: unknown }).recap);
+    expect(recap(90)).not.toContain("ダイグラフ");
+    for (const n of [175, 177, 178, 180, 210]) expect(recap(n), `L${n}`).not.toMatch(/よめたよ|よみわけ/);
+    expect(rp(533)).toContain("the slide is bigger.");
+    expect(rp(649)).toContain("If a dragon comes out, I will run away!");
+  });
+
   it("イリスの はじめの 文は ロールプレイと aiTask で おなじ", () => {
     const c = conv(811) as { rolePlay: { turns: Array<{ partner: { en: string } }> }; aiTask: { starterEn: string } };
     expect(c.aiTask.starterEn).toBe(c.rolePlay.turns[0].partner.en);

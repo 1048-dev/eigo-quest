@@ -661,7 +661,7 @@ export const WORLD_15: LessonRolePlay[] = [
   L(448, "haru", [
     T("I drew a picture of the plains. In my picture, horses are running. What's in your picture?", "そうげんの えを かいたよ。ぼくの えでは、うまが はしってる。きみの えには なにが ある？", [
       ["In my picture, a dog is running.", "わたしの えでは、いぬが はしってる。", "Nice! A fast dog!", "いいね！ はやい いぬ！"],
-      ["In my picture, Birimo is eating a sandwich.", "わたしの えでは、ビリモが サンドイッチを たべてる。", "Ha ha! That's so him!", "あはは！ ビリモ らしい！"],
+      ["In my picture, Birimo is eating a sandwich.", "わたしの えでは、ビリモが サンドイッチを たべてる。", "Ha ha! That's just like Birimo!", "あはは！ ビリモ らしい！"],
     ]),
     T("What's in the sky in your picture?", "きみの えの そらには なにが ある？", [
       ["There's a rainbow.", "にじが あるよ。", "Pretty! I love rainbows!", "きれい！ にじ だいすき！"],

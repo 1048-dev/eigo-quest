@@ -440,7 +440,7 @@ export const WORLD_13: LessonRolePlay[] = [
       ["No, he doesn't. He fixes them.", "ううん。なおすんだよ。", "That's right! Old boats look new!", "そのとおり！ ふるい ふねが あたらしく なるね！"],
       ["No! He fixes boats.", "ううん！ ふねを なおすんだよ。", "Right! He's a boat doctor!", "そう！ ふねの おいしゃさんだね！"],
     ]),
-    T("Let's write in our notebooks! What does he do?", "ノートに かこう！ あの ひとは なにを する ひと？", [
+    T("I'll write it in my notebook! What does he do?", "ノートに かいて おくね！ あの ひとは なにを する ひと？", [
       ["He fixes boats. He uses a hammer.", "ふねを なおす。かなづちを つかう。", "Perfect! I'll write that!", "ばっちり！ そう かくね！"],
       ["He fixes holes in boats.", "ふねの あなを なおすよ。", "Yes! Good notes!", "そう！ いい メモだね！"],
     ]),
