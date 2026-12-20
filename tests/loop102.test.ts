@@ -18,8 +18,8 @@ function spelledBlend(t: string): string | null {
     if (parts.filter((x) => /^[A-Z]/.test(x)).length > 1) continue;
     const word = m[2].toLowerCase();
     if (parts.join("").toLowerCase() === word) {
-      // 音節で わける もの（Pic, nic / Sun, set）は 声でも そのまま よめる
-      if (parts.every((x) => x.length >= 3 && /[aeiouy]/i.test(x))) continue;
+      // 音節で わける もの（Pic, nic / Sat-ur-day / Ap, ple＝どの かたまりにも 母音）は 声でも そのまま よめる
+      if (parts.every((x) => /[aeiouy]/i.test(x))) continue;
       return m[0];
     }
   }
