@@ -1,8 +1,8 @@
 # English lint: all
 
-- 日付: 2026-12-16
+- 日付: 2026-12-20
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 198381（1743 ユニット）
+- しらべた 文字列: 198475（1747 ユニット）
 - 結果: **error 0 / warn 523 / info 713**
 
 ルールの いみは docs/english-style-guide.md §11。
@@ -162,8 +162,8 @@
 ### L0315 — Dream Radio Interview
 - **warn** sentence-length `school.expressions[0].en` — 10 words > 8 (stage 1): "I want to be a singer because I like music."  
   > I want to be a singer because I like music.
-- **warn** sentence-length `conversation.rolePlay.turns[3].answers[0].reply.en` — 10 words > 8 (stage 1): "I want to be a singer because I like music."  
-  > I want to be a singer because I like music.
+- **warn** sentence-length `conversation.rolePlay.turns[3].answers[0].reply.en` — 10 words > 8 (stage 1): "I want to be a singer because I love music!"  
+  > I want to be a singer because I love music!
 - **warn** sentence-length `conversation.rolePlay.turns[4].answers[1].en` — 10 words > 8 (stage 1): "I want to be a singer because I like music."  
   > I want to be a singer because I like music.
 
@@ -197,8 +197,8 @@
 ### L0326 — My Dream Speech
 - **warn** sentence-length `conversation.lines[2].en` — 13 words > 8 (stage 1): "My dream is to be a teacher because I want to teach children."  
   > My dream is to be a teacher because I want to teach children.
-- **warn** sentence-length `conversation.rolePlay.turns[3].answers[0].reply.en` — 11 words > 8 (stage 1): "My dream is to be a teacher because I like children."  
-  > My dream is to be a teacher because I like children.
+- **warn** sentence-length `conversation.rolePlay.turns[3].answers[0].reply.en` — 13 words > 8 (stage 1): "My dream is to be a teacher because I want to teach children."  
+  > My dream is to be a teacher because I want to teach children.
 - **warn** sentence-length `conversation.rolePlay.turns[4].answers[0].en` — 11 words > 8 (stage 1): "My dream is to be a vet because I love animals."  
   > My dream is to be a vet because I love animals.
 - **warn** sentence-length `conversation.rolePlay.turns[4].answers[1].en` — 11 words > 8 (stage 1): "My dream is to be a teacher because I like children."  
@@ -1692,7 +1692,7 @@
 
 ### L1135 — Interview Show
 - **warn** uk-word `teacherScript` — "Biscuit" → cookie(s)  
-  > Hello, everyone! Last time, we said, 'I never gave up,' she told me. Tonight is the Interview Show! The village hall is full. Families sit …
+  > Hello, everyone! Last time, we said, “I never gave up,” she told me. Tonight is the Interview Show! The village hall is full. Families sit …
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1136 — Idioms of the Heart
@@ -2067,7 +2067,7 @@
 - **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
 ### L0073 — How Many Balls?
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0074 — Rock, Paper, Scissors!
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
@@ -2536,7 +2536,7 @@
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0585 — Host Family Day
-- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0588 — Practice, Practice!
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
