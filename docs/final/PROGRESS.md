@@ -3451,3 +3451,26 @@
 
 ### ほか
 - けした もの: なし（.tmp の 一覧 画像は じぶんで つくった もの だけ）。サーバー: 立てて いない（Gemini・sharp・vitest・tsc だけ）。
+
+## 2026-12-21 改善ループ 118（**クイズの あとの エマ先生〈⭕ ほめる・❌ おしい！〉・話す 口を 9 ポーズ〈約 93%〉・よこ図の 見なおし・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 161 MB → おわり 148 MB（Gemini の 生の 絵 約 4.5 MB・ほかは ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・ブラウザ QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103〜118 は check:all まち）。
+- PLAN を 読みなおした（さいごの ねがいは 12/20 の Emma motion。A〜D は ループ 116・117 で つくって ある）。ループ 117 の「ディスク まちの あいだ」の 3 つを した。
+- **クイズの あとの エマ先生**（BACKLOG 116/117 の 9）: `src/components/lesson/EmmaReact.tsx`。LessonSteps の ListenPicks・PassageReading・QuizRun（クイズ・クイズショー・スピードリスニング）の ⭕／❌ の よこに、立ち絵（470×800）の 顔〜むね（x70 y20 の 330×330）を 四角に 切りぬいて 出す。えらびかたは 授業と おなじ emmaReactionPool／pickEmmaPose（seed＝しつもんの 番号）。あたらしい 絵 なし。しつもんが 出た とき に ⭕・❌ の 2 まい だけ react-dom の preload（よわい 電波で せいかいの 0.9 秒に 間に あう ように）。
+- **話す 口を 9 ポーズに**（BACKLOG 117 の 7）: `.tmp/talk117.ts` で はかりなおし → つぎに 多い point_up（4.3%）・present（3.2%）。motion-prompts.md に happy と おなじ 文で 12 行（`.tmp/prompts118.mjs`）→ `art-generate --run motion --only` で 12 まい（やりなおし 0）→ `emma-mouth-patch.ts`（サイトとの ずれ 0,0・ほかの 7 ポーズの webp は かわらず）→ 一覧で 顔・口の 形を 見て 合格。話す 時間の 約 85% → **約 93%**。
+- **よこ図**（BACKLOG 117 の 8）: `.tmp/side117.jpg` を 1 まいずつ 見なおした。15 音 ぜんぶ アメリカ英語の 口の 形と あう → かえない。
+- Gemini: **110 / 120 回**（のこり 10 は 口の カードの やりなおし 用）。
+- まちがい: disk-guard ごしに `--only "^emma-(point_up|present)-m-"` を わたすと cmd が `|` で わって うごかなかった（API は よばれて いない・98 回の まま を たしかめた）→ disk-guard なしで 直接。
+
+### たしかめた こと
+- tests/loop118.test.ts（6: ⭕／❌ の ポーズの なかま・つづけて おなじ 絵に ならない・切りぬきの 四角・絵が ある・QuizRun の ⭕／❌ に エマ・こたえる まえの preload 2 まい・9 ポーズの 口）。tests/loop117 を 9 ポーズ・54 行に、「口の 絵が ない ポーズ」の れいを present → idle に。
+- tsc OK・vitest **233 ファイル・4,785／4,785 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）。
+- ブラウザでは 見て いない（ビルド できない）。一覧: docs/final/art/emma-quiz-react-loop118.jpg・emma-mouth-loop118.jpg。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → `npm run deploy:lean` → verify:prod・本番で（音なし）ポーズ・まばたき・話す 口・口の カード・クイズの エマ先生（スマホの はば）・まえの ループの のこり（burst103・loop19-prod-voice・L994 などの 声）。
+- ディスク まちの あいだは エマ先生の ポーズの 絵を つかえる ほかの ばしょ（テストの けっか・ちからだめし・EmmaSays の まるい 顔）。
+
+### ほか
+- けした もの: なし。サーバー: 立てて いない（Gemini・sharp・vitest・tsc だけ）。
