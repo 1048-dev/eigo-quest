@@ -12,6 +12,7 @@ import { vttUrlFor } from "@/lib/teacher/media";
 import type { TeacherSegmentKind } from "@/lib/domain/types";
 import { EmmaAnimated, EmmaPhoto, type EmmaGesture } from "./EmmaAnimated";
 import { backgroundSrc, hasEmmaArt } from "@/lib/art/renderedArt";
+import { EMMA_REACTION_MS, emmaPosePool, emmaReactionPool, type EmmaPhotoPose } from "@/lib/teacher/emmaPose";
 import { useTeacherPlayer, type PlayerState } from "./useTeacherPlayer";
 import { ReportEnglishButton } from "@/components/common/ReportEnglishButton";
 import { speakItem } from "@/lib/speech/tts";
@@ -319,10 +320,18 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.index, state.phase === "ready"]);
   const [hear, setHear] = useState<SpeakApi["hear"]>(undefined);
+  const [reaction, setReaction] = useState<{ pool: readonly EmmaPhotoPose[]; seed: number; n: number } | null>(null);
+  useEffect(() => {
+    if (!reaction) return;
+    const t = setTimeout(() => setReaction(null), EMMA_REACTION_MS);
+    return () => clearTimeout(t);
+  }, [reaction]);
   const speak: SpeakApi = {
     hear,
     model: (text) => (state.muted ? Promise.resolve() : speakItem(text, state.rate)),
     finish: (s, r) => {
+      // 改善ループ 116: いえた → ほめる ポーズ・いえなかった → おしい！ を すこしの あいだ
+      setReaction({ pool: emmaReactionPool(!!r.success), seed: s.index, n: (reaction?.n ?? 0) + 1 });
       const en = s.focus?.en ?? (s.slide.items.length === 1 ? s.slide.items[0] : s.speakTarget ?? "");
       const item = items?.find((it) => normKey(it.text) === normKey(en));
       if (item && !speakLogs.current.has(item.id)) speakLogs.current.set(item.id, speakLog(item.id, r));
@@ -346,6 +355,9 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
   const mic = useMicMeter();
   const seg = timeline.segments[state.index];
   const gesture = gestureFor(seg, state);
+  const posePool = reaction?.pool ?? emmaPosePool({ gesture, kind: seg?.kind, phase: state.paused ? "ready" : state.phase });
+  // おなじ パートの なかでも ばめん（話す → こどもの ばん）が かわれば ちがう ポーズに
+  const poseSeed = reaction ? reaction.seed : state.index * 3 + (state.phase === "speaking" ? 0 : 1);
   const rate = state.rate;
   const started = state.phase !== "ready";
   const showEn = (sub === "both" || sub === "en") && !!seg?.subtitleEn;
@@ -373,7 +385,7 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
         {/* エマ先生（run17: 3DCG 風の 絵が そろって いれば それ。なければ SVG の うごく 先生） */}
         <div className="relative mx-auto h-[220px] w-[220px] sm:h-auto sm:w-full sm:max-w-none sm:aspect-square">
           {photoTeacher
-            ? <EmmaPhoto gesture={gesture} talking={state.phase === "speaking" && !state.paused} label={teacherName} />
+            ? <EmmaPhoto gesture={gesture} pool={posePool} seed={poseSeed} talking={state.phase === "speaking" && !state.paused} label={teacherName} />
             : <EmmaAnimated gesture={gesture} getViseme={state.phase === "speaking" ? getViseme : undefined} label={teacherName} />}
           <span className="absolute left-2 top-2 rounded-full bg-black/55 px-2 py-0.5 text-[11px] font-black text-white backdrop-blur">👩‍🏫 {teacherName}</span>
         </div>

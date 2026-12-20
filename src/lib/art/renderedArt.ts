@@ -6,6 +6,7 @@
  */
 import { ART_BACKGROUNDS, ART_CHARACTERS, ART_MONSTERS, ART_PORTRAITS, ART_WORLDS } from "./artManifest";
 import { ART_PROPS } from "./propsManifest";
+import { EMMA_MOTION_POSES } from "./emmaMotionManifest";
 
 const BASE = "/art";
 
@@ -32,6 +33,11 @@ export const EMMA_POSES = ["idle", "wave", "point", "nod", "clap", "think", "ope
 
 export function emmaSrc(gesture: string): string | undefined {
   return standingSrc("emma", EMMA_POSE[gesture] ?? "idle");
+}
+
+/** 改善ループ 116: ポーズの 名前（emmaPose.ts の EmmaPhotoPose）→ 絵。ない ときは undefined */
+export function emmaPoseSrc(pose: string): string | undefined {
+  return ART_CHARACTERS.has(`emma-${pose}`) || EMMA_MOTION_POSES.has(pose) ? `${BASE}/characters/emma-${pose}.webp` : undefined;
 }
 
 /** 先生の 絵が ぜんぶ そろって いるか（そろって いなければ SVG の うごく 先生を つかう） */

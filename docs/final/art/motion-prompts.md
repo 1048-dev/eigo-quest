@@ -1,0 +1,25 @@
+# エマせんせいの うごき（PLAN「Update Dec 20 Emma motion」）- プロンプト（scripts/art-generate.ts --run motion が 読む）
+
+共通の 文（`style`・`cutout`・`reference`）は docs/run17/prompts.md の [shared]。ここは `## [motion]` の 行だけ 読む。
+しるしは docs/final/art/prompts.md と おなじ（`[3:4]`・`[ref=run17:emma-idle]`）。上限は この ために 120 回（.motion-art/state.json）。
+いまの エマせんせい（run17 の emma-idle）を 参考画像に して、顔・髪・ジャケットを かえずに ポーズと 表情だけ かえる。
+顔が ちがう・手や 指が へん・うでや 手が おおい 絵は `--reject キー --reason "..."` で すてて つくりなおす（docs/final/art/motion-rejects.md）。
+
+## [motion]
+
+- `emma-happy`: [3:4] [ref=run17:emma-idle] New pose: very happy and cheerful, big bright open smile showing a little of her teeth, both hands clasped together just under her chin, shoulders slightly raised with joy, standing. Exactly two arms, natural hands with five fingers each.
+- `emma-surprised`: [3:4] [ref=run17:emma-idle] New pose: pleasantly surprised, eyebrows raised, eyes wide, mouth open in a delighted round "oh!", both open hands raised beside her face with palms facing forward, standing. Exactly two arms, natural hands with five fingers each.
+- `emma-laugh`: [3:4] [ref=run17:emma-idle] New pose: laughing warmly and naturally, eyes happily narrowed, open laughing mouth, head tilted slightly back, one hand resting lightly on her stomach and the other relaxed at her side, standing. Exactly two arms, natural hands with five fingers each.
+- `emma-listen`: [3:4] [ref=run17:emma-idle] New pose: listening carefully, one hand cupped behind her ear, leaning her upper body slightly forward toward the viewer, curious attentive smile, the other hand relaxed at her side, standing. Exactly two arms, natural hands with five fingers each.
+- `emma-fist_pump`: [3:4] [ref=run17:emma-idle] New pose: an excited fist pump, one hand making a fist pulled down at shoulder height, the other arm relaxed, big joyful "yes!" expression with open smile, standing. Exactly two arms, natural hands.
+- `emma-high_five`: [3:4] [ref=run17:emma-idle] New pose: offering a high five to the viewer, one arm raised with the open palm facing the viewer at head height, the other hand on her hip, big friendly smile, standing. Exactly two arms, natural hands with five fingers each.
+- `emma-head_tilt`: [3:4] [ref=run17:emma-idle] New pose: head tilted to one side with a gentle curious smile, as if asking "hmm?", both hands held together behind her back, standing. Exactly two arms.
+- `emma-book`: [3:4] [ref=run17:emma-idle] New pose: holding an open picture book with both hands in front of her chest, the open pages face the viewer and show only a simple colorful drawing of a tree and a sun with no text or letters, warm storytelling smile, standing. Exactly two arms, natural hands.
+- `emma-point_up`: [3:4] [ref=run17:emma-idle] New pose: raising one index finger up beside her face as if saying "listen, one more thing!", bright engaging expression with eyebrows slightly raised, the other hand relaxed at her waist, standing. Exactly two arms, natural hands with five fingers each.
+- `emma-shh`: [3:4] [ref=run17:emma-idle] New pose: a playful gentle "shh" gesture, one index finger held vertically in front of her closed smiling lips, eyes smiling, the other hand relaxed at her side, standing. Exactly two arms, natural hands with five fingers each.
+- `emma-so_close`: [3:4] [ref=run17:emma-idle] New pose: a kind "so close!" gesture, one hand raised at shoulder height with the thumb and index finger held a small gap apart, sympathetic encouraging smile with slightly raised inner eyebrows, the other hand relaxed at her side, standing. Exactly two arms, natural hands with five fingers each.
+- `emma-encourage`: [3:4] [ref=run17:emma-idle] New pose: encouraging "you can do it!", both hands in loose fists held in front of her chest, leaning slightly forward, bright determined warm smile, standing. Exactly two arms, natural hands.
+- `emma-think_hard`: [3:4] [ref=run17:emma-idle] New pose: thinking hard in a playful way, one arm folded across her waist supporting the elbow of the other arm, index finger tapping her cheek, eyes looking up and to the side, lips pressed in a small thoughtful pout, standing. Exactly two arms, natural hands.
+- `emma-goodbye`: [3:4] [ref=run17:emma-idle] New pose: waving goodbye warmly with one hand raised high above her shoulder, palm facing the viewer, a slight lean to one side, the other hand relaxed at her side, a warm fond smile, standing. Exactly two arms, natural hands with five fingers each.
+- `emma-cheer`: [3:4] [ref=run17:emma-idle] New pose: cheering "hooray!", both arms raised up high above her head with open hands, joyful open smile, eyes bright, standing. Exactly two arms, natural hands with five fingers each.
+- `emma-present`: [3:4] [ref=run17:emma-idle] New pose: presenting something to the side, one arm extended out to her side with the open palm facing up as if showing "look at this!", looking at the viewer with an excited smile, the other hand relaxed at her waist, standing. Exactly two arms, natural hands with five fingers each.

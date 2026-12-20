@@ -11,7 +11,8 @@ import { memo, useEffect, useState, type ReactNode } from "react";
 import { Arch, EmmaBackHair, EmmaFace, EmmaSmile, EmmaTorso, OpenHand } from "@/components/characters/TeacherArt";
 import { SmoothLimb, capsule } from "@/components/characters/parts";
 import type { Viseme } from "@/lib/teacher/timeline";
-import { EMMA_POSES, emmaSrc } from "@/lib/art/renderedArt";
+import { emmaPoseSrc, emmaSrc } from "@/lib/art/renderedArt";
+import { EMMA_POSE_FALLBACK, emmaPosePool, pickEmmaPose, type EmmaPhotoPose } from "@/lib/teacher/emmaPose";
 
 export type EmmaGesture = "rest" | "talk" | "wave" | "point" | "nod" | "clap" | "think" | "open_hands" | "mime";
 
@@ -177,38 +178,61 @@ const StaticBack = memo(function StaticBack() {
 });
 
 /**
- * run17: 3DCG 風の 絵の エマ先生。ジェスチャーごとの 絵（7 まい）を かさねて おき、いまの ジェスチャーの 絵だけ ふわっと 出す。
+ * run17: 3DCG 風の 絵の エマ先生。いまの ポーズの 絵を ふわっと 出す。
+ * 改善ループ 116: ポーズは 23 まい（lib/teacher/emmaPose.ts が ばめんで えらぶ・つづけて おなじ ポーズに しない）。
+ *   よみこむ のは いまの 絵と まえの 絵だけ（あたらしい 絵が よめるまで まえの 絵を 出して おく）。
  * うごきは CSS だけ（いき・うなずき・ゆれ・はずみ・話して いる あいだの 小さな うなずき）。口の 重ね絵は 絵に 合わないので つかわない。
  * 絵は 立ち絵（470×800）。頭から ひざ くらいまでを 見せる。
  */
-export function EmmaPhoto({ gesture, talking = false, label = "Ms. Emma" }: { gesture: EmmaGesture; talking?: boolean; label?: string }) {
+export function EmmaPhoto({ gesture, pool, seed = 0, talking = false, label = "Ms. Emma" }: {
+  gesture: EmmaGesture;
+  /** 改善ループ 116: えらべる ポーズ（emmaPosePool）。ない ときは ジェスチャーから */
+  pool?: readonly EmmaPhotoPose[];
+  /** おなじ なかまの なかの どれに するか（パートの 番号など） */
+  seed?: number;
+  talking?: boolean;
+  label?: string;
+}) {
   const pose = POSES[gesture] ?? POSES.rest;
-  const current = emmaSrc(gesture);
+  const p = pool ?? emmaPosePool({ gesture });
+  const poolKey = `${p.join(",")}|${seed}`;
+  // いま 出す ポーズと まえの ポーズ（あたらしい 絵が よめるまで まえの 絵を のこす・つづけて おなじ ポーズに しない）
+  const [shown, setShown] = useState<{ cur: EmmaPhotoPose; prev?: EmmaPhotoPose; key: string }>(() => ({ cur: pickEmmaPose(p, seed), key: poolKey }));
+  if (shown.key !== poolKey) {
+    const next = pickEmmaPose(p, seed, shown.cur);
+    setShown({ cur: next, prev: next === shown.cur ? shown.prev : shown.cur, key: poolKey });
+  }
+  const [loaded, setLoaded] = useState<ReadonlySet<string>>(() => new Set());
+  const markLoaded = (k: string) => setLoaded((s) => (s.has(k) ? s : new Set(s).add(k)));
+  const srcOf = (k: EmmaPhotoPose) => emmaPoseSrc(k) ?? emmaPoseSrc(EMMA_POSE_FALLBACK[k]) ?? emmaSrc("rest")!;
+  const curReady = loaded.has(shown.cur);
+  const layers: { k: EmmaPhotoPose; on: boolean }[] = [{ k: shown.cur, on: curReady }];
+  if (shown.prev && shown.prev !== shown.cur) layers.unshift({ k: shown.prev, on: !curReady });
   const motion = pose.body ? "emma-phop" : pose.nod ? "emma-nod" : gesture === "open_hands" ? "emma-psway" : talking ? "emma-talk" : "";
   return (
     <div
       className="absolute inset-0 overflow-hidden"
       // 下の ふち（ひざの あたり）で ぷつっと 切れない ように うすく ぼかす
       style={{ maskImage: "linear-gradient(180deg, #000 80%, transparent 100%)", WebkitMaskImage: "linear-gradient(180deg, #000 80%, transparent 100%)" }}
-      role="img" aria-label={label} data-gesture={gesture} data-art="photo"
+      role="img" aria-label={label} data-gesture={gesture} data-pose={shown.cur} data-art="photo"
     >
       <div className="emma-breathe absolute inset-0" style={{ transformOrigin: "50% 100%" }}>
         <div key={`${gesture}-${pose.nod ? "n" : ""}`} className={`absolute inset-0 ${motion}`} style={{ transformOrigin: "50% 30%" }}>
-          {EMMA_POSES.map((p) => {
-            const src = emmaSrc(p === "idle" ? "rest" : p)!;
-            return (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                key={p}
-                src={src}
-                alt=""
-                aria-hidden
-                decoding="async"
-                className="absolute left-1/2 top-[2%] h-[168%] w-auto max-w-none -translate-x-1/2 drop-shadow-[0_10px_16px_rgba(0,0,0,.45)]"
-                style={{ opacity: src === current ? 1 : 0, transition: "opacity 320ms ease" }}
-              />
-            );
-          })}
+          {layers.map(({ k, on }) => (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              key={k}
+              ref={(el) => { if (el?.complete && el.naturalWidth > 0 && !loaded.has(k)) markLoaded(k); }}
+              src={srcOf(k)}
+              alt=""
+              aria-hidden
+              decoding="async"
+              onLoad={() => markLoaded(k)}
+              onError={() => markLoaded(k)}
+              className="absolute left-1/2 top-[2%] h-[168%] w-auto max-w-none -translate-x-1/2 drop-shadow-[0_10px_16px_rgba(0,0,0,.45)]"
+              style={{ opacity: on ? 1 : 0, transition: "opacity 320ms ease" }}
+            />
+          ))}
         </div>
       </div>
     </div>

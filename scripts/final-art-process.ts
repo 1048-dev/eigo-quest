@@ -16,7 +16,9 @@ import path from "node:path";
 import sharp from "sharp";
 
 const ROOT = process.cwd();
-const RAW = path.join(ROOT, ".final-art", "raw", "characters");
+/** --motion: PLAN「Update Dec 20 Emma motion」の あたらしい ポーズ（.motion-art/raw/characters）。run17 の 生の 絵は さわらない */
+const MOTION = process.argv.includes("--motion");
+const RAW = path.join(ROOT, MOTION ? ".motion-art" : ".final-art", "raw", "characters");
 const BEFORE = path.join(ROOT, ".final-art", "before");
 const OUT = path.join(ROOT, "public", "art", "characters");
 const SHEETS = path.join(ROOT, "docs", "final", "art");
@@ -190,6 +192,7 @@ async function processAll(): Promise<string[]> {
     done.push(key);
     console.log(`✔ ${key}.webp`);
     // run17 の 生の 絵も おきかえる（まえの 絵は rejects へ・切りぬきの キャッシュは けす）
+    if (MOTION) continue;
     const old = path.join(RUN17_RAW, f);
     if (existsSync(old)) {
       mkdirSync(RUN17_REJECTS, { recursive: true });
@@ -247,6 +250,7 @@ async function sheets() {
 
 async function main() {
   if (!process.argv.includes("--sheets")) await processAll();
+  if (MOTION) return;
   await sheets();
 }
 

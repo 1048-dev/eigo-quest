@@ -40,23 +40,28 @@ const ROOT = process.cwd();
 /** run18: 小物（props）の モード */
 const RUN18 = process.argv.slice(2).join(" ").includes("--run 18");
 /** FINAL: Work list 6 の 絵の なおし（ビリモ・エマの nod など） */
-const FINAL = process.argv.slice(2).join(" ").includes("--run final");
-const RUN_DIR = FINAL ? "final" : RUN18 ? "run18" : "run17";
+/**
+ * MOTION（PLAN「Update Dec 20 Emma motion」）: エマ先生の あたらしい ポーズ・口・まばたき。FINAL と おなじ かきかた・
+ * プロンプトは docs/final/art/motion-prompts.md の [motion]・作業は .motion-art/・上限 120 回（FINAL の 80 とは べつ）。
+ */
+const MOTION = process.argv.slice(2).join(" ").includes("--run motion");
+const FINAL = MOTION || process.argv.slice(2).join(" ").includes("--run final");
+const RUN_DIR = MOTION ? "motion" : FINAL ? "final" : RUN18 ? "run18" : "run17";
 const WORK = path.join(ROOT, `.${RUN_DIR}-art`);
 const RAW = path.join(WORK, "raw");
 const REJECTS = path.join(WORK, "rejects");
 const STATE_FILE = path.join(WORK, "state.json");
 const PROMPTS_FILE = path.join(ROOT, "docs", "run17", "prompts.md");
 const PROPS_PROMPTS_FILE = path.join(ROOT, "docs", "run18", "prompts.md");
-const FINAL_PROMPTS_FILE = path.join(ROOT, "docs", "final", "art", "prompts.md");
+const FINAL_PROMPTS_FILE = path.join(ROOT, "docs", "final", "art", MOTION ? "motion-prompts.md" : "prompts.md");
 const DOCS_DIR = FINAL ? path.join(ROOT, "docs", "final", "art") : path.join(ROOT, "docs", RUN_DIR);
-const REJECT_LOG = path.join(DOCS_DIR, "rejects.md");
+const REJECT_LOG = path.join(DOCS_DIR, MOTION ? "motion-rejects.md" : "rejects.md");
 const OWNER_TODO = path.join(DOCS_DIR, "OWNER-TODO.md");
 /** run17 の 生の 絵（FINAL の [ref=run17:キー] で つかう） */
 const RUN17_RAW = path.join(ROOT, ".run17-art", "raw");
 const API = "https://generativelanguage.googleapis.com/v1beta";
 /** この run 全体の 画像の 呼び出しの 上限（run18 は 80 回） */
-const CALL_CAP = RUN18 || FINAL ? 80 : 450;
+const CALL_CAP = MOTION ? 120 : RUN18 || FINAL ? 80 : 450;
 /** 1 つの キーで つくる 回数の 上限（品質の やりなおしは 3 回 まで） */
 const MAX_TRIES = 3;
 /** 基本形の 候補の 数 */
@@ -168,7 +173,7 @@ function buildJobs(p: Prompts): Job[] {
 
   // FINAL: [final] の 行。[縦横比] [cN]（候補） [ref=キー] を 先頭に 書ける
   if (FINAL) {
-    for (const [key, raw] of Object.entries(p.final ?? {})) {
+    for (const [key, raw] of Object.entries((MOTION ? p.motion : p.final) ?? {})) {
       let text = raw;
       let aspectRatio: Job["aspectRatio"] = "1:1";
       let cands = 0;

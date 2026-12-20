@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "calls": 16,
+  "tries": {
+    "emma-happy": 1,
+    "emma-surprised": 1,
+    "emma-laugh": 1,
+    "emma-listen": 1,
+    "emma-fist_pump": 1,
+    "emma-high_five": 1,
+    "emma-head_tilt": 1,
+    "emma-book": 1,
+    "emma-point_up": 1,
+    "emma-shh": 1,
+    "emma-so_close": 1,
+    "emma-encourage": 1,
+    "emma-think_hard": 1,
+    "emma-goodbye": 1,
+    "emma-cheer": 1,
+    "emma-present": 1
+  },
+  "chosen": {},
+  "errors": [],
+  "model": "gemini-3-pro-image",
+  "modelKind": "gemini",
+  "modelChosenAt": "2026-12-20T21:17:31.534Z"
+}
