@@ -3245,3 +3245,27 @@
 
 ### ほか
 - けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。
+
+## 2026-12-21 改善ループ 109（**6年の 先生の 声の しらせ〈[tts]〉を なおし、声を 158 文 つくった・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 246 MB → いちばん 少ない とき 225 MB → おわり 226 MB（ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103 の isDbUp の なおし・ループ 104〜109 の 声は check:all まち）。
+- 6年（L1001〜L1200）の [tts] しらせ 117: `node .tmp/tts105.mjs 1001 1200 - .tmp/tts109-g6.txt` → `.tmp/fix109.mjs 1001 1200 --apply`（fix108 と おなじ・subtitleEn だけ）。**88 こ** あてた。
+  - 案を `.tmp/show109.mjs`（say・案・subtitleJa・subtitleEn を ならべる）で 見て、OVERRIDE 17 こ: L1007／L1009／L1010（案は「Birimo plays Mr. Lee.」を 文の とちゅうに 入れて いた → Birimo says,／Mr. Lee says,）・L1019（Birimo says, Certainly.）・L1020（She says → Skye says）・L1087／L1089／L1113／L1115／L1172／L1173／L1175（案の 小文字・ハイフンの 1もじずつ → 大文字 ＋ コンマ）・L1117／L1118（getover／oh-puh-nup → Link it, like one word.）・L1157（Snore, snore）・L1109 は しない。
+  - NOSUB 12 こ: KIKO・OL・COL・AL・AM・QUAL・FIRST・STRONG・UP など 大文字の つよい ところ、ge-dover／o-pe-nup の 字幕は 目で 見る ため のこす。
+- **おなじ かたちの のこり**: `.tmp/scan109.mjs`（scan108 の 6年 ばん）→ `.tmp/fix109b.mjs --apply` で **70 こ**（小文字の 1もじずつ 58 セグメント → 大文字・HAPS／LAR／QUAL／PER／NOL／GETH／TEEN／KIKO → 声だけ 小文字〈字幕は そのまま〉・小文字の ハイフン w-h／l-e 4 → W, H／L, E・L1069 Bow. → Bow down.）。tests/loop109 が L1104 の Zzz. を 見つけ、手で Snore, snore. に。
+- stickers:index（かわり なし）・phrasebook:doc（docs/phrasebook.md が かわった）。subtitleJa の かわり 0 を git diff で たしかめた。
+- 声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` **158 文**（ElevenLabs の character-cost 11,697・失敗 0）→ のこり（記録の 計算）**180,863**。`loop24-voice-audit` よめない 0・`.tmp/audit109.mjs` 158 こ 無音・ながさ・音われ 0。
+- これで 1〜6年 ぜんぶの [tts] しらせ（ループ 105〜109）が おわった。のこりは SIX・DRY・FOUR・BOO・OK などの 大文字の ことば（耳で たしかめて いない）。BACKLOG #10。
+
+### たしかめた こと
+- tests/loop109.test.ts（4）。tsc OK・vitest **224 ファイル・4,720／4,720 PASS**（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）。
+- QA・check:all・verify:prod は していない（ディスク）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → `npm run deploy:lean` → verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`。
+- ディスク まちの あいだは ロールプレイ・としょかんの 声の 文を scan109 の パターン（小文字の 1もじずつ・Zzz・大文字の 音節）で さがす か、`.tmp/find78.mjs 1` の のこり。
+- WebKit の 無音の じゅんび（data: の WAV）は iPhone の 報告まち。
+
+### ほか
+- けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。

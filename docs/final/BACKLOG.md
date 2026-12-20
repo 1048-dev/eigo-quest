@@ -2,6 +2,33 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 109（2026-12-21）— **6年（L1001〜L1200）の 先生の 声の しらせ（[tts]）を なおし、声を 158 文 つくった（本番は まだ）**
+
+C: の あき 246 MB（はじめ）→ 225〜243 MB（ほかの アプリ）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜108 と おなじ）。
+`node .tmp/tts105.mjs 1001 1200 - .tmp/tts109-g6.txt` → 6年の [tts] しらせ 117。`.tmp/fix109.mjs 1001 1200 --apply`（fix108 と おなじ・subtitleEn だけ）。**88 こ** あてた（L1109 の The end sounds like bull は そのままで よいので しない）。
+案を 17 こ 手で かえた（OVERRIDE）: 案の「Birimo plays Mr. Lee.」を 文の とちゅうに 入れる もの（L1007・L1009）→ Birimo says,／Mr. Lee says,・小文字の C-k・a-s-h・g, r, a, t, e → 大文字 ＋ コンマ・getover／oh-puh-nup → Link it, like one word.・Zzz → Snore, snore（ループ 107 と おなじ）。話し手は `.tmp/show109.mjs` で subtitleJa の「」を 見て たしかめた。
+NOSUB 12 こ（KIKO・OL・COL・QUAL・FIRST・STRONG など 大文字の つよい ところは 字幕に のこす）。
+そのあと `.tmp/scan109.mjs`（scan108 の 6年 ばん）→ `.tmp/fix109b.mjs` で **のこり 70 こ**（小文字の 1もじずつ 58 セグメント → 大文字・HAPS／LAR／QUAL／PER／NOL／GETH／TEEN／KIKO → 声だけ 小文字・小文字の ハイフン w-h／l-e 4 → W, H／L, E・L1069 Bow. → Bow down.）。tests/loop109 が L1104 の Zzz. を 見つけて 手で なおした。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **1もじずつの つづりの 小文字**（i, z, e・i, t, y・b, l, e・f, u, l・o, u, s… の a／i が「アッ」「イ」） | L1001〜L1198（約 75 セグメント） | 高（6年の 語の かたちの まんなか） | 大文字 ＋ コンマ（I, Z, E・A, C, C, O, M, M, O） |
+| 2 | **1つの 声で 2〜3 人の せりふ**（リーさん・スタッフ・スカイの こたえが エマの ことばに きこえる） | L1006〜L1020・L1065〜L1080・L1153 | 高 | Birimo says,・Mr. Lee says,・Skye says,・Kiko finishes with, |
+| 3 | **大文字の 音節**（HAPS・LAR・QUAL・PER・NOL・GETH・TEEN・OL・COL・AL・AM）を 声が もじで よむ | L1038〜L1079・L1170・L1200 | 高 | 声は 小文字・the second beat・the am in example。字幕は 大文字の まま |
+| 4 | **小文字の ハイフン**（C-k・l-e・w-h・a-s-h・ge-dover・o-pe-nup） | L1081〜L1118 | 中 | C, K・L, E・Link it, like one word. |
+| 5 | **ことばの 名まえが 文に とけこむ**（We believe that means・We propose that is・Do you remember brings back） | L1152・L1163・L1172 | 中 | The words, We believe that, mean… |
+| 6 | **A, B の えらびが 1もじの A に きこえる**（Is she A, the host, or B…） | L1131〜L1135 | 中 | Choice A, … Choice B |
+| 7 | **とちゅうで きれる 文**（I see your point, but.・Our guest today is.・There are, and then what） | L1022・L1135・L1181・L1182 | 中 | but... then add your idea.・and then your guest |
+| 8 | **Zzz・Vvv・Bow.**（グーグーが ズズズ・ヴヴヴ・Bow が ボウ） | L1069・L1104・L1157・L1191 | 中 | Snore, snore・and buzz・Bow down |
+| 9 | 声: 158 文 | .data/tts | — | `disk-guard --min 150 -- tts:generate -- --reserve 20000`（ElevenLabs 11,697 クレジット・失敗 0・C: いちばん 少ない とき 225 MB）。`loop24-voice-audit` よめない 0・`.tmp/audit109.mjs` 158 こ 0。のこり（記録の 計算）**180,863** |
+| 10 | のこり: SIX・DRY・FOUR・BOO・THE END・OK などの 大文字の ことば（もじで よむか 耳で たしかめて いない）・Well.（いど）だけの 行 | L1031〜L1197 | 低 | iPhone で きく ときに。**1〜6年の [tts] しらせは これで ぜんぶ おわり** |
+
+テスト: tests/loop109.test.ts（4）。vitest 224 ファイル・4,720／4,720 PASS（`.tmp/vt105.mjs` の 4 つ ぜんぶ 1回めで）・tsc OK。
+
+### つぎの ループの さいしょに する こと
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean`（ループ 103 の src・ループ 104〜109 の 声）→ verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 605,672,852,962,1009,1115`。
+- ディスク まちの あいだは: `.tmp/find78.mjs 1` の のこり（1 票の ja／ことば えらび）か、ロールプレイ・としょかんの 声の 文の おなじ かたち（1もじずつの 小文字・Zzz）を scan109 の パターンで さがす。
+
 ## ループ 108（2026-12-21）— **5年（L801〜L1000）の 先生の 声の しらせ（[tts]）を なおし、声を 166 文 つくった（本番は まだ）**
 
 C: の あき 266 MB（はじめ）→ 241〜259 MB（ほかの アプリ）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜107 と おなじ）。
