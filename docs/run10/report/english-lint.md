@@ -3,7 +3,7 @@
 - 日付: 2026-12-19
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
 - しらべた 文字列: 198475（1747 ユニット）
-- 結果: **error 1 / warn 523 / info 713**
+- 結果: **error 0 / warn 523 / info 713**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -16,7 +16,7 @@
 | lets-overuse | 0 | 0 | 450 |
 | near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 18 |
-| punctuation | 1 | 321 | 0 |
+| punctuation | 0 | 321 | 0 |
 | sentence-length | 0 | 58 | 0 |
 | stiff-phrase | 0 | 15 | 115 |
 | uk-word | 0 | 74 | 22 |
@@ -1682,8 +1682,6 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1134 — Writing an Interview Article
-- **error** punctuation `school.grammar` — curly quotes → straight ' "  
-  > “～,” she told me. / Which quote should we use? ― Let's use ～. / What's a good headline? ― How about ～?
 - **warn** uk-word `teacherScript` — "Biscuit" → cookie(s)  
   > Hello, everyone! Last time, we said, What was your childhood like? Today, we're turning our interview into an article for the Heatherbrook …
 - **warn** uk-word `teacher.segments[9].say` — "Biscuit" → cookie(s)  
