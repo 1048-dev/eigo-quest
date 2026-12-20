@@ -2,6 +2,30 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 104（2026-12-21）— **先生の 声の クイズで A と B が おなじに きこえる もの・おとを もじの なまえで よむ ところ（2〜6年）を なおし、声を 57 文 つくった（本番は まだ）**
+
+C: の あき 1.7 GB（はじめ）→ 1.5 GB（おわり・ほかの アプリ）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103 の src の なおしも まだ 本番に 出せない）。
+そこで ビルドの いらない 内容を 見た: `node .tmp/find101.mjs 1` の 先生の 声の しらせ（[tts] 696 こ・`.tmp/tts104.mjs` で 学年ごと）と、あたらしい 見かた 2 つ — `.tmp/ab104.mjs`（声の クイズ「A, … Or B, …」で A と B の ちがいが 1 語 だけの 184 こ）・`.tmp/snd104.mjs`／`.tmp/bad104.mjs`（おとの こたえを 1もじで かいた ところ・L361〜）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **声の クイズで A と B が 声では おなじ**（L366「A, My mom washs the car. Or B, … washes …」・L367 teachs／teaches）。2年は 字を よまない きまり なので 声だけが たより | L366・L367（2年） | 高 | なおした（きこえる まちがい wash・teach） |
+| 2 | **つづりの クイズを 声で よむと A と B が おなじ**（studyed／studied・droped／dropped・one／won・blue／blew）。「Riko blank the map」の blank も そのまま よむ。こたえの ほめことばが「Great listening!」「Super ears!」 | L452・L453・L497・L498（3年） | 高 | なおした（Riko... the map・Spelling A, S T U D Y E D. Or spelling B, S T U D I E D.・Great spelling!／Super eyes!・字幕も）。スライドは「スライドの ことばは レッスンに ある」きまり なので -ed の まま（字幕に A／B） |
+| 3 | **2年の やわらかい c・g が もじの なまえ**（C says s → 声は「エス」・G says j →「ジェイ」・E D says t →「ティー」） | L271〜L280・L296・L299・L300・L347・L350・L359（mix 16） | 高（2年の フォニックスの まんなか） | なおした（ループ 102 と おなじ かな: C says ス・G says ジ・C says ク・E D says トゥ） |
+| 4 | **W13 の おとの まとめが もじの なまえ**（Works, s. Rides, z. → エス・ズィー・「S, z, iz!」・「a buzzy z」） | L386・L387・L390・L374・L394・L395 | 中 | なおした（Works ends with sss. Rides ends with zzz.・Sss, zzz, iz!・a buzzy sound） |
+| 5 | **ch・j の おと**（C H says ch・the ch sound・D G E says j・Same j sound・J, j, j!・Ch, ch, ch!） | L367・L376・L380・L381・L385・L388・L586・L587・L589・L596・L598 | 中 | なおした（the sound at the start of chair／jump・Choo, choo!・Jump, jump, jump!・小文字の d g e → D G E） |
+| 6 | **ことばで ない つづり**（eez・duz／dooz）を 声が 1もじずつ よむ かも | L371・L372・L373 | 中 | なおした（ends like knees・Does rhymes with buzz, not with news） |
+| 7 | **P H says f**（声は「エフ」） | L409・L410・L418・L420・L612・L1039 | 低〜中 | なおした（P H says fff） |
+| 8 | mix の 日本語の 中の 小文字（sh なら es!・y を i に かえて es！ → 声で「エス」が s と おなじ）・Studies, Y to I E S（1つづきに きこえる）・ed の おわり（Danced says t） | L366・L371・L375・L592・L597 | 低 | なおした（S H なら E S!・Studies changes Y to I, then adds E S.・a tiny tuh／a soft duh） |
+| 9 | 声: 57 文 | .data/tts | — | `tts:generate -- --reserve 20000` 57 文（3,465 クレジット・失敗 0）→ のこり（記録の 計算）**229,240**。`loop24-voice-audit --since` よめない 0・`.tmp/audit104.mjs` 無音・ながさ・音われ 0 |
+| 10 | のこり: ed の おわりを「a quick t／a soft d」と もじで いう ところ（L451〜L477 約 15）・「Snake S. Bee Z.」（L370・もじの なまえで おぼえる くふう）・スペルを おしえる ところ（o, u, s など）| — | — | そのまま（t／d は 声でも ききわけ られる・もじと して いって いる）。つぎに 見る なら 「tiny tuh」に そろえるか |
+
+テスト: tests/loop104.test.ts（8: washs などを 声に しない・つづりの クイズ・eez／duz・「says s／j／f」「the ch sound」が ない・mix の かな・en に かな なし）。vitest **219 ファイル・4,692／4,692 PASS**・tsc OK。
+
+### つぎの ループの さいしょに する こと
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら **`npm run deploy:lean`**（ループ 103 の src と ループ 104 の 声）→ verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 271,366,386,452,497,587`。
+- そのあと QA（60 レッスン）。
+
 ## ループ 103（2026-12-21）— **ディスクが すくなくても デプロイ できる `deploy:lean` で ループ 101・102 を 本番に・本番の DB チェックが あたらしい 接続で 503 に なる のを 見つけて なおした（まだ 本番に 出して いない）**
 
 C: の あき 2.8 GB（はじめ）→ 1.6 GB（おわり・ほかの アプリ）。4 GB を きって いる ので ビルド・QA・check:all は できない。そこで まず「デプロイに 2.6 GB いる」こと じたいを なおした。

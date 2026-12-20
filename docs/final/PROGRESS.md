@@ -3126,3 +3126,29 @@
 ### ほか
 - けした もの: なし（.next は もともと なかった）。deploy:lean が あたらしい パック 9 こ（約 18 MB）を tts-packs/ に 書いた（つぎの `deploy:prod -- --slim` で けせる）。
 - サーバー: わたしは next の サーバーを 立てて いない（verify:prod・prod-voice・doubletap は 本番に つなぐ だけ・ブラウザは 音なし headless）。
+
+## 2026-12-21 改善ループ 104（**先生の 声の クイズで A と B が おなじに きこえる もの・おとを もじの なまえで よむ ところを なおし、声を 57 文 つくった・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 1.7 GB → おわり 1.5 GB（ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103 の isDbUp の なおしと ループ 104 の 声は check:all まち）。
+- ビルドの いらない 内容を 見た。あたらしい 見かた: `.tmp/ab104.mjs`（声の クイズ「A, … Or B, …」で A と B の ちがいが 1 語 だけ → 184 こを 見て、声で おなじに きこえる もの）・`.tmp/snd104.mjs`／`.tmp/bad104.mjs`（おとの こたえを 1もじで かいて 声が もじの なまえで よむ ところ）。のこりの [tts] しらせは `.tmp/tts104.mjs`（学年ごと: 1年 104・2年 136・3年 93・4年 87・5年 159・6年 117）。
+- なおした もの（くわしくは `BACKLOG.md` ループ 104）:
+  - L366・L367（2年）: washs／teachs → wash／teach（2年は 字を よまない ので 声で ききわける）。
+  - L452・L453・L497・L498（3年）: つづりの クイズは「Spelling A, S T U D Y E D. Or spelling B, S T U D I E D.」・「Riko blank」→「Riko...」・Great spelling!／Super eyes!。
+  - 2年 L271〜L359（mix 16）: C says ス・G says ジ・C says ク・E D says トゥ（ループ 102 と おなじ かな）。
+  - W13・W14・W20・W21・W35（en）: s・z → sss・zzz、ch・j → the sound at the start of chair／jump、P H says fff、eez・duz → knees・buzz、tiny tuh／soft duh。
+  - `.tmp/fix104.mjs`・`fix104b`（L452／L453 の スライドを -ed に もどす: スライドの ことばは レッスンに ある きまり）・`fix104c`・`fix104d`・`fix104e`。9 ワールドの JSON・stickers:index。
+- 声: `tts:generate -- --reserve 20000` **57 文**（3,465 クレジット・失敗 0）→ のこり（記録の 計算）**229,240**。`loop24-voice-audit --since 2026-12-20T17:28` よめない 0・`.tmp/audit104.mjs` 無音・ながさ・音われ 0。
+
+### たしかめた こと
+- tests/loop104.test.ts（8）。vitest **219 ファイル・4,692／4,692 PASS**（--pool=threads --maxWorkers=2）・tsc OK。
+- QA・check:all・verify:prod は していない（ディスク）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean` → verify:prod・`node .tmp/burst103.mjs 12`（503 が 0 か）・`npx tsx scripts/loop19-prod-voice.ts --lessons 271,366,386,452,497,587`。
+- QA（60 レッスン ＋ 12 テスト）は ビルドが いる ので ディスク まち。
+- 声の のこり: ed の おわりを「a quick t／a soft d」と いう ところ（L451〜L477）は そのまま（声でも ききわけ られる）。
+- WebKit の 無音の じゅんび（data: の WAV）は iPhone の 報告まち。
+
+### ほか
+- けした もの: なし。サーバー: 立てて いない（vitest と 声づくり だけ）。
