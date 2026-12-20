@@ -393,7 +393,7 @@ export const WORLD_12: LessonRolePlay[] = [
     ]),
     T("What sport did you play this summer?", "この なつは どんな スポーツを した？", [
       ["I played soccer with my dad.", "おとうさんと サッカーを したよ。", "Nice! A soccer family!", "いいね！ サッカー かぞくね！"],
-      ["I played tennis.", "テニスを したよ。", "Me too! Let's play again!", "わたしも！ また やろうね！"],
+      ["I played tennis.", "テニスを したよ。", "Me too! Let's play together!", "わたしも！ いっしょに やろうね！"],
       ["I played 〇〇.", "〇〇 を したよ。", "Oh, nice!", "いいね！"],
     ]),
   ], ["What a great summer! Thanks for telling me!", "すてきな なつだったね！ おしえて くれて ありがとう！"]),

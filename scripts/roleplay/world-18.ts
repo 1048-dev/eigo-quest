@@ -158,7 +158,7 @@ export const WORLD_18: LessonRolePlay[] = [
       ["My favorite animal is 〇〇.", "わたしの すきな どうぶつは 〇〇。", "Oh, nice! Thank you!", "へえ、いいね！ ありがとう！"],
     ]),
     T("Here are the survey results. Ten people chose pandas! Five chose koalas. Which animal is the most popular?", "アンケートの けっかだよ。10にんが パンダを えらんだ！ 5にんが コアラ。いちばん にんきの どうぶつは どれ？", [
-      ["Pandas are the most popular.", "パンダが いちばん にんき。", "That's right! Pandas are the winner!", "そのとおり！ パンダの かち！"],
+      ["Pandas are the most popular.", "パンダが いちばん にんき。", "That's right! Pandas win!", "そのとおり！ パンダの かち！"],
       ["The panda! It's the most popular animal.", "パンダ！ いちばん にんきの どうぶつだよ。", "Yes! Ten votes!", "そう！ 10ぴょう！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
@@ -323,7 +323,7 @@ export const WORLD_18: LessonRolePlay[] = [
   ], ["The birds look so happy and peaceful.", "とりたち、とても しあわせそうで おだやかだね。"]),
 
   L(524, "birimo", [
-    T("Look at these two birds! One is red and yellow. One is gray. Which bird is more colorful?", "この 2わの とりを みて！ 1わは あかと きいろ。1わは はいいろ。どっちが カラフル？", [
+    T("Look at these two birds! One is red and yellow. The other one is gray. Which bird is more colorful?", "この 2わの とりを みて！ 1わは あかと きいろ。もう 1わは はいいろ。どっちが カラフル？", [
       ["That one is. The red and yellow one!", "あっちだよ。あかと きいろの とり！", "Yes! So bright!", "そう！ すごく あざやか！"],
       ["The red and yellow bird is more colorful.", "あかと きいろの とりの ほうが カラフル。", "Yes! It looks like a rainbow!", "そう！ にじ みたい！"],
     ]),

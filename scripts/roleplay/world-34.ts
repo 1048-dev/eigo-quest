@@ -140,7 +140,7 @@ export const WORLD_34: LessonRolePlay[] = [
     ]),
     T("Oh, the plane is going up. Is everything OK now?", "あっ、ひこうきが のぼって いくよ。いまは だいじょうぶ？", [
       ["My ears feel strange.", "みみが へんな かんじ。", "Oh no! That often happens when a plane goes up.", "あらら！ ひこうきが のぼる とき、よく そう なるんだ。"],
-      ["Not really. My ears feel strange.", "あんまり だいじょうぶ じゃ ない。みみが へんな かんじ。", "Poor you! It happens to me, too.", "かわいそうに！ ぼくも そう なるよ。"],
+      ["Not really. My ears feel strange.", "あんまり だいじょうぶ じゃ ない。みみが へんな かんじ。", "Oh, I'm sorry! It happens to me, too.", "それは たいへん！ ぼくも そう なるよ。"],
     ]),
     T("Now let's switch! You're the flight attendant, and I'm a passenger. Oh, my ears feel strange!", "こんどは こうたい！ きみが きゃくしつじょうむいんで、ぼくが おきゃくさん。あれっ、みみが へんな かんじ！", [
       ["Try yawning or chewing.", "あくびを したり、なにかを かんだり して みて ください。", "Yawn! Oh, that's better. Thank you!", "ふあ〜！ あっ、らくに なった。ありがとう！"],
@@ -369,7 +369,7 @@ export const WORLD_34: LessonRolePlay[] = [
   ], ["Three stamps now! Let's go out with our yellow umbrella!", "これで スタンプは 3つ！ きいろい かさを もって でかけよう！"]),
 
   L(1006, "riko", [
-    T("Let's pretend I'm the Baggage Service staff. Hello. How can I help you?", "わたしは てにもつ サービスの スタッフって ことに しよう。こんにちは。どう なさいましたか？", [
+    T("Let's pretend I'm a Baggage Service agent. Hello. How can I help you?", "わたしは てにもつ サービスの スタッフって ことに しよう。こんにちは。どう なさいましたか？", [
       ["Hello. My suitcase didn't arrive.", "こんにちは。スーツケースが とどかなかったんです。", "I'm very sorry. Let's find it together.", "たいへん もうしわけ ありません。いっしょに さがしましょう。"],
       ["My suitcase didn't arrive. I was on Flight 1120 from Skyport.", "スーツケースが とどかなかったんです。スカイポートからの 1120びんに のって いました。", "Flight 1120. I'm very sorry. Let's find it.", "1120びん ですね。たいへん もうしわけ ありません。さがしましょう。"],
     ]),
@@ -379,13 +379,13 @@ export const WORLD_34: LessonRolePlay[] = [
     ]),
     T("Could you fill out this form, please?", "この ようしに きにゅう して いただけますか？", [
       ["Sure. Do you have a pen?", "はい。ペンは ありますか？", "Yes. Here's a pen.", "はい。ペンを どうぞ。"],
-      ["Of course. I'll write it now.", "もちろん。いま かきます。", "Thank you. Take your time.", "ありがとう ございます。ゆっくりで いいですよ。"],
+      ["Of course. I'll fill it out now.", "もちろん。いま かきます。", "Thank you. Take your time.", "ありがとう ございます。ゆっくりで いいですよ。"],
     ]),
     T("Write your hotel name here. Where are you staying?", "ここに ホテルの なまえを かいて ください。どこに とまって いますか？", [
       ["At the Seagull Hotel in Brightwater.", "ブライトウォーターの シーガル・ホテル です。", "Thank you. We'll send your suitcase there.", "ありがとう ございます。スーツケースは そこへ おとどけ します。"],
       ["We're at the Seagull Hotel, near the Clock Tower.", "とけいだいの ちかくの シーガル・ホテル です。", "I know it! We'll bring your suitcase there.", "しって います！ スーツケースを そこへ おとどけ しますね。"],
     ]),
-    T("Now let's switch! You're the staff, and I'm the traveler. Oh no, my suitcase didn't arrive!", "こんどは こうたい！ きみが スタッフで、わたしが りょこうしゃ。たいへん、スーツケースが とどかなかったの！", [
+    T("Now let's switch! You're the agent, and I'm the traveler. Oh no, my suitcase didn't arrive!", "こんどは こうたい！ きみが スタッフで、わたしが りょこうしゃ。たいへん、スーツケースが とどかなかったの！", [
       ["I'm very sorry. What does it look like?", "たいへん もうしわけ ありません。どんな スーツケース ですか？", "It's small and red, with a cat sticker.", "ちいさくて あかくて、ねこの シールが はって あるの。"],
       ["Oh no! What does it look like? Could you fill out this form, please?", "たいへん！ どんな スーツケース ですか？ この ようしに きにゅう して いただけますか？", "Sure! It's small and red. I'll write it here.", "はい！ ちいさくて あかい の。ここに かきますね。"],
     ]),
@@ -558,7 +558,7 @@ export const WORLD_34: LessonRolePlay[] = [
   ], ["Ding! Here's the fifth floor. Have a nice day!", "チン！ 5かいに ついたよ。いい 1にちを！"]),
 
   L(1014, "riko", [
-    T("Let's pretend I'm the museum staff at the ticket office. Hello! Welcome to the City Museum! How many tickets would you like?", "わたしは チケット うりばの はくぶつかんの スタッフって ことに しよう。こんにちは！ シティ・ミュージアムへ ようこそ！ チケットは なんまい ですか？", [
+    T("Let's pretend I work at the ticket office. Hello! Welcome to the City Museum! How many tickets would you like?", "わたしは チケット うりばの はくぶつかんの スタッフって ことに しよう。こんにちは！ シティ・ミュージアムへ ようこそ！ チケットは なんまい ですか？", [
       ["One adult and four children, please. Is there a family discount?", "おとな 1まいと こども 4まい おねがいします。かぞくの わりびきは ありますか？", "Yes, there is. A family ticket is thirty dollars.", "はい、あります。かぞく チケットは 30ドル です。"],
       ["One adult and four children, please.", "おとな 1まいと こども 4まい おねがいします。", "OK! We have a family ticket. It's thirty dollars.", "はい！ かぞく チケットが ありますよ。30ドル です。"],
     ]),
@@ -681,7 +681,7 @@ export const WORLD_34: LessonRolePlay[] = [
   ], ["What a wonderful journal! Read it again at home!", "すてきな りょこうき！ おうちで また よんでね！"]),
 
   L(1019, "kiko", [
-    T("Let's pretend I'm the airport staff. Hello! Can I help you?", "わたしは くうこうの スタッフって ことに しよう。こんにちは！ なにか おこまり ですか？", [
+    T("Let's pretend I work at the airport. Hello! Can I help you?", "わたしは くうこうの スタッフって ことに しよう。こんにちは！ なにか おこまり ですか？", [
       ["Yes, please. Would you mind helping us? Do you know where the check-in counter is?", "はい、おねがいします。てつだって いただけますか？ チェックイン カウンターが どこか しって いますか？", "Not at all. It's next to the gift shop.", "もちろん。おみやげやさんの となり ですよ。"],
       ["Excuse me. Would you mind helping us? Do you know where the check-in counter is?", "すみません。てつだって いただけますか？ チェックイン カウンターが どこか しって いますか？", "Not at all! It's next to the gift shop, over there.", "もちろん！ あそこの おみやげやさんの となり ですよ。"],
     ]),
@@ -689,7 +689,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Yes! It's over there.", "うん！ あそこ だね。", "That's right! The counter is next to it.", "そのとおり！ カウンターは その となりよ。"],
       ["Yes, I see it! Thank you so much!", "うん、みえた！ ほんとうに ありがとう！", "You're welcome! Have a safe trip.", "どういたしまして！ きを つけてね。"],
     ]),
-    T("Now let's switch! You're the staff, and I'm a traveler. Would you mind helping me? Where's the check-in counter?", "こんどは こうたい！ きみが スタッフで、わたしが りょこうしゃ。てつだって いただけますか？ チェックイン カウンターは どこ ですか？", [
+    T("Now let's switch! You work at the airport, and I'm a traveler. Would you mind helping me? Where's the check-in counter?", "こんどは こうたい！ きみが スタッフで、わたしが りょこうしゃ。てつだって いただけますか？ チェックイン カウンターは どこ ですか？", [
       ["Not at all. It's next to the gift shop.", "もちろん。おみやげやさんの となり です。", "Thank you so much!", "ほんとうに ありがとう！"],
       ["Not at all. It's next to the gift shop. Have a nice trip!", "もちろん。おみやげやさんの となり です。よい たびを！", "Thank you! You're very kind.", "ありがとう！ とても しんせつ ですね。"],
     ]),

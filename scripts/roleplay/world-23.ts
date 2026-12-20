@@ -115,7 +115,7 @@ export const WORLD_23: LessonRolePlay[] = [
     ]),
     T("Did you write the date? Don't forget!", "ひづけは かいた？ わすれないでね！", [
       ["Yes! I wrote it at the top.", "うん！ うえに かいたよ。", "Perfect!", "かんぺき！"],
-      ["No! I'll write it now. Thanks!", "まだ！ いま かくね。ありがとう！", "OK! Right at the top.", "うん！ うえの ところにね。"],
+      ["Not yet! I'll write it now. Thanks!", "まだ！ いま かくね。ありがとう！", "OK! Right at the top.", "うん！ うえの ところにね。"],
     ]),
     T("Did you write a question, too?", "しつもんも かいた？", [
       ["Yes. Why are leaves green?", "うん。どうして はっぱは みどりなの？", "Interesting! Let's find out together.", "おもしろい！ いっしょに しらべよう。"],
@@ -657,7 +657,7 @@ export const WORLD_23: LessonRolePlay[] = [
     ]),
     T("What was the purpose of your experiment?", "じっけんの もくてきは なに だった？", [
       ["The purpose of our experiment was to find out if plants like music.", "じっけんの もくてきは、しょくぶつが おんがくを すきか しらべる こと だったよ。", "A great purpose!", "すてきな もくてき！"],
-      ["The purpose of our experiment was to test music and plants.", "じっけんの もくてきは、おんがくと しょくぶつを ためす こと だったよ。", "A great purpose!", "すてきな もくてき！"],
+      ["The purpose of our experiment was to test plants with music.", "じっけんの もくてきは、おんがくで しょくぶつを ためす こと だったよ。", "A great purpose!", "すてきな もくてき！"],
     ]),
     T("What did you predict?", "どう よそうしたの？", [
       ["We predicted the music plant would grow taller.", "おんがくの しょくぶつの ほうが たかく なると よそうしたよ。", "I predicted that, too!", "ぼくも おなじ よそう だった！"],

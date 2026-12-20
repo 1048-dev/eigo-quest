@@ -569,7 +569,7 @@ export const WORLD_33: LessonRolePlay[] = [
       ["Sure! Everyone went to the shelter early, so everyone was safe.", "いいよ！ みんな はやめに ひなんじょへ いったから、みんな ぶじ だったんだ。", "Perfect! Going early is so important.", "かんぺき！ はやめに いくのは とても だいじ なのよ。"],
       ["OK! Everyone went to the shelter early, so everyone was safe. Smart!", "うん！ みんな はやめに ひなんじょへ いったから、みんな ぶじ だったんだ。かしこい！", "Yes! They were very smart.", "そうね！ みんな とても かしこかったわ。"],
     ]),
-    T("But the strong wind broke many houses. Ask me a question!", "でも つよい かぜで たくさんの いえが こわれたの。しつもん して！", [
+    T("But the strong wind damaged many houses. Ask me a question!", "でも つよい かぜで たくさんの いえが こわれたの。しつもん して！", [
       ["What happened after the typhoon?", "たいふうの あと、どう なったの？", "Many kind people came to help!", "しんせつな ひとが たくさん てつだいに きたのよ！"],
       ["Oh no! What happened after the typhoon?", "たいへん！ たいふうの あと、どう なったの？", "Don't worry! Lots of people came to help.", "しんぱい しないで！ たくさんの ひとが てつだいに きたのよ。"],
     ]),

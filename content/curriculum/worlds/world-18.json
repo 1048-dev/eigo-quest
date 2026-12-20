@@ -4004,7 +4004,7 @@
                   "en": "Pandas are the most popular.",
                   "ja": "パンダが いちばん にんき。",
                   "reply": {
-                    "en": "That's right! Pandas are the winner!",
+                    "en": "That's right! Pandas win!",
                     "ja": "そのとおり！ パンダの かち！"
                   }
                 },
@@ -8460,7 +8460,7 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、2わの とりを more colorful than this one / bigger than this one で くらべよう",
-          "starterEn": "Look at these two birds! One is red and yellow. One is gray. Which bird is more colorful?",
+          "starterEn": "Look at these two birds! One is red and yellow. The other one is gray. Which bird is more colorful?",
           "targetExpressions": [
             "more colorful than this one",
             "That one is.",
@@ -8472,8 +8472,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Look at these two birds! One is red and yellow. One is gray. Which bird is more colorful?",
-                "ja": "この 2わの とりを みて！ 1わは あかと きいろ。1わは はいいろ。どっちが カラフル？"
+                "en": "Look at these two birds! One is red and yellow. The other one is gray. Which bird is more colorful?",
+                "ja": "この 2わの とりを みて！ 1わは あかと きいろ。もう 1わは はいいろ。どっちが カラフル？"
               },
               "answers": [
                 {

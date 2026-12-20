@@ -630,7 +630,7 @@ export const WORLD_19: LessonRolePlay[] = [
       ["Let's read the hint again!", "ヒントを もう いちど よもう！", "Good idea! Look, there's small writing!", "いい かんがえ！ みて、ちいさな もじが ある！"],
     ]),
     T("It says, squeeze the sides first. Can you try?", "まず よこを にぎるって かいて ある。やって みて くれる？", [
-      ["Sure! Squeeze the sides. Turn the top. Pull it!", "いいよ！ よこを にぎって。うえを まわして。ひっぱって！", "It's open! There's a paper inside!", "あいた！ なかに かみが ある！"],
+      ["Sure! Squeeze the sides. Turn the top. Pull it!", "いいよ！ よこを にぎって。うえを まわして。ひっぱって！", "It's open! There's a piece of paper inside!", "あいた！ なかに かみが ある！"],
       ["OK! Squeeze, turn, pull!", "いいよ！ にぎって、まわして、ひっぱって！", "It's open! You did it!", "あいた！ やったね！"],
     ]),
   ], ["Look! It's a plan for a big machine!", "みて！ おおきな きかいの せっけいず だよ！"]),

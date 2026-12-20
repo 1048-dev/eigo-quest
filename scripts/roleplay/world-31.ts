@@ -632,8 +632,8 @@ export const WORLD_31: LessonRolePlay[] = [
       ["Welcome! Read the biography. What was her biggest challenge?", "ようこそ！ 「でんき」を よんで ください。ステラの いちばん おおきな こんなんは なんでしたか？", "OK! I'm reading now.", "はい！ いま よんで います。"],
     ]),
     T("I think her first telescope broke. That was hard! Now ask me one more question!", "さいしょの ぼうえんきょうが こわれた ことだと おもいます。たいへん でした！ じゃあ、もう 1つ しつもんを して ください。", [
-      ["What is the main idea?", "いちばん いいたい ことは なんですか？", "She never stopped trying. She kept her dream!", "ステラは ずっと ちょうせんを つづけたの。ゆめを すてなかったのよ！"],
-      ["Nice answer! What is the main idea?", "いい こたえ！ いちばん いいたい ことは なんですか？", "Thank you! She kept her dream all her life!", "ありがとう！ ステラは いっしょう ゆめを すてなかったの！"],
+      ["What is the main idea?", "いちばん いいたい ことは なんですか？", "She never stopped trying. She held on to her dream!", "ステラは ずっと ちょうせんを つづけたの。ゆめを すてなかったのよ！"],
+      ["Nice answer! What is the main idea?", "いい こたえ！ いちばん いいたい ことは なんですか？", "Thank you! She held on to her dream all her life!", "ありがとう！ ステラは いっしょう ゆめを すてなかったの！"],
     ]),
     T("That was fun! What did you learn from Stella's story?", "たのしかった！ ステラの おはなしから なにを まなんだ？", [
       ["I learned to never give up.", "ぜったいに あきらめない ことを まなんだよ。", "Me too! Let's never give up!", "わたしも！ ぜったいに あきらめないで いようね！"],

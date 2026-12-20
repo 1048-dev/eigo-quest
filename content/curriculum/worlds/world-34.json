@@ -3440,8 +3440,8 @@
                   "en": "Not really. My ears feel strange.",
                   "ja": "あんまり だいじょうぶ じゃ ない。みみが へんな かんじ。",
                   "reply": {
-                    "en": "Poor you! It happens to me, too.",
-                    "ja": "かわいそうに！ ぼくも そう なるよ。"
+                    "en": "Oh, I'm sorry! It happens to me, too.",
+                    "ja": "それは たいへん！ ぼくも そう なるよ。"
                   }
                 }
               ]
@@ -9652,7 +9652,7 @@
         ],
         "aiTask": {
           "goalJa": "リコが 手荷物サービスの スタッフの やくを するよ。手荷物サービスの スタッフに My suitcase didn't arrive. と おちついて つたえよう。What does it look like? と きかれたら、いろや 大きさや しるしを せつめい しよう",
-          "starterEn": "Let's pretend I'm the Baggage Service staff. Hello. How can I help you?",
+          "starterEn": "Let's pretend I'm a Baggage Service agent. Hello. How can I help you?",
           "targetExpressions": [
             "My suitcase didn't arrive.",
             "What does it look like? ― It's big and blue, with a yellow ribbon on the handle.",
@@ -9664,7 +9664,7 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm the Baggage Service staff. Hello. How can I help you?",
+                "en": "Let's pretend I'm a Baggage Service agent. Hello. How can I help you?",
                 "ja": "わたしは てにもつ サービスの スタッフって ことに しよう。こんにちは。どう なさいましたか？"
               },
               "answers": [
@@ -9725,7 +9725,7 @@
                   }
                 },
                 {
-                  "en": "Of course. I'll write it now.",
+                  "en": "Of course. I'll fill it out now.",
                   "ja": "もちろん。いま かきます。",
                   "reply": {
                     "en": "Thank you. Take your time.",
@@ -9760,7 +9760,7 @@
             },
             {
               "partner": {
-                "en": "Now let's switch! You're the staff, and I'm the traveler. Oh no, my suitcase didn't arrive!",
+                "en": "Now let's switch! You're the agent, and I'm the traveler. Oh no, my suitcase didn't arrive!",
                 "ja": "こんどは こうたい！ きみが スタッフで、わたしが りょこうしゃ。たいへん、スーツケースが とどかなかったの！"
               },
               "answers": [
@@ -14713,7 +14713,7 @@
         ],
         "aiTask": {
           "goalJa": "リコが はくぶつかんの スタッフの やくを するよ。はくぶつかんの スタッフに One adult and four children, please. Is there a family discount? で チケットを 買おう。見たい ものの ばしょも Where can we see ～? で たずねよう",
-          "starterEn": "Let's pretend I'm the museum staff at the ticket office. Hello! Welcome to the City Museum! How many tickets would you like?",
+          "starterEn": "Let's pretend I work at the ticket office. Hello! Welcome to the City Museum! How many tickets would you like?",
           "targetExpressions": [
             "One adult and four children, please. Is there a family discount?",
             "Yes, there is. A family ticket is thirty dollars.",
@@ -14725,7 +14725,7 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm the museum staff at the ticket office. Hello! Welcome to the City Museum! How many tickets would you like?",
+                "en": "Let's pretend I work at the ticket office. Hello! Welcome to the City Museum! How many tickets would you like?",
                 "ja": "わたしは チケット うりばの はくぶつかんの スタッフって ことに しよう。こんにちは！ シティ・ミュージアムへ ようこそ！ チケットは なんまい ですか？"
               },
               "answers": [
@@ -17962,7 +17962,7 @@
         ],
         "aiTask": {
           "goalJa": "キコが 空港の スタッフの やくを するよ。空港の スタッフに Would you mind helping us? Do you know where the check-in counter is? で たのもう。この ワールドで ならった たのみかた（Could I ～? / Could you ～? など）を できるだけ たくさん つかおう",
-          "starterEn": "Let's pretend I'm the airport staff. Hello! Can I help you?",
+          "starterEn": "Let's pretend I work at the airport. Hello! Can I help you?",
           "targetExpressions": [
             "Would you mind helping us? Do you know where the check-in counter is?",
             "Not at all. It's next to the gift shop.",
@@ -17974,7 +17974,7 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm the airport staff. Hello! Can I help you?",
+                "en": "Let's pretend I work at the airport. Hello! Can I help you?",
                 "ja": "わたしは くうこうの スタッフって ことに しよう。こんにちは！ なにか おこまり ですか？"
               },
               "answers": [
@@ -18022,7 +18022,7 @@
             },
             {
               "partner": {
-                "en": "Now let's switch! You're the staff, and I'm a traveler. Would you mind helping me? Where's the check-in counter?",
+                "en": "Now let's switch! You work at the airport, and I'm a traveler. Would you mind helping me? Where's the check-in counter?",
                 "ja": "こんどは こうたい！ きみが スタッフで、わたしが りょこうしゃ。てつだって いただけますか？ チェックイン カウンターは どこ ですか？"
               },
               "answers": [

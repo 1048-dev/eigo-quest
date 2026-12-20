@@ -46,7 +46,7 @@ export const WORLD_10: LessonRolePlay[] = [
     ]),
     T("Look at this lion! Where do lions live?", "この ライオンを みて！ ライオンは どこに すんでいる？", [
       ["Lions live in Africa.", "ライオンは アフリカに すんでいるよ。", "Yes! I'll put it here!", "そう！ ここに はるね！"],
-      ["They live in the zoo, too!", "どうぶつえんにも すんでいるよ！", "Ha ha! Yes, some live in zoos!", "あはは！ そうだね、どうぶつえんにも いるね！"],
+      ["They live in zoos, too!", "どうぶつえんにも すんでいるよ！", "Ha ha! Yes, some live in zoos!", "あはは！ そうだね、どうぶつえんにも いるね！"],
     ]),
     T("What animal do you like? Where do they live?", "きみは どんな どうぶつが すき？ どこに すんでいる？", [
       ["I like dolphins. They live in the sea.", "イルカが すき。うみに すんでいるよ。", "Splash! I'll put them in the sea!", "ザブーン！ うみに はるね！"],

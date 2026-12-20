@@ -75,8 +75,8 @@ export const WORLD_29: LessonRolePlay[] = [
       ["For example, they don't need a walk.", "たとえば、さんぽが いらないよ。", "That's true! Anchor needs two walks a day.", "ほんとうだね！ アンカーは 1にち 2かい さんぽが いるの。"],
     ]),
     T("Now, which do you like better, cats or dogs?", "じゃあ、ねこと いぬ、どっちが すき？", [
-      ["I like dogs better. For example, they play ball with me.", "いぬの ほうが すき。たとえば、いっしょに ボールで あそんで くれるよ。", "Anchor will be so happy to hear that!", "アンカーが きいたら すごく よろこぶよ！"],
-      ["I like cats better. For example, they sit on my lap.", "ねこの ほうが すき。たとえば、ひざの うえに すわって くれるよ。", "Aww! That sounds so warm.", "わあ！ あったかそう。"],
+      ["I like dogs better. They're fun. For example, they play ball with me.", "いぬの ほうが すき。たのしいよ。たとえば、いっしょに ボールで あそんで くれるよ。", "Anchor will be so happy to hear that!", "アンカーが きいたら すごく よろこぶよ！"],
+      ["I like cats better. They're sweet. For example, they sit on my lap.", "ねこの ほうが すき。かわいいよ。たとえば、ひざの うえに すわって くれるよ。", "Aww! That sounds so warm.", "わあ！ あったかそう。"],
       ["I like both cats and dogs!", "ねこも いぬも りょうほう すき！", "Me too! Both are wonderful.", "わたしも！ どっちも すてき。"],
     ]),
   ], ["Examples make our opinions strong!", "れいが あると いけんが つよく なるね！"]),

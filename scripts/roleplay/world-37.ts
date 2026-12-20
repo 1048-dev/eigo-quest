@@ -270,7 +270,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["If you were a dragon, where would you fly?", "もし あなたが りゅう だったら、どこへ とんで いく？", "I would fly to the top of a volcano. It's warm there!", "かざんの てっぺんへ とんで いくわ。あたたかいから！"],
       ["Welcome, little traveler! If you were a dragon, where would you fly?", "ようこそ、ちいさな りょこうしゃさん！ もし あなたが りゅう だったら、どこへ とんで いく？", "I would fly over the clouds and sleep on them!", "くもの うえを とんで、くもの うえで ねるわ！"],
     ]),
-    T("Let's switch back! I'm Saffron again. Here's a riddle for you. I have pages, but I am not a tree. What am I?", "また こうたい！ わたしは また サフラン。なぞなぞを だすわね。ページが あるけど、きでは ない。わたしは なあに？", [
+    T("Let's switch back! I'm Saffron again. Here's a riddle for you. I have many pages, and I am full of stories. What am I?", "また こうたい！ わたしは また サフラン。なぞなぞを だすわね。ページが たくさん あって、おはなしで いっぱい。わたしは なあに？", [
       ["Hmm, let me think. Is it a book?", "うーん、かんがえさせて。ほん かな？", "Yes! You're so clever!", "せいかい！ かしこいわね！"],
       ["Is it a notebook?", "ノート かな？", "Very close! It's a book!", "おしい！ こたえは ほんよ！"],
     ]),

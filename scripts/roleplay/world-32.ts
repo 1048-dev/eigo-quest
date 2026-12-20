@@ -140,7 +140,7 @@ export const WORLD_32: LessonRolePlay[] = [
     ]),
     T("Look at my big hump! What do you think is inside?", "ぼくの おおきな こぶを みて！ なかに なにが はいって いると おもう？", [
       ["I read about camels! Their humps store fat, not water.", "ラクダの ほんを よんだよ！ こぶには みずじゃ なくて、しぼうが はいって いるんだ。", "That's right! You read a good book.", "そのとおり！ いい ほんを よんだね。"],
-      ["I know! Their humps store fat, not water.", "しってる！ こぶには みずじゃ なくて、しぼうが はいって いるんだよね。", "Yes! Many people think it's water. That's a famous mistake!", "そう！ みずだと おもう ひとが おおいんだ。よく ある まちがい だよ！"],
+      ["I know! Their humps store fat, not water.", "しってる！ こぶには みずじゃ なくて、しぼうが はいって いるんだよね。", "Yes! Many people think it's water. That's a common mistake!", "そう！ みずだと おもう ひとが おおいんだ。よく ある まちがい だよ！"],
     ]),
     T("Here's the oasis! I'm thirsty now. Ask me a question!", "オアシスに ついた！ こんどは のどが かわいたよ。しつもん して！", [
       ["How much water can a camel drink?", "ラクダは どのくらい みずを のめるの？", "Watch me and see! Gulp, gulp, gulp!", "みてて！ ゴクゴク ゴクゴク！"],
@@ -573,7 +573,7 @@ export const WORLD_32: LessonRolePlay[] = [
     ]),
     T("In the morning, you brush your teeth. Do you turn off the tap?", "あさ、はを みがくよね。じゃぐちの みずは とめる？", [
       ["Yes, I do! Leaving the tap running for 30 seconds wastes about 6 liters.", "うん、とめるよ！ じゃぐちを 30びょう だしっぱなしに すると、やく 6リットル むだに なるんだ。", "Wow. You know a lot!", "わあ、よく しってるね！"],
-      ["No, sometimes I forget.", "ううん、ときどき わすれちゃう。", "Leaving the tap running for 30 seconds wastes about 6 liters. Let's turn it off!", "じゃぐちを 30びょう だしっぱなしに すると、やく 6リットル むだに なるの。とめようね！"],
+      ["Not always. Sometimes I forget.", "いつもじゃ ない。ときどき わすれちゃう。", "Leaving the tap running for 30 seconds wastes about 6 liters. Let's turn it off!", "じゃぐちを 30びょう だしっぱなしに すると、やく 6リットル むだに なるの。とめようね！"],
     ]),
     T("Now it's bath time. Ask me about the shower!", "こんどは おふろの じかん。シャワーの こと、きいて みて！", [
       ["How much water does a shower use?", "シャワーは どのくらい みずを つかうの？", "About 12 liters every minute.", "1ぷんごとに やく 12リットルよ。"],
@@ -698,7 +698,7 @@ export const WORLD_32: LessonRolePlay[] = [
       ["No, they store fat. That helps them keep going when there's no food.", "ううん、しぼうを ためて いるんだよ。たべものが ない ときも、それで あるきつづけられるの。", "Perfect! You remembered.", "ばっちり！ よく おぼえて いたね。"],
     ]),
     T("Now you give me a quiz! Ask me something about camels!", "こんどは きみが クイズを だして！ ラクダの こと、なにか きいて！", [
-      ["Do camels store water in their humps?", "ラクダは こぶに みずを ためて いる？", "No, no! We store fat. That's a famous mistake!", "ちがう ちがう！ しぼうを ためて いるの。よく ある まちがい だよ！"],
+      ["Do camels store water in their humps?", "ラクダは こぶに みずを ためて いる？", "No, no! We store fat. That's a common mistake!", "ちがう ちがう！ しぼうを ためて いるの。よく ある まちがい だよ！"],
       ["Here's my quiz! Do camels store water in their humps?", "わたしの クイズ だよ！ ラクダは こぶに みずを ためて いる？", "Ha ha! No, we store fat!", "あはは！ ちがうよ、しぼうを ためて いるの！"],
     ]),
     T("Look, there's Dr. Mira's weather station! Let's say our review sentences. You go first!", "みて、ミラはかせの かんそくじょ だよ！ ふりかえりの ぶんを いおう。きみから どうぞ！", [

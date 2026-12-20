@@ -268,7 +268,7 @@ export const WORLD_09: LessonRolePlay[] = [
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
       ["Where do you want to go?", "どこへ いきたい？", "I want to go to Australia. I want to see koalas!", "オーストラリアに いきたい。コアラが みたい！"],
-      ["Which country do you want to visit?", "どの くにに いきたい？", "Australia! Koalas are so cute!", "オーストラリア！ コアラ、かわいいよね！"],
+      ["Which country do you want to visit?", "どの くにに いきたい？", "Australia! I want to see koalas!", "オーストラリア！ コアラが みたいの！"],
     ]),
     T("Koalas are so cute! Do you like koalas?", "コアラって かわいいよね！ コアラは すき？", [
       ["Yes! I want to go to Australia, too!", "うん！ わたしも オーストラリアに いきたい！", "Let's go together someday!", "いつか いっしょに いこう！"],
@@ -784,5 +784,5 @@ export const WORLD_09: LessonRolePlay[] = [
       ["Thank you for listening!", "きいてくれて ありがとう！", "Perfect! Clap, clap!", "かんぺき！ パチ パチ！"],
       ["Thank you, everyone!", "みんな、ありがとう！", "Wonderful! Big hand!", "すばらしい！ はくしゅ！"],
     ]),
-  ], ["What a great show! I'm so proud of you!", "すばらしい はっぴょうかい！ よく がんばったね！"]),
+  ], ["What a great show! You did it!", "すばらしい はっぴょうかい！ よく がんばったね！"]),
 ];

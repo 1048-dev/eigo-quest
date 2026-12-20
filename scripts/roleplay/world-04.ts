@@ -299,8 +299,8 @@ export const WORLD_04: LessonRolePlay[] = [
       ["Hello! Who are you?", "こんにちは！ だれ？", "I'm an owl. Hoo, hoo!", "フクロウだよ。ホー ホー！"],
     ]),
     T("Turn the page. Look! A big tree. Who lives here?", "ページを めくって。みて！ おおきな き。だれが すんでる？", [
-      ["A squirrel!", "リス！", "Yes! Hello, Squirrel!", "そう！ こんにちは、リスさん！"],
-      ["A monkey!", "おさる！", "Yes! Hello, Monkey!", "そう！ こんにちは、おさるさん！"],
+      ["A squirrel!", "リス！", "Oh! Hello, Squirrel!", "あっ！ こんにちは、リスさん！"],
+      ["A monkey!", "おさる！", "Oh! Hello, Monkey!", "あっ！ こんにちは、おさるさん！"],
     ]),
   ], ["I love picture books!", "えほんって だいすき！"]),
 
@@ -550,7 +550,7 @@ export const WORLD_04: LessonRolePlay[] = [
   ], ["Great questions! Thank you!", "いい しつもん ありがとう！"]),
 
   L(120, "kiko", [
-    T("Welcome to the show on the mountaintop! Who are you?", "やまの てっぺんの はっぴょうかいへ ようこそ！ あなたは だれ？", [
+    T("Welcome to the show on the mountaintop! What's your name?", "やまの てっぺんの はっぴょうかいへ ようこそ！ なまえは？", [
       ["Hello. I'm 〇〇.", "こんにちは。〇〇 です。", "Hello! Welcome!", "こんにちは！ ようこそ！"],
       ["Hi! I'm 〇〇.", "やあ！ 〇〇 です。", "Hi! Nice to see you!", "やあ！ あえて うれしい！"],
     ]),

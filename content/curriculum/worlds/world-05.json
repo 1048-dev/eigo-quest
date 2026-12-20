@@ -5612,7 +5612,7 @@
         ],
         "aiTask": {
           "goalJa": "リコと、てんきを きいて、それに あう あそびを Let's play ～. で ていあんしよう",
-          "starterEn": "Let's make a plan for today! Now you ask me!",
+          "starterEn": "Let's make a plan for today! Ask me about the weather!",
           "targetExpressions": [
             "How's the weather?",
             "It's ～.",
@@ -5624,8 +5624,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's make a plan for today! Now you ask me!",
-                "ja": "きょうの よていを きめよう！ わたしに きいてみて！"
+                "en": "Let's make a plan for today! Ask me about the weather!",
+                "ja": "きょうの よていを きめよう！ てんきを きいてみて！"
               },
               "answers": [
                 {
@@ -6209,7 +6209,7 @@
         ],
         "aiTask": {
           "goalJa": "キコと、What day is it? と きいたり、It's Monday. などで こたえたり しよう",
-          "starterEn": "Look! Seven doors. One for each day! Now you ask me!",
+          "starterEn": "Look! Seven doors. One for each day! Ask me what day it is!",
           "targetExpressions": [
             "What day is it?",
             "It's ～."
@@ -6220,8 +6220,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Look! Seven doors. One for each day! Now you ask me!",
-                "ja": "みて！ ドアが 7つ。ようびごとに 1つずつ！ わたしに きいてみて！"
+                "en": "Look! Seven doors. One for each day! Ask me what day it is!",
+                "ja": "みて！ ドアが 7つ。ようびごとに 1つずつ！ なんようびか きいてみて！"
               },
               "answers": [
                 {

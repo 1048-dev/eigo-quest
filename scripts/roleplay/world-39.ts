@@ -26,7 +26,7 @@ export const WORLD_39: LessonRolePlay[] = [
     ]),
     T("That's Antarctica! Tell me why nobody sits in that chair!", "あれは なんきょく だよ！ じゃあ、どうして あの いすには だれも すわって いないのか おしえて！", [
       ["No children live in Antarctica, but the penguins send their hello!", "なんきょくには こどもが すんで いないけど、ペンギンが こんにちはって いって いるよ！", "Ha ha! That's right. The penguins are our friends, too.", "あはは！ そのとおり。ペンギンも ぼくたちの ともだち だよ。"],
-      ["Because it's too cold for people to live there.", "ひとが すむには さむすぎる から。", "Right! Only scientists stay there for a short time.", "そうだね！ かがくしゃが すこしの あいだ いる だけ なんだ。"],
+      ["Because it's too cold for people to live there.", "ひとが すむには さむすぎる から。", "Right! Only scientists stay there to do research.", "そうだね！ けんきゅうの ために かがくしゃが いる だけ なんだ。"],
     ]),
     T("Now let's switch! You're Orbit, and I'm a new visitor. Hello, Orbit! Which continent is Mateo from? Oh, and tell me about that empty chair!", "こんどは こうたい！ きみが オービットで、ぼくが あたらしい おきゃくさん。こんにちは、オービット！ マテオは どの たいりくの しゅっしん？ あっ、それと あの あいて いる いすの ことも おしえて！", [
       ["He's from South America. No children live in Antarctica, but the penguins send their hello!", "マテオは みなみアメリカの しゅっしん だよ。なんきょくには こどもが すんで いないけど、ペンギンが こんにちはって いって いるよ！", "Penguins! How cute! I'll wave to them.", "ペンギン！ かわいい！ てを ふって あげよう。"],

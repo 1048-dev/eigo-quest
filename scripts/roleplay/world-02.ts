@@ -64,7 +64,7 @@ export const WORLD_02: LessonRolePlay[] = [
       ["Thank you!", "ありがとう！", "You're welcome! Let's draw a flower!", "どういたしまして！ はなを かこう！"],
       ["Thanks! Let's draw a cat!", "ありがとう！ ねこを かこう！", "Yes! Let's draw a big cat!", "うん！ おおきな ねこを かこう！"],
     ]),
-  ], ["Break time is so fun!", "やすみじかん、たのしいね！"]),
+  ], ["Free time is so fun!", "やすみじかん、たのしいね！"]),
 
   L(34, "haru", [
     T("Look at this animal book! What animal do you like?", "この どうぶつの ほん みて！ どんな どうぶつが すき？", [
@@ -294,7 +294,7 @@ export const WORLD_02: LessonRolePlay[] = [
       ["Yes! Come in!", "うん！ どうぞ はいって！", "Thank you!", "ありがとう！"],
       ["Yes! Come in, Riko!", "うん！ はいって、リコ！", "Thanks! Wow, a big house!", "ありがとう！ わあ、おおきい おうち！"],
     ]),
-    T("What's this room?", "この へやは なに？", [
+    T("What room is this?", "この へやは なに？", [
       ["This is the kitchen.", "ここは だいどころ。", "Wow! It smells good!", "わあ！ いい におい！"],
       ["This is the bathroom.", "ここは おふろ。", "It's so clean!", "とっても きれい！"],
     ]),

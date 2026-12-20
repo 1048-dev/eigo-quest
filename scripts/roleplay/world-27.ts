@@ -200,7 +200,7 @@ export const WORLD_27: LessonRolePlay[] = [
     ]),
     T("When do you wash your hands?", "きみは いつ てを あらう？", [
       ["Before I eat. Washing your hands is important!", "たべる まえ。てを あらうのは だいじ だよ！", "Before eating! Very smart.", "たべる まえ！ とても かしこいね。"],
-      ["When I come home from school.", "がっこうから かえった とき。", "Good! You bring home germs from outside.", "いいね！ そとから ばいきんを もって かえるからね。"],
+      ["When I come home from school.", "がっこうから かえった とき。", "Good! Germs can come home with you from outside.", "いいね！ そとから ばいきんが ついて くるからね。"],
     ]),
     T("Great answers! What healthy habit will you try this week?", "すばらしい こたえ！ こんしゅう どんな けんこうな しゅうかんを やって みる？", [
       ["I'll eat breakfast every day.", "まいにち あさごはんを たべるよ。", "Your brain will thank you!", "のうが よろこぶよ！"],
@@ -359,7 +359,7 @@ export const WORLD_27: LessonRolePlay[] = [
   L(795, "kiko", [
     T("Let's pretend I'm Toto. Welcome to Hobby Night! What's your hobby?", "わたしが トトって ことに しよう。しゅみの よるへ ようこそ！ きみの しゅみは なに？", [
       ["My hobby is karate!", "わたしの しゅみは からて！", "Karate! Cool!", "からて！ かっこいい！"],
-      ["My hobby is the piano!", "わたしの しゅみは ピアノ！", "The piano! Lovely!", "ピアノ！ すてき！"],
+      ["My hobby is playing the piano!", "わたしの しゅみは ピアノを ひく こと！", "The piano! Lovely!", "ピアノ！ すてき！"],
       ["My hobby is 〇〇.", "わたしの しゅみは 〇〇。", "Oh, nice!", "わあ、いいね！"],
     ]),
     T("How long have you practiced?", "どのくらい れんしゅう して いるの？", [

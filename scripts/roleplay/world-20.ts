@@ -276,7 +276,7 @@ export const WORLD_20: LessonRolePlay[] = [
 
   L(582, "riko", [
     T("Snack time! Would you like some tea?", "おやつの じかん！ おちゃは いかが？", [
-      ["Yes, please.", "はい、おねがいします。", "OK! It's lemon tea.", "どうぞ！ レモンティー だよ。"],
+      ["Yes, please.", "はい、おねがいします。", "Here you go! It's lemon tea.", "どうぞ！ レモンティー だよ。"],
       ["No, thank you.", "いいえ、けっこうです。", "OK! Maybe some juice later.", "わかった！ あとで ジュースに しようね。"],
     ]),
     T("Ms. Emma's aunt made this banana cake. Would you like some?", "エマせんせいの おばさんが この バナナケーキを つくったの。いかが？", [

@@ -120,7 +120,7 @@ export const WORLD_03: LessonRolePlay[] = [
       ["Thank you.", "ありがとう。", "You're welcome! Drink up!", "どういたしまして！ のんでね！"],
       ["Thank you, Kiko!", "ありがとう、キコ！", "You're welcome! Cold water is nice!", "どういたしまして！ つめたい おみず、いいね！"],
     ]),
-    T("Oh no! My ball is lost! I'm sad!", "あーん！ ボールが なくなった！ かなしい！", [
+    T("Oh no! I lost my ball! I'm sad!", "あーん！ ボールが なくなった！ かなしい！", [
       ["Oh no! Let's look for it.", "えー！ さがそう。", "Thank you! You're so kind!", "ありがとう！ やさしいね！"],
       ["Look! It's under the bench!", "みて！ ベンチの したに ある！", "Yay! There it is!", "やった！ あった！"],
     ]),
@@ -248,7 +248,7 @@ export const WORLD_03: LessonRolePlay[] = [
     ]),
     T("That was fun! One more game?", "たのしい！ もう 1かい やる？", [
       ["Yes! One more time!", "うん！ もう いっかい！", "OK! Rock, paper, scissors, one, two, three!", "よし！ じゃん けん ぽん！"],
-      ["OK! This time I win!", "いいよ！ こんどは かつよ！", "Ha ha! Rock, paper, scissors, one, two, three!", "あはは！ じゃん けん ぽん！"],
+      ["OK! This time I'll win!", "いいよ！ こんどは かつよ！", "Ha ha! Rock, paper, scissors, one, two, three!", "あはは！ じゃん けん ぽん！"],
     ]),
     T("I have paper! What do you have?", "わたしは パー！ きみは？", [
       ["Scissors! I win!", "チョキ！ かった！", "Oh no! You win again!", "あーん！ また きみの かち！"],
@@ -378,7 +378,7 @@ export const WORLD_03: LessonRolePlay[] = [
     ]),
     T("Let's play together after school! OK?", "ほうかご いっしょに あそぼう！ いい？", [
       ["OK! Let's play!", "いいよ！ あそぼう！", "Yay! I'll bring my ball!", "やった！ ボールを もって くるね！"],
-      ["Yes! Let's play soccer!", "うん！ サッカー しよう！", "Great! Let's kick!", "よし！ けろう！"],
+      ["Yes! Let's play soccer!", "うん！ サッカー しよう！", "Great! Let's kick the ball!", "よし！ けろう！"],
     ]),
   ], ["See you on the playground!", "こうていで またね！"]),
 

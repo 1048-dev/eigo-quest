@@ -214,7 +214,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("How many times have you been to the sea?", "うみには なんかい いった ことが ある？", [
       ["Many times! Maybe ten times!", "なんかいも！ たぶん 10かいくらい！", "Ten times! You must love the sea!", "10かい！ うみが だいすき なんだね！"],
-      ["Only one time. I want to go again!", "1かい だけ。また いきたい！", "I hope you can go again soon!", "また すぐ いけると いいね！"],
+      ["Just one time. I want to go again!", "1かい だけ。また いきたい！", "I hope you can go again soon!", "また すぐ いけると いいね！"],
     ]),
     T("I've been to Okinawa once. Have you ever been to Okinawa?", "わたしは おきなわに 1かい いった ことが あるよ。きみは おきなわに いった ことが ある？", [
       ["Yes! I've been there twice.", "うん！ 2かい いった ことが あるよ。", "Twice! Lucky you!", "2かい！ いいなあ！"],

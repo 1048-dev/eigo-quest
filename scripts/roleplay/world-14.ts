@@ -204,7 +204,7 @@ export const WORLD_14: LessonRolePlay[] = [
       ["OK! Hello! What would you like?", "うん！ いらっしゃいませ！ なにに しますか？", "I'd like some strawberries, please.", "いちごを ください。"],
       ["Hello! Welcome!", "いらっしゃいませ！", "Hi! I'd like some strawberries.", "こんにちは！ いちごが ほしいです。"],
     ]),
-    T("And this toy, too. How much is it all?", "それと、この おもちゃも。ぜんぶで いくら？", [
+    T("And this toy, too. How much is it all together?", "それと、この おもちゃも。ぜんぶで いくら？", [
       ["That's three hundred and fifty yen, please.", "350えんです。", "Three hundred and fifty? OK!", "350えん？ わかった！"],
       ["Let me see. That's three hundred and fifty yen.", "えっと。350えんです。", "OK! I have my wallet!", "うん！ おさいふ あるよ！"],
     ]),

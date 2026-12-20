@@ -185,7 +185,7 @@ export const WORLD_05: LessonRolePlay[] = [
   ], ["Hot day, swim! Cold day, snowman!", "あつい ひは およぐ！ さむい ひは ゆきだるま！"]),
 
   L(130, "riko", [
-    T("Let's make a plan for today! Now you ask me!", "きょうの よていを きめよう！ わたしに きいてみて！", [
+    T("Let's make a plan for today! Ask me about the weather!", "きょうの よていを きめよう！ てんきを きいてみて！", [
       ["How's the weather?", "てんきは どう？", "It's sunny now!", "いまは はれだよ！"],
       ["How's the weather today?", "きょうの てんきは どう？", "It's sunny! Yay!", "はれだよ！ やった！"],
     ]),
@@ -205,7 +205,7 @@ export const WORLD_05: LessonRolePlay[] = [
   ], ["Good plan! Sunny or rainy, we have fun!", "いい よてい！ はれでも あめでも たのしいね！"]),
 
   L(131, "kiko", [
-    T("Look! Seven doors. One for each day! Now you ask me!", "みて！ ドアが 7つ。ようびごとに 1つずつ！ わたしに きいてみて！", [
+    T("Look! Seven doors. One for each day! Ask me what day it is!", "みて！ ドアが 7つ。ようびごとに 1つずつ！ なんようびか きいてみて！", [
       ["What day is it?", "なんようび？", "It's Monday! Let's open the Monday door!", "げつようびだよ！ げつようびの ドアを あけよう！"],
       ["What day is it today?", "きょうは なんようび？", "It's Monday! Open the door!", "げつようびだよ！ ドアを あけて！"],
     ]),

@@ -9288,16 +9288,16 @@
                   "en": "A squirrel!",
                   "ja": "リス！",
                   "reply": {
-                    "en": "Yes! Hello, Squirrel!",
-                    "ja": "そう！ こんにちは、リスさん！"
+                    "en": "Oh! Hello, Squirrel!",
+                    "ja": "あっ！ こんにちは、リスさん！"
                   }
                 },
                 {
                   "en": "A monkey!",
                   "ja": "おさる！",
                   "reply": {
-                    "en": "Yes! Hello, Monkey!",
-                    "ja": "そう！ こんにちは、おさるさん！"
+                    "en": "Oh! Hello, Monkey!",
+                    "ja": "あっ！ こんにちは、おさるさん！"
                   }
                 }
               ]
@@ -17590,7 +17590,7 @@
         ],
         "aiTask": {
           "goalJa": "キコと、ワールド4の ことばで はっぴょうしよう（じこしょうかい・すきなもの・できること。なまえは ニックネームでも OK）。さいごに なぞなぞも だしてみよう",
-          "starterEn": "Welcome to the show on the mountaintop! Who are you?",
+          "starterEn": "Welcome to the show on the mountaintop! What's your name?",
           "targetExpressions": [
             "I'm ～.",
             "I like ～.",
@@ -17602,8 +17602,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Welcome to the show on the mountaintop! Who are you?",
-                "ja": "やまの てっぺんの はっぴょうかいへ ようこそ！ あなたは だれ？"
+                "en": "Welcome to the show on the mountaintop! What's your name?",
+                "ja": "やまの てっぺんの はっぴょうかいへ ようこそ！ なまえは？"
               },
               "answers": [
                 {

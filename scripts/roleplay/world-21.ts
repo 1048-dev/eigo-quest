@@ -596,7 +596,7 @@ export const WORLD_21: LessonRolePlay[] = [
       ["I'm writing to tell you about my school.", "わたしの がっこうの ことを つたえたくて かいてるよ。", "Your school! Cool!", "きみの がっこう！ いいね！"],
       ["I'm writing to tell you about 〇〇.", "〇〇 の ことを つたえたくて かいてるよ。", "Oh, that sounds interesting!", "へえ、おもしろそう！"],
     ]),
-    T("Tell me more! What did you do last weekend?", "もっと おしえて！ せんしゅうまつは なにを したの？", [
+    T("What did you do last weekend?", "せんしゅうまつは なにを したの？", [
       ["First, I went to a festival. Then, I ate cotton candy.", "まず、おまつりに いったよ。それから、わたあめを たべたの。", "Yum! I love cotton candy!", "おいしそう！ わたあめ だいすき！"],
       ["First, I went to the beach. Then, I swam in the sea.", "まず、うみべに いったよ。それから、うみで およいだの。", "Swimming! Sounds great!", "すいえい！ いいね！"],
     ]),

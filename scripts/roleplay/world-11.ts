@@ -374,7 +374,7 @@ export const WORLD_11: LessonRolePlay[] = [
     ]),
     T("You're the host now! Ask me!", "こんどは きみが しかいしゃ！ わたしに きいて！", [
       ["What do you want to be?", "しょうらい なにに なりたい？", "I want to be a singer because I love music!", "わたしは かしゅに なりたい！ おんがくが だいすきだから！"],
-      ["Is your dream to be a singer?", "かしゅに なるのが ゆめなの？", "Yes! Because I love music!", "うん！ おんがくが だいすきだから！"],
+      ["Is your dream to be a singer?", "かしゅに なるのが ゆめなの？", "Yes! I love music!", "うん！ おんがくが だいすき！"],
     ]),
     T("Thank you, guest! Any message for the listeners?", "ゲストさん、ありがとう！ きいている みんなに メッセージは？", [
       ["Follow your dream!", "ゆめに むかって すすもう！", "What a great message!", "すてきな メッセージ！"],
