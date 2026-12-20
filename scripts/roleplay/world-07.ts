@@ -378,7 +378,7 @@ export const WORLD_07: LessonRolePlay[] = [
       ["I'm good at 〇〇.", "〇〇 が とくい。", "Wow, great!", "わあ、すごい！"],
     ]),
     T("Look at Kiko's picture! What do you think?", "キコの えを みて！ どう おもう？", [
-      ["She is good at drawing.", "えが じょうずだね。", "Yes! It's a cake picture!", "うん！ ケーキの えだよ！"],
+      ["She is good at drawing.", "えを かくのが とくいだね。", "Yes! It's a cake picture!", "うん！ ケーキの えだよ！"],
       ["Wow! It's so pretty!", "わあ！ とっても きれい！", "Yes! So pretty!", "うん！ すごく きれい！"],
     ]),
     T("Look at Birimo! He's eating ten cookies!", "ビリモを みて！ クッキーを 10まい たべてる！", [

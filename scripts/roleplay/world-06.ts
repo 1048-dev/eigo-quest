@@ -52,7 +52,7 @@ export const WORLD_06: LessonRolePlay[] = [
     ]),
     T("Hmm. What's this sign?", "うーん。これは なんの かんばん？", [
       ["It's a bus stop sign.", "バスていの かんばんだよ。", "Yes! Let's wait here.", "そう！ ここで まとう。"],
-      ["It's a stop sign.", "とまれの かんばんだよ。", "Yes! Stop and look!", "そう！ とまって みよう！"],
+      ["It's a stop sign.", "「とまれ」の ひょうしきだよ。", "Yes! Stop and look!", "そう！ とまって みよう！"],
     ]),
     T("Now you ask me! Point to a sign.", "こんどは きみが きいて！ かんばんを ゆびさしてね。", [
       ["What's this sign?", "これは なんの かんばん？", "It's an exit sign. It's the way out!", "でぐちの かんばんだよ。そとに でる みちだよ！"],
@@ -556,7 +556,7 @@ export const WORLD_06: LessonRolePlay[] = [
   ], ["What a fun quiz show!", "たのしい クイズショーだったね！"]),
 
   L(179, "kiko", [
-    T("The big show is tomorrow. I'm so nervous!", "あしたは おおきな ショー。すごく どきどきする！", [
+    T("The big show is tomorrow. I'm so nervous!", "あしたは はっぴょうかい。すごく どきどきする！", [
       ["Let's practice together.", "いっしょに れんしゅうしよう。", "OK! Thank you!", "うん！ ありがとう！"],
       ["You can do it!", "きみなら できる！", "Thanks! I feel better.", "ありがとう！ げんきが でた。"],
     ]),

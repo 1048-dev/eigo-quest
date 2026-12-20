@@ -28,7 +28,7 @@ export const WORLD_05: LessonRolePlay[] = [
   L(122, "riko", [
     T("Hello! How are you?", "こんにちは！ げんき？", [
       ["Hello! I'm good.", "こんにちは！ げんきだよ。", "Great! Me too!", "よかった！ わたしも！"],
-      ["Hello, Riko! I'm happy.", "こんにちは、リコ！ うれしい きもち。", "Yay! I'm happy, too!", "やった！ わたしも うれしい！"],
+      ["Hello, Riko! I'm happy.", "こんにちは、リコ！ うれしいな。", "Yay! I'm happy, too!", "やった！ わたしも うれしい！"],
       ["I'm sleepy.", "ねむい。", "Oh! Let's wake up with a song!", "あっ！ うたって めを さまそう！"],
     ]),
     T("Now you ask me!", "こんどは わたしに きいてみて！", [
@@ -147,7 +147,7 @@ export const WORLD_05: LessonRolePlay[] = [
 
   L(128, "birimo", [
     T("Oh no, it's rainy. Let's play inside! What do you want to play?", "あらら、あめだ。なかで あそぼう！ なにを して あそびたい？", [
-      ["Let's play cards.", "カードで あそぼう。", "Yes, let's! I love cards!", "うん、そうしよう！ カード だいすき！"],
+      ["Let's play cards.", "トランプを しよう。", "Yes, let's! I love cards!", "うん、そうしよう！ カード だいすき！"],
       ["Let's play with blocks.", "つみきで あそぼう。", "Yes, let's! And cards, too!", "うん、そうしよう！ カードもね！"],
       ["Let's play 〇〇.", "〇〇 で あそぼう。", "Good idea! And cards, too!", "いいね！ カードもね！"],
     ]),
@@ -160,7 +160,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["Yes, it is! Your turn, Birimo.", "うん、そう！ ビリモの ばん。", "Yay! A rainbow card!", "やった！ にじの カード！"],
     ]),
     T("I win! Ha ha! What do you want to play next?", "ぼくの かち！ あはは！ つぎは なにを して あそびたい？", [
-      ["Let's play cards again!", "もう いちど カードで あそぼう！", "Yes, let's! Shuffle, shuffle!", "うん、そうしよう！ シャッフル、シャッフル！"],
+      ["Let's play cards again!", "もう いちど トランプ しよう！", "Yes, let's! Shuffle, shuffle!", "うん、そうしよう！ シャッフル、シャッフル！"],
       ["Let's do a puzzle.", "パズルを しよう。", "Good idea! Find the corners!", "いいね！ かどを さがそう！"],
     ]),
   ], ["Rainy days are fun, too!", "あめの ひも たのしいね！"]),
@@ -199,7 +199,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["It's cloudy and rainy.", "くもりで あめ。", "Oh no! We can't play outside.", "あらら！ そとで あそべないね。"],
     ]),
     T("It's rainy. What do you want to play inside?", "あめだね。なかで なにを して あそびたい？", [
-      ["Let's play cards.", "カードで あそぼう。", "Yes, let's! I'll get them!", "うん、そうしよう！ もってくるね！"],
+      ["Let's play cards.", "トランプを しよう。", "Yes, let's! I'll get them!", "うん、そうしよう！ もってくるね！"],
       ["Let's play with blocks.", "つみきで あそぼう。", "Yes, let's! Let's build a house!", "うん、そうしよう！ おうちを つくろう！"],
     ]),
   ], ["Good plan! Sunny or rainy, we have fun!", "いい よてい！ はれでも あめでも たのしいね！"]),
@@ -292,7 +292,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["I like 〇〇.", "〇〇 が すき。", "Nice! Put a star on it!", "いいね！ ほしの シールを はろう！"],
     ]),
     T("Let's put a sticker on Sunday! What do we do?", "にちようびに シールを はろう！ なにを する？", [
-      ["Let's play cards on Sunday!", "にちようびに カードで あそぼう！", "Yes, let's! A card sticker!", "うん、そうしよう！ カードの シール！"],
+      ["Let's play cards on Sunday!", "にちようびに トランプしよう！", "Yes, let's! A card sticker!", "うん、そうしよう！ カードの シール！"],
       ["Let's go to the park on Sunday!", "にちようびに こうえんに いこう！", "Yes, let's! A tree sticker!", "うん、そうしよう！ きの シール！"],
     ]),
     T("And Wednesday? Let's make a plan!", "すいようびは？ よていを きめよう！", [
@@ -485,8 +485,8 @@ export const WORLD_05: LessonRolePlay[] = [
       ["Do you have a blue pencil?", "あおい えんぴつ もってる？", "Yes, I do. Here you are.", "うん、もってる。はい、どうぞ。"],
       ["Do you have a blue pencil, Haru?", "ハル、あおい えんぴつ もってる？", "Yes, I do! Here you are!", "うん、もってる！ はい、どうぞ！"],
     ]),
-    T("Do you have a yellow marker?", "きいろい マーカー もってる？", [
-      ["Yes, I do. Here's a yellow marker.", "うん、もってる。きいろい マーカー、どうぞ。", "Thank you! Let's draw the sun!", "ありがとう！ たいようを かこう！"],
+    T("Do you have a yellow marker?", "きいろの マーカー もってる？", [
+      ["Yes, I do. Here's a yellow marker.", "うん、もってる。きいろの マーカー、どうぞ。", "Thank you! Let's draw the sun!", "ありがとう！ たいようを かこう！"],
       ["No, I don't. I have a magnet.", "ううん、もってない。じしゃくは あるよ。", "A magnet? Ha ha! It can hold our poster!", "じしゃく？ あはは！ ポスターを とめられるね！"],
     ]),
     T("Look! Our poster! Do you like it?", "みて！ ぼくたちの ポスター！ すき？", [
@@ -590,7 +590,7 @@ export const WORLD_05: LessonRolePlay[] = [
     ]),
     T("Look outside! How's the weather?", "そとを みて！ てんきは どう？", [
       ["It's sunny.", "はれだよ。", "Let's play tag later!", "あとで おにごっこ しよう！"],
-      ["It's rainy.", "あめだよ。", "Let's play cards inside!", "なかで カードで あそぼう！"],
+      ["It's rainy.", "あめだよ。", "Let's play cards inside!", "なかで トランプ しよう！"],
       ["It's cloudy.", "くもりだよ。", "That's OK! Let's play anyway!", "だいじょうぶ！ それでも あそぼう！"],
     ]),
     T("Last question! Look at the clock. What time is it?", "さいごの しつもん！ とけいを みて。なんじ？", [

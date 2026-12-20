@@ -280,8 +280,8 @@ export const WORLD_03: LessonRolePlay[] = [
       ["I like 〇〇.", "〇〇が すき。", "Oh, nice color!", "いい いろだね！"],
     ]),
     T("Now you ask me!", "こんどは ぼくに きいてみて！", [
-      ["What color do you like?", "なにいろが すき？", "I like green! Like the grass!", "みどりが すき！ くさ みたいな！"],
-      ["What color do you like, Birimo?", "ビリモは なにいろが すき？", "I like yellow! Like the sun!", "きいろが すき！ たいよう みたいな！"],
+      ["What color do you like?", "なにいろが すき？", "I like green! Like the grass!", "みどりが すき！ くさの いろ！"],
+      ["What color do you like, Birimo?", "ビリモは なにいろが すき？", "I like yellow! Like the sun!", "きいろが すき！ たいようの いろ！"],
     ]),
     T("Let's put a star on the flag. What color is the star?", "はたに ほしを つけよう。ほしは なにいろ？", [
       ["Yellow!", "きいろ！", "Yes! A yellow star!", "うん！ きいろい ほし！"],
@@ -373,7 +373,7 @@ export const WORLD_03: LessonRolePlay[] = [
       ["I like 〇〇.", "〇〇が すき。", "Oh, cool!", "かっこいいね！"],
     ]),
     T("Now you ask me!", "こんどは ぼくに きいてみて！", [
-      ["What sport do you like?", "どんな スポーツが すき？", "I like soccer! It's so fun!", "サッカーが すき！ すごく たのしい！"],
+      ["What sport do you like?", "なんの スポーツが すき？", "I like soccer! It's so fun!", "サッカーが すき！ すごく たのしい！"],
       ["What sport do you like, Haru?", "ハルは どんな スポーツが すき？", "Soccer! I like swimming, too!", "サッカー！ すいえいも すき！"],
     ]),
     T("Let's play together after school! OK?", "ほうかご いっしょに あそぼう！ いい？", [
@@ -389,7 +389,7 @@ export const WORLD_03: LessonRolePlay[] = [
       ["I like 〇〇.", "〇〇が すき。", "Oh, yummy!", "おいしそう！"],
     ]),
     T("Now you ask me!", "こんどは わたしに きいてみて！", [
-      ["What food do you like?", "どんな たべものが すき？", "I like sushi! Yummy!", "おすしが すき！ おいしいよ！"],
+      ["What food do you like?", "なんの たべものが すき？", "I like sushi! Yummy!", "おすしが すき！ おいしいよ！"],
       ["What food do you like, Riko?", "リコは どんな たべものが すき？", "I like sushi! I like pizza, too!", "おすしが すき！ ピザも すき！"],
     ]),
     T("Do you like noodles?", "めんは すき？", [
@@ -411,8 +411,8 @@ export const WORLD_03: LessonRolePlay[] = [
       ["I don't like carrots.", "にんじんが すきじゃない。", "Oh! Then I can eat your carrots!", "えっ！ じゃあ きみの にんじん たべちゃう！"],
     ]),
     T("Let's try a little onion together!", "いっしょに たまねぎを ちょっと たべてみよう！", [
-      ["Hmm... It's OK!", "うーん… まあまあ！", "Ha ha! Good try!", "あはは！ よく がんばった！"],
-      ["No, thank you!", "ううん、いらない！", "Ha ha! OK!", "あはは！ わかった！"],
+      ["Hmm... It's OK!", "うーん… わるくない！", "Ha ha! Good try!", "あはは！ よく がんばった！"],
+      ["No, thank you!", "ううん、だいじょうぶ！", "Ha ha! OK!", "あはは！ わかった！"],
     ]),
     T("Our salad is ready! Do you like it?", "サラダが できた！ すき？", [
       ["Yes! I like it!", "うん！ すき！", "Yay! Let's eat!", "やった！ たべよう！"],
@@ -458,7 +458,7 @@ export const WORLD_03: LessonRolePlay[] = [
       ["I don't like 〇〇.", "〇〇が すきじゃない。", "OK! Got it!", "わかった！"],
     ]),
     T("Thanks! Now you ask me!", "ありがとう！ こんどは ぼくに きいてみて！", [
-      ["What food do you like?", "どんな たべものが すき？", "I like curry and rice!", "カレーライスが すき！"],
+      ["What food do you like?", "なんの たべものが すき？", "I like curry and rice!", "カレーライスが すき！"],
       ["What food do you like, Haru?", "ハルは どんな たべものが すき？", "I like pizza! Yummy!", "ピザが すき！ おいしいよね！"],
     ]),
   ], ["Our survey is done! Thank you!", "アンケート できた！ ありがとう！"]),

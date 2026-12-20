@@ -30,7 +30,7 @@ export const WORLD_01: LessonRolePlay[] = [
       ["Yes! See you tomorrow!", "うん！ また あしたね！", "Yay!", "やった！"],
       ["OK! See you!", "いいよ！ またね！", "Great!", "よかった！"],
     ]),
-    T("Look! My bus! Bye-bye!", "みて！ わたしの バス！ バイバイ！", [
+    T("Look! My bus! Bye-bye!", "みて！ バスが きた！ バイバイ！", [
       ["Bye-bye, Kiko!", "バイバイ、キコ！", "Bye! Be careful!", "バイバイ！ きを つけてね！"],
       ["Goodbye! See you!", "さようなら！ またね！", "See you!", "またね！"],
     ]),
@@ -223,7 +223,7 @@ export const WORLD_01: LessonRolePlay[] = [
     ]),
     T("Let's clean up together. OK?", "いっしょに かたづけよう。いい？", [
       ["OK!", "いいよ！", "Thank you! You're a good friend.", "ありがとう！ いい ともだちだね。"],
-      ["OK! Let's clean up!", "うん！ かたづけよう！", "Yay! Teamwork!", "やった！ きょうりょく！"],
+      ["OK! Let's clean up!", "うん！ かたづけよう！", "Yay! Teamwork!", "やった！ いっしょに やろう！"],
     ]),
   ], ["All clean! Yay!", "きれいに なった！ やったね！"]),
 

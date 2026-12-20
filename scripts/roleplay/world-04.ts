@@ -109,7 +109,7 @@ export const WORLD_04: LessonRolePlay[] = [
       ["It's a heart.", "ハートだよ。", "Yes! A pink heart!", "そう！ ピンクの ハート！"],
       ["A heart!", "ハート！", "That's right!", "そのとおり！"],
     ]),
-    T("And this one? It has three sides!", "これは？ へんが 3つ あるよ！", [
+    T("And this one? It has three sides!", "これは？ まっすぐな せんが 3ぼん あるよ！", [
       ["It's a triangle.", "さんかくだよ。", "Yes! One, two, three sides!", "そう！ 1、2、3 ぼん！"],
       ["A triangle!", "さんかく！", "Right!", "あたり！"],
     ]),
@@ -154,7 +154,7 @@ export const WORLD_04: LessonRolePlay[] = [
       ["OK! Here are the scissors.", "いいよ！ はさみ、どうぞ。", "Thank you! I'm cutting a star.", "ありがとう！ ほしを きるね。"],
     ]),
     T("Now you need glue. Ask me!", "こんどは のりが いるね。わたしに いってみて！", [
-      ["Glue, please.", "のりを ちょうだい。", "Here you are!", "はい、どうぞ！"],
+      ["Glue, please.", "のりを かして。", "Here you are!", "はい、どうぞ！"],
       ["Can I have the glue, please?", "のりを かしてくれる？", "Sure! Here you are!", "いいよ！ はい！"],
     ]),
     T("Look! It's a flag card. Do you like it?", "みて！ はたの カードだよ。すき？", [
@@ -165,12 +165,12 @@ export const WORLD_04: LessonRolePlay[] = [
 
   L(99, "kiko", [
     T("I made a card. This is for you!", "カードを つくったよ。これ、どうぞ！", [
-      ["Thank you. I like it!", "ありがとう。すき！", "Yay! It's a sled card!", "やった！ そりの カードだよ！"],
+      ["Thank you. I like it!", "ありがとう。きにいったよ！", "Yay! It's a sled card!", "やった！ そりの カードだよ！"],
       ["Thank you, Kiko!", "ありがとう、キコ！", "You're welcome!", "どういたしまして！"],
     ]),
     T("Now give your card to me!", "こんどは きみの カードを わたしてね！", [
       ["This is for you.", "これ、どうぞ。", "Wow! I like it!", "わあ！ すき！"],
-      ["This is for you, Kiko!", "キコに これ、どうぞ！", "For me? Wow!", "わたしに？ わあ！"],
+      ["This is for you, Kiko!", "キコ、これ どうぞ！", "For me? Wow!", "わたしに？ わあ！"],
     ]),
     T("Thank you so much!", "ほんとうに ありがとう！", [
       ["You're welcome.", "どういたしまして。", "You're so nice!", "やさしいね！"],
@@ -220,7 +220,7 @@ export const WORLD_04: LessonRolePlay[] = [
 
   L(102, "riko", [
     T("Quiz time! I have something. Guess!", "クイズの じかん！ あるものを もってるよ。あててね！", [
-      ["Hint, please.", "ヒントを ちょうだい。", "OK!", "いいよ！"],
+      ["Hint, please.", "ヒントを ください。", "OK!", "いいよ！"],
       ["Can I have a hint, please?", "ヒント くれる？", "Sure!", "いいよ！"],
     ]),
     T("It's red. It's round. It's sweet. Guess!", "あかい。まるい。あまい。あててね！", [
@@ -256,8 +256,8 @@ export const WORLD_04: LessonRolePlay[] = [
       ["It's a bus!", "バス！", "Good try! But it's not a bus.", "おしい！ でも バスじゃ ないよ。"],
     ]),
     T("Hmm, it's hard! I can give you a hint!", "うーん、むずかしいね！ ヒントを あげられるよ！", [
-      ["One more hint, please.", "もう ひとつ ヒントを ちょうだい。", "OK! It has big wheels!", "いいよ！ おおきな タイヤが あるよ！"],
-      ["Hint, please!", "ヒント ちょうだい！", "OK! It carries big boxes!", "いいよ！ おおきな はこを はこぶよ！"],
+      ["One more hint, please.", "もう ひとつ ヒントを ください。", "OK! It has big wheels!", "いいよ！ おおきな タイヤが あるよ！"],
+      ["Hint, please!", "ヒントを ください！", "OK! It carries big boxes!", "いいよ！ おおきな はこを はこぶよ！"],
     ]),
     T("Listen! Beep, beep! What is it?", "きいて！ ブッブー！ なんだろう？", [
       ["I know! It's a truck!", "わかった！ トラックだ！", "That's right! A big truck!", "あたり！ おおきな トラック！"],
@@ -265,13 +265,13 @@ export const WORLD_04: LessonRolePlay[] = [
     ]),
     T("Now a new shadow! It has long ears. Hop, hop!", "あたらしい かげ！ ながい みみ。ぴょん ぴょん！", [
       ["I know! It's a rabbit!", "わかった！ うさぎだ！", "Yes! A bunny shadow!", "そう！ うさぎの かげ！"],
-      ["One more hint, please.", "もう ひとつ ヒントを ちょうだい。", "It eats carrots! It's a rabbit!", "にんじんを たべるよ！ うさぎだよ！"],
+      ["One more hint, please.", "もう ひとつ ヒントを ください。", "It eats carrots! It's a rabbit!", "にんじんを たべるよ！ うさぎだよ！"],
     ]),
   ], ["Shadow quizzes are fun!", "かげクイズって たのしいね！"]),
 
   L(105, "haru", [
     T("Welcome to the Quiz Show! Question one. Guess!", "クイズたいかいへ ようこそ！ だい1もん。あててね！", [
-      ["Hint, please.", "ヒントを ちょうだい。", "It's red. It's small. It's in the sea.", "あかくて ちいさい。うみに いるよ。"],
+      ["Hint, please.", "ヒントを ください。", "It's red. It's small. It's in the sea.", "あかくて ちいさい。うみに いるよ。"],
       ["Can I have a hint?", "ヒント くれる？", "Sure! It's red. It's small. It's in the sea.", "いいよ！ あかくて ちいさい。うみに いるよ。"],
     ]),
     T("Push the button and ask!", "ボタンを おして きいてね！", [
@@ -280,7 +280,7 @@ export const WORLD_04: LessonRolePlay[] = [
     ]),
     T("Question two! It's yellow. It's long. It's yummy!", "だい2もん！ きいろくて ながくて おいしい！", [
       ["Is it a banana?", "バナナ かな？", "Yes! Another point!", "あたり！ また 1てん！"],
-      ["Hint, please.", "ヒントを ちょうだい。", "Monkeys love it! It's a banana!", "おさるさんが だいすき！ バナナだよ！"],
+      ["Hint, please.", "ヒントを ください。", "Monkeys love it! It's a banana!", "おさるさんが だいすき！ バナナだよ！"],
     ]),
     T("You did great! Take a bow!", "よく できたね！ おじぎして！", [
       ["Thank you!", "ありがとう！", "Clap, clap, clap!", "パチ パチ パチ！"],

@@ -32,7 +32,7 @@ export const WORLD_02: LessonRolePlay[] = [
       ["Hello! I'm 〇〇.", "こんにちは！ 〇〇です。", "What a nice name!", "すてきな なまえだね！"],
     ]),
     T("Nice to meet you!", "はじめまして！", [
-      ["Nice to meet you, too.", "こちらこそ、はじめまして。", "Yay! Thanks!", "やった！ ありがとう！"],
+      ["Nice to meet you, too.", "こちらこそ、よろしくね。", "Yay! Thanks!", "やった！ ありがとう！"],
       ["Nice to meet you, Haru!", "はじめまして、ハル！", "Yay! I'm so happy!", "わーい！ とっても うれしい！"],
     ]),
     T("I'm a little shy. I want a friend!", "ぼく ちょっと はずかしがりなんだ。ともだちが ほしいな！", [
@@ -73,8 +73,8 @@ export const WORLD_02: LessonRolePlay[] = [
       ["I like 〇〇.", "〇〇が すき。", "Cool animal!", "いい どうぶつだね！"],
     ]),
     T("Now you ask me!", "こんどは ぼくに きいてみて！", [
-      ["What animal do you like?", "どんな どうぶつが すき？", "I like penguins! Look!", "ペンギンが すき！ みて！"],
-      ["What animal do you like, Haru?", "ハルは どんな どうぶつが すき？", "Penguins! They're cute!", "ペンギン！ かわいいよ！"],
+      ["What animal do you like?", "どの どうぶつが すき？", "I like penguins! Look!", "ペンギンが すき！ みて！"],
+      ["What animal do you like, Haru?", "ハルは どの どうぶつが すき？", "Penguins! They're cute!", "ペンギン！ かわいいよ！"],
     ]),
     T("Look, a koala! I like koalas, too!", "みて、コアラ！ コアラも すき！", [
       ["Me too! They're cute!", "おなじ！ かわいいよね！", "Koala friends!", "コアラ なかま！"],
@@ -118,7 +118,7 @@ export const WORLD_02: LessonRolePlay[] = [
     ]),
     T("Look! Chocolate cake, too! What do you want?", "みて！ チョコレートケーキも ある！ なにが ほしい？", [
       ["I want some cake!", "ケーキが ほしい！", "Here you are! Yummy!", "はい、どうぞ！ おいしいよ！"],
-      ["No, thanks. I'm full!", "ううん、いいよ。おなか いっぱい！", "Ha ha! OK!", "あはは！ わかった！"],
+      ["No, thanks. I'm full!", "ううん、だいじょうぶ。おなか いっぱい！", "Ha ha! OK!", "あはは！ わかった！"],
     ]),
   ], ["Snack time is yummy time!", "おやつの じかんは おいしい じかん！"]),
 
@@ -137,7 +137,7 @@ export const WORLD_02: LessonRolePlay[] = [
     ]),
     T("Do you want a cookie, too?", "クッキーも ほしい？", [
       ["Yes, please! Thank you!", "うん、ください！ ありがとう！", "Here you are!", "はい、どうぞ！"],
-      ["No, thank you. I'm full.", "ううん、いいよ。おなか いっぱい。", "OK! Me too!", "わかった！ ぼくも！"],
+      ["No, thank you. I'm full.", "ううん、だいじょうぶ。おなか いっぱい。", "OK! Me too!", "わかった！ ぼくも！"],
     ]),
   ], ["What a fun picnic!", "たのしい えんそくだね！"]),
 
@@ -396,7 +396,7 @@ export const WORLD_02: LessonRolePlay[] = [
 
   L(52, "haru", [
     T("Let's go to the zoo!", "どうぶつえんに いこう！", [
-      ["Yay! How do we go?", "やった！ どうやって いく？", "Good question! Hmm...", "いい しつもん！ うーん…"],
+      ["Yay! How do we go?", "やった！ なにで いく？", "Good question! Hmm...", "いい しつもん！ うーん…"],
       ["Sounds good!", "いいね！", "Yay! Let's go!", "やった！ いこう！"],
     ]),
     T("It's far. By bike or by bus?", "とおいよ。じてんしゃ？ バス？", [
@@ -450,7 +450,7 @@ export const WORLD_02: LessonRolePlay[] = [
       ["Let's go to the aquarium!", "すいぞくかんに いこう！", "Yay! The aquarium!", "やった！ すいぞくかん！"],
     ]),
     T("OK! But it's far!", "いいよ！ でも とおいよ！", [
-      ["How do we go?", "どうやって いく？", "By bus! Here's the bus!", "バス！ ほら、バスだよ！"],
+      ["How do we go?", "なにで いく？", "By bus! Here's the bus!", "バス！ ほら、バスだよ！"],
       ["By bus!", "バスで！", "Good idea! Here comes the bus!", "いい かんがえ！ バスが きたよ！"],
     ]),
     T("Get on! Where do you want to sit?", "のって！ どこに すわりたい？", [
@@ -504,7 +504,7 @@ export const WORLD_02: LessonRolePlay[] = [
       ["Trick or treat!", "おかし くれないと いたずら するぞ！", "Ha ha! OK, OK!", "あはは！ わかった、わかった！"],
       ["Trick or treat! Happy Halloween!", "トリック・オア・トリート！ ハッピーハロウィン！", "Happy Halloween to you, too!", "きみも ハッピーハロウィン！"],
     ]),
-    T("Happy Halloween! Here's some candy.", "ハッピーハロウィン！ キャンディーを どうぞ。", [
+    T("Happy Halloween! Here's some candy.", "ハッピーハロウィン！ はい、おかしを どうぞ。", [
       ["Thank you!", "ありがとう！", "You're welcome!", "どういたしまして！"],
       ["Thank you! Happy Halloween!", "ありがとう！ ハッピーハロウィン！", "Happy Halloween!", "ハッピーハロウィン！"],
     ]),
