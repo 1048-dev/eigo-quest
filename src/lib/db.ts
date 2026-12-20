@@ -1,6 +1,7 @@
 import { PrismaClient } from "@prisma/client";
 
-const g = globalThis as unknown as { prisma?: PrismaClient; dbHealth?: { up: boolean; at: number; lastUpAt?: number } };
+type DbHealth = { up: boolean; at: number; lastUpAt?: number; failed?: boolean };
+const g = globalThis as unknown as { prisma?: PrismaClient; dbHealth?: DbHealth; dbHealthPending?: Promise<boolean> };
 
 let client: PrismaClient | undefined = g.prisma;
 function getClient(): PrismaClient {
@@ -41,16 +42,30 @@ export async function isDbUp(): Promise<boolean> {
   const now = Date.now();
   const h = g.dbHealth;
   if (h && now - h.at < (h.up ? HEALTH_TTL_UP_MS : HEALTH_TTL_DOWN_MS)) return h.up;
+  // 改善ループ 103: おなじ インスタンスに いっしょに きた リクエストは 1つの 確認を まつ（SELECT 1 を ならべない）
+  g.dbHealthPending ??= checkDb(now, h).finally(() => { g.dbHealthPending = undefined; });
+  return g.dbHealthPending;
+}
+
+async function checkDb(now: number, h: DbHealth | undefined): Promise<boolean> {
+  // 改善ループ 103: 1.5 秒で 見きるのは 2分 いないに つながって いた とき だけ（おそくても 下の grace で「つながって いる」）。
+  // それ いがい（コールドスタート・しばらく ぶり）は 接続を つくりなおす ので 6 秒 まつ。本番（Supabase の プーラー）では
+  // あたらしい 接続に 1.5 秒 いじょう かかる ことが あり、/api/health・LINE の PDF リンクが「ただいま表示できません」に なって いた
+  // （いっしょに 12 回 → 3 回 503・どれも 約 2.0 秒）。つながらない エラーは いままでどおり すぐ オフライン。
+  // エラーで おちた あと（failed）も 1.5 秒（本当に 止まって いる ときに、まつ リクエストを ふやさない）
+  const recent = !!h?.lastUpAt && now - h.lastUpAt < HEALTH_SLOW_GRACE_MS;
   let up = false;
   let slow = false;
+  let failed = false;
   try {
     up = await Promise.race([
       getClient().$queryRaw`SELECT 1`.then(() => true),
-      new Promise<boolean>((resolve) => setTimeout(() => { slow = true; resolve(false); }, h ? HEALTH_TIMEOUT_MS : HEALTH_TIMEOUT_COLD_MS)),
+      new Promise<boolean>((resolve) => setTimeout(() => { slow = true; resolve(false); }, recent || h?.failed ? HEALTH_TIMEOUT_MS : HEALTH_TIMEOUT_COLD_MS)),
     ]);
   } catch {
     up = false;
     slow = false;
+    failed = true;
   }
   // run15: さっきまで つながって いたのに 返事が おそい だけ（サーバーが 重い とき）は「止まった」と きめない。
   // 本当の 処理に まかせ、つながらない エラーなら markDbDown() で オフラインに なる（きろくが だまって きえない ように）
@@ -58,11 +73,11 @@ export async function isDbUp(): Promise<boolean> {
     g.dbHealth = { up: true, at: now, lastUpAt: h.lastUpAt };
     return true;
   }
-  g.dbHealth = { up, at: now, lastUpAt: up ? now : h?.lastUpAt };
+  g.dbHealth = { up, at: now, lastUpAt: up ? now : h?.lastUpAt, failed: up ? undefined : failed || (slow && h?.failed) || undefined };
   return up;
 }
 
 /** DBの処理中にエラーが起きたら「つながっていない」と記録し、次のリクエストはすぐオフラインにする */
 export function markDbDown() {
-  g.dbHealth = { up: false, at: Date.now() };  // lastUpAt も けす（本当に 止まった ときは すぐ オフライン）
+  g.dbHealth = { up: false, at: Date.now(), failed: true };  // lastUpAt も けす（本当に 止まった ときは すぐ オフライン）
 }
