@@ -19,6 +19,8 @@ import type { AnswerLog } from "@/lib/services/progressService";
 import { Portrait } from "@/components/characters/CharacterArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
 import { EmmaFace } from "@/components/lesson/EmmaFace";
+import { EMMA_SAYS_TURN_POOL, EmmaBust, emmaReactPose, EmmaReactPreload } from "@/components/lesson/EmmaReact";
+import { pickEmmaPose } from "@/lib/teacher/emmaPose";
 import { Flashcards, QuizRun, type Done, type QuizRunInitial } from "@/components/lesson/LessonSteps";
 
 const NextBtn = ({ onClick, label = "つぎへ ▶" }: { onClick: () => void; label?: string }) => (
@@ -155,7 +157,7 @@ export function EmmaSays({ items, lessonNo, actions, onDone, initial }: { items:
   if (!cur || !it) {
     return (
       <div className="card p-6 text-center">
-        <p className="text-5xl" aria-hidden>🙌</p>
+        <div className="flex justify-center"><EmmaBust pose="cheer" size={96} testId="emma-says-done" fallback={<p className="text-5xl" aria-hidden>🙌</p>} /></div>
         <p className="mt-2 font-black">からだで おぼえたね！ {rounds.length}かいちゅう {score}かい できたよ</p>
         <NextBtn onClick={() => onDone()} />
       </div>
@@ -173,7 +175,15 @@ export function EmmaSays({ items, lessonNo, actions, onDone, initial }: { items:
     <div className="card p-6 text-center" data-testid="emma-says" data-tpr-who={cur.who}>
       <p className="font-bold text-[var(--ink-2)]">🧊 エマせんせいが いったら うごこう！ ビリモが いったら フリーズ！（{r + 1}/{rounds.length}）</p>
       <div className="mt-3 flex items-center justify-center gap-3">
-        <span className={emma ? "" : "opacity-25 grayscale"}><EmmaFace size={64} /></span>
+        {/* 改善ループ 119: まるい 顔（いつも おなじ）→ エマ先生の 上半身。ばん → ゆびを たてて・こたえた あと → ほめる／おしい！ */}
+        <EmmaBust
+          pose={res ? emmaReactPose(res.ok, r) : emma ? pickEmmaPose(EMMA_SAYS_TURN_POOL, r) : "idle"}
+          size={64}
+          dim={!emma && !res}
+          testId="emma-says-emma"
+          fallback={<span className={emma ? "" : "opacity-25 grayscale"}><EmmaFace size={64} /></span>}
+        />
+        <EmmaReactPreload seed={r} />
         <span className={emma ? "opacity-25 grayscale" : ""}><Portrait id="birimo" size={64} /></span>
       </div>
       <p className="mt-2 text-lg font-black">{emma ? "👩‍🏫 エマせんせいの ばん" : "ビリモの ばん（ひっかけ かも！）"}</p>

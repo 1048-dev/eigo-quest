@@ -14,6 +14,7 @@ import { speechAfterAnswer } from "@/lib/curriculum/publicQuestion";
 import { playItemAudio, stopSpeech } from "@/lib/speech/tts";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 import { StandingFigure } from "@/components/characters/StandingArt";
+import { EmmaResult } from "@/components/lesson/EmmaReact";
 import { useKeepAwake } from "@/lib/device/away";
 import { QuestionView, type AnswerEvent } from "./QuestionView";
 
@@ -82,6 +83,8 @@ export function WrongPractice({ items, passed, strictness = "lenient", onRetry, 
         </div>
         <h2 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">ぜんぶ できた！</h2>
         <p className="mt-2 font-bold">{passed ? "まちがえた もんだいも もう だいじょうぶ！" : "いまなら できるよ。もういちど ちょうせんしよう！"}</p>
+        {/* 改善ループ 119: ぜんぶ できた → エマ先生も よろこぶ（ごうかく まえ でも れんしゅうは できた ので ほめる） */}
+        <EmmaResult passed seed={turn} line="ぜんぶ いえたね！ すごい！" />
         {!passed && <button className="btn btn-coin mt-4 w-full" onClick={onRetry} data-testid="practice-retry">もういちど ちょうせん ▶</button>}
         <button className="btn btn-primary mt-3 w-full" onClick={onBack}>けっかに もどる</button>
       </div>

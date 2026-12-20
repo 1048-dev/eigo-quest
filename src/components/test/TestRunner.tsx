@@ -12,6 +12,7 @@ import { practiceItems, WrongPractice } from "./WrongPractice";
 import { Portrait } from "@/components/characters/CharacterArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
 import { StandingFigure } from "@/components/characters/StandingArt";
+import { EmmaResult } from "@/components/lesson/EmmaReact";
 import { apiPost, canResend, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
 import { playItemAudio, stopSpeech } from "@/lib/speech/tts";
 import { OnlineRetry } from "@/components/common/OnlineRetry";
@@ -200,6 +201,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
           </div>
           <h2 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">{result.passed ? "ごうかく！" : "おしい！もういちど ちょうせんしよう"}</h2>
           <p className="mt-1 text-[var(--ink-2)]">せいかいりつ {Math.round(result.score * 100)}%（ごうかくライン {Math.round(result.passRate * 100)}%）</p>
+          {/* 改善ループ 119: エマ先生も けっかに（ごうかく → おおよろこび・まだ → はげます。おなじ テストの くりかえしでも 点で かわる） */}
+          <EmmaResult passed={result.passed} seed={Math.round(result.score * 100) + session.questions.length} />
           {result.reward.coins.map((c, i) => <p key={i} className="mt-2 text-lg font-black text-[var(--coin)]">🪙 +{c.amount} {k(c.labelJa, c.labelKana || c.labelJa)}</p>)}
           {result.reward.rareGachaTickets > 0 && <p className="mt-2 text-lg font-black">🎟️ レアガチャけん ×{result.reward.rareGachaTickets}</p>}
           {result.passed && kind === "BOSS" && session.assessment.rangeEnd >= TOTAL_LESSONS && (

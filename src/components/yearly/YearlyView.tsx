@@ -15,6 +15,7 @@ import { OnlineRetry } from "@/components/common/OnlineRetry";
 import { OtherChildCard } from "@/components/common/OtherChildCard";
 import { clearYearlyResume, loadYearlyResume, saveYearlyResume, type YearlyResume } from "@/lib/offline/testResume";
 import { StandingFigure } from "@/components/characters/StandingArt";
+import { EmmaResult } from "@/components/lesson/EmmaReact";
 import { ChoiceQuestion } from "@/components/yearly/ChoiceQuestion";
 import { SpeakingTask } from "@/components/yearly/SpeakingTask";
 import { WritingTaskView } from "@/components/yearly/WritingTaskView";
@@ -240,6 +241,8 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
           <div className="flex justify-center"><StandingFigure id={test.character} pose="cheer" height={140} /></div>
           <p className="mt-2 text-3xl" aria-label={`ほし ${stars} こ`}>{"⭐".repeat(stars)}{"☆".repeat(3 - stars)}</p>
           <p className="text-xl font-black">よく がんばったね！</p>
+          {/* 改善ループ 119: ちからだめしは ごうかく・ふごうかくが ない → いつも ほめる ポーズ（ほしの 数で かわる） */}
+          <EmmaResult passed seed={stars} line={stars >= 2 ? "すごい ちからが ついて いるね！" : "らいねんも いっしょに がんばろうね！"} />
           <p className="mt-1 text-sm">いまの レベルは <span className="font-title text-2xl text-[var(--volt)]">{r.band}</span></p>
           {outcome.growth && outcome.growth.delta.total > 0 && <p className="mt-1 font-black text-[var(--ok)]">{k("前回より", "まえの かいより")} ちから スコアが {outcome.growth.delta.total} アップ！</p>}
           <p className="mt-2 text-xs text-[var(--ink-2)]">{outcome.messageJa}</p>
