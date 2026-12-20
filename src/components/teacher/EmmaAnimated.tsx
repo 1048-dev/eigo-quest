@@ -13,6 +13,8 @@ import { SmoothLimb, capsule } from "@/components/characters/parts";
 import type { Viseme } from "@/lib/teacher/timeline";
 import { emmaPoseSrc, emmaSrc } from "@/lib/art/renderedArt";
 import { EMMA_BLINK } from "@/lib/art/emmaBlinkManifest";
+import { EMMA_MOUTH, EMMA_MOUTH_SHAPES, type EmmaMouthShape } from "@/lib/art/emmaMouthManifest";
+import { emmaMouthShape } from "@/lib/teacher/emmaMouth";
 import { EMMA_POSE_FALLBACK, emmaPosePool, pickEmmaPose, type EmmaPhotoPose } from "@/lib/teacher/emmaPose";
 
 export type EmmaGesture = "rest" | "talk" | "wave" | "point" | "nod" | "clap" | "think" | "open_hands" | "mime";
@@ -171,6 +173,42 @@ function LiveMouth({ getViseme }: { getViseme?: () => Viseme }) {
   return <MouthShape v={v} />;
 }
 
+/**
+ * 改善ループ 117: 3DCG の エマ先生の 話す 口。口の 小さな 絵 6 まい（1 まい 約 1.4 KB）を ぜんぶ かさねて おき、
+ * 文字の 口 ＋ 声の 大きさ で えらんだ 1 まい だけ 見せる（よみこみ まちで ちらつかない）。
+ * 1 秒に 約 14 回 まで。うごきを へらす 設定では うごかさない。
+ */
+function PhotoMouth({ pose, getViseme, getLevel }: { pose: string; getViseme: () => Viseme; getLevel?: () => number | null }) {
+  const box = EMMA_MOUTH[pose];
+  const [shape, setShape] = useState<EmmaMouthShape | null>(null);
+  useEffect(() => {
+    if (typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+    let raf = 0;
+    let last: EmmaMouthShape | null = null;
+    let lastAt = 0;
+    const loop = (t: number) => {
+      if (t - lastAt > 70) {
+        const n = emmaMouthShape(getViseme(), getLevel ? getLevel() : null);
+        if (n !== last) { last = n; setShape(n); lastAt = t; }
+      }
+      raf = requestAnimationFrame(loop);
+    };
+    raf = requestAnimationFrame(loop);
+    return () => { cancelAnimationFrame(raf); setShape(null); };
+  }, [getViseme, getLevel]);
+  if (!box) return null;
+  const style = { left: `${(box.x / 470) * 100}%`, top: `${(box.y / 800) * 100}%`, width: `${(box.w / 470) * 100}%`, height: `${(box.h / 800) * 100}%` };
+  return (
+    <>
+      {EMMA_MOUTH_SHAPES.map((s) => (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img key={s} src={`/art/characters/mouth/emma-${pose}-${s}.webp`} alt="" aria-hidden decoding="async" data-mouth={s} data-on={shape === s ? "1" : undefined}
+          className="absolute max-w-none" style={{ ...style, opacity: shape === s ? 1 : 0 }} />
+      ))}
+    </>
+  );
+}
+
 const StaticHead = memo(function StaticHead() {
   return <EmmaFace blinkClass="emma-blink" />;
 });
@@ -182,11 +220,16 @@ const StaticBack = memo(function StaticBack() {
  * run17: 3DCG 風の 絵の エマ先生。いまの ポーズの 絵を ふわっと 出す。
  * 改善ループ 116: ポーズは 23 まい（lib/teacher/emmaPose.ts が ばめんで えらぶ・つづけて おなじ ポーズに しない）。
  *   よみこむ のは いまの 絵と まえの 絵だけ（あたらしい 絵が よめるまで まえの 絵を 出して おく）。
- * うごきは CSS だけ（いき・うなずき・ゆれ・はずみ・話して いる あいだの 小さな うなずき）。口の 重ね絵は 絵に 合わないので つかわない。
+ * うごきは CSS（いき・うなずき・ゆれ・はずみ・話して いる あいだの 小さな うなずき）。
+ * 改善ループ 117: 口は SVG の 重ね絵では なく、おなじ 絵から 切りだした 口の 絵（PhotoMouth・話す 時間の 約 85% の 7 ポーズ）。
  * 絵は 立ち絵（470×800）。頭から ひざ くらいまでを 見せる。
  */
-export function EmmaPhoto({ gesture, pool, seed = 0, talking = false, label = "Ms. Emma" }: {
+export function EmmaPhoto({ gesture, pool, seed = 0, talking = false, getViseme, getLevel, label = "Ms. Emma" }: {
   gesture: EmmaGesture;
+  /** 改善ループ 117: 話して いる あいだの 文字の 口（ない とき・口の 絵が ない ポーズ は 口を うごかさない） */
+  getViseme?: () => Viseme;
+  /** 改善ループ 117: 声の 大きさ（0〜1・わからない ときは null） */
+  getLevel?: () => number | null;
   /** 改善ループ 116: えらべる ポーズ（emmaPosePool）。ない ときは ジェスチャーから */
   pool?: readonly EmmaPhotoPose[];
   /** おなじ なかまの なかの どれに するか（パートの 番号など） */
@@ -249,6 +292,8 @@ export function EmmaPhoto({ gesture, pool, seed = 0, talking = false, label = "M
                     style={{ left: `${(lid.x / 470) * 100}%`, top: `${(lid.y / 800) * 100}%`, width: `${(lid.w / 470) * 100}%`, height: `${(lid.h / 800) * 100}%` }}
                   />
                 )}
+                {/* 改善ループ 117: 話す 口（いまの 絵 だけ・話して いる あいだ だけ） */}
+                {on && talking && getViseme && k === shown.cur && EMMA_MOUTH[k] && <PhotoMouth pose={k} getViseme={getViseme} getLevel={getLevel} />}
               </div>
             );
           })}

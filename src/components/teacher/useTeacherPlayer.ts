@@ -14,6 +14,7 @@ import { visemeAt, type SpeechUnit, type TeacherTimeline, type TimelineSegment, 
 import { waitForGate } from "@/lib/teacher/speakGate";
 import { loadTtsManifest, playTtsUrl, prefetchTts, stopTtsAudio, ttsGuessUrl, ttsManifestReady, ttsUrlFor, ttsUrlNow, unlockTtsAudio } from "@/lib/speech/ttsAudio";
 import { segmentTtsText } from "@/lib/speech/ttsKey";
+import { levelAt, loadEnvelope } from "@/lib/speech/audioEnvelope";
 import { onAway } from "@/lib/device/away";
 
 /** run15 D: その セグメントの 音声（ElevenLabs）の じゅんばん。声の 単位の 見つもりの わりあいで 字幕と 口を すすめる */
@@ -62,6 +63,14 @@ interface MouthClock {
   active: boolean;
   /** boundary が 来たか（来ない ときは 文を くりかえし ループ） */
   boundary: boolean;
+  /** 改善ループ 117: エマ先生の 声の 大きさの 表（ない ときは 文字の 口だけ） */
+  env?: Float32Array | null;
+  /** 音の 位置（秒）を この 時刻に はかった（あいだは rate で のばす） */
+  audioT?: number;
+  audioAt?: number;
+  audioRate?: number;
+  /** よみこみの 番号（おそく とどいた まえの 声の 表を すてる） */
+  envSeq?: number;
 }
 
 const now = () => (typeof performance !== "undefined" ? performance.now() : Date.now());
@@ -222,6 +231,10 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
     const rate = rateRef.current;
     const m = mouth.current;
     const pb = playTtsUrl(url, rate);
+    // 改善ループ 117: 声の 大きさの 表（ほどくだけ・音は でない）。まにあわなければ 文字の 口だけ
+    m.env = null; m.audioT = undefined;
+    const envFor = (m.envSeq = (m.envSeq ?? 0) + 1);
+    void loadEnvelope(url).then((env) => { if (m.envSeq === envFor && !run.cancelled) m.env = env; });
     let cur = -1;
     let held = false;
     const result = await new Promise<"ok" | "fail" | "cancel" | "interrupted">((resolve) => {
@@ -234,6 +247,7 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
         if (held) return;
         const { t, d } = pb.position();
         if (d <= 0) return;
+        m.audioT = t; m.audioAt = now(); m.audioRate = rate;
         const u = unitAtFraction(seg.units, t / d);
         const unit = seg.units[u.index];
         if (!unit) return;
@@ -246,7 +260,7 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
       }, 80);
       void pb.done.then((ok) => fin(run.cancelled ? "cancel" : pb.wasStopped() && pausedRef.current ? "interrupted" : ok ? "ok" : "fail"));
     });
-    m.active = false;
+    m.active = false; m.env = null; m.audioT = undefined; m.envSeq = (m.envSeq ?? 0) + 1;
     return result;
   };
 
@@ -369,5 +383,13 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
     return visemeAt(m.text, pos);
   }, []);
 
-  return { state, controls, getViseme };
+  /** 改善ループ 117: いまの 声の 大きさ（0〜1）。表が ない（ブラウザの 読み上げ・よみこみ中）ときは null */
+  const getLevel = useCallback((): number | null => {
+    const m = mouth.current;
+    if (!m.active || pausedRef.current || !m.env || m.audioT === undefined || m.audioAt === undefined) return null;
+    const t = m.audioT + ((now() - m.audioAt) / 1000) * (m.audioRate ?? 1);
+    return levelAt(m.env, t);
+  }, []);
+
+  return { state, controls, getViseme, getLevel };
 }

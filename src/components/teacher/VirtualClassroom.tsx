@@ -309,7 +309,7 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
   const timeline = useMemo(() => buildTeacherTimeline(lesson, { partner }), [lesson, partner]);
   const photoTeacher = hasEmmaArt();
   const classroomBg = backgroundSrc("classroom", true);
-  const { state, controls, getViseme } = useTeacherPlayer(timeline, initial ?? (resume && { index: Math.min(Math.max(0, resume.seg), timeline.segments.length - 1) }));
+  const { state, controls, getViseme, getLevel } = useTeacherPlayer(timeline, initial ?? (resume && { index: Math.min(Math.max(0, resume.seg), timeline.segments.length - 1) }));
   // run15 B: 「いってみよう」の 結果（1 項目 1 つ。さいしょの 結果を のこす）
   const speakLogs = useRef(new Map<string, AnswerLog>((resume?.logs ?? []).map((l) => [l.itemId, l])));
   const progress = useRef(onProgress);
@@ -385,7 +385,7 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
         {/* エマ先生（run17: 3DCG 風の 絵が そろって いれば それ。なければ SVG の うごく 先生） */}
         <div className="relative mx-auto h-[220px] w-[220px] sm:h-auto sm:w-full sm:max-w-none sm:aspect-square">
           {photoTeacher
-            ? <EmmaPhoto gesture={gesture} pool={posePool} seed={poseSeed} talking={state.phase === "speaking" && !state.paused} label={teacherName} />
+            ? <EmmaPhoto gesture={gesture} pool={posePool} seed={poseSeed} talking={state.phase === "speaking" && !state.paused} getViseme={getViseme} getLevel={getLevel} label={teacherName} />
             : <EmmaAnimated gesture={gesture} getViseme={state.phase === "speaking" ? getViseme : undefined} label={teacherName} />}
           <span className="absolute left-2 top-2 rounded-full bg-black/55 px-2 py-0.5 text-[11px] font-black text-white backdrop-blur">👩‍🏫 {teacherName}</span>
         </div>
