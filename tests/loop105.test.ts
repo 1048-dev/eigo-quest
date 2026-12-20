@@ -57,3 +57,28 @@ describe("1年の 先生の 声（ループ 105）", () => {
     expect(seg(43)[16].say).toContain("ladybug？ それとも spider？");
   });
 });
+
+// 2年（L201〜L400）の [tts] しらせ 92 こ（BA-na-na の 3 こは しない）。
+const G2 = LESSONS.filter((l) => l.lessonNo > 200 && l.lessonNo <= 400 && l.teacher?.segments);
+describe("2年の 先生の 声（ループ 105）", () => {
+  const each2 = (f: (say: string, where: string) => void) => {
+    for (const l of G2) l.teacher!.segments!.forEach((s, i) => f(s.say, `L${l.lessonNo} seg${i}: ${s.say}`));
+  };
+  it("le の おとを ul（ユー・エル）と かかない・-er／-ed／-est の ハイフン（マイナス）を 声に しない", () => {
+    each2((say, w) => expect(say, w).not.toMatch(/\bul\b/));
+    each2((say, w) => expect(say, w).not.toMatch(/(^|\s)-(er|ed|est)\b/));
+  });
+  it("おわりの おとを 1もじ（t・d・s・k・j・g）で いわない", () => {
+    expect(seg(275)[10].say).toBe("Soft or hard? Listen. City, sss! Cat, kuh! Ice, sss! Cup, kuh! Your turn. City, cat, ice, cup.");
+    expect(seg(280)[10].say).toContain("Giant, juh! Goat, guh!");
+    expect(seg(301)[10].say).toContain("Just jump, tuh, jumped!");
+    expect(seg(302)[10].say).toContain("Play, duh, played!");
+    expect(seg(329)[18].say).toContain("Is it A, ト? Or B, ド?");
+  });
+  it("せりふの ぬし・ローマ字・→", () => {
+    expect(seg(354)[6].say).toContain("Haru says, I want to go to Brazil. Kiko asks, Why");
+    expect(seg(278)[20].say).toMatch(/^ごちそうさま！/);
+    // 「ア～」（のばす おと）・「〜も」（いみの せつめい）は のこす
+    each2((say, w) => expect(say, w).not.toMatch(/→/));
+  });
+});
