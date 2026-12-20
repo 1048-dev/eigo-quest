@@ -61,6 +61,10 @@ describe("改善ループ 118: クイズの あとの エマ先生", () => {
     expect(ok).toContain("⭕ せいかい！");
     const none = renderToStaticMarkup(createElement(QuizRun, { questions: qs, onDone: () => {}, initial: { index: 0 } }));
     expect(none).not.toContain("emma-react");
+    // こたえる まえに 2 まい（せいかい clap・まちがい so_close）を さきに よむ
+    expect(none).toMatch(/<link rel="preload"[^>]*href="\/art\/characters\/emma-clap\.webp"/);
+    expect(none).toMatch(/<link rel="preload"[^>]*href="\/art\/characters\/emma-so_close\.webp"/);
+    expect(none).not.toContain("emma-cheer.webp");
   });
 
   it("話す 口の 絵: point_up・present を たして 9 ポーズ（話す 時間の 約 93%）", async () => {

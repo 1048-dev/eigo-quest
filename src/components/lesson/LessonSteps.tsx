@@ -11,7 +11,7 @@ import { canPicture } from "@/lib/curriculum/emoji";
 import { focusExampleWord, focusLabel, phonicsWordClass } from "@/lib/curriculum/phonicsButtons";
 import { mouthCardsFor } from "@/lib/phonics/mouthCards";
 import { MouthCard } from "@/components/lesson/MouthCard";
-import { EmmaReact } from "@/components/lesson/EmmaReact";
+import { EmmaReact, EmmaReactPreload } from "@/components/lesson/EmmaReact";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { playItemAudio, prefetchSpeech, speak, stopSpeech } from "@/lib/speech/tts";
 import { QuestionView, type AnswerEvent } from "@/components/test/QuestionView";
@@ -234,6 +234,7 @@ export function ListenPicks({ items, picks, onDone, initial }: { items: Learning
       </div>
       {p && (
         <div className="mt-6" data-testid="listen-pick">
+          <EmmaReactPreload seed={k} />
           <p className="font-bold">👂 おとで えらぼう：「{p.ja}」は どれ？</p>
           <p className="text-xs text-[var(--ink-2)]">🔊を おして きいてから「これ！」を おしてね</p>
           <div className="mt-3 grid gap-2">
@@ -459,6 +460,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
   };
   return (
     <div className="card p-5">
+      <EmmaReactPreload seed={qi} />
       <p className="text-sm font-bold text-[var(--ink-2)]">しつもん {qi + 1} / {questions.length}</p>
       <p className="mt-1 text-lg font-black">{q.promptJa}</p>
       {q.audioText && <button type="button" className="btn mt-3 bg-[var(--surface)]" onClick={() => sayLine(q.audioText!)}>🔊 もういちど きく</button>}
@@ -535,6 +537,7 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
   return (
     <div>
       {title && <p className="mb-2 text-center font-black">{title}</p>}
+      <EmmaReactPreload seed={i} />
       <QuestionView key={q.id} q={shown} onAnswer={answer} disabled={!!flash} reveal={flash && !flash.ok ? q.answer : undefined} e2eAnswer={process.env.E2E === "1" ? q.answer : undefined} />
       {flash && <div className="card mt-3 flex items-center justify-center gap-3 p-3"><EmmaReact ok={flash.ok} seed={i} /><p className={`min-w-0 font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p></div>}
       {flash && !flash.ok && <button type="button" className="btn btn-primary mt-3 w-full" onClick={() => goOn.current?.()} data-testid="quiz-go-on">わかった ▶</button>}

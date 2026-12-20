@@ -5,6 +5,7 @@
  * えらびかたは 授業と おなじ emmaReactionPool / pickEmmaPose（seed = しつもんの 番号 → つづけて おなじ 絵に なりにくい）。
  * 絵が ない ときは 何も 出さない（いままでの 文字だけ の まま）。
  */
+import { preload } from "react-dom";
 import { emmaPoseSrc } from "@/lib/art/renderedArt";
 import { EMMA_POSE_FALLBACK, emmaReactionPool, pickEmmaPose, type EmmaPhotoPose } from "@/lib/teacher/emmaPose";
 
@@ -15,9 +16,21 @@ export function emmaReactPose(ok: boolean, seed: number, prev?: EmmaPhotoPose): 
   return pickEmmaPose(emmaReactionPool(ok), seed, prev);
 }
 
+const reactSrc = (pose: EmmaPhotoPose) => emmaPoseSrc(pose) ?? emmaPoseSrc(EMMA_POSE_FALLBACK[pose]);
+
+/**
+ * しつもんが 出た とき に、こたえた あと 出る かもしれない 2 まい（せいかい・まちがい）を さきに よむ。
+ * まえは こたえて から よみはじめ → よわい 電波だと せいかいの 0.9 秒の あいだに 絵が 間に あわなかった。
+ */
+export function EmmaReactPreload({ seed }: { seed: number }) {
+  const srcs = [...new Set([reactSrc(emmaReactPose(true, seed)), reactSrc(emmaReactPose(false, seed))].filter((s): s is string => !!s))];
+  for (const s of srcs) preload(s, { as: "image", fetchPriority: "low" });
+  return null;
+}
+
 export function EmmaReact({ ok, seed, size = 64 }: { ok: boolean; seed: number; size?: number }) {
   const pose = emmaReactPose(ok, seed);
-  const src = emmaPoseSrc(pose) ?? emmaPoseSrc(EMMA_POSE_FALLBACK[pose]);
+  const src = reactSrc(pose);
   if (!src) return null;
   const k = size / EMMA_BUST.size;
   return (
