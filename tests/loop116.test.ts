@@ -13,6 +13,7 @@ import { EMMA_MOTION_POSES } from "@/lib/art/emmaMotionManifest";
 import { emmaPoseSrc } from "@/lib/art/renderedArt";
 import { EMMA_PHOTO_POSES, EMMA_POSE_FALLBACK, emmaPosePool, emmaReactionPool, pickEmmaPose, type EmmaPhotoPose } from "@/lib/teacher/emmaPose";
 import { EmmaPhoto } from "@/components/teacher/EmmaAnimated";
+import { EMMA_BLINK } from "@/lib/art/emmaBlinkManifest";
 
 const ROOT = process.cwd();
 const CHAR = path.join(ROOT, "public/art/characters");
@@ -101,10 +102,40 @@ describe("ばめんで えらぶ", () => {
   });
 });
 
+describe("まばたき（B）", () => {
+  it("23 ポーズ ぜんぶに 目を とじた 小さな 絵が あり、顔の 目の 高さに ある", async () => {
+    for (const p of EMMA_PHOTO_POSES) {
+      const b = EMMA_BLINK[p];
+      expect(b, p).toBeTruthy();
+      // 立ち絵 470×800 の 目の 高さ（あたまの てっぺんは 30 px くらい）・はばは 目 2つ ぶん だけ
+      expect(b.y, p).toBeGreaterThan(90);
+      expect(b.y + b.h, p).toBeLessThan(170);
+      expect(b.w, p).toBeLessThan(110);
+      expect(b.h, p).toBeLessThan(40);
+      const f = path.join(CHAR, "blink", `emma-${p}.webp`);
+      const m = await sharp(f).metadata();
+      expect([m.width, m.height], p).toEqual([b.w, b.h]);
+      expect(readFileSync(f).length, p).toBeLessThan(4 * 1024);
+    }
+  });
+  it("うごきを へらす 設定では まばたき しない", () => {
+    const css = readFileSync(path.join(ROOT, "src/app/globals.css"), "utf8");
+    expect(css).toMatch(/@keyframes emma-pblink/);
+    expect(css).toMatch(/prefers-reduced-motion: reduce\)[^\n]*\.emma-pblink \{ animation: none; opacity: 0; \}/);
+  });
+  it("EmmaPhoto に まばたきの 目が つく（いまの ポーズの 1 つ だけ）", () => {
+    const html = renderToStaticMarkup(createElement(EmmaPhoto, { gesture: "wave", pool: ["happy"], seed: 0 }));
+    expect(html.match(/data-blink=/g)?.length).toBe(1);
+    expect(html).toContain("/art/characters/blink/emma-happy.webp");
+  });
+});
+
 describe("EmmaPhoto", () => {
   it("よみこむ 絵は いまの 1 まいだけ（23 まい ぜんぶ では ない）・data-pose が つく", () => {
     const html = renderToStaticMarkup(createElement(EmmaPhoto, { gesture: "clap", pool: emmaReactionPool(false), seed: 0 }));
-    expect(html.match(/<img /g)?.length).toBe(1);
+    // 立ち絵 1 まい ＋ まばたきの 目 1 まい
+    expect(html.match(/<img /g)?.length).toBe(2);
+    expect(html.match(/\/art\/characters\/emma-[a-z_]+\.webp/g)?.length).toBe(1);
     expect(html).toContain('data-pose="so_close"');
     expect(html).toContain("/art/characters/emma-so_close.webp");
   });

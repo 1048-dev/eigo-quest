@@ -12,6 +12,7 @@ import { Arch, EmmaBackHair, EmmaFace, EmmaSmile, EmmaTorso, OpenHand } from "@/
 import { SmoothLimb, capsule } from "@/components/characters/parts";
 import type { Viseme } from "@/lib/teacher/timeline";
 import { emmaPoseSrc, emmaSrc } from "@/lib/art/renderedArt";
+import { EMMA_BLINK } from "@/lib/art/emmaBlinkManifest";
 import { EMMA_POSE_FALLBACK, emmaPosePool, pickEmmaPose, type EmmaPhotoPose } from "@/lib/teacher/emmaPose";
 
 export type EmmaGesture = "rest" | "talk" | "wave" | "point" | "nod" | "clap" | "think" | "open_hands" | "mime";
@@ -205,7 +206,8 @@ export function EmmaPhoto({ gesture, pool, seed = 0, talking = false, label = "M
   const [loaded, setLoaded] = useState<ReadonlySet<string>>(() => new Set());
   const markLoaded = (k: string) => setLoaded((s) => (s.has(k) ? s : new Set(s).add(k)));
   const srcOf = (k: EmmaPhotoPose) => emmaPoseSrc(k) ?? emmaPoseSrc(EMMA_POSE_FALLBACK[k]) ?? emmaSrc("rest")!;
-  const curReady = loaded.has(shown.cur);
+  // まえの 絵が ない（さいしょ）ときは すぐ 出す
+  const curReady = loaded.has(shown.cur) || !shown.prev || shown.prev === shown.cur;
   const layers: { k: EmmaPhotoPose; on: boolean }[] = [{ k: shown.cur, on: curReady }];
   if (shown.prev && shown.prev !== shown.cur) layers.unshift({ k: shown.prev, on: !curReady });
   const motion = pose.body ? "emma-phop" : pose.nod ? "emma-nod" : gesture === "open_hands" ? "emma-psway" : talking ? "emma-talk" : "";
@@ -218,21 +220,38 @@ export function EmmaPhoto({ gesture, pool, seed = 0, talking = false, label = "M
     >
       <div className="emma-breathe absolute inset-0" style={{ transformOrigin: "50% 100%" }}>
         <div key={`${gesture}-${pose.nod ? "n" : ""}`} className={`absolute inset-0 ${motion}`} style={{ transformOrigin: "50% 30%" }}>
-          {layers.map(({ k, on }) => (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              key={k}
-              ref={(el) => { if (el?.complete && el.naturalWidth > 0 && !loaded.has(k)) markLoaded(k); }}
-              src={srcOf(k)}
-              alt=""
-              aria-hidden
-              decoding="async"
-              onLoad={() => markLoaded(k)}
-              onError={() => markLoaded(k)}
-              className="absolute left-1/2 top-[2%] h-[168%] w-auto max-w-none -translate-x-1/2 drop-shadow-[0_10px_16px_rgba(0,0,0,.45)]"
-              style={{ opacity: on ? 1 : 0, transition: "opacity 320ms ease" }}
-            />
-          ))}
+          {layers.map(({ k, on }) => {
+            const lid = EMMA_BLINK[k];
+            return (
+              // 立ち絵（470×800）と おなじ 大きさの 箱。まばたきの 目は この 箱の なかの %
+              <div key={k} className="absolute left-1/2 top-[2%] h-[168%] -translate-x-1/2" style={{ aspectRatio: "470 / 800", opacity: on ? 1 : 0, transition: "opacity 320ms ease" }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  ref={(el) => { if (el?.complete && el.naturalWidth > 0 && !loaded.has(k)) markLoaded(k); }}
+                  src={srcOf(k)}
+                  alt=""
+                  aria-hidden
+                  decoding="async"
+                  onLoad={() => markLoaded(k)}
+                  onError={() => markLoaded(k)}
+                  className="absolute inset-0 h-full w-full max-w-none drop-shadow-[0_10px_16px_rgba(0,0,0,.45)]"
+                />
+                {/* 改善ループ 116: まばたき（目を とじた 小さな 絵を ときどき 出す。うごきを へらす 設定では 出さない） */}
+                {lid && on && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={`/art/characters/blink/emma-${k}.webp`}
+                    alt=""
+                    aria-hidden
+                    decoding="async"
+                    data-blink={k}
+                    className="emma-pblink absolute max-w-none"
+                    style={{ left: `${(lid.x / 470) * 100}%`, top: `${(lid.y / 800) * 100}%`, width: `${(lid.w / 470) * 100}%`, height: `${(lid.h / 800) * 100}%` }}
+                  />
+                )}
+              </div>
+            );
+          })}
         </div>
       </div>
     </div>

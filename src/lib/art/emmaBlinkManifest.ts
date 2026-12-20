@@ -1,0 +1,27 @@
+// scripts/emma-blink-patch.ts が 書く（手で 直さない）。エマ先生の まばたきの 絵（public/art/characters/blink/emma-<pose>.webp）の 場所。
+// 立ち絵 470×800 の なかの px。
+export const EMMA_BLINK: Readonly<Record<string, { x: number; y: number; w: number; h: number }>> = {
+  book: { x: 175, y: 119, w: 79, h: 30 },
+  cheer: { x: 198, y: 116, w: 79, h: 29 },
+  clap: { x: 194, y: 117, w: 80, h: 30 },
+  encourage: { x: 199, y: 120, w: 79, h: 30 },
+  "fist_pump": { x: 198, y: 116, w: 79, h: 30 },
+  goodbye: { x: 226, y: 118, w: 79, h: 30 },
+  happy: { x: 206, y: 121, w: 98, h: 30 },
+  "head_tilt": { x: 213, y: 120, w: 83, h: 30 },
+  "high_five": { x: 183, y: 119, w: 80, h: 30 },
+  idle: { x: 205, y: 118, w: 79, h: 30 },
+  laugh: { x: 205, y: 114, w: 97, h: 30 },
+  listen: { x: 212, y: 124, w: 78, h: 30 },
+  nod: { x: 205, y: 119, w: 79, h: 30 },
+  "open_hands": { x: 189, y: 119, w: 80, h: 30 },
+  point: { x: 223, y: 122, w: 81, h: 29 },
+  "point_up": { x: 205, y: 120, w: 79, h: 30 },
+  present: { x: 136, y: 118, w: 79, h: 30 },
+  shh: { x: 198, y: 123, w: 102, h: 30 },
+  "so_close": { x: 218, y: 118, w: 77, h: 30 },
+  surprised: { x: 188, y: 117, w: 78, h: 30 },
+  think: { x: 202, y: 120, w: 82, h: 30 },
+  "think_hard": { x: 202, y: 119, w: 78, h: 30 },
+  wave: { x: 225, y: 117, w: 99, h: 30 },
+};

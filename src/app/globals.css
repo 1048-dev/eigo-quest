@@ -362,7 +362,13 @@ input, textarea { color: inherit; }
 .emma-talk { animation: emma-talk 1.6s ease-in-out infinite; }
 @keyframes emma-phop { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
 .emma-phop { animation: emma-phop .9s ease-in-out infinite; }
-@media (prefers-reduced-motion: reduce) { .emma-psway, .emma-talk, .emma-phop { animation: none; } }
+/* 改善ループ 116: 絵の エマ先生の まばたき（9.6 秒に 3 回・1 回は 2 回 つづけて。1 回 約 150ms）。ふだんは 見えない */
+@keyframes emma-pblink {
+  0%, 27.9%, 29.6%, 61.9%, 63.6%, 66.4%, 68.1%, 100% { opacity: 0 }
+  28.2%, 29.2%, 62.2%, 63.2%, 66.7%, 67.7% { opacity: 1 }
+}
+.emma-pblink { opacity: 0; animation: emma-pblink 9.6s linear infinite; animation-delay: -1.3s; }
+@media (prefers-reduced-motion: reduce) { .emma-psway, .emma-talk, .emma-phop { animation: none; } .emma-pblink { animation: none; opacity: 0; } }
 .font-chalk { text-shadow: 0 0 1px rgba(255,255,255,.35), 0 1px 0 rgba(0,0,0,.3); letter-spacing: .01em; }
 @keyframes ring-pop { 0% { transform: scale(.7); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
 .ring-pop { animation: ring-pop .28s cubic-bezier(.34,1.5,.6,1) both; }

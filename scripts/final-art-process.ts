@@ -27,9 +27,9 @@ const RUN17_CUT = path.join(ROOT, ".run17-art", "cut", "characters");
 const RUN17_REJECTS = path.join(ROOT, ".run17-art", "rejects");
 const HUMANS = new Set(["haru", "riko", "kiko", "emma"]);
 
-interface Img { w: number; h: number; px: Buffer } // RGBA
+export interface Img { w: number; h: number; px: Buffer } // RGBA
 
-async function load(file: string): Promise<Img> {
+export async function load(file: string): Promise<Img> {
   const { data, info } = await sharp(file).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
   return { w: info.width, h: info.height, px: data };
 }
@@ -63,7 +63,7 @@ function morph(m: Uint8Array, w: number, h: number, r: number, dilate: boolean):
 const close = (m: Uint8Array, w: number, h: number, r: number) => morph(morph(m, w, h, r, true), w, h, r, false);
 
 /** 背景を 消す（ふちから つながった ところ だけ） */
-function cutout(im: Img, lo = 8, hi = 52): Img {
+export function cutout(im: Img, lo = 8, hi = 52): Img {
   const bg = borderColor(im);
   const n = im.w * im.h;
   const d = new Uint8Array(n);
@@ -158,7 +158,7 @@ function headTop(im: Img, box: { x0: number; y0: number; w: number; h: number })
 }
 
 /** art-process.py の place と おなじ: 余白を 切り、cw×ch に おさめて 下を そろえ 横まんなか */
-async function place(im: Img, cw: number, ch: number, boxW: number, boxH: number, bottom: number, body?: number): Promise<sharp.Sharp> {
+export async function place(im: Img, cw: number, ch: number, boxW: number, boxH: number, bottom: number, body?: number): Promise<sharp.Sharp> {
   const b = bbox(im);
   let s = Math.min((cw * boxW) / b.w, (ch * boxH) / b.h);
   if (body !== undefined) s = Math.min(s, (ch * body) / Math.max(1, b.h - headTop(im, b)));
@@ -173,7 +173,8 @@ async function place(im: Img, cw: number, ch: number, boxW: number, boxH: number
 }
 
 async function processAll(): Promise<string[]> {
-  const files = readdirSync(RAW).filter((f) => f.endsWith(".jpg") && !/\.c\d\.jpg$/.test(f)).sort();
+  // -blink（目を とじた 絵）は scripts/emma-blink-patch.ts が 目の まわりだけ つかう
+  const files = readdirSync(RAW).filter((f) => f.endsWith(".jpg") && !/\.c\d\.jpg$/.test(f) && !f.endsWith("-blink.jpg")).sort();
   mkdirSync(BEFORE, { recursive: true });
   const done: string[] = [];
   for (const f of files) {
@@ -254,4 +255,5 @@ async function main() {
   await sheets();
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+// scripts/emma-blink-patch.ts が load・cutout・place を つかう（import した ときは うごかない）
+if (/final-art-process\.ts$/.test(process.argv[1] ?? "")) main().catch((e) => { console.error(e); process.exit(1); });
