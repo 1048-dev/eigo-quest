@@ -2,6 +2,31 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 105（2026-12-21）— **1・2年（L1〜L400）の 先生の 声の しらせ（[tts]）を なおし、声を 218 文 つくった（本番は まだ）**
+
+C: の あき 2.0 GB（はじめ）→ 1.8 GB。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103・104 と おなじ）。
+ビルドの いらない 内容: 内容レビューの [tts] しらせ（`.tmp/tts105.mjs` が find101 を いま 走らせて 学年ごとに だす: 1年 104・2年 98・3年 89・4年 86・5年 159・6年 117）の うち、子どもが さいしょに きく 1・2年を ぜんぶ 見た。
+`.tmp/fix105.mjs <from> <to> [--apply]`（いまの say が before と ぴったりの ときだけ・en に かなは いれない・字幕は かわった 英語が そのまま ある ときだけ）＋ `.tmp/fix105b.mjs`（おなじ かたちの のこり・`.tmp/scan105.mjs`／`scan105b.mjs` で さがした）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **文の かたの a が 日本語の まえで きれる**（「I see a で」「It's a の あとに」「Is it a で」「Let's go to the で」）→ 声は a を もじの なまえ「エー」と よむ | 1年 L13〜L176（約 30） | 高（1年の 文の かたの まんなか） | なおした（I see a... で・Let's go to the park. の ように） |
+| 2 | **ことばの かけら**（ha-nd・ca-mp・mu-st・te-nt・mi-lk・gi-ft・Tues-day・Thurs-day・Sat-ur-day・Sched-ule・pre-sen-ta-tion・hos, pi, tal・but, ter, fly）と ことばで ない 子音（Nt, nt・Lk, lk・nch, nch）・L5 の s-i-t（もじの なまえ） | 1年 L41〜L180 | 高 | なおした（ことば ぜんたいを ゆっくり・lunch, bench・ス、イ、トゥ）。Bye-bye・Ding-dong・Break-fast など ほんとうの ことばの ハイフンは そのまま |
+| 3 | **2年の le の おとを「ul」**（ユー・エル と よむ）・-er／-ed／-est の ハイフン（マイナス）・t／d を もじの なまえ（Washed, t. → ティー） | 2年 L286〜L360（約 30） | 高（2年の フォニックス） | なおした（ull・E R／E D・ト／ド。en の セグメントは tuh／duh／sss／kuh／juh／guh） |
+| 4 | **1つの 声で 2〜4 人の せりふ**（だれが いったか わからない） | L61・L63・L92・L95・L97・L100・L106・L109・L175・L189・L205・L282・L354・L359 | 中 | なおした（Kiko says,・ハルくんが きくよ。 など） |
+| 5 | **えらぶ クイズの「A, I like …」**（a が「アッ」に きこえる）・「X それとも Y」に ？ が ない・「Or here you are.」 | L43・L45・L116・L119・L158〜L165・L191〜L195・L250・L392 | 中 | なおした（Choice A／Or choice B・X？ それとも Y？・Or, Here it is?） |
+| 6 | **日本語の じょしの まえの「.」**（I like blue. は → 文が きれて「ハ」） | 1年 L76〜L163・2年 L258（約 35） | 中 | なおした（「.」を とる・は の あとに 、）。字幕は そのまま |
+| 7 | **きごう**（＋ を プラス・→ を やじるし・「〜が とくい」）・1ぽ・ィエ・Grrr・Gochisousama・500／800 の すうじ・pan（パン） | L92〜L199・L215・L218・L220・L278・L359 | 中 | なおした（もじの あとに please・ちゅうもん、ねだん・いっぽ・イェ・Rumble・ごちそうさま・ごひゃく・パン）。「ア～」（のばす）と「〜も」（いみ）は のこした |
+| 8 | **ききまちがえる 英語**（Don't forget is.・Let's invites・How was asks・Say the before・No a with bread・I want to is fine・a tiny u・Pi, a, no・Hel, i・Beau・cu, la・Gs・Au!・sayed） | 2年 L228〜L393 | 中 | なおした（the word is・Pee, ah, no・Byoo・G's・Aw! など。字幕も） |
+| 9 | 声: 218 文 | .data/tts | — | `tts:generate -- --reserve 20000` 124 ＋ 94 文（11,926 クレジット・失敗 0）。`loop24-voice-audit --since 2026-12-20T17:45` よめない 0・`.tmp/audit105.mjs` で 2 こ（L131 16 秒・L305 だまり 3.8 秒）→ `--repair --redo` で つくりなおし → 0。のこり（記録の 計算）**217,243** |
+| 10 | のこり: L337 の BA-na-na（ハイフンで よみが かわるか わからない）・3〜6年の [tts] しらせ（451）| — | — | そのまま。つぎは 3年（L401〜L600 の 89）から おなじ 道具で |
+
+テスト: tests/loop105.test.ts（9）。
+
+### つぎの ループの さいしょに する こと
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean`（ループ 103 の src・ループ 104・105 の 声）→ verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 93,131,191,290,329,452`。
+- ディスク まちの あいだは `node .tmp/tts105.mjs 401 600 - .tmp/tts106-g3.txt` → `.tmp/fix105.mjs 401 600`（OVERRIDE を 見なおす）。
+
 ## ループ 104（2026-12-21）— **先生の 声の クイズで A と B が おなじに きこえる もの・おとを もじの なまえで よむ ところ（2〜6年）を なおし、声を 57 文 つくった（本番は まだ）**
 
 C: の あき 1.7 GB（はじめ）→ 1.5 GB（おわり・ほかの アプリ）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103 の src の なおしも まだ 本番に 出せない）。

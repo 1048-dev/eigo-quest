@@ -3152,3 +3152,24 @@
 
 ### ほか
 - けした もの: なし。サーバー: 立てて いない（vitest と 声づくり だけ）。
+
+## 2026-12-21 改善ループ 105（**1・2年の 先生の 声の しらせ〈[tts]〉を なおし、声を 218 文 つくった・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 2.0 GB → おわり 1.75 GB（ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103 の isDbUp の なおし・ループ 104・105 の 声は check:all まち）。
+- ビルドの いらない 内容: 内容レビューの [tts] しらせ（`.tmp/tts105.mjs <from> <to> - <out>` が find101 を いま 走らせて 学年ごとに だす: 1年 104・2年 98・3年 89・4年 86・5年 159・6年 117）の うち 1・2年を ぜんぶ 見た。
+  - `.tmp/fix105.mjs <from> <to> [--apply]`: いまの say が before と ぴったりの ときだけ レビューの 案を あてる（OVERRIDE で 手で かえる／しない・en に かなは いれない・字幕は かわった 英語が そのまま ある ときだけ・「.」を とる だけ なら 字幕は そのまま）。1年 104・2年 92（L337 BA-na-na 3 こは しない・en の L275／L280／L301／L302 は sss／kuh／juh／guh／tuh／duh）。
+  - `.tmp/fix105b.mjs`: おなじ かたちの のこり（`.tmp/scan105.mjs`・`scan105b.mjs`）: 文の かたの「It's a の あとに」など 16・L5 s-i-t → ス、イ、トゥ・L90／L180 Pre-sen-ta-tion・＋ 3・L299／L300 ul。
+- 声: `tts:generate -- --reserve 20000` 124 ＋ 94 文（11,926 クレジット・失敗 0）。`loop24-voice-audit --since 2026-12-20T17:45` よめない 0・`.tmp/audit105.mjs` で L131（16 秒）・L305（だまり 3.8 秒）→ `--repair --redo` で つくりなおし → 0。のこり（記録の 計算）**217,243**。
+
+### たしかめた こと
+- tests/loop105.test.ts（9）。vitest **220 ファイル・4,701／4,701 PASS**（`.tmp/vt105.mjs` で 4 つに わけて。いっぺんに 走らせると Segmentation fault・shard 3 も 1 回 0xC0000005 → `--maxWorkers=1` で PASS）。phrasebook は `npm run phrasebook:doc` で つくりなおした（L205 の 台本の 文）。tsc OK。
+- QA・check:all・verify:prod は していない（ディスク）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean` → verify:prod・`node .tmp/burst103.mjs 12`・`npx tsx scripts/loop19-prod-voice.ts --lessons 93,131,191,290,329,452`。
+- ディスク まちの あいだは 3年（`node .tmp/tts105.mjs 401 600 - .tmp/tts106-g3.txt` → `.tmp/fix105.mjs 401 600`、OVERRIDE を 見なおす）。
+- WebKit の 無音の じゅんび（data: の WAV）は iPhone の 報告まち。
+
+### ほか
+- けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。
