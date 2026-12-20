@@ -46,8 +46,11 @@ export function speak(text: string, rate: number = loadSpeechRate(), lang: "en-U
 export interface VoiceGroup { texts: readonly string[]; share?: number }
 export function oneVoice(group?: VoiceGroup): boolean {
   if (!group || group.texts.length === 0 || !ttsManifestReady() || !browserSynth()) return true;
-  const have = group.texts.filter((t) => ttsUrlNow(speakTtsText(t, "en")) !== null).length;
-  return have >= group.texts.length * (group.share ?? 1);
+  // 改善ループ 113: 声に しない 文（行 まるごとの ト書き）は かぞえない
+  const keys = group.texts.map((t) => speakTtsText(t, "en")).filter((k) => k !== "");
+  if (keys.length === 0) return true;
+  const have = keys.filter((k) => ttsUrlNow(k) !== null).length;
+  return have >= keys.length * (group.share ?? 1);
 }
 
 /**

@@ -130,6 +130,25 @@ export function asRecorded(text: string): string {
   return text.replace(/[“”]/g, "").replace(/(be a (?:baker|writer|singer|teacher|vet)|tennis team|art club|winter better|want to join) because(?=\.| I )/g, "$1. Because");
 }
 
+const ONES = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
+const TEENS = ["ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"];
+const TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
+
+/** 2けた（00〜99）の 便名の よみ: 05 → oh five・18 → eighteen・60 → sixty・00 → hundred */
+function pairWords(p: string): string {
+  const a = Number(p[0]), b = Number(p[1]);
+  if (a === 0) return b === 0 ? "hundred" : `oh ${ONES[b]}`;
+  if (a === 1) return TEENS[b]!;
+  return b === 0 ? TENS[a]! : `${TENS[a]}-${ONES[b]}`;
+}
+
+/** 改善ループ 113: 便名の よみ（205 → two oh five・318 → three eighteen・1120 → eleven twenty） */
+export function flightNumberWords(d: string): string {
+  if (d.length === 3) return `${ONES[Number(d[0])]} ${pairWords(d.slice(1))}`;
+  if (d.length === 4) return `${d[0] === "0" ? `oh ${ONES[Number(d[1])]}` : pairWords(d.slice(0, 2))} ${pairWords(d.slice(2))}`;
+  return d;
+}
+
 /**
  * 読み上げる 前に 記号・絵文字を とる（声で「スラッシュ」「アスタリスク」などと 読まない）。
  * ～ ― は 間（ま）に する。文の 区切り（. ! ? 。！？、,）は のこす。
@@ -147,6 +166,11 @@ export function cleanForSpeech(text: string, lang: "en" | "ja" = "en"): string {
     // ねむる おと「Zzz...」→「Snore, snore.」（字幕・画面の 文は そのまま）
     t = t.replace(/\b[A-Z](?:-[A-Z]){2,}\b/g, (m) => m.split("-").join(", "))
       .replace(/\bZz+\b(?:\.{2,}|…|\.)?/g, "Snore, snore.");
+    // 改善ループ 113: 便名は 2けたずつ（L991〜L998 で ならう よみ）。「Flight 205」を「two hundred five」と よまない。
+    // クイズで「two hundred five」と くらべる 文は こたえが わかって しまう ので そのまま
+    if (!/hundred/i.test(t)) t = t.replace(/\b([Ff]light) (\d{3,4})\b/g, (_, f: string, d: string) => `${f} ${flightNumberWords(d)}`);
+    // 改善ループ 113: 行 まるごとの ト書き「(Birimo is talking, but there is no sound.)」は 声に しない
+    if (/^\s*\([^()]*\)\s*$/.test(t)) return "";
   }
   return stripSymbols(stripStressMarkup(t))
     .replace(/[～〜]+/g, pause)
