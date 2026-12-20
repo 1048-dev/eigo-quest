@@ -30,9 +30,12 @@ async function main() {
     changed++;
   }
   if (byNo.size > 0) throw new Error(`ワールド${world} に ない レッスン: ${[...byNo.keys()].join(", ")}`);
-  const out = `${JSON.stringify(json, null, 2)}\n`;
+  // 改善ループ 100: 改行コード（CRLF の ワールド）は くらべない・書く ときは もとの 改行コードの まま
+  const crlf = raw.includes("\r\n");
+  const lf = `${JSON.stringify(json, null, 2)}\n`;
+  const out = crlf ? lf.replace(/\n/g, "\r\n") : lf;
   if (check) {
-    if (out !== raw) { console.error(`world-${nn}.json の ロールプレイ台本が scripts/roleplay/world-${nn}.ts と ちがう`); process.exit(1); }
+    if (lf !== raw.replace(/\r\n/g, "\n")) { console.error(`world-${nn}.json の ロールプレイ台本が scripts/roleplay/world-${nn}.ts と ちがう`); process.exit(1); }
     console.log(`world-${nn}: ${changed} レッスン 一致`);
     return;
   }
