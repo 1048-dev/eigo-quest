@@ -3975,7 +3975,7 @@
               "answers": [
                 {
                   "en": "No, thank you.",
-                  "ja": "いいえ、けっこうです。",
+                  "ja": "いいえ、だいじょうぶです。",
                   "reply": {
                     "en": "OK! Enjoy your lunch!",
                     "ja": "わかった！ ランチを たのしんでね！"
@@ -5191,7 +5191,7 @@
               "answers": [
                 {
                   "en": "That's all, thank you.",
-                  "ja": "それで ぜんぶです、ありがとう。",
+                  "ja": "いじょうです、ありがとう。",
                   "reply": {
                     "en": "OK! Let me check your total.",
                     "ja": "わかった！ ごうけいを みるね。"
@@ -5883,7 +5883,7 @@
                 },
                 {
                   "en": "No, thank you. How much is it?",
-                  "ja": "いいえ、けっこうです。いくらですか？",
+                  "ja": "いいえ、だいじょうぶです。いくらですか？",
                   "reply": {
                     "en": "OK! Let me check.",
                     "ja": "わかった！ ちょっと まってね。"
@@ -11536,7 +11536,7 @@
       "vocab": [
         {
           "en": "people",
-          "ja": "ひとびと",
+          "ja": "ひとたち",
           "emoji": "🧑‍🤝‍🧑",
           "core": true,
           "abstract": true
@@ -12186,7 +12186,7 @@
         },
         {
           "en": "doctor",
-          "ja": "いしゃ",
+          "ja": "おいしゃさん",
           "emoji": "🧑‍⚕️"
         },
         {
@@ -15425,7 +15425,7 @@
             {
               "partner": {
                 "en": "Hello! I'm a visitor. What do you have in your town?",
-                "ja": "こんにちは！ わたしは りょこうしゃ。きみの まちには なにが ある？"
+                "ja": "こんにちは！ わたしは おきゃくさん。きみの まちには なにが ある？"
               },
               "answers": [
                 {
@@ -16673,7 +16673,7 @@
         },
         {
           "en": "block",
-          "ja": "くかく（ブロック）",
+          "ja": "ブロック（みちの ひとくぎり）",
           "emoji": "🧱",
           "abstract": true
         },

@@ -784,5 +784,5 @@ export const WORLD_09: LessonRolePlay[] = [
       ["Thank you for listening!", "きいてくれて ありがとう！", "Perfect! Clap, clap!", "かんぺき！ パチ パチ！"],
       ["Thank you, everyone!", "みんな、ありがとう！", "Wonderful! Big hand!", "すばらしい！ はくしゅ！"],
     ]),
-  ], ["What a great show! I'm so proud of you!", "すばらしい はっぴょうかい！ とても ほこらしいよ！"]),
+  ], ["What a great show! I'm so proud of you!", "すばらしい はっぴょうかい！ よく がんばったね！"]),
 ];

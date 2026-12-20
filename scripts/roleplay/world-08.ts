@@ -163,7 +163,7 @@ export const WORLD_08: LessonRolePlay[] = [
       ["I'd like milk, please.", "ぎゅうにゅうを ください。", "Milk! Coming right up!", "ぎゅうにゅう！ すぐ もってくるね！"],
     ]),
     T("Anything else?", "ほかに なにか ありますか？", [
-      ["No, thank you.", "いいえ、けっこうです。", "OK! Enjoy your lunch!", "わかった！ ランチを たのしんでね！"],
+      ["No, thank you.", "いいえ、だいじょうぶです。", "OK! Enjoy your lunch!", "わかった！ ランチを たのしんでね！"],
       ["I'd like ice cream, please.", "アイスクリームを ください。", "Ice cream for dessert! OK!", "デザートに アイス！ わかった！"],
     ]),
     T("Now you're the waiter. Ask me what I want to drink!", "こんどは きみが てんいんさん。ぼくに のみものを きいてみて！", [
@@ -203,7 +203,7 @@ export const WORLD_08: LessonRolePlay[] = [
 
   L(219, "kiko", [
     T("Here's your sandwich. Anything else?", "サンドイッチです。ほかに なにか ありますか？", [
-      ["That's all, thank you.", "それで ぜんぶです、ありがとう。", "OK! Let me check your total.", "わかった！ ごうけいを みるね。"],
+      ["That's all, thank you.", "いじょうです、ありがとう。", "OK! Let me check your total.", "わかった！ ごうけいを みるね。"],
       ["I'd like orange juice, please.", "オレンジジュースを ください。", "Sure! Orange juice, too.", "はい！ オレンジジュースも ね。"],
     ]),
     T("Your total is 1,000 yen. Ready to pay?", "ごうけいは 1000えんです。はらう じゅんびは いい？", [
@@ -236,7 +236,7 @@ export const WORLD_08: LessonRolePlay[] = [
     ]),
     T("Here's your food! Anything else?", "おまたせしました！ ほかに なにか ありますか？", [
       ["How much is it?", "いくらですか？", "Let me check.", "ちょっと まってね。"],
-      ["No, thank you. How much is it?", "いいえ、けっこうです。いくらですか？", "OK! Let me check.", "わかった！ ちょっと まってね。"],
+      ["No, thank you. How much is it?", "いいえ、だいじょうぶです。いくらですか？", "OK! Let me check.", "わかった！ ちょっと まってね。"],
     ]),
     T("Your total is 700 yen!", "ごうけいは 700えんです！", [
       ["Here you are.", "はい、どうぞ。", "Thank you! Enjoy your meal!", "ありがとう！ ごゆっくり どうぞ！"],
@@ -609,7 +609,7 @@ export const WORLD_08: LessonRolePlay[] = [
   ], ["Both our towns are great!", "どっちの まちも すてきだね！"]),
 
   L(235, "kiko", [
-    T("Hello! I'm a visitor. What do you have in your town?", "こんにちは！ わたしは りょこうしゃ。きみの まちには なにが ある？", [
+    T("Hello! I'm a visitor. What do you have in your town?", "こんにちは！ わたしは おきゃくさん。きみの まちには なにが ある？", [
       ["We have a big park.", "おおきな こうえんが あるよ。", "A big park! Nice!", "おおきな こうえん！ いいね！"],
       ["We have a nice library.", "すてきな としょかんが あるよ。", "A library! I love books!", "としょかん！ ほんが だいすき！"],
       ["We have 〇〇.", "〇〇 が あるよ。", "Oh, nice!", "いいね！"],

@@ -502,7 +502,7 @@ export const WORLD_13: LessonRolePlay[] = [
       ["Wow! Can you see the sea?", "わあ！ うみが みえる？", "Yes! Every day!", "うん！ まいにち！"],
     ]),
     T("I don't like rainy days. The sea is gray!", "ぼくは あめの ひが すきじゃない。うみが はいいろに なるから！", [
-      ["Me neither.", "わたしも。", "Sunny days are the best!", "はれの ひが いちばん！"],
+      ["Me neither.", "わたしも すきじゃない。", "Sunny days are the best!", "はれの ひが いちばん！"],
       ["Really? I like puddles!", "ほんとう？ わたしは みずたまりが すき！", "Ha ha! Puddles are fun!", "あはは！ みずたまりって たのしいね！"],
     ]),
     T("I like ice cream! It's so yummy!", "ぼくは アイスクリームが すき！ すごく おいしいよね！", [
@@ -510,7 +510,7 @@ export const WORLD_13: LessonRolePlay[] = [
       ["Oh, I see. I like cake.", "そうなんだ。わたしは ケーキが すき。", "Cake is yummy, too!", "ケーキも おいしいよね！"],
     ]),
     T("I don't like spiders! They're scary!", "ぼくは クモが すきじゃない！ こわいもん！", [
-      ["Me neither!", "わたしも！", "Ha ha! We're the same!", "あはは！ おなじだね！"],
+      ["Me neither!", "わたしも にがて！", "Ha ha! We're the same!", "あはは！ おなじだね！"],
       ["Really? I like spiders!", "ほんとう？ わたしは クモが すき！", "Wow! You're brave!", "わあ！ ゆうきが あるね！"],
     ]),
   ], ["That was fun! Let's talk again!", "たのしかった！ また おしゃべりしようね！"]),
@@ -725,7 +725,7 @@ export const WORLD_13: LessonRolePlay[] = [
     ]),
     T("What doesn't your friend like?", "その ともだちの にがてな ものは？", [
       ["She doesn't like rainy days.", "あめの ひが すきじゃないの。", "Oh, I see!", "そうなんだ！"],
-      ["He doesn't like spiders.", "クモが すきじゃないの。", "Me neither!", "ぼくも！"],
+      ["He doesn't like spiders.", "クモが すきじゃないの。", "Me neither!", "ぼくも にがて！"],
     ]),
     T("What does your friend do after school?", "その ともだちは ほうかごに なにを する？", [
       ["She studies after school.", "ほうかごは べんきょうするよ。", "Great! A hard worker!", "すごい！ がんばりやさんだね！"],

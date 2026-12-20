@@ -428,7 +428,7 @@ export const WORLD_10: LessonRolePlay[] = [
     ]),
     T("I recommend the park. What can visitors do there?", "わたしは こうえんが おすすめ。おきゃくさんは そこで なにが できる？", [
       ["You can see many flowers.", "おはなが たくさん みられるよ。", "Yes! It's beautiful in spring!", "そう！ はるは とても きれい！"],
-      ["You can play soccer.", "サッカーが できるよ。", "Yes! The field is big!", "そう！ ひろばが ひろいの！"],
+      ["You can play soccer.", "サッカーが できるよ。", "Yes! The field is big!", "そう！ はらっぱが ひろいの！"],
       ["You can have a picnic.", "ピクニックが できるよ。", "Yummy! Good idea!", "おいしそう！ いい かんがえ！"],
     ]),
     T("I have one more place. Ask me!", "もう ひとつ ばしょが あるの。きいてみて！", [
@@ -499,7 +499,7 @@ export const WORLD_10: LessonRolePlay[] = [
   L(291, "kiko", [
     T("Look at the beach. There's a lot of trash! What can we do?", "すなはまを みて。ゴミが いっぱい！ わたしたちに なにが できる？", [
       ["We can pick up trash.", "ゴミを ひろえるよ。", "Yes! Here's a bag!", "そう！ ふくろを どうぞ！"],
-      ["Let's clean the beach!", "すなはまを そうじしよう！", "Good idea! Let's start!", "いい かんがえ！ はじめよう！"],
+      ["Let's clean the beach!", "ビーチを そうじしよう！", "Good idea! Let's start!", "いい かんがえ！ はじめよう！"],
     ]),
     T("Look! A plastic straw. It's bad for sea animals. What can we use?", "みて！ プラスチックの ストロー。うみの いきものに よくないの。なにを つかえる？", [
       ["We can use paper straws.", "かみの ストローを つかえるよ。", "Yes! Paper straws are better!", "そう！ かみの ストローの ほうが いいね！"],
@@ -596,7 +596,7 @@ export const WORLD_10: LessonRolePlay[] = [
       ["We can save energy.", "エネルギーを たいせつに できるよ。", "Yes! Let's turn off the lights!", "そう！ でんきを けそう！"],
     ]),
     T("I have an idea, too. We can clean the beach every month!", "わたしにも アイデアが あるよ。まいつき すなはまを そうじ できる！", [
-      ["That's a good idea!", "それは いい かんがえ！", "Thank you!", "ありがとう！"],
+      ["That's a good idea!", "それは いい アイデア！", "Thank you!", "ありがとう！"],
       ["Let's do it together!", "いっしょに やろう！", "Yes! Together is more fun!", "そう！ いっしょなら もっと たのしい！"],
     ]),
     T("What can we do at school?", "がっこうでは なにが できる？", [

@@ -58,8 +58,8 @@ export const WORLD_14: LessonRolePlay[] = [
 
   L(393, "birimo", [
     T("Let's play bakery! I'm the baker. Good morning! What would you like?", "パンやさんごっこを しよう！ ぼくは パンやさん。おはよう！ なにに する？", [
-      ["Can I have some bread, please?", "パンを ください。", "Sure! Coming right up!", "いいよ！ すぐ だすね！"],
-      ["Can I have some rolls, please?", "ロールパンを ください。", "Sure! Here are some rolls!", "いいよ！ はい、ロールパン！"],
+      ["Can I have some bread, please?", "パンを もらえますか？", "Sure! Coming right up!", "いいよ！ すぐ だすね！"],
+      ["Can I have some rolls, please?", "ロールパンを もらえますか？", "Sure! Here are some rolls!", "いいよ！ はい、ロールパン！"],
     ]),
     T("Here you go. Fresh and warm!", "はい、どうぞ。やきたてで あたたかいよ！", [
       ["Thank you!", "ありがとう！", "You're welcome!", "どういたしまして！"],
