@@ -2,6 +2,30 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 106（2026-12-21）— **3年（L401〜L600）の 先生の 声の しらせ（[tts]）を なおし、声を 72 文 つくった・ループ 105 の 字幕の まちがい 7 こを もどした（本番は まだ）**
+
+C: の あき 1.8 GB（はじめ）→ 1.7 GB。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103〜105 と おなじ）。
+`.tmp/tts105.mjs 401 600` → 3年の [tts] しらせ 89（say 72 ＋ 字幕 17）。`.tmp/fix106.mjs 401 600 --apply`（fix105 と おなじ しくみ・OVERRIDE は L547／L599）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **fix105／fix106 が 日本語の 字幕（subtitleJa）の なかの 英語も かえた**（「between the big tree the word and the small tree」「The word Let's で」「That question は」「E R だよ」・L5x の must, land… が きえた）| ループ 105: W05・W10〜W12 の 7 こ・ループ 106: 8 こ | 高（画面に でる まちがい） | もどした（`.tmp/fix106b.mjs`・`fix106c.mjs`）。L598 だけ「Hello, everyone。」。tests/loop106 で みはる |
+| 2 | **日本語の なかの ed／er／est／st／ew**（エド・ためらいの アー・エスト・ストリート・Ew!）| L451〜L453・L464・L511〜L513・L531〜L540 | 高（3年の 文法の まんなか） | E D・e r・e s t・E W に |
+| 3 | **kw／skw**（もじ K-W と よむ）| L556〜L570（9）| 高（フォニックス） | kwuh／skwuh |
+| 4 | **singed／swimmed の じょうだん**（singed は「こげた」の ほんとうの ことば）| L456・L458 | 中 | We never add E D to sing or swim |
+| 5 | **I'm... ing・The... are... ing**（ing だけ よむ）| L430・L449・L450 | 中 | れいぶん（I'm eating. Two friends are dancing.）|
+| 6 | **せりふの ぬし**（ハルの せりふの あとに エマの こたえ）| L413・L581・L584・L585 | 中 | I say,・Kiko looks around and says, |
+| 7 | **Then links／Put are at the front／use it／Put and**（ことばの 名前が 文に とけこむ）| L403・L424・L428・L429・L441 | 中 | The word then・the word are など |
+| 8 | **きごう・もじ**（～・〜・人・Zzz・Creeeak・Hel-lo・Ts／Ns／Ps・Id・Live の よみ）| L432・L450・L453・L468・L471・L498・L532・L539・L547・L565・L592・L598・L599 | 中 | なおした（Live show・T's・An id sound・Snore, snore など）|
+| 9 | 声: 72 文 | .data/tts | — | `tts:generate -- --reserve 20000`（ElevenLabs 4,880 クレジット・失敗 0）。`loop24-voice-audit --since 2026-12-20T18:30` よめない 0・`.tmp/audit106.mjs` 72 こ 0。のこり（記録の 計算）**212,363** |
+| 10 | のこり: 4〜6年の [tts] しらせ（4年 86・5年 159・6年 117）| — | — | つぎは 4年（L601〜L800）。fix106 は もう 日本語の 字幕を かえない |
+
+テスト: tests/loop106.test.ts（5）。
+
+### つぎの ループの さいしょに する こと
+- C: の あきが 4 GB いじょう なら `npm run check:all` → とおったら `npm run deploy:lean`（ループ 103 の src・ループ 104〜106 の 声）→ verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 93,131,329,452,511,556`。
+- ディスク まちの あいだは 4年: `node .tmp/tts105.mjs 601 800 - .tmp/tts107-g4.txt` → `.tmp/fix106.mjs 601 800`（もう subtitleEn だけ かえる・OVERRIDE を 4年 ように かきかえる）。
+
 ## ループ 105（2026-12-21）— **1・2年（L1〜L400）の 先生の 声の しらせ（[tts]）を なおし、声を 218 文 つくった（本番は まだ）**
 
 C: の あき 2.0 GB（はじめ）→ 1.8 GB。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった（ループ 103・104 と おなじ）。

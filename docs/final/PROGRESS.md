@@ -3173,3 +3173,25 @@
 
 ### ほか
 - けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。
+
+## 2026-12-21 改善ループ 106（**3年の 先生の 声の しらせ〈[tts]〉を なおし、声を 72 文 つくった・ループ 105 の 字幕の まちがいを もどした・本番は まだ**）
+
+### どこまで できたか
+- C: の あき: はじめ 1.8 GB → おわり 1.4 GB（ほかの アプリ。わたしは けして いない）。4 GB 未満 なので ビルド・QA・check:all・デプロイは しなかった。**本番は ループ 102 の まま**（ループ 103 の isDbUp の なおし・ループ 104〜106 の 声は check:all まち）。
+- 3年（L401〜L600）の [tts] しらせ 89（say 72 ＋ 字幕 17）: `node .tmp/tts105.mjs 401 600 - .tmp/tts106-g3.txt` → `.tmp/fix106.mjs 401 600 --apply`（fix105 と おなじ。OVERRIDE は L547 の Er at the end → E R・L599 の a／k／y／i → 大文字）。72 こ ぜんぶ あてた（SKIP 0）。
+  - 日本語の なかの ed／er／est／st／ew → E D・e r・e s t・E W、kw／skw → kwuh／skwuh、singed／swimmed → We never add E D to sing、I'm... ing → I'm eating.、せりふの ぬし（I say,）、～・〜・人・Zzz・Creeeak・Hel-lo・Ts／Ns／Ps・Id・Live など。
+- **見つけた まちがい（道具）**: fix105／fix106 は say で かわった 英語が subtitleJa に あると そこも かえて いた → 日本語の 字幕に「between the big tree the word and the small tree」「The word Let's で」「That question は」など。ループ 106 の 8 こは `.tmp/fix106b.mjs`（HEAD の subtitleJa に もどす・L598 だけ Hello, everyone。）、ループ 105 の 7 こは `.tmp/fix106c.mjs`（W05 の must、land、pump、vest。が きえて いた のも もどした）。fix106 は もう subtitleEn だけ かえる。
+- stickers:index・phrasebook:doc（かわり なし）。
+- 声: `tts:generate -- --reserve 20000` **72 文**（ElevenLabs の character-cost 4,880・失敗 0）→ のこり（記録の 計算）**212,363**。`loop24-voice-audit --since 2026-12-20T18:30` よめない 0・`.tmp/audit106.mjs` 72 こ 無音・ながさ・音われ 0。
+
+### たしかめた こと
+- tests/loop106.test.ts（5）。tsc OK・vitest **221 ファイル・4,706／4,706 PASS**（`.tmp/vt105.mjs` で 4 つに わけて。shard 4 は 0xC0000005 → `--maxWorkers=1` で 53 ファイル PASS）。
+- QA・check:all・verify:prod は していない（ディスク）。
+
+### のこり（つぎの ループの さいしょに）
+- C: の あきが 4 GB いじょう なら `npm run check:all` → `npm run deploy:lean` → verify:prod・`node .tmp/burst103.mjs 12`・`loop19-prod-voice --lessons 93,131,329,452,511,556`。
+- ディスク まちの あいだは 4年（`node .tmp/tts105.mjs 601 800 - .tmp/tts107-g4.txt` → `.tmp/fix106.mjs 601 800`、OVERRIDE を かきかえる）。
+- WebKit の 無音の じゅんび（data: の WAV）は iPhone の 報告まち。
+
+### ほか
+- けした もの: なし。サーバー: 立てて いない（vitest・tsc・声づくり だけ）。
