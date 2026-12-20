@@ -40,7 +40,7 @@ describe("1年の クイズ・こたえの 声（ループ 101）", () => {
   it("英語の 中の 〜 と 大文字 NA が ない", () => {
     expect(say(18)[18]).toContain("Do you like bananas?");
     expect(say(29)[1]).toContain("A cookie, please.");
-    expect(say(137)[8]).toContain("It's lunch time.");
+    expect(say(137)[8]).toContain("It's bath time.");
     expect(say(18)[2]).not.toContain(" NA ");
   });
 });

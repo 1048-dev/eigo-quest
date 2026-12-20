@@ -3,7 +3,7 @@
 - 日付: 2026-12-20
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
 - しらべた 文字列: 198475（1747 ユニット）
-- 結果: **error 0 / warn 523 / info 713**
+- 結果: **error 1 / warn 523 / info 713**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -15,6 +15,7 @@
 | inconsistent-form | 0 | 46 | 0 |
 | lets-overuse | 0 | 0 | 450 |
 | near-duplicate | 0 | 0 | 33 |
+| phrasebook | 1 | 0 | 0 |
 | please-command | 0 | 0 | 18 |
 | punctuation | 0 | 321 | 0 |
 | sentence-length | 0 | 58 | 0 |
@@ -51,6 +52,10 @@
   > Look at the sloth. It's small. It's slow. / No! It's small. Very, very small!
 - **info** stiff-phrase `teacher.segments[7].slide.items[1]` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > No! It's small. Very, very small!
+
+### L0137 — It's Breakfast Time!
+- **error** phrasebook `teacher.segments[8].say` — [spelling] "lunch time" (house style (one spelling)) → lunchtime  
+  > Here's the point. It's lunch time. の ように「〜の じかん」。breakfast、lunch、bath を いれかえるだけ。じこくの It's seven o'clock. と いっしょに いうと もっと いいね。
 
 ### L0194 — My Favorite Subject
 - **info** contraction `conversation.lines[4].en` — "is not" → "isn't"?
