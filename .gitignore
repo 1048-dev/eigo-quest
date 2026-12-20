@@ -40,3 +40,6 @@ docs/run9/screens/
 /tts-packs/
 # run15 E: 本番の 確認の スクリーンショット（npm run verify:prod が 毎回 つくる・約 20 MB）
 /docs/run15/screens/prod/
+# 改善ループ 116: エマの うごきの 生の 絵（scripts/art-generate.ts --run motion）。state.json（120 回の 記録）だけ git に
+.motion-art/raw/
+.motion-art/rejects/
