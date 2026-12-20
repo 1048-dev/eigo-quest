@@ -7,6 +7,7 @@ import { LESSONS } from "@/lib/curriculum";
 import { NAME_SLOT, buildRolePlay, spokenSlotModel } from "@/lib/conversation/roleplay";
 import { conversationTtsLines, pickConversationPartner } from "@/lib/conversation/engine";
 import { speechSentences } from "@/lib/speech/voice";
+import { speakTtsText } from "@/lib/speech/ttsKey";
 import { readFileSync } from "node:fs";
 
 describe("〇〇 の お手本の 声", () => {
@@ -43,6 +44,13 @@ describe("〇〇 の お手本の 声", () => {
       }
     }
     expect(n).toBeGreaterThan(400);
+  });
+
+  it("ハイフンの つづり・Zzz は 先生の 声と おなじ よみ（字幕は かわらない）", () => {
+    expect(speakTtsText("Thank you! My name is Riko. R-I-K-O. I like swimming.", "en")).toBe("Thank you! My name is Riko. R, I, K, O. I like swimming.");
+    expect(speakTtsText("Zzz... Me too!", "en")).toBe("Snore, snore. Me too!");
+    expect(speakTtsText("It's Sunday! Sleep in! Zzz...", "en")).toBe("It's Sunday! Sleep in! Snore, snore.");
+    expect(speakTtsText("tug-of-war T-shirt", "en")).toBe("tug-of-war T-shirt");
   });
 
   it("画面の 🔊 と だまった ときの お手本も おなじ 関数", () => {

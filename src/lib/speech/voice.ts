@@ -143,6 +143,10 @@ export function cleanForSpeech(text: string, lang: "en" | "ja" = "en"): string {
     // 改善ループ 1（内容レビューの BACKLOG）: ト書き「(whispering)」は 読まない。「…, pause here, …」は 声に せず 本当に 間を あける（文を 区切る）
     t = t.replace(/(^|[\s"“])\((?:whispering|whispers|surprised|sad|happy|laughing|laughs|sighs|shouting|quietly|softly|excited)\)\s*/gi, "$1")
       .replace(/,\s*pause here\s*,\s*/gi, ". ");
+    // 改善ループ 110: 先生の 声（ループ 107〜109）と おなじ よみに。ハイフンの つづり「K-I-K-O」→「K, I, K, O」、
+    // ねむる おと「Zzz...」→「Snore, snore.」（字幕・画面の 文は そのまま）
+    t = t.replace(/\b[A-Z](?:-[A-Z]){2,}\b/g, (m) => m.split("-").join(", "))
+      .replace(/\bZz+\b(?:\.{2,}|…|\.)?/g, "Snore, snore.");
   }
   return stripSymbols(stripStressMarkup(t))
     .replace(/[～〜]+/g, pause)
