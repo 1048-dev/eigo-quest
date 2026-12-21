@@ -1,13 +1,16 @@
 # check:all レポート（さいごの 実行）
 
-- 日時: 2026-12-21T20:12:47.272Z
-- コミット: 2e091c1 改善ループ 124: QA 74/74（1 回めで）（コミット前の 変更あり）
-- コマンド: `npm run check:all -- --only e2e`
-- けっか: **PASS**（1 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 40m17s
+- 日時: 2026-12-21T21:37:58.167Z
+- コミット: e78caf4 改善ループ 125: スピードリスニングの はやさの ことば・アリーナ／ランキングの ことば・ちからだめしの はじめ・図鑑の ながさ など（10（コミット前の 変更あり）
+- コマンド: `npm run check:all -- --only english-lint,tsc,build,bundle`
+- けっか: **PASS**（4 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 10m36s
 
 | # | name | result | count | time | note |
 |---|---|---|---|---|---|
-| 1 | E2E（本物の DB・Phase 4） | ✅ PASS | worlds 40/40・checks 345 OK / 0 NG・2219s | 40m12s |  |
+| 1 | english:lint（ぜんぶ） | ✅ PASS | 198665 strings / 1756 units・error 0 warn 527 info 713 | 25s |  |
+| 2 | tsc | ✅ PASS | 0 errors | 29s |  |
+| 3 | next build | ✅ PASS | 102 routes | 9m33s |  |
+| 4 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 204/230 kB・/lesson/[lessonNo] 218/230 kB | 4s |  |
 
 ## JS の 大きさ（First Load JS）
 
