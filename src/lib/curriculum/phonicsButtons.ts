@@ -95,7 +95,8 @@ export function focusExampleWord(focus: string, words: readonly string[] = []): 
  * 文字数で 大きさと 字間を へらし、それでも 入らない ときは ことばの とちゅうで おりかえす（はみ出さない）。
  */
 export function phonicsWordClass(word: string): string {
-  const letters = word.replace(/\s+/g, "").length;
+  // 改善ループ 120: m・w は はばが ひろい（320px で moth が「mot / h」の 2 行に なった）
+  const letters = word.replace(/\s+/g, "").length + (word.match(/[mw]/gi)?.length ?? 0) * 0.6;
   const phrase = /\s/.test(word.trim());
   const size = phrase
     ? "text-lg tracking-normal"

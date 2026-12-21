@@ -370,9 +370,8 @@ input, textarea { color: inherit; }
 .emma-pblink { opacity: 0; animation: emma-pblink 9.6s linear infinite; animation-delay: -1.3s; }
 @media (prefers-reduced-motion: reduce) { .emma-psway, .emma-talk, .emma-phop { animation: none; } .emma-pblink { animation: none; opacity: 0; } }
 /* 改善ループ 117: フォニックスの 口の カード（2 コマ: ふつうの 口 → その 音の 口。2.8 秒で くりかえし）。うごきを へらす 設定では 2 コマめ だけ */
-@keyframes mouthcard-from { 0%, 30% { opacity: 1 } 40%, 92% { opacity: 0 } 100% { opacity: 1 } }
+/* 改善ループ 120: 1 コマめは いつも 下に 出して おき、2 コマめ だけ かさねる（まえは 入れかわる とちゅうで うしろの くらい 色が すけた） */
 @keyframes mouthcard-to { 0%, 30% { opacity: 0 } 40%, 92% { opacity: 1 } 100% { opacity: 0 } }
-.mouthcard-from { animation: mouthcard-from 2.8s ease-in-out infinite; }
 .mouthcard-to { animation: mouthcard-to 2.8s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .mouthcard-from { animation: none; opacity: 0; } .mouthcard-to { animation: none; opacity: 1; } }
 .font-chalk { text-shadow: 0 0 1px rgba(255,255,255,.35), 0 1px 0 rgba(0,0,0,.3); letter-spacing: .01em; }

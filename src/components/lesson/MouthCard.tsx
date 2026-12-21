@@ -43,10 +43,10 @@ export function SideMouth({ v, labels = false }: { v: SideView; labels?: boolean
       <ellipse cx={lipX} cy={upY} rx={4.6 + r * 1.2} ry={UP_RY} fill={LIP} stroke="#b4535c" strokeWidth={0.6} />
       <ellipse cx={lowX} cy={lowY} rx={4.9 + r * 1} ry={LOW_RY} fill={LIP} stroke="#b4535c" strokeWidth={0.6} />
       {labels && (
-        <g fontSize="7" fontWeight={800} fill="#21423a">
-          <text x={bx - 16} y={by + 14}>した</text>
-          <text x="78" y="46">は</text>
-          <text x="118" y={Math.min(112, lowY + 13)} textAnchor="end">くちびる</text>
+        <g fontSize="11" fontWeight={800} fill="#21423a" stroke="#fff" strokeWidth={2.4} strokeLinejoin="round" paintOrder="stroke">
+          <text x={bx - 20} y={by + 17}>した</text>
+          <text x="76" y="46">は</text>
+          <text x="119" y={Math.min(114, lowY + 18)} textAnchor="end">くちびる</text>
         </g>
       )}
     </svg>
@@ -61,7 +61,7 @@ export function MouthCard({ card }: { card: Card }) {
       <figcaption className="mb-2 flex flex-wrap items-baseline gap-x-2">
         <span className="text-2xl font-black text-[var(--accent)]">{card.label}</span>
         <span className="text-sm font-bold text-[var(--ink-2)]">{card.example}</span>
-        <span className="rounded-full bg-[var(--bg)] px-2 py-0.5 text-xs font-black">{card.voiced ? "🗣️ こえを だす" : "💨 いきだけ"}</span>
+        <span className="rounded-full bg-[var(--bg)] px-2 py-0.5 text-xs font-black">{card.voiced ? "🎵 こえを だす" : "💨 いきだけ"}</span>
       </figcaption>
       <div className="grid grid-cols-2 gap-2">
         <div className="relative aspect-square overflow-hidden rounded-xl">

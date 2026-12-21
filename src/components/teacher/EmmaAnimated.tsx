@@ -217,6 +217,15 @@ const StaticBack = memo(function StaticBack() {
 });
 
 /**
+ * 改善ループ 120: あたらしい 絵が よめるまで のこして おく ポーズ。いまの 絵が まだ よめて いない うちに また ポーズが かわったら、
+ * その まえの（よめて いる）絵を のこす。まえは「よめて いない 絵」を のこし、エマ先生が きえて いた（L1 の 2 つめの パートで 見つけた）。
+ */
+export function emmaPrevPose(shown: { cur: EmmaPhotoPose; prev?: EmmaPhotoPose }, next: EmmaPhotoPose, loaded: ReadonlySet<string>): EmmaPhotoPose | undefined {
+  if (next === shown.cur) return shown.prev;
+  return loaded.has(shown.cur) || !shown.prev ? shown.cur : shown.prev;
+}
+
+/**
  * run17: 3DCG 風の 絵の エマ先生。いまの ポーズの 絵を ふわっと 出す。
  * 改善ループ 116: ポーズは 23 まい（lib/teacher/emmaPose.ts が ばめんで えらぶ・つづけて おなじ ポーズに しない）。
  *   よみこむ のは いまの 絵と まえの 絵だけ（あたらしい 絵が よめるまで まえの 絵を 出して おく）。
@@ -242,11 +251,15 @@ export function EmmaPhoto({ gesture, pool, seed = 0, talking = false, getViseme,
   const poolKey = `${p.join(",")}|${seed}`;
   // いま 出す ポーズと まえの ポーズ（あたらしい 絵が よめるまで まえの 絵を のこす・つづけて おなじ ポーズに しない）
   const [shown, setShown] = useState<{ cur: EmmaPhotoPose; prev?: EmmaPhotoPose; key: string }>(() => ({ cur: pickEmmaPose(p, seed), key: poolKey }));
+  const [loaded, setLoaded] = useState<ReadonlySet<string>>(() => new Set());
   if (shown.key !== poolKey) {
     const next = pickEmmaPose(p, seed, shown.cur);
-    setShown({ cur: next, prev: next === shown.cur ? shown.prev : shown.cur, key: poolKey });
+    const prev = emmaPrevPose(shown, next, loaded);
+    setShown({ cur: next, prev, key: poolKey });
+    // 画面から はずした 絵は、つぎに 出す とき もういちど よむ（よめた しるしも けす。のこすと よめる まえに 出して きえる）
+    const mounted = [shown.cur, shown.prev];
+    setLoaded((l) => new Set([...l].filter((k) => mounted.includes(k as EmmaPhotoPose) && (k === next || k === prev))));
   }
-  const [loaded, setLoaded] = useState<ReadonlySet<string>>(() => new Set());
   const markLoaded = (k: string) => setLoaded((s) => (s.has(k) ? s : new Set(s).add(k)));
   const srcOf = (k: EmmaPhotoPose) => emmaPoseSrc(k) ?? emmaPoseSrc(EMMA_POSE_FALLBACK[k]) ?? emmaSrc("rest")!;
   // まえの 絵が ない（さいしょ）ときは すぐ 出す
@@ -258,7 +271,7 @@ export function EmmaPhoto({ gesture, pool, seed = 0, talking = false, getViseme,
     <div
       className="absolute inset-0 overflow-hidden"
       // 下の ふち（ひざの あたり）で ぷつっと 切れない ように うすく ぼかす
-      style={{ maskImage: "linear-gradient(180deg, #000 80%, transparent 100%)", WebkitMaskImage: "linear-gradient(180deg, #000 80%, transparent 100%)" }}
+      style={{ maskImage: "linear-gradient(180deg, #000 92%, transparent 100%)", WebkitMaskImage: "linear-gradient(180deg, #000 92%, transparent 100%)" }}
       role="img" aria-label={label} data-gesture={gesture} data-pose={shown.cur} data-art="photo"
     >
       <div className="emma-breathe absolute inset-0" style={{ transformOrigin: "50% 100%" }}>

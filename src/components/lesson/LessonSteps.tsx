@@ -208,6 +208,7 @@ export function ListenPicks({ items, picks, onDone, initial }: { items: Learning
   const [k, setK] = useState(initial?.index ?? 0);
   const [logs, setLogs] = useState<AnswerLog[]>([]);
   const [res, setRes] = useState<{ ok: boolean } | null>(null);
+  const resRef = useShowWhen<HTMLDivElement>(!!res);
   const p = picks[k];
   const say = (id: string, text: string) => void playItemAudio(audioKeyOf(id), text);
   // 改善ループ 20: つぎの ことばの 音を さきに とる（3G でも カードが 出たら すぐ 声）
@@ -243,7 +244,7 @@ export function ListenPicks({ items, picks, onDone, initial }: { items: Learning
               </div>
             ))}
           </div>
-          {res && <div className="mt-2 flex items-center gap-3"><EmmaReact ok={res.ok} seed={k} size={56} /><p className={`font-bold ${res.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{res.ok ? "⭕ せいかい！" : "❌ おしい！ みどりの わくが こたえだよ。もういちど きいてみよう"}</p></div>}
+          {res && <div ref={resRef} className="mt-2 flex scroll-mb-20 items-center gap-3"><EmmaReact ok={res.ok} seed={k} size={56} /><p className={`font-bold ${res.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{res.ok ? "⭕ せいかい！" : "❌ おしい！ みどりの わくが こたえだよ。もういちど きいてみよう"}</p></div>}
           {res && k + 1 < picks.length && <button className="btn mt-3 w-full bg-[var(--surface)]" onClick={() => { setK(k + 1); setRes(null); }}>つぎ</button>}
         </div>
       )}
@@ -377,6 +378,8 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
   const [qi, setQi] = useState(initial?.index ?? 0);
   const [flash, setFlash] = useState<{ ok: boolean; explain: string } | null>(null);
   const [correct, setCorrect] = useState(0);
+  const goOnBtn = useShowWhen<HTMLButtonElement>(!!flash && !flash.ok);
+  const top = useBackToTop<HTMLDivElement>(qi);
   const q = questions[qi];
   // 改善ループ 7:「しつもんへ」を おしても 文章の 声が さいごまで つづき、しつもんの 声と かさなって いた
   const turn = useRef(0);
@@ -457,7 +460,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
     arm();
   };
   return (
-    <div className="card p-5">
+    <div ref={top} className="card scroll-mt-2 p-5">
       <EmmaReactPreload seed={qi} />
       <p className="text-sm font-bold text-[var(--ink-2)]">しつもん {qi + 1} / {questions.length}</p>
       <p className="mt-1 text-lg font-black">{q.promptJa}</p>
@@ -469,7 +472,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
         ))}
       </div>
       {flash && <div className="mt-3 flex items-center justify-center gap-3"><EmmaReact ok={flash.ok} seed={qi} /><p className={`min-w-0 font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p></div>}
-      {flash && !flash.ok && <button type="button" className="btn btn-primary mt-3 w-full" onClick={() => goOn.current?.()}>わかった ▶</button>}
+      {flash && !flash.ok && <button ref={goOnBtn} type="button" className="btn btn-primary mt-3 w-full scroll-mb-4" onClick={() => goOn.current?.()}>わかった ▶</button>}
     </div>
   );
 }
@@ -483,6 +486,22 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
  */
 export const wrongReadMs = (text: string): number => Math.min(10_000, Math.max(4000, 2000 + [...text].length * 150));
 
+/**
+ * 改善ループ 120: こたえた あとの せつめい（❌）と「わかった」が スマホの 画面の 下に かくれて いた → 見える ところまで だけ うごかす
+ *（まちがいの れんしゅう〈WrongPractice〉と おなじ）。ref を つけた ものが 出た とき 1 回。
+ */
+function useShowWhen<T extends HTMLElement>(on: boolean) {
+  const ref = useRef<T>(null);
+  useEffect(() => { if (on) ref.current?.scrollIntoView?.({ block: "nearest" }); }, [on]);
+  return ref;
+}
+/** つぎの 問題に なった とき、上が かくれて いたら 問題の はじめへ もどす */
+function useBackToTop<T extends HTMLElement>(index: number) {
+  const ref = useRef<T>(null);
+  useEffect(() => { const el = ref.current; if (index > 0 && el && el.getBoundingClientRect().top < 0) el.scrollIntoView?.({ block: "start" }); }, [index]);
+  return ref;
+}
+
 export interface QuizRunInitial { index?: number; flash?: { ok: boolean; explain: string } }
 /** onAnswer: FINAL 5 の クイズショーの ⭐・たからばこ 用（こたえる たびに よぶ。合否には かかわらない） */
 export function QuizRun({ questions, title, onDone, initial, onAnswer }: { questions: Question[]; title?: string; onDone: (logs: AnswerLog[], score: number) => void; initial?: QuizRunInitial; onAnswer?: (ok: boolean, index: number) => void }) {
@@ -493,6 +512,8 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
   // 改善ループ 3: おなじ 問題の あいだは おなじ もの（かくたびに つくりなおすと、こたえた しゅんかんに 声が もういちど はじまり、つぎの 問題に かさなる）
   const shown = useMemo(() => toPublic(q), [q]);
   // run15: 1 問に 1 回だけ。時間切れと タップが ほぼ 同時だと flash（state）が まだ 古くて 2 回 こたえた ことに なっていた
+  const goOnBtn = useShowWhen<HTMLButtonElement>(!!flash && !flash.ok);
+  const top = useBackToTop<HTMLDivElement>(i);
   const answeredIndex = useRef(-1);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const goOn = useRef<(() => void) | null>(null);
@@ -533,12 +554,12 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
   };
 
   return (
-    <div>
+    <div ref={top} className="scroll-mt-2">
       {title && <p className="mb-2 text-center font-black">{title}</p>}
       <EmmaReactPreload seed={i} />
       <QuestionView key={q.id} q={shown} onAnswer={answer} disabled={!!flash} reveal={flash && !flash.ok ? q.answer : undefined} e2eAnswer={process.env.E2E === "1" ? q.answer : undefined} />
-      {flash && <div className="card mt-3 flex items-center justify-center gap-3 p-3"><EmmaReact ok={flash.ok} seed={i} /><p data-quiz-flash className={`min-w-0 font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p></div>}
-      {flash && !flash.ok && <button type="button" className="btn btn-primary mt-3 w-full" onClick={() => goOn.current?.()} data-testid="quiz-go-on">わかった ▶</button>}
+      {flash && <div className={`card mt-3 flex items-center justify-center gap-3 p-3 ${flash.ok ? "sticky bottom-3 z-10" : ""}`}><EmmaReact ok={flash.ok} seed={i} /><p data-quiz-flash className={`min-w-0 font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p></div>}
+      {flash && !flash.ok && <button ref={goOnBtn} type="button" className="btn btn-primary mt-3 w-full scroll-mb-4" onClick={() => goOn.current?.()} data-testid="quiz-go-on">わかった ▶</button>}
     </div>
   );
 }

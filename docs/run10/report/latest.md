@@ -1,24 +1,22 @@
 # check:all レポート（さいごの 実行）
 
-- 日時: 2026-12-21T02:28:35.176Z
-- コミット: 53db9fc 改善ループ 119: クイズの ⭕／❌ の 文に data-quiz-flash → E2E・prod-verify の ロボットが また 数え（コミット前の 変更あり）
-- コマンド: `npm run check:all -- --only a11y,kana-ui,xbrowser,links,bundle`
-- けっか: **FAIL**（4 PASS / 1 FAIL / 0 SKIP）・ぜんぶで 23m54s
+- 日時: 2026-12-21T04:07:09.483Z
+- コミット: 8d633bc final: 12-improve-119 (auto-save)（コミット前の 変更あり）
+- コマンド: `npm run check:all -- --only tsc,build,bundle`
+- けっか: **PASS**（3 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 9m38s
 
 | # | name | result | count | time | note |
 |---|---|---|---|---|---|
-| 1 | アクセシビリティ（axe） | ✅ PASS | 29 pages・critical/serious 0・moderate/minor 0 | 5m19s |  |
-| 2 | 小1〜2 の 画面に 漢字が ない（run20 D） | ✅ PASS | 45 screens・kanji 0・errors 0・L500 ok | 2m31s |  |
-| 3 | ちがう ブラウザ（WebKit・Firefox） | ✅ PASS | 14 scenarios・fail 0（webkit,firefox） | 12m47s |  |
-| 4 | 内部リンク | ✅ PASS | 4242 URLs（画面 32）・broken 0・crawl errors 0 | 3m04s |  |
-| 5 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ❌ FAIL | /map 204/230 kB・/lesson/[lessonNo] 235/230 kB | 3s | 終了コード 1: ✖ /lesson/[lessonNo]: 235 kB / 予算 230 kB |
+| 1 | tsc | ✅ PASS | 0 errors | 26s |  |
+| 2 | next build | ✅ PASS | 102 routes | 9m04s |  |
+| 3 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 204/230 kB・/lesson/[lessonNo] 217/230 kB | 4s |  |
 
 ## JS の 大きさ（First Load JS）
 
 | ページ | First Load JS | 予算 |
 |---|---|---|
 | /map | 204 kB | 230 kB ✅ |
-| /lesson/[lessonNo] | 235 kB | 230 kB ❌ |
+| /lesson/[lessonNo] | 217 kB | 230 kB ✅ |
 
 ## くわしい レポート
 
