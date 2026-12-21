@@ -273,7 +273,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
       <OfflineNote show={offline} />
       <Link href="/map" className="-my-2 inline-flex min-h-10 items-center text-sm font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
       <div className="flex items-center justify-between">
-        <h1 className="rpg-title text-lg">{kind === "BOSS" ? "🏰 " : kind === "ARENA" ? "⚔️ " : "📝 "}{TITLES[kind]} {session.assessment.rangeStart === session.assessment.rangeEnd ? session.assessment.rangeEnd : `${session.assessment.rangeStart}〜${session.assessment.rangeEnd}`}</h1>
+        <h1 className="rpg-title text-lg">{kind === "BOSS" ? "🏰 " : kind === "ARENA" ? "⚔️ " : "📝 "}{TITLES[kind]} {/* 改善ループ 125: 「ふくしゅうクエスト 90」は 90 こめの クエストに 読めた → 1 つの レッスンなら「Lesson 90」 */}{session.assessment.rangeStart === session.assessment.rangeEnd ? <span className="whitespace-nowrap">Lesson {session.assessment.rangeEnd}</span> : `${session.assessment.rangeStart}〜${session.assessment.rangeEnd}`}</h1>
         <span className="shrink-0 whitespace-nowrap rounded-full border-2 border-[var(--gold)] bg-black/30 px-3 py-0.5 font-title text-[var(--volt)]">{idx + 1} / {session.questions.length}</span>
       </div>
       {kind === "BOSS" && <BossHp total={session.questions.length} answered={idx} />}

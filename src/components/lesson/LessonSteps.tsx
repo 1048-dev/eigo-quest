@@ -22,6 +22,8 @@ import type { TimelineLesson } from "@/lib/teacher/timeline";
 import type { TeacherPlace } from "@/components/teacher/VirtualClassroom";
 import { GradeResponseSchema } from "@/lib/api/contracts";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
+import { speedLabel } from "@/lib/curriculum/speedLabel";
+import { useKanaMode } from "@/lib/kana/KanaMode";
 import { ANSWER_MAX } from "@/lib/domain/clipAnswer";
 import { isAway, playUncut, whenBack } from "@/lib/device/away";
 import { retryImport } from "@/lib/device/freshPage";
@@ -568,11 +570,12 @@ export function SpeedListening({ rounds, onDone, initial }: { rounds: { rate: nu
   const [r, setR] = useState(initial?.round ?? 0);
   const [all, setAll] = useState<AnswerLog[]>([]);
   const [best, setBest] = useState(0);
+  const kana = useKanaMode();
   const round = rounds[r];
   return (
     <QuizRun
       key={r}
-      title={`⚡ スピードリスニング ラウンド${r + 1}：${round.rate}ばいそく`}
+      title={`⚡ スピードリスニング ラウンド${r + 1}：${speedLabel(round.rate, kana)}`}
       questions={round.questions}
       initial={r === (initial?.round ?? 0) ? initial?.quiz : undefined}
       onDone={(logs, score) => {

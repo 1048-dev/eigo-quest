@@ -41,6 +41,10 @@ const KIDS = [
   { key: "new5", nickname: "カイ", schoolGrade: 5, cleared: 12 },
   { key: "new3", nickname: "ノア", schoolGrade: 3, cleared: 29 },
   { key: "mid2b", nickname: "ルイ", schoolGrade: 2, cleared: 345 },
+  // 改善ループ 125: 6年の はじめの 2か月・4年の 3か月め・1年の 半年（--kids new6,new4,mid1c）
+  { key: "new6", nickname: "ハル", schoolGrade: 6, cleared: 45 },
+  { key: "new4", nickname: "コト", schoolGrade: 4, cleared: 90 },
+  { key: "mid1c", nickname: "ナギ", schoolGrade: 1, cleared: 180 },
 ].filter((k) => argOf("kids", "mid1,mid4,mid6")!.split(",").includes(k.key));
 const day = (off: number) => new Date(Date.now() + off * 86_400_000).toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
 let failures = 0;

@@ -37,6 +37,13 @@ const SECTION: Record<"listening" | "reading" | "speaking" | "writing", { icon: 
 };
 const ORDER = ["listening", "reading", "speaking", "writing"] as const;
 
+/** 改善ループ 125: 「（…）」を ひとかたまり（inline-block）に して、かっこの 中で 行が かわらない ように（ながい ときは かたまりの 中で おりかえす） */
+export function keepParens(text: string): ReactNode {
+  const parts = text.split(/(（[^（）]*）)/).filter(Boolean);
+  if (parts.length === 1) return text;
+  return parts.map((p, i) => (p.startsWith("（") ? <span key={i} className="inline-block">{p}</span> : p));
+}
+
 const emptyAnswers = (): YearlyAnswers => ({ choices: {}, speaking: {}, writingText: "", writingWords: [] });
 
 /** initial: はじめの 状態（npm run check:render が とちゅう・結果の 画面を サーバーで 描くため。ふだんは わたさない） */
@@ -149,7 +156,10 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
             <div className="flex items-end gap-3">
               <span className="lt-hide shrink-0"><StandingFigure id={test.character} pose="wave" height={120} /></span>
               <p className="flex-1 rounded-2xl bg-[var(--surface)] p-3 text-sm font-bold">
-                {k("1年で どれだけ のびたか、たしかめよう！ むずかしい 問題が あっても だいじょうぶ。わかる ところを ぜんぶ やってみてね。", "1ねんで どれだけ のびたか、たしかめよう！ むずかしい もんだいが あっても だいじょうぶ。わかる ところを ぜんぶ やってみてね。")}
+                {/* 改善ループ 125: はじめての 子（はじめて 2か月 など）に「1ねんで どれだけ のびたか」は あわない → いまの ちからを はかって、1年ごに くらべる */}
+                {last
+                  ? k("1年で どれだけ のびたか、たしかめよう！ むずかしい 問題が あっても だいじょうぶ。わかる ところを ぜんぶ やってみてね。", "1ねんで どれだけ のびたか、たしかめよう！ むずかしい もんだいが あっても だいじょうぶ。わかる ところを ぜんぶ やってみてね。")
+                  : k("いまの 力を たしかめよう！ 1年ごに もういちど うけると、どれだけ のびたか わかるよ。むずかしい 問題が あっても だいじょうぶ。わかる ところを ぜんぶ やってみてね。", "いまの ちからを たしかめよう！ 1ねんごに もういちど うけると、どれだけ のびたか わかるよ。むずかしい もんだいが あっても だいじょうぶ。わかる ところを ぜんぶ やってみてね。")}
               </p>
             </div>
             <ul className="lt-col-grid grid grid-cols-2 gap-2 text-sm">
@@ -157,7 +167,8 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
                 <li key={s} className="rounded-xl bg-black/25 p-2">
                   <span className="block font-black">{SECTION[s].icon} {SECTION[s].ja}</span>
                   <span className="block text-xs text-[var(--ink-2)]">
-                    {s === "listening" ? `${test.listening.length}もん・${spec.formatJa.listening}` : s === "reading" ? `${test.reading.length}もん・${spec.formatJa.reading}` : s === "speaking" ? spec.formatJa.speaking : spec.formatJa.writing}
+                    {/* 改善ループ 125: 「（🔊で／きける）」と かっこの 中で 切れた → かっこは ひとかたまり */}
+                    {keepParens(s === "listening" ? `${test.listening.length}もん・${spec.formatJa.listening}` : s === "reading" ? `${test.reading.length}もん・${spec.formatJa.reading}` : s === "speaking" ? spec.formatJa.speaking : spec.formatJa.writing)}
                   </span>
                 </li>
               ))}

@@ -85,7 +85,8 @@ export function ArenaList({ arenas, offline }: { arenas: MapResponse["arenas"]; 
           ▼ まえの アリーナも みる（あと {older.length}こ）
         </button>
       )}
-      {locked.length > 2 && <p className="text-center text-sm font-bold text-[var(--on-dark-2)]">🔒 ボスを たおすと、あと {locked.length - 2}この アリーナが ひらくよ</p>}
+      {/* 改善ループ 125: 「ボスを たおすと、あと 66この アリーナが ひらくよ」は 1 回で 66 こ ひらく ように 読めた → ボスの たびに ふえる と いう */}
+      {locked.length > 2 && <p className="text-center text-sm font-bold text-[var(--on-dark-2)]" data-testid="arena-more-later">🔒 この さきも ボスを たおす たびに アリーナが ふえるよ（ぜんぶで あと {locked.length - 2}こ）</p>}
     </div>
   );
 }

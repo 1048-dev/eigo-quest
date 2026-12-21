@@ -49,6 +49,8 @@ export default function RankingPage() {
           </li>
         ))}
         {rows === null && <li className="p-6 text-center text-[var(--ink-2)]" role="status">よみこみちゅう…</li>}
+        {/* 改善ループ 125: ほかの 子だけ のって いて、じぶんの 行が ない とき（こんしゅう まだ 0 コイン など）に なにも いわなかった */}
+        {!!rows?.length && !offline && !rows.some((r) => r.isMe) && <li className="p-4 text-center text-sm font-bold text-[var(--ink-2)]" data-testid="ranking-not-me">{metric === "coins" ? k("今週 レッスンを クリアして コインを あつめると、きみの 名前も のるよ！", "こんしゅう レッスンを クリアして コインを あつめると、きみの なまえも のるよ！") : k("毎日 つづけると、きみの 名前も のるよ！", "まいにち つづけると、きみの なまえも のるよ！")}</li>}
         {rows?.length === 0 && <li className="p-6 text-center text-[var(--ink-2)]">{offline ? "いまは みられないよ" : metric === "coins" ? k("今週 レッスンを クリアすると、ここに 名前が のるよ！", "こんしゅう レッスンを クリアすると、ここに なまえが のるよ！") : k("毎日 つづけると、ここに 名前が のるよ！", "まいにち つづけると、ここに なまえが のるよ！")}</li>}
       </ol>
     </div>

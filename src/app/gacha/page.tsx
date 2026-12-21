@@ -25,6 +25,8 @@ import { summonedLine } from "@/lib/game/companion";
 
 type Filter = "ALL" | Rarity;
 
+/** 改善ループ 125: はじめに 見せる「まだ であって いない」カードの 数（3 れつ × 3） */
+const UNKNOWN_PREVIEW = 9;
 const RATE_ROWS: Rarity[] = ["LEGENDARY", "EPIC", "RARE", "COMMON"];
 const pct = (n: number) => `${Math.round(n * 1000) / 10}%`;
 
@@ -37,6 +39,8 @@ export default function GachaPage() {
   const [loaded, setLoaded] = useState(false);
   const [filter, setFilter] = useState<Filter>("ALL");
   const [selected, setSelected] = useState<string | null>(null);
+  /** 改善ループ 125: はじめの 子は 100 まい ぜんぶ「？？？」で 11,000px → まだの モンスターは さいしょの 9 ひき だけ（おすと ぜんぶ） */
+  const [allUnknown, setAllUnknown] = useState(false);
   const k = useK();
   const kana = useKanaMode();
 
@@ -52,6 +56,12 @@ export default function GachaPage() {
   const ownedMap = useMemo(() => new Map((col.owned ?? []).map((o) => [o.id, o.count])), [col.owned]);
   const ownedCount = ownedMap.size;
   const list = useMemo(() => MONSTERS.filter((m) => filter === "ALL" || m.rarity === filter), [filter]);
+  const unknownTotal = list.filter((m) => !ownedMap.has(m.id)).length;
+  const shownList = useMemo(() => {
+    if (allUnknown) return list;
+    let unknown = 0;
+    return list.filter((m) => ownedMap.has(m.id) || unknown++ < UNKNOWN_PREVIEW);
+  }, [list, ownedMap, allUnknown]);
 
   const roll = async (useRareTicket: boolean) => {
     setMsg(null);
@@ -174,7 +184,7 @@ export default function GachaPage() {
           ))}
         </div>
         <ul className="mt-3 grid grid-cols-3 gap-2 sm:grid-cols-4">
-          {list.map((m) => {
+          {shownList.map((m) => {
             const count = ownedMap.get(m.id) ?? 0;
             return (
               <li key={m.id}>
@@ -186,6 +196,11 @@ export default function GachaPage() {
             );
           })}
         </ul>
+        {!allUnknown && unknownTotal > UNKNOWN_PREVIEW && (
+          <button type="button" className="btn btn-ghost mt-3 w-full py-3 text-sm" data-testid="dex-more" onClick={() => setAllUnknown(true)}>
+            ▼ まだ であって いない モンスターも みる（あと {unknownTotal - UNKNOWN_PREVIEW}ひき）
+          </button>
+        )}
       </section>
 
       {sel && (

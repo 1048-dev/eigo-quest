@@ -89,11 +89,12 @@ export default function DashboardPage() {
           <tbody>
             {SKILLS.map((s) => (
               <tr key={s} className="border-t-2 border-dashed border-[var(--parchment-edge)]">
-                <th className="py-2 text-left font-black">
+                {/* 改善ループ 125: 「がっこうの／テスト」と 2 行に なって その 行だけ 高かった → ことばは 1 行・ゲージを みじかく */}
+                <th className="whitespace-nowrap py-2 pr-2 text-left font-black">
                   <span className="mr-1 inline-block align-middle" aria-hidden><Portrait id={SKILL_BUDDY[s]} size={24} /></span>
                   {(kana ? SKILL_LABELS_KANA : SHORT)[s]}
                 </th>
-                <td className="w-2/5 py-2">
+                <td className="w-1/3 py-2">
                   <div className="rpg-gauge"><span style={{ width: `${scores[s] ?? 0}%`, ["--gauge" as string]: s === weakestSkill ? "var(--berry)" : "var(--accent)" }} /></div>
                 </td>
                 <td className="w-14 py-2 text-right font-black tabular-nums">{scores[s] ?? 0}%</td>

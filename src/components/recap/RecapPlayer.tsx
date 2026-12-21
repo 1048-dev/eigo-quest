@@ -281,7 +281,8 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
           {/* ホストのふきだし */}
           <div className={`mx-auto max-w-md rounded-2xl border-2 border-[#7a4e0c] bg-[#fff8e6] px-4 py-2 text-center text-base font-black text-[#2a1a03] shadow-md ${activeHost === "birimo" ? "mr-2" : "ml-2"}`}>
             <span className="mr-1 text-xs text-[#7a4e0c]" data-testid="recap-speaker">{label}</span>
-            {seg.sayJa.replace(/Lesson (\d)/g, "Lesson\u00a0$1")}
+            {/* 改善ループ 125: 「ワールド6／そうふくしゅう」と 題の 中で 切れた →「…」は ひとかたまり */}
+            {seg.sayJa.replace(/Lesson (\d)/g, "Lesson\u00a0$1").split(/(「[^「」]*」)/).filter(Boolean).map((p, i) => (p.startsWith("「") ? <span key={i} className="inline-block">{p}</span> : p))}
           </div>
 
           {/* まんなかのカード */}
@@ -305,7 +306,7 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
                 <p className="text-sm font-bold text-[var(--on-dark-2)]">{script.titleJa}</p>
                 <ul className="mt-2 flex flex-wrap justify-center gap-2" aria-label="きょうの ことば">
                   {seg.preview.map((p) => (
-                    <li key={p.en} className="flex w-16 flex-col items-center rounded-xl bg-white/10 px-1 py-1">
+                    <li key={p.en} className="flex min-w-16 flex-col items-center rounded-xl bg-white/10 px-2 py-1">
                       <span className="grid min-h-9 place-items-center text-3xl" aria-hidden><span className={emojiFit(p.emoji)}>{p.emoji}</span></span>
                       <span className="text-xs font-bold" lang="en">{p.en}</span>
                     </li>
