@@ -30,6 +30,8 @@ export function mount<P extends object>(component: (p: P) => unknown, props: P) 
     useCallback: (f: unknown) => f,
     useEffect: () => undefined,
     useLayoutEffect: () => undefined,
+    // 改善ループ 125: QuestionView が かなモードを 読む ように なった → provider の そと と おなじ（createContext の はじめの 値）
+    useContext: (ctx: { _currentValue?: unknown }) => ctx._currentValue,
   };
   const render = (): Node[] => {
     const before = internals.H;
