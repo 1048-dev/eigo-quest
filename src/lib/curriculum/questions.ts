@@ -570,8 +570,10 @@ function listenWordQuestion(item: LearningItemDef, rng: () => number): Pick<Ques
   const alike = (x: string) => /\s/.test(x) === /\s/.test(w) && x.length * 2 > w.length;
   const all = [...lesson, ...shuffle(words.filter((x) => !lesson.includes(x)), rng)];
   const others = [...all.filter(alike), ...all.filter((x) => !alike(x))].slice(0, 3);
-  return { promptJa: "きこえた ことばは どれ？ 🔊で きいて くらべよう", display: "🔊", choices: shuffle([w, ...others], rng).map((x) => ({ id: x, label: x, audio: x })), answer: w,
-    explanationJa: `きこえた ことばは「${w}」だよ。もういちど きいてみよう！` };
+  // 改善ループ 123: 選択肢が 文（"We're free!" shouted the friends.）でも「ことばは どれ？」だった（4年の 劇の ワールド）
+  const what = /\s/.test(w) && /[.?!]/.test(w) ? "ぶん" : "ことば";
+  return { promptJa: `きこえた ${what}は どれ？ 🔊で きいて くらべよう`, display: "🔊", choices: shuffle([w, ...others], rng).map((x) => ({ id: x, label: x, audio: x })), answer: w,
+    explanationJa: `きこえた ${what}は「${w}」だよ。もういちど きいてみよう！` };
 }
 
 /** 3・4年には ながい 英語（11もじ いじょうの ことば・ことばが 2つ いじょう。「play + ground」の わけかたは のぞく） */

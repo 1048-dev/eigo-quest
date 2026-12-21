@@ -160,7 +160,9 @@ function draftSegments(lesson: LessonDef, lim: typeof LIMITS, extraRounds: numbe
   const nonEmpty = <T extends { en: string }>(xs: readonly T[]) => xs.filter((x) => x.en.trim().length > 0);
 
   // オープニング（run19 P6: きょうの ことばの 絵を ならべる。🎬 だけの 画面に しない）
-  const preview = lesson.vocab.filter((v) => v.en.trim() && v.emoji).slice(0, 4).map((v) => ({ emoji: v.emoji!, en: v.en }));
+  // 改善ループ 123: おなじ 絵の ことば（👋 hello と 👋 goodbye）は 1つだけ（42 レッスンで おなじ 絵が ならんで いた）
+  const pictured = lesson.vocab.filter((v) => v.en.trim() && v.emoji);
+  const preview = pictured.filter((v, i) => pictured.findIndex((x) => x.emoji === v.emoji) === i).slice(0, 4).map((v) => ({ emoji: v.emoji!, en: v.en }));
   d.push(talk("intro", "haru", `きょうの まとめだよ！ Lesson ${lesson.lessonNo}「${lesson.titleJa}」`, { emoji: "🎬", preview }));
   d.push(talk("intro", "birimo", "ハルの あとに つづけて、こえに だして いってみよう！", { emoji: "📣" }));
 

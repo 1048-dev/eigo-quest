@@ -78,12 +78,13 @@ export function WeeklyPanel({ week, newWords }: { week: WeeklyDigestView; newWor
     <section className="mt-3 rounded-xl border border-[var(--gold)]/50 bg-black/25 p-3" aria-label="この1週間">
       <h4 className="text-sm font-black">この1週間</h4>
       <div className="mt-2"><WeekStrip week={week} /></div>
-      <p className="mt-2 text-sm">
+      {/* 改善ループ 123: 「・」が 行の はじめに きて いた → すきまで わける */}
+      <p className="mt-2 flex flex-wrap items-baseline gap-x-3 text-sm">
         <span className="whitespace-nowrap font-black">レッスン {week.lessonsThisWeek}回</span>
         {/* 改善ループ 58: 登録した ばかりの お子さまに「0回（先週と同じ）」と 出て いた */}
-        {week.lessonsThisWeek + week.lessonsLastWeek > 0 && <span className="whitespace-nowrap text-xs text-[var(--ink-2)]">（{trendJa(week.lessonsThisWeek, week.lessonsLastWeek)}）</span>}
-        <span className="whitespace-nowrap">・学習した日 <span className="font-black">{week.studyDaysThisWeek}日</span></span>
-        {week.testsPassedThisWeek > 0 && <span className="whitespace-nowrap">・合格したテスト <span className="font-black">{week.testsPassedThisWeek}</span></span>}
+        {week.lessonsThisWeek + week.lessonsLastWeek > 0 && <span className="whitespace-nowrap -ml-3 text-xs text-[var(--ink-2)]">（{trendJa(week.lessonsThisWeek, week.lessonsLastWeek)}）</span>}
+        <span className="whitespace-nowrap">学習した日 <span className="font-black">{week.studyDaysThisWeek}日</span></span>
+        {week.testsPassedThisWeek > 0 && <span className="whitespace-nowrap">合格したテスト <span className="font-black">{week.testsPassedThisWeek}</span></span>}
       </p>
       {newWords > 0 && <p className="mt-1 text-sm">おぼえた たんご <span className="font-black text-[var(--ok)] tabular-nums">+{newWords}こ</span></p>}
       {week.commentJa && <p className="mt-1 text-xs text-[var(--ink-2)]">{week.commentJa}</p>}
@@ -142,14 +143,14 @@ export function ReportLinks({ childId, reports, lineAvailable = false }: { child
         {reports.workbook && (
           <li>
             <a className={linkClass} href={reports.workbook.url} target="_blank" rel="noopener">
-              1か月ワークブック No.{reports.workbook.pack}（Lesson {reports.workbook.start}〜{reports.workbook.end}）
+              1か月ワークブック No.{reports.workbook.pack}<span className="whitespace-nowrap">（Lesson {reports.workbook.start}〜{reports.workbook.end}）</span>
             </a>
           </li>
         )}
         {reports.prevWorkbook && (
           <li>
             <a className={linkClass} href={reports.prevWorkbook.url} target="_blank" rel="noopener">
-              1か月ワークブック No.{reports.prevWorkbook.pack}（Lesson {reports.prevWorkbook.start}〜{reports.prevWorkbook.end}・復習用）
+              1か月ワークブック No.{reports.prevWorkbook.pack}<span className="whitespace-nowrap">（Lesson {reports.prevWorkbook.start}〜{reports.prevWorkbook.end}・復習用）</span>
             </a>
           </li>
         )}

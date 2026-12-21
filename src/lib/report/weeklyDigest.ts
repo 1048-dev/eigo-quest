@@ -192,7 +192,10 @@ export function buildWeeklyDigest(input: {
   const start = shiftDay(today, -(WEEK_DAYS - 1));
   const prevStart = shiftDay(today, -(WEEK_DAYS * 2 - 1));
   const inWeek = (d: string) => d >= start && d <= today;
-  const inPrev = (d: string) => d >= prevStart && d < start;
+  // 改善ループ 123: きょう まだ して いない あいだは、先週の おなじ ようびの 日も かぞえない（7日 と 6日を くらべて、
+  // 毎日 2回 する 子の 保護者にも 朝は いつも「先週より -2回」と 出て いた）
+  const prevEnd = [...completedLessons.values()].includes(today) ? start : shiftDay(start, -1);
+  const inPrev = (d: string) => d >= prevStart && d < prevEnd;
 
   const lessonCount = new Map<string, number>();
   const testCount = new Map<string, number>();

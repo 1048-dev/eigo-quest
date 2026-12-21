@@ -146,7 +146,7 @@ async function main() {
       await db.masterySnapshot.createMany({ data: Array.from({ length: 90 }, (_, i) => ({ userId: f.ids[0], date: day(i - 90), schoolTest: 50, phonics: 50, listening: 50, speaking: 50, vocabulary: 50, writing: 50, overall: 10 + i * 0.8, coverage: 5 })) });
       const h = (await get<{ history: { date: string }[] }>(f.page, "/api/dashboard")).body.history;
       await open(f.page, "/dashboard");
-      await f.page.getByText("ぜんぶの ちからの きろく").or(f.page.getByText("総合習得率のきろく")).first().scrollIntoViewIfNeeded({ timeout: 45_000 });
+      await f.page.getByText("ぜんぶの ちからの きろく").or(f.page.getByText("ぜんぶの力の きろく")).first().scrollIntoViewIfNeeded({ timeout: 45_000 });
       await shot(f.page, "graph");
       check("graph", h.some((x) => x.date === day(-1)) && h.at(-1)?.date === day(0) && h.length >= 30, `グラフの 日: ${h[0]?.date}〜${h.at(-2)?.date}・${h.at(-1)?.date}（${h.length}）／きのうは ${day(-1)}`);
       await f.ctx.close();

@@ -21,6 +21,7 @@ import { MonsterFigure } from "@/components/characters/MonsterArt";
 import { EmmaFace } from "@/components/lesson/EmmaFace";
 import { EMMA_SAYS_TURN_POOL, EmmaBust, emmaReactPose, EmmaReactPreload } from "@/components/lesson/EmmaReact";
 import { pickEmmaPose } from "@/lib/teacher/emmaPose";
+import { emojiFit } from "@/lib/game/stickers";
 import { Flashcards, QuizRun, type Done, type QuizRunInitial } from "@/components/lesson/LessonSteps";
 
 const NextBtn = ({ onClick, label = "つぎへ ▶" }: { onClick: () => void; label?: string }) => (
@@ -123,7 +124,7 @@ export function FindPictures({ items, findIds, onDone, initial }: { items: Learn
             <button key={it.id} type="button" onClick={() => tap(it)} aria-label={done ? `${it.text}（みつけた）` : "この え"}
               data-find={it.id === target.id ? "target" : "other"}
               className={`card grid aspect-square place-items-center text-5xl transition ${found === it.id ? "outline outline-4 outline-[var(--ok)]" : miss === it.id ? "opacity-40" : ""} ${hint && found !== it.id ? "outline outline-4 outline-[var(--coin)] glow" : ""}`}>
-              <span aria-hidden>{it.emoji}</span>
+              <span aria-hidden className={emojiFit(it.emoji ?? "")}>{it.emoji}</span>
               {done && <span className="text-xs font-black text-[var(--ok)]">⭕</span>}
             </button>
           );

@@ -49,7 +49,7 @@ export default function RankingPage() {
           </li>
         ))}
         {rows === null && <li className="p-6 text-center text-[var(--ink-2)]" role="status">よみこみちゅう…</li>}
-        {rows?.length === 0 && <li className="p-6 text-center text-[var(--ink-2)]">{offline ? "いまは みられないよ" : k("まだデータがありません", "まだ データが ないよ")}</li>}
+        {rows?.length === 0 && <li className="p-6 text-center text-[var(--ink-2)]">{offline ? "いまは みられないよ" : metric === "coins" ? k("今週 レッスンを クリアすると、ここに 名前が のるよ！", "こんしゅう レッスンを クリアすると、ここに なまえが のるよ！") : k("毎日 つづけると、ここに 名前が のるよ！", "まいにち つづけると、ここに なまえが のるよ！")}</li>}
       </ol>
     </div>
   );

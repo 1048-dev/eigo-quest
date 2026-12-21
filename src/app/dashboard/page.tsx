@@ -18,7 +18,7 @@ import { SKILLS, type Skill } from "@/lib/domain/types";
 import { arenaSurelyOpen, companionLine, OFFLINE_LINE } from "@/lib/game/companion";
 import type { CharacterId } from "@/lib/game/characters";
 
-const SHORT: Record<Skill, string> = { SCHOOL_TEST: "学校テスト", PHONICS: "フォニックス", LISTENING: "リスニング", SPEAKING: "発音", VOCABULARY: "語彙", WRITING: "筆記" };
+const SHORT: Record<Skill, string> = { SCHOOL_TEST: "学校テスト", PHONICS: "フォニックス", LISTENING: "リスニング", SPEAKING: "発音", VOCABULARY: "たんご", WRITING: "書く力" };
 /** run20 D: 小1・小2 */
 const SHORT_KANA: Record<Skill, string> = { SCHOOL_TEST: "がっこう", PHONICS: "フォニックス", LISTENING: "リスニング", SPEAKING: "はつおん", VOCABULARY: "たんご", WRITING: "もじ" };
 /** 6つの力それぞれの「担当キャラ」 */
@@ -105,7 +105,7 @@ export default function DashboardPage() {
 
       <section className="card rpg-rivets relative mt-12 p-4">
         <PeekMonster id="mon-037" place="top-right" />
-        <h2 className="font-title text-lg text-[var(--gold-dark)]">{k("総合習得率のきろく", "ぜんぶの ちからの きろく")}</h2>
+        <h2 className="font-title text-lg text-[var(--gold-dark)]">{k("ぜんぶの力の きろく", "ぜんぶの ちからの きろく")}</h2>
         <TrendLine points={history.map((h) => ({ date: h.date, value: h.overall }))} />
       </section>
 
@@ -122,7 +122,7 @@ export default function DashboardPage() {
             ))}
           </ul>
           <p className="mt-2 text-xs text-[var(--ink-2)]">{arenaSurelyOpen(d.lessonsCompleted)
-            ? k("復習アリーナでは、これらが優先的に出てくるよ。たおしてコインをゲット！", "ふくしゅうアリーナでは、これらが さきに でてくるよ。たおして コインを ゲット！")
+            ? k("復習アリーナでは、これらが 先に 出てくるよ。たおしてコインをゲット！", "ふくしゅうアリーナでは、これらが さきに でてくるよ。たおして コインを ゲット！")
             : k("まえのレッスンをもういちどやると、思い出せるよ。", "まえの レッスンを もういちど やると、おもいだせるよ。")}</p>
         </section>
       )}

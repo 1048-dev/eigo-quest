@@ -59,13 +59,13 @@ export function MasteryRadar({ axes }: { axes: Axis[] }) {
 export function TrendLine({ points, max = 100, unit = "%", label }: { points: { date: string; value: number }[]; max?: number; unit?: string; label?: string }) {
   const [hover, setHover] = useState<number | null>(null);
   const k = useK();
-  if (points.length < 2) return <p className="text-sm text-[var(--ink-2)]">{k("2日以上学習すると推移グラフが表示されます", "2にち いじょう べんきょう すると グラフが でるよ")}</p>;
+  if (points.length < 2) return <p className="text-sm text-[var(--ink-2)]">{k("2日以上 学習すると、グラフが出ます", "2にち いじょう べんきょう すると グラフが でるよ")}</p>;
   const W = 320, H = 120, pad = 24;
   const x = (i: number) => pad + (i * (W - pad * 2)) / (points.length - 1);
   const y = (v: number) => H - pad - (v / max) * (H - pad * 2);
   const d = points.map((p, i) => `${i ? "L" : "M"}${x(i)},${y(p.value)}`).join(" ");
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={label ?? k("総合習得率の推移", "ぜんぶの ちからの うつりかわり")}
+    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={label ?? k("ぜんぶの力の うつりかわり", "ぜんぶの ちからの うつりかわり")}
       onMouseLeave={() => setHover(null)}
       onMouseMove={(e) => {
         const r = (e.currentTarget as SVGSVGElement).getBoundingClientRect();

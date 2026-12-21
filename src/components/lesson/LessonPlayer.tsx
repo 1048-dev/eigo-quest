@@ -36,7 +36,7 @@ import { useKeepAwake } from "@/lib/device/away";
 import { VARIETY_LAST_LESSON } from "@/lib/curriculum/variety";
 import { prefetchSpeech } from "@/lib/speech/tts";
 import { stepFirstWords } from "@/lib/speech/stepFirstWords";
-import { loadStickers, toSticker, type Sticker } from "@/lib/game/stickers";
+import { emojiFit, loadStickers, toSticker, type Sticker } from "@/lib/game/stickers";
 
 /** 改善ループ 39: おうちの方の ご意見は クリアの 画面に だけ 出る → そのとき 読む（レッスンの はじめの 読みこみを かるく）。読めない ときは 出さない だけ */
 const FeedbackButton = dynamic(() => import("@/components/common/FeedbackButton").then((m) => m.FeedbackButton, () => () => null), { ssr: false });
@@ -242,7 +242,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         {result.ok && !result.again && !isLast && !result.dayDone && <p className="mt-3 text-sm text-[var(--ink-2)]">あしたは「ふくしゅうクエスト」から はじめよう。いちばん コインが <span className="whitespace-nowrap">もらえるよ 🪙</span></p>}
         {sticker && (
           <div className="ring-pop mx-auto mt-3 flex max-w-xs items-center gap-3 rounded-2xl border-2 border-dashed border-[var(--gold-dark)] bg-[var(--bg)] p-3 text-left" data-testid="lesson-sticker">
-            <span className="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-white text-4xl shadow" aria-hidden>{sticker.emoji}</span>
+            <span className="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-white text-4xl shadow" aria-hidden><span className={emojiFit(sticker.emoji)}>{sticker.emoji}</span></span>
             <span className="min-w-0">
               <span className="block text-sm font-black text-[var(--gold-dark)]">シールを ゲット！</span>
               <span className="block text-lg font-black [overflow-wrap:anywhere]" lang="en">{sticker.text}</span>
@@ -296,7 +296,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         {/* run19 P8: レッスン中は 下の メニューを かくすので、もどる ときは ここ（小さく・上に。まちがえて おしにくい） */}
         {/* 改善ループ 11: 字は 小さい まま、おせる ところを 40px に（まえは 52×16px で 1年の 子の 指では ねらえなかった） */}
         <Link href="/map" className="float-right -mr-1 -mt-2.5 inline-flex min-h-10 items-center px-1 text-xs font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
-        <p className="font-title text-xs text-[var(--volt)]">Lesson {lesson.lessonNo} ・ {worldName(lesson.world, kana)}{lesson.stage ? ` ・ ステージ${lesson.stage}${lesson.level && !kana ? `（${lesson.level}）` : ""}` : ""}</p>
+        <p className="font-title text-xs text-[var(--volt)]">Lesson {lesson.lessonNo} ・ {worldName(lesson.world, kana)}{lesson.stage ? ` ・ ステージ${lesson.stage}` : ""}</p>
         <h1 className="text-xl font-black">{lesson.title} <span className="text-base text-[var(--on-dark-2)]">{lesson.titleJa}</span></h1>
         {/* 改善ループ 27: べつの 端末で クリアした あと、古い マップから ひらくと、もう いちど さいごまで やって いた */}
         {data.cleared && step === 0 && <p className="mt-1 text-xs font-bold text-[var(--volt)]" data-testid="lesson-cleared">✓ もう クリアした レッスンだよ（おさらい）</p>}
