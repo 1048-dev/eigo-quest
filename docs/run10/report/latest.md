@@ -1,15 +1,14 @@
 # check:all レポート（さいごの 実行）
 
-- 日時: 2026-12-21T04:07:09.483Z
-- コミット: 8d633bc final: 12-improve-119 (auto-save)（コミット前の 変更あり）
-- コマンド: `npm run check:all -- --only tsc,build,bundle`
-- けっか: **PASS**（3 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 9m38s
+- 日時: 2026-12-21T06:10:17.131Z
+- コミット: db6a9c8 改善ループ 120: エマ先生の うごきを はじめて ブラウザで 見て なおした（よめて いない 絵で エマ先生が きえる・クイズの ❌ の せ（コミット前の 変更あり）
+- コマンド: `npm run check:all -- --only links,bundle`
+- けっか: **PASS**（2 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 7m59s
 
 | # | name | result | count | time | note |
 |---|---|---|---|---|---|
-| 1 | tsc | ✅ PASS | 0 errors | 26s |  |
-| 2 | next build | ✅ PASS | 102 routes | 9m04s |  |
-| 3 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 204/230 kB・/lesson/[lessonNo] 217/230 kB | 4s |  |
+| 1 | 内部リンク | ✅ PASS | 4242 URLs（画面 32）・broken 0・crawl errors 0 | 7m49s |  |
+| 2 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 204/230 kB・/lesson/[lessonNo] 217/230 kB | 3s |  |
 
 ## JS の 大きさ（First Load JS）
 
