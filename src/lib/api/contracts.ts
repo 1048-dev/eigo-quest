@@ -132,6 +132,8 @@ export const DashboardResponseSchema = z.object({
   coverage: num(0),
   lessonsCompleted: num(0),
   totalLessons: num(0),
+  /** 改善ループ 124: ほんとうに まちがえて いる 力（なければ null） */
+  weakSkill: nullable(SKILL),
   weakest: safeArray(LearningItemSchema),
   history: safeArray(z.object({ date: z.string(), overall: num(0) })),
 });

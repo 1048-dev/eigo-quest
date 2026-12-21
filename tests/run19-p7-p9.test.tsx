@@ -71,12 +71,12 @@ describe("run19 P7: 強勢・間の しるし", () => {
     expect(cleanForSpeech("We beLIEVE that. EL-e-phant!")).toBe("We believe that. Elephant!");
   });
 
-  it("レッスンの 見出しに 学校の ラベル（高校上級・中2・小1）を 出さない（ステージ・レベルは 出す）", () => {
+  it("レッスンの 見出しに 学校の ラベル（高校上級・中2・小1）を 出さない（改善ループ 124: ステージも 出さない。2 行に 切れて いた）", () => {
     for (const n of [1, 480, 1200]) {
       const data = offlineLesson(n) as LoadedLesson;
       const html = renderToStaticMarkup(<LessonPlayer data={data} offline={false} initial={{ step: 1 }} />);
       expect(html).toContain(`Lesson ${n}`);
-      expect(html).toMatch(/ステージ\d/);
+      expect(html).not.toMatch(/ステージ\d/);
       expect(html).not.toContain(data.lesson.school.grade);
       expect(html).not.toMatch(/高校|中学|小学\d/);
     }

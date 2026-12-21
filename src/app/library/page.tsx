@@ -41,7 +41,7 @@ function StoryRow({ s, open, best }: { s: StoryMeta; open: boolean; best?: numbe
       <span className="lt-hide text-3xl" aria-hidden>{open ? s.emoji : "📕"}</span>
       <span className="lt-grow min-w-0 flex-1">
         <span lang="en" className="block text-base font-black leading-snug">{s.title}</span>
-        <span className="block text-xs text-[var(--ink-2)]">{s.titleJa}<span className="whitespace-nowrap">・やく{s.minutes}ぷん</span></span>
+        <span className="block text-xs text-[var(--ink-2)]">{s.titleJa} <span className="inline-block whitespace-nowrap">（やく{s.minutes}ぷん）</span></span>
       </span>
       {open ? (
         <span className="shrink-0 text-sm font-black" aria-label={best !== undefined ? `よんだ（${best}もん せいかい）` : "まだ よんでいない"}>
@@ -54,6 +54,9 @@ function StoryRow({ s, open, best }: { s: StoryMeta; open: boolean; best?: numbe
     ? <Link href={`/library/story/${s.id}`} className="card lt-stack flex items-center gap-3 p-3">{body}</Link>
     : <div className="card lt-stack flex items-center gap-3 p-3 opacity-60" aria-disabled>{body}</div>;
 }
+
+/** まだ ひらいて いない おはなしは、ステージごとに つぎの 3つ だけ */
+const LOCKED_SHOWN = 3;
 
 export default function LibraryPage() {
   const [state, setState] = useState<LibraryState | null>(null);
@@ -120,9 +123,12 @@ export default function LibraryPage() {
       {tab === "story" && [...stages.filter((st) => st <= openStage).reverse(), ...stages.filter((st) => st === openStage + 1)].map((st) => (
         <section key={st} className="space-y-2">
           <h2 className="rpg-title text-lg">ステージ{st}「{stageName(st)}」</h2>
-          {stories.filter((s) => s.stage === st).map((s) => (
-            <StoryRow key={s.id} s={s} open={isUnlocked(s, reached)} best={state.local.stories[s.id]?.best} />
-          ))}
+          {/* 改善ループ 124: はじめの 子（L12）は 3つ しか ひらいて いないのに、🔒 が 37こ ならび 5,000px いじょう → つぎの 3つ だけ。のこりは 1行に */}
+          {stories.filter((s) => s.stage === st && isUnlocked(s, reached)).map((s) => <StoryRow key={s.id} s={s} open best={state.local.stories[s.id]?.best} />)}
+          {stories.filter((s) => s.stage === st && !isUnlocked(s, reached)).slice(0, LOCKED_SHOWN).map((s) => <StoryRow key={s.id} s={s} open={false} />)}
+          {stories.filter((s) => s.stage === st && !isUnlocked(s, reached)).length > LOCKED_SHOWN && (
+            <p className="text-center text-sm font-bold text-[var(--on-dark-2)]" data-testid="locked-more">🔒 この さきに あと {stories.filter((s) => s.stage === st && !isUnlocked(s, reached)).length - LOCKED_SHOWN}こ</p>
+          )}
         </section>
       ))}
       {tab === "story" && laterStages.length > 0 && (

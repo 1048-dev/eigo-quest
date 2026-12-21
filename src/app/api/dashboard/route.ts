@@ -23,6 +23,7 @@ export const GET = withOffline("dashboard", async () => {
     coverage: d.coverage,
     lessonsCompleted: d.lessonsCompleted,
     totalLessons: TOTAL_LESSONS,
+    weakSkill: d.weakSkill,
     weakest: d.weakest.filter((w): w is NonNullable<typeof w> => !!w),
     history: d.history.map((h) => ({ date: h.date, overall: h.overall })),
   } satisfies DashboardResponse);

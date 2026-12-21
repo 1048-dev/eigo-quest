@@ -98,11 +98,11 @@ export default function GachaPage() {
 
   return (
     <div className="space-y-5">
-      <HeroScene title={k("召喚の神殿", "しょうかんの しんでん")} subtitle={`${k("英語モンスター図鑑", "えいご モンスターずかん")} ${ownedCount} / ${MONSTER_COUNT}`} variant="gacha" />
-      <OfflineNote show={offline} note={k("おためし召喚は きろくされないよ", "おためし しょうかんは きろくされないよ")} />
+      <HeroScene title="しょうかんの しんでん" subtitle={`${k("英語モンスターずかん", "えいご モンスターずかん")} ${ownedCount} / ${MONSTER_COUNT}`} variant="gacha" />
+      <OfflineNote show={offline} note={"おためし しょうかんは きろくされないよ"} />
 
       <div className="flex items-center justify-between gap-2">
-        <CompanionBubble className="flex-1" size={56} line={{ mood: "excited", text: got ? summonedLine({ stars: RARITY_STYLE[got.rarity].stars, isNew: !!result?.isNew, kana }) : k("魔法陣にコインをささげると、モンスターが召喚されるビリ！", "まほうじんに コインを ささげると、モンスターが しょうかん されるビリ！") }} />
+        <CompanionBubble className="flex-1" size={56} line={{ mood: "excited", text: got ? summonedLine({ stars: RARITY_STYLE[got.rarity].stars, isNew: !!result?.isNew, kana }) : "まほうじんに コインを ささげると、モンスターが しょうかん されるビリ！" }} />
       </div>
       <div className="flex justify-end"><CoinBadge coins={col.coins} /><span className="ml-2 rounded-full border-2 border-[#3a2270] bg-[radial-gradient(120%_90%_at_50%_0%,#e9d6ff,#8a55e8_45%,#2c0f66)] px-3 py-1 text-sm font-black text-white shadow-[0_0_14px_rgba(138,85,232,.6)]">🎟️ ×{col.rareTickets}</span></div>
 
@@ -141,8 +141,8 @@ export default function GachaPage() {
         <div className="relative mt-3" data-testid="gacha-message"><ErrorBanner message={msg} /></div>
         <div className="lt-col relative mt-4 flex gap-3">
           {/* run20: かなの 文は ながいので、ことばの きれめで 2行に できる（スマホで きれない） */}
-          <button className="btn btn-coin flex-1 px-2 leading-tight" disabled={busy || !loaded} onClick={() => roll(false)}><span className="whitespace-nowrap">🪙{GACHA_RULES.normalCost} で</span>{k("", " ")}<span className="whitespace-nowrap">{k("召喚", "しょうかん")}</span></button>
-          <button className="btn btn-berry flex-1 px-2 leading-tight" disabled={busy || col.rareTickets <= 0} onClick={() => roll(true)}><span className="whitespace-nowrap">🎟️ レア</span>{k("", " ")}<span className="whitespace-nowrap">{k("召喚", "しょうかん")}</span></button>
+          <button className="btn btn-coin flex-1 px-2 leading-tight" disabled={busy || !loaded} onClick={() => roll(false)}><span className="whitespace-nowrap">🪙{GACHA_RULES.normalCost} で</span> <span className="whitespace-nowrap">しょうかん</span></button>
+          <button className="btn btn-berry flex-1 px-2 leading-tight" disabled={busy || col.rareTickets <= 0} onClick={() => roll(true)}><span className="whitespace-nowrap">🎟️ レア</span> <span className="whitespace-nowrap">しょうかん</span></button>
         </div>
         <details className="relative mt-3 text-xs text-[var(--on-dark-2)]">
           <summary className="cursor-pointer font-bold">{k("出現率（おうちの方へ）", "でる わりあい（おうちの かたへ）")}</summary>
@@ -161,7 +161,7 @@ export default function GachaPage() {
       {/* 図鑑 */}
       <section className="card rpg-rivets p-4">
         <div className="flex items-end justify-between">
-          <h2 className="title-metal text-xl">{k("英語モンスター図鑑", "えいご モンスターずかん")}</h2>
+          <h2 className="title-metal text-xl">{k("英語モンスターずかん", "えいご モンスターずかん")}</h2>
           <span className="font-title text-sm text-[var(--gold-dark)]">{ownedCount} / {MONSTER_COUNT}</span>
         </div>
         <div className="mt-2 rpg-gauge"><span style={{ width: `${(ownedCount / MONSTER_COUNT) * 100}%`, ["--gauge" as string]: "linear-gradient(90deg,#ffd96a,#ff9cf0,#9cf0ff)" }} /></div>

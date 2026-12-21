@@ -12,7 +12,7 @@ import { daysBetween, endOfLocalDay, localDate } from "@/lib/domain/dates";
 import { mergeRewards, nextStreak, rewardForConversation, rewardForLesson, rewardFromLessonLedger, rewardForStreak, rewardForTest, type Reward } from "@/lib/domain/coins";
 import { buildStageMap, canStartLesson, canTakeGateTest } from "@/lib/domain/progression";
 import { updateMemory } from "@/lib/domain/memory";
-import { computeMastery } from "@/lib/domain/mastery";
+import { computeMastery, weakSkillsOf } from "@/lib/domain/mastery";
 import { dayRng, decideTreasureAlert, findForgettingLessons } from "@/lib/domain/treasureAlert";
 import { listArenas, type ArenaMode } from "@/lib/domain/arena";
 import type { AttemptSource, MemoryState, ResponseLog, Skill } from "@/lib/domain/types";
@@ -477,6 +477,9 @@ export async function getDashboard(userId: string, now = new Date()) {
   return {
     ...result,
     lessonsCompleted: completedLessons.size,
+    // 改善ループ 124: 子どもの 画面も おうちの方の ページと おなじ きめかた（ループ 57）。まえは scores の いちばん ひくい 力を いつも「のびしろビリ」と
+    // いって いた（ぜんぶ 正解でも・まだ きかれて いない 力でも）。まちがえた 力が なければ null
+    weakSkill: result.accuracy ? weakSkillsOf(result, { farthestLesson: Math.max(0, ...completedLessons.keys()) })[0] ?? null : null,
     weakest: result.weakestItemIds.map((id) => getItem(id)).filter(Boolean),
     history: [...history.filter((h) => h.date !== date), { date, ...snap }],
     memoryRules: { targetRetention: MEMORY_RULES.targetRetention },

@@ -37,6 +37,10 @@ const KIDS = [
   { key: "mid1b", nickname: "サク", schoolGrade: 1, cleared: 118 },
   { key: "mid3", nickname: "ミオ", schoolGrade: 3, cleared: 437 },
   { key: "mid4b", nickname: "リク", schoolGrade: 4, cleared: 763 },
+  // 改善ループ 124: どの 学年も L1 から はじめる → 5年・3年の 子の はじめの 1か月と、2年の おわり（--kids new5,new3,mid2b）
+  { key: "new5", nickname: "カイ", schoolGrade: 5, cleared: 12 },
+  { key: "new3", nickname: "ノア", schoolGrade: 3, cleared: 29 },
+  { key: "mid2b", nickname: "ルイ", schoolGrade: 2, cleared: 345 },
 ].filter((k) => argOf("kids", "mid1,mid4,mid6")!.split(",").includes(k.key));
 const day = (off: number) => new Date(Date.now() + off * 86_400_000).toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
 let failures = 0;

@@ -224,6 +224,8 @@ input, textarea { color: inherit; }
 @media (max-width: 360px) {
   .btn { padding-left: 0.75rem; padding-right: 0.75rem; }
 }
+/* 改善ループ 124: .btn は レイヤーの 外なので Tailwind の block が きかず、「ログイン画面へ」「マップへ もどる」などが 左に よって 小さかった */
+.btn.block { display: block; }
 /* 改善ループ 2: 3〜4こ ならぶ 小さい ボタン（としょかんの タブ・アリーナ）。左右の よはくを つめて ことばが 切れない ように */
 .btn.btn-tight { padding-left: 0.25rem; padding-right: 0.25rem; }
 /* 上半分のつや */

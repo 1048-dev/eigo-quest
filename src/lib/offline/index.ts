@@ -49,6 +49,7 @@ export function offlineDashboard(): DashboardResponse {
     coverage: 0,
     lessonsCompleted: 0,
     totalLessons: TOTAL_LESSONS,
+    weakSkill: null,
     weakest: [],
     history: [],
   };

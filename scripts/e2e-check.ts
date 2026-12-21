@@ -301,7 +301,7 @@ async function playWorldOnce(t: Tab, w: number, n: number, viewport: { width: nu
       await check("worlds", `W${w} L${n}: クイズ・スピードは ぜんぶ ⭕（${r.quizFlashes.ok} 問${r.quizFlashes.late ? `・ロボットが おそくて 時間切れ ${r.quizFlashes.late}` : ""}）`, r.quizFlashes.ng === 0 && r.quizFlashes.ok >= 8 && r.quizFlashes.late <= 2, r.quizFlashes, t.page),
       await check("worlds", `W${w} L${n}: かいわ さいごまで（${r.conversationTurns} ターン）`, r.conversationTurns >= 1 && conv === 1, { turns: r.conversationTurns, conv }, t.page),
       await check("worlds", `W${w} L${n}: クリア画面「${r.resultTitle}」${r.coinsText}`, r.resultTitle === `Lesson ${n} クリア！` && /🪙 \+\d+/.test(r.coinsText), r.resultTitle, t.page),
-      await check("worlds", `W${w} L${n}: DB に 完了（quizScore ${lp?.quizScore}）・コイン ${before.coins}→${after.coins}`, lp?.status === "COMPLETED" && lp.quizScore === 1 && after.coins > before.coins, lp, t.page),
+      await check("worlds", `W${w} L${n}: DB に 完了（quizScore ${lp?.quizScore}）・コイン ${before.coins}→${after.coins}`, lp?.status === "COMPLETED" && (lp.quizScore ?? 0) >= 1 - r.quizFlashes.late / 8 - 1e-6 && after.coins > before.coins, lp, t.page),
     ];
     row.ok = okAll.every(Boolean) && t.errors.length === 0;
     await noErrors("worlds", `W${w} L${n}`, t);

@@ -49,6 +49,24 @@ export function choiceTextClass(label: string): string {
   return "text-2xl";
 }
 
+const SIZES = ["text-sm", "text-base", "text-lg", "text-2xl"];
+/** 1列に なる（max-[380px]:grid-cols-1）ときは ボタンの 中が 約 260px */
+const oneColumn = (labels: readonly string[]) => labels.some((l) => l.length > 10);
+
+/**
+ * 改善ループ 124: 1つの 問題の 文字の 選択肢は ぜんぶ おなじ 大きさ（いちばん 小さい ものに そろえる）。まえは 1つずつ きめて いたので
+ * 「これ なあに？」だけ 24px・「はい、どうぞ。」は 14px の ように ばらばらで、みじかい こたえだけ 目だって いた。
+ * 1列に なる 小さい スマホでは はばが あるので 18px（14px は 小さすぎる）。絵だけの 選択肢は いままでどおり
+ */
+export function choiceSetClass(labels: readonly string[]): (label: string) => string {
+  const words = labels.filter((l) => !PICTURE_ONLY.test(l));
+  const classes = words.map(choiceTextClass);
+  const size = SIZES.find((s) => classes.some((c) => c.split(" ")[0] === s)) ?? "text-2xl";
+  const wide = size === "text-2xl" ? "" : words.some((l) => l.length > 14) ? " sm:text-lg" : " sm:text-2xl";
+  const roomy = oneColumn(labels) && size !== "text-2xl" && words.every((l) => longestWord(l) <= 13) ? " max-[380px]:text-lg" : "";
+  return (label) => (PICTURE_ONLY.test(label) ? choiceTextClass(label) : `${size}${wide}${roomy}`);
+}
+
 /** e2eAnswer: 正解（E2E=1 の ビルドの ロボット用。ふつうの ビルドでは 画面に 出ない。src/lib/e2e.ts） */
 /** 2回 つづけて おした 子の 2回めが つぎの 問題の こたえに ならない ように、出て すぐは おせない */
 const DOUBLE_TAP_MS = 350;
@@ -63,6 +81,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
   const [left, setLeft] = useState(q.timeLimitMs ?? 0);
   /** 時間切れに なった（E2E の ロボットが「おそかった」と わかる ため。data-e2e-timedout） */
   const [timedOut, setTimedOut] = useState(false);
+  const sizeOf = choiceSetClass((q.choices ?? []).map((c) => c.label));
   const elapsed = () => Math.round(performance.now() - shownAt.current);
   const [kanaHint, setKanaHint] = useState(false);
   // 改善ループ 7: 電話・ほかの アプリで 画面が かくれた あいだは 時計も 声も とめ、もどったら 声から やりなおす
@@ -153,7 +172,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
           {q.choices.map((c) => {
             const pick = (
               <button key={c.id} disabled={disabled} onClick={() => onAnswer({ value: c.id, responseMs: elapsed() })} {...(process.env.E2E === "1" && c.id === e2eAnswer ? { "data-e2e-correct": "1" } : {})}
-                className={`card min-h-20 w-full border-2 border-transparent px-2 py-3 font-black hover:border-[var(--accent)] ${c.id === reveal ? "outline outline-4 outline-[var(--ok)]" : "disabled:opacity-60"} ${choiceTextClass(c.label)} ${c.audio ? "h-full pb-14" : ""}`}>
+                className={`card min-h-20 w-full border-2 border-transparent px-2 py-3 font-black hover:border-[var(--accent)] ${c.id === reveal ? "outline outline-4 outline-[var(--ok)]" : "disabled:opacity-60"} ${sizeOf(c.label)} ${c.audio ? "h-full pb-14" : ""}`}>
                 {c.label}
               </button>
             );

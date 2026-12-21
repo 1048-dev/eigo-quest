@@ -22,8 +22,10 @@ export interface CompanionInput {
   questTried?: boolean;
   /** 改善ループ 52: おうちの方の「1日の 回数」を つかいきった */
   dayDone?: boolean;
-  /** ダッシュボード用: いちばん低い力 */
+  /** ダッシュボード用: まちがえて いる 力（なければ null） */
   weakestSkill?: Skill | null;
+  /** 改善ループ 124: ステータスの 画面（まちがえて いる 力が ない ときの ことばが ちがう） */
+  status?: boolean;
   /** 0〜23 */
   hour?: number;
   /** run20 D: 小1・小2（かなモード）。ひらがな・カタカナ だけの セリフに する */
@@ -78,6 +80,9 @@ export function companionLine(i: CompanionInput): CompanionLine {
   if (i.weakestSkill) {
     const tip = i.weakestSkill === "VOCABULARY" && !arenaSurelyOpen(i.lessonsCleared) ? VOCABULARY_TIP_EARLY : SKILL_TIPS[i.weakestSkill];
     return { mood: "worried", text: k(tip[0], tip[1]) };
+  }
+  if (i.status && i.lessonsCleared > 0) {
+    return { mood: "happy", text: k("レッスンをするたびに力がのびるビリ！わすれかけた言葉は復習クエストで思い出せるビリ。", "レッスンを するたびに ちからが のびるビリ！わすれかけた ことばは ふくしゅうクエストで おもいだせるビリ。") };
   }
   // 改善ループ 56: 7日めからは まいにち おなじ ことばで、きょう なにを するか いわなかった → きょうの レッスンも いう
   if (i.streakDays >= 7 && c?.type === "LESSON") {

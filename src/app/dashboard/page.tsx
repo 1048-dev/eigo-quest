@@ -60,8 +60,8 @@ export default function DashboardPage() {
   const scores = d.scores;
   const weakest = d.weakest ?? [];
   const history = d.history ?? [];
-  const weakestSkill = d.lessonsCompleted > 0 ? [...SKILLS].sort((a, b) => (scores[a] ?? 0) - (scores[b] ?? 0))[0] : null;
-  const line = offline ? OFFLINE_LINE : companionLine({ playerName: user.nickname, streakDays: user.streakDays, coins: user.coins, lessonsCleared: d.lessonsCompleted, weakestSkill, kana });
+  const weakestSkill = d.lessonsCompleted > 0 ? d.weakSkill : null;
+  const line = offline ? OFFLINE_LINE : companionLine({ playerName: user.nickname, streakDays: user.streakDays, coins: user.coins, lessonsCleared: d.lessonsCompleted, weakestSkill, status: true, kana });
 
   return (
     <div className="space-y-5">

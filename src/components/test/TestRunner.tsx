@@ -293,7 +293,10 @@ function ListenAgain({ q, answer }: { q?: PublicQuestion; answer?: string }) {
 /** ボス戦の演出:ハルたちパーティ vs 遺跡のボス。正誤は提出後にわかるので、HPは進行度で減らす */
 function BossHp({ total, answered }: { total: number; answered: number }) {
   return (
-    <div className="rpg-wood flex items-center gap-3 p-3">
+    <div className="rpg-wood p-3">
+      {/* 改善ループ 124: 小さい スマホで「いせきの ボス・／アンブラ・／ドラゴン」と 3 行に なって いた → 上に 1 行 */}
+      <p className="font-title text-center text-xs text-[var(--on-dark-2)]">いせきの ボス <span className="whitespace-nowrap">「アンブラ・ドラゴン」</span></p>
+      <div className="flex items-center gap-3">
       <div className="flex -space-x-3">
         <Portrait id="haru" size={44} ring="#e5484d" />
         <Portrait id="riko" size={36} ring="#ff8a3d" />
@@ -301,10 +304,10 @@ function BossHp({ total, answered }: { total: number; answered: number }) {
       </div>
       <span className="font-title text-lg text-[var(--volt)]">VS</span>
       <div className="flex-1">
-        <p className="font-title text-xs text-[var(--on-dark-2)]">いせきの ボス・アンブラ・ドラゴン</p>
-        <div className="rpg-gauge mt-1"><span style={{ width: `${100 - (answered / total) * 100}%`, ["--gauge" as string]: "linear-gradient(90deg,#ff6fa5,#e5484d)" }} /></div>
+        <div className="rpg-gauge"><span style={{ width: `${100 - (answered / total) * 100}%`, ["--gauge" as string]: "linear-gradient(90deg,#ff6fa5,#e5484d)" }} /></div>
       </div>
       <MonsterFigure id="mon-006" size={56} flip className="bob" />
+      </div>
     </div>
   );
 }
