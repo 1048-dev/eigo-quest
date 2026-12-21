@@ -1,15 +1,16 @@
 # check:all レポート（さいごの 実行）
 
-- 日時: 2026-12-21T10:12:32.959Z
-- コミット: 2b9b120 改善ループ 121: 確認の 道具を あたらしい 文に あわせる・おはなしの 見出しは K で（コミット前の 変更あり）
-- コマンド: `npm run check:all -- --only tsc,vitest,render`
-- けっか: **PASS**（3 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 15m16s
+- 日時: 2026-12-21T11:40:46.200Z
+- コミット: e463e07 改善ループ 122: 保護者ページの ならったこと（物語の 文 → 題名・3つ だけ）・ひとことの 日本語・エマ先生の ヒントを しまう・としょ（コミット前の 変更あり）
+- コマンド: `npm run check:all -- --only english-lint,tsc,build,bundle`
+- けっか: **PASS**（4 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 11m10s
 
 | # | name | result | count | time | note |
 |---|---|---|---|---|---|
-| 1 | tsc | ✅ PASS | 0 errors | 2m04s |  |
-| 2 | vitest | ✅ PASS | 4802 passed / 4802 tests（236 files） | 9m51s |  |
-| 3 | 画面の 描画（Phase 3） | ✅ PASS | レッスン 1,200・テスト 3,035・おはなし 100・力だめし 5・描画 381,166・問題 0 | 3m17s |  |
+| 1 | english:lint（ぜんぶ） | ✅ PASS | 198632 strings / 1756 units・error 0 warn 527 info 713 | 23s |  |
+| 2 | tsc | ✅ PASS | 0 errors | 38s |  |
+| 3 | next build | ✅ PASS | 102 routes | 9m58s |  |
+| 4 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 204/230 kB・/lesson/[lessonNo] 217/230 kB | 5s |  |
 
 ## JS の 大きさ（First Load JS）
 

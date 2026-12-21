@@ -9,7 +9,8 @@ import { PDFDocument } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
 import { layoutReport, layoutReportFitted, REPORT_FONT_FILE, type Canvas } from "@/lib/report/pdf";
 import { buildMonthlyReport } from "@/lib/report/monthlyReport";
-import { ALL_ITEMS } from "@/lib/curriculum";
+import { ALL_ITEMS, getLesson } from "@/lib/curriculum";
+import { shortTopicJa } from "@/lib/report/weeklyDigest";
 
 async function measure() {
   const doc = await PDFDocument.create();
@@ -54,7 +55,11 @@ describe("月の レポート PDF が 1ページに 入る", () => {
     const dry: Canvas = { text: () => {}, rect: () => {}, width };
     expect(layoutReportFitted(dry, reportFrom(40, [])).level).toBe(0);
     const recent = ALL_ITEMS.filter((i) => i.lessonNo < 334 && i.lessonNo >= 324 && i.kind !== "PHONICS").slice(-6).map((i) => i.id);
-    const r334 = reportFrom(334, recent);
+    const now = reportFrom(334, recent);
+    // 改善ループ 122: 予定の 見出しが みじかく なって、L334 は ふつうの 大きさで 入る ように なった
+    expect(layoutReport(dry, now, 0).dropped).toBe(false);
+    // 入らない ときに 小さく する しくみは、まえの 長い 見出しで たしかめる
+    const r334 = { ...now, nextTopics: now.nextTopics.map((x) => ({ ...x, topicJa: shortTopicJa(getLesson(x.lessonNo)!.school.topic) })) };
     expect(layoutReport(dry, r334, 0).dropped).toBe(true);
     expect(layoutReportFitted(dry, r334)).toMatchObject({ dropped: false });
   }, 60_000);
