@@ -14,7 +14,7 @@ import { StandingFigure } from "@/components/characters/StandingArt";
 import { finishActivity, type FinishResult, type LibraryState } from "@/lib/library/client";
 import { gradeStory, isUnlocked, type StoryGrade } from "@/lib/library/rules";
 import type { Story } from "@/lib/library/types";
-import { useKanaMode } from "@/lib/kana/KanaMode";
+import { K } from "@/lib/kana/KanaMode";
 
 export type StoryPhase = "read" | "quiz" | "result";
 
@@ -35,7 +35,6 @@ export function StoryView({ story, state, initial }: { story: Story; state: Libr
   const [grade, setGrade] = useState<StoryGrade | null>(initial?.grade ?? null);
   const [result, setResult] = useState<FinishResult | null>(initial?.result ?? null);
   const [round, setRound] = useState(0);
-  const kana = useKanaMode();
   const roundNow = useRef(0);
   const reader = useReadAloud(story.lines, slow ? 0.75 : 1);
 
@@ -76,7 +75,7 @@ export function StoryView({ story, state, initial }: { story: Story; state: Libr
       <OfflineNote show={state.offline} note="コインは きろくされないよ" />
       <div className="flex items-center justify-between">
         <Link href="/library" className="-my-2 inline-flex min-h-10 items-center text-sm font-bold text-[var(--on-dark-2)] underline" onClick={() => reader.stop()}>◀ としょかん</Link>
-        <span className="rounded-full bg-black/30 px-3 py-1 text-xs font-bold text-[var(--on-dark-2)]">ステージ{story.stage}{kana ? "" : `・${story.level}`}</span>
+        <span className="rounded-full bg-black/30 px-3 py-1 text-xs font-bold text-[var(--on-dark-2)]">ステージ{story.stage}<K kanji={`・${story.level}`} kana="" /></span>
       </div>
 
       {/* 改善ループ 13: よこむきの スマホでは 題を 小さく・ボタンを 1行に（「▶ よみきかせ」が 下の メニューの うらだった） */}

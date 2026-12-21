@@ -95,13 +95,13 @@ describe("かいわ（ループ 51 の なおしを じっさいに おして �
       lessonNo: 450, conversation: getLesson(450)!.conversation, items: [], onDone: () => {},
       initial: { started: true, bubbles: [{ role: "ai", text: "Hello!" }], suggestions: ["I like dogs."] },
     });
-    expect(view.text()).toContain("🗣️ 0/6");
+    expect(view.text()).toContain("🎤 0/6");
     view.type("いぬが すき");
     await view.submit();
     expect(view.text()).toContain(KEYBOARD_HINT_JA);
-    expect(view.text()).toContain("🗣️ 0/6");
+    expect(view.text()).toContain("🎤 0/6");
     await view.submit();
-    expect(view.text()).toContain("🗣️ 1/6");
+    expect(view.text()).toContain("🎤 1/6");
     expect(view.text()).not.toContain(KEYBOARD_HINT_JA);
   });
 });

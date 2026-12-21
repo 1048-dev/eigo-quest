@@ -480,7 +480,7 @@ const lineText = (l: { en: string }) => l.en;
 export function storyCases(story: Story): RenderCase[] {
   const S = `おはなし ${story.id}`;
   const st = libraryState(false);
-  const head = [story.title, story.titleJa, `ステージ${story.stage}・${story.level}`];
+  const head = [story.title, story.titleJa, `ステージ${story.stage}`];
   const words = story.words.flatMap((w) => [w.en, w.ja]);
   const jaShown = story.stage <= 1;
   const out: RenderCase[] = [
@@ -511,7 +511,7 @@ export function chantCases(chant: Chant): RenderCase[] {
   const C = `チャンツ ${chant.id}`;
   const st = libraryState(false);
   const out: RenderCase[] = [
-    { where: `${C} きく`, el: <ChantView chant={chant} state={st} />, expect: [chant.title, chant.titleJa, chant.focusJa, ...chant.lines.flatMap((l) => [l.en, l.ja]), "🎵 きく", "🗣️ まねっこ"] },
+    { where: `${C} きく`, el: <ChantView chant={chant} state={st} />, expect: [chant.title, chant.titleJa, chant.focusJa, ...chant.lines.flatMap((l) => [l.en, l.ja]), "🎵 きく", "📣 まねっこ"] },
     { where: `${C} まねっこ（やく なし・おためし）`, el: <ChantView chant={chant} state={libraryState(true)} initial={{ mode: "echo", showJa: false, slow: true }} />, expect: [...chant.lines.map(lineText), "よく きいてね", "やくを みる", "ゆっくり"] },
     { where: `${C} おわり`, el: <ChantView chant={chant} state={st} initial={{ result: { completed: true, stampedNow: false, coinsAwarded: 0, messageJa: "きょうの スタンプは もう もらったよ。" } }} />, expect: ["さいごまで できたね！", "きょうの スタンプは もう もらったよ。"] },
   ];
