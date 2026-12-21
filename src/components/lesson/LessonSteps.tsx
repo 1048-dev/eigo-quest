@@ -539,7 +539,7 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
       {title && <p className="mb-2 text-center font-black">{title}</p>}
       <EmmaReactPreload seed={i} />
       <QuestionView key={q.id} q={shown} onAnswer={answer} disabled={!!flash} reveal={flash && !flash.ok ? q.answer : undefined} e2eAnswer={process.env.E2E === "1" ? q.answer : undefined} />
-      {flash && <div className="card mt-3 flex items-center justify-center gap-3 p-3"><EmmaReact ok={flash.ok} seed={i} /><p className={`min-w-0 font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p></div>}
+      {flash && <div className="card mt-3 flex items-center justify-center gap-3 p-3"><EmmaReact ok={flash.ok} seed={i} /><p data-quiz-flash className={`min-w-0 font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p></div>}
       {flash && !flash.ok && <button type="button" className="btn btn-primary mt-3 w-full" onClick={() => goOn.current?.()} data-testid="quiz-go-on">わかった ▶</button>}
     </div>
   );

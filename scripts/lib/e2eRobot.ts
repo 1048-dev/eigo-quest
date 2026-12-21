@@ -131,7 +131,7 @@ const FLASH_RECORDER = `(() => {
     const seen = new WeakSet();
     const flashes = (window.__e2eFlashes = []);
     window.__e2eFlashObs = new MutationObserver(() => {
-      for (const p of Array.from(document.querySelectorAll("p.card.mt-3"))) {
+      for (const p of Array.from(document.querySelectorAll("p.card.mt-3, p[data-quiz-flash]"))) {
         const t = p.textContent || "";
         if (!seen.has(p) && /^(⭕ せいかい！|❌ )/.test(t)) { seen.add(p); flashes.push(t); }
       }

@@ -177,10 +177,10 @@ async function main() {
       const want = (q.audioText ?? "").replace(/\W/g, "");
       const end = await c.page.waitForFunction((w) => {
         const v = (window as unknown as { __voice: Voice[] }).__voice.find((x) => x.ev === "end" && x.text.replace(/\W/g, "") === w);
-        const flash = [...document.querySelectorAll("p.card.mt-3")].some((p) => (p.textContent ?? "").startsWith("❌"));
+        const flash = [...document.querySelectorAll("p.card.mt-3, p[data-quiz-flash]")].some((p) => (p.textContent ?? "").startsWith("❌"));
         return v ? { t: v.t, late: false } : flash ? { t: performance.now(), late: true } : null;
       }, want, { timeout: 30_000, polling: 30 }).then((h) => h.jsonValue() as Promise<{ t: number; late: boolean }>);
-      const out = await c.page.waitForFunction(() => ([...document.querySelectorAll("p.card.mt-3")].some((p) => (p.textContent ?? "").startsWith("❌")) ? performance.now() : 0), undefined, { timeout: 30_000, polling: 30 }).then((h) => h.jsonValue() as Promise<number>);
+      const out = await c.page.waitForFunction(() => ([...document.querySelectorAll("p.card.mt-3, p[data-quiz-flash]")].some((p) => (p.textContent ?? "").startsWith("❌")) ? performance.now() : 0), undefined, { timeout: 30_000, polling: 30 }).then((h) => h.jsonValue() as Promise<number>);
       const left = end.late ? 0 : Math.round(out - end.t);
       const limit = q.timeLimitMs ?? 0;
       check("speed", left >= limit - 400, `「${q.audioText}」を きき おわってから こたえる 時間 ${left}ms（きまり ${limit}ms）`);

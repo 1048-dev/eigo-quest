@@ -71,6 +71,18 @@ describe("改善ループ 119: エマ先生の ポーズを ほかの ばしょ�
     expect(done).toContain("/art/characters/emma-cheer.webp");
   });
 
+  it("クイズの ⭕／❌ の 文に data-quiz-flash（E2E・prod-verify の ロボットが 数える。ループ 118 で <p class=card mt-3> が なくなり 0 問 に なった）", async () => {
+    const { QuizRun } = await import("@/components/lesson/LessonSteps");
+    const { buildLessonFlow } = await import("@/lib/curriculum/questions");
+    const { getLesson } = await import("@/lib/curriculum");
+    const qs = (buildLessonFlow(getLesson(5)!).find((x) => x.kind === "quiz") as unknown as { questions: never[] }).questions;
+    for (const ok of [true, false]) {
+      const html = renderToStaticMarkup(createElement(QuizRun, { questions: qs, onDone: () => {}, initial: { index: 0, flash: { ok, explain: "X" } } }));
+      expect(html).toMatch(new RegExp(`<p data-quiz-flash="[^"]*"[^>]*>${ok ? "⭕ せいかい！" : "❌ X"}`));
+    }
+    expect(read("scripts/lib/e2eRobot.ts")).toContain("p[data-quiz-flash]");
+  });
+
   it("テストの けっか・れんしゅうの おわり・ちからだめしの けっか で つかう", () => {
     expect(read("src/components/test/TestRunner.tsx")).toMatch(/<EmmaResult passed=\{result\.passed\}/);
     expect(read("src/components/test/WrongPractice.tsx")).toContain("<EmmaResult passed");

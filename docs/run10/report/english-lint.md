@@ -2,8 +2,8 @@
 
 - 日付: 2026-12-20
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
-- しらべた 文字列: 198475（1747 ユニット）
-- 結果: **error 0 / warn 523 / info 713**
+- しらべた 文字列: 198615（1755 ユニット）
+- 結果: **error 64 / warn 527 / info 713**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -11,13 +11,14 @@
 |---|---:|---:|---:|
 | capitalization | 0 | 3 | 0 |
 | contraction | 0 | 0 | 75 |
-| grammar-habit | 0 | 4 | 0 |
+| grammar-habit | 0 | 8 | 0 |
 | inconsistent-form | 0 | 46 | 0 |
 | lets-overuse | 0 | 0 | 450 |
 | near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 18 |
 | punctuation | 0 | 321 | 0 |
 | sentence-length | 0 | 58 | 0 |
+| spelling | 64 | 0 | 0 |
 | stiff-phrase | 0 | 15 | 115 |
 | uk-word | 0 | 74 | 22 |
 | wasei-eigo | 0 | 2 | 0 |
@@ -107,6 +108,8 @@
 - **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
 
 ### L0266 — My Memory Speech
+- **error** spelling `teacher.segments[9].say` — unknown word "Thirs"  
+  > Sound review! Long words, cut in two. Star, fish. Short, cut. Sun, burn. Thirs, tee. 2つに わけて よもう。r の ある ところを さがしてね！
 - **warn** sentence-length `conversation.lines[0].en` — 9 words > 8 (stage 1): "Start with: Let me tell you about my summer."  
   > Let's make memory speeches. Start with: Let me tell you about my summer.
 - **info** stiff-phrase `teacher.segments[3].say` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -114,12 +117,51 @@
 - **info** stiff-phrase `teacher.segments[3].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Wonderful. Very, very good! Sparkle your fingers. Wonderful!
 
+### L0275 — Sea Creature Quiz
+- **error** spelling `teacher.segments[10].say` — unknown word "kuh"  
+  > Soft or hard? Listen. City, sss! Cat, kuh! Ice, sss! Cup, kuh! Your turn. City, cat, ice, cup.
+- **error** spelling `teacher.segments[10].subtitleEn` — unknown word "kuh"  
+  > Soft or hard? Listen. City, sss! Cat, kuh! Ice, sss! Cup, kuh! Your turn. City, cat, ice, cup.
+
+### L0280 — School Lunch Detectives
+- **error** spelling `teacher.segments[10].say` — unknown word "juh"  
+  > Soft or hard? Listen. Giant, juh! Goat, guh! Page, juh! Bag, guh! Your turn. Giant, goat, page, bag.
+- **error** spelling `teacher.segments[10].say` — unknown word "guh"  
+  > Soft or hard? Listen. Giant, juh! Goat, guh! Page, juh! Bag, guh! Your turn. Giant, goat, page, bag.
+- **error** spelling `teacher.segments[10].subtitleEn` — unknown word "juh"  
+  > Soft or hard? Listen. Giant, juh! Goat, guh! Page, juh! Bag, guh! Your turn. Giant, goat, page, bag.
+- **error** spelling `teacher.segments[10].subtitleEn` — unknown word "guh"  
+  > Soft or hard? Listen. Giant, juh! Goat, guh! Page, juh! Bag, guh! Your turn. Giant, goat, page, bag.
+
+### L0286 — I Recommend This Book
+- **error** spelling `teacher.segments[9].say` — unknown word "ull"  
+  > Sound time! L E at the end says ull. The E is quiet. Apple. Little. Table. Bubble. さいごの e は よまないよ。
+
 ### L0287 — My Recommended Food
+- **error** spelling `teacher.segments[9].say` — unknown word "ull"  
+  > Sound time! L E at the end says ull again. Candle. Puzzle. Bottle. Simple. おわりの le は ル。
 - **info** uk-word `conversation.rolePlay.turns[1].answers[2].reply.en` — "sweets" → candy (sweets is OK for 'sweet things')  
   > Nice! It's good with sweets!
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
+### L0288 — A Great Place in Our Town
+- **error** spelling `teacher.segments[9].say` — unknown word "ull"  
+  > Sound time! More L E words. It says ull. Turtle. Purple. Jungle. Eagle. おわりの le は ル。
+
+### L0289 — Why Do You Recommend It?
+- **error** spelling `teacher.segments[9].say` — unknown word "ull"  
+  > Sound time! L E at the end says ull. Uncle. Tickle. Giggle. Needle. おわりの le は ル。
+- **error** spelling `teacher.segments[10].say` — unknown word "ull"  
+  > Tick, ull, tickle! Gig, gle, giggle! My uncle tickles me, and I giggle! Your turn. Uncle, tickle, giggle, needle. わらわないで いえるかな？
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
 ### L0290 — Our Recommendation Book
+- **error** spelling `teacher.segments[9].say` — unknown word "ull"  
+  > Sound review! Candy, the Y says ee. Sky, the Y says eye. Little and purple, the L E says ull. y と le の ふりかえり！
+- **error** spelling `teacher.segments[18].say` — unknown word "ull"  
+  > Quiz time! Which word has the ull sound at the end? A, purple. Or B, candy. どっちかな？
+- **error** spelling `teacher.segments[19].say` — unknown word "ull"  
+  > It's A! Purple. The L E says ull. Candy ends with ee. Super reader! すごい！
 - **info** please-command `conversation.lines[4].en` — "Please read our book, everyone." → Can you ~? / Let's ~. / plain imperative  
   > What a wonderful book! Please read our book, everyone.
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
@@ -130,7 +172,23 @@
 - **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0297 — Earth Quiz Show
+- **error** spelling `teacher.segments[9].say` — unknown word "ull"  
+  > Sound review! Sunny, the Y says ee. Cry, the Y says eye. Puzzle and eagle, L E says ull. おわりの y と le だよ。
 - **info** contraction `conversation.lines[4].en` — "What is" → "what's"?
+
+### L0299 — Ocean of Life Review
+- **error** spelling `teacher.segments[9].say` — unknown word "ull"  
+  > Sound review! Rice, C says ス. Gem, G says ジ. Baby, Y says ee. Bubble, L E says ull. 4つの おとを ふりかえろう。
+- **error** spelling `teacher.segments[18].say` — unknown word "ull"  
+  > Quiz time! Bubble. What do the letters L E say? A, ull? Or B, lee? どっち？
+- **error** spelling `teacher.segments[19].say` — unknown word "ull"  
+  > It's A, ull! Bubble, puzzle, eagle. Wonderful ears! せいかい！
+- **info** lets-overuse `(lesson)` — 10 "Let's" in one lesson (aim ≤ 3)
+
+### L0300 — World 10 Grand Review
+- **error** spelling `teacher.segments[9].say` — unknown word "ull"  
+  > Grand sound review! C says ス. G says ジ. Y says ee or eye. L E says ull. A W and A U say aw. E W says oo. ワールド10の おと ぜんぶ！
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
 ### L0312 — Because I Like Bread
 - **warn** sentence-length `school.expressions[0].en` — 10 words > 8 (stage 1): "I want to be a baker because I like bread."  
@@ -231,6 +289,25 @@
 - **info** contraction `conversation.lines[3].en` — "I am" → "I'm"?
 - **info** contraction `conversation.lines[4].en` — "I am" → "I'm"?
 
+### L0338 — I Want a New Racket.
+- **error** spelling `teacher.segments[9].say` — unknown word "ih"  
+  > Big words today! Four claps each. Wa, ter, mel, on. Hel, ih, cop, ter. てを 4かい たたこう！
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0339 — I Like It and I Can Do It!
+- **error** spelling `teacher.segments[9].say` — unknown word "sil"  
+  > Count the parts! Pen, sil. Two. Fan, tas, tic. Three. Byoo, ti, ful. Three. El, e, vay, tor. Four! ことばで かずが ちがうよ。
+- **error** spelling `teacher.segments[9].say` — unknown word "Byoo"  
+  > Count the parts! Pen, sil. Two. Fan, tas, tic. Three. Byoo, ti, ful. Three. El, e, vay, tor. Four! ことばで かずが ちがうよ。
+- **error** spelling `teacher.segments[9].say` — unknown word "vay"  
+  > Count the parts! Pen, sil. Two. Fan, tas, tic. Three. Byoo, ti, ful. Three. El, e, vay, tor. Four! ことばで かずが ちがうよ。
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "sil"  
+  > Count the parts! Pen, sil. Two. Fan, tas, tic. Three. Byoo, ti, ful. Three. El, e, vay, tor. Four!
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "Byoo"  
+  > Count the parts! Pen, sil. Two. Fan, tas, tic. Three. Byoo, ti, ful. Three. El, e, vay, tor. Four!
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "vay"  
+  > Count the parts! Pen, sil. Two. Fan, tas, tic. Three. Byoo, ti, ful. Three. El, e, vay, tor. Four!
+
 ### L0343 — My Day at Junior High
 - **warn** sentence-length `conversation.lines[4].en` — 10 words > 8 (stage 1): "After school, I want to go to the club room!"  
   > After school, I want to go to the club room!
@@ -279,6 +356,14 @@
   > Quiz time! Which one is right? A, Can I have a bread? Or B, Can I have some bread? Think!
 - **warn** grammar-habit `teacher.segments[18].subtitleEn` — "a bread" → uncountable: no a/an (some ~ / a piece of ~) (teacher script: intentional?)  
   > Quiz time! Which one is right? A, Can I have a bread? Or B, Can I have some bread? Think!
+- **warn** grammar-habit `teacher.segments[19].say` — "a bread" → uncountable: no a/an (some ~ / a piece of ~) (teacher script: intentional?)  
+  > It's B! We don't say a bread. Some bread, please. You're a top baker's helper!
+- **warn** grammar-habit `teacher.segments[19].subtitleEn` — "a bread" → uncountable: no a/an (some ~ / a piece of ~) (teacher script: intentional?)  
+  > It's B! We don't say a bread. Some bread, please. You're a top baker's helper!
+- **warn** grammar-habit `teacher.segments[20].say` — "a bread" → uncountable: no a/an (some ~ / a piece of ~) (teacher script: intentional?)  
+  > Nice work! You can ask, Can I have some bread? You know we don't say a bread. And you can say, Here you go. Next, talk with Birimo! ビリモ と お…
+- **warn** grammar-habit `teacher.segments[20].subtitleEn` — "a bread" → uncountable: no a/an (some ~ / a piece of ~) (teacher script: intentional?)  
+  > Nice work! You can ask, Can I have some bread? You know we don't say a bread. And you can say, Here you go. Next, talk with Birimo! He's th…
 
 ### L0406 — Try This!
 - **info** contraction `conversation.lines[1].en` — "What is" → "what's"?
@@ -405,6 +490,66 @@
 - **info** stiff-phrase `teacher.segments[2].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Hot. Very, very warm. Don't touch! Hot!
 
+### L0556 — You Should Rest
+- **error** spelling `teacher.segments[9].say` — unknown word "kwuh"  
+  > Sound time! Q never goes alone. Q always brings U. Round your lips and say kwuh. Quick. Quiet. Quiz. Queen.
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "kwuh"  
+  > Sound time! Q never goes alone. Q always brings U. Round your lips and say kwuh. Quick. Quiet. Quiz. Queen.
+
+### L0557 — Game Rules
+- **error** spelling `teacher.segments[9].say` — unknown word "kwuh"  
+  > Sound time! Q and U again, kwuh. Round your lips. Question. Quilt. Quit. Quack.
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "kwuh"  
+  > Sound time! Q and U again, kwuh. Round your lips. Question. Quilt. Quit. Quack.
+
+### L0558 — It's Your Turn
+- **error** spelling `teacher.segments[9].say` — unknown word "skwuh"  
+  > Sound time! S plus Q U makes skwuh. Smile, then round your lips. Square. Squeeze. Squid. Squash.
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "skwuh"  
+  > Sound time! S plus Q U makes skwuh. Smile, then round your lips. Square. Squeeze. Squid. Squash.
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0559 — That's Not Fair!
+- **error** spelling `teacher.segments[9].say` — unknown word "kwuh"  
+  > Sound time! Q U can hide in the middle of a word, kwuh. Liquid. Equal. And S Q U, skwuh. Squeak. Squirrel.
+- **error** spelling `teacher.segments[9].say` — unknown word "skwuh"  
+  > Sound time! Q U can hide in the middle of a word, kwuh. Liquid. Equal. And S Q U, skwuh. Squeak. Squirrel.
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "kwuh"  
+  > Sound time! Q U can hide in the middle of a word, kwuh. Liquid. Equal. And S Q U, skwuh. Squeak. Squirrel.
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "skwuh"  
+  > Sound time! Q U can hide in the middle of a word, kwuh. Liquid. Equal. And S Q U, skwuh. Squeak. Squirrel.
+- **info** lets-overuse `(lesson)` — 13 "Let's" in one lesson (aim ≤ 3)
+
+### L0560 — Our Original Game
+- **error** spelling `teacher.segments[9].say` — unknown word "kwuh"  
+  > Sound review! Q always brings U. Q U says kwuh. Quiz. Question. Add S, and it says skwuh. Square. Squeeze.
+- **error** spelling `teacher.segments[9].say` — unknown word "skwuh"  
+  > Sound review! Q always brings U. Q U says kwuh. Quiz. Question. Add S, and it says skwuh. Square. Squeeze.
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "kwuh"  
+  > Sound review! Q always brings U. Q U says kwuh. Quiz. Question. Add S, and it says skwuh. Square. Squeeze.
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "skwuh"  
+  > Sound review! Q always brings U. Q U says kwuh. Quiz. Question. Add S, and it says skwuh. Square. Squeeze.
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0566 — Squeeze, Turn, Pull
+- **error** spelling `teacher.segments[9].say` — unknown word "skwuh"  
+  > Sound review! S Q U says skwuh, squeeze. R E means again, rewind. In wrench, the W is silent. Shh!
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "skwuh"  
+  > Sound review! S Q U says skwuh, squeeze. R E means again, rewind. In wrench, the W is silent. Shh!
+
+### L0568 — How-To Card
+- **error** spelling `teacher.segments[9].say` — unknown word "kwuh"  
+  > Sound review! Reuse, R E again. Stapler, E R at the end. Thumb, the B is silent. Quick, Q U says kwuh.
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "kwuh"  
+  > Sound review! Reuse, R E again. Stapler, E R at the end. Thumb, the B is silent. Quick, Q U says kwuh.
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0570 — World 19 Grand Review
+- **error** spelling `teacher.segments[9].say` — unknown word "kwuh"  
+  > Final sound review! Remake, R E. Inventor, O R. Whistle, the T is silent. Question, Q U says kwuh.
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "kwuh"  
+  > Final sound review! Remake, R E. Inventor, O R. Whistle, the T is silent. Question, Q U says kwuh.
+
 ### L0577 — Color Festival
 - **info** uk-word `teacherScript` — "sweets" → candy (sweets is OK for 'sweet things')  
   > Hello, everyone! The island has a small festival museum. Let's learn about festivals around the world. Look at this picture. It's a color f…
@@ -495,6 +640,12 @@
   > The Dead Sea. A real lake with very, very salty water. People float there easily! The Dead Sea!
 - **info** stiff-phrase `teacher.segments[5].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > The Dead Sea. A real lake with very, very salty water. People float there easily! The Dead Sea!
+
+### L0672 — When Water Freezes
+- **error** spelling `teacher.segments[10].say` — unknown word "ick"  
+  > A tip. The part just before the ick ending is strong. Scientific. Energetic. Stamp on the strong part. Scientist. Scientific. Energy. Energ…
+- **error** spelling `teacher.segments[10].subtitleEn` — unknown word "ick"  
+  > A tip. The part just before the ick ending is strong. Scientific. Energetic. Stamp on the strong part. Scientist. Scientific. Energy. Energ…
 
 ### L0677 — Paper Is Made from Trees
 - **info** contraction `conversation.lines[3].en` — "What is" → "what's"?
@@ -801,8 +952,6 @@
   > Now say it slowly. Hel… lo…
 - **warn** punctuation `teacher.segments[4].subtitleEn` — "…" → "..."  
   > Slowly. Not fast. Like a turtle. Walk… slowly. Slowly!
-- **warn** punctuation `teacher.segments[12].subtitleEn` — "…" → "..."  
-  > Say hello in a big voice. Hello! Now say it slowly. Hel… lo…
 - **warn** punctuation `teacher.segments[12].slide.items[1]` — "…" → "..."  
   > Now say it slowly. Hel… lo…
 - **warn** punctuation `teacher.segments[13].slide.items[3]` — "…" → "..."  
@@ -870,6 +1019,8 @@
 ### L0776 — Review the Play
 - **warn** punctuation `phonics.words[0]` — use one ! or ?  
   > Really?!
+- **warn** punctuation `teacher.segments[7].subtitleEn` — "…" → "..."  
+  > Kiko says, Next time, we should speak more slowly. The point? Say the good part first. Then say, Next time, we should… Kind and helpful!
 - **warn** punctuation `teacher.segments[8].subtitleEn` — use one ! or ?  
   > Sound review! Voice up for surprise. Really?! Can you OPEN the door? Make OPEN strong! And R. Riko rolls a round red rug.
 - **warn** punctuation `teacher.segments[8].slide.items[1]` — use one ! or ?  
@@ -1128,12 +1279,52 @@
 ### L0874 — The Building Which Makes Energy
 - **info** contraction `conversation.lines[0].en` — "What is" → "what's"?
 
+### L0881 — What's the Problem?
+- **error** spelling `teacher.segments[9].say` — unknown word "ick"  
+  > Sound time! Words with the ick ending. The strong beat comes right before ick. Electric. Robotic.
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "ick"  
+  > Sound time! Words with the ick ending. The strong beat comes right before ick. Electric. Robotic.
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0882 — An Idea That Helps
+- **error** spelling `teacher.segments[10].say` — unknown word "ick"  
+  > Sound time! More words with the ick ending. The strong beat is right before ick. Magnetic. Electronic.
+- **error** spelling `teacher.segments[10].subtitleEn` — unknown word "ick"  
+  > Sound time! More words with the ick ending. The strong beat is right before ick. Magnetic. Electronic.
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
+
+### L0883 — How Does It Work?
+- **error** spelling `teacher.segments[9].say` — unknown word "ick"  
+  > Sound time! The beat before ick is strong. The last ick is short and soft. Artistic. Athletic.
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "ick"  
+  > Sound time! The beat before ick is strong. The last ick is short and soft. Artistic. Athletic.
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0884 — Test and Improve
+- **error** spelling `teacher.segments[10].say` — unknown word "ick"  
+  > Sound time! More words with the ick ending. Find the strong beat before ick. Realistic. Historic.
+- **error** spelling `teacher.segments[10].subtitleEn` — unknown word "ick"  
+  > Sound time! More words with the ick ending. Find the strong beat before ick. Realistic. Historic.
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0890 — Technology Talk
+- **error** spelling `teacher.segments[9].say` — unknown word "ick"  
+  > Sound time! Let's review. A, I. AI. Three D. 3D. Robotic. The strong beat comes just before the ick ending.
+- **error** spelling `teacher.segments[9].subtitleEn` — unknown word "ick"  
+  > Sound time! Let's review. A, I. AI. Three D. 3D. Robotic. The strong beat comes just before the ick ending.
+
 ### L0891 — In 2050…
 - **warn** punctuation `title` — "…" → "..."  
   > In 2050…
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > In 2050…
 - **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0895 — Future City Plan
+- **error** spelling `teacher.segments[17].say` — unknown word "yoos"  
+  > Quiz time! How do we read USB? A, Like one word, yoos-bub. B, One letter at a time. U, S, B. Think!
+- **error** spelling `teacher.segments[17].subtitleEn` — unknown word "yoos"  
+  > Quiz time! How do we read USB? A, Like one word, yoos-bub. B, One letter at a time. U, S, B. Think!
 
 ### L0899 — City of Tomorrow Review
 - **warn** punctuation `conversation.lines[5].en` — "…" → "..."  
@@ -1316,6 +1507,10 @@
 ### L1040 — Children's Proposal
 - **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
 
+### L1050 — World 35 Grand Review
+- **error** spelling `teacher.segments[9].say` — unknown word "kwal"  
+  > Review time! Equality. Make kwal strong. Equality! International, inter means between, between countries.
+
 ### L1051 — Down to Deep Sea City
 - **info** contraction `conversation.lines[1].en` — "it is" → "it's"?
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
@@ -1425,9 +1620,9 @@
 
 ### L1081 — The Labyrinth of Tales
 - **info** stiff-phrase `teacher.segments[8].say` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
-  > Sound time! Stories use strong verbs that show how. Whisper. Speak very, very quietly. It starts with w-h, but it sounds like w. Whisper.
+  > Sound time! Stories use strong verbs that show how. Whisper. Speak very, very quietly. It starts with W, H, but it sounds like w. Whisper.
 - **info** stiff-phrase `teacher.segments[8].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
-  > Sound time! Stories use strong verbs that show how. Whisper. Speak very, very quietly. It starts with w-h, but it sounds like w. Whisper.
+  > Sound time! Stories use strong verbs that show how. Whisper. Speak very, very quietly. It starts with W, H, but it sounds like w. Whisper.
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1082 — The Clever Rabbit
@@ -1607,16 +1802,22 @@
 
 ### L1114 — Relieved and Embarrassed
 - **info** stiff-phrase `teacher.segments[9].say` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
-  > Sound time! Furious. Very, very angry! It starts like fury. It ends with i, o, u, s. Furious.
+  > Sound time! Furious. Very, very angry! It starts like fury. It ends with I, O, U, S. Furious.
 - **info** stiff-phrase `teacher.segments[9].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
-  > Sound time! Furious. Very, very angry! It starts like fury. It ends with i, o, u, s. Furious.
+  > Sound time! Furious. Very, very angry! It starts like fury. It ends with I, O, U, S. Furious.
 
 ### L1115 — Feelings Weather Report
 - **warn** uk-word `teacherScript` — "Biscuit" → cookie(s)  
   > Hello, everyone! Last time, we said, I was so embarrassed, but then I felt relieved. Today, Grandma Rowan has an idea. Every evening, she l…
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
+### L1117 — I Know How You Feel
+- **error** spelling `teacher.segments[11].say` — unknown word "Getover"  
+  > Get over. Feel better after something hard. Link it, like one word. Getover. Your turn! Look UP to. Let DOWN. Get OVER.
+
 ### L1118 — Just Listening
+- **error** spelling `teacher.segments[9].say` — unknown word "Openup"  
+  > Sound time! Open up. Start to talk about your feelings. Link it, like one word. Openup. UP is strong. Birimo opened up to Riko.
 - **warn** punctuation `teacher.segments[12].subtitleEn` — "…" → "..."  
   > Let's move! Knit a scarf. Click, click. Now pull the yarn… oops, it's tangled!
 
@@ -1685,9 +1886,9 @@
 - **warn** uk-word `teacherScript` — "Biscuit" → cookie(s)  
   > Hello, everyone! Last time, we said, What was your childhood like? Today, we're turning our interview into an article for the Heatherbrook …
 - **warn** uk-word `teacher.segments[9].say` — "Biscuit" → cookie(s)  
-  > Sound time! Play plus f, u, l is playful, full of fun, like Biscuit chasing his tail. Attentive is from attention, plus i, v, e. You notice…
+  > Sound time! Play plus F, U, L is playful, full of fun, like Biscuit chasing his tail. Attentive is from attention, plus I, V, E. You notice…
 - **warn** uk-word `teacher.segments[9].subtitleEn` — "Biscuit" → cookie(s)  
-  > Sound time! Play plus f, u, l is playful, full of fun, like Biscuit chasing his tail. Attentive is from attention, plus i, v, e. You notice…
+  > Sound time! Play plus F, U, L is playful, full of fun, like Biscuit chasing his tail. Attentive is from attention, plus I, V, E. You notice…
 - **info** lets-overuse `(lesson)` — 11 "Let's" in one lesson (aim ≤ 3)
 
 ### L1135 — Interview Show
@@ -2304,9 +2505,6 @@
 ### L0283 — Bow or Shake Hands?
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
-### L0289 — Why Do You Recommend It?
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
-
 ### L0291 — We Can Save the Sea
 - **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
@@ -2324,12 +2522,6 @@
 
 ### L0298 — Proposal Speech Rehearsal
 - **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
-
-### L0299 — Ocean of Life Review
-- **info** lets-overuse `(lesson)` — 10 "Let's" in one lesson (aim ≤ 3)
-
-### L0300 — World 10 Grand Review
-- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
 ### L0301 — What's Your Best Memory?
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
@@ -2371,9 +2563,6 @@
 - **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0337 — I Can Use a Computer.
-- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
-
-### L0338 — I Want a New Racket.
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0340 — Club Trial Review
@@ -2502,23 +2691,11 @@
 ### L0555 — Workshop Rules Poster
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
-### L0558 — It's Your Turn
-- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
-
-### L0559 — That's Not Fair!
-- **info** lets-overuse `(lesson)` — 13 "Let's" in one lesson (aim ≤ 3)
-
-### L0560 — Our Original Game
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
-
 ### L0564 — Reuse and Remake
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0567 — It's Broken!
 - **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
-
-### L0568 — How-To Card
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0571 — Drums on the Island
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
@@ -2777,18 +2954,6 @@
 
 ### L0879 — Who Am I?
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
-
-### L0881 — What's the Problem?
-- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
-
-### L0882 — An Idea That Helps
-- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
-
-### L0883 — How Does It Work?
-- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
-
-### L0884 — Test and Improve
-- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
 ### L0887 — Screens Everywhere
 - **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
