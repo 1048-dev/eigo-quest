@@ -3474,3 +3474,24 @@
 
 ### ほか
 - けした もの: なし。サーバー: 立てて いない（Gemini・sharp・vitest・tsc だけ）。
+
+## 2026-12-21 改善ループ 119・120（**エマ先生の うごきを ブラウザで 見て なおす・ループ 103〜120 を ぜんぶ 本番に**）
+
+### どこまで できたか
+- ループ 119 は とちゅうで きれて いた（記録 なし）。した こと: うごこう・テストの けっか・れんしゅうの おわり・ちからだめしに エマ先生の 上半身、check:all の 道具の なおし（english-words・vitest の maxWorkers・data-quiz-flash）、口の カードと かいわを べつの チャンクに。くわしくは BACKLOG ループ 119。
+- ループ 120: C: の あき 4.2 GB で はじめ、ビルド → /lesson **217 kB**（よさん 230）。`scripts/loop120-emma.ts` で エマ先生を はじめて ブラウザで 見た → 10 の もんだい（BACKLOG ループ 120）を なおした。
+- **本番 = コミット 920d395**（`npm run deploy:lean`・417 こ 送って 11.9 分）。ループ 102 いらいの デプロイ。
+
+### たしかめた こと
+- check:all は わけて ぜんぶ PASS（おなじ src）: english:lint error 0・tsc・vitest 235 ファイル 4,797・build・data・emoji・render・smoke 125/0・E2E 345/0・a11y・kana-ui・xbrowser 14/0・links 4,242・bundle。links は 1 回め ディスク 676 MB で disk-guard が とめた → .next-e2e を けして やりなおし PASS。
+- 本番: verify:prod 75/75・loop19-prod-voice 13/13・burst103 12/12 が 200（つめたい ときは 約 4 秒）・`.tmp/prod120.ts` で エマ先生が きえた コマ 0・絵 90 まい ぜんぶ 200。
+- QA（docs/final/QA-loop120.md・種 120）: ぜんぶ PASS（レッスン 60/60・テスト 12/12）
+- 声づくりは していない（文を かえて いない）。
+
+### のこり（つぎの ループの さいしょに）
+- よろこぶ ポーズの「e」の 口が 歯を 見せすぎる → Gemini の のこり 10 回で つくりなおす。ほかの 8 ポーズの e も 大きく して 見る。
+- おなじ 確認の 道具は `npx tsx scripts/loop120-emma.ts`（--only talk,play,cards,tests・--width 320）。
+- ほんとうの iPhone での 口の うごき（オーナーの 端末で）。
+
+### ほか
+- けした もの: .next-e2e（ビルドで つくりなおせる）だけ。
