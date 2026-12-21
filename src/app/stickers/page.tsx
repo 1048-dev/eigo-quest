@@ -57,6 +57,8 @@ export default function StickersPage() {
   if (stickers.length === 0) return <AwayCard testId="load-failed" note="シールちょうを よみこめなかったよ。あつめた シールは ちゃんと のこって いるよ。" back={{ href: "/map", label: "マップへ" }} />;
 
   const got = stickers.filter((s) => cleared.has(s.lessonNo));
+  // 改善ループ 121: シールは Lesson 800 まで。5・6年の 子に「クリアすると もらえるよ」と いわない（もらえない）
+  const complete = got.length === stickers.length;
   const byLesson = new Map(stickers.map((s) => [s.lessonNo, s]));
   const top = Math.max(0, ...[...cleared].filter((n) => n <= VARIETY_LAST_LESSON));
   // いま いる ワールドまで（さきの ワールドは 1つだけ「？」で みせる）
@@ -68,7 +70,7 @@ export default function StickersPage() {
 
   return (
     <div className="space-y-5">
-      <HeroScene title="シールちょう" subtitle="レッスンを クリアすると シールが 1まい もらえるよ" variant="dashboard" />
+      <HeroScene title="シールちょう" subtitle={complete ? "ぜんぶの シールを あつめたよ！ すごい！" : "レッスンを クリアすると シールが 1まい もらえるよ"} variant="dashboard" />
       <OfflineNote show={offline} />
       <div className="card rpg-rivets p-4 text-center">
         <p className="text-3xl" aria-hidden>📒</p>
