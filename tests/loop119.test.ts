@@ -83,6 +83,16 @@ describe("改善ループ 119: エマ先生の ポーズを ほかの ばしょ�
     expect(read("scripts/lib/e2eRobot.ts")).toContain("p[data-quiz-flash]");
   });
 
+  it("/lesson の さいしょの JS を かるく: かいわ と 口の カードは べつの チャンク（さきに しずかに よむ・retryImport）", () => {
+    const player = read("src/components/lesson/LessonPlayer.tsx");
+    expect(player).not.toMatch(/^import \{ ConversationStep \}/m);
+    expect(player).toContain('retryImport(() => import("@/components/lesson/ConversationStep"))');
+    expect(player).toMatch(/setTimeout\(\(\) => void loadConversation\(\)/);
+    const steps = read("src/components/lesson/LessonSteps.tsx");
+    expect(steps).not.toMatch(/^import \{ MouthCard \}/m);
+    expect(steps).toContain('retryImport(() => import("@/components/lesson/MouthCard"))');
+  });
+
   it("テストの けっか・れんしゅうの おわり・ちからだめしの けっか で つかう", () => {
     expect(read("src/components/test/TestRunner.tsx")).toMatch(/<EmmaResult passed=\{result\.passed\}/);
     expect(read("src/components/test/WrongPractice.tsx")).toContain("<EmmaResult passed");

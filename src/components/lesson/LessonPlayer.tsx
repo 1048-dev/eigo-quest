@@ -14,7 +14,7 @@ import { lastLearner, rememberLearner } from "@/lib/offline/lastLearner";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { Flashcards, PassageReading, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "@/components/lesson/LessonSteps";
 import { gradeBand } from "@/lib/curriculum/stages";
-import { ConversationStep } from "@/components/lesson/ConversationStep";
+import { retryImport } from "@/lib/device/freshPage";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { apiPost, canResend, SAVE_TIMEOUT_MS } from "@/lib/api/client";
 import { OnlineRetry } from "@/components/common/OnlineRetry";
@@ -40,6 +40,16 @@ import { loadStickers, toSticker, type Sticker } from "@/lib/game/stickers";
 
 /** 改善ループ 39: おうちの方の ご意見は クリアの 画面に だけ 出る → そのとき 読む（レッスンの はじめの 読みこみを かるく）。読めない ときは 出さない だけ */
 const FeedbackButton = dynamic(() => import("@/components/common/FeedbackButton").then((m) => m.FeedbackButton, () => () => null), { ssr: false });
+
+/**
+ * 改善ループ 119: かいわ（さいごの ステップ・マイク・ロールプレイ）は べつの チャンク。/lesson の さいしょの JS が 233 kB で
+ * よさん 230 kB を こえた（エマ先生の うごき ループ 116〜119）。かいわは いつも さいごの ステップ なので、ページが ひらいて 3 秒で
+ * しずかに 読みはじめれば まず まに あう（先生の 教室〈LessonSteps の loadClassroom〉と おなじ やりかた・retryImport で やりなおし）。
+ */
+const loadConversation = () => retryImport(() => import("@/components/lesson/ConversationStep"));
+if (typeof window !== "undefined") setTimeout(() => void loadConversation().catch(() => undefined), 3000);
+const ConversationLoading = () => <div className="card p-6 text-center text-sm font-bold text-[var(--ink-2)]" data-testid="conversation-loading">💬 おしゃべりの じゅんびを しているよ…</div>;
+const ConversationStep = dynamic(() => loadConversation().then((m) => m.ConversationStep), { ssr: false, loading: ConversationLoading });
 
 /** 改善ループ 22: つぎの ステップの ことばを とりはじめるまで */
 const AHEAD_WORDS_DELAY_MS = 5000;
