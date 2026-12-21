@@ -1,7 +1,7 @@
 "use client";
 /**
  * としょかんの うた・チャンツの 画面（/library/chant/[id] が データを 読んだ あとに 描く）:
- * 🎵 きく（ぜんぶ 読み上げ）／🗣️ まねっこ（1行 きいたら「きみの ばん」で まねする）。さいごまで やったら 1日1回 スタンプ（＋ コイン）。
+ * 🎵 きく（ぜんぶ 読み上げ）／📣 まねっこ（1行 きいたら「きみの ばん」で まねする）。さいごまで やったら 1日1回 スタンプ（＋ コイン）。
  * run10 P3: ページから 分けた（npm run check:render が チャンツ ぜんぶを サーバーで 描いて たしかめる）。
  */
 import { useRef, useState } from "react";
@@ -71,17 +71,17 @@ export function ChantView({ chant, state, initial }: { chant: Chant; state: Libr
         ) : (
           <>
             <button className="btn btn-coin whitespace-nowrap" onClick={() => void start("listen")}>🎵 きく</button>
-            <button className="btn btn-primary whitespace-nowrap" onClick={() => void start("echo")}>🗣️ まねっこ</button>
+            <button className="btn btn-primary whitespace-nowrap" onClick={() => void start("echo")}>📣 まねっこ</button>
           </>
         )}
         <button className="btn btn-ghost px-2 text-sm leading-tight" onClick={() => { reader.stop(); setSlow((s) => !s); }} aria-pressed={slow}>{slow ? "🐢 ゆっくり" : "🐇 ふつう"}</button>
-        <button className="btn btn-ghost px-2 text-sm leading-tight" onClick={() => setShowJa((v) => !v)} aria-pressed={showJa}>{showJa ? "あ やくを かくす" : "あ やくを みる"}</button>
+        <button className="btn btn-ghost px-2 text-sm leading-tight" onClick={() => setShowJa((v) => !v)} aria-pressed={showJa}>{showJa ? "💬 やくを かくす" : "💬 やくを みる"}</button>
       </div>
 
       {mode === "echo" && (
         <div className={`card flex items-center gap-3 p-3 ${reader.yourTurn ? "bg-[#2fd08a] text-white" : ""}`} aria-live="polite">
           <Portrait id="riko" size={44} />
-          <p className="text-lg font-black">{reader.yourTurn ? "🗣️ きみの ばん！ おおきな こえで まねしてね" : "👂 よく きいてね…"}</p>
+          <p className="text-lg font-black">{reader.yourTurn ? "📣 きみの ばん！ おおきな こえで まねしてね" : "👂 よく きいてね…"}</p>
         </div>
       )}
 

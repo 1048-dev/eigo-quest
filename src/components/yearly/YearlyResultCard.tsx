@@ -11,7 +11,7 @@ import type { SkillScores, YearlyGrowth } from "@/lib/yearly/types";
 export const SKILL_JA: Record<keyof SkillScores, { label: string; icon: string; color: string }> = {
   listening: { label: "聞く", icon: "👂", color: "linear-gradient(90deg,#4cc9f0,#7be0ff)" },
   reading: { label: "読む", icon: "📖", color: "linear-gradient(90deg,#5fe39a,#b8f5a0)" },
-  speaking: { label: "話す", icon: "🗣️", color: "linear-gradient(90deg,#ff9f43,#ffd83a)" },
+  speaking: { label: "話す", icon: "🎤", color: "linear-gradient(90deg,#ff9f43,#ffd83a)" },
   writing: { label: "書く", icon: "✏️", color: "linear-gradient(90deg,#c77dff,#f0a6ff)" },
 };
 const SKILL_KEYS = Object.keys(SKILL_JA) as (keyof SkillScores)[];

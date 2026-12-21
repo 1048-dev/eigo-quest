@@ -162,7 +162,7 @@ function draftSegments(lesson: LessonDef, lim: typeof LIMITS, extraRounds: numbe
   // オープニング（run19 P6: きょうの ことばの 絵を ならべる。🎬 だけの 画面に しない）
   const preview = lesson.vocab.filter((v) => v.en.trim() && v.emoji).slice(0, 4).map((v) => ({ emoji: v.emoji!, en: v.en }));
   d.push(talk("intro", "haru", `きょうの まとめだよ！ Lesson ${lesson.lessonNo}「${lesson.titleJa}」`, { emoji: "🎬", preview }));
-  d.push(talk("intro", "birimo", "ハルの あとに つづけて、こえに だして いってみよう！", { emoji: "🗣️" }));
+  d.push(talk("intro", "birimo", "ハルの あとに つづけて、こえに だして いってみよう！", { emoji: "📣" }));
 
   // ことば
   const vocab = nonEmpty(lesson.vocab).slice(0, lim.words);

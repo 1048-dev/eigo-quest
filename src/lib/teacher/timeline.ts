@@ -367,7 +367,8 @@ export function autoScript(lesson: TimelineLesson, partner?: string): TeacherSeg
 // 口の 形（ビセーム）
 // ---------------------------------------------------------------------------
 
-export type Viseme = "rest" | "a" | "e" | "o" | "u" | "m" | "f";
+/** c = 子音（t・d・s・n・k・l・r など）: 口は すこし だけ あく */
+export type Viseme = "rest" | "a" | "e" | "o" | "u" | "m" | "f" | "c";
 
 const KANA_ROWS: [Viseme, string][] = [
   ["a", "あかさたなはまやらわがざだばぱぁゃゎ"],
@@ -388,7 +389,8 @@ export function visemeOf(ch: string, prev: Viseme = "rest"): Viseme {
   if (/[uwq]/.test(c)) return "u";
   if (/[mbp]/.test(c)) return "m";
   if (/[fv]/.test(c)) return "f";
-  if (/[a-z]/.test(c)) return prev === "e" ? "a" : "e";
+  // 改善ループ 121: のこりは 子音。まえは e と a を いれかえて いて、話す あいだ ずっと 口を 大きく パクパク して いた
+  if (/[a-z]/.test(c)) return "c";
   const code = ch.charCodeAt(0);
   const hira = code >= 0x30a1 && code <= 0x30f6 ? String.fromCharCode(code - 0x60) : ch;
   const k = KANA.get(hira);

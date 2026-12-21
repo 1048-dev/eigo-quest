@@ -2,7 +2,7 @@
 /**
  * 年に1回の 力だめしの 画面（/yearly が データを 読んだ あとに 描く。run7 P-yearly）。
  * run10 P3: ページから 分けた（npm run check:render が 5 ステージ ぜんぶの 画面を サーバーで 描いて たしかめる）。
- *  はじめに → 👂 聞く → 📖 読む → 🗣️ 話す（AI の キャラクターと）→ ✏️ 書く → 採点 → 結果（保護者向けの 見かたも）
+ *  はじめに → 👂 聞く → 📖 読む → 🎤 話す（AI の キャラクターと）→ ✏️ 書く → 採点 → 結果（保護者向けの 見かたも）
  *  - 受ける ステージは 到達レッスンで きまる。問題は その ステージの JSON だけ あとから 読む
  *  - 1 年に 1 回（おためしは 1 回）。採点は サーバー（話す・書くは AI、つかえない ときは ルール）。
  *    つながらない おためしモードでは この ブラウザで ルール採点して のこす
@@ -32,7 +32,7 @@ type Phase = YearlyPhase;
 const SECTION: Record<"listening" | "reading" | "speaking" | "writing", { icon: string; ja: string }> = {
   listening: { icon: "👂", ja: "きく" },
   reading: { icon: "📖", ja: "よむ" },
-  speaking: { icon: "🗣️", ja: "はなす" },
+  speaking: { icon: "🎤", ja: "はなす" },
   writing: { icon: "✏️", ja: "かく" },
 };
 const ORDER = ["listening", "reading", "speaking", "writing"] as const;
@@ -260,7 +260,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
             const s = r.detail.speaking[p.id];
             return (
               <div key={p.id} className="rounded-xl bg-black/25 p-2">
-                <p lang="en" className="font-bold">🗣️ {p.askEn}</p>
+                <p lang="en" className="font-bold">🎤 {p.askEn}</p>
                 <p className="text-xs">{"●".repeat(s?.score ?? 0)}{"○".repeat((s?.max ?? 4) - (s?.score ?? 0))} {s?.commentJa}</p>
                 {p.kind !== "readAloud" && <p lang="en" className="mt-1 text-xs text-[var(--ink-2)]">おてほん: {p.sample}</p>}
               </div>

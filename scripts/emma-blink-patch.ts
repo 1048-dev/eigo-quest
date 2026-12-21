@@ -15,7 +15,7 @@
 import { existsSync, mkdirSync, readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
-import { cutout, load, place, type Img } from "./final-art-process";
+import { cutoutFile, place, type Img } from "./final-art-process";
 
 const ROOT = process.cwd();
 const RAW = path.join(ROOT, ".motion-art", "raw", "characters");
@@ -27,7 +27,7 @@ const W = 470, H = 800;
 const FEATHER = 5;
 
 async function placed(file: string): Promise<Img> {
-  const c = await place(cutout(await load(file)), W, H, 0.98, 0.97, 0.024, 0.88);
+  const c = await place(await cutoutFile(file), W, H, 0.98, 0.97, 0.024, 0.88);
   const { data } = await c.raw().toBuffer({ resolveWithObject: true });
   return { w: W, h: H, px: data };
 }

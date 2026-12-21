@@ -191,7 +191,9 @@ function ParentPage() {
   const canAdd = children.length < AUTH_LIMITS.maxChildren;
   const hasPassword = me?.parent?.hasPassword ?? true;
   const lineName = me?.parent?.lineDisplayName;
-  const loginAs = me?.parent?.email ? `${me.parent.email} でログイン中` : me?.parent?.lineLinked ? `LINE${lineName ? `（${lineName}）` : ""} でログイン中` : undefined;
+  // 「でロ／グイン中」と 切れない ように つなぐ（U+2060 は 改行しない しるし・見えない）
+  const loggedIn = [..."でログイン中"].join("\u2060");
+  const loginAs = me?.parent?.email ? `${me.parent.email} ${loggedIn}` : me?.parent?.lineLinked ? `LINE${lineName ? `（${lineName}）` : ""} ${loggedIn}` : undefined;
 
   return (
     <div className="space-y-5 pb-6">

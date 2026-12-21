@@ -98,7 +98,8 @@ export default function StickersPage() {
                     {on ? (
                       <button type="button" className="grid aspect-square w-full place-items-center rounded-full border-2 border-[var(--gold-dark)] bg-[#fbe3b0] text-3xl shadow"
                         onClick={() => { setPicked(s); stopSpeech(); void speak(s.text, 0.85); }} aria-label={`${s.text}（Lesson ${n}）`}>
-                        <span aria-hidden>{s.emoji}</span>
+                        {/* 改善ループ 121: ⚪（white）や ☁️ が クリーム色の シールで 見えない → うすい ふち */}
+                        <span aria-hidden className="[filter:drop-shadow(0_0_1.5px_rgba(70,45,10,0.75))]">{s.emoji}</span>
                       </button>
                     ) : (
                       <span className="grid aspect-square w-full place-items-center rounded-full border-2 border-dashed border-[var(--ink-2)]/40 bg-[var(--bg)] text-sm font-black text-[var(--ink-2)]" aria-label={`Lesson ${n}（まだ）`}>{n}</span>

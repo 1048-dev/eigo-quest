@@ -229,7 +229,7 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
       )}
       {s.phase === "manual" && (
         <>
-          <p className={`text-lg font-black ${head}`}>🗣️ こえに だして いってみよう！</p>
+          <p className={`text-lg font-black ${head}`}>📣 こえに だして いってみよう！</p>
           <div className="flex w-full max-w-sm flex-col gap-2">
             <button type="button" className="btn btn-coin w-full px-6 py-4 text-2xl" onClick={() => dispatch({ type: "selfDone" })} data-testid="speak-self">いえたよ！</button>
             <button type="button" className={ghost} onClick={play}>🔊 もういちど きく</button>

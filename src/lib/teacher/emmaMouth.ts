@@ -1,6 +1,6 @@
 /**
  * 改善ループ 117（PLAN「Update Dec 20 Emma motion」C）: 3DCG の エマ先生の 口の かたちを えらぶ。
- *  - 文字の 口（timeline の visemeAt: a / e / o / u / m / f / rest）で かたちの しゅるい
+ *  - 文字の 口（timeline の visemeAt: a / e / o / u / m / f / c / rest）で かたちの しゅるい
  *  - 声の 大きさ（lib/speech/audioEnvelope: 0〜1）で あけかた（しずか → とじる・小さい → すこし あける）
  *  - 大きさが わからない（ブラウザの 読み上げ・よみこみ中）ときは 文字の 口だけ
  * null = もとの 絵（口を とじた ほほえみ）。絵は public/art/characters/mouth/emma-<pose>-<shape>.webp。
@@ -17,6 +17,7 @@ export function emmaMouthShape(v: Viseme, level: number | null): EmmaMouthShape 
   if (v === "rest" || v === "m") return null;
   if (level !== null && level < MOUTH_SILENT) return null;
   if (v === "f" || v === "u") return v;
+  if (v === "c") return "small"; // 子音は すこし だけ あける
   if (level !== null && level < MOUTH_SOFT) return "small";
   return v;
 }
