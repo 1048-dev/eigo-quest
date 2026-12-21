@@ -15,7 +15,7 @@ import { emmaMouthShape, hasEmmaMouth, MOUTH_SILENT, MOUTH_SOFT } from "@/lib/te
 import { emmaPosePool, pickEmmaPose, type EmmaPhotoPose } from "@/lib/teacher/emmaPose";
 import { envelopeFromSamples, levelAt } from "@/lib/speech/audioEnvelope";
 import { EmmaPhoto } from "@/components/teacher/EmmaAnimated";
-import { Phonics } from "@/components/lesson/LessonSteps";
+import { MouthCards } from "@/components/lesson/MouthCard";
 import { MOUTH_CARDS, mouthCardsFor } from "@/lib/phonics/mouthCards";
 import { buildLessonFlow } from "@/lib/curriculum/questions";
 
@@ -160,13 +160,14 @@ describe("改善ループ 117: フォニックスの 口の カード（D）", (
     expect([MOUTH_CARDS.b.voiced, MOUTH_CARDS.p.voiced, MOUTH_CARDS.th.voiced, MOUTH_CARDS.dh.voiced, MOUTH_CARDS.s.voiced, MOUTH_CARDS.v.voiced]).toEqual([true, false, false, true, false, true]);
   });
 
-  it("Phonics の ステップに カードが 出る（L74: 2 まい・L30: なし）・うごきを へらす CSS", () => {
+  it("Phonics の ステップに カードが 出る（L74: 2 まい・L30: なし）・うごきを へらす CSS（ループ 119: カードは べつの チャンクの MouthCards）", () => {
+    expect(readFileSync(path.join(ROOT, "src/components/lesson/LessonSteps.tsx"), "utf8")).toContain("<MouthCards focus={focus} sounds={sounds} />");
     const p74 = getLesson(74)!.phonics;
-    const html = renderToStaticMarkup(createElement(Phonics, { focus: p74.focus, words: p74.words, tipJa: p74.tipJa, sounds: p74.sounds, onDone: () => {} }));
+    const html = renderToStaticMarkup(createElement(MouthCards, { focus: p74.focus, sounds: p74.sounds }));
     expect(html.match(/data-testid="mouth-card"/g)?.length).toBe(2);
     expect(html).toContain("/art/phonics/mouth/th.webp");
     const p30 = getLesson(30)!.phonics;
-    expect(renderToStaticMarkup(createElement(Phonics, { focus: p30.focus, words: p30.words, tipJa: p30.tipJa, sounds: p30.sounds, onDone: () => {} }))).not.toContain("mouth-card");
+    expect(renderToStaticMarkup(createElement(MouthCards, { focus: p30.focus, sounds: p30.sounds }))).not.toContain("mouth-card");
     const css = readFileSync(path.join(ROOT, "src", "app", "globals.css"), "utf8");
     expect(css).toMatch(/prefers-reduced-motion: reduce\) \{ \.mouthcard-from \{ animation: none; opacity: 0; \} \.mouthcard-to \{ animation: none; opacity: 1; \} \}/);
   });

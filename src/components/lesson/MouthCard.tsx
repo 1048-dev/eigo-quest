@@ -4,7 +4,7 @@
  * 2 コマ（ふつうの 口 → その 音の 口）を CSS で くりかえす（globals.css の mouthcard-from / mouthcard-to）。
  * データは lib/phonics/mouthCards.ts。
  */
-import type { MouthCard as Card, SideView } from "@/lib/phonics/mouthCards";
+import { mouthCardsFor, type MouthCard as Card, type SideView } from "@/lib/phonics/mouthCards";
 
 const SKIN = "#f3c9ad";
 const SKIN_EDGE = "#c98d6e";
@@ -77,5 +77,19 @@ export function MouthCard({ card }: { card: Card }) {
       </div>
       <p className="mt-2 text-sm font-bold leading-snug">👄 {card.hintJa}</p>
     </figure>
+  );
+}
+
+/**
+ * 改善ループ 119: フォニックスの ステップの カード ぜんぶ（えらぶ ＋ ならべる）。LessonSteps から べつの チャンクで よむ
+ * （/lesson の さいしょの JS が 235 kB に なり 230 kB の よさんを こえた ため。カードは フォニックスの ステップ だけ）。
+ */
+export function MouthCards({ focus, sounds }: { focus: string[]; sounds?: string[] }) {
+  const cards = mouthCardsFor(focus, sounds);
+  if (cards.length === 0) return null;
+  return (
+    <div className={`mt-4 grid gap-3 ${cards.length > 1 ? "sm:grid-cols-2" : ""}`} data-testid="mouth-cards">
+      {cards.map((c) => <MouthCard key={c.key} card={c} />)}
+    </div>
   );
 }

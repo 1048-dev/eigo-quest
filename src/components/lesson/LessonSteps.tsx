@@ -9,8 +9,6 @@ import { audioKeyOf, speechAfterAnswer, toPublic } from "@/lib/curriculum/public
 import type { PassageLine, PassageMode, PassageQuestion } from "@/lib/curriculum/passage";
 import { canPicture } from "@/lib/curriculum/emoji";
 import { focusExampleWord, focusLabel, phonicsWordClass } from "@/lib/curriculum/phonicsButtons";
-import { mouthCardsFor } from "@/lib/phonics/mouthCards";
-import { MouthCard } from "@/components/lesson/MouthCard";
 import { EmmaReact, EmmaReactPreload } from "@/components/lesson/EmmaReact";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { playItemAudio, prefetchSpeech, speak, stopSpeech } from "@/lib/speech/tts";
@@ -48,6 +46,11 @@ if (typeof window !== "undefined") void loadClassroom().catch(() => undefined);
 const ClassroomLoading = () => <div className="card p-6 text-center text-sm font-bold text-[var(--ink-2)]">👩‍🏫 せんせいを よんでいるよ…</div>;
 const VirtualClassroom = dynamic(() => loadClassroom().then((m) => m.VirtualClassroom), { ssr: false, loading: ClassroomLoading });
 const TeacherVideoPlayer = dynamic(() => loadClassroom().then((m) => m.TeacherVideoPlayer), { ssr: false, loading: ClassroomLoading });
+// 改善ループ 119: フォニックスの 口の カード（絵の SVG・ひらがなの ヒント）も べつの チャンク（/lesson の さいしょの JS 235 → 230 kB いか）。
+// ページが ひらいて 4 秒 たったら しずかに 読んで おく（フォニックスは 先生・カードの あと なので ふつうは まに あう）
+const loadMouthCards = () => retryImport(() => import("@/components/lesson/MouthCard"));
+if (typeof window !== "undefined") setTimeout(() => void loadMouthCards().catch(() => undefined), 4000);
+const MouthCards = dynamic(() => loadMouthCards().then((m) => m.MouthCards), { ssr: false, loading: () => null });
 
 export function TeacherVideo({ lesson, partner, videoUrl, teacherName, items, onDone, resume, onProgress }: { lesson: TimelineLesson; partner?: string; videoUrl?: string; teacherName: string; items?: LearningItemDef[]; onDone: Done; resume?: TeacherPlace; onProgress?: (p: TeacherPlace) => void }) {
   if (videoUrl) return <TeacherVideoPlayer videoUrl={videoUrl} teacherName={teacherName} onDone={() => onDone()} />;
@@ -129,7 +132,6 @@ export function TprDrill({ items, actions, onDone, initial, older = false }: { i
 /** examples: サーバー（または おためしで ワールドを 読んだ あと）が 作った おてほん。なければ ブラウザの 基本の きまりで さがす */
 export function Phonics({ focus, words, tipJa, examples, spoken, sounds, onDone, initial }: { focus: string[]; words: string[]; tipJa: string; examples?: string[]; spoken?: string[]; sounds?: string[]; onDone: Done; initial?: { lit?: { word: string; n: number } } }) {
   // 改善ループ 117: 口の カード（正面の アップ ＋ よこから の 図・ひらがなの ヒント）。むずかしい 音 だけ・多くて 2 まい
-  const cards = mouthCardsFor(focus, sounds);
   const [lit, setLit] = useState<{ word: string; n: number } | null>(initial?.lit ?? null);
   // 文字の なまえ（シー・エー・ティー）は 読まない。もじを じゅんばんに 光らせてから、ことばを ゆっくり → ふつうの はやさで
   // run10: 数・年号は spoken（英語の 読みかた。1600 → sixteen hundred）で 読む
@@ -153,11 +155,7 @@ export function Phonics({ focus, words, tipJa, examples, spoken, sounds, onDone,
   return (
     <div className="card p-6">
       <p className="rounded-xl bg-[var(--bg)] p-3 text-sm">💡 {tipJa}</p>
-      {cards.length > 0 && (
-        <div className={`mt-4 grid gap-3 ${cards.length > 1 ? "sm:grid-cols-2" : ""}`}>
-          {cards.map((c) => <MouthCard key={c.key} card={c} />)}
-        </div>
-      )}
+      <MouthCards focus={focus} sounds={sounds} />
       <div className="mt-4 flex flex-wrap justify-center gap-3">
         {focus.map((f, i) => {
           const label = focusLabel(f);

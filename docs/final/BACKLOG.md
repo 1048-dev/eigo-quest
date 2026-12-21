@@ -2,6 +2,26 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 119（2026-12-21）— **エマ先生を うごこう・テストの けっか にも・ディスクが あいて check:all（道具の なおし 3 つ）**
+
+C: の あき 147 MB（はじめ）→ フル vitest の あとで とつぜん 4.7 GB（わたしは けして いない）→ 7〜10 GB。4 GB を こえたので ループ 103 いらい はじめて check:all を まわした。
+1 回め（ひとつづき）は とちゅうの PC の おもさ（あき メモリ 16〜230 MB・おくれ さいだい 745 秒）で E2E が たくさん おち、2 時間の かべで WebKit の ところで とまった → 道具を なおして 3 つに わけて やりなおし（下の 表の 10）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **うごこう（EmmaSays）の エマ先生が いつも おなじ まるい 顔**（ループ 118 の「ディスク まちの あいだ」） | LessonGames の EmmaSays | 中（1〜4 年の 毎日） | なおした: 上半身（EmmaBust・立ち絵の 切りぬき）。エマ先生の ばん → point_up／open_hands／present／happy（ラウンドで かわる）・ビリモの ばん → うすい idle・こたえた あと → ほめる／おしい！（クイズと おなじ）・おわり → cheer（🙌 の かわり）。つぎの 2 まいを preload |
+| 2 | **テストの けっかに エマ先生が いない**（ハル・リコ・ビリモ だけ） | TestRunner（復習・まとめ・ボス・アリーナ・お宝） | 中 | なおした: EmmaResult（ごうかく → cheer/fist_pump/high_five/clap・まだ → encourage/so_close ＋ かなの ひとこと） |
+| 3 | まちがいの れんしゅうの おわり・ちからだめしの けっか にも エマ先生 | WrongPractice・YearlyView | 低〜中 | なおした（いつも ほめる なかま・ひとことは かな だけ） |
+| 4 | **E2E の ロボットが クイズの ⭕ を 数えられない（「0 問」）** ← ループ 118 で ⭕／❌ の 文を エマ先生と ならべた とき `<p class="card mt-3">` が なくなった（ブラウザで 見て いなかった） | scripts/lib/e2eRobot.ts・loop3-struggle・prod-verify | 高（check:all・verify:prod が おちる） | なおした: QuizRun の ⭕／❌ の 文に `data-quiz-flash`・ロボットは `p.card.mt-3, p[data-quiz-flash]`。tests/loop119 で まもる |
+| 5 | english:lint が error 64（ループ 103〜118 の 声の なおしで ふえた 音の つづり kuh・ull・kwuh・Byoo・Openup など 16 語） | scripts/english-words.txt | 中（check:all が おちる） | なおした: 前後を 見て ぜんぶ わざと の つづり → [intentional]（先生の 台本 だけ ゆるす） |
+| 6 | check:all の vitest が 4,791／4,791 PASS なのに「Timeout calling onTaskUpdate」3 つで FAIL | scripts/check-all.ts | 中 | なおした: `--maxWorkers=2`（.tmp/vt105 と おなじ） |
+| 7 | 1 回めの E2E の のこりの ✖（DB の Invalid invocation・30 秒 タイムアウト・ちからだめしの DB 0 行・PDF 503） | E2E | ？ | PC の おもさ（あき メモリ 16〜230 MB の 時間に だけ 出た）と 見て、わけた 2 回めで たしかめる（下） |
+| 8 | ブラウザで エマ先生の あたらしい ばしょを 見て いない | — | 中 | check:all の E2E・描画で 画面は とおる。見た目は デプロイ の あと |
+| 9 | Gemini | — | — | 110 / 120 回（こんかい 0。あたらしい 絵 なし） |
+| 10 | check:all を 1 つづきで まわすと 2 時間を こえる（Bash の かべ）→ 中で とまる | — | 中（道具） | 3 つに わけた（A: lint・tsc・vitest・build・data・emoji・render／B: smoke-offline・e2e／C: a11y・kana-ui・xbrowser・links・bundle） |
+
+テスト: tests/loop119.test.ts（7）。vitest **234 ファイル・4,791／4,791 PASS**（`.tmp/vt105.mjs`）。
+
 ## ループ 118（2026-12-21）— **クイズの あとの エマ先生・話す 口を 9 ポーズに・よこ図の 見なおし（本番は まだ）**
 
 C: の あき 161 MB（はじめ）→ 約 150 MB（おわり。Gemini の 生の 絵 約 4.5 MB・ほかは ほかの アプリ）。4 GB 未満 なので ビルド・ブラウザ QA・check:all・デプロイは しなかった（ループ 103〜117 と おなじ）。
