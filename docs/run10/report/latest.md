@@ -1,16 +1,13 @@
 # check:all レポート（さいごの 実行）
 
-- 日時: 2026-12-21T18:00:55.109Z
-- コミット: 5b5fc58 改善ループ 124: ステータスの まちがった「のびしろ」・選択肢の 大きさ・としょかんの 🔒・見出し・ボタンの はば・図鑑の 漢字（10 こ（コミット前の 変更あり）
-- コマンド: `npm run check:all -- --only english-lint,tsc,build,bundle`
-- けっか: **PASS**（4 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 10m30s
+- 日時: 2026-12-21T20:12:47.272Z
+- コミット: 2e091c1 改善ループ 124: QA 74/74（1 回めで）（コミット前の 変更あり）
+- コマンド: `npm run check:all -- --only e2e`
+- けっか: **PASS**（1 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 40m17s
 
 | # | name | result | count | time | note |
 |---|---|---|---|---|---|
-| 1 | english:lint（ぜんぶ） | ✅ PASS | 198653 strings / 1756 units・error 0 warn 527 info 713 | 22s |  |
-| 2 | tsc | ✅ PASS | 0 errors | 45s |  |
-| 3 | next build | ✅ PASS | 102 routes | 9m14s |  |
-| 4 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 204/230 kB・/lesson/[lessonNo] 218/230 kB | 5s |  |
+| 1 | E2E（本物の DB・Phase 4） | ✅ PASS | worlds 40/40・checks 345 OK / 0 NG・2219s | 40m12s |  |
 
 ## JS の 大きさ（First Load JS）
 

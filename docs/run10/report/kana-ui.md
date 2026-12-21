@@ -1,6 +1,6 @@
 # 小1・小2 の 画面の 漢字（run20 D）
 
-- 日時: 2026-12-21T16:41:18.242Z・サーバー: http://localhost:3700・画面 390x844・`npm run check:kana-ui`
+- 日時: 2026-12-21T19:42:05.397Z・サーバー: http://localhost:3700・画面 390x844・`npm run check:kana-ui`
 - L1・L300 の 子どもで 子どもの 画面を ひらき、`document.body.innerText` と aria-label に 漢字（[\u3400-\u9FFF] など）が あれば 失敗。保護者の 画面は のぞく。
 - しらべた 画面 45・漢字の あった 画面 0・ひらけなかった 画面 0
 
@@ -17,7 +17,7 @@
 | あお（L1） | だれが あそぶ？ | /who | なし |
 | あお（L1） | スタート | /welcome | なし |
 | あお（L1） | お宝アラート（マップ） | /map | なし |
-| あお（L1） | お宝の テスト | /test/treasure-3?alert=cmxxi2m4b004ftk600h3hhwff | なし |
+| あお（L1） | お宝の テスト | /test/treasure-3?alert=cmxxoj3sg004ftkrw2lz8ikbh | なし |
 | あお（L1） | リンク /lesson/1 | /lesson/1 | なし |
 | あお（L1） | リンク /library/story/s1-01 | /library/story/s1-01 | なし |
 | あお（L1） | リンク /test/mini-1-5 | /test/mini-1-5 | なし |
@@ -38,7 +38,7 @@
 | みどり（L300） | だれが あそぶ？ | /who | なし |
 | みどり（L300） | スタート | /welcome | なし |
 | みどり（L300） | お宝アラート（マップ） | /map | なし |
-| みどり（L300） | お宝の テスト | /test/treasure-3?alert=cmxxi3qww004htk609cnev18u | なし |
+| みどり（L300） | お宝の テスト | /test/treasure-3?alert=cmxxok8g0004htkrwsktsa31u | なし |
 | みどり（L300） | リンク /test/check-295 | /test/check-295 | なし |
 | みどり（L300） | リンク /recap/299 | /recap/299 | なし |
 | みどり（L300） | リンク /test/arena-1-270?mode=MIXED | /test/arena-1-270?mode=MIXED | なし |
@@ -56,10 +56,10 @@
 
 - マップ（/map）: 漢字 28 か所
 - ステータス（/dashboard）: 漢字 23 か所
-- ずかん・ガチャ（/gacha）: 漢字 26 か所
+- ずかん・ガチャ（/gacha）: 漢字 20 か所
 - アリーナ（/arena）: 漢字 12 か所
 - ランキング（/ranking）: 漢字 11 か所
-- としょかん（/library）: 漢字 13 か所
+- としょかん（/library）: 漢字 12 か所
 - シールちょう（/stickers）: 漢字 11 か所
 - ちからだめし（/yearly）: 漢字 17 か所
 - だれが あそぶ？（/who）: 漢字 7 か所
