@@ -116,6 +116,18 @@ export function shortTopicJa(topic: string): string {
   return t || topic.trim();
 }
 
+/** これより 長い 単元名は、おはなしの ばめん（「あつい なつの 日、ガスと ゲイルが おちついて…」）に なって いる ことが 多い */
+const MAX_TOPIC_CHARS = 20;
+
+/**
+ * 改善ループ 122: 保護者に 見せる レッスンの 見出し。みじかい 単元名は そのまま、長い ものは レッスンの 題名（「ちょっとだけ さんせい」）。
+ * まえは 3年 いこうの 半分 いじょうで、「ならったこと（学校の単元）」に 物語の 文が ならび、何を 習ったか わからなかった
+ */
+export function parentTopicJa(l: Pick<LessonDef, "titleJa"> & { school: Pick<LessonDef["school"], "topic"> }): string {
+  const topic = shortTopicJa(l.school.topic);
+  return [...topic].length > MAX_TOPIC_CHARS && l.titleJa ? l.titleJa : topic;
+}
+
 function coreFirst<T extends { core?: boolean }>(xs: readonly T[]): T[] {
   return [...xs.filter((x) => x.core), ...xs.filter((x) => !x.core)];
 }
@@ -125,7 +137,7 @@ export function learnedOf(l: LessonDef, completedOn: string): WeeklyLearned {
     lessonNo: l.lessonNo,
     titleJa: l.titleJa,
     title: l.title,
-    topicJa: shortTopicJa(l.school.topic),
+    topicJa: parentTopicJa(l),
     grammar: l.school.grammar,
     testPoints: l.school.testPoints.slice(0, MAX_TEST_POINTS),
     words: coreFirst(l.vocab).slice(0, MAX_WORDS).map((v) => ({ en: v.en, ja: v.ja })),
@@ -145,7 +157,7 @@ export function upcomingTopics(completed: ReadonlyMap<number, string>, total = T
   for (let n = next; n < next + UPCOMING_LOOKAHEAD && n <= total && out.length < MAX_UPCOMING; n++) {
     const l = getLesson(n);
     if (!l) continue;
-    const topicJa = shortTopicJa(l.school.topic);
+    const topicJa = parentTopicJa(l);
     if (seen.has(topicJa)) continue;
     seen.add(topicJa);
     out.push({ lessonNo: n, topicJa, titleJa: l.titleJa });
@@ -166,7 +178,7 @@ export function weeklyCommentJa(d: Pick<WeeklyDigest, "lessonsThisWeek" | "lesso
     : d.lessonsThisWeek > d.lessonsLastWeek && d.lessonsLastWeek > 0 ? "先週より多く学習できました。"
       : d.studyDaysThisWeek >= 3 ? "よいペースで続けられています。"
         : "少しずつ前に進んでいます。";
-  return `${praise}下の「ならった表現」を、おうちでも英語で声をかけてみてください（例：お子さまに質問して、英語で答えてもらう）。`;
+  return `${praise}下の「ならったこと」を開くと、習った表現が出ます。おうちでも英語で声をかけてみてください（例：お子さまに質問して、英語で答えてもらう）。`;
 }
 
 export function buildWeeklyDigest(input: {

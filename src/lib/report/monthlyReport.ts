@@ -19,7 +19,7 @@ import { daysBetween, localDate } from "@/lib/domain/dates";
 import { SKILL_LABELS_JA, weakSkillsOf, type MasteryResult } from "@/lib/domain/mastery";
 import { SKILLS, type Skill } from "@/lib/domain/types";
 import { learnedBetween, type LearnedWords } from "./learnedWords";
-import { countPassedTests, shortTopicJa } from "./weeklyDigest";
+import { countPassedTests, parentTopicJa } from "./weeklyDigest";
 import { WORLD_COUNT, worldName } from "@/lib/game/worlds";
 
 // ---------------------------------------------------------------------------
@@ -183,7 +183,7 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
       if (!l) continue;
       // 改善ループ 83: おうちの方の「この1週間」と おなじ 短い 単元名。まえは そのままで、PDF に 英文の 見出しと
       // 「。」の あとの おはなしの 文（「にじの はしの 上で ゆうじょうフェスティバル。あおと あいいろが もどる」）まで 出て いた
-      const topicJa = shortTopicJa(l.school.topic);
+      const topicJa = parentTopicJa(l);
       if (!seenTopic.has(topicJa) && nextTopics.length < MAX_TOPICS) {
         seenTopic.add(topicJa);
         nextTopics.push({ lessonNo: n, topicJa, titleJa: l.titleJa });

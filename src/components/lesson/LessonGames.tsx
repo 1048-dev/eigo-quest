@@ -294,6 +294,17 @@ export function StepHint({ hintKey }: { hintKey: string }) {
       setShow(false);
     }
   }, [hintKey]);
+  // 改善ループ 122: 「わかった」を おさずに クイズを はじめる 子は、こたえの ボタンが さいごまで 小さい スマホの 画面の 下に おされて いた
+  // → ほかの ボタンを おしたら（もう はじめて いる）しまう。click は ボタンの しごとの あとに とどくので、おした ものは きえない
+  useEffect(() => {
+    if (!show) return;
+    const started = (e: MouseEvent) => {
+      const el = e.target as Element | null;
+      if (el?.closest?.("button") && !el.closest("[data-testid='step-hint']")) setShow(false);
+    };
+    document.addEventListener("click", started);
+    return () => document.removeEventListener("click", started);
+  }, [show, hintKey]);
   if (!show || !STEP_HINTS[hintKey]) return null;
   return (
     // 改善ループ 17: 字を 大きく した スマホでは 文が 4〜5文字の たての 列に なり「。」が 行の はじめに きた → 文に 11字ぶんの はばを とり、入らなければ ボタンは 下の 行

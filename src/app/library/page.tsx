@@ -41,7 +41,7 @@ function StoryRow({ s, open, best }: { s: StoryMeta; open: boolean; best?: numbe
       <span className="lt-hide text-3xl" aria-hidden>{open ? s.emoji : "📕"}</span>
       <span className="lt-grow min-w-0 flex-1">
         <span lang="en" className="block text-base font-black leading-snug">{s.title}</span>
-        <span className="block truncate text-xs text-[var(--ink-2)]">{s.titleJa}・やく{s.minutes}ぷん</span>
+        <span className="block text-xs text-[var(--ink-2)]">{s.titleJa}<span className="whitespace-nowrap">・やく{s.minutes}ぷん</span></span>
       </span>
       {open ? (
         <span className="shrink-0 text-sm font-black" aria-label={best !== undefined ? `よんだ（${best}もん せいかい）` : "まだ よんでいない"}>
@@ -101,8 +101,8 @@ export default function LibraryPage() {
           <Portrait id="kiko" size={52} />
           <span className="min-w-0 flex-1">
             <span className="block font-title text-xs text-[var(--gold-dark)]">きょうの おすすめ</span>
-            <span lang="en" className="block truncate text-lg font-black">{pick.emoji} {pick.title}</span>
-            <span className="block truncate text-xs text-[var(--ink-2)]">{pick.titleJa}</span>
+            <span lang="en" className="block text-lg font-black leading-snug">{pick.emoji} {pick.title}</span>
+            <span className="block text-xs text-[var(--ink-2)]">{pick.titleJa}</span>
           </span>
           <span className="btn btn-primary shrink-0 px-4">よむ ▶</span>
         </Link>

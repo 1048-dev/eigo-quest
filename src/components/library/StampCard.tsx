@@ -21,8 +21,8 @@ export function StampCard({ local, rewardedToday, dailyCoins, offline, now = new
   const k = useK();
   return (
     <div className="card rpg-rivets p-4">
-      <div className="flex items-center justify-between gap-2">
-        <p className="font-title text-lg">📮 きょうの ごほうび</p>
+      <div className="flex flex-wrap items-center justify-between gap-x-2">
+        <p className="whitespace-nowrap font-title text-lg">📮 きょうの ごほうび</p>
         <p className="text-sm font-black">{rewardedToday ? "✅ もらったよ！" : offline ? "🔖 スタンプ" : `🪙+${dailyCoins} と スタンプ`}</p>
       </div>
       <p className="mt-1 text-xs text-[var(--ink-2)]">

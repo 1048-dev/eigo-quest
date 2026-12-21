@@ -239,7 +239,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
           ? <Link href={`/test/${encodeURIComponent(gate)}`} className="btn btn-coin mt-4 w-full">{gate.startsWith("boss-") ? (isLast ? "さいごの ボスに いどむ！" : "ボスに いどむ！") : "まとめテストへ"}</Link>
           : !isLast && !result.dayDone && <Link href={`/lesson/${lesson.lessonNo + 1}`} className="btn btn-coin mt-4 w-full">つぎのレッスンへ</Link>)}
         {/* 改善ループ 12: 小さい スマホ（高さ 560px）で「まとめテストへ」「つぎのレッスンへ」が 下の メニューの うらに かくれて いた → あしたの ヒントと シールは ボタンの あと */}
-        {result.ok && !result.again && !isLast && !result.dayDone && <p className="mt-3 text-sm text-[var(--ink-2)]">あしたは「ふくしゅうクエスト」から はじめよう。いちばん コインが もらえるよ 🪙</p>}
+        {result.ok && !result.again && !isLast && !result.dayDone && <p className="mt-3 text-sm text-[var(--ink-2)]">あしたは「ふくしゅうクエスト」から はじめよう。いちばん コインが <span className="whitespace-nowrap">もらえるよ 🪙</span></p>}
         {sticker && (
           <div className="ring-pop mx-auto mt-3 flex max-w-xs items-center gap-3 rounded-2xl border-2 border-dashed border-[var(--gold-dark)] bg-[var(--bg)] p-3 text-left" data-testid="lesson-sticker">
             <span className="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-white text-4xl shadow" aria-hidden>{sticker.emoji}</span>

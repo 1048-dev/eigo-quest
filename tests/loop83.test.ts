@@ -6,7 +6,7 @@
  */
 import { describe, expect, it } from "vitest";
 import { getLesson, TOTAL_LESSONS } from "@/lib/curriculum";
-import { shortTopicJa } from "@/lib/report/weeklyDigest";
+import { parentTopicJa, shortTopicJa } from "@/lib/report/weeklyDigest";
 import { buildMonthlyReport } from "@/lib/report/monthlyReport";
 
 const JA = /[\u3040-\u30ff\u4e00-\u9fff]/;
@@ -37,7 +37,7 @@ describe("学校の 単元名（おうちの方）", () => {
       expect(r.nextTopics.length, `L${start}`).toBeGreaterThan(0);
       expect(new Set(r.nextTopics.map((t) => t.topicJa)).size).toBe(r.nextTopics.length);
       for (const t of r.nextTopics) {
-        expect(t.topicJa).toBe(shortTopicJa(getLesson(t.lessonNo)!.school.topic));
+        expect(t.topicJa).toBe(parentTopicJa(getLesson(t.lessonNo)!)); // 改善ループ 122: 長い 単元名は 題名に
         expect(t.topicJa, `L${t.lessonNo}`).not.toContain("。");
         expect(JA.test(t.topicJa), `L${t.lessonNo}`).toBe(true);
       }

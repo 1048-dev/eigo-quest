@@ -51,7 +51,7 @@ input, textarea { color: inherit; }
 @layer base {
   body { word-break: keep-all; overflow-wrap: anywhere; }
   /* auto-phrase（Chrome・Edge）は 文節で 改行。ほかの ブラウザは 2つめを 読まず normal */
-  .ja-prose { word-break: normal; word-break: auto-phrase; overflow-wrap: break-word; }
+  .ja-prose { word-break: normal; word-break: auto-phrase; overflow-wrap: break-word; line-break: strict; /* 改善ループ 122: 小さい「ゅ」「っ」「ー」を 行の はじめに しない */ }
   /* 英語（lang="en"）は いままでどおり 単語の とちゅうで 切らない（最小の はばは 単語の はば） */
   :lang(en) { overflow-wrap: break-word; }
 }

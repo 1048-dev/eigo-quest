@@ -157,7 +157,7 @@ export function layoutReport(c: Canvas, r: MonthlyReport, level = 0): { dropped:
   if (r.weakItems.length) item(`忘れかけの ことば: ${r.weakItems.slice(0, fit.weak).map((x) => (x.ja ? `${x.text}（${x.ja}）` : x.text)).join("　")}`);
 
   heading(r.nextLessonNo ? `これからの 予定（Lesson ${r.nextLessonNo} から）` : "これからの 予定（すべてのレッスンを終えました）");
-  for (const t of r.nextTopics.slice(0, fit.topics)) item(`・Lesson ${t.lessonNo}〜　${t.topicJa}（${t.titleJa}）`);
+  for (const t of r.nextTopics.slice(0, fit.topics)) item(`・Lesson ${t.lessonNo}〜　${t.topicJa}${t.titleJa === t.topicJa ? "" : `（${t.titleJa}）`}`);
   if (r.nextPhonics.length) item(`フォニックス: ${r.nextPhonics.slice(0, fit.phonics).join("　")}`);
 
   heading("おうちの方へ");

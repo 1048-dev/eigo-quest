@@ -7,6 +7,43 @@
  */
 import type { ChildOverview, WeeklyDigestView } from "@/lib/api/contracts";
 
+/** 改善ループ 122: ならった ことは さいきんの 3つ だけ 見せて、のこりは たたむ（子ども 3人で ページが 8,000px を こえて いた） */
+const LEARNED_SHOWN = 3;
+/** わかちがきの 見出し: スペースで だけ 改行（.ja-prose の 中では「じ／ゅんばん」と 切れた） */
+const topicClass = "[word-break:keep-all] [overflow-wrap:anywhere]";
+
+function LearnedItem({ l }: { l: WeeklyDigestView["learned"][number] }) {
+  return (
+      <li>
+        <details className="rounded-lg bg-black/20 px-2 py-1.5">
+          <summary className="cursor-pointer text-sm">
+            <span className="mr-1 text-xs text-[var(--ink-2)]">L{l.lessonNo}</span>
+            <span className={`font-bold ${topicClass}`}>{l.topicJa || l.titleJa}</span>
+          </summary>
+          <dl className="mt-1.5 space-y-1 text-xs">
+            {l.grammar && <div><dt className="inline font-bold">英語の形：</dt><dd className="inline" lang="en">{l.grammar}</dd></div>}
+            {l.testPoints.length > 0 && (
+              <div>
+                <dt className="font-bold">学校のテストで見られる点</dt>
+                <dd><ul className="list-disc pl-4">{l.testPoints.map((t) => <li key={t}>{t}</li>)}</ul></dd>
+              </div>
+            )}
+            {l.expressions.length > 0 && (
+              <div>
+                <dt className="font-bold">ならった表現（おうちで声をかけてみましょう）</dt>
+                <dd><ul className="pl-1">{l.expressions.map((e) => <li key={e.en}><span lang="en" className="font-bold">{e.en}</span> <span className="text-[var(--ink-2)]">{e.ja}</span></li>)}</ul></dd>
+              </div>
+            )}
+            {l.words.length > 0 && (
+              <div><dt className="inline font-bold">ことば：</dt><dd className="inline">{l.words.map((w, i) => <span key={w.en}>{i > 0 && " ／ "}<span lang="en">{w.en}</span> = {w.ja}</span>)}</dd></div>
+            )}
+            {l.phonics.length > 0 && <div><dt className="inline font-bold">フォニックス：</dt><dd className="inline" lang="en">{l.phonics.join(" / ")}</dd></div>}
+          </dl>
+        </details>
+      </li>
+  );
+}
+
 const linkClass = "font-bold text-[var(--sky)] underline underline-offset-4";
 
 function trendJa(thisWeek: number, lastWeek: number): string {
@@ -62,37 +99,17 @@ export function WeeklyPanel({ week, newWords }: { week: WeeklyDigestView; newWor
         <div className="mt-3">
           <h5 className="text-xs font-black text-[var(--on-dark-2)]">ならったこと（学校の単元）</h5>
           <ul className="mt-1 space-y-1.5">
-            {week.learned.map((l) => (
-              <li key={l.lessonNo}>
-                <details className="rounded-lg bg-black/20 px-2 py-1.5">
-                  <summary className="cursor-pointer text-sm">
-                    <span className="mr-1 text-xs text-[var(--ink-2)]">L{l.lessonNo}</span>
-                    <span className="font-bold">{l.topicJa || l.titleJa}</span>
-                  </summary>
-                  <dl className="mt-1.5 space-y-1 text-xs">
-                    {l.grammar && <div><dt className="inline font-bold">英語の形：</dt><dd className="inline" lang="en">{l.grammar}</dd></div>}
-                    {l.testPoints.length > 0 && (
-                      <div>
-                        <dt className="font-bold">学校のテストで見られる点</dt>
-                        <dd><ul className="list-disc pl-4">{l.testPoints.map((t) => <li key={t}>{t}</li>)}</ul></dd>
-                      </div>
-                    )}
-                    {l.expressions.length > 0 && (
-                      <div>
-                        <dt className="font-bold">ならった表現（おうちで声をかけてみましょう）</dt>
-                        <dd><ul className="pl-1">{l.expressions.map((e) => <li key={e.en}><span lang="en" className="font-bold">{e.en}</span> <span className="text-[var(--ink-2)]">{e.ja}</span></li>)}</ul></dd>
-                      </div>
-                    )}
-                    {l.words.length > 0 && (
-                      <div><dt className="inline font-bold">ことば：</dt><dd className="inline">{l.words.map((w, i) => <span key={w.en}>{i > 0 && " ／ "}<span lang="en">{w.en}</span> = {w.ja}</span>)}</dd></div>
-                    )}
-                    {l.phonics.length > 0 && <div><dt className="inline font-bold">フォニックス：</dt><dd className="inline" lang="en">{l.phonics.join(" / ")}</dd></div>}
-                  </dl>
-                </details>
-              </li>
-            ))}
+            {week.learned.slice(0, LEARNED_SHOWN).map((l) => <LearnedItem key={l.lessonNo} l={l} />)}
           </ul>
-          {week.learnedMore > 0 && <p className="mt-1 text-xs text-[var(--ink-2)]">ほか {week.learnedMore}回のレッスン</p>}
+          {week.learned.length > LEARNED_SHOWN && (
+            <details className="mt-1.5" data-testid="learned-more">
+              <summary className="min-h-10 cursor-pointer py-2 text-sm font-bold text-[var(--sky)]">この1週間のほかの{week.learned.length - LEARNED_SHOWN}回も見る</summary>
+              <ul className="space-y-1.5">
+                {week.learned.slice(LEARNED_SHOWN).map((l) => <LearnedItem key={l.lessonNo} l={l} />)}
+              </ul>
+              {week.learnedMore > 0 && <p className="mt-1 text-xs text-[var(--ink-2)]">ほか {week.learnedMore}回のレッスン</p>}
+            </details>
+          )}
         </div>
       )}
 
@@ -100,7 +117,7 @@ export function WeeklyPanel({ week, newWords }: { week: WeeklyDigestView; newWor
         <div className="mt-3">
           <h5 className="text-xs font-black text-[var(--on-dark-2)]">これから学ぶ単元</h5>
           <ul className="mt-1 list-disc pl-5 text-xs">
-            {week.upcoming.map((u) => <li key={u.lessonNo}><span className="text-[var(--ink-2)]">L{u.lessonNo}〜</span> {u.topicJa}</li>)}
+            {week.upcoming.map((u) => <li key={u.lessonNo}><span className="text-[var(--ink-2)]">L{u.lessonNo}〜</span> <span className={topicClass}>{u.topicJa}</span></li>)}
           </ul>
         </div>
       )}
