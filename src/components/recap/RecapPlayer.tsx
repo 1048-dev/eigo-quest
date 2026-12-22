@@ -58,6 +58,9 @@ export function recapAheadTexts(segs: readonly Pick<RecapSegment, "en">[], index
  * はじまった ばかりの まとめが 0:00 で とまって いた（3G で JS が とどく まえの「▶ さいせい」を おした 子も。scripts/loop90-screens.ts）
  */
 export const RECAP_TAP_GUARD_MS = 600;
+
+/** loop132: まとめを ひらいた 子と いま えらばれて いる 子が ちがう */
+export const RECAP_OTHER_CHILD_JA = "さいごまで みたね！ いまは べつの こが えらばれているよ。「だれが あそぶ？」で じぶんを えらんでね。";
 export const ignoreStopTap = (startedAt: number, now: number): boolean => now - startedAt < RECAP_TAP_GUARD_MS;
 
 const RECAP_AWAY_JA = "さいごまで みたね！ でんぱが とどかなくて コインは まだだよ。つながってから もういちど みてね。";
@@ -80,7 +83,7 @@ function haruPose(s: RecapSegment): Pose {
 export const recapAgain = (r: RecapWatchedResponse | null): RecapWatchedResponse | null =>
   r && r.coinsAwarded > 0 ? { ...r, coinsAwarded: 0, alreadyToday: true, messageJa: "きょうの まとめコインは もう もらったよ。また あしたね！" } : r;
 
-export function RecapPlayer({ script, offline = false, initial }: { script: RecapScript; offline?: boolean; initial?: RecapInitial }) {
+export function RecapPlayer({ script, offline = false, initial, learnerRef }: { script: RecapScript; offline?: boolean; initial?: RecapInitial; learnerRef?: string }) {
   const segs = script.segments;
   const [index, setIndex] = useState(initial?.index ?? 0);
   const [phase, setPhase] = useState<Phase>(initial?.phase ?? "speak");
@@ -110,14 +113,16 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
   const reportWatched = useCallback(async () => {
     if (reportedRef.current) { setReward(recapAgain); return; }
     reportedRef.current = true;
-    const r = await apiPost(`/api/recap/${script.lessonNo}/watched`, RecapWatchedResponseSchema, {}, { timeoutMs: SAVE_TIMEOUT_MS });
+    const r = await apiPost(`/api/recap/${script.lessonNo}/watched`, RecapWatchedResponseSchema, learnerRef ? { learnerRef } : {}, { timeoutMs: SAVE_TIMEOUT_MS });
     // 通信に失敗しても「見たね！」は出す（まとめはおまけ・ゲートではない）
     // 改善ループ 41: とどかなかった ときは、もういちど みれば また おくる（まえは この 画面では 二度と おくらず、コインが 入らないことも 出なかった。サーバーは 1日1回なので 2回 おくっても だいじょうぶ）
     if (isUnreachable(r) && !offline) { reportedRef.current = false; setReward({ ...r.data, messageJa: RECAP_AWAY_JA }); return; }
     // 改善ループ 48: サーバーには とどいたが きろく できなかった（DB が いっしゅん とまった・こみあって いる）ときも、もういちど みれば おくる
     if (!r.ok || !r.data.saved) reportedRef.current = false;
+    // loop132: べつの タブで きょうだいが えらばれて いた（コインは その 子に 入れて いない）
+    if (r.status === 409) { setReward({ ...r.data, ok: true, coinsAwarded: 0, saved: false, messageJa: RECAP_OTHER_CHILD_JA }); return; }
     setReward(r.data);
-  }, [script.lessonNo, offline]);
+  }, [script.lessonNo, offline, learnerRef]);
 
   const run = useCallback(async (from: number) => {
     const token = ++runRef.current;

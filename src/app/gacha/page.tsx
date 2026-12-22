@@ -67,7 +67,7 @@ export default function GachaPage() {
     setMsg(null);
     setBusy(true);
     setResult(null);
-    const res = await apiPost("/api/gacha", GachaResponseSchema, { useRareTicket });
+    const res = await apiPost("/api/gacha", GachaResponseSchema, { useRareTicket, learnerRef: col.learnerRef });
     // 改善ループ 4: つながって いた 子に 返事が とどかなかった → にせものの モンスターを 見せない（まえは「でた！」の あとで ずかんから きえた）。
     // サーバーには とどいて いた かも しれない ので 図鑑を 読みなおし、ふえて いれば それが 出た モンスター
     if (!offline && (isUnreachable(res) || res.data.offline)) {
@@ -95,6 +95,9 @@ export default function GachaPage() {
           ? (c.owned ?? []).map((o) => (o.id === r.data.monster!.id ? { ...o, count: o.count + 1 } : o))
           : [...(c.owned ?? []), { id: r.data.monster!.id, count: 1 }],
       }));
+    } else if (r.status === 409) {
+      // loop132: べつの タブで きょうだいが えらばれた（その 子の コインは つかって いない）
+      setMsg(k("いまは べつの こが 選ばれているよ。「だれが あそぶ？」で じぶんを 選んでね。", "いまは べつの こが えらばれているよ。「だれが あそぶ？」で じぶんを えらんでね。"));
     } else {
       setMsg(r.data.reasonJa || r.error || k("召喚できなかったよ。", "しょうかん できなかったよ。"));
     }

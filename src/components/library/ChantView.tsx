@@ -50,7 +50,7 @@ export function ChantView({ chant, state, initial }: { chant: Chant; state: Libr
     if (turn.current !== id) return;
     setMode(null);
     if (!completed) return;
-    const r = await finishActivity({ kind: "chant", id: chant.id, finished: true }, null, state.offline);
+    const r = await finishActivity({ kind: "chant", id: chant.id, finished: true }, null, state.offline, state.learnerRef);
     if (turn.current === id) setResult(r);
   };
 

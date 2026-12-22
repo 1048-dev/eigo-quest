@@ -48,7 +48,7 @@ export function TalkView({ theme, state, initial, onLeave }: { theme: TalkTheme;
     sending.current = true;
     setSaving(true);
     try {
-      const r = await finishActivity({ kind: "talk", id: theme.id, turns }, null, state.offline);
+      const r = await finishActivity({ kind: "talk", id: theme.id, turns }, null, state.offline, state.learnerRef);
       setResult({ ...r, turns });
     } finally { sending.current = false; setSaving(false); }
   };

@@ -32,7 +32,7 @@ const TABS: { id: Tab; label: string }[] = [
 ];
 
 function Lock({ lesson }: { lesson: number }) {
-  return <span className="shrink-0 rounded-lg bg-black/10 px-2 py-1 text-center text-[11px] font-bold leading-tight" aria-label={`Lesson ${lesson} で ひらく`}>🔒 L{lesson}<br />で ひらく</span>;
+  return <span className="shrink-0 rounded-lg bg-black/10 px-2 py-1 text-center text-[11px] font-bold leading-tight" aria-label={`Lesson ${lesson} を クリアすると ひらく`}>🔒 L{lesson}を<br />クリアで ひらく</span>;
 }
 
 function StoryRow({ s, open, best }: { s: StoryMeta; open: boolean; best?: number }) {
@@ -135,7 +135,7 @@ export default function LibraryPage() {
         <div className="card p-3 text-sm opacity-70" aria-disabled>
           {laterStages.map((st) => {
             const list = stories.filter((s) => s.stage === st);
-            return <p key={st}>🔒 ステージ{st}「{stageName(st)}」の おはなし {list.length}こ（Lesson {Math.min(...list.map((s) => s.unlockLesson))} から）</p>;
+            return <p key={st}>🔒 ステージ{st}「{stageName(st)}」の おはなし {list.length}こ（Lesson {Math.min(...list.map((s) => s.unlockLesson))} を クリアすると）</p>;
           })}
         </div>
       )}

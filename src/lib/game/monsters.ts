@@ -93,7 +93,7 @@ export interface MonsterDef {
 export const RARITY_STYLE: Record<Rarity, { frame: "bronze" | "gold" | "platinum" | "darkepic"; frameJa: string; gradeJa: string; /** run20 D: かな */ gradeKana: string; stars: number; aura: boolean; holo: boolean }> = {
   COMMON: { frame: "bronze", frameJa: "ブロンズ", gradeJa: "ノーマル", gradeKana: "ノーマル", stars: 1, aura: false, holo: false },
   RARE: { frame: "gold", frameJa: "ゴールド", gradeJa: "レア", gradeKana: "レア", stars: 2, aura: false, holo: false },
-  EPIC: { frame: "platinum", frameJa: "プラチナ", gradeJa: "ヒーロー級", gradeKana: "えいゆうきゅう", stars: 3, aura: true, holo: true },
+  EPIC: { frame: "platinum", frameJa: "プラチナ", gradeJa: "ヒーロー級", gradeKana: "ヒーローきゅう", stars: 3, aura: true, holo: true },
   LEGENDARY: { frame: "darkepic", frameJa: "ダークエピック", gradeJa: "神話級", gradeKana: "しんわきゅう", stars: 4, aura: true, holo: true },
 };
 

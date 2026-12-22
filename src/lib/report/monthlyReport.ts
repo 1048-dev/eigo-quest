@@ -14,7 +14,7 @@
 import { getItem, getLesson, TOTAL_LESSONS } from "@/lib/curriculum";
 import { levelOfLesson, monthPackOfLesson, schoolGradeCompleted, stageDef, stageOfLesson, type MonthPack } from "@/lib/curriculum/stages";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
-import { streakAsOf } from "@/lib/domain/coins";
+import { attemptCountsForStreak, streakAsOf } from "@/lib/domain/coins";
 import { daysBetween, localDate } from "@/lib/domain/dates";
 import { SKILL_LABELS_JA, weakSkillsOf, type MasteryResult } from "@/lib/domain/mastery";
 import { SKILLS, type Skill } from "@/lib/domain/types";
@@ -100,7 +100,7 @@ export interface ReportInput {
   /** 完了したレッスン → 完了した日（"YYYY-MM-DD"） */
   completedLessons: ReadonlyMap<number, string>;
   /** その月のテストの記録（ふつうのテスト・アリーナ・お宝） */
-  attempts: readonly { assessmentId: string; passed: boolean; takenOn: string; source?: string }[];
+  attempts: readonly { assessmentId: string; passed: boolean; takenOn: string; source?: string; score?: number }[];
   /** 改善ループ 59: レッスンを した 日（クリアずみの レッスンの おさらいも。ほかの 月の 日が 入って いても よい） */
   lessonDays?: ReadonlySet<string>;
   mastery: MasteryResult;
@@ -224,7 +224,7 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
     studyDaysThisMonth: studyDays.size,
     testsPassedThisMonth: countPassedTests(monthAttempts),
     // 改善ループ 130: すぎた 月（さいごに べんきょうした 日が now より あと）は いまの 連続で なく その 日までの 連続
-    streakDays: streakAsOf(child, [...completedLessons.values(), ...attempts.map((a) => a.takenOn), ...(input.lessonDays ?? [])], localDate(now)),
+    streakDays: streakAsOf(child, [...completedLessons.values(), ...attempts.filter(attemptCountsForStreak).map((a) => a.takenOn), ...(input.lessonDays ?? [])], localDate(now)),
     longestStreak: child.longestStreak,
     overall: mastery.overall,
     lessonsDone,

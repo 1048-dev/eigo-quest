@@ -181,6 +181,17 @@ export function currentStreak(u: { streakDays: number; lastStudyDate: string | n
  * asOf より あとなら つかえない（11月の レポートに 12月の 連続が 出た）→ べんきょうした 日の 一覧から 数えなおす。
  * asOf の 日か その まえの 日から さかのぼって つづいて いる 日数（currentStreak と おなじ「きのう まで OK」）。
  */
+/**
+ * loop132: テストの きろくが 連続の 日に なるか（progressService の touchStreak と おなじ きまり）。
+ * ふつうの テスト・コインが もらえる 正答率の アリーナ・ごうかくした おたから。てきとうに おした アリーナ・おちた おたからは 入れない。
+ * source・score が ない（古い 形）は いままでどおり 入れる
+ */
+export function attemptCountsForStreak(a: { source?: string | null; score?: number | null; passed: boolean }): boolean {
+  if (!a.source || a.source === "NORMAL") return true;
+  if (a.source === "ARENA") return (a.score ?? 1) >= CURRICULUM_RULES.arenaCoinMinScore;
+  return a.passed;
+}
+
 export function streakAsOf(
   u: { streakDays: number; lastStudyDate: string | null },
   studyDays: Iterable<string>,

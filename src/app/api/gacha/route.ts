@@ -1,4 +1,5 @@
-import { currentUserId } from "@/lib/auth";
+import { resolveLearner } from "@/lib/auth";
+import { learnerMismatch } from "@/lib/auth/learnerRef";
 import { prisma } from "@/lib/db";
 import { GACHA_RULES } from "@/lib/domain/config";
 import { rollMonster } from "@/lib/domain/gacha";
@@ -9,9 +10,13 @@ import type { GachaResponse } from "@/lib/api/contracts";
 
 /** POST /api/gacha  body: { useRareTicket?: boolean } — コイン（またはレア券）でガチャを1回。図鑑100体から出る */
 export const POST = withOffline("gacha", async (req) => {
-  const userId = await currentUserId();
-  const body = (await readJsonBody(req)) as { useRareTicket?: unknown };
+  const body = (await readJsonBody(req)) as { useRareTicket?: unknown; learnerRef?: unknown };
   const useRareTicket = body?.useRareTicket === true;
+  const learner = await resolveLearner({ create: true });
+  // loop132: べつの タブで きょうだいが えらばれた → その 子の コイン・レア券を つかわない（レッスン・テストと おなじ）
+  const other = learnerMismatch(typeof body?.learnerRef === "string" ? body.learnerRef.slice(0, 40) : undefined, learner);
+  if (other) return other;
+  const userId = learner.userId;
 
   const result: GachaResponse = await prisma.$transaction(async (tx) => {
     const fail = async (reasonJa: string): Promise<GachaResponse> => {

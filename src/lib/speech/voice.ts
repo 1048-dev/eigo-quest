@@ -67,7 +67,13 @@ export function loadSpeechRate(): SpeechRate {
   if (!s) return DEFAULT_SPEECH_RATE;
   try {
     // loop131: その 子の キーが まだ ない ときは、ループ 128 より まえの 端末で 1つの 値（「ゆっくり」に して いた 子が もとに もどらない）
-    const v = s.getItem(speechRateKey()) ?? s.getItem(SPEECH_RATE_KEY);
+    // loop132: その 値は さいしょに よんだ 1人の 子に うつして けす（まえは きょうだい ぜんいんが また おなじ 速さに なった）
+    const key = speechRateKey();
+    let v = s.getItem(key);
+    if (v == null && key !== SPEECH_RATE_KEY) {
+      v = s.getItem(SPEECH_RATE_KEY);
+      if (v != null) { s.setItem(key, v); s.removeItem(SPEECH_RATE_KEY); }
+    }
     return v == null ? DEFAULT_SPEECH_RATE : normalizeSpeechRate(v);
   } catch {
     return DEFAULT_SPEECH_RATE;

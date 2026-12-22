@@ -1,4 +1,5 @@
-import { currentUserId } from "@/lib/auth";
+import { resolveLearner } from "@/lib/auth";
+import { learnerMismatch } from "@/lib/auth/learnerRef";
 import { isDbUp } from "@/lib/db";
 import { claimLibraryReward } from "@/lib/services/libraryService";
 import { jsonError, jsonOk, readJsonBody, withApi } from "@/lib/api/server";
@@ -23,7 +24,11 @@ export const POST = withApi("library-reward", async (req) => {
   let res: LibraryRewardResponse;
   try {
     if (!(await isDbUp())) throw new Error("database is down");
-    const r = await claimLibraryReward(await currentUserId(), activity);
+    const learner = await resolveLearner({ create: true });
+    // loop132: べつの タブで きょうだいが えらばれた → その 子に コインを 入れない
+    const other = learnerMismatch(body.learnerRef, learner);
+    if (other) return other;
+    const r = await claimLibraryReward(learner.userId, activity);
     switch (r.status) {
       case "AWARDED":
         res = { ok: true, coinsAwarded: r.coins, alreadyToday: false, completed: true, saved: true, messageJa: `${r.labelJa} コイン +${r.coins}` };

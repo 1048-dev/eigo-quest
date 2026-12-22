@@ -278,7 +278,7 @@ export function buildResult(test: YearlyTest, answers: YearlyAnswers, takenOn: s
     spMax += s.max;
     speakingDetail[p.id] = { ...s, text: answers.speaking[p.id] ?? "" };
   }
-  const wText = test.writing.kind === "words" ? (answers.writingWords ?? []).join(" / ") : answers.writingText ?? "";
+  const wText = test.writing.kind === "words" ? (answers.writingWords ?? []).map((w) => w || "—").join(" / ") : answers.writingText ?? "";
   const scores: SkillScores = {
     listening: L.percent,
     reading: R.percent,

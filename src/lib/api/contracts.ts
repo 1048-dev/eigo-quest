@@ -192,6 +192,8 @@ export const CollectionResponseSchema = z.object({
   owned: safeArray(z.object({ id: z.string(), count: num(1) })),
   coins: num(0),
   rareTickets: num(0),
+  /** loop132: この 図鑑の 子の しるし（ガチャを おすときに かえす） */
+  learnerRef: z.string().optional().catch(undefined),
 });
 export type CollectionResponse = z.output<typeof CollectionResponseSchema>;
 
@@ -440,6 +442,8 @@ export const LibraryRewardRequestSchema = z.object({
   answers: z.array(z.number().int().min(-1).max(9)).max(10).catch([]),
   finished: z.boolean().catch(false),
   turns: z.coerce.number().int().min(0).max(50).catch(0),
+  /** loop132: としょかんを ひらいた 子の しるし（GET /api/library の learnerRef） */
+  learnerRef: z.string().max(40).optional().catch(undefined),
 });
 export type LibraryRewardRequest = z.input<typeof LibraryRewardRequestSchema>;
 

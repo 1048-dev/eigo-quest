@@ -57,7 +57,7 @@ export function StoryView({ story, state, initial }: { story: Story; state: Libr
     setPhase("result");
     // 改善ループ 55: よわい 電波で まって いる あいだに「もういちど よむ」→ まえの 回の ことばが つぎの けっかに 出た
     const id = roundNow.current;
-    const r = await finishActivity({ kind: "story", id: story.id, answers }, story, state.offline);
+    const r = await finishActivity({ kind: "story", id: story.id, answers }, story, state.offline, state.learnerRef);
     if (roundNow.current === id) setResult(r);
   };
 

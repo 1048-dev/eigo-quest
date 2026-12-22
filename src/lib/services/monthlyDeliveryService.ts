@@ -15,6 +15,7 @@ import { randomUUID } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import type { Prisma } from "@prisma/client";
+import { attemptCountsForStreak } from "@/lib/domain/coins";
 import { prisma } from "@/lib/db";
 import { hashToken, isWellFormedToken, newToken } from "@/lib/auth/session";
 import { localDate } from "@/lib/domain/dates";
@@ -82,11 +83,12 @@ export async function buildReportForChild(childId: string, month: string, now = 
     computeUserMastery(childId, now),
     loadLearnedWords(childId),
     // loop131: テストだけの 日も 連続に 入る（touchStreak）→ すぎた 月は まえの 120日の テストの 日も 見る
-    prisma.testAttempt.findMany({ where: { userId: childId, takenOn: { gte: from < range.gte ? from : range.gte, lte: range.lte } }, select: { assessmentId: true, passed: true, takenOn: true, source: true } }),
+    prisma.testAttempt.findMany({ where: { userId: childId, takenOn: { gte: from < range.gte ? from : range.gte, lte: range.lte } }, select: { assessmentId: true, passed: true, takenOn: true, source: true, score: true } }),
     loadLessonDays(childId, from, today),
   ]);
   const attempts = attemptsAll.filter((a) => a.takenOn >= range.gte);
-  const testDaysBefore = attemptsAll.filter((a) => a.takenOn < range.gte).map((a) => a.takenOn);
+  // loop132: 連続に なる テストの 日だけ（てきとうに おした アリーナ・おちた おたからは 入れない）
+  const testDaysBefore = attemptsAll.filter((a) => a.takenOn < range.gte && attemptCountsForStreak(a)).map((a) => a.takenOn);
   const studyDaysBefore = testDaysBefore.length ? new Set([...(lessonDays ?? []), ...testDaysBefore]) : lessonDays;
   // 改善ループ 43: now より あとの きろくは 入れない。まえは リンクを 20日 あとに ひらくと、その日までの レッスンで 作られ、
   // ページの 数・いっしょに とどいた ワークブックの 番号と PDF が ちがって いた

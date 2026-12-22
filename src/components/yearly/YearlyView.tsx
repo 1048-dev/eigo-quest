@@ -54,6 +54,12 @@ export interface YearlyViewInitial {
   outcome?: SubmitOutcome;
 }
 
+/** loop132: とっておいた きいた 回数（こわれた 値は すてる） */
+export function cleanPlays(v: unknown): Record<string, number> {
+  if (!v || typeof v !== "object" || Array.isArray(v)) return {};
+  return Object.fromEntries(Object.entries(v as Record<string, unknown>).filter(([, n]) => typeof n === "number" && Number.isInteger(n) && n >= 0 && n <= 9).slice(0, 100)) as Record<string, number>;
+}
+
 export function YearlyView({ state: stateAtStart, test, initial }: { state: YearlyState; test: YearlyTest; initial?: YearlyViewInitial }) {
   const [state, setState] = useState<YearlyState>(stateAtStart);
   const [phase, setPhase] = useState<Phase>(initial?.phase ?? "intro");
@@ -73,8 +79,8 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
   const [resume, setResume] = useState<YearlyResume | null>(() => (initial || !ref || !stateAtStart.availability.available ? null
     : loadYearlyResume({ ref, stage: test.stage, lengths: { listening: test.listening.length, reading: test.reading.length, speaking: test.speaking.prompts.length, writing: 1 } })));
   useEffect(() => {
-    if (!initial && ref && (phase === "listening" || phase === "reading" || phase === "speaking" || phase === "writing")) saveYearlyResume({ ref, stage: test.stage, phase, idx, answers });
-  }, [initial, ref, test.stage, phase, idx, answers]);
+    if (!initial && ref && (phase === "listening" || phase === "reading" || phase === "speaking" || phase === "writing")) saveYearlyResume({ ref, stage: test.stage, phase, idx, answers, plays });
+  }, [initial, ref, test.stage, phase, idx, answers, plays]);
 
   // つぎの 問題・けっか・「もういちど おくる」は いちばん 上から（下の ボタンを おした 場所の ままだと、はじめが 画面の 外）
   const screen = `${phase}-${idx}`;
@@ -136,7 +142,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
         <div className="flex justify-center" aria-hidden><StandingFigure id="birimo" mood="excited" height={110} /></div>
         <h1 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">おかえり！</h1>
         <p className="mt-2 font-bold">ちからだめしは「{SECTION[resume.phase].ja}」まで すすんでいるよ。</p>
-        <button className="btn btn-coin mt-4 w-full" data-testid="yearly-resume-go" onClick={() => { setAnswers({ ...emptyAnswers(), ...resume.answers }); setIdx(resume.idx); setPhase(resume.phase); setResume(null); }}>つづきから ▶</button>
+        <button className="btn btn-coin mt-4 w-full" data-testid="yearly-resume-go" onClick={() => { setAnswers({ ...emptyAnswers(), ...resume.answers }); setPlays(cleanPlays(resume.plays)); setIdx(resume.idx); setPhase(resume.phase); setResume(null); }}>つづきから ▶</button>
         <button className="btn btn-primary mt-3 w-full" onClick={() => { clearYearlyResume(ref); setResume(null); }}>はじめから</button>
         <Link href="/map" className="mt-4 inline-block text-sm font-bold text-[var(--ink-2)] underline underline-offset-4">マップへ もどる</Link>
       </div>

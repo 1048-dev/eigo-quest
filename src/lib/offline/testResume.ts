@@ -33,6 +33,8 @@ export interface YearlyResume {
   phase: (typeof YEARLY_SECTIONS)[number];
   idx: number;
   answers: YearlyAnswers;
+  /** loop132: 聞く 問題で きいた 回数（読みなおして「つづきから」でも「2かいまで」が もどらない）。古い きろくには ない */
+  plays?: Record<string, number>;
   at: number;
 }
 
