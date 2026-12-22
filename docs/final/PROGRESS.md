@@ -4525,3 +4525,40 @@ owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あ�
 
 ### ほか
 - けした もの: .tmp の じぶんの 小さな スクリプトの 出力 だけ。サーバー: 立てて いない（ビルド なし）。vitest・tts は ぜんぶ おわって いる。
+
+## 改善ループ 160（2026-12-23）— クイズの 黒板（A と B 44 レッスン）・ロールプレイの やく（L979・L980・L620・L1158）・vocab の 絵文字 11・L718 Italy・だれの ことばか・コードと ないようを 読む QA・10 こ なおした（ビルド・デプロイ なし）
+
+owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あたらしい Update も なし。C: の あきが **約 1.0 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。git の ごみは 0。
+
+### QA
+サブエージェント 3 つ（前景・ならべて）で コードと ないようを 読んだ:
+1. ループ 159 の 差分 → コードの バグ・日にちの まちがいは 0。L464 rail 🛤️・L503 capsule 💊（ループ 159 で スライドにも うつった）・L1027 の break time の のこり・L620 で ねらいの かたちが きえた・L1158 の へんな 英語・L718 Canada／Italy。
+2. ランダム 25 レッスン（81,102,132,148,181,189,226,292,377,409,438,490,586,687,721,928,958,979,980,1017,1062,1117,1118,1196,1199）→ L979／L980 の ごっこの やく・クイズの 黒板（L687 height・L721 flashlight・L1062・L1117・L1196・L1199）・L958 -ease・L721／L586 だれの ことばか・L490。
+3. **あたらしい レンズ: vocab の 日本語の いみと 絵文字**（4,852 こ・2,226 語）→ いみの まちがいは ほぼ 0（2つの いみの ことばは レッスンの 文と あう）・L1-400 の 漢字 0。絵文字が ちがう もの 13 こ。
+node の スキャン: `.tmp/scan160.mjs`（クイズの 黒板: OK 519・かんけい ない 240（多くは「He has ～.」の パターンで わざと）・こたえを さきに 33・しつもん だけ 189）・`.tmp/yt160.mjs`（Your turn 1,127 の うち 黒板が 先生の 文と ちがう 495）。
+
+### なおした こと（10）
+1. クイズの 黒板が かんけい ない 1語 → A と B（40 レッスン。scripts/loop160-content.mjs の `quizChoices`・`QUIZ_BOARDS`）。
+2. えらぶ まえに こたえを 見せる 黒板 → A と B（L1199・L1196・L584・L1117）。
+3. L979「Let's pretend I forgot my lunch box.」（まえは「I'm Ember」で やくが ぎゃく。「I'm Haru」は run19 P2「相手は ほかの キャラを 名のらない」に おちる）・L980 の 名のりを とった。
+4. vocab と ことばの スライドの 絵文字 11（rail 🔊・capsule 🚀・nail 🔨・net 🐟・hunter 🦉・fall ⬇️・leaf 🍃・driver 🚌・wagon 🐴・live show 🎤・street light 💡）。L991 wing ✈️ は tests/run19-emoji（🪶 に きめて いる）で おちた ので もどした。
+5. こたえ・Your turn の 黒板: L1062・L1117 s20・L687 s18。
+6. L620「So you and Kiko didn't eat the pie!」（ループ 159 の なおしで ねらいの かたちが きえて いた）。
+7. L1158「That will save so much water.」「If everyone in our class turns off the faucet」。
+8. L718 s17 先生の れいぶん・字幕・黒板を Italy（ハルの せりふ）に。scripts/loop159-content.mjs の L718 も Italy に（dry run 0 の まま）。
+9. L721 s7「Riko asks, Kiko, you have a flashlight…」・L586 s7「I say, Yes! …」。
+10. L958 tipJa・字幕の -ease・L1027 teacherScript「The Recess Ball Plan.」・L490 スターフォール（ロールプレイと 先生の 字幕）。
+
+声: `npm run tts:generate -- --reserve 20000`（disk-guard --min 150）で **54 ＋ 1 文**（約 2,740 クレジット・--quota-used は つかって いない）。のこり 約 **159,834**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,697 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（tests も ふくめて）。vitest **275 ファイル・5,339 こ** ぜんぶ PASS（4 つに わけて。1回めは L979「I'm Haru」で night2-decisions・run20-roleplay・run19-conversation・data-check が おち、phrasebook も ずれ、shard 3 は 0xC0000005 → L979 を なおし phrasebook:doc → ぜんぶ やりなおし PASS）。roleplay:merge（17・21・33・39）は 差分 なし。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜160 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜160）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 160「のこした」（Your turn の 黒板 495・しつもん だけの クイズの 黒板・L928・L189・L21 など）。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スキャンの スクリプトを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts は ぜんぶ おわって いる。

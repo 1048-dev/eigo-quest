@@ -2,6 +2,40 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 160（2026-12-23）— **クイズの 黒板（かんけい ない 1語・さきに こたえ → A と B 44）・ロールプレイの やく（L979・L980）・vocab の 絵文字 11・L718 Italy・だれの ことばか（L721・L586）**
+
+owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は なし。C: の あきが **約 1.0 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。git の ごみは 0。QA は **コードと ないようを 読んで**（サブエージェント 3 つ: ループ 159 の 差分／ランダム 25 レッスン: 81,102,132,148,181,189,226,292,377,409,438,490,586,687,721,928,958,979,980,1017,1062,1117,1118,1196,1199／**あたらしい レンズ: vocab の 日本語の いみと 絵文字**（4,852 こ・2,226 語・いみが ちがう 614 語を くらべた））＋ node の スキャン（クイズの 黒板 `.tmp/scan160.mjs`・Your turn の 黒板 `.tmp/yt160.mjs`）で 約 40 こ 見つけ、下の 10 こ を なおした。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **クイズの 黒板に かんけい ない 1語**（先生は「A, We measure… B, We measured…」と よむ のに 黒板は "height"。L300 proposal・L423 race・L721 flashlight など） | 40 レッスン（L300〜L1185） | 高 | なおした: 黒板 ＝ A と B（`quizChoices`・scripts/loop160-content.mjs）。声 あり（黒板が かわると 声も つくりなおし） |
+| 2 | **えらぶ まえに こたえを 見せる 黒板**: L1199（B の 文）・L1196（B）・L584「Really? Why?」・L1117（ちがう 文） | 4 レッスン | 高 | なおした: A と B |
+| 3 | **ロールプレイの やくが ぎゃく**: L979 相手が「I'm Ember」と いいながら おべんとうを とりに もどりたい 子の やく（エンバーは とめる がわ）。L980「I'm Ember. We're the hosts」（エンバーは しかいを えらぶ がわ） | world-33 ＋ 台本 | 高 | なおした: 「Let's pretend I forgot my lunch box.」（あいては ほかの キャラを 名のれない: run19 P2）・L980 は 名のりを とる。声 あり |
+| 4 | **vocab の 絵文字が ちがう もの**: rail 🛤️（てすり）・capsule 💊・nail 📌・net 🥅（さかなの あみ）・hunter 🏹（ふくろう）・fall 🍂（おちる）・leaf 🍁（はる）・driver 🧑‍✈️・wagon 🛻・live show 📺・street light 🏮 | 11 レッスン（ことばの スライドも） | 中 | なおした: 🔊・🚀・🔨・🐟・🦉・⬇️・🍃・🚌・🐴・🎤・💡。L991 wing は run19 の きまり（🪶）で そのまま |
+| 5 | **こたえの 黒板が 先生と ぎゃく**: L1062「It's a detail.」（こたえは A ＝ main point）・L1117 s20 ちがう 文・L687 Your turn（先生は piano） | 3 レッスン | 中 | なおした: その セグメントで 先生が いう 文 |
+| 6 | **L620 ロールプレイ**（ループ 159 の「So none of us ate the pie!」で ねらいの「So ～ didn't ～」が きえた） | world-21 ＋ 台本 | 中 | なおした:「So you and Kiko didn't eat the pie!」。声 あり |
+| 7 | **L1158**: 「Your faucet will save so much water.」（じゃぐちが せつやく する のでは ない）・「our whole class turns off」 | world-39 ＋ 台本 | 中 | なおした:「That will save…」「everyone in our class」。声 あり |
+| 8 | **L718 先生の れいぶんが Canada**（「ハルみたいに」と いう のに、ハルの せりふは Italy。ループ 159 で 黒板を Canada に あわせて いた） | world-24 | 中 | なおした: 先生の ことば・字幕・黒板を Italy に。声 あり |
+| 9 | **だれの ことばか わからない**: L721 s7（リコの しつもん なしで キコの「Yes!」）・L586 s7（先生の こたえに なまえが ない） | world-25・20 | 低〜中 | なおした:「Riko asks, …」「I say, Yes! …」。声 あり |
+| 10 | L958「-ease は「イース」」（please は イーズ）・L1027 teacherScript「Break Time Ball Plan」・L490 ばんぐみの なまえ（ほしふる／スターフォール） | world-32・35・17 | 低 | なおした |
+
+声: tts:generate --reserve 20000 で **55 文**（約 2,740 クレジット）。のこり 約 **159,800**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,697 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+しらべて ただしかった: ループ 159 の faucet・recess・bird mail・trash can・日にちの よみ・CH_K_WORD・magic e・spokenInSegment（L1027 の 1 こ だけ のこり → なおした）。vocab の いみ（chair ぎちょう・car ごうしゃ・table ひょう・stop ていりゅうじょ など 2つの いみの ことばは レッスンの 文と あう）。L1-400 の vocab に 漢字 0。
+
+のこした（つぎの こうほ）:
+- **月の ワークブック PDF の かな版（高）**: python に reportlab が ない。
+- **Your turn の 黒板が 先生の れいぶんと ちがう 495 こ**（`.tmp/yt160.mjs`。多くは レッスンの れいぶんで まちがい では ないが、L1158「You can turn off the faucet」など 先生の いう ことと ずれる もの あり）。
+- クイズの 黒板が しつもん だけ（A／B が ない）約 190 こ（パターン「He has ～.」など は わざと）。
+- L928 s6「Professor Nib says」と かいわの 話し手（Ms. Emma）・L189「What kind of cake do you want?」（Kiko の ケーキ）・L21 rainy／cloudy／snowy の いみ（あめ → あめの）・L214 in front of 🎯・L902 walking stick 🪵・L132 Friday 🪙／Saturday 🟫・L793 foot spring（footbath）。
+- ループ 159 の のこり（shop→store・lovely・new term・packed lunch・jelly（L1117 の legs felt like jelly は アメリカでも いう）・L738・L600・L174 など）。
+
+テスト: tests/loop160.test.ts（7: スクリプトの dry run 0・quizChoices・クイズの 黒板 44・こたえの 黒板・ロールプレイ・絵文字・L718 など）。loop159 の L620／L718 の テストを あたらしい ことばに。vitest **275 ファイル・5,339 こ** PASS（4 つに わけて。1回めは L979「I'm Haru」が「相手は ほかの キャラを 名のらない」に おちた（4 こ）＋ phrasebook → なおして ぜんぶ やりなおし PASS）。tsc PASS（tests も）。
+
+### つぎの ループの こうほ
+- **さいしょに**: C: の あきが 4 GB に なったら ビルド → QA（ループ 125〜160）→ check:all → deploy:lean → verify:prod。**ループ 125〜160 は まだ 本番に ない**（あたらしい 声も public/tts に ある だけ）。
+- 上の「のこした」。
+
 ## ループ 159（2026-12-23）— **アメリカ英語（tap→faucet・break time→recess・bird post→bird mail・bin→trash can）・ことばの スライドの 絵文字 281・Your turn／こたえの 黒板 13 レッスン・日にちの かなの のこり**
 
 owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は なし。C: の あきが **約 0.8〜1.0 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。git の ごみは 0。QA は **コードと ないようを 読んで**（サブエージェント 3 つ: ループ 158 の 差分／ランダム 25 レッスン: 69,139,174,199,233,279,512,546,584,600,620,649,715,718,730,738,803,819,856,866,902,925,961,1036,1164／**あたらしい レンズ: イギリス英語**（ぜんぶの 英語 約 4,900 ヒットを 読んだ））約 32 こ 見つけ、下の 10 こ を なおした。
