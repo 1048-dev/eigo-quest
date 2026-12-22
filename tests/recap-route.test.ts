@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 const record = vi.fn();
-vi.mock("@/lib/auth", () => ({ currentUserId: async () => "u1" }));
+vi.mock("@/lib/auth", () => ({ currentUserId: async () => "u1", resolveLearner: async () => ({ userId: "u1", kind: "child" }) }));
 let dbDown = false;
 vi.mock("@/lib/db", () => ({ isDbUp: async () => true, markDbDown: () => {}, prisma: {} }));
 vi.mock("@/lib/services/recapService", () => ({
