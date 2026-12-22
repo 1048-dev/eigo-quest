@@ -84,7 +84,8 @@ export default function GachaPage() {
     // はじめから サーバーに届かないときは「おためし召喚」（記録はされない）
     const r = isUnreachable(res) ? { ...res, ok: true, data: offlineGacha(useRareTicket) } : res;
     setBusy(false);
-    if (r.data.offline) setOffline(true);
+    // loop131: きろくされた しょうかんの あとは「おためし（きろくされない）」を けす（まえは true に するだけ）
+    setOffline(!!r.data.offline);
     if (r.data.ok && r.data.monster) {
       setResult(r.data);
       setCol((c) => ({

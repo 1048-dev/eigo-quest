@@ -20,6 +20,13 @@ export function KeyboardHint({ text }: { text: string }) {
   return hasJapanese(text) ? <span className="mt-1 block text-sm font-bold text-[var(--ng)]" role="status" data-testid="yearly-kana-hint">⌨️ {KEYBOARD_HINT_JA}</span> : null;
 }
 
+/** loop131: とばした 絵が あっても あな（JSON で null）の ない 配列に する */
+export function withWord(words: string[], i: number, w: string, n: number): string[] {
+  const next = Array.from({ length: Math.max(n, i + 1, words.length) }, (_, j) => words[j] ?? "");
+  next[i] = w;
+  return next;
+}
+
 export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
   task: WritingTask;
   text: string;
@@ -59,7 +66,7 @@ export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
                   <div key={w} className="flex flex-col gap-1">
                     <button type="button" className="btn bg-[var(--surface)] px-2 py-1 text-base" onClick={() => void speakItem(w)} aria-label={`${k + 1}ばんを きく`}>🔊 {k + 1}</button>
                     <button type="button" role="radio" aria-checked={words[i] === w} className={`btn px-2 py-1 text-sm ${words[i] === w ? "!bg-[var(--volt)] !text-black" : ""}`}
-                      onClick={() => { const next = [...words]; next[i] = w; onWords(next); }}>これ！</button>
+                      onClick={() => { onWords(withWord(words, i, w, task.items?.length ?? 0)); }}>これ！</button>
                   </div>
                 ))}
               </div>
@@ -79,7 +86,7 @@ export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
                   autoCorrect="off"
                   spellCheck={false}
                   value={words[i] ?? ""}
-                  onChange={(e) => { const next = [...words]; next[i] = e.target.value.slice(0, 20); onWords(next); }}
+                  onChange={(e) => { onWords(withWord(words, i, e.target.value.slice(0, 20), task.items?.length ?? 0)); }}
                   className="mt-1 w-full rounded-lg border border-[var(--gold)]/40 bg-black/30 p-2 text-xl font-black tracking-wider"
                   aria-label={`${i + 1}つめの ことば`}
                 />

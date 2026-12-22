@@ -41,8 +41,9 @@ describe("3. すぎた 月の 連続日数", () => {
   it("レポートは streakAsOf を つかい、LINE も 月の おわりで つくる", () => {
     expect(src("src/lib/report/monthlyReport.ts")).toMatch(/streakDays: streakAsOf\(child, \[/);
     const s = src("src/lib/services/monthlyDeliveryService.ts");
-    expect(s).toMatch(/buildReportForChild\(child\.id, month, reportAsOf\(month, now\)\)/);
-    expect(s).toMatch(/buildReportForChild\(view\.childId, view\.month, reportAsOf\(view\.month, view\.createdAt\)\)/);
+    // ループ 131: 作成日（4つめ）も わたす
+    expect(s).toMatch(/buildReportForChild\(child\.id, month, reportAsOf\(month, now\), now\)/);
+    expect(s).toMatch(/buildReportForChild\(view\.childId, view\.month, reportAsOf\(view\.month, view\.createdAt\), view\.createdAt\)/);
   });
 });
 

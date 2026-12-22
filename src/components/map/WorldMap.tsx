@@ -306,7 +306,9 @@ const TYPE_JA: Record<StageNode["type"], string> = { LESSON: "レッスン", CHE
 export const stageLabelJa = (n: Pick<StageNode, "type" | "status" | "lessonNo">): string => `${TYPE_JA[n.type]} ${n.lessonNo}（${STATUS_JA[n.status]}）`;
 
 /** あそべない ステージを おした ときの ことば（あそべる ときは null）。nextLesson: きょう まだ すすめる レッスンが あるか */
-export function stageTapNote(n: Pick<StageNode, "type" | "status">, nextLesson = true): string | null {
+export function stageTapNote(n: Pick<StageNode, "type" | "status">, nextLesson = true, dayDone = false): string | null {
+  // loop131: おうちの方の「1日の 回数」を つかいきった 日は あたらしい レッスンに 入らない（入っても「ここまで」だけの ページ）。おさらい・テストは できる
+  if (dayDone && n.type === "LESSON" && n.status === "AVAILABLE") return "🌙 きょうの あたらしい レッスンは ここまで！ また あした あそぼうね（クリアした レッスンの おさらいは できるよ）";
   if (n.status === "WAIT_TOMORROW") return `🌙 この ふくしゅうクエストは あした ひらくよ！${nextLesson ? " きょうは つぎの レッスンに すすめるよ" : ""}`;
   if (n.status !== "LOCKED") return null;
   return n.type === "LESSON" ? "🔒 まだ ひらいて いないよ。「ここ！」の ステージから じゅんばんに すすもう" : "🔒 ここまでの レッスンを クリアすると ひらくよ";
@@ -329,7 +331,7 @@ export function WorldMap({ nodes, autoScroll = true, dayDone = false }: { nodes:
           ▲ まえの ワールドも みる（ワールド{Math.max(range.first, range.from - WORLD_STEP)}〜）
         </button>
       )}
-      <MapSvg nodes={shown} current={pickCurrent(allNodes)} scrollKey={allNodes} autoScroll={autoScroll} nextLesson={!dayDone && allNodes.some((n) => n.type === "LESSON" && n.status === "AVAILABLE")} />
+      <MapSvg nodes={shown} current={pickCurrent(allNodes)} scrollKey={allNodes} autoScroll={autoScroll} nextLesson={!dayDone && allNodes.some((n) => n.type === "LESSON" && n.status === "AVAILABLE")} dayDone={dayDone} />
       {range.to < range.last && (
         <button type="button" className={more} onClick={() => setExtra((e) => ({ ...e, after: e.after + WORLD_STEP }))}>
           ▼ さきの ワールドを のぞく（〜ワールド{Math.min(range.last, range.to + WORLD_STEP)}）
@@ -340,7 +342,7 @@ export function WorldMap({ nodes, autoScroll = true, dayDone = false }: { nodes:
   );
 }
 
-function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll, nextLesson }: { nodes: StageNode[]; current: StageNode | null; scrollKey: unknown; autoScroll: boolean; nextLesson: boolean }) {
+function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll, nextLesson, dayDone = false }: { nodes: StageNode[]; current: StageNode | null; scrollKey: unknown; autoScroll: boolean; nextLesson: boolean; dayDone?: boolean }) {
   const router = useRouter();
   const k = useK();
   const artNear = useContext(MapArtNear);
@@ -363,7 +365,7 @@ function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll, nextLesson }
   const path = pts.map((p, i) => (i === 0 ? `M${p.x},${p.y}` : `Q${(pts[i - 1].x + p.x) / 2 + (i % 2 ? 30 : -30)},${(pts[i - 1].y + p.y) / 2} ${p.x},${p.y}`)).join(" ");
 
   const open = (n: StageNode) => {
-    const why = stageTapNote(n, nextLesson);
+    const why = stageTapNote(n, nextLesson, dayDone);
     if (why) return setNote({ text: why });
     stopPendingMapArt();
     if (n.type === "LESSON") return router.push(`/lesson/${n.lessonNo}`);
@@ -555,7 +557,8 @@ function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll, nextLesson }
         const p = pts[curIdx];
         const left = p.x > W / 2;
         const bx = left ? p.x - 150 : p.x + 38;
-        const sleepy = safeNodes[curIdx]?.status === "WAIT_TOMORROW";
+        const curNode = safeNodes[curIdx];
+        const sleepy = curNode?.status === "WAIT_TOMORROW" || (dayDone && curNode?.type === "LESSON" && curNode.status === "AVAILABLE");
         const { birimo, tag } = herePosition(p);
         return (
           <g pointerEvents="none">

@@ -47,14 +47,19 @@ function browserSay(text: string, pitch: number, rate: number): Promise<void> {
 }
 const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
+export function ChoiceQuestion({ item, stage, passage, picked, onPick, plays: playsFromParent, onPlays }: {
   item: ChoiceItem;
   stage: number;
   passage?: ReadingPassage;
   picked: number | undefined;
   onPick: (i: number) => void;
+  /** loop131: きいた 回数は 親（YearlyView）が もつ。まえは ◀ で もどって ▶ で くると「のこり 2かい」に もどって いた */
+  plays?: number;
+  onPlays?: (delta: number) => void;
 }) {
-  const [plays, setPlays] = useState(0);
+  const [ownPlays, setOwnPlays] = useState(0);
+  const plays = playsFromParent ?? ownPlays;
+  const setPlays = (f: (p: number) => number) => { if (onPlays) onPlays(f(0)); else setOwnPlays(f); };
   const [playing, setPlaying] = useState(false);
   const alive = useRef(true);
   const turn = useRef(0);

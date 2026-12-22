@@ -107,6 +107,8 @@ export interface ReportInput {
   /** おぼえた たんご（単語 → はじめて 正解した 日） */
   words: LearnedWords;
   now: Date;
+  /** loop131: PDF の「作成日」（ない ときは now）。すぎた 月の now は その 月の おわり なので「作成日 11-30」に なって いた */
+  createdAt?: Date;
 }
 
 /** メッセージ・ダウンロードページに出す要約（DB の ReportDelivery.summary にも入れる） */
@@ -242,7 +244,7 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
 
   return {
     ...summary,
-    generatedOn: localDate(now),
+    generatedOn: localDate(input.createdAt ?? now),
     mastery: masteryList,
     weakSkills,
     weakItems,

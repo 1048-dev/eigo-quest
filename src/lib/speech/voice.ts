@@ -66,7 +66,8 @@ export function loadSpeechRate(): SpeechRate {
   const s = storage();
   if (!s) return DEFAULT_SPEECH_RATE;
   try {
-    const v = s.getItem(speechRateKey());
+    // loop131: その 子の キーが まだ ない ときは、ループ 128 より まえの 端末で 1つの 値（「ゆっくり」に して いた 子が もとに もどらない）
+    const v = s.getItem(speechRateKey()) ?? s.getItem(SPEECH_RATE_KEY);
     return v == null ? DEFAULT_SPEECH_RATE : normalizeSpeechRate(v);
   } catch {
     return DEFAULT_SPEECH_RATE;

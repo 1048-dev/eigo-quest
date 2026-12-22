@@ -264,17 +264,18 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
           : !isLast && !result.dayDone && <Link href={`/lesson/${lesson.lessonNo + 1}`} className="btn btn-coin mt-4 w-full">つぎのレッスンへ</Link>)}
         {/* 改善ループ 12: 小さい スマホ（高さ 560px）で「まとめテストへ」「つぎのレッスンへ」が 下の メニューの うらに かくれて いた → あしたの ヒントと シールは ボタンの あと */}
         {result.ok && !result.again && !isLast && !result.dayDone && <p className="mt-3 text-sm text-[var(--ink-2)]">あしたは「ふくしゅうクエスト」から はじめよう。いちばん コインが <span className="whitespace-nowrap">もらえるよ 🪙</span></p>}
-        {sticker && (
+        {/* loop131: おさらいは もう もって いる シール（まえは まいかい「ゲット！」）。ログインした 子の きろくしない おわりは シールも 入らない → 出さない */}
+        {sticker && !(offline && hasAccountMark()) && (
           <div className="ring-pop mx-auto mt-3 flex max-w-xs items-center gap-3 rounded-2xl border-2 border-dashed border-[var(--gold-dark)] bg-[var(--bg)] p-3 text-left" data-testid="lesson-sticker">
             <span className="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-white text-4xl shadow" aria-hidden><span className={emojiFit(sticker.emoji)}>{sticker.emoji}</span></span>
             <span className="min-w-0">
-              <span className="block text-sm font-black text-[var(--gold-dark)]">シールを ゲット！</span>
+              <span className="block text-sm font-black text-[var(--gold-dark)]">{result.again ? "もって いる シール" : "シールを ゲット！"}</span>
               <span className="block text-lg font-black [overflow-wrap:anywhere]" lang="en">{sticker.text}</span>
               <span className="block text-sm text-[var(--ink-2)]">{sticker.ja}</span>
             </span>
           </div>
         )}
-        {sticker && <Link href="/stickers" className="mt-1 inline-flex min-h-10 items-center text-sm font-black text-[var(--volt)] underline underline-offset-4">📒 シールちょうを みる</Link>}
+        {sticker && !(offline && hasAccountMark()) && <Link href="/stickers" className="mt-1 inline-flex min-h-10 items-center text-sm font-black text-[var(--volt)] underline underline-offset-4">📒 シールちょうを みる</Link>}
         {result.ok && <Link href={`/recap/${lesson.lessonNo}`} className="btn btn-primary mt-3 w-full">🎬 きょうの まとめを みる（2ふん・おまけ）</Link>}
         {offline && <div className="mt-3"><OfflineNote show note="こんかいの きろくと コインは のこらないよ" /></div>}
         {!result.ok && result.code !== "DAILY_LIMIT" && <button className="btn btn-coin mt-4" onClick={() => { setResult(null); setStep(Math.max(0, steps.findIndex((s) => s.kind === "quiz"))); }}>クイズを もういちど</button>}

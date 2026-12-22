@@ -81,10 +81,15 @@ export function KanaModeProvider({ children, fixed }: { children: ReactNode; fix
   // 改善ループ 129: 「だれが あそぶ？」は 家族 ぜんたいの 値（いちばん 下の 子の 学年）。えらばれて いた 子の 値で 上書き しない ように のこさない
   const pathRef = useRef(path);
   pathRef.current = path;
+  // loop131: あとから だした 問い合わせの こたえだけ つかう（/who で 子を えらぶと 家族の 問い合わせ と /map の 問い合わせが ならび、
+  // おそく ついた 家族の こたえ（1年の きょうだいの かな）が 5年の 子の 画面に のこって いた）
+  const seqRef = useRef(0);
   const load = useCallback(async () => {
     if (fixed) return;
     const family = pathRef.current === WHO_PATH;
+    const seq = ++seqRef.current;
     const r = await apiGet(family ? "/api/kana-mode?scope=family" : "/api/kana-mode", KanaModeResponseSchema);
+    if (seq !== seqRef.current || (family && pathRef.current !== WHO_PATH)) return;
     // 改善ループ 43: ログインした 子は さいごに わかった 値の まま（まえは 電波が とぎれると Lesson 1 と おぼえなおし、5・6年の 画面が ぜんぶ かなに なった）
     if (hasAccountMark() && (r.ok ? r.data.offline : isUnreachable(r))) return;
     let next: KanaModeValue;

@@ -59,6 +59,8 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
   const [phase, setPhase] = useState<Phase>(initial?.phase ?? "intro");
   const [idx, setIdx] = useState(initial?.idx ?? 0);
   const [answers, setAnswers] = useState<YearlyAnswers>(initial?.answers ?? emptyAnswers);
+  // loop131: 聞く 問題の きいた 回数（もどっても へらない）
+  const [plays, setPlays] = useState<Record<string, number>>({});
   const [outcome, setOutcome] = useState<SubmitOutcome | null>(initial?.outcome ?? null);
   // run20 D: 小1・小2 の 子どもは かな だけ
   const kana = useKanaMode();
@@ -96,7 +98,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
   const passages = useMemo(() => new Map((test.passages ?? []).map((p) => [p.id, p])), [test]);
   const spec = yearlySpec(test.stage);
 
-  const begin = () => { clearYearlyResume(ref); setResume(null); setAnswers(emptyAnswers()); setIdx(0); setPhase("listening"); };
+  const begin = () => { clearYearlyResume(ref); setResume(null); setAnswers(emptyAnswers()); setPlays({}); setIdx(0); setPhase("listening"); };
 
   const sectionLength = (p: Phase) => p === "listening" ? test.listening.length : p === "reading" ? test.reading.length : p === "speaking" ? test.speaking.prompts.length : 1;
 
@@ -316,6 +318,8 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
         passage={item.passageId ? passages.get(item.passageId) : undefined}
         picked={answers.choices[item.id]}
         onPick={(i) => setAnswers((a) => ({ ...a, choices: { ...a.choices, [item.id]: i } }))}
+        plays={plays[item.id] ?? 0}
+        onPlays={(d) => setPlays((m) => ({ ...m, [item.id]: Math.max(0, (m[item.id] ?? 0) + d) }))}
       />
     );
   } else if (section === "speaking") {

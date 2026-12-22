@@ -573,7 +573,8 @@ export const YearlySubmitRequestSchema = z.object({
     choices: z.record(z.string().max(20), z.number().int().min(0).max(9)).catch({}),
     speaking: z.record(z.string().max(20), z.string().transform((s) => clipUnits(s, 400))).catch({}),
     writingText: z.string().transform((s) => clipUnits(s, 1200)).optional().catch(undefined),
-    writingWords: z.array(z.string().transform((s) => clipUnits(s, 30))).max(5).optional().catch(undefined),
+    // loop131: とばした 絵は JSON で null（[...words] の あな）→ 空に して のこりの ことばを 採点（オフラインの sanitizeAnswers と おなじ）
+    writingWords: z.array(z.string().nullable().catch(null).transform((s) => clipUnits(s ?? "", 30))).max(5).optional().catch(undefined),
   }).catch({ choices: {}, speaking: {} }),
 });
 export type YearlySubmitRequest = z.input<typeof YearlySubmitRequestSchema>;

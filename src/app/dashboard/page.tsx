@@ -12,7 +12,7 @@ import { offlineDashboard } from "@/lib/offline";
 import { AwayCard } from "@/components/common/AwayCard";
 import { hasAccountMark } from "@/lib/auth/accountMark";
 import { DashboardResponseSchema, DEFAULT_USER, type DashboardResponse } from "@/lib/api/contracts";
-import { SKILL_LABELS_JA, SKILL_LABELS_KANA } from "@/lib/domain/mastery";
+import { coveragePercent, SKILL_LABELS_JA, SKILL_LABELS_KANA } from "@/lib/domain/mastery";
 import { useK, useKanaMode } from "@/lib/kana/KanaMode";
 import { SKILLS, type Skill } from "@/lib/domain/types";
 import { arenaSurelyOpen, companionLine, OFFLINE_LINE } from "@/lib/game/companion";
@@ -75,8 +75,8 @@ export default function DashboardPage() {
         extra={[
           // 改善ループ 86: 「67.2 %」が 320px で「%」だけ 2行めに → 整数で
           { label: k("ぜんぶの 力", "ぜんぶの ちから"), value: `${Math.round(d.overall)}%` },
-          { label: k("学校の テスト", "がっこうの テスト"), value: `${Math.round(scores.SCHOOL_TEST ?? 0)}%` },
-          { label: k("すすんだ ところ", "すすんだ ところ"), value: `${Math.round(d.coverage)}%` },
+          { label: k("学校の テスト", "がっこうの テスト"), value: untried.has("SCHOOL_TEST") ? "まだ" : `${Math.round(scores.SCHOOL_TEST ?? 0)}%` }, // loop131: 下の 表と おなじ「まだ」
+          { label: k("すすんだ ところ", "すすんだ ところ"), value: coveragePercent(d.coverage) },
         ]} />
 
       <section className="card rpg-rivets relative mt-12 p-4">

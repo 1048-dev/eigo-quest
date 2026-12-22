@@ -66,24 +66,32 @@ export function outboxDir(env: Record<string, string | undefined> = process.env)
 // ---------------------------------------------------------------------------
 const shiftDay = (day: string, add: number) => new Date(Date.parse(`${day}T00:00:00Z`) + add * 86_400_000).toISOString().slice(0, 10);
 
-export async function buildReportForChild(childId: string, month: string, now = new Date()): Promise<MonthlyReport | null> {
+/** createdAt: PDF の「作成日」（ほんとうに つくった・送った 日）。now は きろくを 見る さいごの 時（すぎた 月は その 月の おわり） */
+export async function buildReportForChild(childId: string, month: string, now = new Date(), createdAt?: Date): Promise<MonthlyReport | null> {
   const child = await prisma.user.findUnique({
     where: { id: childId },
     select: { id: true, nickname: true, streakDays: true, longestStreak: true, lastStudyDate: true },
   });
   if (!child) return null;
   const today = localDate(now);
-  const [{ result, completedLessons }, words, attempts, lessonDays] = await Promise.all([
+  // 改善ループ 130: すぎた 月の 連続日数は べんきょうした 日から 数えなおす（その 月の まえからの 連続も 120日 まで 見る）
+  const pastMonth = !!child.lastStudyDate && child.lastStudyDate > today;
+  const from = pastMonth ? shiftDay(`${month}-01`, -120) : `${month}-01`;
+  const range = monthDayRange(month);
+  const [{ result, completedLessons }, words, attemptsAll, lessonDays] = await Promise.all([
     computeUserMastery(childId, now),
     loadLearnedWords(childId),
-    prisma.testAttempt.findMany({ where: { userId: childId, takenOn: monthDayRange(month) }, select: { assessmentId: true, passed: true, takenOn: true, source: true } }),
-    // 改善ループ 130: すぎた 月の 連続日数は べんきょうした 日から 数えなおす（その 月の まえからの 連続も 120日 まで 見る）
-    loadLessonDays(childId, child.lastStudyDate && child.lastStudyDate > today ? shiftDay(`${month}-01`, -120) : `${month}-01`, today),
+    // loop131: テストだけの 日も 連続に 入る（touchStreak）→ すぎた 月は まえの 120日の テストの 日も 見る
+    prisma.testAttempt.findMany({ where: { userId: childId, takenOn: { gte: from < range.gte ? from : range.gte, lte: range.lte } }, select: { assessmentId: true, passed: true, takenOn: true, source: true } }),
+    loadLessonDays(childId, from, today),
   ]);
+  const attempts = attemptsAll.filter((a) => a.takenOn >= range.gte);
+  const testDaysBefore = attemptsAll.filter((a) => a.takenOn < range.gte).map((a) => a.takenOn);
+  const studyDaysBefore = testDaysBefore.length ? new Set([...(lessonDays ?? []), ...testDaysBefore]) : lessonDays;
   // 改善ループ 43: now より あとの きろくは 入れない。まえは リンクを 20日 あとに ひらくと、その日までの レッスンで 作られ、
   // ページの 数・いっしょに とどいた ワークブックの 番号と PDF が ちがって いた
   const until = <K,>(m: ReadonlyMap<K, string>) => new Map([...m].filter(([, day]) => day <= today));
-  return buildMonthlyReport({ child, month, completedLessons: until(completedLessons), attempts: attempts.filter((a) => a.takenOn <= today), lessonDays, mastery: result, words: until(words), now });
+  return buildMonthlyReport({ child, month, completedLessons: until(completedLessons), attempts: attempts.filter((a) => a.takenOn <= today), lessonDays: studyDaysBefore, mastery: result, words: until(words), now, createdAt });
 }
 
 interface PreparedPackage {
@@ -100,7 +108,7 @@ async function preparePackage(
   parentId: string, child: { id: string }, month: string, trigger: "MONTHLY" | "MANUAL", batchId: string, now: Date, deps: DeliveryDeps,
 ): Promise<PreparedPackage | null> {
   // 改善ループ 130: 1日の 朝（とどかなければ 2・3日）に つくっても、その 月の おわり までの きろく（保護者ページの PDF と おなじ 数）
-  const report = await buildReportForChild(child.id, month, reportAsOf(month, now));
+  const report = await buildReportForChild(child.id, month, reportAsOf(month, now), now);
   if (!report) return null;
   // レポートの PDF は ここでは 作らない・置かない（リンクを ひらいた ときに 作る。バイト数は わからない ので 0）
   const files: DeliveryFile[] = [
@@ -481,7 +489,7 @@ function savedNumbers(s: ReportSummary | null): Partial<ReportSummary> {
 export async function renderDeliveryReport(view: DeliveryView, deps: Pick<DeliveryDeps, "renderReport"> = {}): Promise<Uint8Array | null> {
   const child = await prisma.user.findUnique({ where: { id: view.childId }, select: { parentId: true } });
   if (!child || child.parentId !== view.parentId) return null;
-  const report = await buildReportForChild(view.childId, view.month, reportAsOf(view.month, view.createdAt));
+  const report = await buildReportForChild(view.childId, view.month, reportAsOf(view.month, view.createdAt), view.createdAt);
   if (!report) return null;
   // 送った ときに のこした 数（連続日数・思い出せる 割合 など、あとから 計算しなおせない もの）は それを つかう
   return (await (deps.renderReport ?? renderReportPdf)({ ...report, ...savedNumbers(view.summary) })).bytes;

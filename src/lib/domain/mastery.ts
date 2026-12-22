@@ -165,3 +165,9 @@ export function computeMastery(input: MasteryInput): MasteryResult {
 
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
 const round = (v: number) => Math.round(v * 10) / 10;
+
+/** loop131: はじめの 1しゅうかん（L1〜6）は 1% より すくない → 「0%」でなく 小数 1けた（すすんだ のに 0% に みえた） */
+export function coveragePercent(c: number): string {
+  const v = Number.isFinite(c) ? c : 0;
+  return v > 0 && v < 1 ? `${Math.max(0.1, Math.floor(v * 10) / 10).toFixed(1)}%` : `${Math.round(v)}%`;
+}
