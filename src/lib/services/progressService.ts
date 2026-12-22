@@ -157,7 +157,7 @@ async function touchStreak(tx: Tx, userId: string, today: string): Promise<Rewar
  * 12/31 の 台帳も なく、保護者の 日も 1/1 に なった。lastStudyDate が today の つぎの 日で、today の 台帳が まだ ない とき だけ、
  * 台帳の 日を さかのぼって れんぞくを たてなおす（へらさない。おためしから ひきついだ 日は 台帳が ない ので すくなめ）
  */
-async function fillStreakGap(tx: Tx, userId: string, today: string, u: { lastStudyDate: string | null; streakDays: number; longestStreak: number }): Promise<Reward> {
+export async function fillStreakGap(tx: Tx, userId: string, today: string, u: { lastStudyDate: string | null; streakDays: number; longestStreak: number }): Promise<Reward> {
   if (u.lastStudyDate !== shiftDay(today, 1)) return NO_REWARD;
   if ((await tx.coinLedger.count({ where: { userId, refType: "streak", refId: today } })) > 0) return NO_REWARD;
   const rows = await tx.coinLedger.findMany({ where: { userId, refType: "streak", refId: { gte: shiftDay(today, -400), lt: today } }, select: { refId: true } });
