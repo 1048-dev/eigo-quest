@@ -22,6 +22,7 @@ import { assertSafeDbUrl } from "./lib/checkDb";
 import { argOf, ensureServer } from "./lib/checkServer";
 import { ASSESSMENTS, itemsInRange } from "../src/lib/curriculum";
 import { localDate } from "../src/lib/domain/dates";
+import { kanjiGrade, maxKanjiGrade } from "../src/lib/kana/gradeKanji";
 
 const OUT = path.resolve(argOf("out", "docs/run20/kana-ui.md")!);
 const TIMEOUT_SEC = timeoutArg(900);
@@ -86,6 +87,21 @@ export function kanjiHits(text: string): Hit[] {
   return [...out.values()];
 }
 
+/**
+ * 改善ループ 128: 3〜6年の 子の 画面で、まだ 学校で ならって いない 漢字（学年別漢字配当表・lib/kana/gradeKanji）。
+ * レッスンの 中身（先生の 日本語 など）は 漢字の ままで よい きまり なので、しらせる だけ（失敗には しない）
+ */
+export function unlearnedKanji(hits: readonly Hit[], schoolGrade: number, now = new Date()): string[] {
+  const max = maxKanjiGrade(schoolGrade, now);
+  const out = new Set<string>();
+  for (const h of hits) for (const ch of h.chars.replace(/・/g, "")) {
+    if (ch === "々" || ch === "〆") continue;
+    const g = kanjiGrade(ch);
+    if (g === undefined || g > max) out.add(ch);
+  }
+  return [...out];
+}
+
 async function scan(page: Page, child: string, name: string, url: string, goto = true): Promise<ScreenResult> {
   try {
     if (goto) {
@@ -118,6 +134,7 @@ const CHILDREN = [
 const labelOf = (c: (typeof CHILDREN)[number]) => `${c.nickname}（${c.grade}年・L${c.lesson}）`;
 const KANA_LABELS = new Set<string>(CHILDREN.filter((c) => c.expectKana).map(labelOf));
 const isKanaRow = (r: { child: string }) => KANA_LABELS.has(r.child);
+const gradeOfRow = (r: { child: string }) => CHILDREN.find((c) => labelOf(c) === r.child)?.grade;
 
 /** レッスン 1〜to と その あいだの まとめ・ボスを 合格ずみに する（DB に 直接。e2e-check と おなじ） */
 async function seedProgress(db: PrismaClient, userId: string, to: number) {
@@ -296,7 +313,12 @@ function render(results: ScreenResult[], base: string): string {
     }
   }
   lines.push("## 3・5年の 子（いままでの 文の まま か）", "");
-  for (const r of sanity) lines.push(`- ${r.child} ${r.name}（${r.url}）: 漢字 ${r.hits.length} か所${r.error ? `・ひらけない: ${r.error}` : ""}`);
+  // 改善ループ 128: まだ ならって いない 漢字も（しらせる だけ）
+  for (const r of sanity) {
+    const g = gradeOfRow(r);
+    const un = g === undefined ? [] : unlearnedKanji(r.hits, g);
+    lines.push(`- ${r.child} ${r.name}（${r.url}）: 漢字 ${r.hits.length} か所${un.length ? `・まだ ならって いない 漢字 ${un.join("")}` : ""}${r.error ? `・ひらけない: ${r.error}` : ""}`);
+  }
   lines.push("");
   return lines.join("\n");
 }
@@ -343,6 +365,12 @@ async function main() {
     const sanityLabels = CHILDREN.filter((c) => !c.expectKana).map(labelOf);
     const sanityOk = sanityLabels.every((l) => sanityDash.some((r) => r.child === l && r.hits.length > 0)) && !sanity.some((r) => r.error);
     console.log(`  3・5年の 子: ステータスの 漢字 ${sanityDash.map((r) => `${r.child} ${r.hits.length}`).join("・") || "?"} か所 → ${sanityOk ? "いままでの 文の まま" : "✖ かなモードに なっている？"}`);
+    // 改善ループ 128: 3・5年の 子の まだ ならって いない 漢字（失敗には しない。QA で 見る）
+    for (const r of sanity) {
+      const g = gradeOfRow(r);
+      const un = g === undefined ? [] : unlearnedKanji(r.hits, g);
+      if (un.length) console.log(`  ⚠ ${r.child} ${r.name}: まだ ならって いない 漢字 ${un.join("")}`);
+    }
     console.log(`→ ${path.relative(process.cwd(), OUT)}`);
     console.log(`CHECK-SUMMARY: ${kanaRows.length} screens・kanji ${hits}・errors ${errors.length}・kanji-kids ${sanityOk ? "ok" : "ng"}`);
     code = hits === 0 && errors.length === 0 && sanityOk ? 0 : 1;

@@ -100,7 +100,7 @@ export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
             autoComplete="off"
             spellCheck={false}
             className="w-full rounded-xl border border-[var(--gold)]/40 bg-black/30 p-2 text-base leading-relaxed"
-            aria-label="英語で 書こう"
+            aria-label={k("英語で 書こう", "えいごで かこう")}
           />
           <KeyboardHint text={text} />
           <span className="mt-1 block text-right text-xs font-bold text-[var(--ink-2)] tabular-nums">
