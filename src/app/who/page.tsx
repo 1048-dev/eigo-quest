@@ -14,7 +14,7 @@ import { StandingFigure } from "@/components/characters/StandingArt";
 import { AUTH_LIMITS, ChildResponseSchema, type AuthMeResponse, type Child } from "@/lib/api/contracts";
 import { shouldOfferCarryOver, type ServerTrialStatus } from "@/lib/offline/trialLog";
 import { avatarFor, fetchMe, fetchTrialStatus, gradeLabel, lockParentArea, notifyAccountChanged, startTrial, sendJson } from "@/lib/auth/client";
-import { hasAccountMark } from "@/lib/auth/accountMark";
+import { hasAccountMark, rememberAfterWho, takeAfterWho } from "@/lib/auth/accountMark";
 import { AwayCard } from "@/components/common/AwayCard";
 import { useK } from "@/lib/kana/KanaMode";
 
@@ -39,6 +39,8 @@ export default function WhoPage() {
     });
   }, [router]);
   useEffect(load, [load]);
+  // loop133: ログインが きれて まわされて きた（?next=/lesson/12 など）→ この タブに おぼえて、えらんだ あと そこへ
+  useEffect(() => { rememberAfterWho(new URLSearchParams(window.location.search).get("next")); }, []);
 
   const choose = async (id: string) => {
     setBusyId(id);
@@ -53,7 +55,7 @@ export default function WhoPage() {
         const server = await fetchTrialStatus();
         if (shouldOfferCarryOver(server)) { setCarryFor({ child: me.children[index], index, server }); return; }
       }
-      router.push("/map");
+      router.push(takeAfterWho() ?? "/map");
       return;
     }
     setBusyId(null);
@@ -166,7 +168,7 @@ export default function WhoPage() {
       </div>
 
       {carryFor && (
-        <TrialCarryDialog child={carryFor.child} index={carryFor.index} server={carryFor.server} onDone={() => { setCarryFor(null); router.push("/map"); }} />
+        <TrialCarryDialog child={carryFor.child} index={carryFor.index} server={carryFor.server} onDone={() => { setCarryFor(null); router.push(takeAfterWho() ?? "/map"); }} />
       )}
 
       <PinDialog open={pinFor !== null} onClose={() => setPinFor(null)}

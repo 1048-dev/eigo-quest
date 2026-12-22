@@ -13,6 +13,7 @@ import { Portrait } from "@/components/characters/CharacterArt";
 import { finishActivity, type FinishResult, type LibraryState } from "@/lib/library/client";
 import { isUnlocked } from "@/lib/library/rules";
 import type { Chant } from "@/lib/library/types";
+import { childRate } from "@/lib/speech/voice";
 
 /** initial: はじめの 状態（npm run check:render が まねっこ・おわりの 画面を サーバーで 描くため。ふだんは わたさない） */
 export interface ChantViewInitial {
@@ -27,7 +28,7 @@ export function ChantView({ chant, state, initial }: { chant: Chant; state: Libr
   const [showJa, setShowJa] = useState(initial?.showJa ?? true);
   const [mode, setMode] = useState<"listen" | "echo" | null>(initial?.mode ?? null);
   const [result, setResult] = useState<FinishResult | null>(initial?.result ?? null);
-  const reader = useReadAloud(chant.lines, slow ? 0.75 : 1);
+  const reader = useReadAloud(chant.lines, childRate(slow ? 0.75 : 1)); // loop133: その 子の 声の 速さ × 🐢
   /** なん回めの「きく・まねっこ」か */
   const turn = useRef(0);
 

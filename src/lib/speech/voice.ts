@@ -80,6 +80,16 @@ export function loadSpeechRate(): SpeechRate {
   }
 }
 
+/**
+ * loop133: としょかん・シールなど「きまった 速さ」の 声も、その 子が えらんだ 速さに あわせる
+ * （まえは 🐢 = 0.75・シール = 0.85 で、「はやい」に した 6年の 子も「ゆっくり」に した 1年の 子も おなじ）。
+ * factor = その 画面の もとの 速さ（ふつうの 子の とき）。0.6〜1.2 に おさめる
+ */
+export function childRate(factor = 1): number {
+  const r = loadSpeechRate() * factor;
+  return Math.round(Math.min(1.2, Math.max(0.6, r)) * 100) / 100;
+}
+
 export function saveSpeechRate(r: number): SpeechRate {
   const v = normalizeSpeechRate(r);
   try { storage()?.setItem(speechRateKey(), String(v)); } catch { /* プライベートモード など */ }

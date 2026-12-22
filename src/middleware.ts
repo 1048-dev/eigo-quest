@@ -6,7 +6,7 @@
  *    SITE_ACCESS_PASSWORD が 空なら 何も かわらない。
  */
 import { NextResponse, type NextRequest } from "next/server";
-import { ACCOUNT_MARK_COOKIE, isChildPage } from "@/lib/auth/accountMark";
+import { ACCOUNT_MARK_COOKIE, isChildPage, safeAfterWho } from "@/lib/auth/accountMark";
 import { isSameOrigin } from "@/lib/auth/origin";
 import { cookieSecure } from "@/lib/cookieSecure";
 import { canonicalRedirect } from "@/lib/canonicalHost";
@@ -59,7 +59,9 @@ function childPage(req: NextRequest): NextResponse | null {
   if (req.cookies.get(ACCOUNT_MARK_COOKIE)?.value) {
     const to = req.nextUrl.clone();
     to.pathname = "/who";
-    to.search = "";
+    // loop133: ログインの あと ひらこうと した 画面に もどれる ように（まえは いつも マップ）
+    const next = safeAfterWho(req.nextUrl.pathname);
+    to.search = next ? `?next=${encodeURIComponent(next)}` : "";
     return NextResponse.redirect(to, 307);
   }
   if (req.cookies.get("eq_trial_learner")?.value) return null;

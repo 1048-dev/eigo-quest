@@ -18,6 +18,7 @@ import { useK } from "@/lib/kana/KanaMode";
 import { worldNameFor } from "@/lib/game/worlds";
 import { emojiFit, loadStickers, toSticker, type Sticker } from "@/lib/game/stickers";
 import { speak, stopSpeech } from "@/lib/speech/tts";
+import { childRate } from "@/lib/speech/voice";
 import { VARIETY_LAST_LESSON } from "@/lib/curriculum/variety";
 
 const PER_WORLD = 30;
@@ -99,7 +100,7 @@ export default function StickersPage() {
                   <li key={n}>
                     {on ? (
                       <button type="button" className="grid aspect-square w-full place-items-center rounded-full border-2 border-[var(--gold-dark)] bg-[#fbe3b0] text-3xl shadow"
-                        onClick={() => { setPicked(s); stopSpeech(); void speak(s.text, 0.85); }} aria-label={`${s.text}（Lesson ${n}）`}>
+                        onClick={() => { setPicked(s); stopSpeech(); void speak(s.text, childRate(0.85)); }} aria-label={`${s.text}（Lesson ${n}）`}>
                         {/* 改善ループ 121: ⚪（white）や ☁️ が クリーム色の シールで 見えない → うすい ふち */}
                         <span aria-hidden className={`${emojiFit(s.emoji)} [filter:drop-shadow(0_0_1.5px_rgba(70,45,10,0.75))]`}>{s.emoji}</span>
                       </button>

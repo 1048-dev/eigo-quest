@@ -15,6 +15,7 @@ import { finishActivity, type FinishResult, type LibraryState } from "@/lib/libr
 import { gradeStory, isUnlocked, type StoryGrade } from "@/lib/library/rules";
 import type { Story } from "@/lib/library/types";
 import { K } from "@/lib/kana/KanaMode";
+import { childRate } from "@/lib/speech/voice";
 
 export type StoryPhase = "read" | "quiz" | "result";
 
@@ -36,7 +37,7 @@ export function StoryView({ story, state, initial }: { story: Story; state: Libr
   const [result, setResult] = useState<FinishResult | null>(initial?.result ?? null);
   const [round, setRound] = useState(0);
   const roundNow = useRef(0);
-  const reader = useReadAloud(story.lines, slow ? 0.75 : 1);
+  const reader = useReadAloud(story.lines, childRate(slow ? 0.75 : 1)); // loop133: その 子の 声の 速さ × 🐢
 
   if (!isUnlocked(story, state.reachedLesson)) {
     return (

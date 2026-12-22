@@ -7,6 +7,7 @@
  */
 import { useCallback, useEffect, useRef, useState } from "react";
 import { prefetchSpeech, speak, speakTracked, type TrackedSpeech, stopSpeech } from "@/lib/speech/tts";
+import { childRate } from "@/lib/speech/voice";
 import { bareWord, estimateWordDurations, wordRanges } from "@/lib/library/words";
 import type { LibraryLine } from "@/lib/library/types";
 import { isAway, playUncut, useKeepAwake, whenBack } from "@/lib/device/away";
@@ -87,7 +88,7 @@ export function useReadAloud(lines: readonly LibraryLine[], rate: number): ReadA
     const w = bareWord(word);
     if (!w) return;
     stop();
-    void speak(w, 0.75);
+    void speak(w, childRate(0.75));
   }, [stop]);
 
   return { lineIdx, wordIdx, playing, yourTurn, play, stop, sayWord };

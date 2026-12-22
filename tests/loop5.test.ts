@@ -90,7 +90,9 @@ describe("ログインが きれた 端末", () => {
     for (const p of ["/map", "/lesson/41?x=1", "/test/mini-1-5", "/library/story/s1-01"]) {
       const r = await middleware(page(p, "eq_account=1"));
       expect(r.status, p).toBe(307);
-      expect(r.headers.get("location")).toBe("https://example.com/who");
+      // loop133: マップ いがいは ひらこうと した 画面を ?next= で わたす（クエリは わたさない）
+      const path = p.split("?")[0];
+      expect(r.headers.get("location")).toBe(path === "/map" ? "https://example.com/who" : `https://example.com/who?next=${encodeURIComponent(path)}`);
     }
     for (const [p, c] of [["/map", "eq_account=1; eq_session=abc"], ["/who", "eq_account=1"], ["/login", "eq_account=1"], ["/parent", "eq_account=1"], ["/map", "eq_trial_learner=abc"]]) {
       const r = await middleware(page(p, c));
