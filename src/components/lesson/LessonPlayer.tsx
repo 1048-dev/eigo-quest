@@ -4,12 +4,14 @@
  * 教師動画 → フラッシュカード → TPR → フォニックス → 学校テスト対策 → 発音 → 確認クイズ → スピードリスニング → AIキャラと かいわ → 完了（コイン）
  * run10 P3: ページから 分けた（npm run check:render が 1,200 レッスン ぜんぶの 画面を サーバーで 描いて たしかめる）。
  */
+import type { ComponentProps } from "react";
+import type { ConversationStep as ConversationStepT } from "@/components/lesson/ConversationStep";
 import { useEffect, useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import type { LessonStep, Question } from "@/lib/curriculum/questions";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
-import { clearLessonResume, loadLessonResume, saveLessonResume, TEACHER_RESUME_FROM, type LessonResume } from "@/lib/offline/lessonResume";
+import { clearLessonResume, clearLessonUnsent, loadLessonResume, loadLessonUnsent, saveLessonResume, saveLessonUnsent, TEACHER_RESUME_FROM, type LessonResume } from "@/lib/offline/lessonResume";
 import { lastLearner, rememberLearner } from "@/lib/offline/lastLearner";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { Flashcards, PassageReading, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "@/components/lesson/LessonSteps";
@@ -53,7 +55,21 @@ const FeedbackButton = dynamic(() => import("@/components/common/FeedbackButton"
 const loadConversation = () => retryImport(() => import("@/components/lesson/ConversationStep"));
 if (typeof window !== "undefined") setTimeout(() => void loadConversation().catch(() => undefined), 3000);
 const ConversationLoading = () => <div className="card p-6 text-center text-sm font-bold text-[var(--ink-2)]" data-testid="conversation-loading">💬 おしゃべりの じゅんびを しているよ…</div>;
-const ConversationStep = dynamic(() => loadConversation().then((m) => m.ConversationStep), { ssr: false, loading: ConversationLoading });
+/**
+ * loop140: かいわの チャンクが 3回 とれなかった（ひらいて すぐ 電波が きれた まま）→ まえは 例外で error.tsx が 画面を 読みなおし、
+ * オフラインの ページに なって この 回の レッスンが きえた。いまは「もういちど／きょうは とばす」の カード（とばしても レッスンは クリア）
+ */
+type ConversationProps = ComponentProps<typeof ConversationStepT>;
+function ConversationUnavailable({ onDone }: ConversationProps) {
+  return (
+    <div className="card p-6 text-center" data-testid="conversation-unavailable" role="alert">
+      <p className="font-bold">💬 おしゃべりが よみこめなかったよ。でんぱが もどったら「もういちど」を おしてね。</p>
+      <button type="button" className="btn btn-coin mt-4 w-full" onClick={() => window.location.reload()}>もういちど</button>
+      <button type="button" className="btn btn-primary mt-3 w-full" onClick={() => onDone([], false, 0)}>きょうは とばす</button>
+    </div>
+  );
+}
+const ConversationStep = dynamic(() => loadConversation().then((m) => m.ConversationStep, () => ConversationUnavailable), { ssr: false, loading: ConversationLoading });
 /** 改善ループ 130: おさらいで かいわの コインを もう もらった レッスン → 「🪙+5」と いわない（サーバーは 0 なのに 2 回 やくそく して いた） */
 const REVIEW_CONVERSATION: ConversationVariant = { coinNote: null, doneText: "かいわ クリア！" };
 
@@ -174,6 +190,16 @@ export function LessonPlayer({ data: rawData, offline: offlineAtStart, initial }
   // 改善ループ 129: この レッスンを はじめた とき（サーバーが「もう きろくずみ」を この 回の ものか みわける）
   const startedAt = useRef(0);
   useEffect(() => { startedAt.current = Date.now(); }, []);
+  // loop140: まえに おくれなかった さいごの きろく（タブが すてられた あと ひらきなおした）→「もういちど おくる」から
+  useEffect(() => {
+    if (initial) return;
+    const u = loadLessonUnsent({ ref: resumeId.ref, lessonNo: lesson.lessonNo });
+    if (!u) return;
+    startedAt.current = u.startedAt;
+    setQuizScore(u.quizScore);
+    setSaveFailed({ logs: u.logs, speedBest: u.speedBest, conversationFinished: u.conversationFinished });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const finish = async (more: AnswerLog[], speedBest: number, conversationFinished = false, opts: { prevLogs?: AnswerLog[]; localOnly?: boolean; retry?: boolean } = {}) => {
     if (sending.current) return;
     sending.current = true;
@@ -183,6 +209,9 @@ export function LessonPlayer({ data: rawData, offline: offlineAtStart, initial }
     const all = [...(opts.prevLogs ?? logs), ...more];
     setLogs(all);
     setSaving(true);
+    // loop140: おくる まえに この 端末に のこす（とちゅうで タブが すてられても ひらきなおして おくれる）
+    if (opts.localOnly) clearLessonUnsent(resumeId.ref);
+    else saveLessonUnsent({ ref: resumeId.ref, lessonNo: lesson.lessonNo, logs: all.slice(-200), speedBest, quizScore, conversationFinished, startedAt: startedAt.current || Date.now() });
     // 「きろくしないで おわる」: サーバーに おくらない
     const r = opts.localOnly ? null : await apiPost(`/api/lessons/${lesson.lessonNo}/complete`, LessonCompleteResponseSchema, { quizScore, speedListeningBest: speedBest, logs: all.slice(-200), conversationFinished, learnerRef, retry: opts.retry, sinceStartMs: startedAt.current ? Math.min(7 * 24 * 3600_000, Math.max(0, Math.round(Date.now() - startedAt.current))) : undefined }, { timeoutMs: SAVE_TIMEOUT_MS });
     setSaving(false);
@@ -198,6 +227,7 @@ export function LessonPlayer({ data: rawData, offline: offlineAtStart, initial }
       // FINAL 10: サーバーに つながって はじめた レッスンで、さいごに 電波が きれた → すぐに「きろくは のこらない」に せず、
       // 「もういちど おくる」（電波が もどったら 自動でも）。2回 おくっても サーバーは「クリアずみ」として あつかう
       if (r && keep) { setSaveFailed({ logs: all, speedBest, conversationFinished }); return; }
+      clearLessonUnsent(resumeId.ref);
       setSaveFailed(null);
       const off = offlineLessonComplete(lesson.lessonNo, { conversationFinished });
       // 改善ループ 129: ログインした 端末の「きろくしないで おわる」は ほんとうに のこさない。まえは 端末で 1つの おためしの きろくに 入り、
@@ -206,6 +236,7 @@ export function LessonPlayer({ data: rawData, offline: offlineAtStart, initial }
       if (!hasAccountMark()) { recordLocalLesson(lesson.lessonNo); trialRecord(off.reward.total); }
       setResult(off); return;
     }
+    clearLessonUnsent(resumeId.ref);
     setSaveFailed(null);
     // はじめは 電波が なくても、いま サーバーに 入った → 「のこらないよ」と いわない
     if (!r.data.offline) setOffline(false);

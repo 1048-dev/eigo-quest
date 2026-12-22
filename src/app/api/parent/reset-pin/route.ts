@@ -1,6 +1,6 @@
 import { requireParent } from "@/lib/auth";
 import { authFail, authOk, parseBody, tooManyAttempts, withAuthApi, WRONG_PASSWORD_JA } from "@/lib/auth/api";
-import { pinDayLimiter, pinKeys, pinLimiter, pinParentLimiter, reauthLimiter } from "@/lib/auth/rateLimit";
+import { pinDayLimiter, pinKeys, pinLimiter, pinParentDayLimiter, pinParentLimiter, reauthLimiter } from "@/lib/auth/rateLimit";
 import { isLineReauthFresh } from "@/lib/auth/session";
 import { isLineLoginConfigured } from "@/lib/auth/line";
 import { ResetPinRequestSchema } from "@/lib/api/contracts";
@@ -52,5 +52,7 @@ export const POST = withAuthApi("reset-pin", async (req) => {
   await pinLimiter.reset(keys.parent);
   await pinParentLimiter.reset(keys.parent);
   await pinDayLimiter.reset(keys.parent);
+  await pinDayLimiter.reset(keys.device);
+  await pinParentDayLimiter.reset(keys.parent);
   return authOk({ messageJa: "新しい暗証番号を設定しました。" });
 });

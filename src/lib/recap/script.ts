@@ -25,6 +25,17 @@ export const RECAP_SECTION_LABEL: Record<RecapSection, string> = {
   outro: "おわり",
 };
 
+/**
+ * loop140: かなモードの 子（1・2年の L401〜）で 漢字の ある ふきだしの かわり。まえは 英語で ない ものは ぜんぶ「きょうの まとめだよ！」で、
+ * まとめの とちゅう（かいわ・フォニックス）でも はじまりの ことばが 出た
+ */
+export function recapBubbleFallback(seg: Pick<RecapSegment, "en" | "section">, lessonNo: number): string {
+  if (seg.en) return "🔊 よく きいてね！";
+  if (seg.section === "intro") return `きょうの まとめだよ！ Lesson ${lessonNo}`;
+  if (seg.section === "outro") return "きょうも よく がんばったね！";
+  return `つぎは「${RECAP_SECTION_LABEL[seg.section]}」だよ！`;
+}
+
 export const RECAP_TIMING = {
   /** 見つもりの 読み上げ速度（ゆっくりめ）。run15 C から プレイヤーは この 端末で えらんだ 速さ（ふつう 1.0）で 読むので、ほんとうは もっと みじかい */
   speechRate: 0.9,

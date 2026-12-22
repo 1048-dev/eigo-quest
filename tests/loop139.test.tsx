@@ -82,10 +82,11 @@ describe("1・2年（かなモード）の かいわ・テスト・まとめ・�
     expect(r).toContain("contentJaForChild(seg.ja, kana)");
     expect(r).not.toMatch(/\{script\.titleJa\}/);
   });
-  it("おとで えらぼう: かなモードで 漢字の いみの 問題を のぞく", () => {
+  it("おとで えらぼう: かなモードで 漢字の いみを 出さない", () => {
+    // loop140: 問題は のぞかず「🔊 おてほん」と おなじ ものを えらぶ 形に（tests/loop140 で 画面を たしかめる）
     const l = src("src/components/lesson/LessonSteps.tsx");
-    expect(l).toContain("kana ? allPicks.filter((x) => contentJaForChild(x.ja, true)) : allPicks");
-    expect(l).toContain("contentJaForChild(e.ja, kana) || items.indexOf(e) + 1");
+    expect(l).toContain("const pickJa = p ? contentJaForChild(p.ja, kana) : undefined;");
+    expect(l).toContain("contentJaForChild(e.ja, kana) || LIST_MARKS[items.indexOf(e)] || items.indexOf(e) + 1");
   });
 });
 
@@ -106,7 +107,9 @@ describe("暗証番号の まちがいの 回数", () => {
     const v = src("src/app/api/parent/verify-pin/route.ts");
     expect(v).toContain("pinLimiter.hit(keys.device)");
     expect(v).toContain("pinParentLimiter.hit(keys.parent)");
-    expect(v).toContain("pinDayLimiter.hit(keys.parent)");
+    // loop140: 1日 40回も 端末ごと（保護者 ぜんたいは pinParentDayLimiter）
+    expect(v).toContain("pinDayLimiter.hit(keys.device)");
+    expect(v).toContain("pinParentDayLimiter.hit(keys.parent)");
     expect(v).not.toMatch(/pinLimiter\.hit\(key\)/);
     const r = src("src/app/api/parent/reset-pin/route.ts");
     for (const s of ["pinLimiter.reset(keys.device)", "pinParentLimiter.reset(keys.parent)", "pinDayLimiter.reset(keys.parent)"]) expect(r).toContain(s);

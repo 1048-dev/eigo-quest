@@ -1,7 +1,7 @@
 import { prisma } from "@/lib/db";
 import { requireParent } from "@/lib/auth";
 import { authFail, authOk, parseBody, PIN_LOCK_HINT_JA, tooManyAttempts, withAuthApi, WRONG_PIN_JA } from "@/lib/auth/api";
-import { pinDayLimiter, pinKeys, pinLimiter, pinParentLimiter } from "@/lib/auth/rateLimit";
+import { pinDayLimiter, pinKeys, pinLimiter, pinParentDayLimiter, pinParentLimiter } from "@/lib/auth/rateLimit";
 import { lockPin, PIN_UNLOCK_MS } from "@/lib/auth/session";
 import { VerifyPinRequestSchema } from "@/lib/api/contracts";
 import { verifyParentPin } from "@/lib/services/parentService";
@@ -20,8 +20,11 @@ export const POST = withAuthApi("verify-pin", async (req) => {
   const all = await pinParentLimiter.hit(keys.parent);
   if (!all.ok) return tooManyAttempts(all.retryAfterSec, PIN_LOCK_HINT_JA);
   // FINAL 8: 1日の 上限（24時間に 40回）。正しい PIN でも 数えなおさない（その日の 総当たりを とめる）
-  const day = await pinDayLimiter.hit(keys.parent);
+  // loop140: 1日 40回も 端末ごと（保護者 ぜんたいは 1日 100回）
+  const day = await pinDayLimiter.hit(keys.device);
   if (!day.ok) return tooManyAttempts(day.retryAfterSec, PIN_LOCK_HINT_JA);
+  const allDay = await pinParentDayLimiter.hit(keys.parent);
+  if (!allDay.ok) return tooManyAttempts(allDay.retryAfterSec, PIN_LOCK_HINT_JA);
   if (!(await verifyParentPin(ctx.parent.id, parsed.data.pin))) return authFail(WRONG_PIN_JA, 401, "WRONG_PIN");
 
   await pinLimiter.reset(keys.device);

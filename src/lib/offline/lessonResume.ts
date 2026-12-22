@@ -61,3 +61,48 @@ export function saveLessonResume(v: Omit<LessonResume, "at">): void {
 export function clearLessonResume(ref: string): void {
   dropResume(LESSON_RESUME_KEY, ref);
 }
+
+/**
+ * loop140: さいごの きろく（/complete）を おくる まえに この 端末に のこす。おくれなかった あと iPhone が ねて タブが すてられても、
+ * ひらきなおすと「もういちど おくる」の 画面から（まえは メモリだけ → かいわを もう 1回・サーバーに 入って いたら「おさらい」で コインなし）。
+ * サーバーは 6時間 いないの retry を おなじ クリアと して あつかう ので 6時間まで。とどいたら けす
+ */
+export const LESSON_UNSENT_KEY = "eq-lesson-unsent-v1";
+export const LESSON_UNSENT_MS = 6 * 60 * 60 * 1000;
+
+export interface LessonUnsent {
+  ref: string;
+  lessonNo: number;
+  logs: AnswerLog[];
+  speedBest: number;
+  quizScore: number;
+  conversationFinished: boolean;
+  /** レッスンを はじめた 時刻（sinceStartMs を ひらきなおしの 時刻に しない） */
+  startedAt: number;
+  at: number;
+}
+
+export function parseLessonUnsent(raw: string | null, want: { ref: string; lessonNo: number }, now = Date.now()): LessonUnsent | null {
+  if (!raw) return null;
+  try {
+    const v = JSON.parse(raw) as LessonUnsent;
+    if (!v || v.ref !== want.ref || v.lessonNo !== want.lessonNo) return null;
+    if (typeof v.at !== "number" || now - v.at > LESSON_UNSENT_MS || v.at > now + 60_000) return null;
+    if (!Array.isArray(v.logs) || !rate(v.quizScore) || !rate(v.speedBest) || typeof v.conversationFinished !== "boolean" || typeof v.startedAt !== "number") return null;
+    return v;
+  } catch {
+    return null;
+  }
+}
+
+export function loadLessonUnsent(want: { ref: string; lessonNo: number }): LessonUnsent | null {
+  return parseLessonUnsent(readResume(LESSON_UNSENT_KEY, want.ref), want);
+}
+
+export function saveLessonUnsent(v: Omit<LessonUnsent, "at">): void {
+  writeResume(LESSON_UNSENT_KEY, v.ref, v, LESSON_UNSENT_MS);
+}
+
+export function clearLessonUnsent(ref: string): void {
+  dropResume(LESSON_UNSENT_KEY, ref);
+}

@@ -212,15 +212,22 @@ export function SchoolExpressions({ items, testPoints, onDone, initial, mode = "
  * 1・2年の「おとで えらぼう」: 日本語の いみを 見て、🔊 1・2・3 を きいて あう ものを「これ！」。
  * 英語の 字は 見せない（よめなくて よい）。まちがえたら 正しい 音を もういちど ながす
  */
+/** loop140: ことばの リストの しるし（選択肢の「🔊 1・2・3」と まぎれない） */
+const LIST_MARKS = "①②③④⑤⑥⑦⑧⑨⑩";
+
 export function ListenPicks({ items, picks: allPicks, onDone, initial }: { items: LearningItemDef[]; picks: ListenPick[]; onDone: Done; initial?: { index?: number } }) {
-  // loop139: 1・2年（かなモード）の 子の L401〜: 漢字の いみの 問題は よめないので 出さない・ことばの リストは 漢字なら「🔊 1」
+  // loop139: 1・2年（かなモード）の 子の L401〜: 漢字の いみは 見せない・ことばの リストは 漢字なら「🔊 ①」
+  // loop140: まえは 漢字の いみの 問題を けして いた → L401〜 で ぜんぶ きえて「おとで えらぼう」が なくなった。
+  //   いまは「🔊 おてほん」を きいて おなじ えいごを えらぶ 問題に する（いみは 出さない）
   const kana = useKanaMode();
-  const picks = useMemo(() => (kana ? allPicks.filter((x) => contentJaForChild(x.ja, true)) : allPicks), [kana, allPicks]);
+  const picks = allPicks;
   const [k, setK] = useState(initial?.index ?? 0);
   const [logs, setLogs] = useState<AnswerLog[]>([]);
   const [res, setRes] = useState<{ ok: boolean } | null>(null);
   const resRef = useShowWhen<HTMLDivElement>(!!res);
   const p = picks[k];
+  const pickJa = p ? contentJaForChild(p.ja, kana) : undefined;
+  const model = p?.options.find((o) => o.id === p.answer);
   const say = (id: string, text: string) => void playItemAudio(audioKeyOf(id), text);
   // 改善ループ 20: つぎの ことばの 音を さきに とる（3G でも カードが 出たら すぐ 声）
   useEffect(() => prefetchSpeech([...(picks[k]?.options ?? []), ...(picks[k + 1]?.options ?? [])].map((o) => o.text)), [k, picks]);
@@ -238,14 +245,19 @@ export function ListenPicks({ items, picks: allPicks, onDone, initial }: { items
       <div className="mt-3 space-y-2">
         {items.map((e) => (
           <button key={e.id} className="block w-full rounded-xl bg-[var(--bg)] p-3 text-left" onClick={() => say(e.id, e.text)}>
-            <span className="text-lg font-black">🔊 {contentJaForChild(e.ja, kana) || items.indexOf(e) + 1}</span>
+            <span className="text-lg font-black">🔊 {contentJaForChild(e.ja, kana) || LIST_MARKS[items.indexOf(e)] || items.indexOf(e) + 1}</span>
           </button>
         ))}
       </div>
       {p && (
         <div className="mt-6" data-testid="listen-pick">
           <EmmaReactPreload seed={k} />
-          <p className="font-bold">👂 おとで えらぼう：「{p.ja}」は どれ？</p>
+          {pickJa ? <p className="font-bold">👂 おとで えらぼう：「{pickJa}」は どれ？</p> : (
+            <div className="flex flex-wrap items-center gap-2">
+              <p className="font-bold">👂 おてほんと おなじ えいごは どれ？</p>
+              {model && <button type="button" className="btn bg-[var(--surface)] text-lg" onClick={() => say(model.id, model.text)} data-testid="listen-model">🔊 おてほん</button>}
+            </div>
+          )}
           <p className="text-xs text-[var(--ink-2)]">🔊を おして きいてから「これ！」を おしてね</p>
           <div className="mt-3 grid gap-2">
             {p.options.map((o, n) => (

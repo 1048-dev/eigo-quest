@@ -5,7 +5,7 @@
  * - 図鑑: 100体をレア度の額縁つきで並べ、まだ出会っていないモンスターはシルエットで見せる
  * データはすべて契約（lib/api/contracts.ts）どおりに受け取り、欠けていてもデフォルト値で表示する。
  */
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { HeroScene } from "@/components/scene/HeroScene";
 import { ErrorBanner } from "@/components/common/ErrorBanner";
 import { OfflineNote } from "@/components/common/OfflineNote";
@@ -30,6 +30,9 @@ const UNKNOWN_PREVIEW = 9;
 const RATE_ROWS: Rarity[] = ["LEGENDARY", "EPIC", "RARE", "COMMON"];
 const pct = (n: number) => `${Math.round(n * 1000) / 10}%`;
 
+/** loop140: しょうかんの 返事も たしかめも とどかなかった とき（コインを つかったかも しれない） */
+const LOST_REPLY_JA = "でんぱが とどかなかったよ。しょうかん できて いるかも しれないから、つながったら ずかんと コインを たしかめてね。";
+
 export default function GachaPage() {
   const [col, setCol] = useState<CollectionResponse>({ owned: [], coins: 0, rareTickets: 0 });
   const [result, setResult] = useState<GachaResponse | null>(null);
@@ -53,6 +56,23 @@ export default function GachaPage() {
 
   useEffect(() => { void load(); }, [load]);
 
+  // loop140: しょうかんの 返事が とどかず、たしかめも できなかった（コインを つかったか わからない）→ つぎに まわす まえ・
+  // 電波が もどった とき・アプリに もどった ときに ずかんと コインを 読みなおす（まえは ふるい コインの まま「もういちど おしてね」）
+  const stale = useRef(false);
+  const refresh = useCallback(async (): Promise<CollectionResponse | null> => {
+    const now = await apiGet("/api/monsters", CollectionResponseSchema);
+    if (!now.ok || now.data.offline) return null;
+    stale.current = false;
+    setCol(now.data);
+    return now.data;
+  }, []);
+  useEffect(() => {
+    const h = () => { if (stale.current && document.visibilityState !== "hidden") void refresh(); };
+    window.addEventListener("online", h);
+    document.addEventListener("visibilitychange", h);
+    return () => { window.removeEventListener("online", h); document.removeEventListener("visibilitychange", h); };
+  }, [refresh]);
+
   const ownedMap = useMemo(() => new Map((col.owned ?? []).map((o) => [o.id, o.count])), [col.owned]);
   const ownedCount = ownedMap.size;
   const list = useMemo(() => MONSTERS.filter((m) => filter === "ALL" || m.rarity === filter), [filter]);
@@ -67,6 +87,12 @@ export default function GachaPage() {
     setMsg(null);
     setBusy(true);
     setResult(null);
+    let base = ownedMap;
+    if (stale.current) {
+      const fresh = await refresh();
+      if (!fresh) { setBusy(false); setMsg(LOST_REPLY_JA); return; }
+      base = new Map(fresh.owned.map((o) => [o.id, o.count]));
+    }
     const res = await apiPost("/api/gacha", GachaResponseSchema, { useRareTicket, learnerRef: col.learnerRef });
     // 改善ループ 4: つながって いた 子に 返事が とどかなかった → にせものの モンスターを 見せない（まえは「でた！」の あとで ずかんから きえた）。
     // サーバーには とどいて いた かも しれない ので 図鑑を 読みなおし、ふえて いれば それが 出た モンスター
@@ -74,10 +100,13 @@ export default function GachaPage() {
       const now = await apiGet("/api/monsters", CollectionResponseSchema);
       setBusy(false);
       if (now.ok && !now.data.offline) {
-        const got = now.data.owned.find((o) => o.count > (ownedMap.get(o.id) ?? 0));
+        const got = now.data.owned.find((o) => o.count > (base.get(o.id) ?? 0));
+        stale.current = false;
         setCol(now.data);
-        if (got) { setResult({ success: true, ok: true, monster: resolveMonster(got.id), isNew: !ownedMap.has(got.id), coins: now.data.coins, rareTickets: now.data.rareTickets, reasonJa: "" } as GachaResponse); return; }
+        if (got) { setResult({ success: true, ok: true, monster: resolveMonster(got.id), isNew: !base.has(got.id), coins: now.data.coins, rareTickets: now.data.rareTickets, reasonJa: "" } as GachaResponse); return; }
       }
+      // きろくに とどいて いたか わからない（たしかめも とどかない）→ つぎは 読みなおしてから
+      if (!(now.ok && !now.data.offline)) { stale.current = true; setMsg(LOST_REPLY_JA); return; }
       setMsg("でんぱが とどかなかったよ。つながったら もういちど おしてね。");
       return;
     }
@@ -93,7 +122,7 @@ export default function GachaPage() {
         ...c,
         coins: r.data.coins,
         rareTickets: r.data.rareTickets,
-        owned: ownedMap.has(r.data.monster!.id)
+        owned: (c.owned ?? []).some((o) => o.id === r.data.monster!.id)
           ? (c.owned ?? []).map((o) => (o.id === r.data.monster!.id ? { ...o, count: o.count + 1 } : o))
           : [...(c.owned ?? []), { id: r.data.monster!.id, count: 1 }],
       }));
