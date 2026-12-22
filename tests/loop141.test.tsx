@@ -135,7 +135,8 @@ describe("loop141 休んだ 子・夜の 0時", () => {
     expect(lessonStudyDay(now)).toBe("2027-01-01");
     const ps = src("src/lib/services/progressService.ts");
     expect(ps).toContain("const today = input.retry ? retryStudyDay(now, input.sinceStartMs, await trustedFinishMs(userId, lessonNo, now, input.sinceStartMs, input.sinceFinishMs)) : lessonStudyDay(now, input.sinceStartMs);"); // loop148・149
-    expect(ps).toContain("if (u.lastStudyDate && u.lastStudyDate > today) return NO_REWARD;");
+    // loop150: もどさない まま、まだ かぞえて いない きのう だけ うめる（fillStreakGap は lastStudyDate を かえない）
+    expect(ps).toContain("if (u.lastStudyDate && u.lastStudyDate > today) return fillStreakGap(tx, userId, today, u);");
   });
 
   it("とちゅうの レッスンは 6日 のこす（サーバーの 7日 より みじかい）", () => {
