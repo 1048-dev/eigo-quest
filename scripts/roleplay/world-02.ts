@@ -18,7 +18,7 @@ export const WORLD_02: LessonRolePlay[] = [
     ]),
     T("Do you like games?", "ゲームは すき？", [
       ["Yes! I like games.", "うん！ ゲームが すき。", "Me too! Let's play!", "わたしも！ あそぼう！"],
-      ["No. I like books.", "ううん。ほんが すき。", "Me too! Books are the best!", "わたしも！ ほん さいこう！"],
+      ["No. I like books.", "ううん。ほんが すき。", "Me too! Books are the best! But let's try a game, too!", "わたしも！ ほん さいこう！ でも ゲームも して みよう！"],
     ]),
     T("Let's play a game! Ready?", "ゲームを しよう！ じゅんび いい？", [
       ["Yes! Let's play!", "うん！ あそぼう！", "Yay! You go first!", "やった！ きみから どうぞ！"],

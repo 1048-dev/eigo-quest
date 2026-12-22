@@ -646,7 +646,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Not really. They're a little scary.", "あまり。ちょっと こわいんだ。", "That's OK. There are walls, so it's safe.", "だいじょうぶ。かべが あるから あんぜん だよ。"],
     ]),
     T("Now let's switch! You're the tour guide, and I'm the traveler. Hello! What do you say first?", "こんどは こうたい！ きみが ツアー ガイドで、ぼくが りょこうしゃ。こんにちは！ さいしょに なんて いう？", [
-      ["Welcome! Read the brochure. Which tour would you choose?", "ようこそ！ パンフレットを よんで ください。どの ツアーを えらびますか？", "Let me see. I'd choose the Market Food Tour because I love food!", "えーと。たべものが だいすき だから、いちばの たべもの ツアーに する！"],
+      ["Welcome! Read the brochure. Which tour would you choose?", "ようこそ！ パンフレットを よんで ください。どの ツアーを えらびますか？", "Let me see. I'd choose the Castle Walk because I love great views!", "えーと。ながめが だいすき だから、おしろ ウォークに する！"],
       ["Hello! Read the brochure. Which tour would you choose?", "こんにちは！ パンフレットを よんで ください。どの ツアーを えらびますか？", "I'd choose the Castle Walk because I love old castles.", "ふるい おしろが だいすき だから、おしろ ウォークに する。"],
     ]),
     T("Wait, how long is the Castle Walk?", "まって、おしろ ウォークは どのくらい かかるの？", [

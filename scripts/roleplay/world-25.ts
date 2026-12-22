@@ -381,7 +381,7 @@ export const WORLD_25: LessonRolePlay[] = [
     ]),
     T("Wait, a cat can walk! What is it?", "まって、ネコは あるけるよね！ なに かな？", [
       ["It's a table!", "テーブル だよ！", "A table! Yes! Look, the door is opening!", "テーブル！ そうだ！ みて、とびらが あいて いく！"],
-      ["It's a chair!", "いす だよ！", "A chair? Good guess! But we eat on a table. It's a table! Look, the door is opening!", "いす？ おしい！ でも ごはんを たべるのは テーブルだよね。テーブルだ！ みて、とびらが あいて いく！"],
+      ["It's a chair!", "いす だよ！", "A chair? That works, too! But the door's answer is a table. Look, the door is opening!", "いす？ それも あってる！ でも とびらの こたえは テーブル。みて、とびらが あいて いく！"],
     ]),
     T("There's one more door. You tell me a riddle, and I'll guess!", "もう 1つ とびらが あるよ。きみが なぞなぞを だして、ぼくが あてるね！", [
       ["Here's another riddle. It has keys, but it can't open a door. What is it?", "もう 1つ なぞなぞ だよ。かぎ（キー）が あるけど、ドアは あけられない。なーんだ？", "Keys, but no door? Is it a piano?", "キーが あるのに ドアが あけられない？ ピアノ？"],

@@ -299,7 +299,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("Next time, what can we do so we don't miss the train?", "つぎは のりおくれない ように、どう したら いいかな？", [
       ["We can come to the platform early!", "はやめに ホームに くれば いいよ！", "Yes! Early is always better.", "うん！ はやめが いちばん だね。"],
-      ["We can buy snacks first!", "さきに おやつを かえば いいよ！", "Yes! Snacks first, then the train!", "うん！ おやつが さき、それから れっしゃ！"],
+      ["We can check the schedule first!", "さきに じこくひょうを みれば いいよ！", "Yes! Then we won't be late.", "うん！ そう すれば おくれないね。"],
     ]),
   ], ["Look! The next train is coming!", "みて！ つぎの れっしゃが きたよ！"]),
 

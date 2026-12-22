@@ -580,7 +580,7 @@ export const WORLD_12: LessonRolePlay[] = [
       ["I want to go to Brazil. I can watch soccer there.", "ブラジルに いきたい。そこで サッカーが みられるよ。", "Wow! Brazil loves soccer!", "わあ！ ブラジルは サッカーが だいすきな くにね！"],
       ["I want to go to Hawaii. I can swim there.", "ハワイに いきたい。そこで およげるよ。", "Nice! The sea is so blue there!", "いいね！ そこの うみは とても あおいの！"],
     ]),
-    T("Egypt is my dream trip! Now you ask me!", "エジプトは わたしの ゆめの りょこう！ こんどは きみが きいてみて！", [
+    T("I want to go to Egypt! It's my dream trip! Now you ask me!", "わたしは エジプトに いきたいの！ ゆめの りょこう！ こんどは きみが きいてみて！", [
       ["Why do you want to go to Egypt?", "どうして エジプトに いきたいの？", "Because I want to see the pyramids!", "ピラミッドが みたいから！"],
       ["Why Egypt?", "どうして エジプト？", "Because I love the pyramids!", "ピラミッドが だいすきだから！"],
     ]),

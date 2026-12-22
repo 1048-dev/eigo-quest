@@ -106,7 +106,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["The best part was talking with the shop owners.", "いちばん よかったのは、おみせの ひとと はなした こと。", "The shop owners were so friendly!", "おみせの ひとたち、とても やさしかったわね！"],
     ]),
     T("Tell me more!", "もっと おしえて！", [
-      ["I tried dumplings, and they were so good.", "おだんごを たべて みたら、すごく おいしかったの。", "Dumplings! Now I'm hungry.", "おだんご！ おなかが すいて きたわ。"],
+      ["I tried dumplings, and they were so good.", "ぎょうざを たべて みたら、すごく おいしかったの。", "Dumplings! Now I'm hungry.", "ぎょうざ！ おなかが すいて きたわ。"],
       ["I learned how to ask for prices in English.", "えいごで ねだんの ききかたを おぼえたの。", "That's a useful skill!", "やくに たつ ちからね！"],
     ]),
     T("Now let's switch! You're Celeste, and I'm a traveler. Ask me about my journey!", "こんどは こうたい！ あなたが セレストで、わたしが りょこうしゃ。わたしの たびの ことを きいて！", [

@@ -437,7 +437,7 @@ id: `asking`
 |---|---|---|---|---|---|
 | I'd like ～. | 1+ | L216 | 134 / 22 / 10 / 219 / 181 |  | Ordering (school textbook: What would you like? ― I'd like ～.). |
 | Could you ～? | 1+ | L321 | 13 / 1 / 136 / 264 / 25 |  | Polite request (L328 Could you speak more slowly?). |
-| May I ～? | 2+ | L554 | 0 / 46 / 75 / 24 / 0 | ✓ | Asking permission (school textbook). |
+| May I ～? | 2+ | L554 | 0 / 46 / 74 / 24 / 0 | ✓ | Asking permission (school textbook). |
 | Could I have ～? | 4+ | L996 | 0 / 0 / 0 / 78 / 8 | ✓ |  |
 | Would you mind ～ing? ― Not at all. | 4+ | L1002 | 0 / 0 / 0 / 112 / 0 | ✓ | L1002. |
 

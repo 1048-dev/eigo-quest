@@ -2177,7 +2177,7 @@
           {
             "speaker": "Birimo",
             "en": "Wrong! It was the dumplings. OK, and the pancakes.",
-            "ja": "ブー、ちがいます！ おだんご でした。……まあ、パンケーキも だけど。"
+            "ja": "ブー、ちがいます！ ぎょうざ でした。……まあ、パンケーキも だけど。"
           }
         ],
         "aiTask": {
@@ -2256,10 +2256,10 @@
               "answers": [
                 {
                   "en": "I tried dumplings, and they were so good.",
-                  "ja": "おだんごを たべて みたら、すごく おいしかったの。",
+                  "ja": "ぎょうざを たべて みたら、すごく おいしかったの。",
                   "reply": {
                     "en": "Dumplings! Now I'm hungry.",
-                    "ja": "おだんご！ おなかが すいて きたわ。"
+                    "ja": "ぎょうざ！ おなかが すいて きたわ。"
                   }
                 },
                 {
@@ -2445,7 +2445,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Market stall. A little shop at a market. Fruit, bread, dumplings! Market stall!",
-            "subtitleJa": "market stall。市場の 小さな お店。くだもの、パン、おだんご！ 市場の お店！",
+            "subtitleJa": "market stall。市場の 小さな お店。くだもの、パン、ぎょうざ！ 市場の お店！",
             "subtitleEn": "Market stall. A little shop at a market. Fruit, bread, dumplings! Market stall!",
             "gesture": "open_hands",
             "slide": {
@@ -2477,7 +2477,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "And Birimo? Mine was the Bustling Market. Food! Food everywhere! Haru guesses, The pancakes? Birimo shouts, Wrong! It was the dumplings. OK, and the pancakes.",
-            "subtitleJa": "ビリモは？「ぼくは にぎやかな市場！ 食べもの！ どこを 見ても 食べもの！」 ハルくんが あてるよ。「パンケーキ？」 ビリモ「ブー、ちがいます！ おだんご でした。……まあ、パンケーキも だけど。」",
+            "subtitleJa": "ビリモは？「ぼくは にぎやかな市場！ 食べもの！ どこを 見ても 食べもの！」 ハルくんが あてるよ。「パンケーキ？」 ビリモ「ブー、ちがいます！ ぎょうざ でした。……まあ、パンケーキも だけど。」",
             "subtitleEn": "And Birimo? Mine was the Bustling Market. Food! Food everywhere! Haru guesses, The pancakes? Birimo shouts, Wrong! It was the dumplings. OK, and the pancakes.",
             "gesture": "open_hands",
             "slide": {
@@ -2660,7 +2660,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz time! Why did Riko love the Labyrinth of Tales? A, because she loved writing stories. B, because she loved dumplings. Think!",
-            "subtitleJa": "クイズ！ リコちゃんは どうして おとぎの迷宮が すきだった？ A、お話を 書くのが 大すきだったから。B、おだんごが 大すきだったから。かんがえて！",
+            "subtitleJa": "クイズ！ リコちゃんは どうして おとぎの迷宮が すきだった？ A、お話を 書くのが 大すきだったから。B、ぎょうざが 大すきだったから。かんがえて！",
             "subtitleEn": "Quiz time! Why did Riko love the Labyrinth of Tales? A, because she loved writing stories. B, because she loved dumplings. Think!",
             "gesture": "think",
             "slide": {
@@ -2677,7 +2677,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A! Riko loved writing stories. Dumplings are Birimo's answer! Super!",
-            "subtitleJa": "こたえは A！ リコちゃんは お話を 書くのが 大すき。おだんごは ビリモの こたえ だね！ すごい！",
+            "subtitleJa": "こたえは A！ リコちゃんは お話を 書くのが 大すき。ぎょうざは ビリモの こたえ だね！ すごい！",
             "subtitleEn": "It's A! Riko loved writing stories. Dumplings are Birimo's answer! Super!",
             "gesture": "clap",
             "slide": {
@@ -16225,14 +16225,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Kind words help your friend feel calm. Nice job!",
-            "subtitleJa": "こたえは B！ やさしい ことばで 友だちは おちつけるね。すてき！",
-            "subtitleEn": "It's B! Kind words help your friend feel calm. Nice job!",
+            "say": "It's B! It's OK to be nervous. Take a deep breath. Kind words help your friend feel calm. Nice job!",
+            "subtitleJa": "こたえは B！「きんちょう しても だいじょうぶ。しんこきゅう して。」やさしい ことばで 友だちは おちつけるね。すてき！",
+            "subtitleEn": "It's B! It's OK to be nervous. Take a deep breath. Kind words help your friend feel calm. Nice job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "I'm so nervous. ― It's OK to be nervous. Take a deep breath."
+                "It's OK to be nervous. Take a deep breath."
               ],
               "emoji": "🎉"
             }

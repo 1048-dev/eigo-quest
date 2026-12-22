@@ -1033,9 +1033,9 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Price. How much money it is. This cloud bun? The price is one hundred yen. Price!",
-            "subtitleJa": "price。おかねが いくら かかるか。この くもパン？ ねだんは 100えん。price！",
-            "subtitleEn": "Price. How much money it is. This cloud bun? The price is one hundred yen. Price!",
+            "say": "Price. How much money it is. This cloud bun? The price is two coins. Price!",
+            "subtitleJa": "price。おかねが いくら かかるか。この くもパン？ ねだんは 2 コイン。price！",
+            "subtitleEn": "Price. How much money it is. This cloud bun? The price is two coins. Price!",
             "gesture": "nod",
             "slide": {
               "title": "Words",
@@ -1260,7 +1260,7 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "A ticket to Star Station, please."
+                "A ticket to Okinawa, please."
               ],
               "emoji": "🎤"
             },
@@ -1293,7 +1293,8 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "It's eight coins, but children pay half. Four coins, please. Here you are. Have a nice trip!"
+                "four coins",
+                "Half of eight is four."
               ],
               "emoji": "🎉"
             }
@@ -7437,11 +7438,11 @@
                   }
                 },
                 {
-                  "en": "We can buy snacks first!",
-                  "ja": "さきに おやつを かえば いいよ！",
+                  "en": "We can check the schedule first!",
+                  "ja": "さきに じこくひょうを みれば いいよ！",
                   "reply": {
-                    "en": "Yes! Snacks first, then the train!",
-                    "ja": "うん！ おやつが さき、それから れっしゃ！"
+                    "en": "Yes! Then we won't be late.",
+                    "ja": "うん！ そう すれば おくれないね。"
                   }
                 }
               ]

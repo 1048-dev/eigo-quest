@@ -39,7 +39,7 @@ export const WORLD_26: LessonRolePlay[] = [
     ]),
     T("Look, here's the stage! What do you enjoy doing up there?", "みて、ここが ステージ だよ！ あそこで なにを するのが すき？", [
       ["I enjoy dancing on the stage.", "ステージで おどるのが すき。", "Me too! Let's dance together!", "ぼくも！ いっしょに おどろう！"],
-      ["I enjoy singing on the stage.", "ステージで うたうのが すき。", "Wow! Let's sing a song together!", "わあ！ いっしょに うたを うたおう！"],
+      ["I enjoy acting on the stage.", "ステージで えんじるのが すき。", "Wow! You can be a star!", "わあ！ スターに なれるね！"],
     ]),
     T("I have a question for you. Do you enjoy singing?", "きみに しつもん。うたうのは すき？", [
       ["Yes, I do. I sing every day.", "うん、すき。まいにち うたってるよ。", "Every day? You must be a great singer!", "まいにち？ きっと うたが じょうず なんだね！"],

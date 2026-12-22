@@ -234,7 +234,7 @@ export const WORLD_05: LessonRolePlay[] = [
     ]),
     T("Wait! Look at the calendar. Is it Sunday?", "まって！ カレンダーを みて。にちようび？", [
       ["No! It's Saturday!", "ちがうよ！ どようびだよ！", "Oh! No school! Yay!", "わあ！ がっこう おやすみ！ やった！"],
-      ["No, it isn't. It's Friday.", "ううん、ちがう。きんようびだよ。", "Oh no! It's a school day! Hurry!", "たいへん！ がっこうの ひだ！ いそげ！"],
+      ["No, it isn't. It's Saturday.", "ううん、ちがう。どようびだよ。", "Saturday! No school! Let's play!", "どようび！ がっこう おやすみ！ あそぼう！"],
     ]),
     T("Ha ha! What day is after Saturday?", "あはは！ どようびの つぎは なんようび？", [
       ["It's Sunday!", "にちようびだよ！", "Yes! Then Monday again!", "そう！ それから また げつようび！"],
@@ -552,7 +552,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["No, I don't. I like art.", "ううん、すきじゃない。ずこうが すき。", "Art is fun, too!", "ずこうも たのしいね！"],
     ]),
     T("I like every day! Do you like Mondays?", "ぼくは まいにち すき！ きみは げつようび すき？", [
-      ["Yes, I do! I play soccer on Mondays.", "うん、すき！ げつようびに サッカーを するよ。", "Fun!", "たのしそう！"],
+      ["Yes, I do! Mondays are fun!", "うん、すき！ げつようびは たのしい！", "Me too!", "ぼくも！"],
       ["No, I don't. I like Sundays.", "ううん、すきじゃない。にちようびが すき。", "Ha ha! Sleepy Sundays!", "あはは！ のんびり にちようび！"],
     ]),
   ], ["What a fun week!", "たのしい 1しゅうかんだね！"]),

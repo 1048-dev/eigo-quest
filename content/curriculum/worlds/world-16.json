@@ -3842,7 +3842,7 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "We sang ～.",
+                "I sang ～.",
                 "I drank ～."
               ],
               "emoji": "🎤"
@@ -3854,12 +3854,13 @@
             "lang": "en",
             "say": "Quiz time! Haru, blank, the old bell. A, ringed. Or B, rang. Which one? Think!",
             "subtitleJa": "クイズ！ ハルくんは ふるい かねを ＿＿。A「ringed」 B「rang」 どっち？ かんがえて！",
-            "subtitleEn": "Quiz time! Haru blank the old bell. A, ringed. Or B, rang. Which one? Think!",
+            "subtitleEn": "Quiz time! Haru, blank, the old bell. A, ringed. Or B, rang. Which one? Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
               "items": [
-                "/æ/"
+                "ringed",
+                "rang"
               ],
               "emoji": "❓"
             },
@@ -5825,7 +5826,7 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "I went to the aquarium last weekend. I saw a big shark!"
+                "went"
               ],
               "emoji": "🐠"
             }
