@@ -6,6 +6,7 @@
  * 絵は public/art/characters/emma-<pose>.webp（docs/final/art/motion-prompts.md・scripts/art-generate.ts --run motion）。
  */
 import type { TeacherSegmentKind } from "@/lib/domain/types";
+import { hasEmmaMouth } from "@/lib/teacher/emmaMouth";
 
 export const EMMA_PHOTO_POSES = [
   // run17・FINAL の 7 まい
@@ -43,8 +44,20 @@ const BY_GESTURE: Record<string, readonly EmmaPhotoPose[]> = {
   mime: ["open_hands", "encourage", "cheer"],
 };
 
-/** ばめんで かえる ところ（ジェスチャーより さきに 見る） */
+/**
+ * ばめんで かえる ところ（ジェスチャーより さきに 見る）。
+ * 改善ループ 128: 話して いる あいだ（phase = speaking）は 口の 絵が ある ポーズだけ（なかまに 1つも なければ そのまま）。
+ * まえは あいさつ・はくしゅ・うなずきの さいしょの 3.5 秒と「talk」の idle で、口の ない 絵（wink は 目も とじて いる・thumbs_up・
+ * high_five・clap など）を 出し、声が ながれて いるのに 口が うごかなかった（ループ 126 で ふえた 絵で ふえて いた）。
+ */
 export function emmaPosePool(ctx: EmmaPoseContext): readonly EmmaPhotoPose[] {
+  const pool = posePoolFor(ctx);
+  if (ctx.phase !== "speaking") return pool;
+  const talking = pool.filter(hasEmmaMouth);
+  return talking.length ? talking : pool;
+}
+
+function posePoolFor(ctx: EmmaPoseContext): readonly EmmaPhotoPose[] {
   const { gesture, kind, phase } = ctx;
   if (phase === "done") return gesture === "clap" ? ["cheer", "clap", "fist_pump", "clap_high", "hands_hips"] : ["goodbye", "bow", "wink"];
   // 子どもの ばん: いう → きいてるよ・がんばれ／かんがえる → かんがえる なかま

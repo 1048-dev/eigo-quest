@@ -277,24 +277,31 @@ export function hintKeyFor(kind: string, variant?: string): string {
   return STEP_HINTS[k] ? k : kind;
 }
 
-export function StepHint({ hintKey }: { hintKey: string }) {
+/**
+ * 改善ループ 128: お子さま（c…）は 子どもごと（まえは 端末で 1つ → 2人めの きょうだいには ひとことが 1つも 出なかった。
+ * FirstTimeGuide〈改善ループ 6〉と おなじ）。おためし・オフラインは いままでどおり 端末で 1つ
+ */
+export const stepHintStore = (learnerRef?: string) => (learnerRef?.startsWith("c") ? `${HINT_STORE}:${learnerRef}` : HINT_STORE);
+
+export function StepHint({ hintKey, learnerRef }: { hintKey: string; learnerRef?: string }) {
   const [show, setShow] = useState(false);
   const shownFor = useRef<string | null>(null);
+  const store = stepHintStore(learnerRef);
   useEffect(() => {
     // ひとことの ない ステップで まえの カードが 空の まま のこらない ように
     if (!STEP_HINTS[hintKey]) { setShow(false); return; }
-    if (shownFor.current === hintKey) return;
-    shownFor.current = hintKey;
+    if (shownFor.current === `${store}|${hintKey}`) return;
+    shownFor.current = `${store}|${hintKey}`;
     try {
-      const seen = new Set<string>(JSON.parse(localStorage.getItem(HINT_STORE) || "[]"));
+      const seen = new Set<string>(JSON.parse(localStorage.getItem(store) || "[]"));
       if (seen.has(hintKey)) { setShow(false); return; }
       seen.add(hintKey);
-      localStorage.setItem(HINT_STORE, JSON.stringify([...seen]));
+      localStorage.setItem(store, JSON.stringify([...seen]));
       setShow(true);
     } catch {
       setShow(false);
     }
-  }, [hintKey]);
+  }, [hintKey, store]);
   // 改善ループ 122: 「わかった」を おさずに クイズを はじめる 子は、こたえの ボタンが さいごまで 小さい スマホの 画面の 下に おされて いた
   // → ほかの ボタンを おしたら（もう はじめて いる）しまう。click は ボタンの しごとの あとに とどくので、おした ものは きえない
   useEffect(() => {

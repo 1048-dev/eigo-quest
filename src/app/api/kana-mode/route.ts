@@ -40,7 +40,11 @@ export const GET = withOffline("kana-mode", async () => {
       if (kids.length) {
         const lessons = await currentLessonOf(kids.map((k) => k.id));
         currentLesson = Math.min(...lessons.values());
-        kana = kids.some((k) => isKanaFor(currentSchoolGrade(k.schoolGrade, k.createdAt), lessons.get(k.id) ?? 1));
+        const grades = kids.map((k) => currentSchoolGrade(k.schoolGrade, k.createdAt));
+        kana = kids.some((k, i) => isKanaFor(grades[i], lessons.get(k.id) ?? 1));
+        // 改善ループ 128: みんな 3〜6年 なら、いちばん 下の 子の 学年の 漢字だけ（まえは 学年 なし = 漢字の 文 そのまま。
+        // 「だれが あそぶ？」で 3年の 子にも「暗証番号が必要」）。学年の わからない 子が いれば いままでどおり
+        if (!kana && grades.every((g): g is number => typeof g === "number")) schoolGrade = Math.min(...grades);
       } else kana = isKanaFor(null, currentLesson);
     } else if (learner.kind === "trial") {
       currentLesson = (await currentLessonOf([learner.userId])).get(learner.userId) ?? 1;

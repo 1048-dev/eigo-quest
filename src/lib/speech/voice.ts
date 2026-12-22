@@ -7,6 +7,7 @@
  * ブラウザに 依存しない 純粋な 関数（localStorage だけ ある ときに つかう）。tests/speech-voice.test.ts
  */
 import { stripStressMarkup } from "@/lib/curriculum/stressMarkup";
+import { lastLearner } from "@/lib/offline/lastLearner";
 
 /**
  * FINAL 2: ブラウザの 読み上げが つかえるか。speechSynthesis が あっても SpeechSynthesisUtterance が ない ブラウザが ある
@@ -51,12 +52,21 @@ function storage(): Storage | null {
   }
 }
 
-/** この 端末で えらんだ 速さ（なければ ふつう） */
+/**
+ * 改善ループ 128: 速さは お子さまごと（まえは 端末で 1つ → 1年の 子が「ゆっくり」に すると 6年の きょうだいの 先生も ゆっくり）。
+ * ログインした 端末で さいごに あそんで いる 子（lastLearner）が わかる ときは その 子の キー、わからない（おためし）ときは いままでどおり
+ */
+export function speechRateKey(): string {
+  const ref = lastLearner();
+  return ref ? `${SPEECH_RATE_KEY}:${ref}` : SPEECH_RATE_KEY;
+}
+
+/** この 端末（この 子）で えらんだ 速さ（なければ ふつう） */
 export function loadSpeechRate(): SpeechRate {
   const s = storage();
   if (!s) return DEFAULT_SPEECH_RATE;
   try {
-    const v = s.getItem(SPEECH_RATE_KEY);
+    const v = s.getItem(speechRateKey());
     return v == null ? DEFAULT_SPEECH_RATE : normalizeSpeechRate(v);
   } catch {
     return DEFAULT_SPEECH_RATE;
@@ -65,7 +75,7 @@ export function loadSpeechRate(): SpeechRate {
 
 export function saveSpeechRate(r: number): SpeechRate {
   const v = normalizeSpeechRate(r);
-  try { storage()?.setItem(SPEECH_RATE_KEY, String(v)); } catch { /* プライベートモード など */ }
+  try { storage()?.setItem(speechRateKey(), String(v)); } catch { /* プライベートモード など */ }
   return v;
 }
 

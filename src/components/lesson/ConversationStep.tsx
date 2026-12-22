@@ -25,7 +25,7 @@ import { MAX_SPEAK_TRIES } from "@/lib/speech/speakCheck";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { COIN_RULES } from "@/lib/domain/config";
 import { KANA_MAX_LESSON } from "@/lib/kana";
-import { useKanaMode } from "@/lib/kana/KanaMode";
+import { useKanaModeValue } from "@/lib/kana/KanaMode";
 import { playUncut, useKeepAwake } from "@/lib/device/away";
 import { scrollBehavior } from "@/lib/device/motion";
 
@@ -228,12 +228,13 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [waiting, bubbles.length]);
 
-  const kanaChild = useKanaMode();
+  const kanaMode = useKanaModeValue();
   const childTurns = bubbles.filter((b) => b.role === "child").length;
   // 改善ループ 3: 1・2年の レッスンは タイプさせない（PLAN の きまり）。えらぶ ことばが ある ときは 入力らんを 出さない。
   // としょかんの フリートーク（variant.endpoint あり・lessonNo は いつも 1）は いままでどおり
   // 改善ループ 126: 1・2年の 子（学年で きめた かなモード）は L401 いこうでも タイプさせない
-  const noTyping = (lessonNo <= KANA_MAX_LESSON || kanaChild) && !variant.endpoint;
+  // 改善ループ 128: 学年が わかる 3〜6年の 子は L400 までも タイプできる（画面と おなじ 学年の きまり。まえは 5年の 子も L1〜400 は ボタン だけ）
+  const noTyping = !variant.endpoint && (kanaMode.kana || ((kanaMode.schoolGrade ?? null) === null && lessonNo <= KANA_MAX_LESSON));
 
   const send = async (raw: string) => {
     const said = raw.trim();

@@ -106,7 +106,7 @@ describe("GET /api/kana-mode", () => {
   it("子を えらぶ まえ: ひとりでも 1・2年の 子が いれば かな・みんな 3年 いじょう なら 漢字", async () => {
     await parent();
     await addChild("あに", 5, 30);
-    expect((await call(kanaMode.GET, "GET")).body).toMatchObject({ currentLesson: 31, kana: false, schoolGrade: null });
+    expect((await call(kanaMode.GET, "GET")).body).toMatchObject({ currentLesson: 31, kana: false, schoolGrade: 5 }); // 改善ループ 128: みんな 3年 いじょう → いちばん 下の 学年
     await addChild("いもうと", 2, 3);
     expect((await call(kanaMode.GET, "GET")).body).toMatchObject({ currentLesson: 4, kana: true, schoolGrade: null });
   });
@@ -200,7 +200,8 @@ describe("画面の きまり（ソース）", () => {
   const player = readFileSync("src/components/lesson/LessonPlayer.tsx", "utf8");
   const provider = readFileSync("src/lib/kana/KanaMode.tsx", "utf8");
   it("かいわ: 1・2年（かなモード）の 子は L401 いこうも タイプしない", () => {
-    expect(conv).toMatch(/noTyping = \(lessonNo <= KANA_MAX_LESSON \|\| kanaChild\)/);
+    // 改善ループ 128: 学年が わかる 3〜6年は L400 までも タイプできる（画面と おなじ きまり）
+    expect(conv).toMatch(/noTyping = !variant\.endpoint && \(kanaMode\.kana \|\| \(\(kanaMode\.schoolGrade \?\? null\) === null && lessonNo <= KANA_MAX_LESSON\)\)/);
   });
   it("レッスン: 学年が わかる 子は 学年だけ（L400 までの きまりは 学年が ない ときだけ）", () => {
     expect(player).toMatch(/kanaMode\.kana \|\| \(\(kanaMode\.schoolGrade \?\? null\) === null && lesson\.lessonNo <= KANA_MAX_LESSON\)/);

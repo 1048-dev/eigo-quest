@@ -103,7 +103,11 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   });
   // 改善ループ 3: とちゅうで やめた（読みなおした）レッスンは「つづきから」
   // 改善ループ 27: 電波なしで ひらいた ときは、この 端末で さいごに あそんで いた 子（まえは きょうだいで 共通の "local"）
-  const [learnerRef] = useState(() => data.learnerRef ?? (offlineAtStart ? lastLearner() : undefined));
+  // 改善ループ 128: 先生の 声の 速さ（子どもごと）を 子の 部品が よむ まえに おぼえる（useEffect は 子の 部品の あと に はしる）
+  const [learnerRef] = useState(() => {
+    if (typeof window !== "undefined") rememberLearner(data.learnerRef);
+    return data.learnerRef ?? (offlineAtStart ? lastLearner() : undefined);
+  });
   useEffect(() => { rememberLearner(data.learnerRef); }, [data.learnerRef]);
   const resumeId = { ref: learnerRef ?? "local", lessonNo: lesson.lessonNo, kinds: steps.map((x) => x.kind) };
   const [resume, setResume] = useState<LessonResume | null>(() => (initial ? null : loadLessonResume(resumeId)));
@@ -320,7 +324,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
       </header>
 
       {/* FINAL 5: はじめて その ステップ（あそびかた）に きた ときだけ エマせんせいの ひとこと */}
-      <StepHint hintKey={hintKeyFor(s.kind, s.kind === "flashcards" || s.kind === "tpr" ? s.game : s.kind === "quiz" ? s.show : undefined)} />
+      <StepHint learnerRef={learnerRef} hintKey={hintKeyFor(s.kind, s.kind === "flashcards" || s.kind === "tpr" ? s.game : s.kind === "quiz" ? s.show : undefined)} />
       {s.kind === "teacher_video" && <TeacherVideo lesson={lesson} partner={steps.find((x) => x.kind === "conversation")?.character} videoUrl={s.videoUrl} teacherName={k(teacher.nameJa, teacherNameKana(teacher.nameJa))} items={items} onDone={next} resume={teacherFrom} onProgress={step === 0 ? teacherAt : undefined} />}
       {s.kind === "flashcards" && (s.game === "find" && (s.findIds ?? []).length > 0
         ? <FindPictures items={byIds(s.itemIds)} findIds={s.findIds ?? []} onDone={next} />
