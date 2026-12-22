@@ -18,7 +18,7 @@ export const WORLD_39: LessonRolePlay[] = [
     T("Look at the children around the table. Each one has a name card. Ask me about someone!", "テーブルの まわりの こどもたちを みて。みんな なふだを もって いるよ。だれかの ことを きいて みて！", [
       ["Which continent is Amina from?", "アミナは どの たいりくの しゅっしん？", "She's from Africa. Her town has a new well!", "アフリカ だよ。アミナの まちには あたらしい いどが あるんだ！"],
       ["Which continent is Priya from?", "プリヤは どの たいりくの しゅっしん？", "She's from Asia. She helps on a library bus!", "アジア だよ。としょかんバスの おてつだいを して いるんだ！"],
-      ["Which continent is Mateo from?", "マテオは どの たいりくの しゅっしん？", "South America! His uncle grows carrots there.", "みなみアメリカ！ マテオの おじさんが そこで にんじんを そだてて いるんだ。"],
+      ["Which continent is Tiago from?", "ティアゴは どの たいりくの しゅっしん？", "South America! His uncle grows carrots there.", "みなみアメリカ！ ティアゴの おじさんが そこで にんじんを そだてて いるんだ。"],
     ]),
     T("Now look over there. One chair has no name card. Do you have a question?", "こんどは あそこを みて。なふだの ない いすが 1つ あるよ。なにか しつもんは ある？", [
       ["Yes. Why is that chair empty?", "うん。どうして あの いすは あいて いるの？", "Good question! Look at the map behind it. It's all white and icy.", "いい しつもん！ うしろの ちずを みて。まっしろで こおりだらけ だよ。"],
@@ -28,14 +28,14 @@ export const WORLD_39: LessonRolePlay[] = [
       ["No children live in Antarctica, but the penguins send their hello!", "なんきょくには こどもが すんで いないけど、ペンギンが こんにちはって いって いるよ！", "Ha ha! That's right. The penguins are our friends, too.", "あはは！ そのとおり。ペンギンも ぼくたちの ともだち だよ。"],
       ["Because it's too cold for people to live there.", "ひとが すむには さむすぎる から。", "Right! Only scientists stay there to do research.", "そうだね！ けんきゅうの ために かがくしゃが いる だけ なんだ。"],
     ]),
-    T("Now let's switch! You're Orbit, and I'm a new visitor. Hello, Orbit! Which continent is Mateo from? Oh, and tell me about that empty chair!", "こんどは こうたい！ きみが オービットで、ぼくが あたらしい おきゃくさん。こんにちは、オービット！ マテオは どの たいりくの しゅっしん？ あっ、それと あの あいて いる いすの ことも おしえて！", [
-      ["He's from South America. No children live in Antarctica, but the penguins send their hello!", "マテオは みなみアメリカの しゅっしん だよ。なんきょくには こどもが すんで いないけど、ペンギンが こんにちはって いって いるよ！", "Penguins! How cute! I'll wave to them.", "ペンギン！ かわいい！ てを ふって あげよう。"],
-      ["He's from South America. That chair is for Antarctica, and nobody lives there.", "マテオは みなみアメリカの しゅっしん だよ。あの いすは なんきょくの せきで、そこには だれも すんで いないの。", "Oh, I see. It's a chair for the penguins!", "そっか。ペンギンの ための いす なんだね！"],
+    T("Now let's switch! You're Orbit, and I'm a new visitor. Hello, Orbit! Which continent is Tiago from? Oh, and tell me about that empty chair!", "こんどは こうたい！ きみが オービットで、ぼくが あたらしい おきゃくさん。こんにちは、オービット！ ティアゴは どの たいりくの しゅっしん？ あっ、それと あの あいて いる いすの ことも おしえて！", [
+      ["He's from South America. No children live in Antarctica, but the penguins send their hello!", "ティアゴは みなみアメリカの しゅっしん だよ。なんきょくには こどもが すんで いないけど、ペンギンが こんにちはって いって いるよ！", "Penguins! How cute! I'll wave to them.", "ペンギン！ かわいい！ てを ふって あげよう。"],
+      ["He's from South America. That chair is for Antarctica, and nobody lives there.", "ティアゴは みなみアメリカの しゅっしん だよ。あの いすは なんきょくの せきで、そこには だれも すんで いないの。", "Oh, I see. It's a chair for the penguins!", "そっか。ペンギンの ための いす なんだね！"],
     ]),
     T("Let's switch back! I'm Orbit again. Which continent do you want to learn about first? Why?", "また こうたい！ ぼくは また オービット。さいしょに どの たいりくの ことを しりたい？ どうして？", [
       ["I want to learn about Oceania, because I love the sea.", "オセアニアの ことを しりたい。うみが だいすき だから。", "The sea! Liam lives near a beach in Oceania.", "うみ！ リアムは オセアニアの はまべの ちかくに すんで いるよ。"],
       ["I want to learn about Africa, because I want to see Amina's well.", "アフリカの ことを しりたい。アミナの いどを みたい から。", "Great! Amina will be so happy to tell you about it.", "いいね！ アミナは よろこんで おしえて くれるよ。"],
-      ["I want to learn about South America, because I want to meet Mateo.", "みなみアメリカの ことを しりたい。マテオに あいたい から。", "Mateo loves visitors! He'll tell you all about his home.", "マテオは おきゃくさんが だいすき！ ふるさとの ことを いっぱい おしえて くれるよ。"],
+      ["I want to learn about South America, because I want to meet Tiago.", "みなみアメリカの ことを しりたい。ティアゴに あいたい から。", "Tiago loves visitors! He'll tell you all about his home.", "ティアゴは おきゃくさんが だいすき！ ふるさとの ことを いっぱい おしえて くれるよ。"],
     ]),
   ], ["Every voice counts at the Round Table. Let's start our journey around the world!", "えんたくでは みんなの こえが たいせつ。せかいを めぐる たびを はじめよう！"]),
 
@@ -150,8 +150,8 @@ export const WORLD_39: LessonRolePlay[] = [
   ], ["The Lantern of Knowing is shining! Let's keep learning about our world together!", "しる ことの ランタンが かがやいて いるよ！ これからも いっしょに せかいの ことを まなぼう！"]),
 
   L(1146, "riko", [
-    T("Let's pretend I'm Mateo's uncle. Welcome to my carrot field! Look at this one. It has two legs! What do you think of it?", "わたしは マテオの おじさんって ことに しよう。わたしの にんじんばたけへ ようこそ！ これを みて。あしが 2ほん あるんだ！ どう おもう？", [
-      ["Ha ha! It looks like it's dancing!", "あはは！ おどって いる みたい！", "That's what Mateo says, too!", "マテオも おなじ ことを いうよ！"],
+    T("Let's pretend I'm Tiago's uncle. Welcome to my carrot field! Look at this one. It has two legs! What do you think of it?", "わたしは ティアゴの おじさんって ことに しよう。わたしの にんじんばたけへ ようこそ！ これを みて。あしが 2ほん あるんだ！ どう おもう？", [
+      ["Ha ha! It looks like it's dancing!", "あはは！ おどって いる みたい！", "That's what Tiago says, too!", "ティアゴも おなじ ことを いうよ！"],
       ["It's so funny! I love it.", "すごく おもしろい！ だいすき。", "Me too! It's one of my favorites.", "わたしも だよ！ おきにいりの 1ぽん なんだ。"],
     ]),
     T("But some shops only want straight carrots. So carrots like this are hard to sell. Do you have a question?", "でも まっすぐな にんじんしか ほしがらない おみせも あるんだ。だから こういう にんじんは うりにくいんだよ。なにか しつもんは ある？", [
@@ -162,7 +162,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["About three months. No, they taste just as sweet.", "だいたい 3かげつ。ううん、おなじ くらい あまいよ。", "Just as sweet? Then I want to try one!", "おなじ くらい あまいの？ じゃあ 1ぽん たべて みたい！"],
       ["About three months! And no, the taste is the same.", "だいたい 3かげつ！ それに、あじは おなじ だよ。", "Three months? That's a lot of work!", "3かげつも？ たいへんな しごと なんだね！"],
     ]),
-    T("Let's switch back! I'm Mateo's uncle again. I worked for months, and the rabbits almost ate them! How do these carrots look to a farmer?", "また こうたい！ わたしは また マテオの おじさん。なんかげつも はたらいて、ウサギに たべられそうに なったんだ！ のうかの ひとには この にんじんが どう みえると おもう？", [
+    T("Let's switch back! I'm Tiago's uncle again. I worked for months, and the rabbits almost ate them! How do these carrots look to a farmer?", "また こうたい！ わたしは また ティアゴの おじさん。なんかげつも はたらいて、ウサギに たべられそうに なったんだ！ のうかの ひとには この にんじんが どう みえると おもう？", [
       ["From the farmer's point of view, every carrot is precious.", "のうかの ひとの たちばから みると、どの にんじんも たいせつ なんだ。", "Yes! Every carrot took so much work.", "そう！ どの にんじんも とても てまが かかって いるんだ。"],
       ["They look like treasure, because you worked so hard.", "たからもの みたいに みえるよ。おじさんが すごく がんばった から。", "Treasure! That's just how I feel.", "たからもの！ まさに そんな きもち なんだ。"],
     ]),
@@ -321,11 +321,11 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Our first point is that kids love to grow things.", "1つめの ポイントは、こどもは ものを そだてるのが だいすき だって こと。", "Kids do like that. OK.", "たしかに こどもは すきだね。わかった。"],
     ]),
     T("I need more than that. Can you give an example?", "それだけじゃ わからないな。れいを あげて くれる？", [
-      ["Sure. At Mateo's school, children grow beans.", "いいよ。マテオの がっこうでは、こどもたちが まめを そだてて いるよ。", "Oh, and I heard they cook them for lunch, too.", "あっ、それを きゅうしょくで りょうり するとも きいたよ。"],
+      ["Sure. At Tiago's school, children grow beans.", "いいよ。ティアゴの がっこうでは、こどもたちが まめを そだてて いるよ。", "Oh, and I heard they cook them for lunch, too.", "あっ、それを きゅうしょくで りょうり するとも きいたよ。"],
       ["Sure. Some kids try new vegetables because they grew them.", "いいよ。じぶんで そだてたから あたらしい やさいを たべて みる こも いるよ。", "That's a good example. It's hard to argue with.", "いい れいだね。はんろん しにくいな。"],
     ]),
     T("Now let's switch! I'm on the yes team now, and you're on the no team. Our first point is that gardens teach us about food. Ask me something!", "こんどは こうたい！ こんどは ぼくが さんせいチームで、きみが はんたいチーム。1つめの ポイントは、はたけで たべものの ことを まなべる こと。なにか きいて みて！", [
-      ["Can you give an example?", "れいを あげて くれる？", "Sure. At Mateo's school, kids cook the beans they grow.", "いいよ。マテオの がっこうでは、そだてた まめを こどもたちが りょうり するんだ。"],
+      ["Can you give an example?", "れいを あげて くれる？", "Sure. At Tiago's school, kids cook the beans they grow.", "いいよ。ティアゴの がっこうでは、そだてた まめを こどもたちが りょうり するんだ。"],
       ["What's your second point?", "2つめの ポイントは なに？", "Our second point? Gardens keep us healthy!", "2つめの ポイント？ はたけで けんこうに なれる こと！"],
     ]),
     T("Let's switch back! I'm on the no team again. OK, I heard your first point. What's your second point?", "また こうたい！ ぼくは また はんたいチーム。よし、1つめの ポイントは きいたよ。2つめの ポイントは なに？", [
@@ -705,7 +705,7 @@ export const WORLD_39: LessonRolePlay[] = [
   ], ["Our message is ready! I'll draw a smiley face at the end.", "メッセージが できたね！ さいごに にこにこ マークを かくよ。"]),
 
   L(1169, "haru", [
-    T("Let's pretend I'm Mateo. This is our goodbye walk. Look, there's the world map of challenges! What did you learn here?", "ぼくは マテオって ことに しよう。これは さよならの さんぽ だよ。ほら、せかいの かだいマップが ある！ ここで なにを まなんだ？", [
+    T("Let's pretend I'm Tiago. This is our goodbye walk. Look, there's the world map of challenges! What did you learn here?", "ぼくは ティアゴって ことに しよう。これは さよならの さんぽ だよ。ほら、せかいの かだいマップが ある！ ここで なにを まなんだ？", [
       ["I learned that different ideas make a plan better.", "ちがう アイデアが けいかくを もっと よく するって ことを まなんだよ。", "Me too. Your fridge plan got better with every idea.", "ぼくも。きみたちの れいぞうこの けいかくは アイデアが ふえる たびに よく なったね。"],
       ["I learned about water, food and school around the world.", "せかいの みずや たべものや がっこうの ことを まなんだよ。", "So did I. The map shows so much.", "ぼくも。この ちずには いろんな ことが のって いるね。"],
     ]),
@@ -721,11 +721,11 @@ export const WORLD_39: LessonRolePlay[] = [
       ["We believe that every point of view matters.", "どの みかたも たいせつだと、わたしたちは かんがえて いるよ。", "That's the most important lesson of the Round Table.", "それが えんたくで いちばん たいせつな まなび だね。"],
       ["We believe that kids can make a difference.", "こどもでも せかいを かえられると、わたしたちは かんがえて いるよ。", "Yes! Small actions add up.", "そう！ ちいさな こうどうが つみかさなるんだ。"],
     ]),
-    T("Now let's switch! You're Mateo, and I'm a visitor. Thank you for sharing your story. It was really amazing!", "こんどは こうたい！ きみが マテオで、ぼくが おきゃくさん。おはなしを きかせて くれて ありがとう。ほんとうに すばらしかったよ！", [
+    T("Now let's switch! You're Tiago, and I'm a visitor. Thank you for sharing your story. It was really amazing!", "こんどは こうたい！ きみが ティアゴで、ぼくが おきゃくさん。おはなしを きかせて くれて ありがとう。ほんとうに すばらしかったよ！", [
       ["It was a pleasure.", "こちらこそ、たのしかったよ。", "I'll never forget your story.", "きみの おはなし、ぜったい わすれないよ。"],
       ["Thanks for listening! Come visit my town someday.", "きいて くれて ありがとう！ いつか まちに あそびに きてね。", "I'd love to!", "ぜひ いきたい！"],
     ]),
-    T("Let's switch back! I'm Mateo again. I'm going home tomorrow. Do you want to ask me or tell me anything?", "また こうたい！ ぼくは また マテオ。あした いえに かえるんだ。ぼくに ききたい ことや いいたい ことは ある？", [
+    T("Let's switch back! I'm Tiago again. I'm going home tomorrow. Do you want to ask me or tell me anything?", "また こうたい！ ぼくは また ティアゴ。あした いえに かえるんだ。ぼくに ききたい ことや いいたい ことは ある？", [
       ["Yes. What did you learn here?", "うん。ここで なにを まなんだ？", "I learned that every voice counts!", "みんなの こえが たいせつ だって ことを まなんだよ！"],
       ["Yes. Thank you for sharing your story.", "うん。おはなしを きかせて くれて ありがとう。", "It was a pleasure! I'll miss you.", "こちらこそ！ さみしく なるよ。"],
       ["Yes! I'll miss you. Let's write letters.", "うん！ さみしく なるよ。てがみを かこうね。", "Yes! I'll send you a photo of my uncle's carrots.", "うん！ おじさんの にんじんの しゃしんを おくるね。"],

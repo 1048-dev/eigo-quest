@@ -739,8 +739,8 @@ export const WORLD_32: LessonRolePlay[] = [
       ["Look! The needle is pointing to the sea! It's moving!", "みて！ はりが うみの ほうを さしてる！ うごいてる！", "It's moving! It wants to show us something!", "うごいてる！ なにかを おしえたいんだね！"],
     ]),
     T("Look far across the water. What can you see?", "うみの ずっと むこうを みて。なにが みえる？", [
-      ["I can see smoke from a volcano!", "かざんの けむりが みえる！", "A volcano! It's the Island of Fire!", "かざん！ ひの しまだ！"],
-      ["I can see an island! I can see smoke from a volcano!", "しまが みえる！ かざんの けむりが みえる！", "Yes! It's the Island of Fire!", "そう！ ひの しまだ！"],
+      ["I can see smoke from a volcano!", "かざんの けむりが みえる！", "A volcano! It's the Island of Fire!", "かざん！ ほのおの かざんとうだ！"],
+      ["I can see an island! I can see smoke from a volcano!", "しまが みえる！ かざんの けむりが みえる！", "Yes! It's the Island of Fire!", "そう！ ほのおの かざんとうだ！"],
     ]),
   ], ["Yip, yip! A new adventure is waiting. Let's go!", "キャン、キャン！ あたらしい ぼうけんが まってるよ。いこう！"]),
 ];

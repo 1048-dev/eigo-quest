@@ -20,8 +20,8 @@
             "core": true
           },
           {
-            "en": "Which continent is Mateo from? ― He's from South America.",
-            "ja": "マテオは どの 大陸から きたの？ ― 南アメリカだよ。"
+            "en": "Which continent is Tiago from? ― He's from South America.",
+            "ja": "ティアゴは どの 大陸から きたの？ ― 南アメリカだよ。"
           },
           {
             "en": "Why is that chair empty? ― No children live in Antarctica, but the penguins send their hello!",
@@ -103,7 +103,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Words can heal hearts. Today, we climb the cloud stairs at the very top of Heart Hill. The steps are soft and white, and they bounce a little under our feet. Birimo bounces the most. At the top, a huge door opens, and we walk into the Hall of the Round Table. In the middle stands a giant round table with a world map painted on it. Above the table floats a small, friendly globe with a big smile. He spins and says, Welcome, friends! I'm Orbit, the chair of this table. Every voice counts! Six children are sitting around the table with their teachers. Amina is from Africa, Priya is from Asia, Nadia is from Europe, Sam is from North America, Mateo is from South America, and Liam is from Oceania. One chair is empty. It's for Antarctica. Orbit laughs. No children live there, but the penguins send their hello! Haru says, Children from every continent sit at this table. Say it with me. Children from every continent sit at this table. Excellent! Orbit points to a golden sign on the wall. Let's read the sign. \"Welcome to the Hall of the Round Table. At this table, children from every continent meet to talk about our big, beautiful world. We share what we know, we listen to different ideas, and we look for answers together. In four weeks, this hall will hold the Children's World Conference. Every child at the table will have a chance to speak, and you will make new friends from all over the world. Around the table stand six lanterns. Right now, they are all dark. Each time you learn a new way of working together, something wonderful will happen. Remember, there are no small voices here. Every voice counts!\" When is the Children's World Conference? In four weeks. How many lanterns are there? Six, and right now they are all dark. Kiko touches one lantern gently. It feels cool and quiet, as if it is waiting for us. Now, phonics. Many environment words are built from parts. Environment is environ plus ment, so don't forget the n before the m. Sustainable is sustain plus able, so it can keep going. Renewable is re plus new plus able, so it can be made new again. Next time, we'll have lunch at the hall and learn about food.",
+      "teacherScript": "Hello, everyone! Last time, we said, Words can heal hearts. Today, we climb the cloud stairs at the very top of Heart Hill. The steps are soft and white, and they bounce a little under our feet. Birimo bounces the most. At the top, a huge door opens, and we walk into the Hall of the Round Table. In the middle stands a giant round table with a world map painted on it. Above the table floats a small, friendly globe with a big smile. He spins and says, Welcome, friends! I'm Orbit, the chair of this table. Every voice counts! Six children are sitting around the table with their teachers. Amina is from Africa, Priya is from Asia, Nadia is from Europe, Sam is from North America, Tiago is from South America, and Liam is from Oceania. One chair is empty. It's for Antarctica. Orbit laughs. No children live there, but the penguins send their hello! Haru says, Children from every continent sit at this table. Say it with me. Children from every continent sit at this table. Excellent! Orbit points to a golden sign on the wall. Let's read the sign. \"Welcome to the Hall of the Round Table. At this table, children from every continent meet to talk about our big, beautiful world. We share what we know, we listen to different ideas, and we look for answers together. In four weeks, this hall will hold the Children's World Conference. Every child at the table will have a chance to speak, and you will make new friends from all over the world. Around the table stand six lanterns. Right now, they are all dark. Each time you learn a new way of working together, something wonderful will happen. Remember, there are no small voices here. Every voice counts!\" When is the Children's World Conference? In four weeks. How many lanterns are there? Six, and right now they are all dark. Kiko touches one lantern gently. It feels cool and quiet, as if it is waiting for us. Now, phonics. Many environment words are built from parts. Environment is environ plus ment, so don't forget the n before the m. Sustainable is sustain plus able, so it can keep going. Renewable is re plus new plus able, so it can be made new again. Next time, we'll have lunch at the hall and learn about food.",
       "conversation": {
         "scene": "The friends enter the Hall of the Round Table and meet Orbit, the floating globe",
         "sceneJa": "えんたくの 会議場に 入って、うかぶ ちきゅうぎの オービットに あう",
@@ -159,7 +159,7 @@
           "starterEn": "Let's pretend I'm Orbit, the floating globe. I'm the chair of the Round Table. Welcome to my hall! What do you see?",
           "targetExpressions": [
             "Children from every continent sit at this table.",
-            "Which continent is Mateo from? ― He's from South America.",
+            "Which continent is Tiago from? ― He's from South America.",
             "Why is that chair empty? ― No children live in Antarctica, but the penguins send their hello!"
           ]
         },
@@ -221,11 +221,11 @@
                   }
                 },
                 {
-                  "en": "Which continent is Mateo from?",
-                  "ja": "マテオは どの たいりくの しゅっしん？",
+                  "en": "Which continent is Tiago from?",
+                  "ja": "ティアゴは どの たいりくの しゅっしん？",
                   "reply": {
                     "en": "South America! His uncle grows carrots there.",
-                    "ja": "みなみアメリカ！ マテオの おじさんが そこで にんじんを そだてて いるんだ。"
+                    "ja": "みなみアメリカ！ ティアゴの おじさんが そこで にんじんを そだてて いるんだ。"
                   }
                 }
               ]
@@ -280,13 +280,13 @@
             },
             {
               "partner": {
-                "en": "Now let's switch! You're Orbit, and I'm a new visitor. Hello, Orbit! Which continent is Mateo from? Oh, and tell me about that empty chair!",
-                "ja": "こんどは こうたい！ きみが オービットで、ぼくが あたらしい おきゃくさん。こんにちは、オービット！ マテオは どの たいりくの しゅっしん？ あっ、それと あの あいて いる いすの ことも おしえて！"
+                "en": "Now let's switch! You're Orbit, and I'm a new visitor. Hello, Orbit! Which continent is Tiago from? Oh, and tell me about that empty chair!",
+                "ja": "こんどは こうたい！ きみが オービットで、ぼくが あたらしい おきゃくさん。こんにちは、オービット！ ティアゴは どの たいりくの しゅっしん？ あっ、それと あの あいて いる いすの ことも おしえて！"
               },
               "answers": [
                 {
                   "en": "He's from South America. No children live in Antarctica, but the penguins send their hello!",
-                  "ja": "マテオは みなみアメリカの しゅっしん だよ。なんきょくには こどもが すんで いないけど、ペンギンが こんにちはって いって いるよ！",
+                  "ja": "ティアゴは みなみアメリカの しゅっしん だよ。なんきょくには こどもが すんで いないけど、ペンギンが こんにちはって いって いるよ！",
                   "reply": {
                     "en": "Penguins! How cute! I'll wave to them.",
                     "ja": "ペンギン！ かわいい！ てを ふって あげよう。"
@@ -294,7 +294,7 @@
                 },
                 {
                   "en": "He's from South America. That chair is for Antarctica, and nobody lives there.",
-                  "ja": "マテオは みなみアメリカの しゅっしん だよ。あの いすは なんきょくの せきで、そこには だれも すんで いないの。",
+                  "ja": "ティアゴは みなみアメリカの しゅっしん だよ。あの いすは なんきょくの せきで、そこには だれも すんで いないの。",
                   "reply": {
                     "en": "Oh, I see. It's a chair for the penguins!",
                     "ja": "そっか。ペンギンの ための いす なんだね！"
@@ -325,11 +325,11 @@
                   }
                 },
                 {
-                  "en": "I want to learn about South America, because I want to meet Mateo.",
-                  "ja": "みなみアメリカの ことを しりたい。マテオに あいたい から。",
+                  "en": "I want to learn about South America, because I want to meet Tiago.",
+                  "ja": "みなみアメリカの ことを しりたい。ティアゴに あいたい から。",
                   "reply": {
-                    "en": "Mateo loves visitors! He'll tell you all about his home.",
-                    "ja": "マテオは おきゃくさんが だいすき！ ふるさとの ことを いっぱい おしえて くれるよ。"
+                    "en": "Tiago loves visitors! He'll tell you all about his home.",
+                    "ja": "ティアゴは おきゃくさんが だいすき！ ふるさとの ことを いっぱい おしえて くれるよ。"
                   }
                 }
               ]
@@ -344,7 +344,7 @@
       "recap": {
         "highlightsJa": [
           "Children from every continent sit at this table.",
-          "Which continent is Mateo from? ― He's from South America. / Why is that chair empty? ― No children live in Antarctica, but the penguins send their hello!",
+          "Which continent is Tiago from? ― He's from South America. / Why is that chair empty? ― No children live in Antarctica, but the penguins send their hello!",
           "environment・sustainable・renewable"
         ]
       },
@@ -377,7 +377,7 @@
               "title": "Goal",
               "items": [
                 "Children from every continent sit at this table.",
-                "Which continent is Mateo from? ― He's from South America."
+                "Which continent is Tiago from? ― He's from South America."
               ],
               "emoji": "🎯"
             }
@@ -465,15 +465,15 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Haru says, Children from every continent sit at this table. Amina is from Africa. Which continent is Mateo from? He's from South America.",
-            "subtitleJa": "ハルくん「すべての 大陸から きた 子どもたちが この テーブルに すわって いるよ。」 アミナは アフリカから。「マテオは どの 大陸から きたの？ ― 南アメリカだよ。」",
-            "subtitleEn": "Haru says, Children from every continent sit at this table. Amina is from Africa. Which continent is Mateo from? He's from South America.",
+            "say": "Haru says, Children from every continent sit at this table. Amina is from Africa. Which continent is Tiago from? He's from South America.",
+            "subtitleJa": "ハルくん「すべての 大陸から きた 子どもたちが この テーブルに すわって いるよ。」 アミナは アフリカから。「ティアゴは どの 大陸から きたの？ ― 南アメリカだよ。」",
+            "subtitleEn": "Haru says, Children from every continent sit at this table. Amina is from Africa. Which continent is Tiago from? He's from South America.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
               "items": [
                 "Children from every continent sit at this table.",
-                "Which continent is Mateo from? ― He's from South America."
+                "Which continent is Tiago from? ― He's from South America."
               ],
               "emoji": "🌍"
             }
@@ -601,14 +601,14 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Which continent is Mateo from? He's from South America.",
-            "subtitleJa": "「マテオは どの 大陸から きたの？ ― 南アメリカだよ。」",
-            "subtitleEn": "Which continent is Mateo from? He's from South America.",
+            "say": "Which continent is Tiago from? He's from South America.",
+            "subtitleJa": "「ティアゴは どの 大陸から きたの？ ― 南アメリカだよ。」",
+            "subtitleEn": "Which continent is Tiago from? He's from South America.",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
               "items": [
-                "Which continent is Mateo from? ― He's from South America."
+                "Which continent is Tiago from? ― He's from South America."
               ],
               "emoji": "🎤"
             },
@@ -673,7 +673,7 @@
               "title": "Today's wrap-up",
               "items": [
                 "Children from every continent sit at this table.",
-                "Which continent is Mateo from? ― He's from South America.",
+                "Which continent is Tiago from? ― He's from South America.",
                 "environment"
               ],
               "emoji": "🌟"
@@ -2807,7 +2807,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Every child should be able to go to school. Today, we're making a world map of challenges. Orbit rolls out a giant paper map across the round table. We have colorful pins and cards. Blue pins are for clean water, green pins are for food, and yellow pins are for learning. Kiko writes the cards in her neatest handwriting, Haru and Riko push in the pins, and Birimo draws tiny pictures of buckets, books and bread. I help everyone check every card, so each fact is true. Soon, the map is covered with pins, from the hills of Asia to the beaches of Oceania. Haru steps back and points at the green pins. Look! They're everywhere. This challenge affects many countries. Say it with me. This challenge affects many countries. Fantastic! Then we present our map to the six children. Let's read our presentation. \"Hello, everyone. This is our world map of challenges. The blue pins show places where people are working to bring clean water closer to homes, like Amina's new well. The green pins show food waste. About one third of food is wasted, and this challenge affects many countries, including ours. The yellow pins show places where children are getting new chances to learn, like Priya's library bus. Each challenge is big, but each pin also has a card with good news. People are building wells, sharing food and driving books to villages. Thank you for listening. We hope you can help, too. Do you have any questions?\" What do the yellow pins show? Places where children are getting new chances to learn. What is on each card? Good news. Everyone claps, and Orbit spins so fast that he almost wobbles. Every voice counts! Suddenly, the first lantern begins to glow, softly at first, then bright and golden. The Lantern of Knowing lights up! We know so much more about our world now. Now, phonics. Let's review. Environment has an n before the m. Recycle is re plus cycle, which means circle again. Solar comes from sol, which means sun. Next time, we'll visit Mateo's uncle on his farm.",
+      "teacherScript": "Hello, everyone! Last time, we said, Every child should be able to go to school. Today, we're making a world map of challenges. Orbit rolls out a giant paper map across the round table. We have colorful pins and cards. Blue pins are for clean water, green pins are for food, and yellow pins are for learning. Kiko writes the cards in her neatest handwriting, Haru and Riko push in the pins, and Birimo draws tiny pictures of buckets, books and bread. I help everyone check every card, so each fact is true. Soon, the map is covered with pins, from the hills of Asia to the beaches of Oceania. Haru steps back and points at the green pins. Look! They're everywhere. This challenge affects many countries. Say it with me. This challenge affects many countries. Fantastic! Then we present our map to the six children. Let's read our presentation. \"Hello, everyone. This is our world map of challenges. The blue pins show places where people are working to bring clean water closer to homes, like Amina's new well. The green pins show food waste. About one third of food is wasted, and this challenge affects many countries, including ours. The yellow pins show places where children are getting new chances to learn, like Priya's library bus. Each challenge is big, but each pin also has a card with good news. People are building wells, sharing food and driving books to villages. Thank you for listening. We hope you can help, too. Do you have any questions?\" What do the yellow pins show? Places where children are getting new chances to learn. What is on each card? Good news. Everyone claps, and Orbit spins so fast that he almost wobbles. Every voice counts! Suddenly, the first lantern begins to glow, softly at first, then bright and golden. The Lantern of Knowing lights up! We know so much more about our world now. Now, phonics. Let's review. Environment has an n before the m. Recycle is re plus cycle, which means circle again. Solar comes from sol, which means sun. Next time, we'll visit Tiago's uncle on his farm.",
       "conversation": {
         "scene": "The friends present their world map of challenges, and the first lantern lights up",
         "sceneJa": "せかいの 課題マップを 発表すると、1 つめの ランタンが ともる",
@@ -3399,7 +3399,7 @@
       "titleJa": "農家の 立場から",
       "school": {
         "grade": "高校中級",
-        "topic": "From the farmer's point of view, every carrot is precious.：マテオの おじさんの にんじん畑。かたちの おもしろい にんじんは 売りにくい（農家の 立場で 考える）",
+        "topic": "From the farmer's point of view, every carrot is precious.：ティアゴの おじさんの にんじん畑。かたちの おもしろい にんじんは 売りにくい（農家の 立場で 考える）",
         "grammar": "From the farmer's point of view, every carrot is precious. / How long does it take to grow ～? ― About ～. / Do ～ taste different? ― No, they taste just as ～.",
         "expressions": [
           {
@@ -3492,10 +3492,10 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, This challenge affects many countries. Today, Mateo from South America brings us a surprise. Orbit opens a round window in the hall, and through it we can see his uncle's farm, high in the green mountains. Mateo's uncle waves at us from a field of carrots. He pulls up a carrot with two legs, like a little dancer. Then he pulls up another one shaped like a heart, and a tiny one that looks like a smiling face. Birimo laughs. Can carrots dance? Mateo's uncle laughs, too, but then he explains that funny-shaped carrots are hard to sell. Many shops only want straight ones. I say, Let's think from a different point of view（見かた・立場）. A point of view is the way someone sees a problem from their own place. Kiko thinks about all that hard work and says, From the farmer's point of view, every carrot is precious. Say it with me. From the farmer's point of view, every carrot is precious. Super! Mateo shares an interview with his uncle. Let's read it. \"Mateo: Uncle, how long does it take to grow a carrot? Uncle: About three months. I plant the seeds, water them, pull the weeds and protect them from hungry rabbits. Mateo: What happens to carrots with funny shapes? Uncle: Some shops don't want them, because they think customers won't buy them. But they taste just as sweet as straight ones. Mateo: So what do you do with them? Uncle: I sell some at the village market, and some become carrot soup and juice. Mateo: What do you wish people knew? Uncle: That a carrot is a carrot, whatever its shape. From my point of view, every carrot is precious.\" How long does it take to grow a carrot? About three months. Do funny-shaped carrots taste different? No, they taste just as sweet. Now, phonics. Let's say big numbers. One million has six zeros. Ten million has seven zeros. One hundred million has eight zeros. Remember, we say two million, not two millions. Next time, Sam will tell us about his aunt's grocery store.",
+      "teacherScript": "Hello, everyone! Last time, we said, This challenge affects many countries. Today, Tiago from South America brings us a surprise. Orbit opens a round window in the hall, and through it we can see his uncle's farm, high in the green mountains. Tiago's uncle waves at us from a field of carrots. He pulls up a carrot with two legs, like a little dancer. Then he pulls up another one shaped like a heart, and a tiny one that looks like a smiling face. Birimo laughs. Can carrots dance? Tiago's uncle laughs, too, but then he explains that funny-shaped carrots are hard to sell. Many shops only want straight ones. I say, Let's think from a different point of view（見かた・立場）. A point of view is the way someone sees a problem from their own place. Kiko thinks about all that hard work and says, From the farmer's point of view, every carrot is precious. Say it with me. From the farmer's point of view, every carrot is precious. Super! Tiago shares an interview with his uncle. Let's read it. \"Tiago: Uncle, how long does it take to grow a carrot? Uncle: About three months. I plant the seeds, water them, pull the weeds and protect them from hungry rabbits. Tiago: What happens to carrots with funny shapes? Uncle: Some shops don't want them, because they think customers won't buy them. But they taste just as sweet as straight ones. Tiago: So what do you do with them? Uncle: I sell some at the village market, and some become carrot soup and juice. Tiago: What do you wish people knew? Uncle: That a carrot is a carrot, whatever its shape. From my point of view, every carrot is precious.\" How long does it take to grow a carrot? About three months. Do funny-shaped carrots taste different? No, they taste just as sweet. Now, phonics. Let's say big numbers. One million has six zeros. Ten million has seven zeros. One hundred million has eight zeros. Remember, we say two million, not two millions. Next time, Sam will tell us about his aunt's grocery store.",
       "conversation": {
-        "scene": "Through a window in the hall, the friends visit Mateo's uncle's carrot field",
-        "sceneJa": "会議場の まどから マテオの おじさんの にんじん畑を 見る",
+        "scene": "Through a window in the hall, the friends visit Tiago's uncle's carrot field",
+        "sceneJa": "会議場の まどから ティアゴの おじさんの にんじん畑を 見る",
         "lines": [
           {
             "speaker": "Birimo",
@@ -3509,8 +3509,8 @@
           },
           {
             "speaker": "Haru",
-            "en": "They're so funny. But Mateo says carrots like that are hard to sell. Why?",
-            "ja": "すごく おもしろいね。でも マテオが、ああいう にんじんは 売りにくいって。どうして？"
+            "en": "They're so funny. But Tiago says carrots like that are hard to sell. Why?",
+            "ja": "すごく おもしろいね。でも ティアゴが、ああいう にんじんは 売りにくいって。どうして？"
           },
           {
             "speaker": "Ms. Emma",
@@ -3524,8 +3524,8 @@
           },
           {
             "speaker": "Birimo",
-            "en": "I'm playing Mateo's uncle! I grew these for three months, and the rabbits almost got them!",
-            "ja": "ぼく、マテオの おじさん やるね！ 3 か月も そだてたのに、ウサギに 食べられる ところ だったんだよ！"
+            "en": "I'm playing Tiago's uncle! I grew these for three months, and the rabbits almost got them!",
+            "ja": "ぼく、ティアゴの おじさん やるね！ 3 か月も そだてたのに、ウサギに 食べられる ところ だったんだよ！"
           },
           {
             "speaker": "Haru",
@@ -3534,8 +3534,8 @@
           },
           {
             "speaker": "Riko",
-            "en": "No way. Mateo's uncle says they taste just as sweet as straight ones.",
-            "ja": "ぜんぜん。マテオの おじさんは、まっすぐな のと おなじ くらい あまいって。"
+            "en": "No way. Tiago's uncle says they taste just as sweet as straight ones.",
+            "ja": "ぜんぜん。ティアゴの おじさんは、まっすぐな のと おなじ くらい あまいって。"
           },
           {
             "speaker": "Kiko",
@@ -3544,8 +3544,8 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが マテオの おじさんの やくを するよ。マテオの おじさんに 畑の 話を きこう。From the farmer's point of view, ～. を つかって 農家の 立場から 考えよう。おじさんが「What would you do with funny-shaped carrots?」と きいたら アイデアと りゆうを いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Mateo's uncle. Welcome to my carrot field! Look at this one. It has two legs! What do you think of it?",
+          "goalJa": "リコが ティアゴの おじさんの やくを するよ。ティアゴの おじさんに 畑の 話を きこう。From the farmer's point of view, ～. を つかって 農家の 立場から 考えよう。おじさんが「What would you do with funny-shaped carrots?」と きいたら アイデアと りゆうを いおう。6 かい いじょう やりとり しよう",
+          "starterEn": "Let's pretend I'm Tiago's uncle. Welcome to my carrot field! Look at this one. It has two legs! What do you think of it?",
           "targetExpressions": [
             "From the farmer's point of view, every carrot is precious.",
             "How long does it take to grow a carrot? ― About three months.",
@@ -3557,16 +3557,16 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm Mateo's uncle. Welcome to my carrot field! Look at this one. It has two legs! What do you think of it?",
-                "ja": "わたしは マテオの おじさんって ことに しよう。わたしの にんじんばたけへ ようこそ！ これを みて。あしが 2ほん あるんだ！ どう おもう？"
+                "en": "Let's pretend I'm Tiago's uncle. Welcome to my carrot field! Look at this one. It has two legs! What do you think of it?",
+                "ja": "わたしは ティアゴの おじさんって ことに しよう。わたしの にんじんばたけへ ようこそ！ これを みて。あしが 2ほん あるんだ！ どう おもう？"
               },
               "answers": [
                 {
                   "en": "Ha ha! It looks like it's dancing!",
                   "ja": "あはは！ おどって いる みたい！",
                   "reply": {
-                    "en": "That's what Mateo says, too!",
-                    "ja": "マテオも おなじ ことを いうよ！"
+                    "en": "That's what Tiago says, too!",
+                    "ja": "ティアゴも おなじ ことを いうよ！"
                   }
                 },
                 {
@@ -3629,8 +3629,8 @@
             },
             {
               "partner": {
-                "en": "Let's switch back! I'm Mateo's uncle again. I worked for months, and the rabbits almost ate them! How do these carrots look to a farmer?",
-                "ja": "また こうたい！ わたしは また マテオの おじさん。なんかげつも はたらいて、ウサギに たべられそうに なったんだ！ のうかの ひとには この にんじんが どう みえると おもう？"
+                "en": "Let's switch back! I'm Tiago's uncle again. I worked for months, and the rabbits almost ate them! How do these carrots look to a farmer?",
+                "ja": "また こうたい！ わたしは また ティアゴの おじさん。なんかげつも はたらいて、ウサギに たべられそうに なったんだ！ のうかの ひとには この にんじんが どう みえると おもう？"
               },
               "answers": [
                 {
@@ -3703,9 +3703,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hello, everyone! Last time, we said, This challenge affects many countries. Today, Orbit opens a window. Mateo's uncle waves from a carrot field!",
-            "subtitleJa": "みんな、こんにちは！ まえの かいは「この 課題は たくさんの 国に えいきょう して いる」と いったね。きょうは オービットが まどを ひらくよ。マテオの おじさんが にんじん ばたけから 手を ふって いる！",
-            "subtitleEn": "Hello, everyone! Last time, we said, This challenge affects many countries. Today, Orbit opens a window. Mateo's uncle waves from a carrot field!",
+            "say": "Hello, everyone! Last time, we said, This challenge affects many countries. Today, Orbit opens a window. Tiago's uncle waves from a carrot field!",
+            "subtitleJa": "みんな、こんにちは！ まえの かいは「この 課題は たくさんの 国に えいきょう して いる」と いったね。きょうは オービットが まどを ひらくよ。ティアゴの おじさんが にんじん ばたけから 手を ふって いる！",
+            "subtitleEn": "Hello, everyone! Last time, we said, This challenge affects many countries. Today, Orbit opens a window. Tiago's uncle waves from a carrot field!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -3734,9 +3734,9 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Farmer. A person who grows food. Mateo's uncle is a farmer. He grows carrots! Farmer!",
-            "subtitleJa": "farmer。食べものを そだてる 人。マテオの おじさんは のうかの 人。にんじんを そだてて いるよ！ のうかの 人！",
-            "subtitleEn": "Farmer. A person who grows food. Mateo's uncle is a farmer. He grows carrots! Farmer!",
+            "say": "Farmer. A person who grows food. Tiago's uncle is a farmer. He grows carrots! Farmer!",
+            "subtitleJa": "farmer。食べものを そだてる 人。ティアゴの おじさんは のうかの 人。にんじんを そだてて いるよ！ のうかの 人！",
+            "subtitleEn": "Farmer. A person who grows food. Tiago's uncle is a farmer. He grows carrots! Farmer!",
             "gesture": "point",
             "slide": {
               "title": "Words",
@@ -3821,7 +3821,7 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "They're so funny. But Mateo says carrots like that are hard to sell. Why?",
+                "They're so funny. But Tiago says carrots like that are hard to sell. Why?",
                 "From the farmer's point of view, every carrot is precious."
               ],
               "emoji": "👀"
@@ -3830,9 +3830,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Mateo asks his uncle, How long does it take to grow a carrot? About three months. Do funny-shaped carrots taste different? No, they taste just as sweet. The shape doesn't matter!",
-            "subtitleJa": "マテオが おじさんに きくよ。「にんじんを そだてるのに どれくらい かかるの？ ― やく 3 か月だよ。」「かたちの おもしろい にんじんは 味が ちがうの？ ― ううん、おなじ くらい あまいよ。」 かたちは かんけい ないね！",
-            "subtitleEn": "Mateo asks his uncle, How long does it take to grow a carrot? About three months. Do funny-shaped carrots taste different? No, they taste just as sweet. The shape doesn't matter!",
+            "say": "Tiago asks his uncle, How long does it take to grow a carrot? About three months. Do funny-shaped carrots taste different? No, they taste just as sweet. The shape doesn't matter!",
+            "subtitleJa": "ティアゴが おじさんに きくよ。「にんじんを そだてるのに どれくらい かかるの？ ― やく 3 か月だよ。」「かたちの おもしろい にんじんは 味が ちがうの？ ― ううん、おなじ くらい あまいよ。」 かたちは かんけい ないね！",
+            "subtitleEn": "Tiago asks his uncle, How long does it take to grow a carrot? About three months. Do funny-shaped carrots taste different? No, they taste just as sweet. The shape doesn't matter!",
             "gesture": "nod",
             "slide": {
               "title": "Point",
@@ -5399,7 +5399,7 @@
           "emoji": "📋"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Plastic is useful. However, it can harm the sea. Today, Orbit asks us to do a survey. We ask the children and teachers at the hall the same three questions about recycling, water and food. Riko and Kiko hold clipboards, Haru counts the answers, and Birimo makes a very tall tally chart. In the end, we ask forty people. Nadia and Mateo even help us count the last answers, and everyone is very kind and patient. Haru looks at the results and shouts, Everyone recycles! But I smile. Careful! Not everyone answered yes. Haru laughs. Oops! You're right. When we aren't completely sure, we can say it seems that. Haru tries again. It seems that more people are recycling. Say it with me. It seems that more people are recycling. Great! We can also say, This might mean that something is true. Let's read our survey results. \"Round Table Survey Results. We asked forty children and teachers at the hall three questions. First, do you recycle more now than two years ago? Thirty people said yes. It seems that more people are recycling. Second, do you turn off the water while you brush your teeth? Twenty people said yes. That is half of the group. This might mean that many of us can still save more water. Third, do you always take only the food you can finish? Ten people said yes. That is a quarter. This might mean that many of us are still learning. We did not ask everyone in the world, so these results are only about our group.\" How many people said they recycle more? Thirty people. Why can't we say everyone? Because we only asked our group, and not everyone said yes. Now, phonics. A quarter means one of four equal parts. Fifty percent is the same as half. Seventy percent means seventy out of one hundred. Don't add an s to percent. About seventy percent of the Earth's surface is water. Next time, we'll put many points of view together in one big presentation.",
+      "teacherScript": "Hello, everyone! Last time, we said, Plastic is useful. However, it can harm the sea. Today, Orbit asks us to do a survey. We ask the children and teachers at the hall the same three questions about recycling, water and food. Riko and Kiko hold clipboards, Haru counts the answers, and Birimo makes a very tall tally chart. In the end, we ask forty people. Nadia and Tiago even help us count the last answers, and everyone is very kind and patient. Haru looks at the results and shouts, Everyone recycles! But I smile. Careful! Not everyone answered yes. Haru laughs. Oops! You're right. When we aren't completely sure, we can say it seems that. Haru tries again. It seems that more people are recycling. Say it with me. It seems that more people are recycling. Great! We can also say, This might mean that something is true. Let's read our survey results. \"Round Table Survey Results. We asked forty children and teachers at the hall three questions. First, do you recycle more now than two years ago? Thirty people said yes. It seems that more people are recycling. Second, do you turn off the water while you brush your teeth? Twenty people said yes. That is half of the group. This might mean that many of us can still save more water. Third, do you always take only the food you can finish? Ten people said yes. That is a quarter. This might mean that many of us are still learning. We did not ask everyone in the world, so these results are only about our group.\" How many people said they recycle more? Thirty people. Why can't we say everyone? Because we only asked our group, and not everyone said yes. Now, phonics. A quarter means one of four equal parts. Fifty percent is the same as half. Seventy percent means seventy out of one hundred. Don't add an s to percent. About seventy percent of the Earth's surface is water. Next time, we'll put many points of view together in one big presentation.",
       "conversation": {
         "scene": "The friends do a survey at the hall and talk about the results carefully",
         "sceneJa": "会議場で アンケートを とって、けっかを ていねいに 話す",
@@ -6032,7 +6032,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, It seems that more people are recycling. Today, we give a big presentation to the whole Round Table. Amina, Priya, Nadia, Sam, Mateo and Liam sit with their teachers, ready to listen. Each of us holds a poster. Haru has the farmer, Riko has the shop, Birimo has the family, and Kiko has the sea. I teach everyone two more linking words. Moreover adds another strong point. Therefore shows the result. Haru asks, Is moreover the same as and? I say, It's similar, but moreover sounds great in a presentation, and it adds a stronger point. Kiko practices the ending. Sharing food helps people. Moreover, it saves money. Therefore, we should share extra food. Say it with me. Moreover, it saves money. Therefore, we should share extra food. Great job! Now, let's read our presentation. \"Today, we'd like to look at food from many points of view. From the farmer's point of view, every carrot is precious, even the funny-shaped ones. From the shop's point of view, it's hard to sell food that doesn't look perfect. However, wonky veggie boxes are helping. From a family's point of view, leftovers can become tasty new meals. From the sea's point of view, less plastic packaging means a cleaner home for turtles. When we share extra food with neighbors, fewer good things go to waste. Moreover, it saves money. Therefore, we should share extra food. Let's work together. Thank you for listening!\" How many points of view did we talk about? Four: the farmer, the shop, the family and the sea. What does moreover do? It adds another strong point. The six children clap, and Orbit spins and spins. Every voice counts! Then the second lantern flickers and starts to glow with soft rainbow light. The Lantern of Many Views lights up! Two lanterns are shining now. Now, phonics. Let's review. One billion has nine zeros. One third means one of three equal parts. Renewable is re plus new plus able. Next time, Orbit will teach us about debates, where two teams take turns sharing different opinions.",
+      "teacherScript": "Hello, everyone! Last time, we said, It seems that more people are recycling. Today, we give a big presentation to the whole Round Table. Amina, Priya, Nadia, Sam, Tiago and Liam sit with their teachers, ready to listen. Each of us holds a poster. Haru has the farmer, Riko has the shop, Birimo has the family, and Kiko has the sea. I teach everyone two more linking words. Moreover adds another strong point. Therefore shows the result. Haru asks, Is moreover the same as and? I say, It's similar, but moreover sounds great in a presentation, and it adds a stronger point. Kiko practices the ending. Sharing food helps people. Moreover, it saves money. Therefore, we should share extra food. Say it with me. Moreover, it saves money. Therefore, we should share extra food. Great job! Now, let's read our presentation. \"Today, we'd like to look at food from many points of view. From the farmer's point of view, every carrot is precious, even the funny-shaped ones. From the shop's point of view, it's hard to sell food that doesn't look perfect. However, wonky veggie boxes are helping. From a family's point of view, leftovers can become tasty new meals. From the sea's point of view, less plastic packaging means a cleaner home for turtles. When we share extra food with neighbors, fewer good things go to waste. Moreover, it saves money. Therefore, we should share extra food. Let's work together. Thank you for listening!\" How many points of view did we talk about? Four: the farmer, the shop, the family and the sea. What does moreover do? It adds another strong point. The six children clap, and Orbit spins and spins. Every voice counts! Then the second lantern flickers and starts to glow with soft rainbow light. The Lantern of Many Views lights up! Two lanterns are shining now. Now, phonics. Let's review. One billion has nine zeros. One third means one of three equal parts. Renewable is re plus new plus able. Next time, Orbit will teach us about debates, where two teams take turns sharing different opinions.",
       "conversation": {
         "scene": "The friends present four points of view, and the second lantern lights up",
         "sceneJa": "4 つの 立場を つなげて 発表すると、2 つめの ランタンが ともる",
@@ -6694,7 +6694,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Moreover, it saves money. Therefore, we should share extra food. Two lanterns are shining beside the round table now, and the Lantern of Many Views shines the warmest. This morning, Orbit spins slowly above the table and says, Every voice counts! Today, we'll learn how to have a debate. A debate（ディベート） is a special kind of talk. Haru looks a little worried. Is it a fight? Orbit laughs. Not at all! In a debate, two teams share different opinions. Say it with me. In a debate, two teams share different opinions. Great! One team says yes to a topic, and the other team says no. Both teams listen carefully and give reasons. Birimo puts on a pair of glasses with no glass in them. I'm playing a very serious judge! Hmm, hmm. Everybody giggles. Then a sign appears over the table. Let's read Orbit's debate rules. \"Welcome to the Round Table Debate! Here are our six rules. Rule one: There are two teams. One team agrees with the topic, and the other team does not. Rule two: Take turns. Only one person speaks at a time, and everyone else listens. Rule three: Watch the timer. Each speaker has one minute, so speak clearly and don't rush. Rule four: Use reasons and facts. Don't just say, I'm right! Explain why. Rule five: Disagree with ideas, not people. You can say, I see your point, but... Never laugh at anyone. Rule six: When the debate is over, thank the other team. Remember, a debate is not about winning. It is about thinking more deeply, together. Every voice counts!\" How long can each speaker talk? One minute. What should you do when the debate is over? Thank the other team. Amina raises her hand. In my class, we had a debate about longer lunch breaks. It was really fun, because I heard ideas I had never thought of. Mateo nods. And we all shook hands at the end. Now, phonics. In a debate, say your main idea strongly and clearly. Slow down, look up, and stress the most important word. Our MAIN point is. Let me explain WHY. This is the KEY point. Then let your voice fall at the end. Next time, Orbit will give us our debate topic, and Haru and Riko will get their side.",
+      "teacherScript": "Hello, everyone! Last time, we said, Moreover, it saves money. Therefore, we should share extra food. Two lanterns are shining beside the round table now, and the Lantern of Many Views shines the warmest. This morning, Orbit spins slowly above the table and says, Every voice counts! Today, we'll learn how to have a debate. A debate（ディベート） is a special kind of talk. Haru looks a little worried. Is it a fight? Orbit laughs. Not at all! In a debate, two teams share different opinions. Say it with me. In a debate, two teams share different opinions. Great! One team says yes to a topic, and the other team says no. Both teams listen carefully and give reasons. Birimo puts on a pair of glasses with no glass in them. I'm playing a very serious judge! Hmm, hmm. Everybody giggles. Then a sign appears over the table. Let's read Orbit's debate rules. \"Welcome to the Round Table Debate! Here are our six rules. Rule one: There are two teams. One team agrees with the topic, and the other team does not. Rule two: Take turns. Only one person speaks at a time, and everyone else listens. Rule three: Watch the timer. Each speaker has one minute, so speak clearly and don't rush. Rule four: Use reasons and facts. Don't just say, I'm right! Explain why. Rule five: Disagree with ideas, not people. You can say, I see your point, but... Never laugh at anyone. Rule six: When the debate is over, thank the other team. Remember, a debate is not about winning. It is about thinking more deeply, together. Every voice counts!\" How long can each speaker talk? One minute. What should you do when the debate is over? Thank the other team. Amina raises her hand. In my class, we had a debate about longer lunch breaks. It was really fun, because I heard ideas I had never thought of. Tiago nods. And we all shook hands at the end. Now, phonics. In a debate, say your main idea strongly and clearly. Slow down, look up, and stress the most important word. Our MAIN point is. Let me explain WHY. This is the KEY point. Then let your voice fall at the end. Next time, Orbit will give us our debate topic, and Haru and Riko will get their side.",
       "conversation": {
         "scene": "Orbit explains the rules of a debate at the round table",
         "sceneJa": "えんたくで オービットが ディベートの ルールを せつめい する",
@@ -7889,8 +7889,8 @@
             "core": true
           },
           {
-            "en": "Can you give an example? ― Sure. At Mateo's school, children grow beans.",
-            "ja": "れいを あげて くれる？ ― いいよ。マテオの 学校では 子どもが 豆を そだてて いるよ。"
+            "en": "Can you give an example? ― Sure. At Tiago's school, children grow beans.",
+            "ja": "れいを あげて くれる？ ― いいよ。ティアゴの 学校では 子どもが 豆を そだてて いるよ。"
           },
           {
             "en": "What's your second point? ― Gardens are good for our bodies.",
@@ -7973,7 +7973,7 @@
           "emoji": "🌱"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, We believe that schools should have gardens. Today, the yes team needs reasons. Orbit says, A claim without reasons is like a tree without roots. Haru and Riko sit at one corner of the round table with paper and pencils. Liam and Sam come over to help. What do you learn in a garden? asks Liam. Riko thinks. You learn where food comes from! Haru adds, And you get outside and move your body. That's two reasons. Orbit spins happily. Now put them in order. Start with, Our first point is. Haru stands up. Our first point is that gardens teach us about food. Say it with me. Our first point is that gardens teach us about food. Great! But a reason needs evidence, too. Evidence means facts or examples that show your reason is true. Mateo says, My uncle is a farmer. He says children who grow carrots usually want to eat them! Suddenly, Birimo wants a carrot, and everyone laughs. Let's read the yes team's reasons. \"Our first point is that gardens teach us about food. In a garden, students plant seeds, water them and wait. They see how a tiny seed becomes a carrot or a tomato. For example, at Mateo's school in South America, children grow beans, and then they cook them for lunch. Many of them try new vegetables for the first time. Our second point is that gardens are good for our bodies and minds. Students dig, carry water and pull weeds, so they move a lot. Working outside in the fresh air can also help people feel calm. Let me give an example. When Riko feels nervous before a test, watering plants helps her relax. Therefore, we believe that schools should have gardens.\" What do the children at Mateo's school grow? Beans. What helps Riko relax? Watering plants. Orbit nods. Two clear points, and an example for each one. Wonderful! Kiko and Birimo listen very carefully and take notes. They will need them soon. Now, phonics. When you give reasons, stress the order word or the key word. Our FIRST point is. Our second point is. Let me give an example. Say the strong part clearly and then pause, so the judge can follow you. Next time, Kiko and Birimo will answer the yes team.",
+      "teacherScript": "Hello, everyone! Last time, we said, We believe that schools should have gardens. Today, the yes team needs reasons. Orbit says, A claim without reasons is like a tree without roots. Haru and Riko sit at one corner of the round table with paper and pencils. Liam and Sam come over to help. What do you learn in a garden? asks Liam. Riko thinks. You learn where food comes from! Haru adds, And you get outside and move your body. That's two reasons. Orbit spins happily. Now put them in order. Start with, Our first point is. Haru stands up. Our first point is that gardens teach us about food. Say it with me. Our first point is that gardens teach us about food. Great! But a reason needs evidence, too. Evidence means facts or examples that show your reason is true. Tiago says, My uncle is a farmer. He says children who grow carrots usually want to eat them! Suddenly, Birimo wants a carrot, and everyone laughs. Let's read the yes team's reasons. \"Our first point is that gardens teach us about food. In a garden, students plant seeds, water them and wait. They see how a tiny seed becomes a carrot or a tomato. For example, at Tiago's school in South America, children grow beans, and then they cook them for lunch. Many of them try new vegetables for the first time. Our second point is that gardens are good for our bodies and minds. Students dig, carry water and pull weeds, so they move a lot. Working outside in the fresh air can also help people feel calm. Let me give an example. When Riko feels nervous before a test, watering plants helps her relax. Therefore, we believe that schools should have gardens.\" What do the children at Tiago's school grow? Beans. What helps Riko relax? Watering plants. Orbit nods. Two clear points, and an example for each one. Wonderful! Kiko and Birimo listen very carefully and take notes. They will need them soon. Now, phonics. When you give reasons, stress the order word or the key word. Our FIRST point is. Our second point is. Let me give an example. Say the strong part clearly and then pause, so the judge can follow you. Next time, Kiko and Birimo will answer the yes team.",
       "conversation": {
         "scene": "The yes team gives their reasons and examples",
         "sceneJa": "さんせいチームが りゆうと れいを のべる",
@@ -7995,8 +7995,8 @@
           },
           {
             "speaker": "Riko",
-            "en": "Sure. At Mateo's school, children grow beans and cook them for lunch.",
-            "ja": "いいよ。マテオの 学校では 子どもが 豆を そだてて、お昼ごはんに りょうり するの。"
+            "en": "Sure. At Tiago's school, children grow beans and cook them for lunch.",
+            "ja": "いいよ。ティアゴの 学校では 子どもが 豆を そだてて、お昼ごはんに りょうり するの。"
           },
           {
             "speaker": "Birimo",
@@ -8005,8 +8005,8 @@
           },
           {
             "speaker": "Riko",
-            "en": "Mateo says many kids try new vegetables because they grew them.",
-            "ja": "マテオが いうには、じぶんで そだてたから あたらしい 野菜を 食べて みる 子が おおいんだって。"
+            "en": "Tiago says many kids try new vegetables because they grew them.",
+            "ja": "ティアゴが いうには、じぶんで そだてたから あたらしい 野菜を 食べて みる 子が おおいんだって。"
           },
           {
             "speaker": "Haru",
@@ -8029,7 +8029,7 @@
           "starterEn": "Let's pretend I'm on the no team, and you're on the yes team. Your claim is ready. What are your reasons?",
           "targetExpressions": [
             "Our first point is that gardens teach us about food.",
-            "Can you give an example? ― Sure. At Mateo's school, children grow beans.",
+            "Can you give an example? ― Sure. At Tiago's school, children grow beans.",
             "What's your second point? ― Gardens are good for our bodies."
           ]
         },
@@ -8067,8 +8067,8 @@
               },
               "answers": [
                 {
-                  "en": "Sure. At Mateo's school, children grow beans.",
-                  "ja": "いいよ。マテオの がっこうでは、こどもたちが まめを そだてて いるよ。",
+                  "en": "Sure. At Tiago's school, children grow beans.",
+                  "ja": "いいよ。ティアゴの がっこうでは、こどもたちが まめを そだてて いるよ。",
                   "reply": {
                     "en": "Oh, and I heard they cook them for lunch, too.",
                     "ja": "あっ、それを きゅうしょくで りょうり するとも きいたよ。"
@@ -8094,8 +8094,8 @@
                   "en": "Can you give an example?",
                   "ja": "れいを あげて くれる？",
                   "reply": {
-                    "en": "Sure. At Mateo's school, kids cook the beans they grow.",
-                    "ja": "いいよ。マテオの がっこうでは、そだてた まめを こどもたちが りょうり するんだ。"
+                    "en": "Sure. At Tiago's school, kids cook the beans they grow.",
+                    "ja": "いいよ。ティアゴの がっこうでは、そだてた まめを こどもたちが りょうり するんだ。"
                   }
                 },
                 {
@@ -8166,7 +8166,7 @@
       "recap": {
         "highlightsJa": [
           "Our first point is that gardens teach us about food.",
-          "Can you give an example? ― Sure. At Mateo's school, children grow beans. / What's your second point? ― Gardens are good for our bodies.",
+          "Can you give an example? ― Sure. At Tiago's school, children grow beans. / What's your second point? ― Gardens are good for our bodies.",
           "Our first point is・Our second point is・Let me give an example"
         ]
       },
@@ -8198,7 +8198,7 @@
               "title": "Goal",
               "items": [
                 "Our first point is that gardens teach us about food.",
-                "Can you give an example? ― Sure. At Mateo's school, children grow beans.",
+                "Can you give an example? ― Sure. At Tiago's school, children grow beans.",
                 "What's your second point? ― Gardens are good for our bodies."
               ],
               "emoji": "🎯"
@@ -8272,19 +8272,19 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Haru stands up and says, Our first point is that gardens teach us about food. Kiko asks, Can you give an example? Riko says, Sure. At Mateo's school, children grow beans.",
-            "subtitleJa": "ハルくんが 立って「ぼくたちの 1 つめの ポイントは、畑で 食べものに ついて まなべる ことです。」 キコちゃん「れいを あげて くれる？」 リコちゃん「いいよ。マテオの 学校では 子どもが 豆を そだてて いるよ。」",
+            "say": "Haru stands up and says, Our first point is that gardens teach us about food. Kiko asks, Can you give an example? Riko says, Sure. At Tiago's school, children grow beans.",
+            "subtitleJa": "ハルくんが 立って「ぼくたちの 1 つめの ポイントは、畑で 食べものに ついて まなべる ことです。」 キコちゃん「れいを あげて くれる？」 リコちゃん「いいよ。ティアゴの 学校では 子どもが 豆を そだてて いるよ。」",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
               "items": [
                 "Our first point is that gardens teach us about food.",
                 "Hmm. Can you give an example?",
-                "Sure. At Mateo's school, children grow beans and cook them for lunch."
+                "Sure. At Tiago's school, children grow beans and cook them for lunch."
               ],
               "emoji": "🌱"
             },
-            "subtitleEn": "Haru stands up and says, Our first point is that gardens teach us about food. Kiko asks, Can you give an example? Riko says, Sure. At Mateo's school, children grow beans."
+            "subtitleEn": "Haru stands up and says, Our first point is that gardens teach us about food. Kiko asks, Can you give an example? Riko says, Sure. At Tiago's school, children grow beans."
           },
           {
             "kind": "expressions",
@@ -8459,19 +8459,19 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! Which one is evidence? A, Gardens are cool, trust me! B, At Mateo's school, children grow beans and try new vegetables. Think!",
-            "subtitleJa": "クイズ！ しょうこは どっち？ A、「畑は かっこいい、しんじて！」 B、「マテオの 学校では 子どもが 豆を そだてて、あたらしい 野菜を たべて みる。」 かんがえて！",
+            "say": "Quiz time! Which one is evidence? A, Gardens are cool, trust me! B, At Tiago's school, children grow beans and try new vegetables. Think!",
+            "subtitleJa": "クイズ！ しょうこは どっち？ A、「畑は かっこいい、しんじて！」 B、「ティアゴの 学校では 子どもが 豆を そだてて、あたらしい 野菜を たべて みる。」 かんがえて！",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
               "items": [
                 "Gardens are cool, trust me!",
-                "At Mateo's school, children grow beans and try new vegetables."
+                "At Tiago's school, children grow beans and try new vegetables."
               ],
               "emoji": "❓"
             },
             "pauseMs": 3000,
-            "subtitleEn": "Quiz time! Which one is evidence? A, Gardens are cool, trust me! B, At Mateo's school, children grow beans and try new vegetables. Think!"
+            "subtitleEn": "Quiz time! Which one is evidence? A, Gardens are cool, trust me! B, At Tiago's school, children grow beans and try new vegetables. Think!"
           },
           {
             "kind": "check",
@@ -8482,7 +8482,7 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "Mateo says many kids try new vegetables because they grew them."
+                "Tiago says many kids try new vegetables because they grew them."
               ],
               "emoji": "🎉"
             },
@@ -8498,7 +8498,7 @@
               "title": "Today's wrap-up",
               "items": [
                 "Our first point is that gardens teach us about food.",
-                "Can you give an example? ― Sure. At Mateo's school, children grow beans.",
+                "Can you give an example? ― Sure. At Tiago's school, children grow beans.",
                 "What's your second point? ― Gardens are good for our bodies."
               ],
               "emoji": "🌟"
@@ -8943,9 +8943,9 @@
             "slide": {
               "title": "Sounds",
               "items": [
-                "we disagree because",
-                "we do NOT agree",
-                "the other team said"
+                "We disagree because",
+                "We do not agree",
+                "The other team said"
               ],
               "emoji": "📣"
             },
@@ -9243,7 +9243,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, We disagree because gardens take a lot of time. Today is the big day: our first mini debate! All six children and their teachers sit around the round table to watch. Orbit floats in the middle with a little clock on his front. I am the timer today! Each speaker has one minute. Birimo bows to the audience. I'm playing a famous debate star! Orbit chuckles and spins once. Let's begin! Riko goes first and gives the claim. Beep! The minute is up. Orbit says, Thank you. Now, the other team, please. Say it with me. Thank you. Now, the other team, please. Perfect! A good chair always thanks the speaker and gives the next team a turn. Let's read the debate script. \"Orbit: Welcome to our mini debate! The topic is, Schools should have gardens. Yes team, please begin. Riko: We believe that schools should have gardens. Our first point is that gardens teach us about food. Orbit: Thank you. Now, the other team, please. Kiko: We disagree because gardens take a lot of time, especially during summer vacation. Haru: That's a fair point. However, families and teachers can take turns, and we can plant vegetables that grow before summer. Birimo: The other team said families could help. But not every family has free time. Orbit: Thank you, both teams. Every voice counts! Now, let's thank each other.\" Who gave the yes team's claim? Riko. What did Haru say about the summer? Families and teachers can take turns, and they can plant vegetables that grow before summer. Then all four friends stand up and shake hands. Orbit asks for a show of hands, just for fun. Amina, Sam and Liam vote yes. Priya, Nadia and Mateo vote no. It's a tie! Everyone laughs. Orbit says, Both sides had good points, and both teams were kind. That is the real win! Suddenly, the third lantern by the table begins to shine. The Lantern of Debate lights up! Now three lanterns shine together. Now, phonics. Let's review. We believe that: stress believe. We disagree because: stress agree. Half means one of two equal parts, and we write it as one over two. Pollution comes from pollute: drop the e and add i, o, n. Next time, we'll put our heads together and look for solutions.",
+      "teacherScript": "Hello, everyone! Last time, we said, We disagree because gardens take a lot of time. Today is the big day: our first mini debate! All six children and their teachers sit around the round table to watch. Orbit floats in the middle with a little clock on his front. I am the timer today! Each speaker has one minute. Birimo bows to the audience. I'm playing a famous debate star! Orbit chuckles and spins once. Let's begin! Riko goes first and gives the claim. Beep! The minute is up. Orbit says, Thank you. Now, the other team, please. Say it with me. Thank you. Now, the other team, please. Perfect! A good chair always thanks the speaker and gives the next team a turn. Let's read the debate script. \"Orbit: Welcome to our mini debate! The topic is, Schools should have gardens. Yes team, please begin. Riko: We believe that schools should have gardens. Our first point is that gardens teach us about food. Orbit: Thank you. Now, the other team, please. Kiko: We disagree because gardens take a lot of time, especially during summer vacation. Haru: That's a fair point. However, families and teachers can take turns, and we can plant vegetables that grow before summer. Birimo: The other team said families could help. But not every family has free time. Orbit: Thank you, both teams. Every voice counts! Now, let's thank each other.\" Who gave the yes team's claim? Riko. What did Haru say about the summer? Families and teachers can take turns, and they can plant vegetables that grow before summer. Then all four friends stand up and shake hands. Orbit asks for a show of hands, just for fun. Amina, Sam and Liam vote yes. Priya, Nadia and Tiago vote no. It's a tie! Everyone laughs. Orbit says, Both sides had good points, and both teams were kind. That is the real win! Suddenly, the third lantern by the table begins to shine. The Lantern of Debate lights up! Now three lanterns shine together. Now, phonics. Let's review. We believe that: stress believe. We disagree because: stress agree. Half means one of two equal parts, and we write it as one over two. Pollution comes from pollute: drop the e and add i, o, n. Next time, we'll put our heads together and look for solutions.",
       "conversation": {
         "scene": "The friends hold a mini debate with Orbit as the timer, and the third lantern lights up",
         "sceneJa": "オービットが タイマーに なって ミニ ディベート。3 つめの ランタンが ともる",
@@ -15031,7 +15031,7 @@
       "titleJa": "ほかの 国からの しつもん",
       "school": {
         "grade": "高校中級",
-        "topic": "That's a great point. However, someone needs to look after the shelf.：アミナ・マテオ・ナディアが しつもん。いい 点を みとめてから しんぱいを つたえる（That's a great point. However, ～.）",
+        "topic": "That's a great point. However, someone needs to look after the shelf.：アミナ・ティアゴ・ナディアが しつもん。いい 点を みとめてから しんぱいを つたえる（That's a great point. However, ～.）",
         "grammar": "That's a great point. However, ～. / Who will ～? ― ～ can take turns. / What happens on ～? ― ～.",
         "expressions": [
           {
@@ -15125,7 +15125,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, We propose that every school has a sharing shelf. This will help reduce food waste. After our presentation, Orbit rings his bell. Question time! Hands go up all around the round table. Amina raises her hand first. She says our idea is wonderful, and then she adds, That's a great point. However, someone needs to look after the shelf. Say it with me. That's a great point. However, someone needs to look after the shelf. Great! When you like part of an idea but have a worry, you can say, That's a great point. However, and then share your worry kindly. Riko answers, Thank you, Amina. Students can take turns as shelf helpers each week, with a teacher. Then Mateo asks what happens to the food on Friday afternoon, and Nadia asks how schools will keep the food safe. I write everything down. Let's read the question and answer notes. \"Questions and Answers. Question one, from Amina: Who will look after the shelf? Answer: Students will take turns as shelf helpers each week, with a teacher. Helpers check the shelf at lunch and keep it tidy. Question two, from Mateo: What happens to food that is still on the shelf on Friday? Answer: On Friday afternoon, the helpers and the teacher can give it to the school kitchen or to families who would like it. That way, almost nothing is thrown away. Question three, from Nadia: How will we keep the food safe? Answer: Only fruit and closed snacks can go on the shelf, and the helpers check the dates. Generally, these foods stay fresh for a few days. Thank you for your great questions!\" Who will look after the shelf? Students, as shelf helpers each week, with a teacher. What food can go on the shelf? Only fruit and closed snacks. Birimo whispers, I'm playing a shelf helper! I'll guard the bananas day and night! Everyone laughs. Our plan is better now, thanks to the questions. Now, phonics. Generally means in most cases. Generally, fruit stays fresh for a few days. Almost means nearly, but not one hundred percent. Almost nothing is thrown away. About means around a number. About one third of food is wasted. Next time, the delegates will try to find one idea that everyone can accept.",
+      "teacherScript": "Hello, everyone! Last time, we said, We propose that every school has a sharing shelf. This will help reduce food waste. After our presentation, Orbit rings his bell. Question time! Hands go up all around the round table. Amina raises her hand first. She says our idea is wonderful, and then she adds, That's a great point. However, someone needs to look after the shelf. Say it with me. That's a great point. However, someone needs to look after the shelf. Great! When you like part of an idea but have a worry, you can say, That's a great point. However, and then share your worry kindly. Riko answers, Thank you, Amina. Students can take turns as shelf helpers each week, with a teacher. Then Tiago asks what happens to the food on Friday afternoon, and Nadia asks how schools will keep the food safe. I write everything down. Let's read the question and answer notes. \"Questions and Answers. Question one, from Amina: Who will look after the shelf? Answer: Students will take turns as shelf helpers each week, with a teacher. Helpers check the shelf at lunch and keep it tidy. Question two, from Tiago: What happens to food that is still on the shelf on Friday? Answer: On Friday afternoon, the helpers and the teacher can give it to the school kitchen or to families who would like it. That way, almost nothing is thrown away. Question three, from Nadia: How will we keep the food safe? Answer: Only fruit and closed snacks can go on the shelf, and the helpers check the dates. Generally, these foods stay fresh for a few days. Thank you for your great questions!\" Who will look after the shelf? Students, as shelf helpers each week, with a teacher. What food can go on the shelf? Only fruit and closed snacks. Birimo whispers, I'm playing a shelf helper! I'll guard the bananas day and night! Everyone laughs. Our plan is better now, thanks to the questions. Now, phonics. Generally means in most cases. Generally, fruit stays fresh for a few days. Almost means nearly, but not one hundred percent. Almost nothing is thrown away. About means around a number. About one third of food is wasted. Next time, the delegates will try to find one idea that everyone can accept.",
       "conversation": {
         "scene": "After the presentation, delegates from other continents ask questions, and the friends answer",
         "sceneJa": "発表の あと、ほかの 大陸の 代表が しつもんし、みんなが こたえる",
@@ -15157,8 +15157,8 @@
           },
           {
             "speaker": "Birimo",
-            "en": "Now I'm playing Mateo! What happens on Friday?",
-            "ja": "こんどは マテオ やくね！ 金曜日は どう なるの？"
+            "en": "Now I'm playing Tiago! What happens on Friday?",
+            "ja": "こんどは ティアゴ やくね！ 金曜日は どう なるの？"
           },
           {
             "speaker": "Riko",
@@ -17759,7 +17759,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Some people think street lights should stay on all night. However, I believe we can turn some off. Today, Orbit has a special idea. He says, Let's send a message from the Round Table to the whole world! All the children sit together. Priya suggests starting with Dear world. Sam wants to write about food, Amina wants to write about water, and Liam wants to write about the sea. Mateo says, Don't forget the farmers! Nadia adds, And the stars! Birimo wants a line about pancakes, but everyone laughs and says, Maybe next time. Then Kiko writes the first line: Dear world, we children want a cleaner and kinder planet. Say it with me. Dear world, we children want a cleaner and kinder planet. Wonderful! Let's read our message. \"Dear world, we children want a cleaner and kinder planet. About eight billion people live on Earth, and we all share one home. We came to the Round Table from every continent. We learned that big problems have many sides, and that listening is the first step. Let me explain why we are hopeful. People everywhere are already helping. Towns are building new wells, buses are bringing books to villages, and classes are cleaning beaches with their teachers. We will do our part, too. We will take only what we can eat, turn off lights we don't need, and share kindly. Please work with us. If everyone helps a little, our planet will likely become a better home for all of us. With love, the children of the Round Table.\" About how many people live on Earth? About eight billion. What will the children do? Take only what they can eat, turn off lights they don't need, and share kindly. Orbit rolls up the message and places it in the center of the round table. As a result, the whole table seems to hum softly. Now, phonics. Let's review. Global is globe, drop the e, plus a, l. Eight billion has nine zeros after the eight, and no s on billion. Let me explain why: say WHY strongly. As a result shows a result, so pause after the comma. Likely means it will probably happen. Next time, we'll say goodbye to our new friends around the hall.",
+      "teacherScript": "Hello, everyone! Last time, we said, Some people think street lights should stay on all night. However, I believe we can turn some off. Today, Orbit has a special idea. He says, Let's send a message from the Round Table to the whole world! All the children sit together. Priya suggests starting with Dear world. Sam wants to write about food, Amina wants to write about water, and Liam wants to write about the sea. Tiago says, Don't forget the farmers! Nadia adds, And the stars! Birimo wants a line about pancakes, but everyone laughs and says, Maybe next time. Then Kiko writes the first line: Dear world, we children want a cleaner and kinder planet. Say it with me. Dear world, we children want a cleaner and kinder planet. Wonderful! Let's read our message. \"Dear world, we children want a cleaner and kinder planet. About eight billion people live on Earth, and we all share one home. We came to the Round Table from every continent. We learned that big problems have many sides, and that listening is the first step. Let me explain why we are hopeful. People everywhere are already helping. Towns are building new wells, buses are bringing books to villages, and classes are cleaning beaches with their teachers. We will do our part, too. We will take only what we can eat, turn off lights we don't need, and share kindly. Please work with us. If everyone helps a little, our planet will likely become a better home for all of us. With love, the children of the Round Table.\" About how many people live on Earth? About eight billion. What will the children do? Take only what they can eat, turn off lights they don't need, and share kindly. Orbit rolls up the message and places it in the center of the round table. As a result, the whole table seems to hum softly. Now, phonics. Let's review. Global is globe, drop the e, plus a, l. Eight billion has nine zeros after the eight, and no s on billion. Let me explain why: say WHY strongly. As a result shows a result, so pause after the comma. Likely means it will probably happen. Next time, we'll say goodbye to our new friends around the hall.",
       "conversation": {
         "scene": "All the children at the Round Table write a message to the world together",
         "sceneJa": "えんたくの 子どもたち みんなで せかいへの メッセージを 書く",
@@ -18401,7 +18401,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Dear world, we children want a cleaner and kinder planet. Tomorrow is the closing ceremony, so today we take a goodbye walk around the Hall of the Round Table. We stop at our world map of challenges, which still has all our pins and cards. We remember Sam's lunch talk about food waste, Amina's new well, and Priya's library bus. We visit Mateo, whose uncle grows funny-shaped carrots, and Liam, who cleaned his beach with his class. We laugh about our garden debate, when Kiko and Birimo said gardens take a lot of time. Then we thank each of the six children. Haru says, You taught us to see things from many sides. Riko adds, We believe that every point of view matters. Say it with me. We believe that every point of view matters. Wonderful! Let's read our thank-you card. \"Dear Amina, Priya, Nadia, Sam, Mateo and Liam, thank you for sharing your stories with us. Amina, your well showed us that clean water changes lives. Priya, your library bus showed us that books can travel. Nadia, you taught us to think about lights and stars. Sam, you helped us understand shops. Mateo, you made us love funny-shaped carrots. Liam, you showed us how to care for the sea. Before we came here, we usually thought there was only one right answer. Now we believe that every point of view matters. We will never forget you, and we will keep your stories in our hearts. Your friends, Haru, Riko, Kiko and Birimo.\" What did Priya's library bus show the friends? That books can travel. What did the friends usually think before they came? That there was only one right answer. The six children give us big smiles and warm hugs, and Orbit spins slowly, humming a happy tune. Now, phonics. Let's review. Endangered is en plus danger plus e, d: it means in danger. A quarter is one out of four. The other team said: say other strongly. In conclusion starts the end of your talk, so pause after the comma. Usually means most of the time. Next time, it's the grand closing ceremony of the Children's World Conference!",
+      "teacherScript": "Hello, everyone! Last time, we said, Dear world, we children want a cleaner and kinder planet. Tomorrow is the closing ceremony, so today we take a goodbye walk around the Hall of the Round Table. We stop at our world map of challenges, which still has all our pins and cards. We remember Sam's lunch talk about food waste, Amina's new well, and Priya's library bus. We visit Tiago, whose uncle grows funny-shaped carrots, and Liam, who cleaned his beach with his class. We laugh about our garden debate, when Kiko and Birimo said gardens take a lot of time. Then we thank each of the six children. Haru says, You taught us to see things from many sides. Riko adds, We believe that every point of view matters. Say it with me. We believe that every point of view matters. Wonderful! Let's read our thank-you card. \"Dear Amina, Priya, Nadia, Sam, Tiago and Liam, thank you for sharing your stories with us. Amina, your well showed us that clean water changes lives. Priya, your library bus showed us that books can travel. Nadia, you taught us to think about lights and stars. Sam, you helped us understand shops. Tiago, you made us love funny-shaped carrots. Liam, you showed us how to care for the sea. Before we came here, we usually thought there was only one right answer. Now we believe that every point of view matters. We will never forget you, and we will keep your stories in our hearts. Your friends, Haru, Riko, Kiko and Birimo.\" What did Priya's library bus show the friends? That books can travel. What did the friends usually think before they came? That there was only one right answer. The six children give us big smiles and warm hugs, and Orbit spins slowly, humming a happy tune. Now, phonics. Let's review. Endangered is en plus danger plus e, d: it means in danger. A quarter is one out of four. The other team said: say other strongly. In conclusion starts the end of your talk, so pause after the comma. Usually means most of the time. Next time, it's the grand closing ceremony of the Children's World Conference!",
       "conversation": {
         "scene": "On a goodbye walk around the hall, the friends remember their adventure and thank the six children",
         "sceneJa": "会議場を さよならの さんぽ。ぼうけんを 思い出して、6 人の 子に ありがとう",
@@ -18453,8 +18453,8 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが マテオの やくを するよ。マテオと ワールド39 を ふりかえろう。We believe that every point of view matters. を つかって、まなんだ ことを りゆうと いっしょに 話そう。マテオが「What was the hardest part?」「Why?」と きいたら くわしく こたえよう。マテオが べつの 意見を いったら Good point, but ～. で こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Mateo. This is our goodbye walk. Look, there's the world map of challenges! What did you learn here?",
+          "goalJa": "ハルが ティアゴの やくを するよ。ティアゴと ワールド39 を ふりかえろう。We believe that every point of view matters. を つかって、まなんだ ことを りゆうと いっしょに 話そう。ティアゴが「What was the hardest part?」「Why?」と きいたら くわしく こたえよう。ティアゴが べつの 意見を いったら Good point, but ～. で こたえよう。6 かい いじょう やりとり しよう",
+          "starterEn": "Let's pretend I'm Tiago. This is our goodbye walk. Look, there's the world map of challenges! What did you learn here?",
           "targetExpressions": [
             "We believe that every point of view matters.",
             "What did you learn here? ― I learned that different ideas make a plan better.",
@@ -18466,8 +18466,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm Mateo. This is our goodbye walk. Look, there's the world map of challenges! What did you learn here?",
-                "ja": "ぼくは マテオって ことに しよう。これは さよならの さんぽ だよ。ほら、せかいの かだいマップが ある！ ここで なにを まなんだ？"
+                "en": "Let's pretend I'm Tiago. This is our goodbye walk. Look, there's the world map of challenges! What did you learn here?",
+                "ja": "ぼくは ティアゴって ことに しよう。これは さよならの さんぽ だよ。ほら、せかいの かだいマップが ある！ ここで なにを まなんだ？"
               },
               "answers": [
                 {
@@ -18562,8 +18562,8 @@
             },
             {
               "partner": {
-                "en": "Now let's switch! You're Mateo, and I'm a visitor. Thank you for sharing your story. It was really amazing!",
-                "ja": "こんどは こうたい！ きみが マテオで、ぼくが おきゃくさん。おはなしを きかせて くれて ありがとう。ほんとうに すばらしかったよ！"
+                "en": "Now let's switch! You're Tiago, and I'm a visitor. Thank you for sharing your story. It was really amazing!",
+                "ja": "こんどは こうたい！ きみが ティアゴで、ぼくが おきゃくさん。おはなしを きかせて くれて ありがとう。ほんとうに すばらしかったよ！"
               },
               "answers": [
                 {
@@ -18586,8 +18586,8 @@
             },
             {
               "partner": {
-                "en": "Let's switch back! I'm Mateo again. I'm going home tomorrow. Do you want to ask me or tell me anything?",
-                "ja": "また こうたい！ ぼくは また マテオ。あした いえに かえるんだ。ぼくに ききたい ことや いいたい ことは ある？"
+                "en": "Let's switch back! I'm Tiago again. I'm going home tomorrow. Do you want to ask me or tell me anything?",
+                "ja": "また こうたい！ ぼくは また ティアゴ。あした いえに かえるんだ。ぼくに ききたい ことや いいたい ことは ある？"
               },
               "answers": [
                 {

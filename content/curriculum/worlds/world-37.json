@@ -630,7 +630,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "What a wonderful start! You can talk about the Labyrinth of Tales, ask Who are you, and use whisper, glimmer and tremble. Next, go and talk with Haru! See you!",
-            "subtitleJa": "すばらしい スタート！ ものがたりの めいきゅうの ことを はなせるし、「きみは だれ？」と きけるし、whisper・glimmer・tremble も つかえるね。このあと ハルくんと おはなし してね！ バイバイ！",
+            "subtitleJa": "すばらしい スタート！ おとぎの めいきゅうの ことを はなせるし、「きみは だれ？」と きけるし、whisper・glimmer・tremble も つかえるね。このあと ハルくんと おはなし してね！ バイバイ！",
             "subtitleEn": "What a wonderful start! You can talk about the Labyrinth of Tales, ask Who are you, and use whisper, glimmer and tremble. Next, go and talk with Haru! See you!",
             "gesture": "clap",
             "slide": {
@@ -4427,14 +4427,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! We can see his knees shaking, so we know he's scared. You're a real writer!",
-            "subtitleJa": "こたえは B！ ひざが ふるえて いるのが 見えるから、こわいって わかるね。あなたは ほんものの 作家だ！",
-            "subtitleEn": "It's B! We can see his knees shaking, so we know he's scared. You're a real writer!",
+            "say": "It's B! Oren's knees were shaking. We can see his knees shaking, so we know he's scared. You're a real writer!",
+            "subtitleJa": "こたえは B！ オレンの ひざが ふるえて いた。ひざが ふるえて いるのが 見えるから、こわいって わかるね。あなたは ほんものの 作家だ！",
+            "subtitleEn": "It's B! Oren's knees were shaking. We can see his knees shaking, so we know he's scared. You're a real writer!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Her hands were shaking."
+                "Oren's knees were shaking."
               ],
               "emoji": "🎉"
             }
@@ -5075,7 +5075,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! The wind was as cold as ice. We compare the wind to ice. Super!",
-            "subtitleJa": "こたえは B！ こおりの ように つめたい。風を こおりに たとえて いるね。すごい！",
+            "subtitleJa": "こたえは B！ 風は こおりの ように つめたかった。風を こおりに たとえて いるね。すごい！",
             "subtitleEn": "It's B! The wind was as cold as ice. We compare the wind to ice. Super!",
             "gesture": "clap",
             "slide": {
@@ -17184,9 +17184,9 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Wolf. A wild animal, like a big dog. It howls at the moon. Owooo! Wolf!",
-            "subtitleJa": "wolf。大きな 犬に にた、やせいの どうぶつ。月に むかって ほえるよ。アオーン！ オオカミ！",
-            "subtitleEn": "Wolf. A wild animal, like a big dog. It howls at the moon. Owooo! Wolf!",
+            "say": "Wolf. A wild animal, like a big dog. It howls at night. Owooo! Wolf!",
+            "subtitleJa": "wolf。大きな 犬に にた、やせいの どうぶつ。夜に とおぼえを するよ。アオーン！ オオカミ！",
+            "subtitleEn": "Wolf. A wild animal, like a big dog. It howls at night. Owooo! Wolf!",
             "gesture": "mime",
             "slide": {
               "title": "Words",
