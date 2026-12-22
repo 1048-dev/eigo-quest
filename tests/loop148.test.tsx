@@ -179,6 +179,6 @@ describe("10. ブラウザで さいてん できない テスト・letterTip", 
     expect(tr).toContain("setSubmitFailed(false); setLocalBlocked(false);");
   });
   it("letterTip は 読んで いない レッスンが あれば「なし」を おぼえない", () => {
-    expect(src("src/lib/curriculum/questions.ts")).toContain("if (tip === null && missing) return item.ja;");
+    expect(src("src/lib/curriculum/questions.ts")).toContain("if (missing) return tip ?? item.ja;"); // loop149: 見つかった ときも おぼえない
   });
 });
