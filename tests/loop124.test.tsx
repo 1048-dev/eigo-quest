@@ -82,8 +82,9 @@ describe("改善ループ 124: 画面の ことばと 改行", () => {
   });
   it("見出し: ステージを 出さない・日本語の 題は ひとかたまり・ボスの 名前は 1 行", () => {
     expect(read("src/components/lesson/LessonPlayer.tsx")).not.toContain("ステージ${lesson.stage}");
-    for (const [f, v] of [["lesson/LessonPlayer", "lesson"], ["recap/RecapPlayer", "script"]])
-      expect(read(`src/components/${f}.tsx`)).toMatch(new RegExp(`inline-block text-base[^>]*>\\{${v}\\.titleJa\\}`));
+    // loop139: まとめの 題は かなモードの ため contentJaForChild を とおした titleJa
+    for (const [f, v] of [["lesson/LessonPlayer", "lesson\\.titleJa"], ["recap/RecapPlayer", "titleJa"]])
+      expect(read(`src/components/${f}.tsx`)).toMatch(new RegExp(`inline-block text-base[^>]*>\\{${v}\\}`));
     expect(read("src/components/test/TestRunner.tsx")).toContain('<span className="whitespace-nowrap">「アンブラ・ドラゴン」</span>');
   });
   it("block の ボタンは よこ いっぱい・図鑑に 中学の 漢字（召喚・希少・英雄）を 出さない", () => {
