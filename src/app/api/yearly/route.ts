@@ -1,5 +1,5 @@
 import { resolveLearner } from "@/lib/auth";
-import { learnerRefOf } from "@/lib/auth/learnerRef";
+import { learnerRefOf, planRequired } from "@/lib/auth/learnerRef";
 import { getYearlyStatus } from "@/lib/services/yearlyService";
 import { jsonOk, withOffline } from "@/lib/api/server";
 import type { YearlyStatusResponse } from "@/lib/api/contracts";
@@ -10,6 +10,9 @@ import type { YearlyStatusResponse } from "@/lib/api/contracts";
  */
 export const GET = withOffline("yearly", async () => {
   const learner = await resolveLearner({ create: true });
+  // loop137: プランが おわって だれも えらべない → さきに 402（まえは "no-learner" で ひらき、15分 やって おくる ときに はじめて わかった）
+  const plan = planRequired(learner);
+  if (plan) return plan;
   const { userId } = learner;
   const s = await getYearlyStatus(userId);
   return jsonOk({ ...s, learnerRef: learnerRefOf(learner) } satisfies YearlyStatusResponse);

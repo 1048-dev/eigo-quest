@@ -672,7 +672,10 @@ const ChildIdInput = z.string().min(1).max(64).regex(/^[A-Za-z0-9_-]+$/);
  */
 export function cleanNickname(s: string): string {
   // loop136: 見た目が 空の 文字も（ソフトハイフン・ハングルの 空白 U+3164 など・点字の 空白 U+2800）
-  return s.replace(/[\u00AD\u034F\u115F\u1160\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\u2800\u3164\uFEFF\uFFA0]/g, "").trim();
+  const t = s.replace(/[\u00AD\u034F\u115F\u1160\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\u2800\u3164\uFEFF\uFFA0]/g, "").trim();
+  // loop137: 異体字セレクタ（U+FE00〜FE0F・U+E0100〜）・タグ文字（U+E0000〜E007F）・モンゴルの FVS・クメールの 見えない 母音・結合文字・空白 だけ でも
+  // 見た目が 空 → ""（絵文字の ❤️ などの セレクタは けさない ため、ほかの 文字が あれば そのまま）
+  return /^[\p{M}\p{Cf}\p{Zs}\u17B4\u17B5\u180B-\u180D\u{E0000}-\u{E007F}]*$/u.test(t) ? "" : t;
 }
 const NicknameInput = z.string().transform(cleanNickname).pipe(z.string().min(1).max(AUTH_LIMITS.nicknameMax))
   // 制御文字・HTML の山かっこは入れない

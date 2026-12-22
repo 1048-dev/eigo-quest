@@ -22,6 +22,8 @@ export interface YearlyState {
   availability: YearlyAvailability;
   /** 新しい 順 */
   history: YearlySummaryDto[];
+  /** loop137: 無料体験が おわって プランが ない（402 PLAN_REQUIRED）。まえは この 端末の おためしで 15分 うけて、おくる ときに はじめて わかった */
+  planEnded?: boolean;
   /** 改善ループ 4: この 学習者の しるし（「つづきから」と、おくる ときの たしかめ）。つながらない ときは ない */
   learnerRef?: string;
 }
@@ -38,6 +40,7 @@ export async function loadYearlyState(): Promise<YearlyState> {
   const reachedLesson = reachedLessonFrom(Object.keys(readLocalProgress().lessons).map(Number));
   const local = readLocalYearly();
   return {
+    ...(r.status === 402 ? { planEnded: true } : {}),
     offline: true,
     stage: testStageFor(reachedLesson),
     reachedLesson,

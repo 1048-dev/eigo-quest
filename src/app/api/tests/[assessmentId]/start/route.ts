@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { resolveLearner } from "@/lib/auth";
-import { learnerRefOf } from "@/lib/auth/learnerRef";
+import { learnerRefOf, planRequired } from "@/lib/auth/learnerRef";
 import { toPublic } from "@/lib/curriculum/questions";
 import { startTest } from "@/lib/services/progressService";
 import { jsonError, jsonOk, readJsonBody, withOffline } from "@/lib/api/server";
@@ -17,6 +17,9 @@ const Body = z.object({
 export const POST = withOffline<{ params: Promise<{ assessmentId: string }> }>("test-start", async (req, { params }) => {
   const body = Body.parse(await readJsonBody(req));
   const learner = await resolveLearner({ create: true });
+  // loop137: プランが おわって だれも えらべない → さきに 402（まえは "no-learner" で ひらき、15分 やって おくる ときに はじめて わかった）
+  const plan = planRequired(learner);
+  if (plan) return plan;
   const { userId } = learner;
   const r = await startTest(userId, (await params).assessmentId, body);
   if (!r.ok) return jsonError(r.reasonJa ?? "テストを はじめられなかったよ。", 403);

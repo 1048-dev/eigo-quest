@@ -79,7 +79,8 @@ export default function MapPage() {
         return JSON.stringify(prev) === JSON.stringify(d) ? prev : { ...d, nodes: prev.nodes };
       });
       setOffline(!!d.offline);
-      if (!d.offline) rememberLearner(d.learnerRef);
+      // loop137: プランが おわった ときは しるしが ない（この 端末の「さいごの 子」を けさない）
+      if (!d.offline && d.learnerRef) rememberLearner(d.learnerRef);
     });
     // ログイン（マップ表示）時にお宝復習アラートを判定
     apiGet("/api/treasure-alert", TreasureAlertResponseSchema).then((r) => {
@@ -131,11 +132,14 @@ export default function MapPage() {
 
       <OfflineNote show={offline} note="きろくは つながったら また つけられるよ" />
 
-      <StatusBoard playerName={user.nickname} avatar={user.avatar} coins={user.coins} streakDays={user.streakDays}
-        lessonsCleared={lessonsCleared} totalLessons={totalLessons} line={line} />
+      {/* loop137: プランが おわって だれも えらべない ときは 0 コイン・0 日の ボードを 出さない */}
+      {!(data.planLocked && !data.user) && (
+        <StatusBoard playerName={user.nickname} avatar={user.avatar} coins={user.coins} streakDays={user.streakDays}
+          lessonsCleared={lessonsCleared} totalLessons={totalLessons} line={line} />
+      )}
 
       {/* FINAL 5: はじめての 子に エマせんせいの つかいかた（ふさがない カード） */}
-      <FirstTimeGuide lessonsCleared={lessonsCleared} learnerRef={data.learnerRef} />
+      {!(data.planLocked && !data.user) && <FirstTimeGuide lessonsCleared={lessonsCleared} learnerRef={data.learnerRef} />}
 
       {/* FINAL 8: おためしが おわって 申し込みが ない（課金が 有効な ときだけ）。きろくは のこる */}
       {data.planLocked && (

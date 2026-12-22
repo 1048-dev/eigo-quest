@@ -1,7 +1,7 @@
 import { getLesson, itemsOfLesson, TEACHER } from "@/lib/curriculum";
 import { buildLessonFlow } from "@/lib/curriculum/questions";
 import { resolveLearner } from "@/lib/auth";
-import { learnerRefOf } from "@/lib/auth/learnerRef";
+import { learnerRefOf, planRequired } from "@/lib/auth/learnerRef";
 import { getStageMap } from "@/lib/services/progressService";
 import { canStartLesson } from "@/lib/domain/progression";
 import { checkDailyLessonLimit } from "@/lib/services/dailyLimit";
@@ -17,6 +17,9 @@ export const GET = withOffline<{ params: Promise<{ lessonNo: string }> }>("lesso
   if (!lesson) return jsonError("レッスンが みつからないよ。", 404);
 
   const learner = await resolveLearner({ create: true });
+  // loop137: プランが おわって だれも えらべない → さきに 402（まえは "no-learner" で ひらき、15分 やって おくる ときに はじめて わかった）
+  const plan = planRequired(learner);
+  if (plan) return plan;
   const { userId } = learner;
   const { nodes } = await getStageMap(userId);
   const guard = canStartLesson(nodes, n);

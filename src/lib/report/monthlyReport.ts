@@ -252,7 +252,7 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
     nextLessonNo: next,
     nextTopics,
     nextPhonics: phonics,
-    commentJa: commentFor(summary, weakSkills[0]?.labelJa ?? null, monthSpan(month, localDate(now), [...completedLessons.values()], studyDays)),
+    commentJa: commentFor(summary, weakSkills[0]?.labelJa ?? null, monthSpan(month, localDate(input.createdAt ?? now), [...completedLessons.values()], studyDays)),
   };
 }
 

@@ -239,7 +239,8 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
         <form onSubmit={saveEdit} className="mt-3 space-y-3 rounded-xl border border-[var(--gold)]/40 bg-black/25 p-3" aria-label={`${child.nickname}さんの情報を編集`}>
           <FormMessage error={error} />
           <TextField label="ニックネーム" value={nickname} maxLength={AUTH_LIMITS.nicknameMax} onChange={(e) => setNickname(e.target.value)} hint={`${AUTH_LIMITS.nicknameMax}文字まで。本名でなくてかまいません。`} />
-          <GradeSelect value={grade} onChange={(g) => { setGrade(g); setGradeTouched(true); }} id={`grade-${child.id}`} />
+          {/* loop137: 学年が まだ ない 子は どれも えらんで いない ように 見せる（まえは 1年が えらばれて 見え、1年を おしても なにも おくらなかった） */}
+          <GradeSelect value={child.schoolGrade == null && !gradeTouched ? null : grade} onChange={(g) => { setGrade(g); setGradeTouched(true); }} id={`grade-${child.id}`} />
           <p className="-mt-2 text-xs text-[var(--ink-2)]">学年を変えても、レッスンの記録や進みぐあいは変わりません（レッスンはどの学年でも Lesson 1 から順に進みます）。</p>
           <AvatarPicker name={`avatar-${child.id}`} legend="キャラクター（お子さまの画面でも変えられます）" value={avatar} onChange={setAvatar} size={40} />
           <TextField label="生まれ年（西暦・任意）" inputMode="numeric" placeholder="例：2018" maxLength={4} value={birthYear} onChange={(e) => setBirthYear(e.target.value.normalize("NFKC").replace(/\D/g, ""))} />
@@ -282,14 +283,14 @@ export function gradeChangeToSend(current: number | null | undefined, picked: nu
   return picked;
 }
 
-export function GradeSelect({ value, onChange, id }: { value: number; onChange: (g: number) => void; id: string }) {
+export function GradeSelect({ value, onChange, id }: { value: number | null; onChange: (g: number) => void; id: string }) {
   return (
     <fieldset>
       <legend className="mb-1 text-sm font-black">学年</legend>
       <div className="grid grid-cols-6 gap-1.5" role="radiogroup">
         {GRADES.map((g) => (
           <label key={g} className={`cursor-pointer rounded-lg border-2 py-1.5 text-center text-sm font-black transition ${value === g ? "border-[var(--volt)] bg-[var(--volt)]/20 text-[var(--volt)]" : "border-[var(--gold)]/40 bg-black/30"}`}>
-            <input type="radio" name={id} value={g} checked={value === g} onChange={() => onChange(g)} className="sr-only" />
+            <input type="radio" name={id} value={g} checked={value === g} onChange={() => onChange(g)} onClick={() => onChange(g)} className="sr-only" />
             {g}<span className="text-xs">年</span>
           </label>
         ))}

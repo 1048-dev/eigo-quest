@@ -4,7 +4,7 @@
  */
 import { prisma } from "@/lib/db";
 import { billingConfig, type BillingConfig } from "./config";
-import { canStartCheckout, checkoutTrialEnd, hasAccess, mapStripeStatus, planState, type BillingParent, type PlanState } from "./access";
+import { appTrialEnd, canStartCheckout, checkoutTrialEnd, hasAccess, mapStripeStatus, planState, type BillingParent, type PlanState } from "./access";
 import { stripeClient, subscriptionFields, type StripeClient, type StripeSubscription } from "./stripe";
 
 export const BILLING_SELECT = {
@@ -154,7 +154,7 @@ export function subscriptionIdOf(e: StripeEventLike): string | null {
  * Stripe から サブスクを 取りなおして 保護者に 書く（イベントの じゅんばんが 入れかわっても 最新の 状態に なる）。
  * どの 保護者か: stripeSubscriptionId → stripeCustomerId → metadata.parentId（顧客が 空か おなじ ときだけ）
  */
-export async function syncSubscription(sub: StripeSubscription, now = new Date(), hintParentId: string | null = null): Promise<number> {
+export async function syncSubscription(sub: StripeSubscription, now = new Date(), hintParentId: string | null = null, cfg: Pick<BillingConfig, "trialDays" | "startsAt"> = billingConfig()): Promise<number> {
   const f = subscriptionFields(sub);
   const status = mapStripeStatus(sub.status);
   if (!status) return 0;
@@ -178,8 +178,10 @@ export async function syncSubscription(sub: StripeSubscription, now = new Date()
       subscriptionStatus: status,
       planId: f.priceId,
       currentPeriodEnd: f.currentPeriodEnd,
-      // おためしの おわりは 1回 決まったら 前に もどさない（解約の あとで おためしが ふえない）
-      trialEndsAt: f.trialEnd ?? parent.trialEndsAt,
+      // おためしの おわりは 1回 決まったら かえない（解約の あとで おためしが ふえない）。
+      // loop137: Stripe の trial_end は のこりが 49時間 より みじかいと 49時間ご（checkoutTrialEnd）→ まえは それで 上書きし、
+      // 申し込んで すぐ 解約 → また 申し込む で 49時間ずつ のびた。アプリの おためしの おわりで きめる（Stripe の 日は currentPeriodEnd）
+      trialEndsAt: parent.trialEndsAt ?? appTrialEnd(parent, cfg),
       cancelAtPeriodEnd: f.cancelAtPeriodEnd,
       billingUpdatedAt: now,
     },
@@ -190,13 +192,13 @@ export async function syncSubscription(sub: StripeSubscription, now = new Date()
 export type WebhookResult = { handled: number; duplicate?: boolean; ignored?: boolean };
 
 export async function handleStripeEvent(e: StripeEventLike, d: BillingDeps = {}): Promise<WebhookResult> {
-  const { client, now } = deps(d);
+  const { cfg, client, now } = deps(d);
   if (await prisma.stripeEvent.findUnique({ where: { id: e.id }, select: { id: true } })) return { handled: 0, duplicate: true };
   const subId = subscriptionIdOf(e);
   if (!subId || !client) return { handled: 0, ignored: true };
   const hint = e.type === "checkout.session.completed" ? str(e.data.object.client_reference_id) : null;
   const sub = await client.getSubscription(subId);
-  const handled = await syncSubscription(sub, now, hint);
+  const handled = await syncSubscription(sub, now, hint, cfg);
   // 処理の あとで 記録する（とちゅうで 失敗したら Stripe が 送りなおす。syncSubscription は 何回 よんでも おなじ 結果）
   await prisma.stripeEvent.create({ data: { id: e.id, type: e.type.slice(0, 80) } }).catch(() => {});
   return { handled };

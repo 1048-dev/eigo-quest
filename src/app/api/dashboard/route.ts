@@ -1,5 +1,5 @@
 import { resolveLearner } from "@/lib/auth";
-import { learnerRefOf } from "@/lib/auth/learnerRef";
+import { learnerRefOf, planRequired } from "@/lib/auth/learnerRef";
 import { prisma } from "@/lib/db";
 import { isAvatarCharacter } from "@/lib/domain/avatars";
 import { currentStreak } from "@/lib/domain/coins";
@@ -14,6 +14,9 @@ import type { DashboardResponse } from "@/lib/api/contracts";
 export const GET = withOffline("dashboard", async () => {
   // loop135: しるしも かえす（30秒の よみなおしで、べつの タブで えらばれた きょうだいの 数に かわらない ように）
   const learner = await resolveLearner({ create: true });
+  // loop137: プランが おわって だれも えらべない → 402（画面は まえの 数を のこす）。まえは "no-learner" の 0 で 上書きした
+  const plan = planRequired(learner);
+  if (plan) return plan;
   const userId = learner.userId;
   const [d, user] = await Promise.all([
     getDashboard(userId),

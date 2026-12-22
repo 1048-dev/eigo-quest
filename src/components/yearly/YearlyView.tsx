@@ -30,6 +30,8 @@ import { aiJaForChild } from "@/lib/kana/gradeKanji";
 /** loop136: ふりかえりの コメントに その 子が まだ ならって いない 漢字が ある ときの かわり（かなだけ） */
 export const YEARLY_COMMENT_KANA_JA = "がんばったね！";
 /** loop136: 力だめしの ステージ（L420〜 で 2）では なく その 子の 学年で コメントを えらぶ（まえは 2年の 子に「よく 書けたね」・AI の 漢字） */
+/** loop137: 力だめしの レベルの きごう（A1 → A2）は 5・6年 だけ（学年が わからない ときは かなモード で なければ 出す） */
+export const showLevelMark = (kana: boolean, schoolGrade: number | null | undefined): boolean => !kana && (schoolGrade == null || schoolGrade >= 5);
 export const yearlyCommentFor = (s: string | undefined, kana: boolean, schoolGrade: number | null | undefined): string => (s ? aiJaForChild(s, kana, schoolGrade) ?? YEARLY_COMMENT_KANA_JA : "");
 import { useKeepAwake } from "@/lib/device/away";
 
@@ -164,7 +166,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
         <header className="card rpg-rivets p-5 text-center">
           <p className="text-5xl" aria-hidden>🏆</p>
           <h1 className="font-title text-2xl">{k("年に1回の 力だめし", "1ねんに 1かいの ちからだめし")}</h1>
-          <p className="mt-1 text-sm text-[var(--ink-2)]">{test.titleJa}{/* 改善ループ 1: かなの 子（1〜4年）には レベルの きごう（Pre-A1 → A1）を 出さない（おうちの方の ページに ある） */}{kana ? "" : `（${test.levelJa}）`} <span className="inline-block whitespace-nowrap">（やく {test.minutes} ぷん）</span></p>
+          <p className="mt-1 text-sm text-[var(--ink-2)]">{/* loop137: 題の「力」も 学年で（ステージ2〜5 の JSON は 漢字・1・2年の 子に そのまま 出て いた） */}{k(test.titleJa, `ステージ${test.stage} の ちからだめし`)}{/* 改善ループ 1: 1〜4年には レベルの きごう（Pre-A1 → A1）を 出さない（おうちの方の ページに ある）。loop137: かなモードは 1・2年 だけ なので 3・4年にも 出て いた → 学年で */}{showLevelMark(kana, schoolGrade) ? `（${test.levelJa}）` : ""} <span className="inline-block whitespace-nowrap">（やく {test.minutes} ぷん）</span></p>
         </header>
 
         {state.availability.available ? (

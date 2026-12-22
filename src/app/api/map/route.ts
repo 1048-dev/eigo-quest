@@ -14,6 +14,10 @@ import type { MapResponse } from "@/lib/api/contracts";
 /** GET /api/map — ぼうけんマップのステージ状態 + ユーザーのコイン/連続日数 */
 export const GET = withOffline("map", async () => {
   const learner = await resolveLearner({ create: true });
+  // loop137: プランが おわって だれも えらべない → ステージも 名前も 出さない（まえは "no-learner" の L1 だけ ひらいた マップと 0 コインの ボード）
+  if (learner.kind === "none" && learner.reason === "PLAN") {
+    return jsonOk({ nodes: [], current: null, arenas: [], user: null, planLocked: true } satisfies MapResponse);
+  }
   const { userId } = learner;
   const [map, user, access, limit] = await Promise.all([
     getStageMap(userId),

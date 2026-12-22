@@ -165,6 +165,8 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
   const today = localDate(now);
 
   return prisma.$transaction(async (tx) => {
+    // loop137: おなじ 子の レッスンの おくりを 1つずつ（まえは 2つ どうじに とどくと 2つめが ごほうびの キーで ぶつかって 500 →「もういちど おくる」）
+    await lockLearnerRow(tx, userId);
     const prev = await tx.lessonProgress.findUnique({ where: { userId_lessonNo: { userId, lessonNo } } });
     const alreadyCompleted = prev?.status === "COMPLETED";
     // 改善ループ 54: おさらい（クリアずみの レッスンを もういちど）で、もう ごうかくした まとめ・ボスへ また さそわない
@@ -300,6 +302,9 @@ export async function submitTest(
   const assessmentRowId = a.kind === "TREASURE" ? "treasure" : a.id;
 
   return prisma.$transaction(async (tx) => {
+    // loop137: おなじ 子の テストの おくりを 1つずつ（まえは 20秒 こえて「もういちど さいてん」・2つの タブで、まだ コミット されて いない
+    // 1回めが 見えず、「はじめての ごうかく」の ごほうび・ボスの レア券が 2回 出た）。この あとの よみは 1回めの コミットを 見る
+    await lockLearnerRow(tx, userId);
     // 改善ループ 54: ごうかくずみの まとめ・ボスを もういちど → もう クリアした レッスンを「ひらいた！」と いわない・そこへ すすめない
     const opens = async (ok: boolean) =>
       ok && a.unlocksLesson != null && (await tx.lessonProgress.count({ where: { userId, lessonNo: a.unlocksLesson, status: "COMPLETED" } })) === 0 ? a.unlocksLesson : null;
@@ -346,6 +351,13 @@ export async function submitTest(
     // 改善ループ 89: まえに ごうかくして いた（つぎの レッスンは もう ひらいて いる）→ 画面で「ひらいた！」と いわない
     return { ok: true as const, score, passed, passRate: a.passRate, feedback, reward, streakReward, unlocksLesson: await opens(passed), alreadyPassed: prevAttempts.some((p) => p.passed) };
   });
+}
+
+/** loop137: その 子の User 行を トランザクションの おわりまで ロック（Postgres の FOR UPDATE）。raw の ない テスト用の DB では なにも しない */
+export async function lockLearnerRow(tx: unknown, userId: string): Promise<void> {
+  const db = tx as { $queryRaw?: (s: TemplateStringsArray, ...v: unknown[]) => Promise<unknown> };
+  if (typeof db.$queryRaw !== "function") return;
+  await (db as { $queryRaw: (s: TemplateStringsArray, ...v: unknown[]) => Promise<unknown> }).$queryRaw`SELECT id FROM "User" WHERE id = ${userId} FOR UPDATE`;
 }
 
 /** さいごの 受けた きろくが、いま おくられた こたえと ぜんぶ おなじ（問題・こたえ・かかった 時間）なら それ */
