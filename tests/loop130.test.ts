@@ -39,7 +39,7 @@ describe("3. すぎた 月の 連続日数", () => {
     expect(streakAsOf({ streakDays: 40, lastStudyDate: "2027-01-28" }, [], "2027-01-31")).toBe(0);
   });
   it("レポートは streakAsOf を つかい、LINE も 月の おわりで つくる", () => {
-    expect(src("src/lib/report/monthlyReport.ts")).toMatch(/streakDays: streakAsOf\(child, \[/);
+    expect(src("src/lib/report/monthlyReport.ts")).toMatch(/streakDays: streakAsOf\(child, allStudyDays, localDate\(now\)\)/); // loop135: 最長と おなじ 日の リスト
     const s = src("src/lib/services/monthlyDeliveryService.ts");
     // ループ 131: 作成日（4つめ）も わたす
     expect(s).toMatch(/buildReportForChild\(child\.id, month, reportAsOf\(month, now\), now\)/);

@@ -209,7 +209,7 @@ describe("プランの 状態", () => {
   });
   it("文言は 日本時間の 日付", () => {
     expect(A.formatDateJa(new Date("2027-01-23T16:00:00Z"))).toBe("2027年1月24日");
-    expect(A.planLabelJa({ kind: "trial", endsAt: new Date("2027-01-23T16:00:00Z"), daysLeft: 4, subscribed: false })).toContain("2027年1月24日まで");
+    expect(A.planLabelJa({ kind: "trial", endsAt: new Date("2027-01-23T16:00:00Z"), daysLeft: 4, subscribed: false })).toContain("2027年1月24日 01:00まで"); // loop135: 時刻まで
     expect(A.planLabelJa({ kind: "free" })).toContain("料金はかかっていません");
   });
 });
