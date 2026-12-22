@@ -5,6 +5,7 @@
  *  3. TPR の 見出しと 問題の「めいれい」→「えいご」
  *  4. カタカナ だけの こたえ（class → クラス）は、ほかの 選択肢にも カタカナの ことばを まぜる（音の まま えらべない）
  *  5. マップの「ここ！」: さいきんの ふくしゅうクエスト 5つの うち いちばん あたらしい もの
+ *  7. スピードリスニングの「1.2ばいそく」: 3・4年の 子は ことば（はやい／ゆっくり）
  *  6. 3〜6年の 子は 図鑑の カード・ワールド名・ビリモの ことばも 学校で ならった 漢字だけ（まえは かなか 漢字かの 2つ だけ）
  */
 import { describe, expect, it } from "vitest";
@@ -22,6 +23,7 @@ import { elementOf, MONSTERS } from "@/lib/game/monsters";
 import { worldName, worldNameFor } from "@/lib/game/worlds";
 import { companionLine, summonedLine } from "@/lib/game/companion";
 import { SKILLS, type MemoryState } from "@/lib/domain/types";
+import { speedLabel } from "@/lib/curriculum/speedLabel";
 
 const now = new Date("2026-12-22T03:00:00Z");
 
@@ -88,6 +90,20 @@ describe("4. カタカナ だけの こたえ には カタカナの ことば�
     }
     expect(total).toBeGreaterThan(50);
     expect(alone / total).toBeLessThan(0.05);
+  });
+});
+
+describe("7. スピードリスニングの はやさ: 3・4年は ことばで（ループ 126 で 漢字の 子に なり「1.2ばいそく」に もどって いた）", () => {
+  it("学年で きめる", () => {
+    expect(speedLabel(1.2, false, 3)).toBe("はやい");
+    expect(speedLabel(0.8, false, 4)).toBe("ゆっくり");
+    expect(speedLabel(1.2, false, 5)).toBe("1.2ばいそく");
+    expect(speedLabel(1.2, false, null)).toBe("1.2ばいそく"); // おためしの L401〜
+    expect(speedLabel(1, true, null)).toBe("ふつうの はやさ");
+  });
+  it("レッスンと テストの 画面が 学年を わたす", () => {
+    expect(readFileSync("src/components/test/QuestionView.tsx", "utf8")).toContain("speedLabel(q.playbackRate, kana, schoolGrade)");
+    expect(readFileSync("src/components/lesson/LessonSteps.tsx", "utf8")).toContain("speedLabel(round.rate, kana, schoolGrade)");
   });
 });
 

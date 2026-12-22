@@ -15,7 +15,7 @@ import type { Page } from "playwright";
 import { chromium } from "./lib/browserLaunch";
 import sharp from "sharp";
 import { hashSecret } from "@/lib/auth/password";
-import { ASSESSMENTS, getLesson } from "@/lib/curriculum";
+import { ASSESSMENTS, getLesson, itemsInRange } from "@/lib/curriculum";
 import { buildLessonFlow } from "@/lib/curriculum/questions";
 import { FAKE_MEDIA, callLog, playLesson } from "./lib/e2eRobot";
 import { lessonOracle } from "./lib/prodRobot";
@@ -48,6 +48,30 @@ const KIDS = [
 ].filter((k) => argOf("kids", "mid1,mid4,mid6")!.split(",").includes(k.key));
 const day = (off: number) => new Date(Date.now() + off * 86_400_000).toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
 let failures = 0;
+/** --no-memory: いままでの ように きおく なし（はじめて ログインした ような ステータス） */
+const NO_MEMORY = process.argv.includes("--no-memory");
+
+/**
+ * 改善ループ 127: クリアした レッスンの ことばの きおく（ItemMemory）と、さいきん 14 日の こたえ（ItemResponse）。
+ * きまった ばらつき（n で きめる）: 5 つに 1 つは 1 回 まちがえた・ふるい レッスンほど 前に ふくしゅう。
+ * レッスンの 日は lessonProgress と おなじ（2 レッスンで 1 日）。
+ */
+function fakeLearning(userId: string, cleared: number) {
+  const offOf = (lessonNo: number) => -1 - Math.floor((cleared - lessonNo) / 2);
+  const items = itemsInRange(1, cleared);
+  const memories = items.map((it, n) => {
+    const off = offOf(it.lessonNo);
+    const lapses = n % 5 === 0 ? 1 : 0;
+    return { userId, itemId: it.id, stability: 2 + (n % 7) * 3, difficulty: 3 + (n % 5), reviewCount: 2 + (n % 3), lapses,
+      accuracyEwma: lapses ? 0.62 : 0.85 + (n % 3) * 0.05, lastReviewedAt: new Date(Date.now() + Math.max(off, -30) * 86_400_000) };
+  });
+  const responses = items.filter((it) => offOf(it.lessonNo) >= -14).flatMap((it, n) => it.skills.slice(0, 2).map((skill, s) => ({
+    userId, itemId: it.id, skill, questionType: skill === "LISTENING" ? "listen_choose" : skill === "SPEAKING" ? "speak" : "meaning_choose",
+    correct: (n + s) % 6 !== 0, score: skill === "SPEAKING" ? 0.8 : null, responseMs: 1800 + (n % 5) * 400, playbackRate: skill === "LISTENING" ? 1 : null,
+    createdAt: new Date(Date.now() + offOf(it.lessonNo) * 86_400_000),
+  })));
+  return { memories, responses };
+}
 
 async function look(page: Page, base: string, dir: string, url: string, name: string, errors: string[]) {
   const before = errors.length;
@@ -97,6 +121,12 @@ async function main() {
       }) });
       const gates = ASSESSMENTS.filter((a) => (a.kind === "MINI" || a.kind === "BOSS") && a.rangeEnd <= kid.cleared);
       await db.testAttempt.createMany({ data: gates.map((a) => ({ userId: u.id, assessmentId: a.id, source: "NORMAL" as const, score: 0.9, passed: true, isFirstAttempt: true, takenOn: day(-2), createdAt: new Date(Date.now() - 2 * 86_400_000) })) });
+      // 改善ループ 127: ことばの きおくと こたえの きろくも 入れる（まえは ステータス・保護者ページが 0% ばかりで 見られなかった。ループ 125）
+      const { memories, responses } = fakeLearning(u.id, kid.cleared);
+      if (!NO_MEMORY) {
+        for (let at = 0; at < memories.length; at += 2000) await db.itemMemory.createMany({ data: memories.slice(at, at + 2000), skipDuplicates: true });
+        for (let at = 0; at < responses.length; at += 2000) await db.itemResponse.createMany({ data: responses.slice(at, at + 2000) });
+      }
     }
     for (const kid of KIDS) {
       const dir = path.join(OUT, kid.key);

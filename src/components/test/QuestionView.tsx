@@ -13,7 +13,7 @@ import { hasJapanese, KEYBOARD_HINT_JA } from "@/lib/grading/localGrader";
 import { ANSWER_MAX } from "@/lib/domain/clipAnswer";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 import { speedLabel } from "@/lib/curriculum/speedLabel";
-import { useKanaMode } from "@/lib/kana/KanaMode";
+import { useKanaMode, useKanaModeValue } from "@/lib/kana/KanaMode";
 
 export interface AnswerEvent {
   value: string;
@@ -78,6 +78,7 @@ const MAX_LISTEN_MS = 7000;
 export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: PublicQuestion; onAnswer: (a: AnswerEvent) => void; disabled?: boolean; e2eAnswer?: string; reveal?: string }) {
   const shownAt = useRef(performance.now());
   const kana = useKanaMode();
+  const schoolGrade = useKanaModeValue().schoolGrade;
   const [armed, setArmed] = useState(false);
   const [heard, setHeard] = useState(false);
   const [text, setText] = useState("");
@@ -153,7 +154,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
   return (
     <div className="card p-5" {...robot}>
       <p className="text-center font-bold text-[var(--ink-2)]">{q.promptJa}</p>
-      {q.playbackRate && <p className="mt-1 text-center text-xs font-black text-[var(--accent)]">⚡ {speedLabel(q.playbackRate, kana)}</p>}
+      {q.playbackRate && <p className="mt-1 text-center text-xs font-black text-[var(--accent)]">⚡ {speedLabel(q.playbackRate, kana, schoolGrade)}</p>}
       {q.timeLimitMs ? (
         <div className="mx-auto mt-2 h-2 w-full max-w-xs overflow-hidden rounded-full bg-[var(--locked)]">
           <div className="h-full bg-[var(--coin)] transition-[width]" style={{ width: `${Math.max(0, (left / q.timeLimitMs) * 100)}%` }} />
