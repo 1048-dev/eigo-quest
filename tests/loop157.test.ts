@@ -2,7 +2,7 @@
  * 改善ループ 157:
  *  1. ループ 156 で 声だけ なおした ヒント（hiss・these）・こたえの 黒板が クイズと ちがう（L988・L457・L1122）
  *  2. クイズの 黒板で こたえが わかる（L139・L1118・L1161）・へんな 字幕（L452・L784・L287）
- *  3. L1127 ロールプレイの といかけ（Totally! に あう Was it worth it?）
+ *  3. （L1127 は ループ 154 の まま）
  *  4. おわりの「s」の せつめい（うごきの s・class/tennis の s）・soft g・y の はじめ
  *  5. 「いつも」の きまりに みえる ヒント（2つに する・tch・ea・magic e・have・oes）
  */
@@ -57,16 +57,6 @@ describe("1・2. 黒板と 字幕", () => {
     expect(seg(452, 10).subtitleJa).not.toContain("しらべして");
     expect(seg(784, 8).subtitleJa).toContain("きのうから はじまって");
     expect(seg(287, 16).subtitleJa).toBe("「たべてみて！」");
-  });
-});
-
-describe("3. L1127 ロールプレイ", () => {
-  it("といかけが こたえに あう（json と roleplay の ts）", () => {
-    const t = lessons.get(1127)!.conversation!.rolePlay!.turns[3];
-    expect(t.partner.en).toContain("Was it worth it?");
-    expect(t.partner.en).not.toContain("How do you feel");
-    expect(t.answers[0].en).toContain("Totally!");
-    expect(src("scripts/roleplay/world-38.ts")).toContain("You were right. Was it worth it?");
   });
 });
 

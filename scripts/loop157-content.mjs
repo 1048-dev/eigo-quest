@@ -22,9 +22,7 @@ export const OPS = [
   [452, "teacher.segments.10.subtitleJa", "ちずを しらべして、", "ちずを しらべて、"],
   [784, "teacher.segments.8.subtitleJa", "きのう ここから、いままで ずっと。", "きのうから はじまって、いままで ずっと。"],
   [287, "teacher.segments.16.subtitleJa", "「ためしてみて！」", "「たべてみて！」"],
-  // 6. L1127 ロールプレイ: こたえ（Totally! ...）に あう といかけ
-  [1127, "conversation.rolePlay.turns.3.partner.en", "You were right. How do you feel?", "You were right. Was it worth it?"],
-  [1127, "conversation.rolePlay.turns.3.partner.ja", "きみの いう とおり だった。どんな きもち？", "きみの いう とおり だった。きて よかった？"],
+  // 6. L1127 の ロールプレイは ループ 154 の きめごと（と 目標の 文の チェック）の まま
   // 8. soft g を「いつも」と いわない
   [276, "phonics.tipJa", "g は「ジ」の おと。giant、page、gem、cage。go の「グ」と ちがうよ。", "g は「ジ」の おとに なる ことが おおいよ。giant、page、gem、cage。go の「グ」と ちがうよ（get・give・girl は「グ」の まま）。"],
   [278, "phonics.tipJa", "gi・gy の g も「ジ」。", "gi・gy の g も「ジ」に なる ことが おおいよ（girl・give は「グ」）。"],
@@ -33,7 +31,7 @@ export const OPS = [
   [347, "phonics.tipJa", "g の あとに e・i・y で「ジ」。", "g の あとに e・i・y で「ジ」に なる ことが おおいよ。"],
   // 9. 「いつも」の きまりに みえる ヒント（2つに する・tch）
   [313, "phonics.tipJa", "みじかい ぼいんの ことばは、さいごの もじを 2つに して -er。", "swim・run の ように「みじかい ぼいん 1つ ＋ もじ 1つ」で おわる ことばは、さいごの もじを 2つに して -er（help → helper は そのまま）。"],
-  [318, "phonics.tipJa", "big や hot みたいな みじかい ことばは もじを 2つに して -est。", "big や hot みたいに「みじかい ぼいん 1つ ＋ もじ 1つ」で おわる ことばは もじを 2つに して -est（tall → tallest は そのまま）。"],
+  [318, "phonics.tipJa", "big や hot みたいに「みじかい ぼいん 1つ ＋ もじ 1つ」で おわる ことばは もじを 2つに して -est（tall → tallest は そのまま）。", "big や hot みたいな みじかい ことばは もじを 2つに して -est（「みじかい ぼいん 1つ ＋ もじ 1つ」で おわる とき。tall → tallest は そのまま）。"],
   [376, "phonics.tipJa", "の すぐ あとの「チ」は tch と かくよ。", "の すぐ あとの「チ」は tch と かく ことが おおいよ（much・rich・which は ch）。"],
   [380, "phonics.tipJa", "みじかい ぼいんの すぐ あと なら tch（", "みじかい ぼいんの すぐ あと なら tch が おおい（"],
   [388, "phonics.tipJa", "みじかい ぼいんの すぐ あとの「チ」は tch（", "みじかい ぼいんの すぐ あとの「チ」は tch が おおい（"],
