@@ -64,7 +64,10 @@ export function inMonth(day: string | null | undefined, month: string): boolean 
  */
 export function reportAsOf(month: string, now: Date): Date {
   if (month >= monthOf(now)) return now;
-  const end = new Date(`${monthDayRange(month).lte}T23:59:59+09:00`);
+  // monthDayRange の lte は いつも 31日（文字の くらべ 用）なので、ほんとうの さいごの 日を だす
+  const [y, m] = month.split("-").map(Number);
+  const last = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  const end = new Date(`${month}-${String(last).padStart(2, "0")}T23:59:59+09:00`);
   return Number.isNaN(end.getTime()) || end > now ? now : end;
 }
 
