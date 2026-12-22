@@ -285,7 +285,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
 
         <div className="card p-4">
           <p className="mb-2 font-black">👪 {k("おうちの方へ", "おうちの かたへ")}</p>
-          <YearlyResultCard result={r} growth={outcome.growth} />
+          <YearlyResultCard result={r} growth={outcome.growth} previousExists={state.history.some((h) => h.takenOn !== r.takenOn)} />
         </div>
 
         <div className="card space-y-3 p-4 text-sm">

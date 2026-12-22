@@ -30,7 +30,8 @@ export interface YearlyResultView {
 
 const signed = (n: number) => (n > 0 ? `+${n}` : n < 0 ? `${n}` : "±0");
 
-export function YearlyResultCard({ result, growth, nextOn, heading: headingProp }: { result: YearlyResultView; growth?: YearlyGrowth | null; nextOn?: string | null; heading?: string }) {
+/** previousExists: まえの 結果が あるか（ループ 156: ステージが さがって のびが null の とき「はじめて」と いわない。わからない ときは なにも 出さない） */
+export function YearlyResultCard({ result, growth, nextOn, heading: headingProp, previousExists }: { result: YearlyResultView; growth?: YearlyGrowth | null; nextOn?: string | null; heading?: string; previousExists?: boolean }) {
   const band = result.band as Band;
   // run20 D: 小1・小2 の 子どもの 画面は かな だけ
   const kana = useKanaMode();
@@ -77,9 +78,11 @@ export function YearlyResultCard({ result, growth, nextOn, heading: headingProp 
           </p>
           <p className="mt-0.5 text-[var(--ink-2)]">{k("（ ）の 数字は 技能ごとの ちから スコアの さ。ステージが ちがっても くらべられる 目もりです。", "（ ）の すうじは それぞれの ちから スコアの さ。ステージが ちがっても くらべられる めもりです。")}</p>
         </div>
-      ) : (
+      ) : previousExists ? (
+        <p className="text-xs text-[var(--ink-2)]">{k("まえの 力だめしと ステージが ちがう ので、こんかいは のびを くらべません。", "まえの ちからだめしと ステージが ちがう ので、こんかいは のびを くらべません。")}</p>
+      ) : previousExists === false ? (
         <p className="text-xs text-[var(--ink-2)]">{k("はじめての 力だめしです。来年の 結果と くらべて のびを 表示します。", "はじめての ちからだめしです。らいねんの けっかと くらべて のびを ひょうじ します。")}</p>
-      )}
+      ) : null}
       <p className="text-[11px] leading-relaxed text-[var(--ink-2)]">
         ちから スコア {result.scaled.total}・{result.gradedBy === "ai" ? k("話す・書くは AI が 採点", "はなす・かくは AI が さいてん") : k("話す・書くは かんたんな 自動採点", "はなす・かくは かんたんな じどう さいてん")}。
         {k("推定レベルは このアプリの 力だめしからの めやすで、検定の 合格を 保証するものでは ありません。", "めやすの レベルは この アプリの ちからだめしからの めやすで、けんていの ごうかくを やくそく する ものでは ありません。")}

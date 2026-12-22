@@ -711,7 +711,7 @@
           "swims",
           "reads"
         ],
-        "tipJa": "こえの でる おと（y・n・m・d）の あとの s は「ズ」と にごるよ。plays（プレイズ）、runs（ランズ）、swims（スウィムズ）、reads（リーズ）。のどに てを あてると ふるえるよ。"
+        "tipJa": "こえの でる おと（ぼいん・n・m・d）の あとの s は「ズ」と にごるよ。plays（プレイズ）、runs（ランズ）、swims（スウィムズ）、reads（リーヅ）。のどに てを あてると ふるえるよ。"
       },
       "vocab": [
         {
@@ -8348,7 +8348,9 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "What time does she ～?"
+                "What time ___ she get up?",
+                "do",
+                "does"
               ],
               "emoji": "❓"
             },
@@ -10940,7 +10942,9 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "She works at ～."
+                "She ___ at the bakery.",
+                "work",
+                "works"
               ],
               "emoji": "❓"
             },
@@ -12213,7 +12217,9 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "Who catches ～?"
+                "Who ___ the fish?",
+                "catch",
+                "catches"
               ],
               "emoji": "❓"
             },

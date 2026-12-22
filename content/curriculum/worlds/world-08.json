@@ -14483,7 +14483,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Blend it. プ、アイ、pie! トゥ、アイ、tie! フル、アイ、ス、fries! ビリモの だいすきな もの！ Your turn. Pie, tie, lie, fries.",
+            "say": "Blend it. プ、アイ、pie! トゥ、アイ、tie! フル、アイ、ズ、fries! ビリモの だいすきな もの！ Your turn. Pie, tie, lie, fries.",
             "subtitleJa": "つなげよう。p・ie で pie！ t・ie で tie！ fr・ie・s で fries！ ビリモの だいすきな もの！ あなたの ばん。pie、tie、lie、fries。",
             "subtitleEn": "Blend it. p, ie, pie! t, ie, tie! fr, ie, s, fries! Your turn. Pie, tie, lie, fries.",
             "gesture": "point",
@@ -15118,7 +15118,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Blend it. スク、アイ、ス、skies! フル、アイ、ス、flies! A kite flies in the skies! たこが そらを とぶよ。Your turn. Skies, flies, spies, cries.",
+            "say": "Blend it. スク、アイ、ズ、skies! フル、アイ、ズ、flies! A kite flies in the skies! たこが そらを とぶよ。Your turn. Skies, flies, spies, cries.",
             "subtitleJa": "つなげよう。sk・ie・s で skies！ fl・ie・s で flies！ たこが そらを とぶ！ たこが そらを とぶよ。あなたの ばん。skies、flies、spies、cries。",
             "subtitleEn": "Blend it. sk, ie, s, skies! fl, ie, s, flies! A kite flies in the skies! Your turn. Skies, flies, spies, cries.",
             "gesture": "point",
@@ -15260,7 +15260,9 @@
             "slide": {
               "title": "クイズ",
               "items": [
-                "You can ～."
+                "You ___ see stars at night.",
+                "can",
+                "have"
               ],
               "emoji": "❓"
             },

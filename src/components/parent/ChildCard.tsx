@@ -205,7 +205,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
               )}
               <span className="ml-1 text-xs font-bold text-[var(--sky)]">くわしく見る</span>
             </summary>
-            <div className="mt-2"><YearlyResultCard result={child.yearly.latest} growth={child.yearly.growth} nextOn={child.yearly.nextOn} /></div>
+            <div className="mt-2"><YearlyResultCard result={child.yearly.latest} growth={child.yearly.growth} nextOn={child.yearly.nextOn} previousExists={child.yearly.count > 1} /></div>
           </details>
         ) : (
           <p className="rounded-xl border border-[var(--gold)]/30 bg-black/20 p-2 text-xs text-[var(--ink-2)]">

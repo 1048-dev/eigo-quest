@@ -470,8 +470,8 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Yes. We made a thank-you card for you!", "はい。おれいの カードを つくったんです！", "A thank-you card? How lovely!", "おれいの カード？ うれしい！"],
     ]),
     T("What does your card say?", "カードには なんて かいて あるの？", [
-      ["Thank you for your help. That's very kind of you.", "たすけて くれて ありがとう。とても しんせつ ですね。", "Oh, thank you! That makes me so happy.", "まあ、ありがとう！ とても うれしいわ。"],
-      ["It's from Ms. Emma. Thank you for finding my passport.", "エマせんせい からです。「パスポートを みつけて くれて ありがとう。」", "You're welcome. It was my pleasure.", "どういたしまして。おやくに たてて うれしいわ。"],
+      ["Thank you for your help. That's very kind of you.", "たすけて くれて ありがとう。とても しんせつ ですね。", "Oh, thank you! That makes me so happy.", "まあ、ありがとう！ とても うれしいです。"],
+      ["It's from Ms. Emma. Thank you for finding my passport.", "エマせんせい からです。「パスポートを みつけて くれて ありがとう。」", "You're welcome. It was my pleasure.", "どういたしまして。おやくに たてて うれしいです。"],
     ]),
     T("Now let's switch! You're Mr. Lee, and I'm the guest. Thank you for finding my passport!", "こんどは こうたい！ きみが リーさんで、わたしが おきゃくさん。パスポートを みつけて くれて ありがとう！", [
       ["You're welcome. It was my pleasure.", "どういたしまして。おやくに たてて うれしい です。", "You're the best!", "さいこう！"],

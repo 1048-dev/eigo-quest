@@ -8,6 +8,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { VerifyPinResponseSchema } from "@/lib/api/contracts";
 import { codeOf, isAccountOffline, sendJson } from "@/lib/auth/client";
+import { useK } from "@/lib/kana/KanaMode";
 
 const KEYS = ["1", "2", "3", "4", "5", "6", "7", "8", "9"];
 
@@ -90,6 +91,8 @@ export function PinPad({ onUnlocked, onNotLoggedIn, showForgot = true }: { onUnl
 }
 
 export function PinDialog({ open, onClose, onUnlocked, onNotLoggedIn }: { open: boolean; onClose: () => void; onUnlocked: () => void; onNotLoggedIn?: () => void }) {
+  // loop156: 見出しも 1・2年の 子に よめる ように（下の 説明は おうちの方 むけ の まま）
+  const k = useK();
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") onClose(); };
@@ -100,7 +103,7 @@ export function PinDialog({ open, onClose, onUnlocked, onNotLoggedIn }: { open: 
   return (
     <div className="fixed inset-0 z-50 grid place-items-center bg-black/70 p-4 backdrop-blur-sm" onClick={onClose}>
       <div role="dialog" aria-modal="true" aria-labelledby="pin-title" className="card rpg-rivets w-full max-w-sm p-5" onClick={(e) => e.stopPropagation()}>
-        <h2 id="pin-title" className="rpg-title text-center text-lg">おうちの方の 暗証番号</h2>
+        <h2 id="pin-title" className="rpg-title text-center text-lg">{k("おうちの方の 暗証番号", "おうちの かたの あんしょう ばんごう")}</h2>
         {/* loop155: 1・2年の 子が おしても よめる ひとこと（ゲートの 画面・ごいけんの まどと おなじ） */}
         <p className="mt-1 text-center text-sm font-bold" data-testid="pin-kid-note">おうちの ひとに わたしてね</p>
         <p className="mb-3 mt-1 text-center text-xs text-[var(--ink-2)]">保護者の方が 4けたの暗証番号を入力してください。</p>

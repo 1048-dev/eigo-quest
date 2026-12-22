@@ -167,7 +167,7 @@ export function y3Sound(word: string): Y3Sound | null {
 }
 
 export const Y3_WHY: Record<Y3Sound, string> = {
-  "イェ": "ことばの はじめの y は「イェ」（yes の y）。",
+  "イェ": "ことばの はじめの y は「イェ」（yes の y）。yard の「ヤ」・yawn の「ヨ」の ように、つぎの おとに すべる おとだよ。",
   "イー": "happy の ように、y の ほかにも a・i・u・e・o が ある ことばの おわりの y は「イー」。",
   "アイ": "fly の ように、y の ほかに a・i・u・e・o が ない ことばの おわりの y は「アイ」。",
 };
