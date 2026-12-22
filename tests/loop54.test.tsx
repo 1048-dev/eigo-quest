@@ -55,14 +55,15 @@ describe("レッスンの おさらい", () => {
     const result = LessonCompleteResponseSchema.parse(await res.json());
     return renderToStaticMarkup(<LessonPlayer data={offlineLesson(n) as never} offline={false} initial={{ result }} />);
   };
-  it("画面: おさらいは「おさらい できたね」・つぎの レッスンへ。はじめては コイン", async () => {
+  it("画面: おさらいは「おさらい できたね」・マップへ（loop133: つぎの レッスンも おさらい なので さそわない）。はじめては コイン", async () => {
     setup([1, 2, 3, 4, 5, 6], ["mini-1-5"]);
     const again = await screen(5);
     expect(again).toContain("おさらい できたね");
     expect(again).not.toContain("+0");
     expect(again).not.toContain("まとめテストへ");
     expect(again).not.toContain("あしたは「ふくしゅうクエスト」");
-    expect(again).toContain("つぎのレッスンへ");
+    expect(again).not.toContain("つぎのレッスンへ");
+    expect(again).toContain("マップへもどる");
     setup([1, 2, 3, 4], []);
     const first = await screen(5);
     expect(first).not.toContain("おさらい できたね");

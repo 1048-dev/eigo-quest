@@ -89,7 +89,7 @@ describe("6・7・10. 画面の きまり（ソース）", () => {
   it("おさらいは「もって いる シール」・きろくしない おわりは 出さない", () => {
     const s = src("src/components/lesson/LessonPlayer.tsx");
     expect(s).toMatch(/result\.again \? "もって いる シール" : "シールを ゲット！"/);
-    expect(s).toMatch(/sticker && !\(offline && hasAccountMark\(\)\) && \(/);
+    expect(s).toMatch(/sticker && !unsaved && \(/); // loop133: unsaved = offline && hasAccountMark()
   });
   it("ガチャは きろくされたら おためしの ことばを けす", () => {
     expect(src("src/app/gacha/page.tsx")).toMatch(/setOffline\(!!r\.data\.offline\);/);

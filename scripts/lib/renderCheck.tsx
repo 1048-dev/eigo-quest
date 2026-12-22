@@ -233,7 +233,7 @@ export function lessonCases(lessonNo: number): LessonCases {
     where: `${L} クリア`, el: <LessonPlayer data={data} offline initial={{ result: ok }} />,
     expect: [`Lesson ${lessonNo} クリア！`, `+${ok.reward.total}`, ...(ok.reward.coins.length > 1 ? ok.reward.coins.map((c) => `${c.labelJa} +${c.amount}`) : []), "きょうの まとめを みる", gate ? (gate.startsWith("boss-") ? "ボスに いどむ" : "まとめテストへ") : lessonNo < TOTAL_LESSONS ? "つぎのレッスンへ" : "ぜんぶクリア", "こんかいの きろくと コインは のこらないよ"],
   });
-  push({ where: `${L} クリア できない`, el: <LessonPlayer data={data} offline={false} initial={{ result: { ...ok, ok: false, reasonJa: "きょうは ここまでに しよう。" } }} />, expect: ["きょうは ここまでに しよう。", "クイズを もういちど"] });
+  push({ where: `${L} クリア できない`, el: <LessonPlayer data={data} offline={false} initial={{ result: { ...ok, ok: false, reasonJa: "きょうは ここまでに しよう。", code: "QUIZ_LOW" } }} />, expect: ["きょうは ここまでに しよう。", "クイズを もういちど"] }); // loop133: やりなおしは クイズの 点が たりない ときだけ
 
   for (const [si, s] of steps.entries()) {
     const at = `${L} ${si + 1}.${s.kind}`;
