@@ -80,7 +80,7 @@ describe("6. おさらいの「もういちど おくる」", () => {
     expect(again.ok && again.again).toBe(true);
     expect(db.table("user")[0].coins).toBe(coins);
     expect(db.table("itemResponse").length).toBe(1);
-    expect(db.table("itemMemory").find((m: { itemId: string }) => m.itemId === item)?.lapses).toBe(1);
+    expect(db.table("itemMemory").find((m) => m.itemId === item)?.lapses).toBe(1);
   });
   it("まえの おくりが とどいて いない → ふつうに きろく", async () => {
     await completeLesson("c1", 1, { quizScore: 1, logs: [] }, t0);
