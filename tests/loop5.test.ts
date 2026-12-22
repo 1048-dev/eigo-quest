@@ -126,7 +126,8 @@ describe("れんぞく日数", () => {
     const trial = { lessons: { 1: "2026-12-06" }, tests: {}, items: {}, coins: 0, studyDates: ["2026-12-06"] };
     const plan = (last: string) => planTrialMerge({ ...child, lastStudyDate: last }, trial as never, catalog, new Date("2026-12-06T03:00:00Z"), "2026-12-06").streak;
     expect(plan("2026-11-01")).toEqual({ streakDays: 1, longestStreak: 12, lastStudyDate: "2026-12-06" });
-    expect(plan("2026-12-05").streakDays).toBe(12);
+    // loop136: 12/05 まで 12日 ＋ おためしの 12/06 → 13日（まえは 12 の まま で、その 日は もう 数えられなかった）
+    expect(plan("2026-12-05").streakDays).toBe(13);
   });
   it("れんぞくボーナスも 画面に おくる 合計と 一覧に 入る", () => {
     const r = publicReward(mergeRewards(rewardForLesson({ alreadyCompleted: false }), rewardForStreak(30)));
