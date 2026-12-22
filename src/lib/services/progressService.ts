@@ -152,7 +152,7 @@ const RETRY_WINDOW_MS = 6 * 3600_000;
 const DOUBLE_SEND_MS = 60_000;
 
 /** retry: まえに おくったが 返事が とどかなかった。もう きろくずみなら、2回 きろくせず その ときの ごほうびを かえす */
-export async function completeLesson(userId: string, lessonNo: number, input: { quizScore: number; speedListeningBest?: number; logs: AnswerLog[]; conversationFinished?: boolean; retry?: boolean }, now = new Date()) {
+export async function completeLesson(userId: string, lessonNo: number, input: { quizScore: number; speedListeningBest?: number; logs: AnswerLog[]; conversationFinished?: boolean; retry?: boolean; sinceStartMs?: number }, now = new Date()) {
   const { nodes } = await getStageMap(userId, now);
   const guard = canStartLesson(nodes, lessonNo);
   if (!guard.ok) return { ok: false as const, reasonJa: guard.reasonJa };
@@ -171,7 +171,11 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
     const gate = gateTestAfterLesson(lessonNo);
     const gateDone = !!gate && alreadyCompleted && (await tx.testAttempt.count({ where: { userId, assessmentId: gate.id, passed: true, source: "NORMAL" } })) > 0;
     const nextTest = (gate && !gateDone ? gate : reviewQuestFor(lessonNo))?.id;
-    if (alreadyCompleted && prev?.completedAt && now.getTime() - prev.completedAt.getTime() < (input.retry ? RETRY_WINDOW_MS : DOUBLE_SEND_MS)) {
+    // 改善ループ 129: 「もう きろくずみ」は この 回（はじめてから いま まで）に クリアした ときだけ。まえは おさらい（クリアずみの
+    // レッスンを もういちど）を「もういちど おくる」と、6時間 いない なら はじめの クリアの コインを「+N」と 見せ（もらえない）、
+    // おさらいの こたえも 記憶モデルに 入らなかった。sinceStartMs の ない 古い 画面は いままでどおり
+    const thisAttempt = input.sinceStartMs == null || (prev?.completedAt != null && prev.completedAt.getTime() >= now.getTime() - input.sinceStartMs - 5_000);
+    if (alreadyCompleted && prev?.completedAt && thisAttempt && now.getTime() - prev.completedAt.getTime() < (input.retry ? RETRY_WINDOW_MS : DOUBLE_SEND_MS)) {
       const rows = await tx.coinLedger.findMany({ where: { userId, refType: { in: ["lesson", "conversation"] }, refId: `${lessonNo}` }, orderBy: { amount: "desc" }, select: { amount: true, reason: true } });
       return { ok: true as const, reward: rewardFromLessonLedger(rows), streakReward: await sentStreakReward(tx, userId, prev.completedOn ?? today, prev.completedAt), nextTest };
     }

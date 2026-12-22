@@ -165,6 +165,9 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   // 改善ループ 40: よわい 電波で「レッスン クリア！」を 2回 おすと 2回 おくり、あとから 来た「もう クリアずみ・+0」で コインの 数が きえて いた。
   // おくって いる あいだは 2回めを うけない（state は つぎに かくまで かわらない ので ref）・「きろくを おくっているよ…」の 画面に する
   const sending = useRef(false);
+  // 改善ループ 129: この レッスンを はじめた とき（サーバーが「もう きろくずみ」を この 回の ものか みわける）
+  const startedAt = useRef(0);
+  useEffect(() => { startedAt.current = Date.now(); }, []);
   const finish = async (more: AnswerLog[], speedBest: number, conversationFinished = false, opts: { prevLogs?: AnswerLog[]; localOnly?: boolean; retry?: boolean } = {}) => {
     if (sending.current) return;
     sending.current = true;
@@ -175,7 +178,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
     setLogs(all);
     setSaving(true);
     // 「きろくしないで おわる」: サーバーに おくらない
-    const r = opts.localOnly ? null : await apiPost(`/api/lessons/${lesson.lessonNo}/complete`, LessonCompleteResponseSchema, { quizScore, speedListeningBest: speedBest, logs: all.slice(-200), conversationFinished, learnerRef, retry: opts.retry }, { timeoutMs: SAVE_TIMEOUT_MS });
+    const r = opts.localOnly ? null : await apiPost(`/api/lessons/${lesson.lessonNo}/complete`, LessonCompleteResponseSchema, { quizScore, speedListeningBest: speedBest, logs: all.slice(-200), conversationFinished, learnerRef, retry: opts.retry, sinceStartMs: startedAt.current ? Math.min(7 * 24 * 3600_000, Math.max(0, Math.round(Date.now() - startedAt.current))) : undefined }, { timeoutMs: SAVE_TIMEOUT_MS });
     setSaving(false);
     // おためしモード: この ブラウザに だけ クリアを おぼえておく（マップに ✓ と「きょうのまとめ」が 出る）
     // おためしの きろく（あとで 保護者が登録したら 子どもに ひきつげる）: オフラインのときだけ ブラウザに のこす。
@@ -338,7 +341,8 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         ? <EmmaSays items={byIds(s.itemIds)} lessonNo={lesson.lessonNo} actions={Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]))} onDone={next} />
         : <TprDrill items={byIds(s.itemIds)} actions={Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]))} onDone={next} older={older} />)}
       {s.kind === "phonics" && <Phonics focus={s.focus} words={s.words} tipJa={s.tipJa} examples={s.examples} spoken={s.spoken} sounds={s.sounds} onDone={next} />}
-      {s.kind === "school_expressions" && <SchoolExpressions items={byIds(s.itemIds)} testPoints={s.testPoints} mode={s.mode} listen={s.listen} writeItems={byIds(s.wordItemIds)} onDone={next} />}
+      {/* 改善ループ 129: 1・2年の 子（かなモード）は L401 いこうも タイプ しない →「おとで えらぼう」 */}
+      {s.kind === "school_expressions" && <SchoolExpressions items={byIds(s.itemIds)} testPoints={s.testPoints} mode={kanaMode.kana && (s.listen ?? []).length > 0 ? "listen" : s.mode} listen={s.listen} writeItems={byIds(s.wordItemIds)} onDone={next} />}
       {s.kind === "passage" && <PassageReading mode={s.mode} lines={s.lines} questions={s.questions} onDone={next} />}
       {s.kind === "pronunciation" &&<Pronunciation items={byIds(s.itemIds)} onDone={next} />}
       {s.kind === "quiz" && (quizAgain?.ask ? (

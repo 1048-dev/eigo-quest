@@ -17,6 +17,8 @@ const Body = z.object({
   /** 改善ループ 4: はじめた 子の しるし（GET /api/lessons/:n の learnerRef）と「もういちど おくる」 */
   learnerRef: z.string().max(40).optional(),
   retry: z.boolean().optional(),
+  /** 改善ループ 129: この レッスンを はじめてから の ミリ秒（端末の 時計の ずれに よらない）。retry の「もう きろくずみ」を この 回の ものに かぎる */
+  sinceStartMs: z.number().int().nonnegative().max(7 * 24 * 3600_000).optional(),
   logs: z.array(z.object({
     itemId: z.string(),
     skill: z.enum(["SCHOOL_TEST", "PHONICS", "LISTENING", "SPEAKING", "VOCABULARY", "WRITING"]),

@@ -1112,13 +1112,20 @@ function schoolStep(lesson: LessonDef, items: readonly LearningItemDef[]): Extra
   const exprs = items.filter((i) => i.kind === "EXPRESSION");
   const base = { kind: "school_expressions" as const, minutes: 4, itemIds: exprs.map((i) => i.id), testPoints: lesson.school.testPoints };
   const mode = schoolStepMode(lesson.lessonNo);
-  if (mode === "sentence") return { ...base, mode };
+  // 改善ループ 129: かく ステップ（L401〜）にも「おとで えらぼう」を つける。1・2年の 子（学年で きめた かなモード）は
+  // タイプ しない きまり なので、画面が listen に かえる（まえは L401 から「ことばを かいてみよう」の 入力らんが 出て いた）
+  const listen = schoolListenPicks(lesson, exprs);
+  if (mode === "sentence") return { ...base, mode, ...(listen.length ? { listen } : {}) };
   if (mode === "word") {
     const words = items.filter((i) => i.kind === "WORD");
     const core = words.filter((i) => i.schoolCore);
-    return { ...base, mode, wordItemIds: (core.length ? core : words).slice(0, 2).map((i) => i.id) };
+    return { ...base, mode, wordItemIds: (core.length ? core : words).slice(0, 2).map((i) => i.id), ...(listen.length ? { listen } : {}) };
   }
-  // listen: 学校の 重要な 表現（なければ さいしょの 2つ）を、その回と まえの 回の 表現から 3択で
+  return { ...base, mode, listen };
+}
+
+/** 学校の 重要な 表現（なければ さいしょの 3つ）を、その回と まえの 回の 表現から 3択で（「おとで えらぼう」） */
+function schoolListenPicks(lesson: LessonDef, exprs: readonly LearningItemDef[]): ListenPick[] {
   const rng = seededRng(hashSeed(`school-listen:${lesson.lessonNo}`));
   const targets = (exprs.some((e) => e.schoolCore) ? exprs.filter((e) => e.schoolCore) : exprs).slice(0, 3);
   const earlier = itemsInRange(Math.max(1, lesson.lessonNo - 29), lesson.lessonNo - 1).filter((i) => i.kind === "EXPRESSION");
@@ -1128,7 +1135,7 @@ function schoolStep(lesson: LessonDef, items: readonly LearningItemDef[]): Extra
     const options = shuffle([t, ...others], rng).map((o) => ({ id: o.id, text: o.text }));
     return { itemId: t.id, ja: t.ja, answer: t.id, options };
   }).filter((p) => p.options.length >= 2);
-  return { ...base, mode, listen };
+  return listen;
 }
 
 /**
