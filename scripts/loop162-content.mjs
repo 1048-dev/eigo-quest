@@ -69,6 +69,11 @@ export const OPS = [
   [1057, "teacher.segments.18.slide.items", null, ["Ask who wrote it and check a book, too.", "Check your sources!"]],
   [1199, "teacher.segments.18.slide.items", null, ["No, we'll keep reading, singing and talking.", "A new journey begins tomorrow."]],
   [929, "teacher.segments.19.slide.items", null, ["The show had already started.", "We were late!"]],
+  //    黒板の こたえは その セグメントで 先生も いう（unknownSlideItems）
+  ...["say", "subtitleEn"].map((k) => [1057, `teacher.segments.18.${k}`, "It's B! Check...", "It's B! Ask who wrote it and check a book, too. Check..."]),
+  [1057, "teacher.segments.18.subtitleJa", "こたえは B！ じょうほうげんを…", "こたえは B！ だれが かいたか たしかめて、本でも しらべる。じょうほうげんを…"],
+  ...["say", "subtitleEn"].map((k) => [1199, `teacher.segments.18.${k}`, "It's B! A new journey", "It's B! No, we'll keep reading, singing and talking. A new journey"]),
+  [1199, "teacher.segments.18.subtitleJa", "こたえは B！ あした", "こたえは B！ これからも 読んで、うたって、はなす。あした"],
   // 4. L638: ループ 161 の「And I say,」は まちがい（かいわでは キコの ことば）
   ...["say", "subtitleEn"].map((k) => [638, `teacher.segments.7.${k}`, "And I say, But Kai protected it!", "Kiko says, But Kai protected it!"]),
   [638, "teacher.segments.7.subtitleJa", "わたし「でも カイが まもったの！", "キコちゃん「でも カイが まもったの！"],
