@@ -6,6 +6,7 @@ import { getStageMap } from "@/lib/services/progressService";
 import { canStartLesson } from "@/lib/domain/progression";
 import { checkDailyLessonLimit } from "@/lib/services/dailyLimit";
 import { jsonError, jsonOk, withOffline } from "@/lib/api/server";
+import { prisma } from "@/lib/db";
 import { offlineLesson } from "@/lib/offline";
 import type { LessonResponse } from "@/lib/api/contracts";
 
@@ -27,5 +28,7 @@ export const GET = withOffline<{ params: Promise<{ lessonNo: string }> }>("lesso
   // レッスン内クイズは「その場で答え合わせ」するので正解付きで返す（ゲートテストは /api/tests で正解を伏せる）
   // learnerRef: 「つづきから」を ほかの 子（きょうだい）に 出さない ための しるし（User.id を そのまま 見せない）
   const cleared = nodes.some((x) => x.key === `L-${n}` && x.status === "CLEARED");
-  return jsonOk({ learnerRef: learnerRefOf(learner), cleared, lesson, teacher: TEACHER, items: itemsOfLesson(lesson), steps: buildLessonFlow(lesson) } satisfies LessonResponse);
+  // 改善ループ 130: かいわの コインは レッスンごとに 1回（progressService の convKey と おなじ キー）
+  const conversationRewarded = cleared && (await prisma.coinLedger.findUnique({ where: { idempotencyKey: `${userId}:conversation:${n}:CONVERSATION_FINISHED:0` }, select: { id: true } })) != null;
+  return jsonOk({ learnerRef: learnerRefOf(learner), cleared, conversationRewarded, lesson, teacher: TEACHER, items: itemsOfLesson(lesson), steps: buildLessonFlow(lesson) } satisfies LessonResponse);
 }, async (_req, { params }) => offlineLesson(Number((await params).lessonNo)));

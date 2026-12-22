@@ -176,6 +176,28 @@ export function currentStreak(u: { streakDays: number; lastStudyDate: string | n
   return u.lastStudyDate && daysBetween(u.lastStudyDate, today) <= 1 ? u.streakDays : 0;
 }
 
+/**
+ * 改善ループ 130: すぎた 日（asOf）の れんぞく日数。DB の streakDays は いまの 数なので、さいごに べんきょうした 日が
+ * asOf より あとなら つかえない（11月の レポートに 12月の 連続が 出た）→ べんきょうした 日の 一覧から 数えなおす。
+ * asOf の 日か その まえの 日から さかのぼって つづいて いる 日数（currentStreak と おなじ「きのう まで OK」）。
+ */
+export function streakAsOf(
+  u: { streakDays: number; lastStudyDate: string | null },
+  studyDays: Iterable<string>,
+  asOf: string,
+): number {
+  if (!u.lastStudyDate || u.lastStudyDate <= asOf) return currentStreak(u, asOf);
+  const days = new Set([...studyDays].filter((d) => d <= asOf));
+  const prev = (d: string) => new Date(Date.parse(d + "T00:00:00Z") - 86_400_000).toISOString().slice(0, 10);
+  let d = days.has(asOf) ? asOf : prev(asOf);
+  let n = 0;
+  while (days.has(d)) {
+    n++;
+    d = prev(d);
+  }
+  return n;
+}
+
 /** 連続日数の更新（同日2回目は変化なし、1日空いたらリセット） */
 export function nextStreak(prev: { streakDays: number; lastStudyDate: string | null }, today: string, daysBetween: (a: string, b: string) => number): number {
   if (!prev.lastStudyDate) return 1;

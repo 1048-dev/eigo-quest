@@ -32,6 +32,7 @@ import { useKanaModeValue } from "@/lib/kana/KanaMode";
 import { KANA_MAX_LESSON, teacherNameKana } from "@/lib/kana";
 import { pickForGrade } from "@/lib/kana/gradeKanji";
 import type { TeacherPlace } from "@/components/teacher/VirtualClassroom";
+import type { ConversationVariant } from "@/components/lesson/ConversationStep";
 import { EmmaSays, FindPictures, hintKeyFor, MysteryCards, QuizShowRun, StepHint } from "@/components/lesson/LessonGames";
 import { EmmaBust } from "@/components/lesson/EmmaReact";
 import { useKeepAwake } from "@/lib/device/away";
@@ -52,6 +53,8 @@ const loadConversation = () => retryImport(() => import("@/components/lesson/Con
 if (typeof window !== "undefined") setTimeout(() => void loadConversation().catch(() => undefined), 3000);
 const ConversationLoading = () => <div className="card p-6 text-center text-sm font-bold text-[var(--ink-2)]" data-testid="conversation-loading">💬 おしゃべりの じゅんびを しているよ…</div>;
 const ConversationStep = dynamic(() => loadConversation().then((m) => m.ConversationStep), { ssr: false, loading: ConversationLoading });
+/** 改善ループ 130: おさらいで かいわの コインを もう もらった レッスン → 「🪙+5」と いわない（サーバーは 0 なのに 2 回 やくそく して いた） */
+const REVIEW_CONVERSATION: ConversationVariant = { coinNote: null, doneText: "かいわ クリア！" };
 
 /** 改善ループ 22: つぎの ステップの ことばを とりはじめるまで */
 const AHEAD_WORDS_DELAY_MS = 5000;
@@ -360,7 +363,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         // さいごの「かいわ」ステップがあれば そこへ。なければ ここで完了
         if (steps[step + 1]?.kind === "conversation") { setSpeedBest(best); next(l); } else void finish(l, best);
       }} />}
-      {s.kind === "conversation" && <ConversationStep lessonNo={lesson.lessonNo} conversation={lesson.conversation} character={s.character} maxTurns={s.maxTurns} items={items} onDone={(l, finished) => void finish(l, speedBest, finished)} />}
+      {s.kind === "conversation" && <ConversationStep lessonNo={lesson.lessonNo} conversation={lesson.conversation} character={s.character} maxTurns={s.maxTurns} items={items} variant={data.conversationRewarded ? REVIEW_CONVERSATION : undefined} onDone={(l, finished) => void finish(l, speedBest, finished)} />}
       {/* 先生の 授業は 字幕の ところに ボタンが あるので、それ以外の ステップに だけ おく */}
       {(s.kind !== "teacher_video" || !!s.videoUrl) && (
         <div className="text-center">

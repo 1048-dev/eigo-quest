@@ -10,6 +10,7 @@ import type { PassageLine, PassageMode, PassageQuestion } from "@/lib/curriculum
 import { canPicture } from "@/lib/curriculum/emoji";
 import { focusExampleWord, focusLabel, phonicsWordClass } from "@/lib/curriculum/phonicsButtons";
 import { EmmaReact, EmmaReactPreload } from "@/components/lesson/EmmaReact";
+import { useTapGuard } from "@/lib/device/tapGuard";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { playItemAudio, prefetchSpeech, speak, stopSpeech } from "@/lib/speech/tts";
 import { QuestionView, type AnswerEvent } from "@/components/test/QuestionView";
@@ -67,7 +68,8 @@ export function Flashcards({ items, onDone, initial, older = false }: { items: L
   const [i, setI] = useState(initial?.index ?? 0);
   const [flipped, setFlipped] = useState(initial?.flipped ?? false);
   const it = items[i];
-  const next = () => (i + 1 < items.length ? (setI(i + 1), setFlipped(false)) : onDone());
+  const guard = useTapGuard();
+  const next = () => guard(() => (i + 1 < items.length ? (setI(i + 1), setFlipped(false)) : onDone()));
   // run15: カードが 出たら まず 声で きく（字が よめなくても 絵 ＋ 声で わかる）
   useEffect(() => {
     const card = items[i];
@@ -100,6 +102,7 @@ export function Flashcards({ items, onDone, initial, older = false }: { items: L
 /** older（run19 P9・5・6年）: 1まわり だけ・文を 大きく 絵は 小さく・「Listen and do」 */
 export function TprDrill({ items, actions, onDone, initial, older = false }: { items: LearningItemDef[]; actions: Record<string, string>; onDone: Done; initial?: { round?: number }; older?: boolean }) {
   const [round, setRound] = useState(initial?.round ?? 0);
+  const guard = useTapGuard();
   const order = older ? items : [...items, ...items].slice(0, Math.max(4, items.length * 2));
   const it = order[round];
   // 改善ループ 7:「きいて うごこう」なのに、🔊 を おすまで 声が なかった（まだ 字が よめない 子は うごけない）→ カードと おなじく 自分から
@@ -122,7 +125,7 @@ export function TprDrill({ items, actions, onDone, initial, older = false }: { i
       <p className="mt-2 text-[var(--ink-2)]">{it.ja} — {actions[it.text]}</p>
       <div className="mt-5 flex gap-3">
         <button className="btn flex-1 bg-[var(--surface)]" onClick={() => playItemAudio(audioKeyOf(it.id), it.text)}>🔊 きく</button>
-        <button className="btn btn-primary flex-1" onClick={() => setRound(round + 1)}>できた！</button>
+        <button className="btn btn-primary flex-1" onClick={() => guard(() => setRound(round + 1))}>できた！</button>
       </div>
     </div>
   );

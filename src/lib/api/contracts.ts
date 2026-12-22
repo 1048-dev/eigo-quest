@@ -288,6 +288,8 @@ export const LessonResponseSchema = z.object({
   learnerRef: z.string().optional().catch(undefined),
   /** 改善ループ 27: もう クリアして いる（おさらい） */
   cleared: z.boolean().optional().catch(undefined),
+  /** 改善ループ 130: この レッスンの かいわの コイン（+5）は もう もらった（おさらいで「+5」と いわない） */
+  conversationRewarded: z.boolean().optional().catch(undefined),
   lesson: nullable(LessonSchema),
   teacher: z.object({ name: str("Ms. Emma"), nameJa: str("エマ先生") }).catch({ name: "Ms. Emma", nameJa: "エマ先生" }),
   items: safeArray(LearningItemSchema),

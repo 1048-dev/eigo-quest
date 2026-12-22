@@ -179,6 +179,20 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
       const rows = await tx.coinLedger.findMany({ where: { userId, refType: { in: ["lesson", "conversation"] }, refId: `${lessonNo}` }, orderBy: { amount: "desc" }, select: { amount: true, reason: true } });
       return { ok: true as const, reward: rewardFromLessonLedger(rows), streakReward: await sentStreakReward(tx, userId, prev.completedOn ?? today, prev.completedAt), nextTest };
     }
+    // 改善ループ 130: おさらいの「もういちど おくる」で、まえの おくりが じつは とどいて いた（completedAt は はじめの クリアの まま
+    // なので 上では わからない）→ この 回の こたえが もう ある なら 2回 きろくしない（まちがいを 2回 かぞえて 記憶が 2ばい へった）。
+    // ごほうびは この 回に もらった ぶん（かいわの +5 など）を かえす
+    if (alreadyCompleted && input.retry && input.sinceStartMs != null && input.logs.length > 0) {
+      const start = new Date(now.getTime() - input.sinceStartMs - 5_000);
+      const sent = await tx.itemResponse.findFirst({
+        where: { userId, attemptId: null, itemId: { in: [...new Set(input.logs.map((l) => l.itemId))] }, createdAt: { gte: start, lt: now } },
+        orderBy: { createdAt: "desc" }, select: { createdAt: true },
+      });
+      if (sent) {
+        const rows = await tx.coinLedger.findMany({ where: { userId, refType: { in: ["lesson", "conversation"] }, refId: `${lessonNo}`, createdAt: { gte: start } }, orderBy: { amount: "desc" }, select: { amount: true, reason: true } });
+        return { ok: true as const, reward: rewardFromLessonLedger(rows), streakReward: await sentStreakReward(tx, userId, localDate(sent.createdAt), sent.createdAt), nextTest, again: true };
+      }
+    }
     // 今日これまでに完了した新しいレッスン数（今回を含まない）→ 1日の回数でコインが変わる
     const completedTodayBefore = alreadyCompleted ? 0 : await tx.lessonProgress.count({ where: { userId, status: "COMPLETED", completedOn: today } });
     await tx.lessonProgress.upsert({
@@ -417,9 +431,11 @@ export async function computeUserMastery(userId: string, now = new Date()) {
   const [memories, { completedLessons }, recent] = await Promise.all([
     loadMemories(userId),
     loadProgress(userId),
-    prisma.itemResponse.findMany({ where: { userId, createdAt: { gte: since } }, orderBy: { createdAt: "desc" }, take: 500 }),
+    // 改善ループ 130: now より あとの こたえは 入れない（すぎた 月の レポートに その あとの こたえが まざって いた）
+    prisma.itemResponse.findMany({ where: { userId, createdAt: { gte: since, lte: now } }, orderBy: { createdAt: "desc" }, take: 500 }),
   ]);
-  const introduced = ALL_ITEMS.filter((i) => completedLessons.has(i.lessonNo));
+  const asOfDay = localDate(now);
+  const introduced = ALL_ITEMS.filter((i) => { const d = completedLessons.get(i.lessonNo); return d != null && d <= asOfDay; });
   const result = computeMastery({
     introducedItems: introduced,
     totalItemCount: ALL_ITEMS.length,

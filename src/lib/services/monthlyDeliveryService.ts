@@ -19,7 +19,7 @@ import { prisma } from "@/lib/db";
 import { hashToken, isWellFormedToken, newToken } from "@/lib/auth/session";
 import { localDate } from "@/lib/domain/dates";
 import { acquireLock } from "@/lib/auth/rateLimit";
-import { buildMonthlyReport, monthDayRange, monthOf, previousMonth, type MonthlyReport, type ReportSummary } from "@/lib/report/monthlyReport";
+import { buildMonthlyReport, monthDayRange, monthOf, previousMonth, reportAsOf, type MonthlyReport, type ReportSummary } from "@/lib/report/monthlyReport";
 import { renderReportPdf, type ReportRenderer } from "@/lib/report/pdf";
 import { staticWorkbook, workbookFor, workbookPackFromPath, workbookUrl, type WorksheetProvider } from "@/lib/report/workbooks";
 import { isValidKey } from "@/lib/storage/types";
@@ -64,6 +64,8 @@ export function outboxDir(env: Record<string, string | undefined> = process.env)
 // ---------------------------------------------------------------------------
 // レポートの材料を集める
 // ---------------------------------------------------------------------------
+const shiftDay = (day: string, add: number) => new Date(Date.parse(`${day}T00:00:00Z`) + add * 86_400_000).toISOString().slice(0, 10);
+
 export async function buildReportForChild(childId: string, month: string, now = new Date()): Promise<MonthlyReport | null> {
   const child = await prisma.user.findUnique({
     where: { id: childId },
@@ -75,7 +77,8 @@ export async function buildReportForChild(childId: string, month: string, now = 
     computeUserMastery(childId, now),
     loadLearnedWords(childId),
     prisma.testAttempt.findMany({ where: { userId: childId, takenOn: monthDayRange(month) }, select: { assessmentId: true, passed: true, takenOn: true, source: true } }),
-    loadLessonDays(childId, `${month}-01`, today),
+    // 改善ループ 130: すぎた 月の 連続日数は べんきょうした 日から 数えなおす（その 月の まえからの 連続も 120日 まで 見る）
+    loadLessonDays(childId, child.lastStudyDate && child.lastStudyDate > today ? shiftDay(`${month}-01`, -120) : `${month}-01`, today),
   ]);
   // 改善ループ 43: now より あとの きろくは 入れない。まえは リンクを 20日 あとに ひらくと、その日までの レッスンで 作られ、
   // ページの 数・いっしょに とどいた ワークブックの 番号と PDF が ちがって いた
@@ -96,7 +99,8 @@ interface PreparedPackage {
 async function preparePackage(
   parentId: string, child: { id: string }, month: string, trigger: "MONTHLY" | "MANUAL", batchId: string, now: Date, deps: DeliveryDeps,
 ): Promise<PreparedPackage | null> {
-  const report = await buildReportForChild(child.id, month, now);
+  // 改善ループ 130: 1日の 朝（とどかなければ 2・3日）に つくっても、その 月の おわり までの きろく（保護者ページの PDF と おなじ 数）
+  const report = await buildReportForChild(child.id, month, reportAsOf(month, now));
   if (!report) return null;
   // レポートの PDF は ここでは 作らない・置かない（リンクを ひらいた ときに 作る。バイト数は わからない ので 0）
   const files: DeliveryFile[] = [
@@ -477,7 +481,7 @@ function savedNumbers(s: ReportSummary | null): Partial<ReportSummary> {
 export async function renderDeliveryReport(view: DeliveryView, deps: Pick<DeliveryDeps, "renderReport"> = {}): Promise<Uint8Array | null> {
   const child = await prisma.user.findUnique({ where: { id: view.childId }, select: { parentId: true } });
   if (!child || child.parentId !== view.parentId) return null;
-  const report = await buildReportForChild(view.childId, view.month, view.createdAt);
+  const report = await buildReportForChild(view.childId, view.month, reportAsOf(view.month, view.createdAt));
   if (!report) return null;
   // 送った ときに のこした 数（連続日数・思い出せる 割合 など、あとから 計算しなおせない もの）は それを つかう
   return (await (deps.renderReport ?? renderReportPdf)({ ...report, ...savedNumbers(view.summary) })).bytes;

@@ -14,7 +14,7 @@
 import { getItem, getLesson, TOTAL_LESSONS } from "@/lib/curriculum";
 import { levelOfLesson, monthPackOfLesson, schoolGradeCompleted, stageDef, stageOfLesson, type MonthPack } from "@/lib/curriculum/stages";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
-import { currentStreak } from "@/lib/domain/coins";
+import { streakAsOf } from "@/lib/domain/coins";
 import { daysBetween, localDate } from "@/lib/domain/dates";
 import { SKILL_LABELS_JA, weakSkillsOf, type MasteryResult } from "@/lib/domain/mastery";
 import { SKILLS, type Skill } from "@/lib/domain/types";
@@ -221,7 +221,8 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
     lessonsThisMonth: lessonDays.length,
     studyDaysThisMonth: studyDays.size,
     testsPassedThisMonth: countPassedTests(monthAttempts),
-    streakDays: currentStreak(child, localDate(now)),
+    // 改善ループ 130: すぎた 月（さいごに べんきょうした 日が now より あと）は いまの 連続で なく その 日までの 連続
+    streakDays: streakAsOf(child, [...completedLessons.values(), ...attempts.map((a) => a.takenOn), ...(input.lessonDays ?? [])], localDate(now)),
     longestStreak: child.longestStreak,
     overall: mastery.overall,
     lessonsDone,
