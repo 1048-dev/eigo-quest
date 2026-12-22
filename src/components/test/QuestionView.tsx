@@ -14,6 +14,7 @@ import { ANSWER_MAX } from "@/lib/domain/clipAnswer";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 import { speedLabel } from "@/lib/curriculum/speedLabel";
 import { useKanaMode, useKanaModeValue } from "@/lib/kana/KanaMode";
+import { choiceLabelForChild, promptJaForChild } from "@/lib/kana/gradeKanji";
 
 export interface AnswerEvent {
   value: string;
@@ -85,7 +86,9 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
   const [left, setLeft] = useState(q.timeLimitMs ?? 0);
   /** 時間切れに なった（E2E の ロボットが「おそかった」と わかる ため。data-e2e-timedout） */
   const [timedOut, setTimedOut] = useState(false);
-  const sizeOf = choiceSetClass((q.choices ?? []).map((c) => c.label));
+  // loop139: かなモードの 子には 漢字の ある うごきの 選択肢を 絵だけ・問題文を かなで（見せる 文字だけ。こたえの id は おなじ）
+  const shown = (label: string) => choiceLabelForChild(label, q.type, kana);
+  const sizeOf = choiceSetClass((q.choices ?? []).map((c) => shown(c.label)));
   const elapsed = () => Math.round(performance.now() - shownAt.current);
   const [kanaHint, setKanaHint] = useState(false);
   // 改善ループ 7: 電話・ほかの アプリで 画面が かくれた あいだは 時計も 声も とめ、もどったら 声から やりなおす
@@ -153,7 +156,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
   const robot = process.env.E2E === "1" && e2eAnswer !== undefined ? { "data-e2e-answer": e2eAnswer, "data-e2e-type": q.type, "data-e2e-timedout": timedOut ? "1" : "0" } : undefined;
   return (
     <div className="card p-5" {...robot}>
-      <p className="text-center font-bold text-[var(--ink-2)]">{q.promptJa}</p>
+      <p className="text-center font-bold text-[var(--ink-2)]">{promptJaForChild(q.promptJa, kana)}</p>
       {q.playbackRate && <p className="mt-1 text-center text-xs font-black text-[var(--accent)]">⚡ {speedLabel(q.playbackRate, kana, schoolGrade)}</p>}
       {q.timeLimitMs ? (
         <div className="mx-auto mt-2 h-2 w-full max-w-xs overflow-hidden rounded-full bg-[var(--locked)]">
@@ -176,8 +179,8 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
           {q.choices.map((c) => {
             const pick = (
               <button key={c.id} disabled={disabled} onClick={() => onAnswer({ value: c.id, responseMs: elapsed() })} {...(process.env.E2E === "1" && c.id === e2eAnswer ? { "data-e2e-correct": "1" } : {})}
-                className={`card min-h-20 w-full border-2 border-transparent px-2 py-3 font-black hover:border-[var(--accent)] ${c.id === reveal ? "outline outline-4 outline-[var(--ok)]" : "disabled:opacity-60"} ${sizeOf(c.label)} ${c.audio ? "h-full pb-14" : ""}`}>
-                {c.label}
+                className={`card min-h-20 w-full border-2 border-transparent px-2 py-3 font-black hover:border-[var(--accent)] ${c.id === reveal ? "outline outline-4 outline-[var(--ok)]" : "disabled:opacity-60"} ${sizeOf(shown(c.label))} ${c.audio ? "h-full pb-14" : ""}`}>
+                {shown(c.label)}
               </button>
             );
             if (!c.audio) return pick;

@@ -30,7 +30,7 @@ import type { ArenaMode } from "@/lib/domain/arena";
 import { OfflineNote } from "@/components/common/OfflineNote";
 import { TestStartResponseSchema, TestSubmitResponseSchema, type TestStartResponse, type TestSubmitResponse } from "@/lib/api/contracts";
 import { useK, useKanaModeValue } from "@/lib/kana/KanaMode";
-import { writtenFeedbackForChild } from "@/lib/kana/gradeKanji";
+import { choiceLabelForChild, contentJaForChild, writtenFeedbackForChild } from "@/lib/kana/gradeKanji";
 import { useKeepAwake } from "@/lib/device/away";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 
@@ -230,14 +230,20 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
           <div className="card p-5">
             <h3 className="font-black">📘 まちがえた もんだいの かいせつ</h3>
             <ul className="mt-3 space-y-3">
-              {wrong.map((f) => (
+              {wrong.map((f) => {
+                const q = session.questions.find((x) => x.id === f.questionId);
+                // loop139: 1・2年（かなモード）の 子には 漢字の ある かいせつを 出さない・うごきの こたえは 絵だけ・ほかの 漢字の こたえも 出さない
+                const explain = contentJaForChild(f.explanationJa, kanaMode.kana);
+                const answer = f.correctAnswer ? contentJaForChild(choiceLabelForChild(f.correctAnswer, q?.type ?? "", kanaMode.kana), kanaMode.kana) : undefined;
+                return (
                 <li key={f.questionId} className="relative rounded-xl bg-[var(--bg)] p-3 pr-16">
-                  <ListenAgain q={session.questions.find((x) => x.id === f.questionId)} answer={f.correctAnswer} />
+                  <ListenAgain q={q} answer={f.correctAnswer} />
                   <p className="font-bold">{f.verdict === "RETRY" ? "🟡 おしい！" : "❌"} {writtenFeedbackForChild(f, kanaMode.kana, kanaMode.schoolGrade)}</p>
-                  {f.explanationJa && <p className="mt-1 text-sm">{tidyNestedParens(f.explanationJa)}</p>}
-                  {f.correctAnswer && <p className="mt-1 text-sm">こたえ: <b>{f.correctAnswer}</b></p>}
+                  {explain && <p className="mt-1 text-sm">{tidyNestedParens(explain)}</p>}
+                  {answer && <p className="mt-1 text-sm">こたえ: <b>{answer}</b></p>}
                 </li>
-              ))}
+                );
+              })}
             </ul>
           </div>
         )}

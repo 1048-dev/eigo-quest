@@ -1,6 +1,6 @@
 import { requireParent } from "@/lib/auth";
 import { authFail, authOk, parseBody, tooManyAttempts, withAuthApi, WRONG_PASSWORD_JA } from "@/lib/auth/api";
-import { pinDayLimiter, pinLimiter, reauthLimiter } from "@/lib/auth/rateLimit";
+import { pinDayLimiter, pinKeys, pinLimiter, pinParentLimiter, reauthLimiter } from "@/lib/auth/rateLimit";
 import { isLineReauthFresh } from "@/lib/auth/session";
 import { isLineLoginConfigured } from "@/lib/auth/line";
 import { ResetPinRequestSchema } from "@/lib/api/contracts";
@@ -46,7 +46,11 @@ export const POST = withAuthApi("reset-pin", async (req) => {
   }
   await resetParentPin(ctx.parent.id, ctx.session.id, newPin);
   // 本人確認ずみの あたらしい暗証番号: きょうだいが まちがえて ためた 回数（15分・24時間）を けす（けさないと 正しい 新しい暗証番号でも「回数が多すぎ」）
-  await pinLimiter.reset(`pin:${ctx.parent.id}`);
-  await pinDayLimiter.reset(`pin:${ctx.parent.id}`);
+  // loop139: この 端末・保護者 ぜんたい・1日 の ロックを とく（まえの 保護者ごとの キーも のこって いれば）
+  const keys = pinKeys(ctx.parent.id, ctx.session.id);
+  await pinLimiter.reset(keys.device);
+  await pinLimiter.reset(keys.parent);
+  await pinParentLimiter.reset(keys.parent);
+  await pinDayLimiter.reset(keys.parent);
   return authOk({ messageJa: "新しい暗証番号を設定しました。" });
 });

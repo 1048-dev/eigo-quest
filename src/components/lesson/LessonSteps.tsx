@@ -26,7 +26,7 @@ import { GradeResponseSchema } from "@/lib/api/contracts";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 import { speedLabel } from "@/lib/curriculum/speedLabel";
 import { useKanaMode, useKanaModeValue } from "@/lib/kana/KanaMode";
-import { aiJaForChild, writtenFeedbackForChild } from "@/lib/kana/gradeKanji";
+import { aiJaForChild, contentJaForChild, writtenFeedbackForChild } from "@/lib/kana/gradeKanji";
 import { ANSWER_MAX } from "@/lib/domain/clipAnswer";
 import { isAway, playUncut, whenBack } from "@/lib/device/away";
 import { retryImport } from "@/lib/device/freshPage";
@@ -212,7 +212,10 @@ export function SchoolExpressions({ items, testPoints, onDone, initial, mode = "
  * 1・2年の「おとで えらぼう」: 日本語の いみを 見て、🔊 1・2・3 を きいて あう ものを「これ！」。
  * 英語の 字は 見せない（よめなくて よい）。まちがえたら 正しい 音を もういちど ながす
  */
-export function ListenPicks({ items, picks, onDone, initial }: { items: LearningItemDef[]; picks: ListenPick[]; onDone: Done; initial?: { index?: number } }) {
+export function ListenPicks({ items, picks: allPicks, onDone, initial }: { items: LearningItemDef[]; picks: ListenPick[]; onDone: Done; initial?: { index?: number } }) {
+  // loop139: 1・2年（かなモード）の 子の L401〜: 漢字の いみの 問題は よめないので 出さない・ことばの リストは 漢字なら「🔊 1」
+  const kana = useKanaMode();
+  const picks = useMemo(() => (kana ? allPicks.filter((x) => contentJaForChild(x.ja, true)) : allPicks), [kana, allPicks]);
   const [k, setK] = useState(initial?.index ?? 0);
   const [logs, setLogs] = useState<AnswerLog[]>([]);
   const [res, setRes] = useState<{ ok: boolean } | null>(null);
@@ -235,7 +238,7 @@ export function ListenPicks({ items, picks, onDone, initial }: { items: Learning
       <div className="mt-3 space-y-2">
         {items.map((e) => (
           <button key={e.id} className="block w-full rounded-xl bg-[var(--bg)] p-3 text-left" onClick={() => say(e.id, e.text)}>
-            <span className="text-lg font-black">🔊 {e.ja}</span>
+            <span className="text-lg font-black">🔊 {contentJaForChild(e.ja, kana) || items.indexOf(e) + 1}</span>
           </button>
         ))}
       </div>

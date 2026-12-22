@@ -3,6 +3,7 @@ import { authFail, CHILD_NOT_FOUND_JA, tooManyAttempts, withAuthApi } from "@/li
 import { parentReportLimiter } from "@/lib/auth/rateLimit";
 import { isValidMonth, monthOf, reportAsOf } from "@/lib/report/monthlyReport";
 import { renderReportPdf } from "@/lib/report/pdf";
+import { reportContentDisposition } from "@/lib/report/fileName";
 import { buildReportForChild } from "@/lib/services/monthlyDeliveryService";
 import { getOwnedChild } from "@/lib/services/parentService";
 
@@ -46,7 +47,8 @@ const reportPdf = withAuthApi("parent-report", async (req) => {
       "x-content-type-options": "nosniff",
       "content-type": "application/pdf",
       "content-length": String(bytes.length),
-      "content-disposition": `inline; filename="eigo-quest-report-${month}.pdf"`,
+      // loop139: きょうだいの レポートが おなじ 名前に ならない ように 子の 名前を 入れる
+      "content-disposition": reportContentDisposition(month, child.nickname, child.id),
     },
   });
 });

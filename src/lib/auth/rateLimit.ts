@@ -191,6 +191,12 @@ export const loginEmailLimiter = new SharedRateLimiter("login-email", 20, 15 * M
 export const registerLimiter = new SharedRateLimiter("register", 10, 60 * MIN);
 /** 保護者PIN（4けた = 1万通り）: 同じ保護者で 15分に 5回まで（子どもが当てずっぽうで開けられないように） */
 export const pinLimiter = new SharedRateLimiter("pin", 5, 15 * MIN);
+/**
+ * loop139: pinLimiter（5回）は 端末（セッション）ごとの キーで つかう（まえは 保護者ごと → 子どもが じぶんの 端末で 5回 まちがえると
+ * おかあさんの 端末も 15分 入れなかった）。保護者 ぜんたいでは 15分に 15回まで（総当たりの 歯止め）
+ */
+export const pinParentLimiter = new SharedRateLimiter("pin-parent", 15, 15 * MIN);
+export const pinKeys = (parentId: string, sessionId: string) => ({ device: `pin:${parentId}:${sessionId}`, parent: `pin:${parentId}` });
 /** FINAL 8 セキュリティ: PIN の 1日の 上限（15分に 5回 だけでは 1日 約480回 ためせる）。同じ 保護者で 24時間に 40回まで（正しい 入力も 数える。ふつうの 保護者は とどかない） */
 export const pinDayLimiter = new SharedRateLimiter("pin-day", 40, 24 * 60 * MIN);
 /** パスワードの再入力（暗証番号・パスワードの変更、退会）: 同じ保護者で 15分に 8回まで */
@@ -255,6 +261,6 @@ export function clientIpFromHeaders(h: Pick<Headers, "get">): string {
 
 /** テスト用: メモリの数とロックを消す（DB の分は消さない） */
 export function resetAllLimiters() {
-  for (const l of [loginLimiter, loginIpLimiter, loginEmailLimiter, registerLimiter, pinLimiter, reauthLimiter, forgotIpLimiter, forgotEmailLimiter, tokenIpLimiter, emailAddLimiter, englishReportLimiter, feedbackLimiter, siteGateLimiter, adminIpLimiter, parentReportLimiter, billingLimiter, pinDayLimiter, aiIpLimiter, aiDailyLimiter, trialCreateLimiter, clientErrorLimiter, adminToolLimiter])l.clearMemory();
+  for (const l of [loginLimiter, loginIpLimiter, loginEmailLimiter, registerLimiter, pinLimiter, pinParentLimiter, reauthLimiter, forgotIpLimiter, forgotEmailLimiter, tokenIpLimiter, emailAddLimiter, englishReportLimiter, feedbackLimiter, siteGateLimiter, adminIpLimiter, parentReportLimiter, billingLimiter, pinDayLimiter, aiIpLimiter, aiDailyLimiter, trialCreateLimiter, clientErrorLimiter, adminToolLimiter])l.clearMemory();
   memoryLocks.clear();
 }

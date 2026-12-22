@@ -23,7 +23,7 @@ export interface BillingParent {
 
 export type PlanState =
   | { kind: "free" }
-  | { kind: "trial"; endsAt: Date; daysLeft: number; subscribed: boolean }
+  | { kind: "trial"; endsAt: Date; daysLeft: number; subscribed: boolean; /** loop139: 申し込んだ おためしを 解約の 手続きずみ（おためしの あと 請求なし） */ cancelAtPeriodEnd?: boolean }
   | { kind: "active"; renewsAt: Date | null; cancelAtPeriodEnd: boolean }
   | { kind: "past_due"; periodEnd: Date | null }
   | { kind: "ended"; reason: "trial" | "canceled" };
@@ -53,7 +53,7 @@ export function planState(p: BillingParent, cfg: Pick<BillingConfig, "enabled" |
         // loop138: 申し込んだ おためしの おわり ＝ はじめての 請求の 日（Stripe の currentPeriodEnd）。loop137 から trialEndsAt は
         // アプリの おためしの おわり（のこり 49時間 より みじかいと Stripe は 49時間ご）→ まえは「のこり 0日」でも まだ 請求されて いなかった
         const endsAt = p.currentPeriodEnd ?? p.trialEndsAt ?? trialEnd;
-        return { kind: "trial", endsAt, daysLeft: daysLeft(endsAt, now), subscribed: true };
+        return { kind: "trial", endsAt, daysLeft: daysLeft(endsAt, now), subscribed: true, ...(p.cancelAtPeriodEnd ? { cancelAtPeriodEnd: true } : {}) };
       }
       case "ACTIVE":
         return { kind: "active", renewsAt: p.currentPeriodEnd, cancelAtPeriodEnd: p.cancelAtPeriodEnd };
@@ -136,6 +136,8 @@ export function planLabelJa(s: PlanState): string {
     case "free":
       return "現在はお支払いの登録がないため、料金はかかっていません。";
     case "trial":
+      // loop139: おためし中に 解約の 手続きを した ときは「月額の お支払いが 始まります」に しない
+      if (s.subscribed && s.cancelAtPeriodEnd) return `無料体験中（${dt(s.endsAt)}まで・あと${s.daysLeft}日）。解約の手続きずみのため、無料体験のあとの請求はありません。`;
       return s.subscribed
         ? `無料体験中（${dt(s.endsAt)}まで・あと${s.daysLeft}日）。お申し込みずみのため、無料体験のあとに月額のお支払いが始まります。`
         : `無料体験中（${dt(s.endsAt)}まで・あと${s.daysLeft}日）。続けて使うには、無料体験中にお申し込みください（無料体験の期間中は請求されません）。`;

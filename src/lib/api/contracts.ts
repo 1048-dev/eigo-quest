@@ -907,6 +907,8 @@ export const ChildOverviewSchema = z.object({
     workbook: nullable(z.object({ pack: num(1), start: num(1), end: num(20), url: z.string() })),
     /** 改善ループ 25: 1つ まえの ワークブック（おわった 20 レッスンの ふくしゅう） */
     prevWorkbook: nullable(z.object({ pack: num(1), start: num(1), end: num(20), url: z.string() })),
+    /** loop139: それより まえの ワークブック（No.1 から。1日 3レッスンの 子は 2〜3週間で No.1 が きえて いた） */
+    olderWorkbooks: safeArray(z.object({ pack: num(1), start: num(1), end: num(20), url: z.string() })),
   })),
 });
 export type ChildOverview = z.output<typeof ChildOverviewSchema>;

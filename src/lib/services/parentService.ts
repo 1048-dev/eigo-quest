@@ -338,11 +338,21 @@ export function reportLinks(completedLessons: ReadonlyMap<number, string>, now =
     const w = workbookFor(p.pack);
     return w ? { pack: p.pack, start: p.start, end: Math.min(p.end, TOTAL_LESSONS), url: w.url } : null;
   };
+  const prevPack = pack.start > 1 ? monthPackOfLesson(pack.start - 1) : null;
+  // loop139: No.1 から prev の 1つ まえまで（あたらしい 順）。印刷が おくれた おうちも あとから ひらける
+  const older: NonNullable<ReturnType<typeof link>>[] = [];
+  for (let start = prevPack ? prevPack.start - 1 : 0; start >= 1; ) {
+    const p = monthPackOfLesson(start);
+    const l = link(p);
+    if (l) older.push(l);
+    start = p.start - 1;
+  }
   return {
     months: [{ month, labelJa: monthLabelJa(month) }, ...(hasPrev ? [{ month: prev, labelJa: monthLabelJa(prev) }] : [])],
     workbook: link(pack),
     // 改善ループ 25: まえは L21 に すすむと No.1 の リンクが きえ、印刷して いない おうちは もう ひらけなかった
-    prevWorkbook: pack.start > 1 ? link(monthPackOfLesson(pack.start - 1)) : null,
+    prevWorkbook: prevPack ? link(prevPack) : null,
+    olderWorkbooks: older,
   };
 }
 

@@ -86,3 +86,35 @@ export function contentJaForChild(text: string | undefined, kana: boolean): stri
   if (!kana || !text) return text;
   return kanjiAllLearned(text, 0) ? text : "";
 }
+
+/**
+ * loop139: クイズ・テストの 選択肢（見せる 文字だけ。こたえの id・label は かえない）。
+ * かなモードの 子の「うごきを えらぼう」（tpr_reflex「🍽️ 大きく ひとくち たべて。」）は 漢字が あれば 絵だけ
+ * （4つの 絵は かならず ちがう ＝ questions.ts の run19 の きまり）。ほかは そのまま。
+ */
+export function choiceLabelForChild(label: string, type: string, kana: boolean): string {
+  if (!kana || type !== "tpr_reflex" || kanjiAllLearned(label, 0)) return label;
+  const sp = label.indexOf(" ");
+  const pic = sp > 0 ? label.slice(0, sp).trim() : "";
+  return pic && /\p{Extended_Pictographic}/u.test(pic) ? pic : label;
+}
+
+/** loop139: 漢字の ある きまった 問題文の かな（L631〜 の フォニックス など。声には ならない 文） */
+const PROMPT_KANA: Record<string, string> = {
+  "英語で なんと よむ？": "えいごで なんと よむ？",
+  "空港の 数字。英語で なんと よむ？": "くうこうの すうじ。えいごで なんと よむ？",
+  "数と たんいの 読みかた。英語で どう よむ？": "かずと たんいの よみかた。えいごで どう よむ？",
+  "大きな 数と わりあい。英語で どう よむ？": "おおきな かずと わりあい。えいごで どう よむ？",
+  "苦手な 音の 総点検。きこえた ことばは どれ？": "にがてな おとの おさらい。きこえた ことばは どれ？",
+  "音の ことば。この 場面の 音は どれ？": "おとの ことば。この ばめんの おとは どれ？",
+  "英語で いうと、つよく よむ ところは どれ？": "えいごで いうと、つよく よむ ところは どれ？",
+  "英語に なった 日本語。英語の つづりは どれ？": "えいごに なった にほんご。えいごの つづりは どれ？",
+  "アメリカ英語の やわらかい t。きこえる 音に ちかいのは どれ？": "アメリカの えいごの やわらかい t。きこえる おとに ちかいのは どれ？",
+};
+export const PROMPT_KANA_FALLBACK = "あう ものを えらぼう！";
+
+/** loop139: かなモードの 子に 見せる 問題文。漢字が あれば きまった かなの 文（なければ みじかい かなの ことば） */
+export function promptJaForChild(prompt: string | undefined, kana: boolean): string | undefined {
+  if (!kana || !prompt || kanjiAllLearned(prompt, 0)) return prompt;
+  return PROMPT_KANA[prompt] ?? PROMPT_KANA_FALLBACK;
+}

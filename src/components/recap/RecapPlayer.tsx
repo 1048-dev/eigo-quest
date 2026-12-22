@@ -20,6 +20,8 @@ import { recapProgress, speakerLabelJa, type RecapScript, type RecapSegment } fr
 import { prefetchSpeech, speakItem, speakSentences, stopSpeech as stopAllSpeech } from "@/lib/speech/tts";
 import { browserSynth, speechSentences } from "@/lib/speech/voice";
 import { onAway, useKeepAwake } from "@/lib/device/away";
+import { useKanaMode } from "@/lib/kana/KanaMode";
+import { contentJaForChild } from "@/lib/kana/gradeKanji";
 
 export type RecapPhase = "speak" | "repeat" | "gap";
 type Phase = RecapPhase;
@@ -183,6 +185,9 @@ export function RecapPlayer({ script, offline = false, initial, learnerRef }: { 
   const resume = () => void run(indexRef.current);
   // 改善ループ 7: 画面が かくれたら とめて、もどったら その 行から（まえは 見て いない あいだに さいごまで すすんだ）
   useKeepAwake(playing);
+  // loop139: 1・2年（かなモード）の 子には 漢字の ある 題・ふきだし・いみを 出さない（声は そのまま。台本は レッスンを べつに よむ ので lessonForChild を とおって いない）
+  const kana = useKanaMode();
+  const titleJa = contentJaForChild(script.titleJa, kana);
   const playingRef = useRef(false);
   playingRef.current = playing;
   useEffect(() => {
@@ -253,7 +258,7 @@ export function RecapPlayer({ script, offline = false, initial, learnerRef }: { 
     <div className="space-y-4">
       <header className="rpg-wood p-3">
         <p className="font-title text-xs text-[var(--volt)]">🎬 きょうの まとめ ・ Lesson {script.lessonNo}</p>
-        <h1 className="text-xl font-black">{script.title} <span className="inline-block text-base text-[var(--on-dark-2)]">{script.titleJa}</span></h1>
+        <h1 className="text-xl font-black">{script.title} <span className="inline-block text-base text-[var(--on-dark-2)]">{titleJa}</span></h1>
         <ol className="mt-3 flex gap-1" aria-label="まとめの すすみぐあい">
           {script.chapters.map((c) => {
             const done = finished || (chapterNow && c.index < chapterNow.index);
@@ -293,7 +298,7 @@ export function RecapPlayer({ script, offline = false, initial, learnerRef }: { 
           <div className={`mx-auto max-w-md rounded-2xl border-2 border-[#7a4e0c] bg-[#fff8e6] px-4 py-2 text-center text-base font-black text-[#2a1a03] shadow-md ${activeHost === "birimo" ? "mr-2" : "ml-2"}`}>
             <span className="mr-1 text-xs text-[#7a4e0c]" data-testid="recap-speaker">{label}</span>
             {/* 改善ループ 125: 「ワールド6／そうふくしゅう」と 題の 中で 切れた →「…」は ひとかたまり */}
-            {seg.sayJa.replace(/Lesson (\d)/g, "Lesson\u00a0$1").split(/(「[^「」]*」)/).filter(Boolean).map((p, i) => (p.startsWith("「") ? <span key={i} className="inline-block">{p}</span> : p))}
+            {(contentJaForChild(seg.sayJa, kana) || (seg.en ? "🔊 よく きいてね！" : `きょうの まとめだよ！ Lesson ${script.lessonNo}`)).replace(/Lesson (\d)/g, "Lesson\u00a0$1").split(/(「[^「」]*」)/).filter(Boolean).map((p, i) => (p.startsWith("「") ? <span key={i} className="inline-block">{p}</span> : p))}
           </div>
 
           {/* まんなかのカード */}
@@ -314,7 +319,7 @@ export function RecapPlayer({ script, offline = false, initial, learnerRef }: { 
             {seg.preview && seg.preview.length > 0 ? (
               <div className="w-full" data-testid="recap-preview">
                 <p className="font-title text-lg text-[var(--gold)]">Lesson {script.lessonNo}</p>
-                <p className="text-sm font-bold text-[var(--on-dark-2)]">{script.titleJa}</p>
+                {titleJa && <p className="text-sm font-bold text-[var(--on-dark-2)]">{titleJa}</p>}
                 <ul className="mt-2 flex flex-wrap justify-center gap-2" aria-label="きょうの ことば">
                   {seg.preview.map((p) => (
                     <li key={p.en} className="flex min-w-16 flex-col items-center rounded-xl bg-white/10 px-2 py-1">
@@ -331,7 +336,7 @@ export function RecapPlayer({ script, offline = false, initial, learnerRef }: { 
                 {seg.en}<span aria-hidden className="ml-1 align-middle text-sm opacity-70">🔊</span>
               </button>
             )}
-            {seg.en && seg.ja && seg.ja !== seg.sayJa && <p className="mt-1 text-sm text-[var(--on-dark-2)]">{seg.ja}</p>}
+            {seg.en && seg.ja && seg.ja !== seg.sayJa && contentJaForChild(seg.ja, kana) && <p className="mt-1 text-sm text-[var(--on-dark-2)]">{seg.ja}</p>}
             {phase === "repeat" && (
               <div className="mt-3 w-full">
                 <p className="text-2xl font-black text-[#ffe066]">🎤 いってみよう！</p>

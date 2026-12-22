@@ -40,10 +40,18 @@ export async function parseBody<S extends z.ZodTypeAny>(req: Request, schema: S)
   return schema.safeParse(await readJsonBody(req));
 }
 
-export function tooManyAttempts(retryAfterSec: number) {
+/** loop139: 60分を こえる 待ちは「N時間ほど」（まえは 1日の 上限で「1380分ほど」）。hint は うしろに つける ことば */
+export function waitJa(retryAfterSec: number): string {
   const min = Math.max(1, Math.ceil(retryAfterSec / 60));
-  return authFail(`試行回数が多すぎます。${min}分ほど待ってからもう一度お試しください。`, 429, "RATE_LIMITED", { retryAfterSec });
+  return min > 60 ? `${Math.ceil(min / 60)}時間ほど` : `${min}分ほど`;
 }
+
+export function tooManyAttempts(retryAfterSec: number, hint = "") {
+  return authFail(`試行回数が多すぎます。${waitJa(retryAfterSec)}待ってからもう一度お試しください。${hint}`, 429, "RATE_LIMITED", { retryAfterSec });
+}
+
+/** loop139: 暗証番号の 429 には すぐ なおせる 道を そえる（reset-pin は パスワードで ロックを とく） */
+export const PIN_LOCK_HINT_JA = "「暗証番号を忘れた」から本人確認をすると、すぐに解除できます。";
 
 type Handler<C> = (req: Request, ctx: C) => Promise<Response>;
 

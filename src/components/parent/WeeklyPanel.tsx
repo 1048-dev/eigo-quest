@@ -157,6 +157,21 @@ export function ReportLinks({ childId, reports, lineAvailable = false }: { child
           </li>
         )}
       </ul>
+      {(reports.olderWorkbooks ?? []).length > 0 && (
+        // loop139: まえは 2つ だけ（1日 3レッスンの 子は 3週間で No.1・No.2 が ひらけなく なった）
+        <details className="mt-1">
+          <summary className="cursor-pointer text-xs font-bold text-[var(--ink-2)]">それより前のワークブック（{reports.olderWorkbooks!.length}冊）</summary>
+          <ul className="mt-1 space-y-1">
+            {reports.olderWorkbooks!.map((w) => (
+              <li key={w.pack}>
+                <a className={linkClass} href={w.url} target="_blank" rel="noopener">
+                  1か月ワークブック No.{w.pack}<span className="whitespace-nowrap">（Lesson {w.start}〜{w.end}）</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
       <p className="mt-1.5 text-xs text-[var(--ink-2)]">印刷してお使いいただけます。{lineAvailable && "LINE と連携すると、毎月はじめに自動で届きます。"}</p>
     </section>
   );

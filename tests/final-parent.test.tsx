@@ -169,7 +169,7 @@ describe("画面", () => {
   });
 
   it("レポートと ワークブックの リンク", () => {
-    const html = renderToStaticMarkup(<ReportLinks childId="c 1" reports={{ months: [{ month: "2026-12", labelJa: "2026年12月" }], workbook: { pack: 3, start: 41, end: 60, url: "/workbooks/month-03.pdf" }, prevWorkbook: { pack: 2, start: 21, end: 40, url: "/workbooks/month-02.pdf" } }} />);
+    const html = renderToStaticMarkup(<ReportLinks childId="c 1" reports={{ months: [{ month: "2026-12", labelJa: "2026年12月" }], workbook: { pack: 3, start: 41, end: 60, url: "/workbooks/month-03.pdf" }, prevWorkbook: { pack: 2, start: 21, end: 40, url: "/workbooks/month-02.pdf" }, olderWorkbooks: [] }} />);
     expect(html).toContain('No.2<span class="whitespace-nowrap">（Lesson 21〜40・復習用）</span>');
     expect(html).toContain("/api/parent/report?child=c%201&amp;month=2026-12");
     expect(html).toContain("2026年12月の学習レポート");

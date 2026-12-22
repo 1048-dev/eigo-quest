@@ -17,6 +17,8 @@ import { StandingFigure } from "@/components/characters/StandingArt";
 import { EmmaResult } from "@/components/lesson/EmmaReact";
 import { useKeepAwake } from "@/lib/device/away";
 import { QuestionView, type AnswerEvent } from "./QuestionView";
+import { useKanaMode } from "@/lib/kana/KanaMode";
+import { contentJaForChild } from "@/lib/kana/gradeKanji";
 
 export interface PracticeItem { q: PublicQuestion; /** 選択肢の id か、かく ことば */ answer: string; explainJa: string }
 
@@ -52,6 +54,8 @@ export function checkPractice(item: PracticeItem, value: string, strictness: Str
 const RIGHT_MS = 900;
 
 export function WrongPractice({ items, passed, strictness = "lenient", onRetry, onBack }: { items: PracticeItem[]; passed: boolean; strictness?: Strictness; onRetry: () => void; onBack: () => void }) {
+  // loop139: 1・2年（かなモード）の 子には 漢字の ある かいせつを 出さない
+  const kana = useKanaMode();
   const [queue, setQueue] = useState<number[]>(() => items.map((_, i) => i));
   const [turn, setTurn] = useState(0);
   const [flash, setFlash] = useState<{ ok: boolean; note: string } | null>(null);
@@ -111,7 +115,7 @@ export function WrongPractice({ items, passed, strictness = "lenient", onRetry, 
       <QuestionView key={turn} q={shown} onAnswer={answer} disabled={!!flash} reveal={flash && !flash.ok ? item.answer : undefined} e2eAnswer={process.env.E2E === "1" ? item.answer : undefined} />
       {flash && (
         <p className={`card p-3 text-center font-bold ${flash.ok ? "sticky bottom-3 z-10 text-[var(--ok)]" : "text-[var(--ng)]"}`} role="status">
-          {flash.ok ? "⭕ せいかい！" : `❌ ${flash.note}${flash.note ? " " : ""}${tidyNestedParens(item.explainJa) || "こたえを よく みてね。"}`}
+          {flash.ok ? "⭕ せいかい！" : `❌ ${flash.note}${flash.note ? " " : ""}${tidyNestedParens(contentJaForChild(item.explainJa, kana) ?? "") || "こたえを よく みてね。"}`}
         </p>
       )}
       {flash && !flash.ok && <button ref={goOn} type="button" className="btn btn-primary w-full scroll-mb-4" onClick={() => next(false)} data-testid="practice-go-on">わかった ▶</button>}
