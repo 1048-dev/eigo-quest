@@ -111,7 +111,7 @@ async function requestOnce<S extends z.ZodTypeAny>(url: string, schema: S, init:
     const code = raw && typeof raw === "object" && typeof (raw as { code?: unknown }).code === "string" ? (raw as { code: string }).code : "";
     // loop138: ログインが きれた（401 NOT_LOGGED_IN「ログインしてください。」）・ページが ふるい（403 BAD_ORIGIN）も 子どもの 画面では かなで
     // （まえは マップで キャラを えらぶ・/who の「はい、ひきつぐ」で 1年の 子に 漢字の 赤い 文）
-    if (!onParentPage() && (code === "NOT_LOGGED_IN" || code === "BAD_ORIGIN") && told && /[\u4e00-\u9fff]/.test(told)) {
+    if (!onParentPage() && (code === "NOT_LOGGED_IN" || code === "BAD_ORIGIN")) {
       return { data, ok: false, status: res.status, error: code === "NOT_LOGGED_IN" ? LOGIN_GONE_KID : PAGE_OLD_KID };
     }
     const msg = (told && !(res.status >= 500 && !onParentPage() && /[\u4e00-\u9fff]/.test(told)) ? told : "") || (res.status >= 500 ? serverError() : networkError());

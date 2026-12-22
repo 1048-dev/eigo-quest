@@ -183,7 +183,8 @@ describe("プランの 状態", () => {
   });
   it("Stripe の 状態ごと", () => {
     const sub = { ...base, stripeSubscriptionId: "sub_1", currentPeriodEnd: new Date("2027-02-24T00:00:00Z") };
-    expect(A.planState({ ...sub, subscriptionStatus: "TRIALING", trialEndsAt: new Date("2027-01-24T00:00:00Z") }, cfg, now)).toMatchObject({ kind: "trial", subscribed: true, daysLeft: 4 });
+    // Stripe の おためし中は current_period_end ＝ trial_end（はじめての 請求の 日）。loop138: その 日を 出す
+    expect(A.planState({ ...sub, subscriptionStatus: "TRIALING", trialEndsAt: new Date("2027-01-24T00:00:00Z"), currentPeriodEnd: new Date("2027-01-24T00:00:00Z") }, cfg, now)).toMatchObject({ kind: "trial", subscribed: true, daysLeft: 4 });
     expect(A.planState({ ...sub, subscriptionStatus: "ACTIVE" }, cfg, now)).toMatchObject({ kind: "active", cancelAtPeriodEnd: false });
     const pd = A.planState({ ...sub, subscriptionStatus: "PAST_DUE" }, cfg, now);
     expect(pd.kind).toBe("past_due");
