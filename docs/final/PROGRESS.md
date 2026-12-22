@@ -4489,3 +4489,39 @@ owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は な�
 ### つぎの ループの こうほ
 - **さいしょに**: C: の あきが 4 GB に なったら ビルド → QA（ループ 125〜158）→ check:all → deploy:lean → verify:prod。**ループ 125〜158 は まだ 本番に ない**（あたらしい 声 106 ＋ 36 ＋ 24 ＋ 5 ＋ 20 文も public/tts に ある だけ）。
 - 上の「のこした」。
+
+## 改善ループ 159（2026-12-23）— アメリカ英語（tap→faucet・break time→recess・bird post→bird mail・bin→trash can）・ことばの スライドの 絵文字 281・Your turn／こたえの 黒板 13 レッスン・日にちの かなの のこり・コードと ないようを 読む QA・10 こ なおした（ビルド・デプロイ なし）
+
+owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あたらしい Update も なし。C: の あきが **約 0.8〜1.0 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。git の ごみは 0。
+
+### QA
+サブエージェント 3 つ（前景・ならべて）で コードと ないようを 読んだ:
+1. ループ 158 の 差分 → 日にちの regex が「、」の あとを とばす（「ううん、3にち」）・10日／14日が のこり・L59 1にち・L794「いつか」が someday に みえる・much が じぶんを ならべる・touch の りゆう・CH_K_WORD の ache。
+2. ランダム 25 レッスン（69,139,174,199,233,279,512,546,584,600,620,649,715,718,730,738,803,819,856,866,902,925,961,1036,1164）→ 「Your turn」・こたえの 黒板が 先生の ことばと ちがう（L718 Canada／Italy など）・ことばの スライドの 絵文字が run19 の まえの まま・L546・L620。
+3. **あたらしい レンズ: イギリス英語**（ぜんぶの 英語 約 4,900 ヒットを 読んだ）→ tap・break time・bird post・bin・coach＝trainer・ar／or の r の ない せつめい。つづり（colour など）は 0。
+
+### なおした こと（10）
+1. tap → **faucet**（L954〜960・L1158・台本。約 100 か所・Captain Faucet・vocab・スライド）。
+2. ことばの スライド（kind "words"・1語）の 絵文字を vocab と おなじに: **281 こ**（scripts/loop159-content.mjs の wordSlideEmojiMismatches）。
+3. 「Your turn」・こたえの 黒板 13 レッスン ＝ その セグメントで 先生が いう 文。`spokenInSegment` は repeat も OK に（src/lib/teacher/timing.ts）。L856 seg6（expressions）は レッスンの 文 しか のせられない ので もとの まま。
+4. 日にちの かな 31 か所（DAY_RE に 10・14・24、「、」の あとも）＋ L59 ついたち・L794 いつかぶん・L685 いちにちめ・UI「さいきん なのかかん」「ふつか いじょう」（ranking・StampCard・MasteryRadar）。
+5. break time → **recess**（L1023〜1035・teacherScript も）・L789「Take a break!」。
+6. bird post → bird mail（L627・L628・タイトル → curriculum:index）・L595 trash can・L351 coach・L794 Monday through Friday。
+7. R_MOUTH の アー／オー に「さいごに したを まるめて」・L245 の ヒント。
+8. phonicsQ/w13.ts: much の リストから じぶんを のぞく・touch は とくべつ・page／huge は magic e の せつめい・CH_K_WORD `(?<!e)ache[sd]?\b`。
+9. L546「it can name a tool or machine」（字幕も）。
+10. L620 ロールプレイ「So none of us ate the pie!」（roleplay:merge）。
+
+声: `npm run tts:generate -- --reserve 20000`（disk-guard --min 150）で **91 文**（3,995 クレジット・--quota-used は つかって いない）。のこり 約 **162,572**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,695 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（tests も ふくめて）。vitest **274 ファイル・5,332 こ** ぜんぶ PASS（4 つに わけて。1回めは shard 2 で 3 こ おちた（repeat の 黒板・titles.json）→ なおして ぜんぶ やりなおし PASS。shard 4 の 0xC0000005 は maxWorkers=1 で PASS）。tests/loop159（8）。unknownSlideItems は 1,200 レッスン 0。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜159 は コミットして night-build に push。あたらしい 声（106 ＋ 36 ＋ 24 ＋ 5 ＋ 20 ＋ 91 文）も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜159）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 159「のこした」（shop→store・lovely・L738 など）。
+
+### ほか
+- けした もの: .tmp の じぶんの 小さな スクリプトの 出力 だけ。サーバー: 立てて いない（ビルド なし）。vitest・tts は ぜんぶ おわって いる。

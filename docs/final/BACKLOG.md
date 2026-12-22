@@ -2,6 +2,41 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 159（2026-12-23）— **アメリカ英語（tap→faucet・break time→recess・bird post→bird mail・bin→trash can）・ことばの スライドの 絵文字 281・Your turn／こたえの 黒板 13 レッスン・日にちの かなの のこり**
+
+owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は なし。C: の あきが **約 0.8〜1.0 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。git の ごみは 0。QA は **コードと ないようを 読んで**（サブエージェント 3 つ: ループ 158 の 差分／ランダム 25 レッスン: 69,139,174,199,233,279,512,546,584,600,620,649,715,718,730,738,803,819,856,866,902,925,961,1036,1164／**あたらしい レンズ: イギリス英語**（ぜんぶの 英語 約 4,900 ヒットを 読んだ））約 32 こ 見つけ、下の 10 こ を なおした。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **イギリス英語 tap**（「turn off the tap」が L955 の 目標の 文。L1087 など では faucet に きめて いた） | world-32・39 ＋ 台本 | 高 | なおした: faucet（約 100 か所・Captain Faucet・vocab・スライド）。声 あり |
+| 2 | **ことばの スライドの 絵文字が run19 の なおしの まま のこって いた**（🦯 walking stick・♨️ steam・🧴 glue・🛤️ road・🧢 bottle cap・🐣 cage・🕊️ seagull …） | 40 ワールド | 高 | なおした: kind "words" 1語の スライドは vocab と おなじ 絵文字（**281 こ**）。tests/loop159 で ぜんぶ しらべる |
+| 3 | **「Your turn」・こたえの 黒板が 先生の ことばと ちがう**: L718（Canada／Italy）・L730（pencil／ball）・L738・L803・L715・L902・L961・L199・L512・L584・L233・L1164・L856・L819 | 13 レッスン | 中〜高 | なおした: その セグメントで 先生が いう 文。repeat の 黒板も spokenInSegment で OK に（timing.ts） |
+| 4 | **日にちの かな（ループ 158 の のこり）**: regex が「、」の あとを とばした（「ううん、3にち」「B、3にちかん」）・10日／14日（とおか・じゅうよっか）・L59 1にち→ついたち・L794「いつか かぞえて」（someday に みえる） | world-07・23・27・31・02 ＋ 台本・chants・stage-1・UI 3 こ | 中 | なおした: 31 か所 ＋ UI「さいきん なのかかん」「ふつか いじょう」 |
+| 5 | **break time**（イギリス英語。ループ 111 で L33 は なおした） | L1023〜1035 ＋ 台本 | 中 | なおした: recess（vocab・スライド・teacherScript）。L789「Break time!」→「Take a break!」。声 あり |
+| 6 | **bird post**（by post は イギリス英語）・**in the bin**（L595）・**Coach. Your team's trainer.**（L351）・**Monday to Friday**（L794） | world-21・20・12・27 | 中 | なおした: bird mail（タイトルも）・trash can・teacher・Monday through Friday。声 あり |
+| 7 | **ar／or の クイズの せつめいが r の ない おと**（「くちを おおきく あけて「アー」」だけ） | rControlled.ts R_MOUTH・L245 | 中 | なおした:「さいごに したを まるめて」 |
+| 8 | **ch／ge の せつめい**: much が じぶんを「much も」と ならべる・touch の ou は みじかい のに「みじかい ぼいんの あと では ない」・page／huge の「（a の あと）」・CH_K_WORD の ache が teacher に あたる | phonicsQ/w13.ts | 中 | なおした: リストから じぶんを のぞく・touch は とくべつ・magic e の せつめい・(?<!e)ache |
+| 9 | **L546「er を つけると どうぐや きかいに なる」**（teacher・helper） | world-19 | 低〜中 | なおした:「it can name a tool or machine」・「なる ことが あるよ」。声 あり |
+| 10 | **L620 ロールプレイ「So you and I didn't eat the pie!」**（子どもは パイの はなしに いない） | world-21 ＋ 台本 | 低 | なおした:「So none of us ate the pie!」。声 あり |
+
+声: tts:generate --reserve 20000 で **91 文**（3,995 クレジット）。のこり 約 **162,600**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,695 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+しらべて ただしかった: ループ 158 の 日にちの よみ（ぜんぶ ただしい）・hundred fifty・altogether・-ease・gone・cgSounds・Y3_WHY・tch／dge。イギリス英語の つづり（colour・favourite・centre など）は 0。mom・soccer・cookies・vacation・elevator・eraser は アメリカ式。
+
+のこした（つぎの こうほ）:
+- **月の ワークブック PDF の かな版（高）**: python に reportlab が ない。
+- shop／shops → store（L1147・L1150 など 約 45 の 声）・lovely（L581 約 35 の 声）・new term（L258）・packed lunch（stage-5）・jelly（L22・L157）。
+- L738 ロールプレイ「taller than a house」（レッスンは as tall as）・L600「What will there be after the dance?」・L902「Did people ride horses?」・L174「Rain plus bow.」の bow の 声を きく。
+- L856 seg 6（expressions）の 黒板に 先生が いわない「I agree. It's cool and warm!」（expressions は レッスンの 文 しか のせられない）。
+- L795 seg 17 の 黒板 karate と 声 drawing。
+- ループ 158 の のこり（L15・L666・L988 の 黒板・L140・L238・L342・L909・L620「went to」・L615 など）。
+
+テスト: tests/loop159.test.ts（8: スクリプトの dry run 0（158 も）・日にち・アメリカ英語・スライドの 絵文字 ぜんぶ・黒板・R_MOUTH・ch／ge・L546／L620）。loop154 の ランキングの ことばを あたらしく。vitest **274 ファイル・5,332 こ** PASS（4 つに わけて。1回めは repeat の 黒板と titles.json で 3 こ おちた → spokenInSegment に repeat を いれ、curriculum:index・L856 s6 を もどして ぜんぶ PASS）。tsc PASS（tests も）。
+
+### つぎの ループの こうほ
+- **さいしょに**: C: の あきが 4 GB に なったら ビルド → QA（ループ 125〜159）→ check:all → deploy:lean → verify:prod。**ループ 125〜159 は まだ 本番に ない**（あたらしい 声 106 ＋ 36 ＋ 24 ＋ 5 ＋ 20 ＋ 91 文も public/tts に ある だけ）。
+- 上の「のこした」。
+
 ## ループ 158（2026-12-24）— **日にちの かな（ふつか・みっか・なのか 58 か所）・ループ 157 の gone・L399 hundred fifty・こたえの 黒板（L1118・L953・L816）・Give me five! の g・ch の せつめい**
 
 owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は なし。C: の あきが **約 0.78 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。git の ごみは 0。QA は **コードと ないようを 読んで**（サブエージェント 3 つ: ループ 157 の 差分／ランダム 25 レッスン: 11,15,153,175,195,207,302,343,369,374,456,487,493,508,615,620,642,657,666,756,816,910,917,953,975／**あたらしい レンズ: かず・じかん・日にち・おかね**（32,691 こうほ を node で しらべ、356 を 読んだ））約 30 こ 見つけ、下の 10 こ を なおした。
