@@ -90,7 +90,8 @@ describe("loop140 1・2年の 子の 問題（サーバー）", () => {
     expect(ps.match(/const kana = await kanaForUser\(userId, now\);/g)?.length).toBe(1);
     expect(ps).toContain('const kana = typeof input.kana === "boolean" ? input.kana : await kanaForUser(userId, now);');
     expect(ps).toMatch(/buildTestQuestions\(a, \{ seed, memories, now, arenaMode: opts\.arenaMode, fixedItemIds, kana \}\)/);
-    expect(ps).toMatch(/askedKeys: input\.askedKeys, kana \}\)/);
+    // loop147: その あとに minLesson
+    expect(ps).toMatch(/askedKeys: input\.askedKeys, kana, minLesson: input\.minLesson \}\)/);
     expect(src("src/app/api/lessons/[lessonNo]/route.ts")).toMatch(/buildLessonFlow\(lesson, lesson\.lessonNo, \{ kana: await kanaForUser\(userId\) \}\)/);
   });
 });

@@ -71,7 +71,8 @@ describe("1・2年（かなモード）の かいわ・テスト・まとめ・�
   it("テストの かいせつ・こたえ・れんしゅう", () => {
     const t = src("src/components/test/TestRunner.tsx");
     expect(t).toContain("contentJaForChild(f.explanationJa, kanaMode.kana)");
-    expect(t).toContain("choiceLabelForChild(f.correctAnswer");
+    // loop147: 3〜6年の よみ（labelsForGrade）を とおした こたえ
+    expect(t).toContain("choiceLabelForChild(answerLabel, q?.type");
     expect(t).not.toMatch(/\{f\.correctAnswer\}<\/b>/);
     expect(src("src/components/test/WrongPractice.tsx")).toContain("contentJaForChild(item.explainJa, kana)");
   });

@@ -52,8 +52,9 @@ describe("loop141 テストの かなモードは 出題と さいてんで お�
   it("画面は start の kana を おくり、サーバーは それを つかう（なければ いまの 子の kana）", () => {
     const r = src("src/components/test/TestRunner.tsx");
     expect(r).toContain("loadOfflineTestStart(assessmentId, { arenaMode: mode, kana: kanaRef.current })");
-    expect(r).toContain("askedKeys, kana: s.kana })");
-    expect(r).toContain("{ seed: s.seed, kana: s.kana, arenaMode,");
+    // loop147: その あとに minLesson
+    expect(r).toContain("askedKeys, kana: s.kana, minLesson: s.offline ? s.minLesson : undefined })");
+    expect(r).toContain("{ seed: s.seed, kana: s.kana, minLesson: s.offline ? s.minLesson : undefined, arenaMode,");
     const ps = src("src/lib/services/progressService.ts");
     expect(ps).toContain('const kana = typeof input.kana === "boolean" ? input.kana : await kanaForUser(userId, now);');
     expect(ps).toContain("return { ok: true as const, assessment: a, seed, kana, questions };");
