@@ -12,6 +12,7 @@ import type { ResolvedLearner } from "@/lib/auth";
 export const learnerRefOf = (l: ResolvedLearner) => (l.kind === "child" ? "c" : "t") + createHash("sha256").update(`lesson-resume:${l.userId}`).digest("base64url").slice(0, 16);
 
 export const OTHER_CHILD_MESSAGE = "いまは べつの こが えらばれているよ。「だれが あそぶ？」で じぶんを えらんで、つづきから おくってね。";
+export const LOGIN_GONE_MESSAGE = "ログインが きれたみたい。おうちの ひとに ログインして もらって、じぶんを えらんでから、つづきから おくってね。";
 
 /**
  * はじめた 子と ちがう → かえす エラー（おなじ・しるしが ない〈古い 画面〉なら null）。
@@ -22,5 +23,8 @@ export function learnerMismatch(ref: string | undefined, learner: ResolvedLearne
   if (!ref?.startsWith("c") || ref === learnerRefOf(learner)) return null;
   // DB が いっしゅん とまって だれか わからない → 「もういちど おくる」（5xx）
   if (learner.kind === "none") return jsonError("もう いっかい ためしてね。", 503);
+  // loop133: 子で はじめたのに いまは おためし ＝ ログインが きれた・ログアウトした（だれも えらばれて いない）。
+  // まえは「べつの こが えらばれているよ」（きょうだいが いない 家でも）
+  if (learner.kind === "trial") return jsonError(LOGIN_GONE_MESSAGE, 409, { code: "LOGIN_GONE" });
   return jsonError(OTHER_CHILD_MESSAGE, 409, { code: "OTHER_CHILD" });
 }

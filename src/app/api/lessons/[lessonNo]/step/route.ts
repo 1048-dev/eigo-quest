@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { NO_LEARNER_ID, resolveLearner } from "@/lib/auth";
+import { learnerMismatch } from "@/lib/auth/learnerRef";
 import { isDbUp } from "@/lib/db";
 import { getLesson } from "@/lib/curriculum";
 import { jsonError, jsonOk, readJsonBody, withApi } from "@/lib/api/server";
@@ -8,6 +9,8 @@ import { MAX_STEP_INDEX, recordStepReach, STEP_KINDS } from "@/lib/services/step
 const Body = z.object({
   step: z.number().int().min(0).max(MAX_STEP_INDEX),
   kind: z.enum(STEP_KINDS),
+  /** loop133: はじめた 子の しるし（べつの タブで きょうだいを えらんだら きろくしない） */
+  learnerRef: z.string().max(40).optional(),
 });
 
 /**
@@ -23,6 +26,8 @@ export const POST = withApi<{ params: Promise<{ lessonNo: string }> }>("lesson-s
   if (!(await isDbUp())) return jsonOk({ ok: true, saved: false });
   const learner = await resolveLearner({ create: false });
   if (learner.userId === NO_LEARNER_ID) return jsonOk({ ok: true, saved: false });
+  // loop133: ここまで 来た きろくは「1日の 回数」の とくべつ（startedRecently）にも つかう → きょうだいの きろくに 入れない
+  if (learnerMismatch(parsed.data.learnerRef, learner)) return jsonOk({ ok: true, saved: false });
   await recordStepReach(learner.userId, n, parsed.data.step, parsed.data.kind);
   return jsonOk({ ok: true, saved: true });
 });

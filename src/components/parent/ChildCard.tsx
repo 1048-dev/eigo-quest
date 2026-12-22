@@ -1,6 +1,6 @@
 "use client";
 /** 「おうちの方」ページ: お子さま1人分のようすカード（キャラクター・進みぐあい・おぼえた たんご・連続日数・最終学習日・回数制限・編集・削除） */
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { AvatarPicker } from "@/components/account/AvatarPicker";
 import { ChildAvatar } from "@/components/account/ChildAvatar";
 import { FormMessage, inputClass, TextField } from "@/components/account/Form";
@@ -64,13 +64,32 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
 
   const pct = child.totalLessons > 0 ? Math.round((child.lessonsDone / child.totalLessons) * 100) : 0;
 
+  // loop133: メニューを すばやく かえると PATCH が いくつも とび、あとから ついた 古い ほうが のこって 画面と ずれた →
+  // 1つずつ おくる（おくって いる あいだに かえた 値は、おわってから いちばん あたらしい ものだけ おくる）
+  const wantLimit = useRef<string | null>(null);
+  const limitSending = useRef(false);
+  const savedLimitRef = useRef(savedLimit);
+  useEffect(() => { savedLimitRef.current = savedLimit; }, [savedLimit]);
   const saveLimit = async (value: string) => {
     setLimit(value);
     setError(null); setOk(null);
-    const r = await sendJson("PATCH", "/api/parent/settings", ParentSettingsResponseSchema, { dailyLessonLimit: { childId: child.id, limit: value ? Number(value) : null } });
-    if (!guard(r)) return;
-    if (r.ok && r.data.ok) { setSavedLimit(value ? Number(value) : null); setOk(value ? `1日 ${value}回までにしました。` : "回数の制限をなくしました。"); }
-    else { setError(r.error ?? "保存できませんでした。"); setLimit(savedLimit ? String(savedLimit) : ""); }
+    wantLimit.current = value;
+    if (limitSending.current) return;
+    limitSending.current = true;
+    try {
+      while (wantLimit.current !== null) {
+        const v = wantLimit.current;
+        wantLimit.current = null;
+        const r = await sendJson("PATCH", "/api/parent/settings", ParentSettingsResponseSchema, { dailyLessonLimit: { childId: child.id, limit: v ? Number(v) : null } });
+        if (!guard(r)) { wantLimit.current = null; return; }
+        const newer = wantLimit.current !== null;
+        if (r.ok && r.data.ok) {
+          savedLimitRef.current = v ? Number(v) : null;
+          setSavedLimit(savedLimitRef.current);
+          if (!newer) setOk(v ? `1日 ${v}回までにしました。` : "回数の制限をなくしました。");
+        } else if (!newer) { setError(r.error ?? "保存できませんでした。"); setLimit(savedLimitRef.current ? String(savedLimitRef.current) : ""); }
+      }
+    } finally { limitSending.current = false; }
   };
 
   /** 改善ループ 49: ひらく たびに いまの 登録に そろえる（まえは ページを ひらいた ときの まま で、子どもが じぶんで かえた キャラクターが、名前を なおしただけで もとに もどった） */

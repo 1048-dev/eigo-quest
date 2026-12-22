@@ -141,9 +141,9 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   useEffect(() => {
     if (offline || !stepKind || result) return;
     void fetch(`/api/lessons/${lesson.lessonNo}/step`, {
-      method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ step, kind: stepKind }), keepalive: true,
+      method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ step, kind: stepKind, learnerRef }), keepalive: true,
     }).catch(() => {});
-  }, [lesson.lessonNo, step, stepKind, offline, result]);
+  }, [lesson.lessonNo, step, stepKind, offline, result, learnerRef]);
   // 改善ループ 22: つぎの ステップの さいしょの ことば（1まいめの カード・めいれい など）の 音を、いまの ステップの あいだに とる。
   // いままでは ステップが 出てから とりに いき、3G で 先生の じゅぎょうの あとの 1まいめの カードが だまって いた。
   // すぐ とると いまの ステップの さいしょの 音（先生の 1つめの セグメント）と 回線を とりあう ので まつ
@@ -227,10 +227,13 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
     );
   }
 
-  if (result?.code === "OTHER_CHILD") return <OtherChildCard />;
+  if (result?.code === "OTHER_CHILD" || result?.code === "LOGIN_GONE") return <OtherChildCard loginGone={result.code === "LOGIN_GONE"} />;
   if (result) {
     const isLast = lesson.lessonNo >= TOTAL_LESSONS;
-    const gate = /^(mini|boss)-/.test(result.nextTest ?? "") ? result.nextTest ?? "" : "";
+    // loop133: おさらい（まえに クリアずみ）の あとは まとめテスト・つぎの レッスンへ さそわない（どちらも もう おわった ところ → マップへ）
+    const gate = !result.again && /^(mini|boss)-/.test(result.nextTest ?? "") ? result.nextTest ?? "" : "";
+    // loop133: ログインした 子の「きろくしないで おわる」→ コイン・クリアは のこらない（まえは「クリア！ 🪙 +25」と「のこらないよ」が いっしょに 出た）
+    const unsaved = offline && hasAccountMark();
     return (
       <div className="card rpg-rivets p-6 text-center">
         <div className="flex items-end justify-center gap-1" aria-hidden>
@@ -241,17 +244,17 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
             <StandingFigure id="birimo" mood="excited" height={90} />
           </>) : <StandingFigure id="birimo" mood="worried" height={100} />}
         </div>
-        <h2 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">{result.ok ? `Lesson ${lesson.lessonNo} クリア！` : result.reasonJa}</h2>
+        <h2 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">{result.ok ? (unsaved ? "さいごまで できたね！" : `Lesson ${lesson.lessonNo} クリア！`) : result.reasonJa}</h2>
         {/* 改善ループ 54: おさらいは コインが ない → 「🪙 +0」だけだと、がんばったのに もらえなかった ように 見えた */}
-        {result.ok && (result.again && !result.reward?.total
+        {result.ok && !unsaved && (result.again && !result.reward?.total
           ? <p className="mt-2 font-bold text-[var(--ink-2)]" data-testid="lesson-again">✨ おさらい できたね！ もういちど やると、ことばを わすれにくく なるよ。（コインは はじめて クリアした ときだけ）</p>
           : <p className="mt-2 text-xl font-black text-[var(--coin)]">🪙 +{result.reward?.total ?? 0}</p>)}
-        {result.ok && (result.reward?.coins ?? []).length > 1 && (
+        {result.ok && !unsaved && (result.reward?.coins ?? []).length > 1 && (
           <ul className="mt-1 text-sm font-bold text-[var(--ink-2)]">{result.reward.coins.map((c, i) => <li key={i}>{k(c.labelJa, c.labelKana || c.labelJa)} +{c.amount}</li>)}</ul>
         )}
-        {result.ok && (result.reward?.rareGachaTickets ?? 0) > 0 && <p className="mt-1 text-lg font-black">🎟️ レアガチャけん ×{result.reward.rareGachaTickets}</p>}
-        {result.ok && isLast && <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>}
-        {result.ok && isLast && <p className="mt-1 text-[var(--ink-2)]">{TOTAL_LESSONS}こ ぜんぶの レッスンを クリアしたよ！ ほんとうに すごい！</p>}
+        {result.ok && !unsaved && (result.reward?.rareGachaTickets ?? 0) > 0 && <p className="mt-1 text-lg font-black">🎟️ レアガチャけん ×{result.reward.rareGachaTickets}</p>}
+        {result.ok && !unsaved && isLast && <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>}
+        {result.ok && !unsaved && isLast && <p className="mt-1 text-[var(--ink-2)]">{TOTAL_LESSONS}こ ぜんぶの レッスンを クリアしたよ！ ほんとうに すごい！</p>}
         {/* 改善ループ 126（PLAN Dec 22 Emma 3）: きょうは おしまい → エマ先生が のびを して「また あした」 */}
         {result.ok && !isLast && result.dayDone && (
           <div className="mt-3 flex items-center justify-center gap-3">
@@ -261,11 +264,11 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         )}
         {result.ok && (gate
           ? <Link href={`/test/${encodeURIComponent(gate)}`} className="btn btn-coin mt-4 w-full">{gate.startsWith("boss-") ? (isLast ? "さいごの ボスに いどむ！" : "ボスに いどむ！") : "まとめテストへ"}</Link>
-          : !isLast && !result.dayDone && <Link href={`/lesson/${lesson.lessonNo + 1}`} className="btn btn-coin mt-4 w-full">つぎのレッスンへ</Link>)}
+          : !isLast && !result.dayDone && !result.again && !unsaved && <Link href={`/lesson/${lesson.lessonNo + 1}`} className="btn btn-coin mt-4 w-full">つぎのレッスンへ</Link>)}
         {/* 改善ループ 12: 小さい スマホ（高さ 560px）で「まとめテストへ」「つぎのレッスンへ」が 下の メニューの うらに かくれて いた → あしたの ヒントと シールは ボタンの あと */}
-        {result.ok && !result.again && !isLast && !result.dayDone && <p className="mt-3 text-sm text-[var(--ink-2)]">あしたは「ふくしゅうクエスト」から はじめよう。いちばん コインが <span className="whitespace-nowrap">もらえるよ 🪙</span></p>}
+        {result.ok && !result.again && !unsaved && !isLast && !result.dayDone && <p className="mt-3 text-sm text-[var(--ink-2)]">あしたは「ふくしゅうクエスト」から はじめよう。いちばん コインが <span className="whitespace-nowrap">もらえるよ 🪙</span></p>}
         {/* loop131: おさらいは もう もって いる シール（まえは まいかい「ゲット！」）。ログインした 子の きろくしない おわりは シールも 入らない → 出さない */}
-        {sticker && !(offline && hasAccountMark()) && (
+        {sticker && !unsaved && (
           <div className="ring-pop mx-auto mt-3 flex max-w-xs items-center gap-3 rounded-2xl border-2 border-dashed border-[var(--gold-dark)] bg-[var(--bg)] p-3 text-left" data-testid="lesson-sticker">
             <span className="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-white text-4xl shadow" aria-hidden><span className={emojiFit(sticker.emoji)}>{sticker.emoji}</span></span>
             <span className="min-w-0">
@@ -275,10 +278,11 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
             </span>
           </div>
         )}
-        {sticker && !(offline && hasAccountMark()) && <Link href="/stickers" className="mt-1 inline-flex min-h-10 items-center text-sm font-black text-[var(--volt)] underline underline-offset-4">📒 シールちょうを みる</Link>}
+        {sticker && !unsaved && <Link href="/stickers" className="mt-1 inline-flex min-h-10 items-center text-sm font-black text-[var(--volt)] underline underline-offset-4">📒 シールちょうを みる</Link>}
         {result.ok && <Link href={`/recap/${lesson.lessonNo}`} className="btn btn-primary mt-3 w-full">🎬 きょうの まとめを みる（2ふん・おまけ）</Link>}
         {offline && <div className="mt-3"><OfflineNote show note="こんかいの きろくと コインは のこらないよ" /></div>}
-        {!result.ok && result.code !== "DAILY_LIMIT" && <button className="btn btn-coin mt-4" onClick={() => { setResult(null); setStep(Math.max(0, steps.findIndex((s) => s.kind === "quiz"))); }}>クイズを もういちど</button>}
+        {/* loop133: クイズの 点が たりない ときだけ（ほかの わけ〈まだ ひらいて いない など〉では やりなおしても おなじ） */}
+        {!result.ok && result.code === "QUIZ_LOW" && <button className="btn btn-coin mt-4" onClick={() => { setResult(null); setStep(Math.max(0, steps.findIndex((s) => s.kind === "quiz"))); }}>クイズを もういちど</button>}
         <Link href="/map" className="btn btn-primary mt-4 w-full">マップへもどる</Link>
         {/* run16 B: おうちの方の ご意見（いちばん 下・小さく。子どもが まちがえて おしにくい ように） */}
         <FeedbackButton page="lesson_end" lessonNo={lesson.lessonNo} />

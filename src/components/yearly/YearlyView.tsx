@@ -232,7 +232,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
 
   // ---------------------------------------------------------------- 結果
   if (phase === "result" && outcome) {
-    if (!outcome.ok && outcome.code === "OTHER_CHILD") return <OtherChildCard />;
+    if (!outcome.ok && (outcome.code === "OTHER_CHILD" || outcome.code === "LOGIN_GONE")) return <OtherChildCard loginGone={outcome.code === "LOGIN_GONE"} />;
     if (!outcome.ok && outcome.retry) {
       return (
         <div className="card rpg-rivets p-6 text-center" data-testid="yearly-save-failed" aria-live="polite">

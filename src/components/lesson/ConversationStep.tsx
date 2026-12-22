@@ -26,6 +26,7 @@ import { StandingFigure } from "@/components/characters/StandingArt";
 import { COIN_RULES } from "@/lib/domain/config";
 import { KANA_MAX_LESSON } from "@/lib/kana";
 import { useKanaModeValue } from "@/lib/kana/KanaMode";
+import { aiJaForChild } from "@/lib/kana/gradeKanji";
 import { playUncut, useKeepAwake } from "@/lib/device/away";
 import { scrollBehavior } from "@/lib/device/motion";
 
@@ -256,9 +257,11 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
           const s = scriptedReply({ conversation: conv, history, childText: said, maxTurns, character, lessonNo });
           return { success: true, ...s, suggestionsJa: s.suggestionsJa ?? [] };
         })();
-    setBubbles((b) => [...b, { role: "ai", text: reply.replyEn, ja: reply.replyJa }]);
+    // loop133: AI の 日本語は 漢字の チェックを とおって いない → 1・2年（かな）に 漢字・小3〜6 に まだ ならって いない 漢字なら 出さない
+    const jaOk = (t: string | undefined) => (reply.source === "ai" ? aiJaForChild(t, kanaMode.kana, kanaMode.schoolGrade) : t);
+    setBubbles((b) => [...b, { role: "ai", text: reply.replyEn, ja: jaOk(reply.replyJa) }]);
     setSuggestions(reply.suggestions);
-    setSuggestionsJa(reply.suggestionsJa ?? []);
+    setSuggestionsJa((reply.suggestionsJa ?? []).map((t) => jaOk(t) ?? ""));
     if (reply.usedTarget) setStars((s) => s + 1);
     // サーバーが done を返さなくても、さいだいターンで おわり
     const finished = reply.done || childTurns + 1 >= maxTurns;

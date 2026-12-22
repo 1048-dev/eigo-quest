@@ -160,7 +160,7 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
   const limit = await checkDailyLessonLimit(userId, lessonNo, now);
   if (!limit.ok && !(await startedRecently(userId, lessonNo, now))) return { ok: false as const, reasonJa: limit.reasonJa, code: limit.code };
   if (input.quizScore < CURRICULUM_RULES.lessonQuizPassRate) {
-    return { ok: false as const, reasonJa: "クイズを もう いっかい やってみよう！7わり できたら クリアだよ。" };
+    return { ok: false as const, reasonJa: "クイズを もう いっかい やってみよう！7わり できたら クリアだよ。", code: "QUIZ_LOW" };
   }
   const today = localDate(now);
 

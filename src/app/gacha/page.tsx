@@ -88,7 +88,9 @@ export default function GachaPage() {
     setOffline(!!r.data.offline);
     if (r.data.ok && r.data.monster) {
       setResult(r.data);
+      // loop133: ...c で learnerRef を のこす（まえは 1かい まわすと きえて、2かいめから きょうだいの コインを つかえた）
       setCol((c) => ({
+        ...c,
         coins: r.data.coins,
         rareTickets: r.data.rareTickets,
         owned: ownedMap.has(r.data.monster!.id)

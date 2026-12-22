@@ -54,3 +54,14 @@ export function pickForGrade(kana: boolean, schoolGrade: number | null | undefin
   if (typeof schoolGrade !== "number" || !Number.isFinite(schoolGrade)) return kanji;
   return kanjiAllLearned(kanji, maxKanjiGrade(schoolGrade, now)) ? kanji : kanaText;
 }
+
+/**
+ * loop133: AI が つくった 日本語（かなの 文が ない）を その 子に 見せて よいか。だめなら undefined（出さない）。
+ *  かなモード → 漢字が 1 つでも あれば だめ。小3〜6 → ならった 漢字だけ なら よい。学年が わからない → そのまま
+ */
+export function aiJaForChild(text: string | undefined, kana: boolean, schoolGrade: number | null | undefined, now = new Date()): string | undefined {
+  if (!text) return undefined;
+  if (kana) return kanjiAllLearned(text, 0) ? text : undefined;
+  if (typeof schoolGrade !== "number" || !Number.isFinite(schoolGrade)) return text;
+  return kanjiAllLearned(text, maxKanjiGrade(schoolGrade, now)) ? text : undefined;
+}
