@@ -35,7 +35,7 @@ describe("ループ 165", () => {
     expect(text(1198)).not.toContain("Round Table");
     expect(text(1198)).not.toContain("えんたくで");
     expect(lesson(1198).conversation!.lines[3].en).toContain("At the Hall of Wisdom, Priya and I were shy");
-    expect(seg(1198, 7).subtitleJa).toContain("ちえの 議事堂で");
+    expect(seg(1198, 7).subtitleJa).toContain("ちえの ぎじどうで");
   });
 
   it("ワールドの ふるい 名前が のこって いない", () => {
