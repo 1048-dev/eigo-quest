@@ -74,8 +74,9 @@ export const OPS = [
   [178, "teacher.segments.18.slide.items", null, ["A small g?", "A small y?"]],
   [91, "teacher.segments.18.slide.items", null, ["B", "D"]],
   [91, "teacher.segments.19.slide.items", null, ["It's B."]],
-  [337, "teacher.segments.18.slide.items", null, ["BA-na-na", "ba-NA-na"]],
-  [337, "teacher.segments.19.slide.items", null, ["ba-NA-na"]],
+  //    L337（アクセント）は そのまま: 黒板に 大文字の しるしは つかわない きまり（run19 P7）。ためしに かえて もどした
+  [337, "teacher.segments.18.slide.items", null, ["ba-na-na"]],
+  [337, "teacher.segments.19.slide.items", null, ["banana"]],
   // 6. こたえの 黒板に ちがう 文（L415・L446・L897・L1088・L844・L1134・L1156）
   [415, "teacher.segments.19.slide.items", null, ["The judge picks the winner."]],
   [446, "teacher.segments.19.slide.items", null, ["Yes, I am!"]],

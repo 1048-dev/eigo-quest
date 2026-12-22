@@ -63,7 +63,7 @@ describe("ループ 164", () => {
     expect(seg(91, 18).slide!.items).toEqual(["B", "D"]);
     expect(seg(91, 19).slide!.items).toEqual(["It's B."]);
     expect(seg(178, 18).slide!.items).toEqual(["A small g?", "A small y?"]);
-    expect(seg(337, 19).slide!.items).toEqual(["ba-NA-na"]);
+    expect(seg(337, 19).slide!.items).toEqual(["banana"]); // run19 P7: 黒板に 強勢の しるしは つかわない
     expect(seg(446, 19).slide!.items).toEqual(["Yes, I am!"]);
     expect(seg(897, 18).slide!.items).toEqual(["An opinion."]);
     expect(seg(1088, 19).say).toContain("The wind was as cold as ice.");
