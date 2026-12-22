@@ -9,6 +9,7 @@
  *  7. こたえ・Your turn の 黒板（L660・L739・L939・L792・L1199・L1117）・だれの ことばか（L451・L638）・L40 the の スライド・half の かな
  */
 import { execFileSync } from "node:child_process";
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { getLesson } from "@/lib/curriculum";
 import { spokenInSegment, unknownSlideItems } from "@/lib/teacher/timing";
@@ -24,6 +25,14 @@ const words = (s: string) => s.toLowerCase().replace(/[^a-z0-9' ]+/g, " ").repla
 describe("ループ 161", () => {
   it("スクリプトを もう いちど うごかしても なにも かわらない", () => {
     expect(execFileSync(process.execPath, ["scripts/loop161-content.mjs", "--dry"], { encoding: "utf8" })).toContain("dry: 0 かえた");
+  });
+
+  it("テストが import しても ないようを かきかえない（main の ときだけ うごく）", () => {
+    for (const f of ["scripts/loop160-content.mjs", "scripts/loop161-content.mjs"]) {
+      expect(readFileSync(f, "utf8"), f).toMatch(/if \(process\.argv\[1\] && import\.meta\.url === pathToFileURL\(process\.argv\[1\]\)\.href\) main\(\);/);
+    }
+    // import された あとも ループ 161 の 黒板の まま（まえは loop160 の import で 小文字に もどって いた）
+    expect(seg(1199, 17).slide!.items![0]).toBe("Yes, it's the end.");
   });
 
   it("L979・L980 の 目標は ロールプレイと あう（エンバーの やく では ない）", () => {

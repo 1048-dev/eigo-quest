@@ -1,6 +1,7 @@
 // ループ 161: QA で 見つけた ないようの なおし（2かい うごかしても おなじ）
 // node scripts/loop161-content.mjs [--dry]
 import { readFileSync, writeFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
 
 const DRY = process.argv.includes("--dry");
 const W = (n) => `content/curriculum/worlds/world-${String(n).padStart(2, "0")}.json`;
@@ -71,76 +72,81 @@ export const OPS = [
 ];
 
 
-let changed = 0;
-const raws = new Map();
-const readRaw = (f) => {
-  if (!raws.has(f)) raws.set(f, { s: readFileSync(f, "utf8"), changed: false });
-  return raws.get(f);
-};
-for (const [f, from, to] of RAW) {
-  const r = readRaw(f);
-  const n = r.s.split(from).length - 1;
-  if (!n) continue;
-  r.s = r.s.split(from).join(to);
-  r.changed = true;
-  changed += n;
-  console.log(`${f}: ${from.slice(0, 50)} ×${n}`);
-}
-if (!DRY) for (const [f, r] of raws) if (r.changed) writeFileSync(f, r.s);
+// ループ 161: テストが import した ときは うごかさない（まえは vitest の なかで --dry なしで かきかえて いた）
+function main() {
+  let changed = 0;
+  const raws = new Map();
+  const readRaw = (f) => {
+    if (!raws.has(f)) raws.set(f, { s: readFileSync(f, "utf8"), changed: false });
+    return raws.get(f);
+  };
+  for (const [f, from, to] of RAW) {
+    const r = readRaw(f);
+    const n = r.s.split(from).length - 1;
+    if (!n) continue;
+    r.s = r.s.split(from).join(to);
+    r.changed = true;
+    changed += n;
+    console.log(`${f}: ${from.slice(0, 50)} ×${n}`);
+  }
+  if (!DRY) for (const [f, r] of raws) if (r.changed) writeFileSync(f, r.s);
 
-const files = new Map();
-function load(f) {
-  if (!files.has(f)) {
-    const raw = raws.get(f)?.changed ? raws.get(f).s : readFileSync(f, "utf8");
-    files.set(f, { crlf: raw.includes("\r\n"), json: JSON.parse(raw), changed: false });
-  }
-  return files.get(f);
-}
-function lessonOf(n) {
-  const file = load(W(Math.ceil(n / 30)));
-  const lesson = file.json.lessons.find((l) => l.lessonNo === n);
-  if (!lesson) throw new Error(`L${n} not found`);
-  return { file, lesson };
-}
-for (const [n, i] of QUIZ_BOARDS) {
-  const { file, lesson } = lessonOf(n);
-  const seg = lesson.teacher.segments[i];
-  if (seg?.kind !== "check") throw new Error(`L${n} s${i}: check では ない`);
-  const ch = quizChoices(seg.say);
-  if (!ch) throw new Error(`L${n} s${i}: A／B が ない: ${seg.say}`);
-  if (JSON.stringify(seg.slide.items) === JSON.stringify(ch)) continue;
-  seg.slide.items = ch;
-  file.changed = true;
-  changed++;
-  console.log(`L${n} s${i} クイズの 黒板: ${ch.join(" | ")}`);
-}
-for (const [n, path, from, to] of OPS) {
-  const { file, lesson } = lessonOf(n);
-  const keys = path.split(".");
-  let parent = lesson;
-  for (const k of keys.slice(0, -1)) parent = parent?.[k];
-  const last = keys.at(-1);
-  const cur = parent?.[last];
-  if (cur === undefined) throw new Error(`L${n} ${path}: not found`);
-  if (from === null) {
-    if (JSON.stringify(cur) === JSON.stringify(to)) continue;
-    parent[last] = to;
-  } else {
-    if (typeof cur !== "string") throw new Error(`L${n} ${path}: not a string`);
-    if (cur.includes(to)) continue; // to が from を ふくむ ときも 2かいめは なにも しない
-    if (!cur.includes(from)) {
-      throw new Error(`L${n} ${path}: "${from}" が ない: ${cur}`);
+  const files = new Map();
+  function load(f) {
+    if (!files.has(f)) {
+      const raw = raws.get(f)?.changed ? raws.get(f).s : readFileSync(f, "utf8");
+      files.set(f, { crlf: raw.includes("\r\n"), json: JSON.parse(raw), changed: false });
     }
-    parent[last] = cur.replace(from, to);
+    return files.get(f);
   }
-  file.changed = true;
-  changed++;
-  console.log(`L${n} ${path}`);
+  function lessonOf(n) {
+    const file = load(W(Math.ceil(n / 30)));
+    const lesson = file.json.lessons.find((l) => l.lessonNo === n);
+    if (!lesson) throw new Error(`L${n} not found`);
+    return { file, lesson };
+  }
+  for (const [n, i] of QUIZ_BOARDS) {
+    const { file, lesson } = lessonOf(n);
+    const seg = lesson.teacher.segments[i];
+    if (seg?.kind !== "check") throw new Error(`L${n} s${i}: check では ない`);
+    const ch = quizChoices(seg.say);
+    if (!ch) throw new Error(`L${n} s${i}: A／B が ない: ${seg.say}`);
+    if (JSON.stringify(seg.slide.items) === JSON.stringify(ch)) continue;
+    seg.slide.items = ch;
+    file.changed = true;
+    changed++;
+    console.log(`L${n} s${i} クイズの 黒板: ${ch.join(" | ")}`);
+  }
+  for (const [n, path, from, to] of OPS) {
+    const { file, lesson } = lessonOf(n);
+    const keys = path.split(".");
+    let parent = lesson;
+    for (const k of keys.slice(0, -1)) parent = parent?.[k];
+    const last = keys.at(-1);
+    const cur = parent?.[last];
+    if (cur === undefined) throw new Error(`L${n} ${path}: not found`);
+    if (from === null) {
+      if (JSON.stringify(cur) === JSON.stringify(to)) continue;
+      parent[last] = to;
+    } else {
+      if (typeof cur !== "string") throw new Error(`L${n} ${path}: not a string`);
+      if (cur.includes(to)) continue; // to が from を ふくむ ときも 2かいめは なにも しない
+      if (!cur.includes(from)) {
+        throw new Error(`L${n} ${path}: "${from}" が ない: ${cur}`);
+      }
+      parent[last] = cur.replace(from, to);
+    }
+    file.changed = true;
+    changed++;
+    console.log(`L${n} ${path}`);
+  }
+  if (!DRY) for (const [f, file] of files) {
+    if (!file.changed) continue;
+    let s = JSON.stringify(file.json, null, 2) + "\n";
+    if (file.crlf) s = s.replace(/\n/g, "\r\n");
+    writeFileSync(f, s);
+  }
+  console.log(`${DRY ? "dry: " : ""}${changed} かえた`);
 }
-if (!DRY) for (const [f, file] of files) {
-  if (!file.changed) continue;
-  let s = JSON.stringify(file.json, null, 2) + "\n";
-  if (file.crlf) s = s.replace(/\n/g, "\r\n");
-  writeFileSync(f, s);
-}
-console.log(`${DRY ? "dry: " : ""}${changed} かえた`);
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();
