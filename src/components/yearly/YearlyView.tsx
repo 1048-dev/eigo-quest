@@ -27,6 +27,7 @@ import type { YearlyAnswers, YearlyTest } from "@/lib/yearly/types";
 import { useK, useKanaMode, useKanaModeValue } from "@/lib/kana/KanaMode";
 import { contentJaForChild } from "@/lib/kana/gradeKanji";
 import { aiJaForChild } from "@/lib/kana/gradeKanji";
+import { useGradeJa } from "@/lib/kana/useGradeJa";
 
 /** loop136: ふりかえりの コメントに その 子が まだ ならって いない 漢字が ある ときの かわり（かなだけ） */
 export const YEARLY_COMMENT_KANA_JA = "がんばったね！";
@@ -80,6 +81,8 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
   // run20 D: 小1・小2 の 子どもは かな だけ
   const kana = useKanaMode();
   const schoolGrade = useKanaModeValue().schoolGrade;
+  // loop147: 小3〜6 は まだ ならって いない 漢字の ある ことばを よみに（見せる 文だけ・声は 英語）
+  const gradeJa = useGradeJa();
   // 改善ループ 127: 3〜6年は 学校で ならった 漢字だけ（まえは かなか 漢字かの 2つ だけで、3年にも「結果」「段階」など）
   const k = useK();
   const day = (d: string) => formatDayJa(d, kana);
@@ -342,7 +345,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
     const p = test.speaking.prompts[idx];
     body = (
       <>
-        {idx === 0 && <p className="rounded-xl bg-black/25 p-2 text-sm"><span lang="en">{test.speaking.introEn}</span><br /><span className="text-xs text-[var(--ink-2)]">{/* loop142 */}{contentJaForChild(test.speaking.introJa, kana)}</span></p>}
+        {idx === 0 && <p className="rounded-xl bg-black/25 p-2 text-sm"><span lang="en">{test.speaking.introEn}</span><br /><span className="text-xs text-[var(--ink-2)]">{/* loop142 */}{gradeJa(contentJaForChild(test.speaking.introJa, kana) ?? "")}</span></p>}
         <SpeakingTask key={p.id} prompt={p} character={test.character} stage={test.stage} value={answers.speaking[p.id] ?? ""} onChange={(t) => setAnswers((a) => ({ ...a, speaking: { ...a.speaking, [p.id]: t } }))} />
       </>
     );

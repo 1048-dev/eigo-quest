@@ -8,6 +8,7 @@ import { speakItem } from "@/lib/speech/tts";
 import type { WritingTask } from "@/lib/yearly/types";
 import { useK, useKanaMode } from "@/lib/kana/KanaMode";
 import { contentJaForChild } from "@/lib/kana/gradeKanji";
+import { useGradeJa } from "@/lib/kana/useGradeJa";
 
 /** ステージ1 の ことばの 選択肢: 3つの 絵の こたえ ぜんぶ（絵ごとに ならびを ずらす。きまった じゅんばん） */
 export function wordOptions(task: WritingTask, i: number): string[] {
@@ -39,7 +40,9 @@ export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
 }) {
   const k = useK();
   // loop142: 1・2年（かなモード）の 子には 漢字の 問題文を 出さない
-  const promptJa = contentJaForChild(task.promptJa, useKanaMode());
+  // loop147: 小3〜6 は まだ ならって いない 漢字の ある ことばを よみに（見せる 文だけ・声は 英語）
+  const gradeJa = useGradeJa();
+  const promptJa = gradeJa(contentJaForChild(task.promptJa, useKanaMode()) ?? "");
   const count = englishWords(text).length;
   const soundPick = stage === 1 && task.kind === "words" && (task.items ?? []).length >= 2;
   return (
@@ -62,7 +65,7 @@ export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
             <div key={i} className="rounded-xl bg-black/25 p-2">
               <div className="flex items-center gap-3">
                 <span className="text-4xl" aria-hidden>{it.emoji}</span>
-                <span className="text-xs text-[var(--ink-2)]">{it.hintJa}</span>
+                <span className="text-xs text-[var(--ink-2)]">{gradeJa(it.hintJa)}</span>
               </div>
               <div className="mt-2 grid grid-cols-3 gap-2" role="radiogroup" aria-label={`${i + 1}つめの ことば`}>
                 {wordOptions(task, i).map((w, k) => (
@@ -82,7 +85,7 @@ export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
             <label key={i} className="flex items-center gap-3 rounded-xl bg-black/25 p-2">
               <span className="text-4xl" aria-hidden>{it.emoji}</span>
               <span className="flex-1">
-                <span className="block text-xs text-[var(--ink-2)]">{it.hintJa}</span>
+                <span className="block text-xs text-[var(--ink-2)]">{gradeJa(it.hintJa)}</span>
                 <input
                   lang="en"
                   autoCapitalize="none"

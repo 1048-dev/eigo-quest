@@ -19,6 +19,7 @@ import { readLocalProgress } from "@/lib/offline/localProgress";
 import { currentLessonFrom, isKanaFor } from "./index";
 import { isParentPath } from "./parentPaths";
 import { inSecondTermOrLater, kanjiAllLearned, maxKanjiGrade, pickForGrade } from "./gradeKanji";
+import { loadReadings } from "./readings";
 
 export interface KanaModeValue {
   /** true = ひらがな・カタカナ だけ（小1・小2） */
@@ -129,6 +130,10 @@ export function KanaModeProvider({ children, fixed }: { children: ReactNode; fix
 
   // 保護者の 画面（おうちの方・ログイン・とうろく・規約 など）は いつも いままでの 文
   const v = fixed ?? (isParentPath(path) ? PARENT_VALUE : value);
+
+  // loop147: 小3〜6 と わかったら ことば → よみ の 表を さきに よみこむ（まえは クイズの 1問めで 漢字 → かなに かわって いた）
+  const needReadings = !v.kana && typeof v.schoolGrade === "number" && v.schoolGrade >= 3;
+  useEffect(() => { if (needReadings) void loadReadings(); }, [needReadings]);
   return <KanaModeContext.Provider value={v}>{children}</KanaModeContext.Provider>;
 }
 

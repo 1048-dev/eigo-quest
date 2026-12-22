@@ -27,6 +27,7 @@ import { COIN_RULES } from "@/lib/domain/config";
 import { KANA_MAX_LESSON } from "@/lib/kana";
 import { useKanaModeValue } from "@/lib/kana/KanaMode";
 import { aiJaForChild, contentJaForChild } from "@/lib/kana/gradeKanji";
+import { useGradeJa } from "@/lib/kana/useGradeJa";
 import { playUncut, useKeepAwake } from "@/lib/device/away";
 import { scrollBehavior } from "@/lib/device/motion";
 
@@ -250,6 +251,8 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   }, [waiting, bubbles.length]);
 
   const kanaMode = useKanaModeValue();
+  // loop147: 小3〜6 は サーバーの かいわの やく（replyJa・suggestionsJa。lessonForChild を とおらない）も よみに
+  const gradeJa = useGradeJa();
   const childTurns = bubbles.filter((b) => b.role === "child").length;
   // 改善ループ 3: 1・2年の レッスンは タイプさせない（PLAN の きまり）。えらぶ ことばが ある ときは 入力らんを 出さない。
   // としょかんの フリートーク（variant.endpoint あり・lessonNo は いつも 1）は いままでどおり
@@ -387,7 +390,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
               {b.role === "ai" ? (
                 <button className="rounded-2xl rounded-tl-sm border-2 border-[#7a4e0c]/50 bg-white p-2 text-left text-[#2a1a03]" onClick={() => { stopMic(); void say(b.text); }} aria-label={`${name}: ${b.text}（もういちど きく）`}>
                   <span className="block text-lg font-black">{b.text} <span aria-hidden className="text-sm">🔊</span></span>
-                  {b.ja && <span className="block text-xs text-[#6b5a3a]">{b.ja}</span>}
+                  {b.ja && <span className="block text-xs text-[#6b5a3a]">{gradeJa(b.ja)}</span>}
                 </button>
               ) : (
                 <p className="rounded-2xl rounded-tr-sm bg-[#2fd08a] p-2 text-lg font-black text-white">{b.text}</p>
@@ -452,7 +455,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
                   <div key={s} className="flex max-w-full items-stretch gap-1">
                     <button className="btn min-w-0 flex-col bg-[var(--surface)] px-3 py-1 text-base" onClick={() => { stopMic(); void send(s); }} disabled={busy}>
                       <span>{s}</span>
-                      {suggestionsJa[i] && <span className="block text-xs font-normal text-[var(--ink-2)]">{suggestionsJa[i]}</span>}
+                      {suggestionsJa[i] && <span className="block text-xs font-normal text-[var(--ink-2)]">{gradeJa(suggestionsJa[i])}</span>}
                     </button>
                     {/* 改善ループ 25: 英語を まだ 読めない 子（1・2年）が、えらぶ まえに きける（run19 の「えらぶ ことばには 🔊」）。〇〇 は 読まない */}
                     <button type="button" data-hear className="min-h-10 min-w-10 shrink-0 rounded-xl border-2 border-[#7a4e0c]/40 bg-[var(--surface)] text-lg" onClick={() => { stopMic(); void hear(s); }} disabled={busy} aria-label={`${s}（きく）`}>🔊</button>

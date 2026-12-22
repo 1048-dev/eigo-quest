@@ -1,6 +1,7 @@
 "use client";
 import { useK, useKanaMode } from "@/lib/kana/KanaMode";
 import { contentJaForChild } from "@/lib/kana/gradeKanji";
+import { useGradeJa } from "@/lib/kana/useGradeJa";
 /**
  * 力だめしの「話す」: AI の キャラクターが しつもんを 読み上げ → 子どもが マイクで こたえる（使えない ときは 入力）。
  * 採点は さいごに まとめて（サーバーで AI、つながらない ときは ルール）。ここでは こたえを あつめるだけ。
@@ -24,7 +25,9 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
 }) {
   const [listening, setListening] = useState(false);
   const [showJa, setShowJa] = useState(stage <= 2);
-  const askJa = contentJaForChild(prompt.askJa, useKanaMode());
+  // loop147: 小3〜6 は まだ ならって いない 漢字の ある ことばを よみに（見せる 文だけ・声は 英語）
+  const gradeJa = useGradeJa();
+  const askJa = gradeJa(contentJaForChild(prompt.askJa, useKanaMode()) ?? "");
   const [supported, setSupported] = useState(false);
   const [missed, setMissed] = useState(false);
   // loop146: Siri・音声入力が オフ（アップルの きかい）→ マイクが きえた わけと なおしかたを 出す

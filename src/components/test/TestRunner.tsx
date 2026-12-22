@@ -30,6 +30,7 @@ import type { ArenaMode } from "@/lib/domain/arena";
 import { OfflineNote } from "@/components/common/OfflineNote";
 import { TestStartResponseSchema, TestSubmitResponseSchema, type TestStartResponse, type TestSubmitResponse } from "@/lib/api/contracts";
 import { useK, useKanaModeValue } from "@/lib/kana/KanaMode";
+import { labelsForGrade, useGradeJa } from "@/lib/kana/useGradeJa";
 import { choiceLabelForChild, contentJaForChild, writtenFeedbackForChild } from "@/lib/kana/gradeKanji";
 import { useKeepAwake } from "@/lib/device/away";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
@@ -68,6 +69,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   const [practicing, setPracticing] = useState(false);
   const k = useK();
   const kanaMode = useKanaModeValue();
+  // loop147: 小3〜6 は かいせつ・こたえの まだ ならって いない 漢字の ある ことばを よみに
+  const gradeJa = useGradeJa();
   // loop141: 電波なしの 出題で つかう かなモード（start を つくりなおさない ため ref）
   const kanaRef = useRef(kanaMode.kana);
   kanaRef.current = kanaMode.kana;
@@ -244,8 +247,12 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
               {wrong.map((f) => {
                 const q = session.questions.find((x) => x.id === f.questionId);
                 // loop139: 1・2年（かなモード）の 子には 漢字の ある かいせつを 出さない・うごきの こたえは 絵だけ・ほかの 漢字の こたえも 出さない
-                const explain = contentJaForChild(f.explanationJa, kanaMode.kana);
-                const answer = f.correctAnswer ? contentJaForChild(choiceLabelForChild(f.correctAnswer, q?.type ?? "", kanaMode.kana), kanaMode.kana) : undefined;
+                const explain = gradeJa(contentJaForChild(f.explanationJa, kanaMode.kana) ?? "");
+                // loop147: 選択肢と おなじ 見せかた（よみが おなじに なる 選択肢 どうしは 漢字の まま）
+                const labels = (q?.choices ?? []).map((c) => c.label);
+                const at = f.correctAnswer ? labels.indexOf(f.correctAnswer) : -1;
+                const answerLabel = at >= 0 ? labelsForGrade(labels, gradeJa)[at] : gradeJa(f.correctAnswer ?? "");
+                const answer = f.correctAnswer ? contentJaForChild(choiceLabelForChild(answerLabel, q?.type ?? "", kanaMode.kana), kanaMode.kana) : undefined;
                 return (
                 <li key={f.questionId} className="relative rounded-xl bg-[var(--bg)] p-3 pr-16">
                   <ListenAgain q={q} answer={f.correctAnswer} />

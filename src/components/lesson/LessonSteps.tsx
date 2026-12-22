@@ -27,6 +27,7 @@ import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 import { speedLabel } from "@/lib/curriculum/speedLabel";
 import { useKanaMode, useKanaModeValue } from "@/lib/kana/KanaMode";
 import { aiJaForChild, contentJaForChild, writtenFeedbackForChild } from "@/lib/kana/gradeKanji";
+import { labelsForGrade, useGradeJa } from "@/lib/kana/useGradeJa";
 import { ANSWER_MAX } from "@/lib/domain/clipAnswer";
 import { isAway, playUncut, whenBack } from "@/lib/device/away";
 import { retryImport } from "@/lib/device/freshPage";
@@ -398,6 +399,8 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
   initial?: { phase?: "text" | "questions"; shown?: boolean; index?: number };
 }) {
   const [phase, setPhase] = useState<"text" | "questions">(initial?.phase ?? "text");
+  // loop147: 小3〜6 は 選択肢の まだ ならって いない 漢字の ある ことばを よみに（問題文・解説は lessonForChild で もう よみ）
+  const gradeJa = useGradeJa();
   const [shown, setShown] = useState(mode === "read" || !!initial?.shown);
   const [showJa, setShowJa] = useState(false);
   const [playing, setPlaying] = useState(false);
@@ -492,9 +495,9 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
       <p className="mt-1 text-lg font-black">{q.promptJa}</p>
       {q.audioText && <button type="button" className="btn mt-3 bg-[var(--surface)]" onClick={() => sayLine(q.audioText!)}>🔊 もういちど きく</button>}
       <div className="mt-4 grid gap-2">
-        {q.choices.map((c) => (
+        {q.choices.map((c, i, all) => (
           <button key={c.id} type="button" disabled={!!flash} className={`card min-w-0 px-3 py-3 text-left font-bold [overflow-wrap:anywhere] ${flash && !flash.ok && c.id === q.answer ? "outline outline-4 outline-[var(--ok)]" : ""}`} onClick={() => answer(c.id)}
-            {...(process.env.E2E === "1" && c.id === q.answer ? { "data-e2e-correct": "1" } : {})}>{c.label}</button>
+            {...(process.env.E2E === "1" && c.id === q.answer ? { "data-e2e-correct": "1" } : {})}>{labelsForGrade(all.map((x) => x.label), gradeJa)[i]}</button>
         ))}
       </div>
       {flash && <div className="mt-3 flex items-center justify-center gap-3"><EmmaReact ok={flash.ok} seed={qi} /><p className={`min-w-0 font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p></div>}

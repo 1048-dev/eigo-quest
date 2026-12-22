@@ -14,6 +14,9 @@ import { speakTtsText } from "@/lib/speech/ttsKey";
 import { choiceSpeech, canUseRecorded, yearlyItemLines } from "@/lib/yearly/audio";
 import type { ChoiceItem, ReadingPassage } from "@/lib/yearly/types";
 import { onAway } from "@/lib/device/away";
+import { useKanaMode } from "@/lib/kana/KanaMode";
+import { contentJaForChild } from "@/lib/kana/gradeKanji";
+import { useGradeJa } from "@/lib/kana/useGradeJa";
 
 export { choiceSpeech };
 
@@ -57,6 +60,10 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick, plays: pl
   plays?: number;
   onPlays?: (delta: number) => void;
 }) {
+  // loop147: 小3〜6 は まだ ならって いない 漢字の ある ことばを よみに。1・2年は 漢字の ある 問題文を 出さない
+  const gradeJa = useGradeJa();
+  const kana = useKanaMode();
+  const promptJa = gradeJa(contentJaForChild(item.promptJa, kana) ?? "");
   const [ownPlays, setOwnPlays] = useState(0);
   const plays = playsFromParent ?? ownPlays;
   const setPlays = (f: (p: number) => number) => { if (onPlays) onPlays(f(0)); else setOwnPlays(f); };
@@ -115,7 +122,7 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick, plays: pl
 
   return (
     <div className="space-y-3">
-      {item.promptJa && <p className="text-sm font-bold text-[var(--ink-2)]">{item.promptJa}</p>}
+      {promptJa && <p className="text-sm font-bold text-[var(--ink-2)]">{promptJa}</p>}
 
       {listening && (
         <button className={`btn w-full ${left > 0 ? "btn-coin" : "btn-ghost"}`} onClick={() => void play()} disabled={playing || left <= 0} aria-label={`きく（のこり ${left} かい）`}>

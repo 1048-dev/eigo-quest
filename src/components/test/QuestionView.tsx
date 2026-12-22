@@ -15,6 +15,7 @@ import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 import { speedLabel } from "@/lib/curriculum/speedLabel";
 import { useKanaMode, useKanaModeValue } from "@/lib/kana/KanaMode";
 import { choiceLabelForChild, promptJaForChild } from "@/lib/kana/gradeKanji";
+import { labelsForGrade, useGradeJa } from "@/lib/kana/useGradeJa";
 
 export interface AnswerEvent {
   value: string;
@@ -87,8 +88,16 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
   /** 時間切れに なった（E2E の ロボットが「おそかった」と わかる ため。data-e2e-timedout） */
   const [timedOut, setTimedOut] = useState(false);
   // loop139: かなモードの 子には 漢字の ある うごきの 選択肢を 絵だけ・問題文を かなで（見せる 文字だけ。こたえの id は おなじ）
-  const shown = (label: string) => choiceLabelForChild(label, q.type, kana);
+  // loop147: 小3〜6 は まだ ならって いない 漢字の ある ことばを よみに（問題文・選択肢・画面の ことば。こたえの id は おなじ）
+  const gradeJa = useGradeJa();
+  const gradeLabels = labelsForGrade((q.choices ?? []).map((c) => c.label), gradeJa);
+  const shown = (label: string) => {
+    const i = (q.choices ?? []).findIndex((c) => c.label === label);
+    return choiceLabelForChild(i >= 0 ? gradeLabels[i] : gradeJa(label), q.type, kana);
+  };
   const sizeOf = choiceSetClass((q.choices ?? []).map((c) => shown(c.label)));
+  const promptShown = gradeJa(promptJaForChild(q.promptJa, kana) ?? "");
+  const displayShown = q.display ? gradeJa(tidyNestedParens(q.display)) : "";
   const elapsed = () => Math.round(performance.now() - shownAt.current);
   const [kanaHint, setKanaHint] = useState(false);
   // 改善ループ 7: 電話・ほかの アプリで 画面が かくれた あいだは 時計も 声も とめ、もどったら 声から やりなおす
@@ -156,7 +165,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
   const robot = process.env.E2E === "1" && e2eAnswer !== undefined ? { "data-e2e-answer": e2eAnswer, "data-e2e-type": q.type, "data-e2e-timedout": timedOut ? "1" : "0" } : undefined;
   return (
     <div className="card p-5" {...robot}>
-      <p className="text-center font-bold text-[var(--ink-2)]">{promptJaForChild(q.promptJa, kana)}</p>
+      <p className="text-center font-bold text-[var(--ink-2)]">{promptShown}</p>
       {q.playbackRate && <p className="mt-1 text-center text-xs font-black text-[var(--accent)]">⚡ {speedLabel(q.playbackRate, kana, schoolGrade)}</p>}
       {q.timeLimitMs ? (
         <div className="mx-auto mt-2 h-2 w-full max-w-xs overflow-hidden rounded-full bg-[var(--locked)]">
@@ -164,7 +173,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
         </div>
       ) : null}
 
-      {q.display && <p className={`my-4 text-center font-black ${displayTextClass(tidyNestedParens(q.display))}`}>{tidyNestedParens(q.display)}</p>}
+      {q.display && <p className={`my-4 text-center font-black ${displayTextClass(displayShown)}`}>{displayShown}</p>}
       {q.audioText && q.type !== "speak" && (
         <div className="text-center">
           <button className="btn bg-[var(--surface)]" onClick={() => playItemAudio(q.audioKey, q.audioText!, q.playbackRate ?? 1)} aria-label={q.hintAudio && !disabled ? "ヒントを きく" : "もういちど きく"}>🔊 {q.hintAudio && !disabled ? "ヒント" : "もういちど"}</button>
@@ -175,7 +184,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
         // 改善ループ 17: 字を 大きく した スマホ（globals.css の max-width: 18em）では、ながい 選択肢（めいれい・文）を 1列に。
         // 2列だと 1行 3〜4文字の 6〜7行（「で」「を」だけの 行）に なって いた。はば 380px 以下の スマホも（ふつうの 字で 90px・5行）。
         // それより ひろい 画面・みじかい 選択肢は いままでどおり 2列（grid-cols-2 は ロボットも つかう ので のこす）
-        <div className={`mt-4 grid grid-cols-2 gap-3 ${q.choices.some((c) => c.label.length > 10) ? "lt-col-grid max-[380px]:grid-cols-1" : ""} ${armed ? "" : "pointer-events-none"}`}>
+        <div className={`mt-4 grid grid-cols-2 gap-3 ${q.choices.some((c) => shown(c.label).length > 10) ? "lt-col-grid max-[380px]:grid-cols-1" : ""} ${armed ? "" : "pointer-events-none"}`}>
           {q.choices.map((c) => {
             const pick = (
               <button key={c.id} disabled={disabled} onClick={() => onAnswer({ value: c.id, responseMs: elapsed() })} {...(process.env.E2E === "1" && c.id === e2eAnswer ? { "data-e2e-correct": "1" } : {})}

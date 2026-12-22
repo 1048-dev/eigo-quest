@@ -16,6 +16,7 @@ import { readLocalProgress } from "@/lib/offline/localProgress";
 import { MapResponseSchema } from "@/lib/api/contracts";
 import { useK, useKanaMode } from "@/lib/kana/KanaMode";
 import { contentJaForChild } from "@/lib/kana/gradeKanji";
+import { useGradeJa } from "@/lib/kana/useGradeJa";
 import { worldNameFor } from "@/lib/game/worlds";
 import { emojiFit, loadStickers, toSticker, type Sticker } from "@/lib/game/stickers";
 import { speak, stopSpeech } from "@/lib/speech/tts";
@@ -30,6 +31,8 @@ export default function StickersPage() {
   const k = useK();
   // loop141: 1・2年（かなモード）の 子には 漢字の いみを 出さない（レッスンの おわりの シールと おなじ）
   const kana = useKanaMode();
+  // loop147: 小3〜6 は まだ ならって いない 漢字の ある ことばを よみに
+  const gradeJa = useGradeJa();
   const [cleared, setCleared] = useState<Set<number> | null>(null);
   const [offline, setOffline] = useState(false);
   /** null = よみこみちゅう */
@@ -84,7 +87,7 @@ export default function StickersPage() {
       {/* 改善ループ 16: えらんだ シールの ことばは 画面の 上に のこる（まえは いちばん 上の カードの 中＝下の ほうで タップすると 画面の 外） */}
       {picked && (
         <p className="sticky top-2 z-20 rounded-2xl border-2 border-[var(--gold-dark)] bg-[#fbe3b0] px-3 py-2 text-center font-black text-[#3b2a12] shadow-lg" aria-live="polite" data-testid="sticker-picked">
-          <span aria-hidden>{picked.emoji}</span> <span lang="en">{picked.text}</span>{contentJaForChild(picked.ja, kana) ? ` ＝ ${picked.ja}` : ""}（Lesson {picked.lessonNo}）
+          <span aria-hidden>{picked.emoji}</span> <span lang="en">{picked.text}</span>{contentJaForChild(picked.ja, kana) ? ` ＝ ${gradeJa(picked.ja)}` : ""}（Lesson {picked.lessonNo}）
         </p>
       )}
       {worlds.map((w) => {
