@@ -99,7 +99,8 @@ describe("4. 3〜6年は L400 までの かいわも タイプできる", () => 
 describe("5. だれが あそぶ？ は いちばん 下の 子の 学年", () => {
   it("みんな 3年 いじょう なら schoolGrade は いちばん 小さい 学年", () => {
     const route = src("src/app/api/kana-mode/route.ts");
-    expect(route).toMatch(/if \(!kana && grades\.every\(\(g\): g is number => typeof g === "number"\)\) schoolGrade = Math\.min\(\.\.\.grades\);/);
+    // loop136: 学年の わからない 子が いても わかる 子の いちばん 下（tests/loop136）
+    expect(route).toContain("if (!kana && known.length) schoolGrade = Math.min(...known);");
   });
   it("3年の 学年なら「暗証番号が必要」は かなの 文", () => {
     function Probe() {
