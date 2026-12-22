@@ -112,7 +112,7 @@ export default function GachaPage() {
       <OfflineNote show={offline} note={"おためし しょうかんは きろくされないよ"} />
 
       <div className="flex items-center justify-between gap-2">
-        <CompanionBubble className="flex-1" size={56} line={{ mood: "excited", text: got ? summonedLine({ stars: RARITY_STYLE[got.rarity].stars, isNew: !!result?.isNew, kana }) : "まほうじんに コインを ささげると、モンスターが しょうかん されるビリ！" }} />
+        <CompanionBubble className="flex-1" size={56} line={{ mood: "excited", text: got ? summonedLine({ stars: RARITY_STYLE[got.rarity].stars, isNew: !!result?.isNew, kana, pick: k }) : "まほうじんに コインを ささげると、モンスターが しょうかん されるビリ！" }} />
       </div>
       <div className="flex justify-end"><CoinBadge coins={col.coins} /><span className="ml-2 rounded-full border-2 border-[#3a2270] bg-[radial-gradient(120%_90%_at_50%_0%,#e9d6ff,#8a55e8_45%,#2c0f66)] px-3 py-1 text-sm font-black text-white shadow-[0_0_14px_rgba(138,85,232,.6)]">🎟️ ×{col.rareTickets}</span></div>
 

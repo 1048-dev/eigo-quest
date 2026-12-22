@@ -5,7 +5,7 @@
  */
 import { Gauge } from "@/components/game/StatusBoard";
 import { BAND_CAN_DO_JA, BAND_CAN_DO_KANA, BAND_EIKEN_JA, BAND_EIKEN_KANA, formatDayJa, type Band } from "@/lib/yearly/labels";
-import { useKanaMode } from "@/lib/kana/KanaMode";
+import { useK, useKanaMode } from "@/lib/kana/KanaMode";
 import type { SkillScores, YearlyGrowth } from "@/lib/yearly/types";
 
 export const SKILL_JA: Record<keyof SkillScores, { label: string; icon: string; color: string }> = {
@@ -34,7 +34,8 @@ export function YearlyResultCard({ result, growth, nextOn, heading: headingProp 
   const band = result.band as Band;
   // run20 D: 小1・小2 の 子どもの 画面は かな だけ
   const kana = useKanaMode();
-  const k = (kanji: string, kanaText: string) => (kana ? kanaText : kanji);
+  // 改善ループ 127: 3〜6年は 学校で ならった 漢字だけ
+  const k = useK();
   const heading = headingProp ?? k("力だめしの 結果", "ちからだめしの けっか");
   const day = (d: string) => formatDayJa(d, kana);
   return (
@@ -44,7 +45,7 @@ export function YearlyResultCard({ result, growth, nextOn, heading: headingProp 
           <p className="text-xs font-bold text-[var(--ink-2)]">{heading}（ステージ{result.stage}・{day(result.takenOn)}）</p>
           <p className="mt-1 font-black">
             {k("推定レベル", "めやすの レベル")} <span className="font-title text-2xl text-[var(--volt)]">{result.band}</span>
-            <span className="ml-2 text-xs text-[var(--ink-2)]">めやす：{(kana ? BAND_EIKEN_KANA : BAND_EIKEN_JA)[band] ?? "—"}</span>
+            <span className="ml-2 text-xs text-[var(--ink-2)]">めやす：{BAND_EIKEN_JA[band] ? k(BAND_EIKEN_JA[band], BAND_EIKEN_KANA[band] ?? BAND_EIKEN_JA[band]) : "—"}</span>
           </p>
         </div>
         <div className="shrink-0 text-right">
@@ -52,13 +53,13 @@ export function YearlyResultCard({ result, growth, nextOn, heading: headingProp 
           <p className="font-title text-2xl tabular-nums">{result.total}<span className="text-xs">{k("点", "てん")}</span></p>
         </div>
       </div>
-      {BAND_CAN_DO_JA[band] && <p className="text-xs text-[var(--ink-2)]">このレベルの めやす：{(kana ? BAND_CAN_DO_KANA : BAND_CAN_DO_JA)[band]}</p>}
+      {BAND_CAN_DO_JA[band] && <p className="text-xs text-[var(--ink-2)]">このレベルの めやす：{k(BAND_CAN_DO_JA[band], BAND_CAN_DO_KANA[band] ?? BAND_CAN_DO_JA[band])}</p>}
 
       <div className="space-y-2">
         {SKILL_KEYS.map((s) => (
           <Gauge
             key={s}
-            label={`${SKILL_JA[s].icon} ${kana ? SKILL_KANA[s] : SKILL_JA[s].label}`}
+            label={`${SKILL_JA[s].icon} ${k(SKILL_JA[s].label, SKILL_KANA[s])}`}
             value={result.scores[s]}
             max={100}
             color={SKILL_JA[s].color}

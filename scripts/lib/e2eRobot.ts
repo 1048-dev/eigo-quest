@@ -295,7 +295,7 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
         detail = `カード ${await plainCards()}`;
       }
     } else if (kind === "tpr") {
-      await waitText(page, /せんせいの めいれいを きいて うごこう！|Listen and do|エマせんせいが いったら うごこう/);
+      await waitText(page, /せんせいの (?:えいご|めいれい)を きいて うごこう！|Listen and do|エマせんせいが いったら うごこう/);
       let n = 0;
       const game = page.getByTestId("emma-says");
       if (await game.isVisible().catch(() => false)) {

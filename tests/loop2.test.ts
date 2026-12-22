@@ -61,7 +61,8 @@ describe("きょうの クエスト（ここ！）", () => {
     { key: `L-${cleared + 1}`, type: "LESSON", lessonNo: cleared + 1, world: 1, status: next },
   ];
   it("とばした 古い 復習クエストに もどらない（さいきんの 5つ だけ）", () => {
-    expect(pickCurrent(nodes(20, "AVAILABLE"))?.key).toBe("T-check-16");
+    // 改善ループ 127: さいきんの 5つの うち いちばん あたらしい もの（まえは T-check-16）
+    expect(pickCurrent(nodes(20, "AVAILABLE"))?.key).toBe("T-check-20");
     const oldOnly = nodes(20, "CLEARED").map((n) => (n.key === "T-check-1" ? { ...n, status: "AVAILABLE" as const } : n));
     expect(pickCurrent(oldOnly)?.key).toBe("L-21");
   });

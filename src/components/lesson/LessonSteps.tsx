@@ -116,7 +116,7 @@ export function TprDrill({ items, actions, onDone, initial, older = false }: { i
   if (!it) return <div className="card p-6 text-center"><p className="text-5xl">🙌</p><p className="mt-2 font-black">{older ? "Nice moves! からだで おぼえたね" : "からだで おぼえたね！"}</p><NextBtn onClick={() => onDone()} /></div>;
   return (
     <div className="card p-6 text-center">
-      <p className="font-bold text-[var(--ink-2)]">{older ? "Listen and do — えいごの しじを きいて うごこう" : "せんせいの めいれいを きいて うごこう！"}</p>
+      <p className="font-bold text-[var(--ink-2)]">{older ? "Listen and do — えいごの しじを きいて うごこう" : "せんせいの えいごを きいて うごこう！"}</p>
       <p className={older ? "my-3 text-4xl" : "my-4 text-7xl"}>{it.emoji}</p>
       <p className={`${older ? "text-2xl" : "text-4xl"} font-black [overflow-wrap:anywhere]`}>{it.text}</p>
       <p className="mt-2 text-[var(--ink-2)]">{it.ja} — {actions[it.text]}</p>

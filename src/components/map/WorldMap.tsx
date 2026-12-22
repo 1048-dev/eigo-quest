@@ -15,8 +15,8 @@ import { Standing } from "@/components/characters/StandingArt";
 import { MonsterArt } from "@/components/characters/MonsterArt";
 import { BirimoArt } from "@/components/characters/CharacterArt";
 import { pickCurrent } from "@/lib/domain/progression";
-import { worldName } from "@/lib/game/worlds";
-import { useKanaMode } from "@/lib/kana/KanaMode";
+import { worldNameFor } from "@/lib/game/worlds";
+import { useK, useKanaMode } from "@/lib/kana/KanaMode";
 import { worldSrc } from "@/lib/art/renderedArt";
 import { scrollBehavior } from "@/lib/device/motion";
 import { AncientTree, At, Crystals, Fern, Fog, Motes, TempleGate } from "@/components/scene/CinematicScenery";
@@ -343,6 +343,7 @@ export function WorldMap({ nodes, autoScroll = true, dayDone = false }: { nodes:
 function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll, nextLesson }: { nodes: StageNode[]; current: StageNode | null; scrollKey: unknown; autoScroll: boolean; nextLesson: boolean }) {
   const router = useRouter();
   const kana = useKanaMode();
+  const k = useK();
   const artNear = useContext(MapArtNear);
   const currentRef = useRef<SVGGElement>(null);
   // おした ステージの ことばは 下の メニューの 上に 4秒 出す（ブラウザの alert は サイトの URL が 出て こわい）
@@ -468,7 +469,7 @@ function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll, nextLesson }
           <g key={`plate${w}`} transform={`translate(${W / 2} ${pts[first].y - 70})`}>
             <rect x={-132} y={-19} width={264} height={36} rx={10} fill="url(#metal-gold)" />
             <rect x={-129} y={-16} width={258} height={30} rx={8} fill="#08150f" opacity={0.92} />
-            <text y={5} textAnchor="middle" fontSize={14} fontWeight={900} fill="#f2cf6a" letterSpacing={1}>WORLD {w}・{worldName(w, kana)}</text>
+            <text y={5} textAnchor="middle" fontSize={14} fontWeight={900} fill="#f2cf6a" letterSpacing={1}>WORLD {w}・{worldNameFor(w, k)}</text>
           </g>
         );
       })}
@@ -569,7 +570,7 @@ function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll, nextLesson }
             </g>
             <g transform={`translate(${tag.x} ${tag.y})`}>
               <rect x={-26} y={-14} width={52} height={20} rx={10} fill="#08150f" stroke="#e9b949" strokeWidth={1.5} />
-              <text y={1} textAnchor="middle" fontSize={11} fontWeight={900} fill="#f2cf6a">{sleepy ? (kana ? "また あした" : "また明日") : "ここ！"}</text>
+              <text y={1} textAnchor="middle" fontSize={11} fontWeight={900} fill="#f2cf6a">{sleepy ? k("また明日", "また あした") : "ここ！"}</text>
             </g>
           </g>
         );

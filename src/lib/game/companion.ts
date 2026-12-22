@@ -30,6 +30,8 @@ export interface CompanionInput {
   hour?: number;
   /** run20 D: 小1・小2（かなモード）。ひらがな・カタカナ だけの セリフに する */
   kana?: boolean;
+  /** 改善ループ 127: 文の えらびかた（useK()。3〜6年は 学校で ならった 漢字だけ）。なければ kana で えらぶ */
+  pick?: (kanji: string, kana: string) => string;
 }
 
 export interface CompanionLine {
@@ -54,7 +56,7 @@ const VOCABULARY_TIP_EARLY = ["ことばをもっと集めようビリ！まえ�
 
 export function companionLine(i: CompanionInput): CompanionLine {
   const name = i.playerName;
-  const k = (kanji: string, kana: string) => (i.kana ? kana : kanji);
+  const k = i.pick ?? ((kanji: string, kana: string) => (i.kana ? kana : kanji));
   if (i.hasTreasureAlert) {
     return { mood: "excited", text: k(`${name}、お宝のにおいがするビリ！わすれかけの単語をクリアするとコイン2倍ビリ！`, `${name}、おたからの においが するビリ！わすれかけの たんごを クリアすると コイン2ばいビリ！`) };
   }
@@ -103,8 +105,8 @@ export function companionLine(i: CompanionInput): CompanionLine {
 }
 
 /** 召喚（ガチャ）で モンスターが 出た ときの ひとこと。改善ループ 55: まえは 2かいめの モンスターにも「あたらしい なかま」と いって いた */
-export function summonedLine(i: { stars: number; isNew: boolean; kana: boolean }): string {
-  const k = (kanji: string, kana: string) => (i.kana ? kana : kanji);
+export function summonedLine(i: { stars: number; isNew: boolean; kana: boolean; pick?: (kanji: string, kana: string) => string }): string {
+  const k = i.pick ?? ((kanji: string, kana: string) => (i.kana ? kana : kanji));
   if (i.stars >= 3) return k("すごいビリ！！ものすごく強いモンスターが来たビリ！", "すごいビリ！！ものすごく つよい モンスターが きたビリ！");
   if (i.isNew) return k("新しいなかまビリ！英単語もいっしょに覚えるビリ！", "あたらしい なかまビリ！えいたんごも いっしょに おぼえるビリ！");
   return k("また会えたビリ！英単語をもう一度きいてみようビリ！", "また あえたビリ！えいたんごを もういちど きいてみようビリ！");

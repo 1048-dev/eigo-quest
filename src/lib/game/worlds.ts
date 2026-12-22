@@ -86,6 +86,11 @@ export function worldName(world: number, kana = false): string {
   return WORLD_NAMES[world] ?? `ワールド${world}`;
 }
 
+/** 改善ループ 127: 子どもの 画面の ワールド名（useK() で えらぶ。3〜6年は 学校で ならった 漢字だけ。まえは かなか 漢字かの 2つ だけで、3年にも「遺跡」「神殿」など） */
+export function worldNameFor(world: number, k: (kanji: string, kana: string) => string): string {
+  return k(worldName(world), worldName(world, true));
+}
+
 export function worldNameEn(world: number): string {
   return WORLD_NAMES_EN[world] ?? `World ${world}`;
 }

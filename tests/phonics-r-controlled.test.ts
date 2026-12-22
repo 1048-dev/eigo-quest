@@ -68,7 +68,7 @@ describe("ワールド9の フォニックス問題", () => {
     const chair = makeQuestion(item(256, "chair"), "phonics_sound", [], seededRng(1), 0);
     const third = makeQuestion(item(262, "third"), "phonics_sound", [], seededRng(1), 0);
     expect([shark.answer, chair.answer, third.answer]).toEqual(["ar", "air", "ir"]);
-    expect(shark.promptJa).toBe("きこえた ぼいんの おとは どれ？");
+    expect(shark.promptJa).toBe("きこえた おとの もじは どれ？");
     expect(chair.explanationJa).toContain("「エア」");
   });
 

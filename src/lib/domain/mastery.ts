@@ -62,6 +62,8 @@ export interface MasteryResult {
   weakestItemIds: string[];
   /** 改善ループ 57: 1回は きかれた 項目の 正答率（0..100。正解した 回数 ÷ こたえた 回数。「いえたよ！」の 0.6点や マイクの 点の ひくさは まちがいに かぞえない）。「にがて」を えらぶ ときだけ つかう。こたえが 1つも なければ なし */
   accuracy?: MasteryScores;
+  /** 改善ループ 127: まだ 1回も きかれて いない 力（その 力の 項目に きおくが 1つも ない・はやさ／発音の 点も ない）。子どもの 画面で「0%」の かわりに「まだ」 */
+  untried?: Skill[];
 }
 
 /** 正答率が これ 以上の 力は「にがて」と いわない */
@@ -119,6 +121,7 @@ export function computeMastery(input: MasteryInput): MasteryResult {
   const { introducedItems, memories, now } = input;
   const raw = {} as MasteryScores;
   const right = {} as MasteryScores;
+  const asked = new Set<Skill>();
 
   for (const skill of SKILLS) {
     let wsum = 0;
@@ -134,13 +137,14 @@ export function computeMastery(input: MasteryInput): MasteryResult {
       total += w * itemMastery(mem, now);
     }
     raw[skill] = wsum === 0 ? 0 : total / wsum;
+    if (askedSum > 0) asked.add(skill);
     right[skill] = askedSum === 0 ? 1 : rightSum / askedSum; // 1回も きかれて いない 力は「にがて」に しない
   }
 
   const reflex = reflexScore(input.recentResponses);
-  if (reflex != null) raw.LISTENING = 0.7 * raw.LISTENING + 0.3 * reflex;
+  if (reflex != null) { raw.LISTENING = 0.7 * raw.LISTENING + 0.3 * reflex; asked.add("LISTENING"); }
   const pron = pronunciationScore(input.recentResponses);
-  if (pron != null) raw.SPEAKING = 0.5 * raw.SPEAKING + 0.5 * pron;
+  if (pron != null) { raw.SPEAKING = 0.5 * raw.SPEAKING + 0.5 * pron; asked.add("SPEAKING"); }
 
   const percent = (r: MasteryScores) => Object.fromEntries(SKILLS.map((s) => [s, round(r[s] * 100)])) as MasteryScores;
   const scores = percent(raw);
@@ -156,7 +160,7 @@ export function computeMastery(input: MasteryInput): MasteryResult {
     .slice(0, 10)
     .map((x) => x.id);
 
-  return { scores, overall, coverage, weakestItemIds, ...(memories.size > 0 ? { accuracy: percent(right) } : {}) };
+  return { scores, overall, coverage, weakestItemIds, untried: SKILLS.filter((s) => !asked.has(s)), ...(memories.size > 0 ? { accuracy: percent(right) } : {}) };
 }
 
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));

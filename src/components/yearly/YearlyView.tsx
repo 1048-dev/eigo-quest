@@ -24,7 +24,7 @@ import { formatDayJa } from "@/lib/yearly/availability";
 import { loadYearlyState, submitYearlyTest, type SubmitOutcome, type YearlyState } from "@/lib/yearly/client";
 import { yearlySpec } from "@/lib/yearly/spec";
 import type { YearlyAnswers, YearlyTest } from "@/lib/yearly/types";
-import { useKanaMode } from "@/lib/kana/KanaMode";
+import { useK, useKanaMode } from "@/lib/kana/KanaMode";
 import { useKeepAwake } from "@/lib/device/away";
 
 export type YearlyPhase = "intro" | "listening" | "reading" | "speaking" | "writing" | "submitting" | "result";
@@ -62,7 +62,8 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
   const [outcome, setOutcome] = useState<SubmitOutcome | null>(initial?.outcome ?? null);
   // run20 D: 小1・小2 の 子どもは かな だけ
   const kana = useKanaMode();
-  const k = (kanji: string, kanaText: string) => (kana ? kanaText : kanji);
+  // 改善ループ 127: 3〜6年は 学校で ならった 漢字だけ（まえは かなか 漢字かの 2つ だけで、3年にも「結果」「段階」など）
+  const k = useK();
   const day = (d: string) => formatDayJa(d, kana);
 
   // 改善ループ 4:「つづきから」（20〜40分 かかるのに、読みなおすと はじめの 画面に もどって いた）。この 端末に 2日

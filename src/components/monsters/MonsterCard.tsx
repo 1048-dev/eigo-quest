@@ -12,7 +12,7 @@ import { Fragment } from "react";
 import { MonsterArt } from "@/components/characters/MonsterArt";
 import { monsterSrc, SMALL_MONSTER_MAX_PX } from "@/lib/art/renderedArt";
 import { archetypeOf, elementOf, RARITY_STYLE, resolveMonster, type ElementId } from "@/lib/game/monsters";
-import { useKanaMode } from "@/lib/kana/KanaMode";
+import { useK } from "@/lib/kana/KanaMode";
 import { speakItem } from "@/lib/speech/tts";
 
 /** かなモードの 属性バッジ（1もじの 漢字の かわり） */
@@ -20,7 +20,8 @@ const ELEMENT_EMOJI: Record<ElementId, string> = { flame: "🔥", tide: "💧", 
 
 export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = false }: { id: string; owned?: boolean; count?: number; size?: "sm" | "md" | "lg"; isNew?: boolean }) {
   const m = resolveMonster(id);
-  const kana = useKanaMode();
+  // 改善ループ 127: 3〜6年は 学校で ならった 漢字だけ（まえは 3年にも「炎」「闇」の バッジ・「神話級」・二つ名の 漢字）
+  const k = useK();
   const st = RARITY_STYLE[m.rarity] ?? RARITY_STYLE.COMMON;
   const el = elementOf(m);
   const ar = archetypeOf(m);
@@ -35,7 +36,7 @@ export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = 
       <div className="mcard-inner">
         <div className="mcard-head">
           <span className="mcard-no">{size === "sm" ? "" : "No."}{String(m.no).padStart(3, "0")}</span>
-          <span className="mcard-stars" aria-label={kana ? `ほし ${st.stars}つ` : `${st.stars}つ星`}>{"★".repeat(st.stars)}</span>
+          <span className="mcard-stars" aria-label={k(`${st.stars}つ星`, `ほし ${st.stars}つ`)}>{"★".repeat(st.stars)}</span>
         </div>
         <div className="mcard-art mcard-window" style={{ height: art }}>
           {owned && <div className="mcard-glow" />}
@@ -50,16 +51,16 @@ export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = 
             </svg>
           )}
           {!owned && <span className="mcard-unknown" aria-hidden>?</span>}
-          {owned && <span className="mcard-el" aria-label={kana ? `${el.kana}の ぞくせい` : `${el.ja}属性`}>{kana ? ELEMENT_EMOJI[el.id] : el.kanji}</span>}
+          {owned && <span className="mcard-el" aria-label={k(`${el.ja}属性`, `${el.kana}の ぞくせい`)}>{k(el.kanji, ELEMENT_EMOJI[el.id])}</span>}
           {isNew && <span className="mcard-new">NEW!</span>}
           {owned && count > 1 && <span className="mcard-count">×{count}</span>}
         </div>
         <div className="mcard-plate">
-          <p className="mcard-grade">{size === "sm" ? (kana ? st.gradeKana : st.gradeJa) : `${st.frameJa}・${kana ? st.gradeKana : st.gradeJa}`}</p>
+          <p className="mcard-grade">{size === "sm" ? k(st.gradeJa, st.gradeKana) : `${st.frameJa}・${k(st.gradeJa, st.gradeKana)}`}</p>
           <p className="mcard-name font-title">
             {parts.map((s, i) => <Fragment key={i}>{i > 0 && <>・<wbr /></>}{s}</Fragment>)}
           </p>
-          {size !== "sm" ? <p className="mcard-title">{owned ? `「${kana ? m.titleKana : m.titleJa}」` : kana ? "まだ であって いない" : "まだ出会っていない"}</p> : !owned && <span className="sr-only">{kana ? "まだ であって いない" : "まだ出会っていない"}</span>}
+          {size !== "sm" ? <p className="mcard-title">{owned ? `「${k(m.titleJa, m.titleKana)}」` : k("まだ出会っていない", "まだ であって いない")}</p> : !owned && <span className="sr-only">{k("まだ出会っていない", "まだ であって いない")}</span>}
           {size === "lg" && owned && (
             <div className="mt-2 grid grid-cols-3 gap-1 text-[11px] font-black">
               <span className="mcard-chip">{el.ja}</span>
@@ -70,11 +71,11 @@ export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = 
           {size === "lg" && owned && (
             // 改善ループ 32: 「えいたんごも おぼえる」と 書いて あるのに、英語を 読めない 1・2年は きく ことが できなかった → おすと きこえる
             <div className="mt-2 text-[11px] font-bold text-[var(--ink-2)]">
-              <p>{kana ? "おぼえる えいたんご" : "おぼえる英単語"}</p>
+              <p>{k("おぼえる英単語", "おぼえる えいたんご")}</p>
               <div className="mt-1 flex flex-wrap justify-center gap-1.5">
                 {m.words.map((w) => (
                   <button key={w.en} type="button" data-hear className="min-h-10 rounded-xl border-2 border-[#ffd96a]/60 px-2 text-sm font-black" onClick={() => void speakItem(w.en)}>
-                    🔊 <span lang="en">{w.en}</span>（{kana ? w.jaKana : w.ja}）
+                    🔊 <span lang="en">{w.en}</span>（{k(w.ja, w.jaKana)}）
                   </button>
                 ))}
               </div>

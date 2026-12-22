@@ -60,8 +60,9 @@ export default function DashboardPage() {
   const scores = d.scores;
   const weakest = d.weakest ?? [];
   const history = d.history ?? [];
+  const untried = new Set(d.untried ?? []);
   const weakestSkill = d.lessonsCompleted > 0 ? d.weakSkill : null;
-  const line = offline ? OFFLINE_LINE : companionLine({ playerName: user.nickname, streakDays: user.streakDays, coins: user.coins, lessonsCleared: d.lessonsCompleted, weakestSkill, status: true, kana });
+  const line = offline ? OFFLINE_LINE : companionLine({ playerName: user.nickname, streakDays: user.streakDays, coins: user.coins, lessonsCleared: d.lessonsCompleted, weakestSkill, status: true, kana, pick: k });
 
   return (
     <div className="space-y-5">
@@ -83,7 +84,7 @@ export default function DashboardPage() {
         <PeekMonster id="mon-055" place="top-right" />
         <h2 className="font-title text-center text-lg text-[var(--gold-dark)]">6つのちから</h2>
         <p className="text-center text-xs text-[var(--ink-2)]">{k("いま思い出せる度合い（わすれると少しずつ下がるよ）", "いま おもいだせる ぐあい（わすれると すこしずつ さがるよ）")}</p>
-        <MasteryRadar axes={SKILLS.map((s) => ({ key: s, label: (kana ? SHORT_KANA : SHORT)[s], value: scores[s] ?? 0 }))} />
+        <MasteryRadar axes={SKILLS.map((s) => ({ key: s, label: k(SHORT[s], SHORT_KANA[s]), value: scores[s] ?? 0 }))} />
         {/* 表ビュー（色に頼らず数値で読める） */}
         <table className="mt-2 w-full text-sm">
           <tbody>
@@ -92,16 +93,20 @@ export default function DashboardPage() {
                 {/* 改善ループ 125: 「がっこうの／テスト」と 2 行に なって その 行だけ 高かった → ことばは 1 行・ゲージを みじかく */}
                 <th className="whitespace-nowrap py-2 pr-2 text-left font-black">
                   <span className="mr-1 inline-block align-middle" aria-hidden><Portrait id={SKILL_BUDDY[s]} size={24} /></span>
-                  {(kana ? SKILL_LABELS_KANA : SHORT)[s]}
+                  {k(SHORT[s], SKILL_LABELS_KANA[s])}
                 </th>
                 <td className="w-1/3 py-2">
                   <div className="rpg-gauge"><span style={{ width: `${scores[s] ?? 0}%`, ["--gauge" as string]: s === weakestSkill ? "var(--berry)" : "var(--accent)" }} /></div>
                 </td>
-                <td className="w-14 py-2 text-right font-black tabular-nums">{scores[s] ?? 0}%</td>
+                {/* 改善ループ 127: まだ 1回も きかれて いない 力は「0%」で なく「まだ」（できない ように 見えた） */}
+                <td className="w-14 py-2 text-right font-black tabular-nums" data-testid={`skill-value-${s}`}>
+                  {untried.has(s) ? <span className="text-xs text-[var(--ink-2)]">まだ</span> : `${scores[s] ?? 0}%`}
+                </td>
               </tr>
             ))}
           </tbody>
         </table>
+        {untried.size > 0 && <p className="mt-1 text-right text-xs text-[var(--ink-2)]" data-testid="skill-untried-note">{k("「まだ」は、まだ その 力の もんだいが 出て いない ところだよ", "「まだ」は、まだ その ちからの もんだいが でて いない ところだよ")}</p>}
       </section>
 
       <section className="card rpg-rivets relative mt-12 p-4">

@@ -101,8 +101,11 @@ export const RECENT_REVIEWS = 5;
  */
 export function pickCurrent<N extends Pick<StageNode, "type" | "status" | "lessonNo">>(nodes: readonly N[]): N | null {
   const lastCleared = nodes.reduce((m, x) => (x.type === "LESSON" && x.status === "CLEARED" ? Math.max(m, x.lessonNo) : m), 0);
+  // 改善ループ 127: さいきんの 5つの うち いちばん あたらしい もの（まえは いちばん 古い もの。L90 の 子に L86 を さし、
+  // パーティ（L91）から マップを もどらせて いた。のこりの 復習は マップで いつでも できる）
+  const recent = nodes.filter((x) => x.type === "CHECK" && x.status === "AVAILABLE" && x.lessonNo > lastCleared - RECENT_REVIEWS);
   return (
-    nodes.find((x) => x.type === "CHECK" && x.status === "AVAILABLE" && x.lessonNo > lastCleared - RECENT_REVIEWS) ??
+    recent.reduce<N | undefined>((best, x) => (!best || x.lessonNo > best.lessonNo ? x : best), undefined) ??
     nodes.find((x) => x.type !== "CHECK" && x.status === "AVAILABLE") ??
     nodes.find((x) => x.status === "AVAILABLE") ??
     nodes.find((x) => x.status === "WAIT_TOMORROW") ??

@@ -24,7 +24,7 @@ import { offlineLessonComplete } from "@/lib/offline/lessonComplete";
 import { recordLocalLesson } from "@/lib/offline/localProgress";
 import { recordTrialLesson } from "@/lib/offline/trialLog";
 import { TOTAL_LESSONS } from "@/lib/curriculum";
-import { worldName } from "@/lib/game/worlds";
+import { worldNameFor } from "@/lib/game/worlds";
 import { OfflineNote } from "@/components/common/OfflineNote";
 import { ReportEnglishButton } from "@/components/common/ReportEnglishButton";
 import { LessonCompleteResponseSchema, type LessonCompleteResponse, type LessonResponse } from "@/lib/api/contracts";
@@ -306,7 +306,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         {/* run19 P8: レッスン中は 下の メニューを かくすので、もどる ときは ここ（小さく・上に。まちがえて おしにくい） */}
         {/* 改善ループ 11: 字は 小さい まま、おせる ところを 40px に（まえは 52×16px で 1年の 子の 指では ねらえなかった） */}
         <Link href="/map" className="float-right -mr-1 -mt-2.5 inline-flex min-h-10 items-center px-1 text-xs font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
-        <p className="font-title text-xs text-[var(--volt)]">Lesson {lesson.lessonNo} ・ {worldName(lesson.world, kana)}</p>{/* 改善ループ 124: 「・ステージ1」が 2 行めに 切れて いた。ステージは としょかんと おうちの方の ページに ある */}
+        <p className="font-title text-xs text-[var(--volt)]">Lesson {lesson.lessonNo} ・ {worldNameFor(lesson.world, k)}</p>{/* 改善ループ 124: 「・ステージ1」が 2 行めに 切れて いた。ステージは としょかんと おうちの方の ページに ある */}
         <h1 className="text-xl font-black">{lesson.title} <span className="inline-block text-base text-[var(--on-dark-2)]">{lesson.titleJa}</span></h1>
         {/* 改善ループ 27: べつの 端末で クリアした あと、古い マップから ひらくと、もう いちど さいごまで やって いた */}
         {data.cleared && step === 0 && <p className="mt-1 text-xs font-bold text-[var(--volt)]" data-testid="lesson-cleared">✓ もう クリアした レッスンだよ（おさらい）</p>}
@@ -321,7 +321,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
 
       {/* FINAL 5: はじめて その ステップ（あそびかた）に きた ときだけ エマせんせいの ひとこと */}
       <StepHint hintKey={hintKeyFor(s.kind, s.kind === "flashcards" || s.kind === "tpr" ? s.game : s.kind === "quiz" ? s.show : undefined)} />
-      {s.kind === "teacher_video" && <TeacherVideo lesson={lesson} partner={steps.find((x) => x.kind === "conversation")?.character} videoUrl={s.videoUrl} teacherName={kana ? teacherNameKana(teacher.nameJa) : teacher.nameJa} items={items} onDone={next} resume={teacherFrom} onProgress={step === 0 ? teacherAt : undefined} />}
+      {s.kind === "teacher_video" && <TeacherVideo lesson={lesson} partner={steps.find((x) => x.kind === "conversation")?.character} videoUrl={s.videoUrl} teacherName={k(teacher.nameJa, teacherNameKana(teacher.nameJa))} items={items} onDone={next} resume={teacherFrom} onProgress={step === 0 ? teacherAt : undefined} />}
       {s.kind === "flashcards" && (s.game === "find" && (s.findIds ?? []).length > 0
         ? <FindPictures items={byIds(s.itemIds)} findIds={s.findIds ?? []} onDone={next} />
         : s.game === "mystery" ? <MysteryCards items={byIds(s.itemIds)} onDone={next} />

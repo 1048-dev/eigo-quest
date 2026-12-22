@@ -14,8 +14,8 @@ import { AwayCard } from "@/components/common/AwayCard";
 import { hasAccountMark } from "@/lib/auth/accountMark";
 import { readLocalProgress } from "@/lib/offline/localProgress";
 import { MapResponseSchema } from "@/lib/api/contracts";
-import { useKanaMode } from "@/lib/kana/KanaMode";
-import { worldName } from "@/lib/game/worlds";
+import { useK, useKanaMode } from "@/lib/kana/KanaMode";
+import { worldNameFor } from "@/lib/game/worlds";
 import { emojiFit, loadStickers, toSticker, type Sticker } from "@/lib/game/stickers";
 import { speak, stopSpeech } from "@/lib/speech/tts";
 import { VARIETY_LAST_LESSON } from "@/lib/curriculum/variety";
@@ -26,6 +26,7 @@ const SHOW_WORLDS = 3;
 
 export default function StickersPage() {
   const kana = useKanaMode();
+  const k = useK();
   const [cleared, setCleared] = useState<Set<number> | null>(null);
   const [offline, setOffline] = useState(false);
   /** null = よみこみちゅう */
@@ -90,7 +91,7 @@ export default function StickersPage() {
         const have = slots.filter((n) => cleared.has(n)).length;
         return (
           <section key={w} className="card p-4" aria-label={`ワールド${w} の シール`}>
-            <h2 className="font-title text-base text-[var(--gold-dark)]">ワールド{w}：{worldName(w, kana)}<span className="ml-2 text-xs text-[var(--ink-2)]">{have}/{slots.length}</span></h2>
+            <h2 className="font-title text-base text-[var(--gold-dark)]">ワールド{w}：{worldNameFor(w, k)}<span className="ml-2 text-xs text-[var(--ink-2)]">{have}/{slots.length}</span></h2>
             <ul className="mt-3 grid grid-cols-5 gap-2 sm:grid-cols-6">
               {slots.map((n) => {
                 const s = byLesson.get(n);

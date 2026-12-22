@@ -134,6 +134,8 @@ export const DashboardResponseSchema = z.object({
   totalLessons: num(0),
   /** 改善ループ 124: ほんとうに まちがえて いる 力（なければ null） */
   weakSkill: nullable(SKILL),
+  /** 改善ループ 127: まだ 1回も きかれて いない 力（「0%」の かわりに「まだ」） */
+  untried: safeArray(SKILL),
   weakest: safeArray(LearningItemSchema),
   history: safeArray(z.object({ date: z.string(), overall: num(0) })),
 });

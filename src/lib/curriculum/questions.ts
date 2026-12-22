@@ -229,6 +229,9 @@ export function magicEQuestion(item: LearningItemDef, rng: () => number): Pick<Q
 /** 母音チーム（ワールド7〜8）。おとの表は ./vowelTeams.ts（oo・ow は ことばで おとが かわる） */
 export { VOWEL_TEAM_GROUPS, VOWEL_TEAMS } from "./vowelTeams";
 
+/** 改善ループ 127: 母音チーム・r の つく母音・aw au ew の 問題の 見出し。まえは「きこえた ぼいんの おとは どれ？」（「ぼいん」は 1・2年には わからない） */
+export const VOWEL_SOUND_PROMPT = "きこえた おとの もじは どれ？";
+
 /**
  * その回のフォーカスに母音チーム（"ai" "oo" "igh" など）があれば、母音の おとで問う（rain の答えを 最初の「r」にしない）。
  * 音声だけの問題なので、おなじ おとに なりうる つづり（ai ↔ ay、ee ↔ ea、oa ↔ ow、ou ↔ ow、oi ↔ oy、igh ↔ ie）は
@@ -260,7 +263,7 @@ export function vowelTeamQuestion(item: LearningItemDef, rng: () => number): Pic
   // おとの グループが たりない とき（seaweed＋ai など）は、のこりの みじかい母音で うめる
   const fill = shuffle(["a", "e", "i", "o", "u"].filter((x) => x !== short && !others.some((o) => shortVowelOf(o) === x)), rng);
   const choices = [answer, short, ...others, ...fill].slice(0, 4);
-  return { promptJa: "きこえた ぼいんの おとは どれ？", choices: shuffle(choices, rng).map((x) => ({ id: x, label: x })), answer,
+  return { promptJa: VOWEL_SOUND_PROMPT, choices: shuffle(choices, rng).map((x) => ({ id: x, label: x })), answer,
     explanationJa: `${item.text} は「${answer}」。${answer.length}つの もじで「${ja}」の おとに なるよ（みじかい ${short} とは ちがう おと）。` };
 }
 
@@ -297,7 +300,7 @@ export function rControlledQuestion(item: LearningItemDef, rng: () => number): P
   }
   const fill = shuffle(["a", "e", "i", "o", "u"].filter((x) => x !== short), rng);
   const choices = [answer, short, ...others, ...fill].slice(0, 4);
-  return { promptJa: "きこえた ぼいんの おとは どれ？", choices: shuffle(choices, rng).map((x) => ({ id: x, label: x })), answer,
+  return { promptJa: VOWEL_SOUND_PROMPT, choices: shuffle(choices, rng).map((x) => ({ id: x, label: x })), answer,
     explanationJa: `${item.text} は「${answer}」。r が つくと ${R_MOUTH[ja]}「${ja}」の おとに なるよ（みじかい ${short} とは ちがう おと）。` };
 }
 
@@ -352,7 +355,7 @@ export function w10Question(item: LearningItemDef, rng: () => number): Pick<Ques
       const contrast = shuffle(pair, rng).slice(0, 1);
       const fill = shuffle(["ai", "ee", "igh", "oi", "ou"].filter((x) => !w.includes(x)), rng);
       const choices = [f, short, ...contrast, ...fill].slice(0, 4);
-      return { promptJa: "きこえた ぼいんの おとは どれ？", choices: pick(choices), answer: f,
+      return { promptJa: VOWEL_SOUND_PROMPT, choices: pick(choices), answer: f,
         explanationJa: ja === "オー"
           ? `${item.text} は「${f}」。2つの もじで「オー」の おとに なるよ（aw と au は おなじ おと。みじかい a とは ちがう）。`
           : `${item.text} は「ew」。2つの もじで「ウー」の おとに なるよ（moon の oo と おなじ おと）。` };
@@ -512,7 +515,9 @@ function pictureDistractors(target: LearningItemDef, pool: readonly LearningItem
 }
 
 /** 選択肢の 見た目の かたち（？・〜・かっこ・やりとりの ―） */
-const SHAPES = [/[？?]/, /[〜～]/, /[（(]/, /―/];
+// 改善ループ 127: カタカナ だけの こたえ（class → クラス）は、ほかが ひらがな・漢字だと 音の まま えらべて しまう → カタカナの ことばも 1つ まぜる
+export const KATAKANA_ONLY = /^[\u30A0-\u30FF・\s]+$/;
+const SHAPES = [/[？?]/, /[〜～]/, /[（(]/, /―/, KATAKANA_ONLY];
 const labelLen = (s: string) => [...s.replace(/\s/g, "")].length;
 
 /**
@@ -824,7 +829,7 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
     case "tpr_reflex": {
       // run19: うごきの 選択肢は ぜんぶ ちがう 絵（絵が ない／絵文字で ない うごきは まぜない）
       const choices = opts((i) => `${i.emoji ?? ""} ${i.ja}`, 3, (i) => (i.emoji && isPictureEmoji(i.emoji) ? emojiKey(i.emoji) : undefined));
-      return { ...base, type, skill: "LISTENING", promptJa: "めいれいを きいたら すぐに うごきを えらぼう！", audioText: item.text,
+      return { ...base, type, skill: "LISTENING", promptJa: "えいごを きいたら すぐに うごきを えらぼう！", audioText: item.text,
         choices, answer: correctId, timeLimitMs: COMMAND_MS[band],
         explanationJa: `「${item.text}」は「${item.ja}」。からだを うごかしながら いうと おぼえやすいよ。` };
     }

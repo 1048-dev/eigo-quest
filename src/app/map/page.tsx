@@ -122,6 +122,7 @@ export default function MapPage() {
     questTried: data.questTried,
     hour: new Date().getHours(),
     kana,
+    pick: k,
   });
 
   return (
