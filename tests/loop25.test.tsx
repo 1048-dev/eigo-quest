@@ -116,7 +116,8 @@ describe("iPhone の ホーム画面の アプリの マイク", () => {
   it("ふつうの ブラウザは いままでどおり", async () => {
     setup(undefined, (r) => r.onerror?.({ error: "service-not-allowed" }));
     // loop145: Siri・音声入力 オフ（service-not-allowed）は「ゆるして」では なく「つかえない（Siri オフ）」
-    expect(await listen()).toEqual({ kind: "unavailable", reason: "service-not-allowed" });
+    // loop146: 「Siri を オンに」（reason service-not-allowed）は アップルの きかい だけ。ここは userAgent が ない きかい → service-off
+    expect(await listen()).toEqual({ kind: "unavailable", reason: "service-off" });
     setup(undefined, (r) => r.onerror?.({ error: "not-allowed" }));
     expect(await listen()).toEqual({ kind: "denied" });
     setup(undefined, (r) => r.onend?.());
