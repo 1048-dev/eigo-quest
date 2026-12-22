@@ -22,7 +22,8 @@ import { isTalkUnlocked, isUnlocked, nextToUnlock, recommendedStory } from "@/li
 import { LIBRARY_RULES } from "@/lib/domain/config";
 import { stageDef } from "@/lib/curriculum/stages";
 import type { StoryMeta } from "@/lib/library/types";
-import { useK } from "@/lib/kana/KanaMode";
+import { useK, useKanaMode } from "@/lib/kana/KanaMode";
+import { contentJaForChild } from "@/lib/kana/gradeKanji";
 
 type Tab = "story" | "chant" | "talk";
 const TABS: { id: Tab; label: string }[] = [
@@ -36,12 +37,13 @@ function Lock({ lesson }: { lesson: number }) {
 }
 
 function StoryRow({ s, open, best }: { s: StoryMeta; open: boolean; best?: number }) {
+  const kana = useKanaMode();
   const body = (
     <>
       <span className="lt-hide text-3xl" aria-hidden>{open ? s.emoji : "📕"}</span>
       <span className="lt-grow min-w-0 flex-1">
         <span lang="en" className="block text-base font-black leading-snug">{s.title}</span>
-        <span className="block text-xs text-[var(--ink-2)]">{s.titleJa} <span className="inline-block whitespace-nowrap">（やく{s.minutes}ぷん）</span></span>
+        <span className="block text-xs text-[var(--ink-2)]">{contentJaForChild(s.titleJa, kana)} <span className="inline-block whitespace-nowrap">（やく{s.minutes}ぷん）</span></span>
       </span>
       {open ? (
         <span className="shrink-0 text-sm font-black" aria-label={best !== undefined ? `よんだ（${best}もん せいかい）` : "まだ よんでいない"}>
@@ -62,6 +64,7 @@ export default function LibraryPage() {
   const [state, setState] = useState<LibraryState | null>(null);
   const [tab, setTab] = useState<Tab>("story");
   const k = useK();
+  const kana = useKanaMode();
   const stageName = (st: number) => k(stageDef(st).nameJa, stageDef(st).nameKana);
 
   const [visit, setVisit] = useState(0);
@@ -105,7 +108,7 @@ export default function LibraryPage() {
           <span className="min-w-0 flex-1">
             <span className="block font-title text-xs text-[var(--gold-dark)]">きょうの おすすめ</span>
             <span lang="en" className="block text-lg font-black leading-snug">{pick.emoji} {pick.title}</span>
-            <span className="block text-xs text-[var(--ink-2)]">{pick.titleJa}</span>
+            <span className="block text-xs text-[var(--ink-2)]">{contentJaForChild(pick.titleJa, kana)}</span>
           </span>
           <span className="btn btn-primary shrink-0 px-4">よむ ▶</span>
         </Link>

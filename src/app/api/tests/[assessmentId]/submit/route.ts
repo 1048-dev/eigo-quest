@@ -17,6 +17,8 @@ const Body = z.object({
   learnerRef: z.string().max(40).optional(),
   askedKeys: z.array(z.string().max(20)).max(60).optional(),
   retry: z.boolean().optional(),
+  /** loop141: 出題の ときの かなモード（start の 返事の kana。なければ サーバーが きめる） */
+  kana: z.boolean().optional(),
   answers: z.array(z.object({ questionId: z.string(), value: z.string().transform(clipAnswer), responseMs: z.number().int().optional() })).max(60),
 });
 

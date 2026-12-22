@@ -46,10 +46,11 @@ function LearnedItem({ l }: { l: WeeklyDigestView["learned"][number] }) {
 
 const linkClass = "font-bold text-[var(--sky)] underline underline-offset-4";
 
-function trendJa(thisWeek: number, lastWeek: number): string {
+/** loop141: へった 週は「先週より -3回」と 出さない（旅行・かぜの 週の あと 保護者が がっかり する。先週の 回数だけ 小さく） */
+export function trendJa(thisWeek: number, lastWeek: number): string {
   if (thisWeek === lastWeek) return "先週と同じ";
   const d = thisWeek - lastWeek;
-  return `先週より ${d > 0 ? "+" : ""}${d}回`;
+  return d > 0 ? `先週より +${d}回` : `先週は ${lastWeek}回`;
 }
 
 export function WeekStrip({ week }: { week: WeeklyDigestView }) {

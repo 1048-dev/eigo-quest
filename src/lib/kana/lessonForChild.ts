@@ -5,7 +5,8 @@
  *
  * - 出さない（""）: 字幕・ばめん・こつ・題・かいわ／よむ 文の やく・TPR の うごきの せつめい・まとめの ポイント
  * - かなの きまった 文に: かいわの めあて（goalJa）・クイズの ❌ の 解説（explanationJa）
- * - そのまま: 問題を とくのに ひつような 日本語（ことばの いみ・クイズの 問題文・「おとで えらぼう」の いみ）。
+ * - loop141: ことばカードの いみ（items[].ja）も 出さない（クイズは ループ 140 から サーバーで かなの 問題に なった ので もう いらない）。
+ * - そのまま: クイズの 問題文・「おとで えらぼう」の いみ（画面の がわで contentJaForChild）。
  *   ここを けすと こたえられない ので のこす（L401 まで 1・2年の 子が すすむ ことは ほとんど ない）。
  * - 声（say・audioText）は かえない（あたらしい mp3 は いらない）。
  * かなモード で ない 子（3〜6年・学年が わからない）は なにも かえない。
@@ -28,7 +29,7 @@ function walk(v: unknown, key: string, parents: string[]): unknown {
     if (HIDE_KEYS.has(key)) return "";
     if (key === "goalJa") return GOAL_KANA_FALLBACK;
     if (key === "explanationJa") return EXPLAIN_KANA_FALLBACK;
-    if (key === "ja" && parents.some((p) => LINE_PARENTS.has(p))) return "";
+    if (key === "ja" && parents.some((p) => LINE_PARENTS.has(p) || p === "items")) return "";
     if (key === "action" && parents.includes("tpr")) return "";
     return v;
   }

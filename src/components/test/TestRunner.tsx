@@ -3,7 +3,7 @@
  * テスト画面（復習クエスト /5回ごとまとめ / 30回ごとボス戦 / 復習アリーナ / お宝アラート）。
  * 1問ずつ解答 → まとめて提出 → サーバー採点（筆記はAI採点）→ 結果と「まちがえた問題の解説」（救済措置）→ 何度でも再挑戦。
  */
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import type { PublicQuestion } from "@/lib/curriculum/questions";
 import { speechAfterAnswer } from "@/lib/curriculum/publicQuestion";
@@ -68,6 +68,9 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   const [practicing, setPracticing] = useState(false);
   const k = useK();
   const kanaMode = useKanaModeValue();
+  // loop141: 電波なしの 出題で つかう かなモード（start を つくりなおさない ため ref）
+  const kanaRef = useRef(kanaMode.kana);
+  kanaRef.current = kanaMode.kana;
   const mode = arenaMode as ArenaMode | undefined;
 
   const start = useCallback((practice = false) => {
@@ -79,7 +82,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
       if (res.status === 402) { setOtherChild("plan"); return; }
       if (!practice && (isUnreachable(res) || res.data.offline) && hasAccountMark()) { setStartFailed(true); return; }
       // サーバーに届かない → 同じ問題をブラウザで作って、そのまま挑戦できる（範囲の ワールドの JSON を あとから 読む）
-      const r = isUnreachable(res) ? { ...res, ok: true, error: null, data: await loadOfflineTestStart(assessmentId, { arenaMode: mode }) } : res;
+      const r = isUnreachable(res) ? { ...res, ok: true, error: null, data: await loadOfflineTestStart(assessmentId, { arenaMode: mode, kana: kanaRef.current }) } : res;
       const a = r.data.assessment;
       if (!r.ok || !a || r.data.questions.length === 0) return setError(r.error ?? "このテストは まだ ひらいていないよ。");
       setOffline(!!r.data.offline);
@@ -105,7 +108,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
     const askedKeys = s.offline ? undefined : s.questions.map((q) => q.audioKey);
     setSubmitting(true);
     setSubmitFailed(false);
-    const local = async () => ({ ok: true, error: null as string | null, data: await loadOfflineTestSubmit(assessmentId, { seed: s.seed, arenaMode: mode, answers: next, askedKeys }) });
+    const local = async () => ({ ok: true, error: null as string | null, data: await loadOfflineTestSubmit(assessmentId, { seed: s.seed, arenaMode: mode, answers: next, askedKeys, kana: s.kana }) });
     (async () => {
       // 「きろくしないで さいてんだけ」: サーバーに おくらず ブラウザで 採点
       if (opts.localOnly) return local();
@@ -113,7 +116,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
       if (s.offline && /^(arena|treasure)-/.test(assessmentId)) return local();
       const keep = !s.offline || hasAccountMark();
       const res = await apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/submit`, TestSubmitResponseSchema,
-        { seed: s.seed, arenaMode, reviewAlertId, answers: next, askedKeys, learnerRef: s.offline ? lastLearner() : s.learnerRef, retry: opts.retry }, { timeoutMs: SAVE_TIMEOUT_MS });
+        { seed: s.seed, kana: s.kana, arenaMode, reviewAlertId, answers: next, askedKeys, learnerRef: s.offline ? lastLearner() : s.learnerRef, retry: opts.retry }, { timeoutMs: SAVE_TIMEOUT_MS });
       // 改善ループ 4: つながって はじめた テストで「offline」の 返事 ＝ サーバーの DB が いっしゅん とまった（きろくは 入って いない）→ もういちど
       if (!canResend(res) && (!keep || !res.data.offline)) return res;
       // FINAL 10: サーバーに つながって はじめた テストで、さいごに 電波が きれた → きろくを のこす ために「もういちど さいてん」

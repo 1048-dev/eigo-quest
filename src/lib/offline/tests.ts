@@ -35,13 +35,13 @@ function assessmentOf(id: string): AssessmentDef | undefined {
  * ブラウザ用: テストの 範囲の ワールドを 読みこんでから 作る / 採点する（run7: カリキュラムは ワールドごとに あとから 読む）。
  * サーバーでは 全ワールドが あるので 同期版と 同じ。
  */
-export async function loadOfflineTestStart(id: string, opts: { arenaMode?: ArenaMode }): Promise<TestStartResponse> {
+export async function loadOfflineTestStart(id: string, opts: { arenaMode?: ArenaMode; kana?: boolean }): Promise<TestStartResponse> {
   const a = assessmentOf(id);
   if (a) await loadRange(a);
   return offlineTestStart(id, opts);
 }
 
-export async function loadOfflineTestSubmit(id: string, body: { seed?: unknown; arenaMode?: ArenaMode; answers?: unknown; askedKeys?: string[] }): Promise<TestSubmitResponse> {
+export async function loadOfflineTestSubmit(id: string, body: { seed?: unknown; arenaMode?: ArenaMode; answers?: unknown; askedKeys?: string[]; kana?: boolean }): Promise<TestSubmitResponse> {
   const a = assessmentOf(id);
   if (a) await loadRange(a);
   return offlineTestSubmit(id, body);
@@ -63,12 +63,14 @@ function loadRange(a: AssessmentDef): Promise<unknown> {
   return Promise.all([ensureLessonsLoaded(a.rangeStart, a.rangeEnd), ensurePhonicsLoaded(a.rangeEnd)]);
 }
 
-export function offlineTestStart(id: string, opts: { arenaMode?: ArenaMode }): TestStartResponse {
+export function offlineTestStart(id: string, opts: { arenaMode?: ArenaMode; kana?: boolean }): TestStartResponse {
   const a = assessmentOf(id);
   if (!a) return { success: true, offline: true, assessment: null, seed: 0, questions: [] };
   const seed = hashSeed(`offline:${id}:${Date.now()}`);
-  const questions = buildTestQuestions(a, { seed, arenaMode: opts.arenaMode });
-  return { success: true, offline: true, assessment: a, seed, questions: questions.map(toPublic), ...e2eAnswersOf(questions) };
+  // loop141: 1・2年（かなモード）の 子は 電波なしでも サーバーと おなじ かなの 問題（さいてんも この kana で）
+  const kana = opts.kana === true;
+  const questions = buildTestQuestions(a, { seed, arenaMode: opts.arenaMode, kana });
+  return { success: true, offline: true, assessment: a, seed, kana, questions: questions.map(toPublic), ...e2eAnswersOf(questions) };
 }
 
 function grade(q: Question, value: string, strictness: "lenient" | "school") {
@@ -87,13 +89,13 @@ function grade(q: Question, value: string, strictness: "lenient" | "school") {
 }
 
 /** askedKeys: サーバーが 出題した テスト（アリーナ・おたから）を ブラウザで 採点する とき。ブラウザが 出題した ものには つけない */
-export function offlineTestSubmit(id: string, body: { seed?: unknown; arenaMode?: ArenaMode; answers?: unknown; askedKeys?: string[] }): TestSubmitResponse {
+export function offlineTestSubmit(id: string, body: { seed?: unknown; arenaMode?: ArenaMode; answers?: unknown; askedKeys?: string[]; kana?: unknown }): TestSubmitResponse {
   const a = assessmentOf(id);
   const empty: TestSubmitResponse = { success: true, offline: true, ok: true, reasonJa: "", score: 0, passed: false, passRate: 0.8, feedback: [], reward: { total: 0, rareGachaTickets: 0, coins: [] }, unlocksLesson: null };
   if (!a) return empty;
   const seed = typeof body.seed === "number" && Number.isFinite(body.seed) ? body.seed : 0;
   const answers = Array.isArray(body.answers) ? (body.answers as { questionId?: unknown; value?: unknown }[]) : [];
-  const questions = buildTestQuestions(a, { seed, arenaMode: body.arenaMode, askedKeys: body.askedKeys });
+  const questions = buildTestQuestions(a, { seed, arenaMode: body.arenaMode, askedKeys: body.askedKeys, kana: body.kana === true });
   const strictness = a.kind === "MINI" || a.kind === "BOSS" ? "school" : "lenient";
   const feedback = questions.map((q) => {
     const ans = answers.find((x) => x?.questionId === q.id);

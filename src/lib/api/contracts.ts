@@ -339,6 +339,8 @@ export const TestStartResponseSchema = z.object({
   learnerRef: z.string().optional().catch(undefined),
   assessment: nullable(AssessmentSchema),
   seed: num(0),
+  /** loop141: 出題に つかった かなモード（さいてんで おなじ 問題を つくる。学年の かわりめ・電波なしの 出題でも ずれない） */
+  kana: z.boolean().optional().catch(undefined),
   questions: safeArray(PublicQuestionSchema),
   /** E2E=1 の ビルドだけ: 問題 id → 正解（クリックの ロボット用。src/lib/e2e.ts） */
   e2eAnswers: z.record(z.string()).optional().catch(undefined),

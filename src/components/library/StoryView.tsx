@@ -14,7 +14,8 @@ import { StandingFigure } from "@/components/characters/StandingArt";
 import { finishActivity, type FinishResult, type LibraryState } from "@/lib/library/client";
 import { gradeStory, isUnlocked, type StoryGrade } from "@/lib/library/rules";
 import type { Story } from "@/lib/library/types";
-import { K } from "@/lib/kana/KanaMode";
+import { K, useKanaMode } from "@/lib/kana/KanaMode";
+import { contentJaForChild } from "@/lib/kana/gradeKanji";
 import { childRate } from "@/lib/speech/voice";
 
 export type StoryPhase = "read" | "quiz" | "result";
@@ -30,6 +31,7 @@ export interface StoryViewInitial {
 }
 
 export function StoryView({ story, state, initial }: { story: Story; state: LibraryState; initial?: StoryViewInitial }) {
+  const kana = useKanaMode();
   const [phase, setPhase] = useState<StoryPhase>(initial?.phase ?? "read");
   const [slow, setSlow] = useState(initial?.slow ?? false);
   const [showJa, setShowJa] = useState<boolean | null>(initial?.showJa ?? null);
@@ -83,7 +85,7 @@ export function StoryView({ story, state, initial }: { story: Story; state: Libr
       <header className="story-head card rpg-rivets p-4 text-center">
         <p className="story-emoji text-5xl" aria-hidden>{story.emoji}</p>
         <h1 lang="en" className="font-title text-2xl">{story.title}</h1>
-        <p className="text-sm text-[var(--ink-2)]">{story.titleJa}</p>
+        <p className="text-sm text-[var(--ink-2)]">{contentJaForChild(story.titleJa, kana)}</p>
       </header>
 
       {phase === "read" && (
@@ -112,7 +114,7 @@ export function StoryView({ story, state, initial }: { story: Story; state: Libr
                 {story.words.map((w) => (
                   <li key={w.en}>
                     <button className="btn bg-[var(--surface)] px-3 py-1 text-sm" onClick={() => reader.sayWord(w.en.split(" / ")[0])}>
-                      <span lang="en" className="font-black">{w.en}</span>　{w.ja}
+                      <span lang="en" className="font-black">{w.en}</span>{contentJaForChild(w.ja, kana) ? `　${w.ja}` : ""}
                     </button>
                   </li>
                 ))}

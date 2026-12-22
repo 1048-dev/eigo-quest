@@ -23,5 +23,5 @@ export const POST = withOffline<{ params: Promise<{ assessmentId: string }> }>("
   const { userId } = learner;
   const r = await startTest(userId, (await params).assessmentId, body);
   if (!r.ok) return jsonError(r.reasonJa ?? "テストを はじめられなかったよ。", 403);
-  return jsonOk({ learnerRef: learnerRefOf(learner), assessment: r.assessment, seed: r.seed, questions: r.questions.map(toPublic), ...e2eAnswersOf(r.questions) } satisfies TestStartResponse);
+  return jsonOk({ learnerRef: learnerRefOf(learner), assessment: r.assessment, seed: r.seed, kana: r.kana, questions: r.questions.map(toPublic), ...e2eAnswersOf(r.questions) } satisfies TestStartResponse);
 }, async (req, { params }) => offlineTestStart((await params).assessmentId, Body.parse(await readJsonBody(req))));

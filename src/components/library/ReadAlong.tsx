@@ -10,6 +10,8 @@ import { prefetchSpeech, speak, speakTracked, type TrackedSpeech, stopSpeech } f
 import { childRate } from "@/lib/speech/voice";
 import { bareWord, estimateWordDurations, wordRanges } from "@/lib/library/words";
 import type { LibraryLine } from "@/lib/library/types";
+import { useKanaMode } from "@/lib/kana/KanaMode";
+import { contentJaForChild } from "@/lib/kana/gradeKanji";
 import { isAway, playUncut, useKeepAwake, whenBack } from "@/lib/device/away";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -100,6 +102,8 @@ export function ReadAlongText({ lines, reader, showJa, big = false }: {
   showJa: boolean;
   big?: boolean;
 }) {
+  // loop141: 1・2年（かなモード）の 子には 漢字の ある やくを 出さない
+  const kana = useKanaMode();
   return (
     <ol className="space-y-2" aria-live="off">
       {lines.map((l, i) => {
@@ -124,7 +128,7 @@ export function ReadAlongText({ lines, reader, showJa, big = false }: {
                   </span>
                 ))}
               </p>
-              {showJa && <p className="text-sm text-[var(--ink-2)]">{l.ja}</p>}
+              {showJa && contentJaForChild(l.ja, kana) && <p className="text-sm text-[var(--ink-2)]">{contentJaForChild(l.ja, kana)}</p>}
               <span className="sr-only">（タップで よむ）</span>
             </div>
           </li>

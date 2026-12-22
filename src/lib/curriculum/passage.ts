@@ -11,6 +11,9 @@
  */
 import type { LessonDef } from "@/lib/domain/types";
 import { shuffle } from "./shuffle";
+import { kanjiAllLearned } from "@/lib/kana/gradeKanji";
+
+const hasKanji = (s: string) => !kanjiAllLearned(s, 0);
 
 export interface PassageLine { speaker: string; speakerJa: string; en: string; ja: string }
 export interface PassageQuestion {
@@ -55,8 +58,10 @@ function choiceSet(answer: string, others: readonly string[], rng: () => number)
 /**
  * その レッスンの「きいて よもう」。5年生より まえ・かいわが ない・行が 4つ より すくない・話す 人が 2人 より すくない ときは null。
  * sceneOf: ほかの レッスンの ばめん（「どんな ばめん？」の まちがいの 選択肢。なければ その しつもんは 出さない）
+ * kana（loop141）: 1・2年（かなモード）の 子。問題文は かなだけ・「この いみの 文は どれ？」は「きこえた ぶんは どれ？」（🔊）・漢字の ばめんの 問題は 出さない
  */
-export function buildPassage(lesson: LessonDef, sceneOf: (lessonNo: number) => string | undefined = () => undefined): PassageStep | null {
+export function buildPassage(lesson: LessonDef, sceneOf: (lessonNo: number) => string | undefined = () => undefined, opts: { kana?: boolean } = {}): PassageStep | null {
+  const kana = opts.kana === true;
   if (lesson.lessonNo < PASSAGE_FIRST_LESSON || !lesson.conversation) return null;
   const all = lesson.conversation.lines.filter((l) => l.en.trim() && l.ja.trim() && l.en.length <= MAX_LINE_CHARS);
   const lines: PassageLine[] = all.slice(0, MAX_LINES).map((l) => ({ speaker: l.speaker, speakerJa: speakerJaOf(l.speaker), en: l.en.trim(), ja: l.ja.trim() }));
@@ -70,8 +75,8 @@ export function buildPassage(lesson: LessonDef, sceneOf: (lessonNo: number) => s
   const who = unique[Math.floor(rng() * unique.length)];
   if (who) {
     const c = choiceSet(who.speakerJa, shuffle(speakers.filter((s) => s !== who.speakerJa), rng), rng);
-    questions.push({ id: "p1", promptJa: "🔊 この 文を いったのは だれ？", audioText: who.en, ...c,
-      explanationJa: `「${who.en}」と いったのは ${who.speakerJa}。（${who.ja}）` });
+    questions.push({ id: "p1", promptJa: kana ? "🔊 この ぶんを いったのは だれ？" : "🔊 この 文を いったのは だれ？", audioText: who.en, ...c,
+      explanationJa: kana ? `「${who.en}」と いったのは ${who.speakerJa}。` : `「${who.en}」と いったのは ${who.speakerJa}。（${who.ja}）` });
   }
 
   // 2. この いみの 文は どれ？（英文を よむ。1. と ちがう 行）
@@ -80,7 +85,9 @@ export function buildPassage(lesson: LessonDef, sceneOf: (lessonNo: number) => s
   if (target) {
     const others = shuffle(lines.filter((l) => l.en !== target.en).map((l) => l.en), rng);
     const c = choiceSet(target.en, [...new Set(others)], rng);
-    questions.push({ id: "p2", promptJa: `「${target.ja}」と いう いみの 文は どれ？`, ...c,
+    // かなモード: 漢字の いみの かわりに 音を きいて おなじ 英文を えらぶ
+    if (kana && hasKanji(target.ja)) questions.push({ id: "p2", promptJa: "🔊 きこえた ぶんは どれ？", audioText: target.en, ...c, explanationJa: `せいかいは「${target.en}」（${target.speakerJa}）。` });
+    else questions.push({ id: "p2", promptJa: `「${target.ja}」と いう いみの ${kana ? "ぶん" : "文"}は どれ？`, ...c,
       explanationJa: `「${target.en}」＝「${target.ja}」（${target.speakerJa}）` });
   }
 
@@ -90,7 +97,7 @@ export function buildPassage(lesson: LessonDef, sceneOf: (lessonNo: number) => s
     .map((n) => sceneOf(n)?.trim())
     .filter((s): s is string => !!s && s !== scene);
   const wrong = [...new Set(near)].slice(0, 2);
-  if (scene && wrong.length === 2) {
+  if (scene && wrong.length === 2 && !(kana && [scene, ...wrong].some(hasKanji))) {
     const c = choiceSet(scene, wrong, rng);
     questions.push({ id: "p3", promptJa: "この かいわは どんな ばめん？", ...c, explanationJa: `ばめんは「${scene}」。` });
   }

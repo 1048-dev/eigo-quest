@@ -312,7 +312,8 @@ export function wordsHeadlineJa(s: Pick<ReportSummary, "month" | "wordsLearned" 
 export function summaryLinesJa(s: ReportSummary): string[] {
   return [
     `${s.monthLabelJa}のレッスン: ${s.lessonsThisMonth}回（学習した日 ${s.studyDaysThisMonth}日）`,
-    `連続: ${s.streakDays}日（最長 ${s.longestStreak}日）`,
+    // loop141: 月末に 休んで いると「連続: 0日」に なる（学習した日は 上の 行に ある）→ 0 の ときは 最長 だけ
+    s.streakDays > 0 ? `連続: ${s.streakDays}日（最長 ${s.longestStreak}日）` : `最長連続: ${s.longestStreak}日`,
     `いまのワールド: ${s.world}「${s.worldNameJa}」`,
     ...(s.stage ? [`ステージ${s.stage}${s.level ? `（${s.level}）` : ""}`] : []),
     ...(s.schoolLineJa ? [s.schoolLineJa] : []),

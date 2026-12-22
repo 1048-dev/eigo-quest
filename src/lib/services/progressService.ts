@@ -139,6 +139,8 @@ async function sentStreakReward(tx: Tx, userId: string, day: string, at: Date): 
 async function touchStreak(tx: Tx, userId: string, today: string): Promise<Reward> {
   const u = await tx.user.findUniqueOrThrow({ where: { id: userId } });
   if (u.lastStudyDate === today) return NO_REWARD;
+  // loop141: よる 0時を またいだ レッスン（きのうの 日で かぞえる）が、もう きょうの 日に なった れんぞくを もどさない
+  if (u.lastStudyDate && u.lastStudyDate > today) return NO_REWARD;
   const streak = nextStreak({ streakDays: u.streakDays, lastStudyDate: u.lastStudyDate }, today, daysBetween);
   await tx.user.update({ where: { id: userId }, data: { streakDays: streak, longestStreak: Math.max(u.longestStreak, streak), lastStudyDate: today } });
   return rewardForStreak(streak);
@@ -149,6 +151,20 @@ async function touchStreak(tx: Tx, userId: string, today: string): Promise<Rewar
 // ---------------------------------------------------------------------------
 /** 改善ループ 4: 「もういちど おくる」（retry）で、まえの きろくと おなじ ものと みなす 時間 */
 const RETRY_WINDOW_MS = 6 * 3600_000;
+/** loop141: よる 0時を またいで おわった レッスンを はじめた 日で かぞえる ながさ（これより ながい ときは おわった 日） */
+export const MIDNIGHT_LESSON_MS = 3 * 3600_000;
+
+/**
+ * loop141: レッスンを かぞえる 日（日本時間）。23:40 に はじめて 0:10 に おわった レッスンは まえの 日の ぶん。
+ * まえは おわった 日で かぞえ、12/30 → 12/31（0:10 に おわった）で 12/31 が きえて れんぞくが 1 に もどり、
+ * 1月1日の 夜には その レッスンで 1日の 回数を つかって「きょうは ここまで」に なった。
+ */
+export function lessonStudyDay(now: Date, sinceStartMs?: number): string {
+  const today = localDate(now);
+  if (sinceStartMs == null || !Number.isFinite(sinceStartMs) || sinceStartMs <= 0 || sinceStartMs > MIDNIGHT_LESSON_MS) return today;
+  const startDay = localDate(new Date(now.getTime() - sinceStartMs));
+  return startDay < today ? startDay : today;
+}
 /** 改善ループ 40: クリアして すぐ（1分 いない）に おなじ レッスンが また とどいた ＝ おなじ ものが 2回 おくられた（レッスンは 1分では おわらない） */
 const DOUBLE_SEND_MS = 60_000;
 
@@ -163,7 +179,7 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
   if (input.quizScore < CURRICULUM_RULES.lessonQuizPassRate) {
     return { ok: false as const, reasonJa: "クイズを もう いっかい やってみよう！7わり できたら クリアだよ。", code: "QUIZ_LOW" };
   }
-  const today = localDate(now);
+  const today = lessonStudyDay(now, input.sinceStartMs);
 
   return prisma.$transaction(async (tx) => {
     // loop137: おなじ 子の レッスンの おくりを 1つずつ（まえは 2つ どうじに とどくと 2つめが ごほうびの キーで ぶつかって 500 →「もういちど おくる」）
@@ -248,7 +264,7 @@ export async function startTest(userId: string, assessmentId: string, opts: { ar
   // loop140: 1・2年（かなモード）の 子には 漢字の いみを えらぶ 問題を 出さない（さいてんも おなじ kana で つくりなおす）
   const kana = await kanaForUser(userId, now);
   const questions = buildTestQuestions(a, { seed, memories, now, arenaMode: opts.arenaMode, fixedItemIds, kana });
-  return { ok: true as const, assessment: a, seed, questions };
+  return { ok: true as const, assessment: a, seed, kana, questions };
 }
 
 /** お宝アラート用の動的テスト定義: "treasure-<lessonNo>" */
@@ -279,7 +295,7 @@ export interface QuestionFeedback {
 
 export async function submitTest(
   userId: string,
-  input: { assessmentId: string; seed: number; answers: SubmittedAnswer[]; arenaMode?: ArenaMode; reviewAlertId?: string; askedKeys?: string[]; retry?: boolean },
+  input: { assessmentId: string; seed: number; answers: SubmittedAnswer[]; arenaMode?: ArenaMode; reviewAlertId?: string; askedKeys?: string[]; retry?: boolean; kana?: boolean },
   now = new Date(),
 ) {
   const started = await startTestQuestionsForGrading(userId, input, now);
@@ -373,7 +389,7 @@ async function findSameAttempt(tx: Tx, userId: string, assessmentId: string, log
   return rows.length > 0 && sign(rows) === sign(logs) ? last : null;
 }
 
-async function startTestQuestionsForGrading(userId: string, input: { assessmentId: string; seed: number; arenaMode?: ArenaMode; reviewAlertId?: string; askedKeys?: string[] }, now: Date) {
+async function startTestQuestionsForGrading(userId: string, input: { assessmentId: string; seed: number; arenaMode?: ArenaMode; reviewAlertId?: string; askedKeys?: string[]; kana?: boolean }, now: Date) {
   const a = getAssessment(input.assessmentId) ?? treasureAssessment(input.assessmentId);
   if (!a) return { ok: false as const, reasonJa: "テストが みつからないよ" };
   let fixedItemIds: string[] | undefined;
@@ -383,7 +399,10 @@ async function startTestQuestionsForGrading(userId: string, input: { assessmentI
   }
   // アリーナは 出題した ときの 記憶で えらぶ → 画面が 出題の 問題の しるし（askedKeys）を いっしょに おくる（なければ いまの 記憶で）
   const memories = a.kind === "ARENA" ? await loadMemories(userId) : undefined;
-  const kana = await kanaForUser(userId, now);
+  // loop141: 出題の ときの kana（画面が おくる）を つかう。まえは さいてんの ときに もういちど きめて、
+  // 学年の かわりめ（4月1日・保護者が 学年を かえた）や 電波なしの 出題（kana なし）で 問題が ずれ、ただしい こたえが ×に なった。
+  // kana は 問題の 形だけを かえる（どちらでも 正解の しるしは サーバーが つくる）ので 画面の 値を しんじて よい
+  const kana = typeof input.kana === "boolean" ? input.kana : await kanaForUser(userId, now);
   const questions = buildTestQuestions(a, { seed: input.seed, memories, now, arenaMode: input.arenaMode, fixedItemIds, askedKeys: input.askedKeys, kana });
   return { ok: true as const, assessment: a, questions };
 }

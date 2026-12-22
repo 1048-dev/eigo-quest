@@ -7,9 +7,12 @@
 import { useEffect, useState } from "react";
 import { speak, stopSpeech } from "@/lib/speech/tts";
 import type { StoryQuestion } from "@/lib/library/types";
+import { useKanaMode } from "@/lib/kana/KanaMode";
+import { contentJaForChild } from "@/lib/kana/gradeKanji";
 
 /** initial: はじめの 状態（npm run check:render が とちゅうの 画面を サーバーで 描くため。ふだんは わたさない） */
 export function StoryQuiz({ questions, onDone, initial }: { questions: StoryQuestion[]; onDone: (answers: number[]) => void; initial?: { idx?: number; answers?: number[] } }) {
+  const kana = useKanaMode();
   const [idx, setIdx] = useState(initial?.idx ?? 0);
   const [answers, setAnswers] = useState<number[]>(initial?.answers ?? []);
   const picked = answers[idx];
@@ -38,7 +41,7 @@ export function StoryQuiz({ questions, onDone, initial }: { questions: StoryQues
       <p className="text-sm font-bold text-[var(--ink-2)]">クイズ {idx + 1} / {questions.length}</p>
       <button className="mt-2 block w-full rounded-xl bg-[var(--surface)] p-3 text-left" onClick={() => say(q.q)} aria-label={`${q.q}（もういちど きく）`}>
         <span lang="en" className="block text-xl font-black">{q.q} <span aria-hidden className="text-base">🔊</span></span>
-        <span className="block text-sm text-[var(--ink-2)]">{q.qJa}</span>
+        <span className="block text-sm text-[var(--ink-2)]">{contentJaForChild(q.qJa, kana)}</span>
       </button>
       {!answered && <p className="mt-4 text-xs font-bold text-[var(--ink-2)]">🔊 で きいてから えらべるよ</p>}
       <div className="mt-2 grid gap-2">

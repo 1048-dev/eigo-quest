@@ -131,7 +131,7 @@ export function FindPictures({ items, findIds, onDone, initial }: { items: Learn
         })}
       </div>
       <p className="mt-3 min-h-6 font-bold" aria-live="polite">
-        {found ? <span className="text-[var(--ok)]">⭕ そう！ <span lang="en">{target.text}</span> ＝ {target.ja}</span>
+        {found ? <span className="text-[var(--ok)]">⭕ そう！ <span lang="en">{target.text}</span>{target.ja ? <> ＝ {target.ja}</> : ""}</span>
           : miss ? <span className="text-[var(--ng)]">ちがうよ。もういちど きいてみよう</span> : ""}
       </p>
     </div>

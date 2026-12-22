@@ -86,7 +86,9 @@ describe("loop140 1・2年の 子の 問題（サーバー）", () => {
 
   it("サーバーの レッスン・テストの 出題と さいてんは 子の かなモードを つかう", () => {
     const ps = src("src/lib/services/progressService.ts");
-    expect(ps.match(/const kana = await kanaForUser\(userId, now\);/g)?.length).toBe(2);
+    // loop141: さいてんは 出題の ときの kana（画面が おくる）を さきに つかう
+    expect(ps.match(/const kana = await kanaForUser\(userId, now\);/g)?.length).toBe(1);
+    expect(ps).toContain('const kana = typeof input.kana === "boolean" ? input.kana : await kanaForUser(userId, now);');
     expect(ps).toMatch(/buildTestQuestions\(a, \{ seed, memories, now, arenaMode: opts\.arenaMode, fixedItemIds, kana \}\)/);
     expect(ps).toMatch(/askedKeys: input\.askedKeys, kana \}\)/);
     expect(src("src/app/api/lessons/[lessonNo]/route.ts")).toMatch(/buildLessonFlow\(lesson, lesson\.lessonNo, \{ kana: await kanaForUser\(userId\) \}\)/);

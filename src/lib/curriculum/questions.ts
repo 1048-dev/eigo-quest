@@ -778,9 +778,12 @@ function kanaSafeQuestion(item: LearningItemDef, type: QuestionType, pool: reado
   const plain = { ...ctx, kana: false };
   const q = makeQuestion(item, type, pool, rng, idx, plain);
   if (q.type === "phonics_sound") {
-    if (promptOkForKana(q.promptJa) && !(q.choices ?? []).some((c) => hasKanjiText(c.label))) return q;
+    // loop141: まんなかに 大きく 出る display（「OK!（やる気 いっぱい）」など）の 漢字も みる
+    if (promptOkForKana(q.promptJa) && !hasKanjiText(q.display) && !(q.choices ?? []).some((c) => hasKanjiText(c.label))) return q;
     const w = listenWordQuestion(item, rng);
-    return { ...q, ...w, explanationJa: w.explanationJa };
+    // loop141: おてほんの 音も その ことば（まえは もとの 問題の 文・よみかたの 音の ままで、せいかいの 🔊 と ちがった）
+    const spoken = spokenPhonicsWord(item.text, getLesson(item.lessonNo)?.phonics.focus ?? [], getLesson(item.lessonNo)?.phonics.words ?? []);
+    return { ...q, ...w, audioText: spoken, choices: w.choices?.map((c) => (c.id === w.answer ? { ...c, audio: spoken } : c)), explanationJa: w.explanationJa };
   }
   if (q.type === "listen_choose") return hasKanjiText(q.explanationJa) ? { ...q, explanationJa: `「${item.text}」は ${item.emoji ?? ""} だよ。もういちど きいてみよう！` } : q;
   const kanji = hasKanjiText(q.promptJa) || (q.choices ?? []).some((c) => hasKanjiText(c.label));
@@ -1271,7 +1274,7 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo, opts:
     if (older && types[0] === "listen_choose" && i % 2 === 1 && types.includes("meaning_choose")) return "meaning_choose";
     return types[0];
   };
-  const passage = buildPassage(lesson, (n) => getLesson(n)?.conversation?.sceneJa);
+  const passage = buildPassage(lesson, (n) => getLesson(n)?.conversation?.sceneJa, { kana });
   return [
     // run8 P9: content/teacher-videos.json に 動画が つないで あれば その URL（なければ バーチャル先生）
     { kind: "teacher_video", minutes: 3, script: lesson.teacherScript, ...withTeacherVideo(lesson.lessonNo) },
@@ -1293,7 +1296,8 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo, opts:
         rate,
         questions: shuffle(todays, rng).slice(0, 4).map((it, i) => {
           const q = makeQuestion(it, it.kind === "COMMAND" ? "tpr_reflex" : "listen_choose", reflexPool, rng, r * 10 + i, { kana });
-          const read = gradeBand(lesson.lessonNo) === "listen" && q.type !== "listen_choose";
+          // loop141: かなモードの 子（1・2年）は L401〜 でも「きこえた ことばは どれ？」（4つの 🔊 を きいて くらべる）に なる → ながい 時間
+          const read = (gradeBand(lesson.lessonNo) === "listen" || kana === true) && q.type !== "listen_choose";
           return { ...q, playbackRate: rate, timeLimitMs: Math.round((read ? SPEED_READ_MS : SPEED_MS) / rate) };
         }),
       })),

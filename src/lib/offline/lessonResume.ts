@@ -14,7 +14,8 @@ import type { AnswerLog } from "@/lib/services/progressService";
 import { dropResume, readResume, writeResume } from "./resumeStore";
 
 export const LESSON_RESUME_KEY = "eq-lesson-resume-v1";
-export const LESSON_RESUME_MS = 2 * 24 * 60 * 60 * 1000;
+// loop141: 2日 → 6日（4日の 家族旅行の あとでも とちゅうから。サーバーの sinceStartMs の 上限 7日 より みじかく）
+export const LESSON_RESUME_MS = 6 * 24 * 60 * 60 * 1000;
 
 export interface LessonResume {
   ref: string;
