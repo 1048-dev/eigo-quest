@@ -30,9 +30,12 @@ export const RP_OPS = [
   // L148: t1 で「日ようびに サッカー／月ようびに ピアノ」と いった あとで「月ようびに サッカー」
   [5, 148, `["Yes, I do! I play soccer on Mondays.", "うん、すき！ げつようびに サッカーを するよ。", "Fun!", "たのしそう！"]`,
     `["Yes, I do! Mondays are fun!", "うん、すき！ げつようびは たのしい！", "Me too!", "ぼくも！"]`],
-  // L316: ハルは t0 で「ぼくも バスケ」、t2 a1 でも バスケ なのに a0 だけ サッカーぶ
-  [11, 316, `"I want to join the soccer team!", "ぼくは サッカーぶに はいりたい！"`,
-    `"I want to join the basketball team!", "ぼくは バスケットボールぶに はいりたい！"`],
+  // L316: ハルは サッカー（ループ 163 で きめた: ワールド 11 の ハルの ゆめは サッカーせんしゅ）なのに
+  //       t0「バスケぶ」に「ぼくも！」・t2「サッカーぶに はいるの？」に「ううん、バスケ」→ サッカーに そろえる
+  [11, 316, `"Me too! Let's play together!", "ぼくも！ いっしょに やろう！"`,
+    `"Cool! Basketball is fun!", "かっこいい！ バスケットボールも たのしいよ！"`],
+  [11, 316, `"No. I want to play basketball!", "ううん。ぼくは バスケットボールが したい！"`,
+    `"Yes! I love soccer!", "うん！ サッカーが だいすき！"`],
   // L702: 「のりおくれない ためには？」に「さきに おやつを かう」→「そう！」（レッスンの ねらいと はんたい）
   [24, 702, `["We can buy snacks first!", "さきに おやつを かえば いいよ！", "Yes! Snacks first, then the train!", "うん！ おやつが さき、それから れっしゃ！"]`,
     `["We can check the schedule first!", "さきに じこくひょうを みれば いいよ！", "Yes! Then we won't be late.", "うん！ そう すれば おくれないね。"]`],

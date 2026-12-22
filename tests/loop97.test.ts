@@ -16,7 +16,7 @@ describe("ロールプレイ・かいわの すじ（ループ 97）", () => {
     [20, "We're going to swim in the sea.", "We're going to make lanterns.", true], // L585（ランタンの あと）
     [20, "Then, we swim.", "Then, we make lanterns.", true], // L585
     [24, "I want to go to Moon Lake. Which train goes there?", "I want to go to Rainbow Falls. Which train goes there?", true], // L701
-    [25, "A chair? Good answer!", "A chair? Good guess! But we eat on a table.", true], // L736
+    [25, "A chair? Good answer!", "A chair? That works, too!", true], // L736（ループ 167: いすも なぞなぞに あう → それも あってる）
     // L809 は 英語が この レッスンの 目標の 文 なので 日本語の「わたしも」の ほうを なおした（下の it）
     [28, "You tell me!", "In Finland? We take off our shoes, too!", true], // L812
     [31, "You have a good memory!", "It was built in 1600. Good question!", true], // L910
@@ -41,7 +41,7 @@ describe("ロールプレイ・かいわの すじ（ループ 97）", () => {
     expect(w(3)).toContain("かぞえよう！ 13こ。");
     expect(w(20)).toContain("ランタン！ おまつりに つかうんだね！");
     expect(w(20)).not.toContain("うん！ すなの おしろを つくろう！");
-    expect(w(25)).toContain("いす？ おしい！");
+    expect(w(25)).toContain("いす？ それも あってる！");
     expect(w(28)).not.toContain("きみが こたえて！");
     expect(w(35)).toContain("それに、わたしたちには やくわりも あるよ。");
     expect(w(39)).not.toContain("食べきれなかったら");

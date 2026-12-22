@@ -32,8 +32,9 @@ describe("ループ 167", () => {
     expect(turns(132)[2].answers.map((a) => a.en).join(" ")).not.toContain("Friday");
     // L148: t1 の ようびと むじゅん しない
     expect(turns(148)[3].answers[0].en).not.toContain("soccer on Mondays");
-    // L316: ハルは バスケ
-    expect(turns(316)[2].answers.map((a) => a.reply.en).join(" ")).not.toContain("soccer team");
+    // L316: ハルは サッカー（ループ 163 の きめた こと）。バスケに「ぼくも！」と いわない
+    expect(turns(316)[0].answers[1].reply.en).not.toMatch(/^Me too/);
+    expect(turns(316)[2].answers.map((a) => a.reply.en).join(" ")).not.toContain("basketball");
     // L702: のりおくれない ための こたえ
     expect(JSON.stringify(turns(702))).not.toContain("Snacks first, then the train");
     // L736: いすも なぞなぞに あう
