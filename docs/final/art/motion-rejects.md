@@ -15,3 +15,7 @@
 | 2026-12-21 07:15 | emma-happy-m-e | 1 | 歯が 見えすぎる（ループ 121） |
 | 2026-12-21 07:15 | emma-point_up-m-e | 1 | 歯が 見えすぎる（ループ 121） |
 | 2026-12-21 07:15 | emma-present-m-e | 1 | 歯が 見えすぎる（ループ 121） |
+| 2026-12-22 01:19 | mc3d-l | 1 | tongue not clearly raised |
+| 2026-12-22 01:22 | mc3d-f | 1 | teeth not on lip |
+| 2026-12-22 01:22 | mc3d-sh | 1 | side angle |
+| 2026-12-22 01:22 | mc3d-y | 1 | red lips, tan skin |

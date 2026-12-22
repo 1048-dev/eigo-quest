@@ -42,7 +42,8 @@ const RUN18 = process.argv.slice(2).join(" ").includes("--run 18");
 /** FINAL: Work list 6 の 絵の なおし（ビリモ・エマの nod など） */
 /**
  * MOTION（PLAN「Update Dec 20 Emma motion」）: エマ先生の あたらしい ポーズ・口・まばたき。FINAL と おなじ かきかた・
- * プロンプトは docs/final/art/motion-prompts.md の [motion]・作業は .motion-art/・上限 120 回（FINAL の 80 とは べつ）。
+ * プロンプトは docs/final/art/motion-prompts.md の [motion]・作業は .motion-art/・上限 180 回（FINAL の 80 とは べつ）。
+ * 改善ループ 126: PLAN「Update Dec 22 Emma fix」で 60 回 ふえた（120 → 180）。
  */
 const MOTION = process.argv.slice(2).join(" ").includes("--run motion");
 const FINAL = MOTION || process.argv.slice(2).join(" ").includes("--run final");
@@ -61,7 +62,7 @@ const OWNER_TODO = path.join(DOCS_DIR, "OWNER-TODO.md");
 const RUN17_RAW = path.join(ROOT, ".run17-art", "raw");
 const API = "https://generativelanguage.googleapis.com/v1beta";
 /** この run 全体の 画像の 呼び出しの 上限（run18 は 80 回） */
-const CALL_CAP = MOTION ? 120 : RUN18 || FINAL ? 80 : 450;
+const CALL_CAP = MOTION ? 180 : RUN18 || FINAL ? 80 : 450;
 /** 1 つの キーで つくる 回数の 上限（品質の やりなおしは 3 回 まで） */
 const MAX_TRIES = 3;
 /** 基本形の 候補の 数 */
@@ -180,6 +181,8 @@ function buildJobs(p: Prompts): Job[] {
       let ref: string | undefined;
       // 改善ループ 117: [nocut] = 全身・白い 背景の きまり文を 入れない（フォニックスの 口の アップ など）
       let nocut = false;
+      // 改善ループ 126: [nostyle] = 共通の style（semi-realistic）を 入れない（行の 中に じぶんの 絵の 文を 書く）
+      let nostyle = false;
       for (;;) {
         const m = text.match(/^\[([^\]]+)\]\s*/);
         if (!m) break;
@@ -188,12 +191,14 @@ function buildJobs(p: Prompts): Job[] {
         else if (/^c\d$/.test(tag)) cands = Number(tag.slice(1));
         else if (tag.startsWith("ref=")) ref = tag.slice(4);
         else if (tag === "nocut") nocut = true;
+        else if (tag === "nostyle") nostyle = true;
         else break;
         text = text.slice(m[0].length);
       }
       const closeRef = "Use the attached image as the character reference: exactly the same character, same face, same skin tone, same lip color and the same rendering style.";
+      const st = nostyle ? "" : style;
       const prompt = nocut
-        ? (ref ? `${closeRef} ${text} ${style}` : `${style} ${text}`)
+        ? (ref ? `${closeRef} ${text} ${st}`.trim() : `${st} ${text}`.trim())
         : ref ? `${need("shared", "reference")} ${text} ${style} ${cutout}` : `${style} ${cutout} ${text}`;
       if (cands) {
         for (let c = 1; c <= cands; c++) jobs.push({ key: `${key}.c${c}`, group: "characters", prompt, aspectRatio, big: false, candidateOf: key });

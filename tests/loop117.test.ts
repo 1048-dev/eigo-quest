@@ -48,7 +48,8 @@ describe("改善ループ 117: エマ先生の 口の 絵", () => {
     const md = readFileSync(path.join(ROOT, "docs", "final", "art", "motion-prompts.md"), "utf8");
     expect(md.match(/^- `emma-[a-z_]+-m-[a-z]+`:/gm)?.length).toBe(54); // 改善ループ 118: 42 → 54
     const state = path.join(ROOT, ".motion-art", "state.json");
-    if (existsSync(state)) expect(JSON.parse(readFileSync(state, "utf8")).calls).toBeLessThanOrEqual(120);
+    // 改善ループ 126: PLAN「Update Dec 22 Emma fix」で ＋60（120 → 180）
+    if (existsSync(state)) expect(JSON.parse(readFileSync(state, "utf8")).calls).toBeLessThanOrEqual(180);
   });
 
   it("口の 絵が ある ポーズで 話す 時間の 80% いじょう（L1..1200 を 40 おき）", () => {
@@ -147,7 +148,11 @@ describe("改善ループ 117: フォニックスの 口の カード（D）", (
     expect(end("th").tip[0]).toBeGreaterThan(87); // した の さきが はの まえ
     expect(end("dh")).toEqual(end("th"));
     expect(end("f").lipTeeth && end("v").lipTeeth).toBe(true);
-    expect(Math.hypot(end("l").tip[0] - 80, end("l").tip[1] - 56)).toBeLessThan(2); // うえの はの うら
+    // 改善ループ 126（PLAN Dec 22）: /l/ の したの さきは うえの まえばの うしろの はぐき（はの うらでは ない）・はより まえに 出ない
+    expect(Math.hypot(end("l").tip[0] - 78, end("l").tip[1] - 51)).toBeLessThan(1.5);
+    expect(end("l").tip[0]).toBeLessThan(80.5);
+    expect(MOUTH_CARDS.l.hintJa).toMatch(/はぐき/);
+    expect(MOUTH_CARDS.l.hintJa).toMatch(/そとに ださない/);
     expect(end("r").curl).toBe(true);
     expect(end("r").tip[0]).toBeLessThan(end("l").tip[0]); // r は どこにも つけない（おく）
     expect(end("sh").round).toBeGreaterThan(end("s").round);
