@@ -69,7 +69,7 @@ describe("ループ 159", () => {
   });
 
   it("こたえ・Your turn の 黒板は 先生が いう ことば", () => {
-    expect(seg(718, 17).slide!.items[0]).toContain("Canada");
+    expect(seg(718, 17).slide!.items[0]).toContain("Italy"); // loop160: ハルの せりふは イタリア（先生の ことばも なおした）
     expect(seg(199, 19).slide!.items).toEqual(["She is good at drawing."]);
     expect(seg(730, 17).slide!.items[0]).toContain("pencil");
     expect(seg(512, 18).slide!.items).toEqual(["The cat is shorter than the giraffe."]);
@@ -106,6 +106,7 @@ describe("ループ 159", () => {
     expect(seg(546, 9).subtitleJa).toContain("ことが あるよ");
     const s = JSON.stringify(lesson(620));
     expect(s).not.toContain("you and I didn't eat");
-    expect(s).toContain("So none of us ate the pie!");
+    // loop160: 「So ～ didn't ～」の かたちに もどした（あいては ビリモ）
+    expect(s).toContain("So you and Kiko didn't eat the pie!");
   });
 });

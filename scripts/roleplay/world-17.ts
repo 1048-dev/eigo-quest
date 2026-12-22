@@ -224,7 +224,7 @@ export const WORLD_17: LessonRolePlay[] = [
   ], ["What a great team! Thanks for your help!", "すごい チーム！ てつだって くれて ありがとう！"]),
 
   L(490, "riko", [
-    T("Let's make a weather show! Three, two, one, action! This is the Starfall Weather Show!", "てんきよほうの ばんぐみを つくろう！ 3、2、1、アクション！ ほしふる てんきよほう です！", [
+    T("Let's make a weather show! Three, two, one, action! This is the Starfall Weather Show!", "てんきよほうの ばんぐみを つくろう！ 3、2、1、アクション！ スターフォール てんきよほう です！", [
       ["Hello, everyone!", "みなさん、こんにちは！", "Nice and loud!", "おおきな こえで いいね！"],
       ["Hi! Welcome to the show!", "こんにちは！ ショーへ ようこそ！", "Great voice!", "いい こえ！"],
     ]),

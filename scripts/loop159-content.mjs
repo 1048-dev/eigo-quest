@@ -73,7 +73,8 @@ export const RAW = [
 
 /** [lesson, path, from, to]  from が null なら まるごと かえる（こたえ・「Your turn」の 黒板 ＝ その セグメントで 先生が いう ことば） */
 export const OPS = [
-  [718, "teacher.segments.17.slide.items", null, ["I haven't been abroad yet. I want to visit Canada someday!"]],
+  // loop160: ハルの せりふは「いつか イタリアに」（先生の ことばも Italy に なおした）
+  [718, "teacher.segments.17.slide.items", null, ["I haven't been abroad yet. I want to visit Italy someday!"]],
   [718, "teacher.segments.19.slide.items", null, ["I have.", "No, I haven't."]],
   [199, "teacher.segments.18.slide.items", null, ["She is good at drawing.", "She is good at soccer."]],
   [199, "teacher.segments.19.slide.items", null, ["She is good at drawing."]],

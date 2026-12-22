@@ -451,10 +451,10 @@ export const WORLD_39: LessonRolePlay[] = [
     ]),
     T("Let's switch back! I'm Liam again. But do small things really help?", "また こうたい！ わたしは また リアム。でも ちいさな ことって ほんとうに やくに たつの？", [
       ["Yes, they add up.", "うん、つみかさなるんだよ。", "They add up? Oh, I see!", "つみかさなる？ あっ、なるほど！"],
-      ["Yes! If our whole class turns off the faucet, that's twenty faucets.", "うん！ クラス みんなで じゃぐちを しめれば、じゃぐち 20こぶん だよ。", "Twenty faucets! That's a lot of water.", "じゃぐち 20こぶん！ たくさんの みずだね。"],
+      ["Yes! If everyone in our class turns off the faucet, that's twenty faucets.", "うん！ クラス みんなで じゃぐちを しめれば、じゃぐち 20こぶん だよ。", "Twenty faucets! That's a lot of water.", "じゃぐち 20こぶん！ たくさんの みずだね。"],
     ]),
     T("So what's one small thing you'll do this week?", "それじゃあ、こんしゅう きみが する ちいさな ことを 1つ おしえて。", [
-      ["I'll turn off the faucet when I brush my teeth.", "はを みがく ときに じゃぐちを しめるよ。", "Great! Your faucet will save so much water.", "いいね！ たくさんの みずが せつやく できるよ。"],
+      ["I'll turn off the faucet when I brush my teeth.", "はを みがく ときに じゃぐちを しめるよ。", "Great! That will save so much water.", "いいね！ たくさんの みずが せつやく できるよ。"],
       ["I'll use scrap paper for my notes.", "メモに うらがみを つかうよ。", "Nice! Paper comes from trees, after all.", "いいね！ かみは きから できて いるもんね。"],
       ["I'll turn off the lights I don't need.", "いらない でんきを けすよ。", "Good one! That saves energy every day.", "いいね！ まいにち エネルギーの せつやくに なるよ。"],
     ]),

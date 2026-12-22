@@ -1379,7 +1379,7 @@
         {
           "en": "driver",
           "ja": "うんてんしゅ",
-          "emoji": "🧑‍✈️",
+          "emoji": "🚌",
           "abstract": true
         },
         {
@@ -1652,7 +1652,7 @@
               "items": [
                 "driver"
               ],
-              "emoji": "🧑‍✈️"
+              "emoji": "🚌"
             },
             "pauseMs": 2000
           },
@@ -7808,7 +7808,8 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "brainstorm"
+                "My idea is a bag.",
+                "My idea is a bag that follows you."
               ],
               "emoji": "❓"
             },
@@ -13137,7 +13138,8 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "technology"
+                "because",
+                "however"
               ],
               "emoji": "❓"
             },

@@ -484,7 +484,7 @@ export const WORLD_21: LessonRolePlay[] = [
     ]),
     T("So, what does that tell us?", "じゃあ、それで なにが わかる？", [
       ["So we didn't eat the pie.", "だから わたしたちは パイを たべて いない。", "Right! Not us!", "そうだね！ ぼくたち じゃ ない！"],
-      ["So none of us ate the pie!", "だから だれも パイを たべて いない！", "That's right! We didn't do it!", "そのとおり！ ぼくたちは やって ない！"],
+      ["So you and Kiko didn't eat the pie!", "だから きみも キコも パイを たべて いない！", "That's right! We didn't do it!", "そのとおり！ ぼくたちは やって ない！"],
     ]),
     T("Then who ate it? Tell me!", "じゃあ、だれが たべたの？ おしえて！", [
       ["It was a hungry little bird!", "おなかが すいた ちいさな とり だったんだ！", "A bird! Wow!", "とり！ わあ！"],

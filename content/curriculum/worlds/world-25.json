@@ -408,9 +408,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Kiko says, Yes! Here it is. Turn on your flashlight, everyone! Birimo says, Click! Oh, that's better. Now I can see the rocks.",
-            "subtitleJa": "キコちゃん「うん！ はい、これ。みんな、かいちゅうでんとうを つけて！」 ビリモ「カチッ！ ああ、よく なった。いわが みえるよ。」",
-            "subtitleEn": "Kiko says, Yes! Here it is. Turn on your flashlight, everyone! Birimo says, Click! Oh, that's better. Now I can see the rocks.",
+            "say": "Riko asks, Kiko, you have a flashlight in your blue bag, right? Kiko says, Yes! Here it is. Turn on your flashlight, everyone! Birimo says, Click! Oh, that's better. Now I can see the rocks.",
+            "subtitleJa": "リコちゃん「キコ、あおい かばんに かいちゅうでんとうが はいってるよね？」 キコちゃん「うん！ はい、これ。みんな、かいちゅうでんとうを つけて！」 ビリモ「カチッ！ ああ、よく なった。いわが みえるよ。」",
+            "subtitleEn": "Riko asks, Kiko, you have a flashlight in your blue bag, right? Kiko says, Yes! Here it is. Turn on your flashlight, everyone! Birimo says, Click! Oh, that's better. Now I can see the rocks.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -602,7 +602,8 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "flashlight"
+                "It's dark in here. Turn on your flashlight.",
+                "It's sunny in here. Put on your hat."
               ],
               "emoji": "❓"
             },
@@ -6390,7 +6391,8 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "guess"
+                "It must be an apple.",
+                "It can't be an apple."
               ],
               "emoji": "❓"
             },
@@ -7027,7 +7029,8 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "clue"
+                "They might be Mr. Mole's.",
+                "They are Mr. Mole's. I know it!"
               ],
               "emoji": "❓"
             },
@@ -12206,7 +12209,8 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "guess"
+                "a carrot",
+                "a banana"
               ],
               "emoji": "❓"
             },
@@ -18693,7 +18697,8 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "echo"
+                "It might be the wind.",
+                "It must be the wind."
               ],
               "emoji": "❓"
             },

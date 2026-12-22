@@ -11338,7 +11338,7 @@
                   }
                 },
                 {
-                  "en": "Yes! If our whole class turns off the faucet, that's twenty faucets.",
+                  "en": "Yes! If everyone in our class turns off the faucet, that's twenty faucets.",
                   "ja": "うん！ クラス みんなで じゃぐちを しめれば、じゃぐち 20こぶん だよ。",
                   "reply": {
                     "en": "Twenty faucets! That's a lot of water.",
@@ -11357,7 +11357,7 @@
                   "en": "I'll turn off the faucet when I brush my teeth.",
                   "ja": "はを みがく ときに じゃぐちを しめるよ。",
                   "reply": {
-                    "en": "Great! Your faucet will save so much water.",
+                    "en": "Great! That will save so much water.",
                     "ja": "いいね！ たくさんの みずが せつやく できるよ。"
                   }
                 },
@@ -16423,7 +16423,7 @@
         {
           "en": "street light",
           "ja": "街灯",
-          "emoji": "🏮",
+          "emoji": "💡",
           "abstract": true
         },
         {
@@ -16714,7 +16714,7 @@
               "items": [
                 "street light"
               ],
-              "emoji": "🏮"
+              "emoji": "💡"
             },
             "pauseMs": 2000
           },
