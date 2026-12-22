@@ -146,8 +146,17 @@ export function readAloudMatch(target: string, transcript: string): number {
 // ---------------------------------------------------------------------------
 export const SPEAKING_MAX = 4;
 
+/**
+ * loop145: ステージ1（1・2年）で マイクが ない・ゆるされない 子の「いえたよ！」（タイプ できない ので 0点 だった）。
+ * レッスンの「いえたよ！」（0.6）と おなじ 考えで 4 のうち 2（きいて いない ので まんてんには しない）
+ */
+export const YEARLY_SELF_SPOKEN = "(self-spoken)";
+export const YEARLY_SELF_SCORE = 2;
+export const isYearlySelfSpoken = (text: string | undefined) => (text ?? "").trim() === YEARLY_SELF_SPOKEN;
+
 export function scoreSpeakingRule(p: SpeakingPrompt, text: string): RubricScore {
   const r = (score: number, commentJa: string): RubricScore => ({ score, max: SPEAKING_MAX, commentJa });
+  if (isYearlySelfSpoken(text)) return r(YEARLY_SELF_SCORE, "こえに だして いえたね！ つぎは 🎤 で きかせてね。");
   const words = englishWords(text);
   if (p.kind === "readAloud") {
     const m = readAloudMatch(p.readText ?? p.sample, text);
@@ -259,7 +268,8 @@ export function sanitizeAnswers(test: YearlyTest, raw: Partial<YearlyAnswers> | 
   const speaking: Record<string, string> = {};
   for (const p of test.speaking.prompts) {
     const v = raw?.speaking?.[p.id];
-    if (typeof v === "string" && v.trim()) speaking[p.id] = v.trim().slice(0, 400);
+    // loop145: 「いえたよ！」は ステージ1（タイプ できない 1・2年）だけ
+    if (typeof v === "string" && v.trim() && !(isYearlySelfSpoken(v) && test.stage > 1)) speaking[p.id] = v.trim().slice(0, 400);
   }
   const words = Array.isArray(raw?.writingWords) ? raw.writingWords.slice(0, 5).map((w) => (typeof w === "string" ? w.slice(0, 30) : "")) : undefined;
   const text = typeof raw?.writingText === "string" ? raw.writingText.slice(0, YEARLY_RULES.answerMaxChars) : undefined;

@@ -2,7 +2,7 @@ import { loadParent, resolveLearner } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { jsonOk, withOffline } from "@/lib/api/server";
 import { isKanaFor } from "@/lib/kana";
-import { currentSchoolGrade } from "@/lib/domain/schoolGrade";
+import { KANJI_SCHOOL_GRADE_MAX, currentSchoolGrade } from "@/lib/domain/schoolGrade";
 import type { KanaModeResponse } from "@/lib/api/contracts";
 
 export const dynamic = "force-dynamic";
@@ -34,7 +34,7 @@ export const GET = withOffline("kana-mode", async (req: Request) => {
   if (learner.kind === "child" && !family) {
     currentLesson = (await currentLessonOf([learner.userId])).get(learner.userId) ?? 1;
     const me = await prisma.user.findUnique({ where: { id: learner.userId }, select: { schoolGrade: true, createdAt: true } });
-    schoolGrade = me ? currentSchoolGrade(me.schoolGrade, me.createdAt) : null;
+    schoolGrade = me ? currentSchoolGrade(me.schoolGrade, me.createdAt, undefined, KANJI_SCHOOL_GRADE_MAX) : null;
     kana = isKanaFor(schoolGrade, currentLesson);
   } else {
     const ctx = await loadParent();
@@ -43,7 +43,7 @@ export const GET = withOffline("kana-mode", async (req: Request) => {
       if (kids.length) {
         const lessons = await currentLessonOf(kids.map((k) => k.id));
         currentLesson = Math.min(...lessons.values());
-        const grades = kids.map((k) => currentSchoolGrade(k.schoolGrade, k.createdAt));
+        const grades = kids.map((k) => currentSchoolGrade(k.schoolGrade, k.createdAt, undefined, KANJI_SCHOOL_GRADE_MAX));
         kana = kids.some((k, i) => isKanaFor(grades[i], lessons.get(k.id) ?? 1));
         // 改善ループ 128: みんな 3〜6年 なら、いちばん 下の 子の 学年の 漢字だけ（まえは 学年 なし = 漢字の 文 そのまま。
         // 「だれが あそぶ？」で 3年の 子にも「暗証番号が必要」）。学年の わからない 子が いれば いままでどおり

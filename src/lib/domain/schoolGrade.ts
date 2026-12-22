@@ -17,11 +17,17 @@ export function schoolYearOf(d: Date): number {
 const yearsSince = (createdAt: Date, now: Date) => Math.max(0, schoolYearOf(now) - schoolYearOf(createdAt));
 
 /** DB の 数字 → いまの 学年（0=未就学〜6） */
-export function currentSchoolGrade(stored: number | null | undefined, createdAt: Date | null | undefined, now = new Date()): number | null {
+export function currentSchoolGrade(stored: number | null | undefined, createdAt: Date | null | undefined, now = new Date(), max = 6): number | null {
   if (stored === null || stored === undefined) return null;
   const g = stored + (createdAt ? yearsSince(createdAt, now) : 0);
-  return Math.min(6, Math.max(0, g));
+  return Math.min(max, Math.max(0, g));
 }
+
+/**
+ * loop145: 漢字の 学年（kana-mode）用。6年生の つぎの 4月（中1）も 6 で とめると、4〜8月は「6年の 漢字は まだ」に なり
+ * 6年の 漢字が かなに もどって いた → 7（中1 いじょう）まで ゆるす（maxKanjiGrade は 6 で とまる）
+ */
+export const KANJI_SCHOOL_GRADE_MAX = 7;
 
 /** おうちの方が えらんだ いまの 学年 → DB に しまう 数字（登録した 年度での 学年。マイナスにも なりうる） */
 export function storedSchoolGrade(current: number, createdAt: Date | null | undefined, now = new Date()): number {

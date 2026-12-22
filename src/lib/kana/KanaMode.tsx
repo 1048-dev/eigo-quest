@@ -18,7 +18,7 @@ import { ACCOUNT_EVENT } from "@/lib/auth/client";
 import { readLocalProgress } from "@/lib/offline/localProgress";
 import { currentLessonFrom, isKanaFor } from "./index";
 import { isParentPath } from "./parentPaths";
-import { kanjiAllLearned, maxKanjiGrade, pickForGrade } from "./gradeKanji";
+import { inSecondTermOrLater, kanjiAllLearned, maxKanjiGrade, pickForGrade } from "./gradeKanji";
 
 export interface KanaModeValue {
   /** true = ひらがな・カタカナ だけ（小1・小2） */
@@ -107,6 +107,14 @@ export function KanaModeProvider({ children, fixed }: { children: ReactNode; fix
     void load();
   }, [load, path]);
 
+  // loop145: ひらいた ままの 画面（ホーム画面の アプリ・タブ）で 4月1日を またぐと 学年が かわらなかった → もどって きたら よみなおす
+  useEffect(() => {
+    if (fixed) return;
+    const on = () => { if (document.visibilityState === "visible") void load(); };
+    document.addEventListener("visibilitychange", on);
+    return () => document.removeEventListener("visibilitychange", on);
+  }, [fixed, load]);
+
   useEffect(() => {
     // 改善ループ 128: 子どもが かわった（きょうだいを えらびなおした・ログアウト）→ まえの 子の 値（5年の 漢字）を つかわない。
     // こたえが くるまで かな（1・2年の きまりを やぶらない がわ）。まえは 1年の 子に まえの 子の 漢字の 画面が 出て いた
@@ -138,13 +146,15 @@ export type KFn = (kanji: string, kana: string) => string;
 /** 文を えらぶ 関数: k("漢字の 文", "かなの ぶん") */
 export function useK(): KFn {
   const { kana, schoolGrade } = useContext(KanaModeContext);
+  // loop145: 2学期（9月1日）を またいだ ときも つくりなおす（まえは はじめに つくった ときの 学期の まま）
+  const second = inSecondTermOrLater();
   return useMemo<KFn>(() => {
     if (kana) return (_kanji, kanaText) => kanaText;
     // 改善ループ 126: 小3〜6 は 学校で ならった 漢字だけ（まだの 漢字が ある 文は かなの 文）
     if (typeof schoolGrade !== "number") return (kanji) => kanji;
-    const max = maxKanjiGrade(schoolGrade);
+    const max = maxKanjiGrade(schoolGrade); // second が かわると つくりなおす
     return (kanji, kanaText) => (kanjiAllLearned(kanji, max) ? kanji : kanaText);
-  }, [kana, schoolGrade]);
+  }, [kana, schoolGrade, second]);
 }
 
 /** サーバーコンポーネントからも つかえる 文の えらびかた */

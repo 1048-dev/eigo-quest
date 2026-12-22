@@ -20,7 +20,7 @@ import { prisma } from "@/lib/db";
 import { hashToken, isWellFormedToken, newToken } from "@/lib/auth/session";
 import { localDate } from "@/lib/domain/dates";
 import { acquireLock } from "@/lib/auth/rateLimit";
-import { buildMonthlyReport, monthDayRange, monthOf, previousMonth, reportAsOf, type MonthlyReport, type ReportSummary } from "@/lib/report/monthlyReport";
+import { buildMonthlyReport, monthDayRange, monthOf, previousMonth, reportAsOf, withSavedSummary, type MonthlyReport, type ReportSummary } from "@/lib/report/monthlyReport";
 import { renderReportPdf, type ReportRenderer } from "@/lib/report/pdf";
 import { staticWorkbook, workbookFor, workbookPackFromPath, workbookUrl, type WorksheetProvider } from "@/lib/report/workbooks";
 import { isValidKey } from "@/lib/storage/types";
@@ -142,6 +142,8 @@ async function preparePackage(
     stage: report.stage, stageNameJa: report.stageNameJa, level: report.level, schoolLineJa: report.schoolLineJa, wordsLearned: report.wordsLearned, wordsThisMonth: report.wordsThisMonth,
     pack: report.pack, packStart: report.packStart, packEnd: report.packEnd,
     mastery: report.mastery, weakSkills: report.weakSkills, weakItems: report.weakItems,
+    // loop145: コメントも（にがてと あわせる）
+    commentJa: report.commentJa,
   };
   const token = newToken();
   const row = await prisma.reportDelivery.create({
@@ -512,7 +514,7 @@ export async function renderDeliveryReport(view: DeliveryView, deps: Pick<Delive
   const report = await buildReportForChild(view.childId, view.month, reportAsOf(view.month, view.createdAt), view.createdAt);
   if (!report) return null;
   // 送った ときに のこした 数（連続日数・思い出せる 割合 など、あとから 計算しなおせない もの）は それを つかう
-  return (await (deps.renderReport ?? renderReportPdf)({ ...report, ...savedNumbers(view.summary) })).bytes;
+  return (await (deps.renderReport ?? renderReportPdf)(withSavedSummary(report, savedNumbers(view.summary)))).bytes;
 }
 
 /**

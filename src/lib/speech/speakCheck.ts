@@ -27,6 +27,8 @@ export interface SpeakState {
   mode: "mic" | "self" | "skip" | null;
   /** さいごに きこえた 文 */
   heard: string;
+  /** loop145: いちどでも なにか きこえた か（heard は さいごの 1回 だけ なので、ちがう ことば → だまる 2回 でも のこす） */
+  heardAny?: boolean;
   /** いちばん よかった 近さ（0〜1） */
   score: number;
   /** manual に なった わけ */
@@ -49,7 +51,7 @@ export const initialSpeakState = (micAvailable = true): SpeakState => ({
 
 const failed = (s: SpeakState, heard: string, score: number): SpeakState => {
   const tries = s.tries + 1;
-  return { ...s, tries, heard, score: Math.max(s.score, score), phase: tries >= MAX_SPEAK_TRIES ? "gaveUp" : "retry" };
+  return { ...s, tries, heard, heardAny: !!s.heardAny || !!heard.trim(), score: Math.max(s.score, score), phase: tries >= MAX_SPEAK_TRIES ? "gaveUp" : "retry" };
 };
 
 export function speakReducer(s: SpeakState, e: SpeakEvent): SpeakState {
@@ -92,7 +94,8 @@ export function speakScore(s: Pick<SpeakState, "success" | "mode" | "tries">): n
  * 子は なにも まちがえて いない のに ことばが「わすれた」に もどり、保護者の「はなす 力」が 下がって いた）
  */
 export function speakLog(itemId: string, s: SpeakState): AnswerLog | null {
-  if (s.mode === "skip" && !s.heard && s.score === 0) return null;
+  // loop145: ちがう ことばが 1回でも きこえて いたら（さいごが だまって いても）まちがいの ログ
+  if (s.mode === "skip" && !s.heard && !s.heardAny && s.score === 0) return null;
   return {
     itemId,
     skill: "SPEAKING",

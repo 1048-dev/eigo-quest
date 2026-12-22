@@ -148,6 +148,8 @@ export interface ReportSummary {
   mastery?: { skill: Skill; labelJa: string; score: number; untried?: boolean }[];
   weakSkills?: { skill: Skill; labelJa: string; score: number }[];
   weakItems?: { text: string; ja: string; lessonNo: number }[];
+  /** loop145: おくった ときの コメント（にがてと あう もの）。古い きろくには 無い */
+  commentJa?: string;
 }
 
 export interface MonthlyReport extends ReportSummary {
@@ -303,8 +305,25 @@ export function commentFor(s: Pick<ReportSummary, "lessonsThisMonth" | "studyDay
     : span?.justStarted && s.studyDaysThisMonth < 3 && rate >= 5 / 7 ? "よいスタートです！"
     : s.studyDaysThisMonth >= 10 || (s.studyDaysThisMonth >= 3 && rate >= 3 / 7) ? "よいペースで続けられています。"
       : "少しずつ前に進んでいます。";
-  const tip = weakestLabel ? `「${weakestLabel}」がまだ伸びしろです。1か月ワークブックや復習クエストで、お子さまといっしょに声に出して練習してみてください。` : "";
-  return praise + tip;
+  return praise + weakTipJa(weakestLabel);
+}
+
+const weakTipJa = (label: string | null) => (label ? `「${label}」がまだ伸びしろです。1か月ワークブックや復習クエストで、お子さまといっしょに声に出して練習してみてください。` : "");
+const WEAK_TIP_RE = /「[^」]*」がまだ伸びしろです。1か月ワークブックや復習クエストで、お子さまといっしょに声に出して練習してみてください。$/;
+
+/**
+ * loop145: すぎた 月の レポートに おくった ときの 数を かさねる。コメントも おくった ときの もの
+ * （まえは 力の バー・にがては 12月の まま なのに、コメントの「『読む』がまだ伸びしろ」は いまの にがてで 書かれて いた）。
+ * コメントを のこして いない 古い きろく（loop143〜144）は、にがての ぶんだけ のこした にがてで 書きなおす
+ */
+export function withSavedSummary<T extends MonthlyReport>(report: T, saved: Partial<ReportSummary>): T {
+  const merged = { ...report, ...saved } as T;
+  if (typeof saved.commentJa !== "string" && Array.isArray(saved.weakSkills)) {
+    // にがての 文が つくのは レッスンが あった 月（すべて おわった 子は つかない）＝ commentFor と おなじ
+    const withTip = report.lessonsThisMonth > 0 && report.lessonsDone < report.totalLessons;
+    merged.commentJa = report.commentJa.replace(WEAK_TIP_RE, "") + (withTip ? weakTipJa(saved.weakSkills[0]?.labelJa ?? null) : "");
+  }
+  return merged;
 }
 
 /** "2026-11" → "11月" */

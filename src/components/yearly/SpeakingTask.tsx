@@ -11,6 +11,7 @@ import { isSpeechRecognitionSupported, listenFree, type Listening } from "@/lib/
 import { speak, stopSpeech } from "@/lib/speech/tts";
 import { childRate } from "@/lib/speech/voice";
 import { joinSpoken } from "@/lib/yearly/audio";
+import { YEARLY_SELF_SPOKEN, isYearlySelfSpoken } from "@/lib/yearly/scoring";
 import type { SpeakingPrompt, YearlyTest } from "@/lib/yearly/types";
 import { KeyboardHint } from "@/components/yearly/WritingTaskView";
 
@@ -36,7 +37,8 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
   const heard = useRef("");
   const answer = useRef({ value, onChange });
   answer.current = { value, onChange };
-  const addAnswer = (text: string) => answer.current.onChange(joinSpoken(answer.current.value, text));
+  // loop145: 「いえたよ！」の あとで マイクが つかえたら、きこえた ことばに おきかえる
+  const addAnswer = (text: string) => answer.current.onChange(joinSpoken(isYearlySelfSpoken(answer.current.value) ? "" : answer.current.value, text));
 
   useEffect(() => {
     asking.current = prompt.id;
@@ -69,6 +71,9 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
     heard.current = "";
     setListening(false);
     setInterim("");
+    // loop145: マイクが ゆるされない・つかえない（iPhone の ホーム画面 など）→「きこえなかった」では なく マイクなしの 画面に
+    const issue = rec.current?.issue?.() ?? null;
+    if (!text && issue) { setSupported(false); setMissed(false); return; }
     setMissed(!text);
     if (text) addAnswer(text);
   };
@@ -101,12 +106,18 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
       )}
       {listening && interim && <p className="text-center text-sm text-[var(--ink-2)]" lang="en">“{interim}”</p>}
       {missed && !listening && <p className="text-center text-sm font-bold" role="status">うまく きこえなかったよ。もういちど おして、おおきな こえで いってみよう。{stage === 1 ? "こえに だして いえたら、つぎへ すすんでも いいよ。" : ""}</p>}
+      {stage === 1 && !supported && !value && (
+        // loop145: マイクが ない・ゆるされない 1・2年は タイプ できない → まえは「はなす」が 0点（ぜんたいも 70点まで）
+        <button className="btn btn-coin w-full" onClick={() => onChange(YEARLY_SELF_SPOKEN)} data-testid="yearly-self">いえたよ！</button>
+      )}
       {stage === 1 ? (
         // run19 P1: ステージ1（1・2年）は タイプしない。きこえた ことばを 見せる だけ（マイクが ない ときは こえに だして つぎへ）
         <p className="rounded-xl bg-black/25 p-2 text-sm" data-testid="yearly-heard">
-          {supported || value
+          {isYearlySelfSpoken(value)
+            ? "👏 こえに だして いえたね！"
+            : supported || value
             ? <><span className="text-xs font-bold text-[var(--ink-2)]">きこえた ことば：</span><span lang="en">{value || "…"}</span></>
-            : "マイクが つかえない ときは、こえに だして いってから「つぎへ」で すすんでね。"}
+            : "マイクが つかえない ときは、こえに だして いってから「いえたよ！」を おしてね。"}
         </p>
       ) : (
       <label className="block">

@@ -10,7 +10,7 @@
 import { useCallback, useEffect, useReducer, useRef, useState } from "react";
 import { initialSpeakState, PRAISE_EN, speakReducer, type SpeakState } from "@/lib/speech/speakCheck";
 import { matchSpeech, speechWords } from "@/lib/speech/speechMatch";
-import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
+import { SIRI_OFF, SIRI_OFF_JA, isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { speak, stopSpeech } from "@/lib/speech/tts";
 import { isAway, whenBack } from "@/lib/device/away";
 
@@ -66,6 +66,8 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
   const [s, dispatch] = useReducer(speakReducer, undefined, () => ({ ...initialSpeakState(true), ...initial }));
   const [interim, setInterim] = useState("");
   const [help, setHelp] = useState(false);
+  /** loop145: Siri・音声入力が オフ（service-not-allowed）→「マイクを ゆるして」では なく その なおしかた */
+  const [siriOff, setSiriOff] = useState(false);
   const [canMic, setCanMic] = useState(false);
   const alive = useRef(true);
   const listenRef = useRef<{ stop: () => void } | null>(null);
@@ -122,6 +124,7 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
     else if (o.kind === "silence") dispatch({ type: "silence" });
     else {
       if (o.kind === "denied" || o.reason !== "network" || ++netFails >= 2) micBlocked = o.kind;
+      setSiriOff(o.kind === "unavailable" && o.reason === SIRI_OFF);
       if (takeHelpOnce(BLOCKED_KEY)) setHelp(true);
       dispatch({ type: o.kind });
     }
@@ -249,7 +252,9 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
         <p className={`max-w-sm rounded-xl p-2 text-xs leading-relaxed ${dark ? "bg-black/40 text-[#e6f4ec]" : "bg-[var(--bg)] text-[var(--ink-2)]"}`} data-testid="mic-help">
           {s.micIssue === "denied"
             ? "🎤 マイクが つかえない みたい。おうちの ひとと ブラウザの せっていで マイクを「ゆるす」に すると、エマせんせいが きいて くれるよ。いまは「いえたよ！」を おしてね。"
-            : s.micIssue === "unavailable"
+            : s.micIssue === "unavailable" && siriOff
+              ? `${SIRI_OFF_JA} いまは「いえたよ！」を おしてね。`
+              : s.micIssue === "unavailable"
               ? "🎤 この きかいでは マイクで きけないよ。こえに だして いったら「いえたよ！」を おしてね。"
               : "🎤 「マイクを つかって いい？」と きかれたら「ゆるす（きょか）」を おしてね。エマせんせいが きいて くれるよ。"}
         </p>

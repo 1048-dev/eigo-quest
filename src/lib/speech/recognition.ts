@@ -18,10 +18,19 @@ export function isSpeechRecognitionSupported(): boolean {
   return typeof window !== "undefined" && !micBlockedHere() && !!((window as any).SpeechRecognition || (window as any).webkitSpeechRecognition);
 }
 
+export type MicIssue = "denied" | "unavailable" | null;
+
 export interface Listening {
   result: Promise<string>;
   stop: () => void;
+  /** loop145: result の あとで よむ。マイクが ゆるされて いない・つかえない ときは その わけ（きこえなかった だけは null） */
+  issue?: () => MicIssue;
 }
+
+/** loop145: Safari で Siri・音声入力が オフ（service-not-allowed）の reason */
+export const SIRI_OFF = "service-not-allowed";
+/** その ときの おうちの ひとへの しらせ（1・2年も よむ ので 漢字なし） */
+export const SIRI_OFF_JA = "🎤 マイクで きく には、おうちの ひとと せっていで「Siri」か キーボードの「おんせいにゅうりょく」を オンに してね。";
 
 /** run15 B: お手本を いえたか きく ときの 結果 */
 export type HearOutcome =
@@ -155,7 +164,9 @@ export function listenForTarget(
       rec.onerror = (e: any) => {
         const err = String(e?.error ?? "");
         if (homeApp && err === "service-not-allowed") blockedHere();
-        else if (err === "not-allowed" || err === "service-not-allowed") finish({ kind: "denied" });
+        else if (err === "not-allowed") finish({ kind: "denied" });
+        // loop145: Safari の service-not-allowed は Siri・音声入力が オフ（マイクは ゆるされて いる）→「マイクを ゆるして」では なおせない
+        else if (err === "service-not-allowed") finish({ kind: "unavailable", reason: SIRI_OFF });
         else if (err === "audio-capture" || err === "network" || err === "language-not-supported") finish({ kind: "unavailable", reason: err });
         // no-speech / aborted は onend で きまる
       };
@@ -186,10 +197,11 @@ export const FREE_QUIET_MS = 5000;
 export function listenFree(timeoutMs = 15_000, onInterim?: (text: string) => void): Listening {
   let rec: Rec | null = null;
   let end: () => void = () => undefined;
+  let issue: MicIssue = null;
   const result = new Promise<string>((resolve) => {
     try {
       const Ctor = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
-      if (!Ctor) return resolve("");
+      if (!Ctor) { issue = "unavailable"; return resolve(""); }
       rec = new Ctor() as Rec;
       rec.lang = "en-US";
       rec.interimResults = true;
@@ -199,7 +211,17 @@ export function listenFree(timeoutMs = 15_000, onInterim?: (text: string) => voi
       let done = false;
       let quiet: ReturnType<typeof setTimeout> | undefined;
       let last: ReturnType<typeof setTimeout> | undefined;
-      const finish = () => { if (done) return; done = true; clearTimeout(quiet); clearTimeout(last); clearTimeout(max); resolve(text.trim()); };
+      // loop145: iPhone の ホーム画面の アプリ（listenForTarget と おなじ）: なにも はじまらずに おわる → 25〜60秒 まって「おおきな こえで」に しない
+      const homeApp = isIosHomeScreenApp();
+      let began = false;
+      rec.onstart = () => { began = true; };
+      rec.onaudiostart = () => { began = true; };
+      const finish = () => {
+        if (done) return;
+        done = true; clearTimeout(quiet); clearTimeout(last); clearTimeout(max);
+        if (homeApp && !began && !text.trim() && !issue) { rememberMicBlockedHere(); issue = "unavailable"; }
+        resolve(text.trim());
+      };
       // stop() の あと さいごの 結果が 来るのを すこしだけ 待つ（onend が 来ない ブラウザ対策）
       end = () => { if (done || last) return; last = setTimeout(finish, 1500); try { rec?.stop(); } catch { /* noop */ } };
       const max = setTimeout(() => end(), timeoutMs);
@@ -210,12 +232,21 @@ export function listenFree(timeoutMs = 15_000, onInterim?: (text: string) => voi
         clearTimeout(quiet);
         quiet = setTimeout(() => end(), FREE_QUIET_MS);
       };
-      rec.onerror = (e: any) => { if (String(e?.error ?? "") !== "no-speech") finish(); };
+      rec.onerror = (e: any) => {
+        const err = String(e?.error ?? "");
+        if (err === "no-speech" || err === "aborted") return;
+        // loop145: ことわられた・つかえない を「きこえなかった」と わける（ちからだめし ステージ1 の「いえたよ！」）
+        if (homeApp && err === "service-not-allowed") { rememberMicBlockedHere(); issue = "unavailable"; }
+        else if (err === "not-allowed") issue = "denied";
+        else if (err === "service-not-allowed" || err === "audio-capture" || err === "language-not-supported" || err === "network") issue = "unavailable";
+        finish();
+      };
       rec.onend = finish;
       rec.start();
     } catch {
+      issue = "unavailable";
       resolve("");
     }
   });
-  return { result, stop: () => end() };
+  return { result, stop: () => end(), issue: () => issue };
 }

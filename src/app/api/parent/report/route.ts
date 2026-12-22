@@ -1,7 +1,7 @@
 import { requireParentArea } from "@/lib/auth";
 import { authFail, CHILD_NOT_FOUND_JA, tooManyAttempts, withAuthApi } from "@/lib/auth/api";
 import { parentReportLimiter } from "@/lib/auth/rateLimit";
-import { isValidMonth, monthOf, reportAsOf } from "@/lib/report/monthlyReport";
+import { isValidMonth, monthOf, reportAsOf, withSavedSummary } from "@/lib/report/monthlyReport";
 import { renderReportPdf } from "@/lib/report/pdf";
 import { reportContentDisposition } from "@/lib/report/fileName";
 import { buildReportForChild, savedReportNumbers } from "@/lib/services/monthlyDeliveryService";
@@ -41,7 +41,7 @@ const reportPdf = withAuthApi("parent-report", async (req) => {
   if (!report) return authFail(CHILD_NOT_FOUND_JA, 404, "NOT_FOUND");
   // loop143: すぎた 月は おくった ときの 数（力の バー・思い出せる 割合・連続）を つかう（LINE の PDF と おなじ）
   const saved = month < monthOf(now) ? await savedReportNumbers(child.id, month) : {};
-  const { bytes } = await renderReportPdf({ ...report, ...saved });
+  const { bytes } = await renderReportPdf(withSavedSummary(report, saved));
   return new Response(new Uint8Array(bytes), {
     headers: {
       "cache-control": "private, no-store",

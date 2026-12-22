@@ -20,7 +20,7 @@ import { NAME_SLOT, buildRolePlay, spokenSlotModel } from "@/lib/conversation/ro
 import { pickHeard, tidySpoken } from "@/lib/conversation/heard";
 import { oneVoice, prefetchSpeech, speakSentences, stopSpeech, type VoiceGroup } from "@/lib/speech/tts";
 import { speechSentences } from "@/lib/speech/voice";
-import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
+import { SIRI_OFF, SIRI_OFF_JA, isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { MAX_SPEAK_TRIES } from "@/lib/speech/speakCheck";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { COIN_RULES } from "@/lib/domain/config";
@@ -61,10 +61,18 @@ export function typedLine(text: string, warned: string | null): { send: string }
  * loop144: 🎤 で きこえた ものに 英語の ことば（2もじ いじょう）が ない（「8」「A」「um」「uh, 2」）。
  * 1・2年の 子の「えーと…」が こう なり、そのまま おくって 6ターンの 1つを つかって いた。"Yes." "No." "OK." は ことば
  */
-export function isNoiseTranscript(t: string): boolean {
+export function isNoiseTranscript(t: string, numberOk = false): boolean {
+  // loop145: 数を きかれた（How many…? / How old…? / What time…?）ときの「9」「7」は こたえ（認識は 数を 数字で かく）
+  if (numberOk && /\d/.test(t)) return false;
   // 「I'm 8.」は ことば（' を のぞいて Im）
   return !/[a-z]{2,}/i.test(t.replace(/['’]/g, "").replace(/\b(?:u+h+|u+m+|e+r+m*|a+h+|h+m+|m+)\b/gi, " "));
 }
+
+/** loop145: 数で こたえる ばんか（さいごの あいての ことば・こたえの 候補に 数が ある） */
+const ASKS_NUMBER = /\b(?:how (?:many|old|much|long|tall|far)|what time|what number|what(?:'s| is) the (?:date|number|score|price))\b/i;
+const NUMBER_WORD = /\d|\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand)\b/i;
+export const expectsNumber = (lastAiText: string | undefined, suggestions: readonly string[]) =>
+  ASKS_NUMBER.test(lastAiText ?? "") || suggestions.some((s) => NUMBER_WORD.test(s));
 
 export interface Bubble extends ConversationTurn { ja?: string }
 
@@ -153,7 +161,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   const [interim, setInterim] = useState("");
   const [micTries, setMicTries] = useState(0);
   const [needSlot, setNeedSlot] = useState(false);
-  const [micIssue, setMicIssue] = useState<"denied" | "unavailable" | null>(null);
+  const [micIssue, setMicIssue] = useState<"denied" | "unavailable" | "siri" | null>(null);
   /**
    * 改善ループ 15: キーボードで 書きはじめた 子（スマホの キーボードが 出ると あいての ふきだしは 画面の 上に きえる）には、
    * 入力欄の すぐ 上に あいての さいごの ことばを 出す。いちど 書いたら かいわの おわりまで 出したまま
@@ -317,7 +325,8 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setListening(false);
     setInterim("");
     // loop144: 「えーと」が「8」「A」「um」に なった だけ（英語の ことばが ない）は おくらない → きこえなかった と おなじ（ターンを つかわない）
-    if (o.kind === "heard" && o.transcript && !incomplete && (opts.includes(o.transcript) || !isNoiseTranscript(o.transcript))) { setMicTries(0); setNeedSlot(false); void send(tidySpoken(o.transcript)); return; }
+    const numberOk = expectsNumber([...bubbles].reverse().find((b) => b.role === "ai")?.text, opts);
+    if (o.kind === "heard" && o.transcript && !incomplete && (opts.includes(o.transcript) || !isNoiseTranscript(o.transcript, numberOk))) { setMicTries(0); setNeedSlot(false); void send(tidySpoken(o.transcript)); return; }
     // 改善ループ 45: 電話・ロックで きれた → なにも なかった ことに（もどったら 🎤 を もういちど おせる）
     if (o.kind === "away") return;
     // 改善ループ 9:「I'm 〇〇.」の 〇〇（なまえ・こたえ）を いわなかった → 「きこえなかった」では なく 〇〇 を いれてと いう（お手本は よまない）
@@ -326,7 +335,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     if (o.kind === "denied" || o.kind === "unavailable") {
       // 電波の せいなら 🎤 は のこす（もどったら また つかえる）
       if (o.kind === "denied" || o.reason !== "network") setMicOk(false);
-      setMicIssue(o.kind);
+      setMicIssue(o.kind === "unavailable" && o.reason === SIRI_OFF ? "siri" : o.kind);
       return;
     }
     // きこえなかった
@@ -420,8 +429,14 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
             <p className="rounded-lg bg-[var(--surface)] p-2 text-center text-xs text-[var(--ink-2)]">
               {micIssue === "denied"
                 ? "🎤 マイクが つかえない みたい。おうちの ひとと ブラウザの せっていで マイクを「ゆるす」に してね。いまは ことばを タップしても おはなし できるよ。"
-                : noTyping ? "🎤 いまは マイクで きけないよ。ことばを タップして こたえてね。" : "🎤 いまは マイクで きけないよ。ことばを タップするか、キーボードで いれてね。"}
+                : micIssue === "siri"
+                  ? `${SIRI_OFF_JA} いまは ことばを タップしても おはなし できるよ。`
+                  : noTyping ? "🎤 いまは マイクで きけないよ。ことばを タップして こたえてね。" : "🎤 いまは マイクで きけないよ。ことばを タップするか、キーボードで いれてね。"}
             </p>
+          )}
+          {/* loop145: 1回 マイクが だめでも（「ゆるさない」を おした・ほかの アプリが マイクを つかって いた）、せっていを なおしたら もういちど ためせる（SpeakCheck と おなじ） */}
+          {micIssue && !micOk && !listening && isSpeechRecognitionSupported() && (
+            <button className="min-h-10 w-full text-sm font-bold text-[var(--ink-2)] underline" onClick={() => { setMicOk(true); setMicIssue(null); void mic(); }} disabled={busy} data-testid="conv-mic-again">🎤 マイクを もういちど ためす</button>
           )}
           {suggestions.length > 0 && (
             <div>
