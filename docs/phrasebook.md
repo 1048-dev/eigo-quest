@@ -201,7 +201,7 @@ id: `thanks`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Thank you very much! | 1+ | L29 | 5 / 2 / 1 / 3 / 2 |  |  |
-| Thank you for ～. | 1+ | L5 | 362 / 225 / 231 / 280 / 179 |  | Thank you for listening. (speeches) |
+| Thank you for ～. | 1+ | L5 | 362 / 226 / 231 / 280 / 179 |  | Thank you for listening. (speeches) |
 | No problem! | 2+ | L484 | 0 / 7 / 25 / 3 / 26 | ✓ | Casual reply to thanks or to a request. |
 | No worries! | 3+ | - | 0 / 0 / 0 / 0 / 0 | ✓ auto-fix | Casual; Stage 1–2 use No problem! (one casual reply). |
 | My pleasure. | 4+ | L998 | 0 / 0 / 0 / 4 / 0 | ✓ | Polite (hotel, guide). |
@@ -525,7 +525,7 @@ id: `opinion`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| ～ because ～. | 1+ | L312 | 187 / 292 / 451 / 795 / 732 |  | Simple reasons (I like dogs because they're cute.). |
+| ～ because ～. | 1+ | L312 | 187 / 292 / 450 / 795 / 732 |  | Simple reasons (I like dogs because they're cute.). |
 | I think ～. | 2+ | L386 | 0 / 385 / 385 / 828 / 263 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 40 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 44 / 142 / 26 |  | Ms. Emma asks it from Stage 1. |

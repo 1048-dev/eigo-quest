@@ -11,7 +11,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { spokenInSegment, unknownSlideItems } from "@/lib/teacher/timing";
 import { growthBetween } from "@/lib/yearly/scoring";
-import type { LessonDef } from "@/lib/curriculum/types";
+import type { LessonDef } from "@/lib/domain/types";
 // @ts-expect-error -- .mjs の スクリプト（型なし）
 import { run, parseOptions, revealsOne, blankTemplate } from "../scripts/loop155-quiz-slides.mjs";
 
