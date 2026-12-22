@@ -41,7 +41,9 @@ export function cgSounds(letter: "c" | "g", word: string): CgSound[] {
     if (letter === "g" && (next === "h" || next === "g")) continue;
     const soft = "eiy".includes(next) && next !== "";
     if (letter === "g" && prev === "n" && !soft) continue; // sing, jungle の ng
-    out.push(soft && !(letter === "g" && G_HARD_WORDS.has(w)) ? "soft" : "hard");
+    // loop158: 文（Give me five! など）でも、その g が ある 1つの ことばで しらべる
+    const word1 = (w.slice(0, i).match(/[a-z]*$/)?.[0] ?? "") + (w.slice(i).match(/^[a-z]*/)?.[0] ?? "");
+    out.push(soft && !(letter === "g" && G_HARD_WORDS.has(word1)) ? "soft" : "hard");
   }
   return out;
 }

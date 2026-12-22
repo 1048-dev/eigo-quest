@@ -204,13 +204,13 @@ export const WORLD_14: LessonRolePlay[] = [
       ["OK! Hello! What would you like?", "うん！ いらっしゃいませ！ なにに しますか？", "I'd like some strawberries, please.", "いちごを ください。"],
       ["Hello! Welcome!", "いらっしゃいませ！", "Hi! I'd like some strawberries.", "こんにちは！ いちごが ほしいです。"],
     ]),
-    T("And this toy, too. How much is it all together?", "それと、この おもちゃも。ぜんぶで いくら？", [
-      ["That's three hundred and fifty yen, please.", "350えんです。", "Three hundred and fifty? OK!", "350えん？ わかった！"],
-      ["Let me see. That's three hundred and fifty yen.", "えっと。350えんです。", "OK! I have my wallet!", "うん！ おさいふ あるよ！"],
+    T("And this toy, too. How much is it altogether?", "それと、この おもちゃも。ぜんぶで いくら？", [
+      ["That's three hundred fifty yen, please.", "350えんです。", "Three hundred fifty? OK!", "350えん？ わかった！"],
+      ["Let me see. That's three hundred fifty yen.", "えっと。350えんです。", "OK! I have my wallet!", "うん！ おさいふ あるよ！"],
     ]),
     T("Here's five hundred yen.", "はい、500えん。", [
-      ["Thank you! Here's your change.", "ありがとう！ おつりです。", "Thanks! A hundred and fifty yen!", "ありがとう！ 150えんだね！"],
-      ["Here's your change. A hundred and fifty yen.", "おつりです。150えんです。", "Thank you! That's right!", "ありがとう！ あってるね！"],
+      ["Thank you! Here's your change.", "ありがとう！ おつりです。", "Thanks! A hundred fifty yen!", "ありがとう！ 150えんだね！"],
+      ["Here's your change. A hundred fifty yen.", "おつりです。150えんです。", "Thank you! That's right!", "ありがとう！ あってるね！"],
     ]),
     T("Can I have a bag, please?", "ふくろを もらえる？", [
       ["Sure! Here you go.", "いいよ！ はい、どうぞ。", "Thank you so much!", "どうも ありがとう！"],

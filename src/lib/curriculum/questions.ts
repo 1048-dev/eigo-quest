@@ -163,7 +163,7 @@ export function endingSWhy(text: string, lessonNo: number): string {
   const w = text.toLowerCase();
   if (/(ss|is|us)$/.test(w)) return `${text} は おわりが「s」。この s は ことばの いちぶ だよ。`;
   if (w === "has") return "has は have の かたち。he・she や ほかの ひと ひとりの ときに つかうよ。";
-  if (lessonNo >= 361) return `${text} の おわりの「s」は、he・she や ほかの ひと ひとりの ことを いう ときに うごきに つけるよ。`;
+  if (lessonNo >= 361) return `${text} の おわりの「s」は、he・she・it や、ひとり（1ぴき）の ことを いう ときに うごきに つけるよ。`;
   return `${text} は おわりに「s」。ふたつ いじょうの ときに つけるよ。`;
 }
 

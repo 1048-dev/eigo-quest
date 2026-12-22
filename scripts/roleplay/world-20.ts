@@ -417,7 +417,7 @@ export const WORLD_20: LessonRolePlay[] = [
       ["I want to make the lanterns!", "ランタンを つくりたい！", "Lanterns! They'll be so pretty!", "ランタン！ きっと きれいに なるね！"],
     ]),
     T("Do we have to finish it all today?", "きょう ぜんぶ おわらせなきゃ いけない？", [
-      ["No. We don't have to hurry.", "ううん。いそがなくて いいよ。", "Good! We have two more days.", "よかった！ あと 2にち あるもんね。"],
+      ["No. We don't have to hurry.", "ううん。いそがなくて いいよ。", "Good! We have two more days.", "よかった！ あと ふつか あるもんね。"],
       ["Yes, we have to! The show is soon!", "うん、おわらせなきゃ！ はっぴょうかいは もうすぐ だよ！", "OK! Let's work fast!", "わかった！ はやく やろう！"],
     ]),
   ], ["Let's make the best costumes!", "さいこうの いしょうを つくろう！"]),

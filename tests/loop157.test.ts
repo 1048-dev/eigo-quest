@@ -90,7 +90,7 @@ describe("4. せつめいの きまり", () => {
   it("y の はじめ: ラベルと せつめいが yard の「ヤ」と ぶつからない", () => {
     expect(Y3_LABEL["イェ"]).toContain("ヤ");
     expect(Y3_WHY["イェ"]).not.toMatch(/はじめの y は「イェ」/);
-    expect(src("src/lib/curriculum/phonicsQ/w15.ts")).toContain("の はじめの y は yes の y の なかま");
+    expect(src("src/lib/curriculum/phonicsQ/w15.ts")).toContain('"yes の y の なかま"'); // loop158: yes の ときは「イェ」
   });
 });
 
@@ -102,7 +102,7 @@ describe("5. 「いつも」に みえる ヒント", () => {
     expect(tip(318)).toContain("tall → tallest");
     expect(tip(203)).toContain("how・now");
     expect(tip(700)).not.toContain("いつも");
-    expect(tip(696)).toContain("「ゴン」");
+    expect(tip(696)).toContain("「ゴーン」"); // loop158: 米語の gone は のばす
   });
   it("つづりの せつめい（tch・oes・have）", () => {
     expect(src("src/lib/curriculum/phonicsQ/w13.ts")).toContain("と かく ことが おおいよ。");

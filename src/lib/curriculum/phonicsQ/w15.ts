@@ -48,7 +48,7 @@ export function w15Question(item: LearningItemDef, rng: () => number): Pick<Ques
       const y = y3Sound(w);
       if (!y) continue;
       return { promptJa: "この ことばの y は どの おと？", display: item.text, choices: Y3_SOUNDS.map((s) => ({ id: s, label: Y3_LABEL[s] })), answer: y,
-        explanationJa: y === "イェ" ? `${item.text} の はじめの y は yes の y の なかま。${Y3_WHY[y]}` : `${item.text} の y は「${y}」。${Y3_WHY[y]}` };
+        explanationJa: y === "イェ" ? `${item.text} の はじめの y は ${w === "yes" ? "「イェ」" : "yes の y の なかま"}。${Y3_WHY[y]}` : `${item.text} の y は「${y}」。${Y3_WHY[y]}` };
     }
   }
   return null;

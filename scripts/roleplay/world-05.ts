@@ -226,7 +226,7 @@ export const WORLD_05: LessonRolePlay[] = [
   L(132, "birimo", [
     T("Let's sing the days song! Monday, Tuesday, Wednesday, Thursday... Your turn!", "ようびの うたを うたおう！ げつようび、かようび、すいようび、もくようび… きみの ばん！", [
       ["Friday, Saturday, Sunday!", "きんようび、どようび、にちようび！", "Yes! Hooray!", "そう！ ばんざい！"],
-      ["Friday, Saturday, Sunday! Seven days!", "きんようび、どようび、にちようび！ 7にち！", "Right! Seven days in a week!", "そのとおり！ 1しゅうかんは 7にち！"],
+      ["Friday, Saturday, Sunday! Seven days!", "きんようび、どようび、にちようび！ なのか！", "Right! Seven days in a week!", "そのとおり！ 1しゅうかんは なのか！"],
     ]),
     T("Now you ask me!", "こんどは ぼくに きいてみて！", [
       ["What day is it?", "なんようび？", "It's Sunday! I can sleep in!", "にちようびだよ！ ねぼう できる！"],
@@ -240,7 +240,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["It's Sunday!", "にちようびだよ！", "Yes! Then Monday again!", "そう！ それから また げつようび！"],
       ["Sunday! No school!", "にちようび！ がっこう おやすみ！", "Hooray! Let's play!", "ばんざい！ あそぼう！"],
     ]),
-  ], ["Seven days in a week! You know them all!", "1しゅうかんは 7にち！ ぜんぶ わかったね！"]),
+  ], ["Seven days in a week! You know them all!", "1しゅうかんは なのか！ ぜんぶ わかったね！"]),
 
   L(133, "haru", [
     T("I like Mondays. I play soccer on Mondays. Do you like Mondays?", "ぼくは げつようびが すき。げつようびに サッカーを するんだ。きみは げつようび すき？", [

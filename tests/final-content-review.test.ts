@@ -297,7 +297,7 @@ describe("FINAL 3: ワールド26〜30（L751〜900・4〜5年生）の クイ�
     expect(chKWhy(chKOf("ache")!)).not.toContain("ギリシャ語");
     expect(chKWhy(chKOf("chorus")!)).not.toContain("・ache");
     expect(forSinceOf("for six months")!.meaning).toBe("6かげつかん ずっと");
-    expect(forSinceOf("for three days")!.meaning).toBe("3にちかん ずっと");
+    expect(forSinceOf("for three days")!.meaning).toBe("みっかかん ずっと"); // loop158: 3にち → みっか
     expect(forSinceOf("since April")!.meaning).toContain("から");
     const helpful = partsWhy(partsOf("helpful")!);
     expect(helpful).toContain("ful の l は 1つ");

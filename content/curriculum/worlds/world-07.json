@@ -4284,7 +4284,7 @@
           },
           {
             "en": "Is it the second? ― No, it's the third.",
-            "ja": "2にち？ ― ううん、3にち。"
+            "ja": "ふつか？ ― ううん、3にち。"
           }
         ],
         "testPoints": [
@@ -4349,12 +4349,12 @@
         },
         {
           "en": "second",
-          "ja": "2ばんめ・2にち",
+          "ja": "2ばんめ・ふつか",
           "emoji": "🥈"
         },
         {
           "en": "third",
-          "ja": "3ばんめ・3にち",
+          "ja": "3ばんめ・みっか",
           "emoji": "🥉"
         }
       ],
@@ -4581,8 +4581,8 @@
           {
             "kind": "words",
             "lang": "mix",
-            "say": "Second. Number two! The silver medal! second は 2ばんめ、 2にち。 Second!",
-            "subtitleJa": "second は「2ばんめ」、「2にち」。2ばん！ ぎんメダル！",
+            "say": "Second. Number two! The silver medal! second は 2ばんめ、 ふつか。 Second!",
+            "subtitleJa": "second は「2ばんめ」、「ふつか」。2ばん！ ぎんメダル！",
             "subtitleEn": "Second. Number two! The silver medal! Second!",
             "gesture": "mime",
             "slide": {
@@ -4597,8 +4597,8 @@
           {
             "kind": "words",
             "lang": "mix",
-            "say": "Third. Number three! Put your tongue out a little for th. third は 3ばんめ、 3にち。 Third!",
-            "subtitleJa": "third は「3ばんめ」、「3にち」。3ばん！ th は したを すこし だしてね。",
+            "say": "Third. Number three! Put your tongue out a little for th. third は 3ばんめ、 みっか。 Third!",
+            "subtitleJa": "third は「3ばんめ」、「みっか」。3ばん！ th は したを すこし だしてね。",
             "subtitleEn": "Third. Number three! Put your tongue out a little for th. Third!",
             "gesture": "mime",
             "slide": {
@@ -4786,7 +4786,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Is it the second? No, it's the third.",
-            "subtitleJa": "「2にち？ ― ううん、3にち。」",
+            "subtitleJa": "「ふつか？ ― ううん、3にち。」",
             "subtitleEn": "Is it the second? No, it's the third.",
             "gesture": "nod",
             "slide": {
@@ -8837,7 +8837,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "Week. Monday to Sunday. Seven days! week は 1しゅうかん。Week!",
-            "subtitleJa": "week。げつようびから にちようびまで。7にち！ week は「1しゅうかん」。week！",
+            "subtitleJa": "week。げつようびから にちようびまで。なのか！ week は「1しゅうかん」。week！",
             "subtitleEn": "Week. Monday to Sunday. Seven days! Week!",
             "gesture": "point",
             "slide": {
@@ -16562,9 +16562,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz! Kiko's favorite subject is on Tuesday. What is it? Science, or art? かいわを おもいだして！",
-            "subtitleJa": "クイズ！ キコちゃんの いちばん すきな きょうかは かようび。それは なに？ りか？ それとも ずこう？ かいわを おもいだして！",
-            "subtitleEn": "Quiz! Kiko's favorite subject is on Tuesday. What is it? Science, or art?",
+            "say": "Quiz! Kiko has her favorite subject on Tuesday. What is it? Science, or art? かいわを おもいだして！",
+            "subtitleJa": "クイズ！ キコちゃんは かようびに いちばん すきな きょうかが あるよ。それは なに？ りか？ それとも ずこう？ かいわを おもいだして！",
+            "subtitleEn": "Quiz! Kiko has her favorite subject on Tuesday. What is it? Science, or art?",
             "gesture": "think",
             "slide": {
               "title": "クイズ",

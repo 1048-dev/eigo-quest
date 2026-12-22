@@ -9,6 +9,9 @@ import { getLesson } from "../index";
 import { shuffle } from "../shuffle";
 import { CH_CHOICES, S_KANA, S_LABEL, W13_CH_FOCUS, W13_HE_FOCUS, W13_IZ_START, W13_START, W13_S_FOCUS, chBlank, heSpelling, sSound, type SSound } from "../w13Phonics";
 
+/** loop158: ch が「ク」と よまれる ことば（tch / ch の「チ」の 問題に しない） */
+export const CH_K_WORD = /(ache|echo|mechan|stomach|school|chorus|charact|christ|anchor|orchestr|chemi|techn|schedul|chaos|choir|psych|archit)/;
+
 /**
  * ワールド13 の 回（L361〜）で、フォーカスに ワールド13 の つづりが あれば、フォーカスの 順に ことばに あうもので 問う。
  * - "-s" / "-es": 「この ことばの おわりの s は どの おと？」（ス / ズ / イズ。イズは -es を ならう L366 から）。ことばを 画面に 出す。
@@ -47,12 +50,20 @@ export function w13Question(item: LearningItemDef, rng: () => number): Pick<Ques
     if ((W13_CH_FOCUS as readonly string[]).includes(f)) {
       const b = chBlank(w, focus);
       if (!b) continue;
+      // loop158: 文の なかの ことばの はじめ（I check…）・ch が「ク」の ことば（echo・stomach）は この 問題に しない
+      const at = b.display.indexOf("＿");
+      if (!/[a-z]/.test(b.before) || (b.answer === "ch" && CH_K_WORD.test(w))) continue;
+      const vowelTeam = /[aeiou]/.test(b.before) && /[aeiou]/.test(w[at - 2] ?? "") ? w.slice(at - 2, at) : "";
       const short = b.answer === "tch" || b.answer === "dge";
+      if (b.answer === "ch" && /[aeiou]/.test(b.before) && !vowelTeam) {
+        return { promptJa: "＿ に はいる つづりは どれ？", display: b.display, choices: pick(CH_CHOICES[b.answer]), answer: b.answer,
+          explanationJa: `${item.text} は「${b.answer}」。みじかい ぼいんの あと だけど ${b.answer} と かく とくべつな ことば だよ（much・rich・which も）。` };
+      }
       const sound = b.answer === "tch" || b.answer === "ch" ? "チ" : "ヂ";
       return { promptJa: "＿ に はいる つづりは どれ？", display: b.display, choices: pick(CH_CHOICES[b.answer]), answer: b.answer,
         explanationJa: short
           ? `${item.text} は「${b.answer}」。みじかい ぼいん（${b.before}）の すぐ あとの「${sound}」は ${b.answer} と かく ことが おおいよ。`
-          : `${item.text} は「${b.answer}」。みじかい ぼいんの すぐ あと では ない（${b.before} の あと）ので ${b.answer} と かくよ。` };
+          : `${item.text} は「${b.answer}」。みじかい ぼいんの すぐ あと では ない（${vowelTeam || b.before} の あと）ので ${b.answer} と かくよ。` };
     }
   }
   return null;

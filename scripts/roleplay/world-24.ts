@@ -640,7 +640,7 @@ export const WORLD_24: LessonRolePlay[] = [
       ["I've never seen 〇〇!", "〇〇 は みた ことが ない！", "Wow! That's exciting!", "わあ！ わくわく するね！"],
     ]),
     T("How should we end the blog?", "ブログの さいごは どう する？", [
-      ["Thanks for reading! See you on Day 2!", "よんで くれて ありがとう！ 2にちめも みてね！", "Perfect ending!", "ばっちりな おわりかた！"],
+      ["Thanks for reading! See you on Day 2!", "よんで くれて ありがとう！ ふつかめも みてね！", "Perfect ending!", "ばっちりな おわりかた！"],
       ["Tomorrow, I'll visit the tower!", "あしたは タワーに いきます！", "Good! Now they'll want to read more!", "いいね！ みんな つづきを よみたく なるよ！"],
     ]),
   ], ["Our travel blog looks great!", "ぼくたちの たびの ブログ、すてきだね！"]),

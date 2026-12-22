@@ -256,11 +256,11 @@ export const WORLD_33: LessonRolePlay[] = [
     ]),
     T("Here's the water. Wow, it's so heavy! Ask me about it!", "はい、みず だよ。わあ、すごく おもい！ みずの こと、きいて みて！", [
       ["How much water do we need?", "みずは どのくらい いるの？", "Three liters a day for each person!", "ひとり 1にち 3リットル！"],
-      ["This water is so heavy! How much water do we need?", "この みず、すごく おもい！ みずは どのくらい いるの？", "Lots! Three liters a day for each person. Keep enough for three days!", "たくさん！ ひとり 1にち 3リットル。3にちぶん よういしてね！"],
+      ["This water is so heavy! How much water do we need?", "この みず、すごく おもい！ みずは どのくらい いるの？", "Lots! Three liters a day for each person. Keep enough for three days!", "たくさん！ ひとり 1にち 3リットル。みっかぶん よういしてね！"],
     ]),
     T("Now let's switch! You're Ember, and I'm a helper. How much water do we need?", "こんどは こうたい！ きみが エンバーで、わたしが おてつだいさん。みずは どのくらい いるの？", [
       ["About three liters a day for each person.", "ひとり 1にち やく 3リットル だよ。", "Three liters a day? That's a lot!", "1にち 3リットル？ たくさん だね！"],
-      ["About three liters a day for each person. Keep enough for three days!", "ひとり 1にち やく 3リットル だよ。3にちぶん よういしてね！", "Three days? Then we need lots of bottles!", "3にちぶん？ それなら ペットボトルが たくさん いるね！"],
+      ["About three liters a day for each person. Keep enough for three days!", "ひとり 1にち やく 3リットル だよ。みっかぶん よういしてね！", "Three days? Then we need lots of bottles!", "みっかぶん？ それなら ペットボトルが たくさん いるね！"],
     ]),
     T("Let's switch back! I'm Ember again. Here's the flashlight. Is that everything?", "もとに もどろう！ わたしは また エンバー。はい、かいちゅうでんとう。これで ぜんぶ？", [
       ["Not yet! Don't forget the batteries for the flashlight.", "まだ だよ！ かいちゅうでんとうの でんちを わすれないで。", "Oh, right! A flashlight needs batteries.", "あっ、そうだ！ かいちゅうでんとうには でんちが いるね。"],

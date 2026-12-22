@@ -142,7 +142,7 @@ const FOR_SINCE: Record<string, { sentence: string; meaning: string }> = {
   "since April": { sentence: "I've known Haru ＿＿ April.", meaning: "4がつから ずっと" },
   "since kindergarten": { sentence: "Kiko and I have been friends ＿＿ kindergarten.", meaning: "ようちえんの ころから ずっと" },
   "since Monday": { sentence: "We've been in the village ＿＿ Monday.", meaning: "げつようびから ずっと" },
-  "for three days": { sentence: "I've had a cough ＿＿ three days.", meaning: "3にちかん ずっと" },
+  "for three days": { sentence: "I've had a cough ＿＿ three days.", meaning: "みっかかん ずっと" },
   "since last week": { sentence: "Toto has had a cold ＿＿ last week.", meaning: "せんしゅうから ずっと" },
   "for two hours": { sentence: "We've walked ＿＿ two hours.", meaning: "2じかん ずっと" },
   "since this morning": { sentence: "I've had a headache ＿＿ this morning.", meaning: "けさから ずっと" },
