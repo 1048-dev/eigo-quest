@@ -53,9 +53,13 @@ export const BAND_CAN_DO_KANA: Readonly<Record<Band, string>> = {
   B2: "いろいろな わだいで しぜんに やりとり でき、ちがう いけんにも りゆうで こたえられる",
 };
 
-/** 「2027年11月25日」（kana = true なら「2027ねん11がつ25にち」） */
+/** loop151: 日の よみかた（1にち・2にち は ついたち・ふつか。1/1〜1/4 の ちからだめしで「1がつ1にち」と 出た） */
+const DAY_KANA: Record<number, string> = { 1: "ついたち", 2: "ふつか", 3: "みっか", 4: "よっか", 5: "いつか", 6: "むいか", 7: "なのか", 8: "ようか", 9: "ここのか", 10: "とおか", 14: "じゅうよっか", 20: "はつか", 24: "にじゅうよっか" };
+export const dayKana = (d: number): string => DAY_KANA[d] ?? `${d}にち`;
+
+/** 「2027年11月25日」（kana = true なら「2027ねん11がつ25にち」・「2027ねん1がつ ついたち」） */
 export function formatDayJa(day: string, kana = false): string {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(day);
-  if (m && kana) return `${Number(m[1])}ねん${Number(m[2])}がつ${Number(m[3])}にち`;
+  if (m && kana) { const d = Number(m[3]); return `${Number(m[1])}ねん${Number(m[2])}がつ${DAY_KANA[d] ? " " : ""}${dayKana(d)}`; }
   return m ? `${Number(m[1])}年${Number(m[2])}月${Number(m[3])}日` : day;
 }

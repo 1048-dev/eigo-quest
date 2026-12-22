@@ -198,7 +198,7 @@ export default function MapPage() {
             <Portrait id="birimo" size={44} />
             <span>
               <span className="block text-base font-black">🎬 {k("きょうのまとめを見る", "きょうの まとめを みる")}</span>
-              <span className="block text-xs text-[var(--ink-2)]">Lesson {latestCleared} を 2ぷんで おさらい（{k("1日1かい", "1にち 1かい")} 🪙+5）</span>
+              <span className="block text-xs text-[var(--ink-2)]">Lesson {latestCleared} を 2ふんで おさらい（{k("1日1かい", "1にち 1かい")} 🪙+5）</span>
             </span>
           </span>
           <span className="btn btn-primary shrink-0 px-3 py-2 text-sm">▶</span>

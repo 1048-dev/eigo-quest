@@ -848,7 +848,7 @@ export type VerifyPinResponse = z.output<typeof VerifyPinResponseSchema>;
 const EnJa = z.object({ en: z.string(), ja: str("") });
 /** FINAL 7: 保護者ページの「この1週間」（src/lib/report/weeklyDigest.ts） */
 export const WeeklyDigestSchema = z.object({
-  days: safeArray(z.object({ date: z.string(), weekdayJa: str(""), lessons: num(0), tests: num(0), review: z.boolean().catch(false) })),
+  days: safeArray(z.object({ date: z.string(), weekdayJa: str(""), lessons: num(0), tests: num(0), review: z.boolean().catch(false), studied: z.boolean().optional().catch(undefined) })),
   lessonsThisWeek: num(0),
   lessonsLastWeek: num(0),
   studyDaysThisWeek: num(0),

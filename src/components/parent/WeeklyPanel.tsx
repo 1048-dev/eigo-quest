@@ -57,9 +57,11 @@ export function WeekStrip({ week }: { week: WeeklyDigestView }) {
   return (
     <ol className="grid grid-cols-7 gap-1" aria-label="この7日間の学習">
       {week.days.map((d, i) => {
-        const studied = d.lessons > 0 || d.tests > 0 || d.review;
+        const did = d.lessons > 0 || d.tests > 0 || d.review;
+        // loop151: ● は「学習した日」と おなじ（てきとうな アリーナ だけの 日は ● に しない。テストの 回数は 出す）。古い 返事は まえの きまり
+        const studied = d.studied ?? did;
         const isToday = i === week.days.length - 1;
-        const label = `${Number(d.date.slice(5, 7))}月${Number(d.date.slice(8, 10))}日（${d.weekdayJa}）${studied ? [d.lessons > 0 && `レッスン${d.lessons}回`, d.review && "レッスンの復習", d.tests > 0 && `テスト${d.tests}回`].filter(Boolean).join("・") : "学習なし"}`;
+        const label = `${Number(d.date.slice(5, 7))}月${Number(d.date.slice(8, 10))}日（${d.weekdayJa}）${did ? [d.lessons > 0 && `レッスン${d.lessons}回`, d.review && "レッスンの復習", d.tests > 0 && `テスト${d.tests}回`].filter(Boolean).join("・") : "学習なし"}`;
         return (
           <li key={d.date} aria-label={label} title={label}
             className={`flex flex-col items-center rounded-lg border py-1 text-xs font-bold ${isToday ? "border-[var(--volt)]" : "border-[var(--gold)]/30"} ${studied ? "bg-[var(--ok)]/20" : "bg-black/20"}`}>

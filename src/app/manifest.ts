@@ -10,7 +10,7 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "英語クエスト",
+    name: "えいごクエスト", // loop151: Android の インストールと ひらく ときの 画面（1・2年の 子も 見る）
     // loop150: ホーム画面の アイコンの 下の 名まえは かな（1・2年の 子が タップする。アプリの 中の /welcome・/who・/map も「えいごクエスト」）
     short_name: "えいごクエスト",
     description: "ハルたちと毎日30分のえいご大冒険",

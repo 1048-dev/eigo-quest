@@ -23,6 +23,13 @@ export async function startedRecently(userId: string, lessonNo: number, now = ne
   return n > 0;
 }
 
+/**
+ * loop151: 2回目からは reachedAt を いまに する（1ステップ 1行は そのまま）。まえは はじめて 来た 時刻 だけ で、
+ * まえに とちゅうで やめた（クイズが 7わりに とどかなかった）レッスンを 12/31 に やりなおして おくれず、1/1 に おくりなおすと
+ * この 回の ひらいた きろくが なく（trustedFinishMs）1/1 で かぞえ、12/31 が きえて れんぞくが 1 に もどった
+ */
 export async function recordStepReach(userId: string, lessonNo: number, step: number, kind: StepKind): Promise<void> {
+  const u = await prisma.lessonStepReach.updateMany({ where: { userId, lessonNo, step }, data: { reachedAt: new Date(), kind } });
+  if (u.count > 0) return;
   await prisma.lessonStepReach.createMany({ data: [{ userId, lessonNo, step, kind }], skipDuplicates: true });
 }

@@ -98,6 +98,9 @@ export function WrongPractice({ items, passed, strictness = "lenient", onRetry, 
     );
   }
 
+  // loop151: 書く 問題の「おしい！単語は合ってるよ。」も 子の 字で（まえは 解説 だけ かえて、単・記号 などが そのまま 出た）
+  const noteJa = flash?.note ? gradeJa(contentJaForChild(flash.note, kana) ?? "") || "おしい！ もういちど かいてみよう。" : "";
+
   const answer = (a: AnswerEvent) => {
     if (flash || answered.current === turn) return;
     answered.current = turn;
@@ -118,7 +121,7 @@ export function WrongPractice({ items, passed, strictness = "lenient", onRetry, 
       <QuestionView key={turn} q={shown} onAnswer={answer} disabled={!!flash} reveal={flash && !flash.ok ? item.answer : undefined} e2eAnswer={process.env.E2E === "1" ? item.answer : undefined} />
       {flash && (
         <p className={`card p-3 text-center font-bold ${flash.ok ? "sticky bottom-3 z-10 text-[var(--ok)]" : "text-[var(--ng)]"}`} role="status">
-          {flash.ok ? "⭕ せいかい！" : `❌ ${flash.note}${flash.note ? " " : ""}${gradeJa(tidyNestedParens(contentJaForChild(item.explainJa, kana) ?? "")) || "こたえを よく みてね。"}`}
+          {flash.ok ? "⭕ せいかい！" : `❌ ${noteJa}${noteJa ? " " : ""}${gradeJa(tidyNestedParens(contentJaForChild(item.explainJa, kana) ?? "")) || "こたえを よく みてね。"}`}
         </p>
       )}
       {flash && !flash.ok && <button ref={goOn} type="button" className="btn btn-primary w-full scroll-mb-4" onClick={() => next(false)} data-testid="practice-go-on">わかった ▶</button>}

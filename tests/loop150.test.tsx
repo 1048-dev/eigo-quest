@@ -49,12 +49,12 @@ describe("1. テストの あとに とどいた きのうの レッスンで �
     expect(db.table("user")[0]!.streakDays).toBe(2);
     expect(db.table("user")[0]!.longestStreak).toBe(9);
   });
-  it("12/31 が もう かぞえて ある・2日 まえ・0時 またぎ（loop141）→ なにも しない", async () => {
+  it("12/31 が もう かぞえて ある・3日 まえ → なにも しない（loop151: 2日 まえは たてなおす）", async () => {
     streakRow("2026-12-31");
     const u = { id: "u1", streakDays: 2, longestStreak: 2, lastStudyDate: "2027-01-01" };
     db.table("user").push({ ...u });
     expect((await fillStreakGap(client, "u1", "2026-12-31", u)).total).toBe(0);
-    expect((await fillStreakGap(client, "u1", "2026-12-30", u)).total).toBe(0);
+    expect((await fillStreakGap(client, "u1", "2026-12-29", u)).total).toBe(0);
     expect(db.table("user")[0]!.streakDays).toBe(2);
   });
   it("touchStreak から よぶ", () => {
@@ -148,11 +148,11 @@ describe("10. sinceFinishMs は この 回の ひらいた きろく", () => {
     await client.lessonStepReach.create({ data: { userId: "u1", lessonNo: 60, step: 0, kind: "teacher_video", reachedAt: new Date("2026-12-24T10:00:00Z") } });
     expect(await trustedFinishMs("u1", 60, now, 30 * 60_000 + 26 * H - 60 * 60_000, 25 * H)).toBeUndefined();
   });
-  it("この 回に ひらいた（12/31 23:20）→ しんじる・クリアずみの おさらいは まえの きまり", async () => {
+  it("この 回に ひらいた（12/31 23:20）→ しんじる・loop151: クリアずみの おさらいも この 回の きろく だけ", async () => {
     await client.lessonStepReach.create({ data: { userId: "u1", lessonNo: 61, step: 3, kind: "quiz", reachedAt: new Date("2026-12-31T14:30:00Z") } });
     expect(await trustedFinishMs("u1", 61, now, 9 * H, 8 * H)).toBe(8 * H);
     await client.lessonStepReach.create({ data: { userId: "u1", lessonNo: 62, step: 0, kind: "teacher_video", reachedAt: new Date("2026-12-20T10:00:00Z") } });
     await client.lessonProgress.create({ data: { userId: "u1", lessonNo: 62, status: "COMPLETED", completedOn: "2026-12-20", completedAt: new Date("2026-12-20T10:30:00Z") } });
-    expect(await trustedFinishMs("u1", 62, now, 9 * H, 8 * H)).toBe(8 * H);
+    expect(await trustedFinishMs("u1", 62, now, 9 * H, 8 * H)).toBeUndefined();
   });
 });

@@ -22,6 +22,10 @@ const lessonStepReach = {
     }
     return { count };
   }),
+  // loop151: 2回目は 時刻を いまに（行は ふやさない）
+  updateMany: vi.fn(async ({ where }: { where: Record<string, unknown> }) => ({
+    count: reaches.filter((r) => r.userId === where.userId && r.lessonNo === where.lessonNo && r.step === where.step).length,
+  })),
 };
 vi.mock("@/lib/db", () => ({ isDbUp: async () => dbUp, markDbDown: () => {}, prisma: { lessonStepReach } }));
 vi.mock("@/lib/auth", () => ({ NO_LEARNER_ID: "no-learner", resolveLearner: async () => learner }));

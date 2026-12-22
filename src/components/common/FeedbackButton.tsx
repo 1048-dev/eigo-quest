@@ -96,6 +96,8 @@ export function FeedbackButton({ page, lessonNo, variant = "inline", initialPhas
         aria-label="ご意見の入力"
       >
         {variant === "inline" && <p className="text-sm font-black">おうちの方へ：ご意見をお聞かせください</p>}
+        {/* loop151: レッスンの おわりで 子が ひらいた とき、だれに わたすか・とじかたを 子の 字で（中は おうちの方 向けの まま） */}
+        {variant === "inline" && <p className="mt-1 text-sm font-black text-[#2f7de1]" data-testid="feedback-handoff">{k("ここからは おうちの人に わたしてね", "ここからは おうちの ひとに わたしてね")}</p>}
         <fieldset className="mt-1">
           <legend className="text-xs font-bold text-[var(--ink-2)]">満足度（任意）</legend>
           <div className="mt-1 flex gap-1" role="group" aria-label="満足度">
@@ -132,7 +134,7 @@ export function FeedbackButton({ page, lessonNo, variant = "inline", initialPhas
         </p>
         {error && <p className="mt-2 text-sm font-bold text-[#c0392b]" role="alert" data-testid="feedback-error">{error}</p>}
         <div className="mt-2 flex justify-end gap-2">
-          <button type="button" className="rounded-lg border border-[var(--ink-2)]/40 px-4 py-2 text-sm font-bold" onClick={() => { setPhase("idle"); setError(null); }} disabled={phase === "sending"}>閉じる</button>
+          <button type="button" className="rounded-lg border border-[var(--ink-2)]/40 px-4 py-2 text-sm font-bold" onClick={() => { setPhase("idle"); setError(null); }} disabled={phase === "sending"} data-testid="feedback-close">{variant === "inline" ? "とじる" : "閉じる"}</button>
           <button type="submit" className="rounded-lg bg-[#2f7de1] px-4 py-2 text-sm font-black text-white disabled:opacity-60" disabled={phase === "sending" || !canSend} data-testid="feedback-send">
             {phase === "sending" ? "送信しています…" : "送信する"}
           </button>
