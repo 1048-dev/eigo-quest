@@ -26,6 +26,7 @@ import { GradeResponseSchema } from "@/lib/api/contracts";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 import { speedLabel } from "@/lib/curriculum/speedLabel";
 import { useKanaMode, useKanaModeValue } from "@/lib/kana/KanaMode";
+import { aiJaForChild } from "@/lib/kana/gradeKanji";
 import { ANSWER_MAX } from "@/lib/domain/clipAnswer";
 import { isAway, playUncut, whenBack } from "@/lib/device/away";
 import { retryImport } from "@/lib/device/freshPage";
@@ -267,6 +268,9 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
 }) {
   // word（3・4年）: ことば 1つ（絵 ＋ いみ）。sentence: 学校の 重要な 文
   const core = mode === "word" ? writeItems ?? [] : items.filter((i) => i.schoolCore);
+  // loop136: テストの ポイントは その 子が まだ ならって いない 漢字が あれば 出さない（かなの 書きかえは ない。まえは 3年の 4〜8月に「複数形」「命令文」）
+  const kanaMode = useKanaModeValue();
+  const points = testPoints.filter((t) => aiJaForChild(t, kanaMode.kana, kanaMode.schoolGrade) !== undefined);
   const [k, setK] = useState(initial?.index ?? 0);
   const [text, setText] = useState(initial?.text ?? "");
   const [res, setRes] = useState<{ verdict: string; feedbackJa: string } | null>(initial?.res ?? null);
@@ -298,7 +302,7 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
   return (
     <div className="card p-6">
       <h3 className="font-black">{mode === "sentence" ? "🏫 がっこうの テストに でる ポイント" : "🏫 がっこうで つかう えいご"}</h3>
-      {mode === "sentence" && <ul className="mt-2 list-inside list-disc text-sm">{testPoints.map((t) => <li key={t}>{t}</li>)}</ul>}
+      {mode === "sentence" && points.length > 0 && <ul className="mt-2 list-inside list-disc text-sm">{points.map((t) => <li key={t}>{t}</li>)}</ul>}
       <div className="mt-4 space-y-2">
         {items.map((e) => (
           <button key={e.id} className="block w-full rounded-xl bg-[var(--bg)] p-3 text-left" onClick={() => playItemAudio(audioKeyOf(e.id), e.text)}>

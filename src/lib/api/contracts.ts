@@ -671,7 +671,8 @@ const ChildIdInput = z.string().min(1).max(64).regex(/^[A-Za-z0-9_-]+$/);
  * まえは "\u200B" だけの 名前が とおり、/who で 名前が からっぽ・U+202E は うしろの 文字を さかさに した。
  */
 export function cleanNickname(s: string): string {
-  return s.replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/g, "").trim();
+  // loop136: 見た目が 空の 文字も（ソフトハイフン・ハングルの 空白 U+3164 など・点字の 空白 U+2800）
+  return s.replace(/[\u00AD\u034F\u115F\u1160\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\u2800\u3164\uFEFF\uFFA0]/g, "").trim();
 }
 const NicknameInput = z.string().transform(cleanNickname).pipe(z.string().min(1).max(AUTH_LIMITS.nicknameMax))
   // 制御文字・HTML の山かっこは入れない

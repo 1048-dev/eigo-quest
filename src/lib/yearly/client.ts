@@ -68,6 +68,7 @@ export async function submitYearlyTest(test: YearlyTest, answers: YearlyAnswers,
   // AI 採点を 待つので ながめに 待つ（二重送信を さけるため リトライは しない）
   const r = await apiRequest("/api/yearly/submit", YearlySubmitResponseSchema, { method: "POST", body: JSON.stringify({ stage: test.stage, answers, learnerRef }) }, { timeoutMs: 45_000, retries: 0 });
   if (r.ok && r.data.ok && r.data.result && r.data.saved) return { ok: true, result: r.data.result as YearlyResult, growth: r.data.growth, saved: true, messageJa: r.data.messageJa };
-  if (r.status === 409 || r.status === 404) return { ok: false, messageJa: r.error ?? "いまは うけられないよ。", code: r.data.code };
+  // loop136: 402（無料体験が おわった）も code を わたす（まえは「でんぱが とどかない」で YearlyView の PLAN_REQUIRED カードに とどかなかった）
+  if (r.status === 409 || r.status === 404 || r.status === 402) return { ok: false, messageJa: r.error ?? "いまは うけられないよ。", code: r.data.code };
   return { ok: false, retry: true, messageJa: "でんぱが とどかないみたい" };
 }

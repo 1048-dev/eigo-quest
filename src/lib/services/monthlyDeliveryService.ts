@@ -65,7 +65,8 @@ export function outboxDir(env: Record<string, string | undefined> = process.env)
 // ---------------------------------------------------------------------------
 // レポートの材料を集める
 // ---------------------------------------------------------------------------
-const shiftDay = (day: string, add: number) => new Date(Date.parse(`${day}T00:00:00Z`) + add * 86_400_000).toISOString().slice(0, 10);
+/** loop136: すぎた 月の 連続・最長連続を 数えなおす ときに 見る さいしょの 日（アプリより まえ ＝ ぜんぶ） */
+export const STUDY_HISTORY_START = "2024-01-01";
 
 /** createdAt: PDF の「作成日」（ほんとうに つくった・送った 日）。now は きろくを 見る さいごの 時（すぎた 月は その 月の おわり） */
 export async function buildReportForChild(childId: string, month: string, now = new Date(), createdAt?: Date): Promise<MonthlyReport | null> {
@@ -75,9 +76,10 @@ export async function buildReportForChild(childId: string, month: string, now = 
   });
   if (!child) return null;
   const today = localDate(now);
-  // 改善ループ 130: すぎた 月の 連続日数は べんきょうした 日から 数えなおす（その 月の まえからの 連続も 120日 まで 見る）
+  // 改善ループ 130: すぎた 月の 連続日数は べんきょうした 日から 数えなおす
   const pastMonth = !!child.lastStudyDate && child.lastStudyDate > today;
-  const from = pastMonth ? shiftDay(`${month}-01`, -120) : `${month}-01`;
+  // loop136: すぎた 月は はじめから 見る（まえは 120日 だけ → 5〜6月の 40日 連続が 11月の レポートで「最長 6日」に へった）
+  const from = pastMonth ? STUDY_HISTORY_START : `${month}-01`;
   const range = monthDayRange(month);
   const [{ result, completedLessons }, words, attemptsAll, lessonDays] = await Promise.all([
     computeUserMastery(childId, now),

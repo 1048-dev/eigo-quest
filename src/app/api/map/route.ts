@@ -19,7 +19,8 @@ export const GET = withOffline("map", async () => {
     getStageMap(userId),
     prisma.user.findUnique({ where: { id: userId }, select: { nickname: true, coins: true, streakDays: true, lastStudyDate: true, avatarCharacter: true } }),
     // FINAL 8: 課金が 無効なら DB を よまずに true
-    learnerHasAccess(userId),
+    // loop136: プランが おわって だれも えらべない（reason "PLAN"）も planLocked（まえは "no-learner" で からっぽの マップ）
+    learner.reason === "PLAN" ? Promise.resolve(false) : learnerHasAccess(userId),
     // 改善ループ 52: 0 ＝ まだ やって いない レッスン（きょうの 回数だけ 見る）。わからない ときは いままで どおり「しゅっぱつ！」
     checkDailyLessonLimit(userId, 0).catch(() => ({ ok: true as const })),
   ]);

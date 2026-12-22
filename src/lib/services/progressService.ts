@@ -495,7 +495,8 @@ export async function getDashboard(userId: string, now = new Date()) {
   // loop135: ステータスは 30秒ごとに よみなおす。きょうの 行が もう おなじ 値なら かかない（まえは 1タブ 1時間に 120 回 かいて いた）
   const todayRow = history.find((h) => h.date === date) as Record<string, unknown> | undefined;
   const same = !!todayRow && (Object.keys(snap) as (keyof typeof snap)[]).every((k) => todayRow[k] === snap[k]);
-  if (!same) await prisma.masterySnapshot.upsert({ where: { userId_date: { userId, date } }, create: { userId, date, ...snap }, update: snap });
+  // loop136: だれでも ない（NO_LEARNER_ID "no-learner"・プランが おわった ときなど）は かかない（まえは 30秒ごとに 外部キーの エラー）
+  if (!same && userId !== "no-learner") await prisma.masterySnapshot.upsert({ where: { userId_date: { userId, date } }, create: { userId, date, ...snap }, update: snap });
 
   return {
     ...result,

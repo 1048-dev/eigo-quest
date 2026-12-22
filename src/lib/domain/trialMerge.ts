@@ -71,6 +71,17 @@ export function trialStreak(studyDates: readonly string[], today?: string): { cu
   return { current: run, longest, last: days[days.length - 1] };
 }
 
+/**
+ * loop136: その 子の れんぞく（lastStudyDate で おわる streakDays 日）を べんきょうした 日の 一覧に する（さいだい 400 日）。
+ * おためしの 日と あわせて 数えなおす ため
+ */
+export function childRunDays(u: { streakDays: number; lastStudyDate: string | null }): string[] {
+  if (!u.lastStudyDate || !isDate(u.lastStudyDate)) return [];
+  const end = Date.parse(`${u.lastStudyDate}T00:00:00Z`);
+  const n = Math.min(400, Math.max(0, Math.floor(u.streakDays)));
+  return Array.from({ length: n }, (_, i) => new Date(end - i * 86_400_000).toISOString().slice(0, 10));
+}
+
 /** おためしの きろくで ありえるコインの上限（レッスン・かいわ・テスト・れんぞくボーナス・まとめ動画） */
 export function maxTrialCoins(input: { lessonCount: number; testKinds: readonly AssessmentKind[]; studyDays: number }): number {
   const perLesson = Math.max(...COIN_RULES.lessonCoinsByDailyIndex) + COIN_RULES.conversationFinished;
@@ -108,7 +119,10 @@ export function planTrialMerge(child: ChildProgressState, trial: TrialCarryData,
 
   const lastStudyDate = [child.lastStudyDate, s.last].filter((d): d is string => !!d).sort().pop() ?? null;
   // その子の れんぞくが とぎれた あとに おためしで あそんで いたら、むかしの 数は つかわない（改善ループ 5）
-  const streakDays = Math.max(lastStudyDate ? currentStreak(child, lastStudyDate) : 0, s.current);
+  // loop136: その 子の れんぞくと おためしの 日を あわせて 数えなおす（まえは max(5, 1) = 5 → 12/21 まで 5日の 子が 12/22 に おためしで あそぶと 6 に ならず、
+  // その 日の つぎの レッスンも「もう きょう やった」で 数えられなかった）
+  const joined = trialStreak([...childRunDays(child), ...studyDates], today);
+  const streakDays = Math.max(lastStudyDate ? currentStreak(child, lastStudyDate) : 0, s.current, joined.last === lastStudyDate ? joined.current : 0);
   const streak = {
     streakDays,
     longestStreak: Math.max(child.longestStreak, s.longest, streakDays),

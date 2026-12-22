@@ -43,6 +43,8 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
   const [mode, setMode] = useState<"view" | "edit" | "remove">("view");
   const [nickname, setNickname] = useState(child.nickname);
   const [grade, setGrade] = useState<number>(child.schoolGrade ?? 1);
+  /** loop136: 学年が まだ ない 子は、えらびなおした ときだけ 学年を おくる（まえは 名前を なおすだけで 1年に なり、L600 でも かなだけ・タイピング なしに） */
+  const [gradeTouched, setGradeTouched] = useState(false);
   const initialAvatar = avatarFor(child.id, index, child.avatarCharacter).id as AvatarCharacter;
   const [avatar, setAvatar] = useState<AvatarCharacter>(initialAvatar);
   const [birthYear, setBirthYear] = useState<string>(initialBirthYear ? String(initialBirthYear) : "");
@@ -96,6 +98,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
   const resetForm = () => {
     setNickname(child.nickname);
     setGrade(child.schoolGrade ?? 1);
+    setGradeTouched(false);
     setAvatar(initialAvatar);
     setBirthYear(initialBirthYear ? String(initialBirthYear) : "");
   };
@@ -111,7 +114,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
     if (by && !/^(20\d{2})$/.test(by)) { setError("生まれ年は西暦4けたで入力してください（空欄でもかまいません）。"); return; }
     setBusy(true);
     // かえた ときだけ 送る（この ページを ひらいて いる あいだに、子どもが じぶんの 端末で かえた キャラクターを もどさない）
-    const body = { nickname: name, schoolGrade: grade, birthYear: by ? Number(by) : null, ...(avatar !== initialAvatar ? { avatarCharacter: avatar } : {}) };
+    const body = { nickname: name, ...(gradeChangeToSend(child.schoolGrade, grade, gradeTouched) !== undefined ? { schoolGrade: grade } : {}), birthYear: by ? Number(by) : null, ...(avatar !== initialAvatar ? { avatarCharacter: avatar } : {}) };
     const r = await sendJson("PATCH", `/api/children/${encodeURIComponent(child.id)}`, ChildResponseSchema, body);
     setBusy(false);
     if (!guard(r)) return;
@@ -236,7 +239,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
         <form onSubmit={saveEdit} className="mt-3 space-y-3 rounded-xl border border-[var(--gold)]/40 bg-black/25 p-3" aria-label={`${child.nickname}さんの情報を編集`}>
           <FormMessage error={error} />
           <TextField label="ニックネーム" value={nickname} maxLength={AUTH_LIMITS.nicknameMax} onChange={(e) => setNickname(e.target.value)} hint={`${AUTH_LIMITS.nicknameMax}文字まで。本名でなくてかまいません。`} />
-          <GradeSelect value={grade} onChange={setGrade} id={`grade-${child.id}`} />
+          <GradeSelect value={grade} onChange={(g) => { setGrade(g); setGradeTouched(true); }} id={`grade-${child.id}`} />
           <p className="-mt-2 text-xs text-[var(--ink-2)]">学年を変えても、レッスンの記録や進みぐあいは変わりません（レッスンはどの学年でも Lesson 1 から順に進みます）。</p>
           <AvatarPicker name={`avatar-${child.id}`} legend="キャラクター（お子さまの画面でも変えられます）" value={avatar} onChange={setAvatar} size={40} />
           <TextField label="生まれ年（西暦・任意）" inputMode="numeric" placeholder="例：2018" maxLength={4} value={birthYear} onChange={(e) => setBirthYear(e.target.value.normalize("NFKC").replace(/\D/g, ""))} />
@@ -271,6 +274,12 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
       )}
     </article>
   );
+}
+
+/** loop136: 学年を おくるか（いまの 学年 null は えらびなおした ときだけ）。おくらない ときは undefined */
+export function gradeChangeToSend(current: number | null | undefined, picked: number, touched: boolean): number | undefined {
+  if (current == null) return touched ? picked : undefined;
+  return picked;
 }
 
 export function GradeSelect({ value, onChange, id }: { value: number; onChange: (g: number) => void; id: string }) {

@@ -15,15 +15,22 @@ export const learnerRefOf = (l: ResolvedLearner) => (l.kind === "child" ? "c" : 
 export const OTHER_CHILD_MESSAGE = "いまは べつの こが えらばれているよ。「だれが あそぶ？」で じぶんを えらんで、つづきから おくってね。";
 export const LOGIN_GONE_MESSAGE = "ログインが きれたみたい。おうちの ひとに ログインして もらって、じぶんを えらんでから、つづきから おくってね。";
 
+/** loop136: 無料体験が おわって プランが ない（課金 ON・resolveLearner の reason "PLAN"）→ 402 PLAN_REQUIRED。それ いがいは null */
+export function planRequired(learner: ResolvedLearner): Response | null {
+  return learner.kind === "none" && learner.reason === "PLAN" ? jsonError(PLAN_ENDED_KID_JA, 402, { code: "PLAN_REQUIRED" }) : null;
+}
+
 /**
  * はじめた 子と ちがう → かえす エラー（おなじ・しるしが ない〈古い 画面〉なら null）。
  * おためしで はじめた ときは くらべない: cookie の ない 端末で レッスンを じかに ひらくと、いくつもの API が おためし学習者を
  * べつべつに つくる ことが あり、きょうだいが いなくても しるしが かわる
  */
 export function learnerMismatch(ref: string | undefined, learner: ResolvedLearner): Response | null {
-  if (!ref?.startsWith("c") || ref === learnerRefOf(learner)) return null;
   // loop135: 無料体験が おわった（課金 ON）。まえは 503 →「でんぱが とどかない」・おくりなおすと「ログインが きれた」
-  if (learner.kind === "none" && learner.reason === "PLAN") return jsonError(PLAN_ENDED_KID_JA, 402, { code: "PLAN_REQUIRED" });
+  // loop136: しるしが "t…"・ない ときも さきに 402（まえは とおって "no-learner" に 書こうと して 外部キーの エラー →「もういちど おくる」の まま）
+  const plan = planRequired(learner);
+  if (plan) return plan;
+  if (!ref?.startsWith("c") || ref === learnerRefOf(learner)) return null;
   // DB が いっしゅん とまって だれか わからない → 「もういちど おくる」（5xx）
   if (learner.kind === "none") return jsonError("もう いっかい ためしてね。", 503);
   // loop133: 子で はじめたのに いまは おためし ＝ ログインが きれた・ログアウトした（だれも えらばれて いない）。

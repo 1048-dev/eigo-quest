@@ -24,7 +24,13 @@ import { formatDayJa } from "@/lib/yearly/availability";
 import { loadYearlyState, submitYearlyTest, type SubmitOutcome, type YearlyState } from "@/lib/yearly/client";
 import { yearlySpec } from "@/lib/yearly/spec";
 import type { YearlyAnswers, YearlyTest } from "@/lib/yearly/types";
-import { useK, useKanaMode } from "@/lib/kana/KanaMode";
+import { useK, useKanaMode, useKanaModeValue } from "@/lib/kana/KanaMode";
+import { aiJaForChild } from "@/lib/kana/gradeKanji";
+
+/** loop136: ふりかえりの コメントに その 子が まだ ならって いない 漢字が ある ときの かわり（かなだけ） */
+export const YEARLY_COMMENT_KANA_JA = "がんばったね！";
+/** loop136: 力だめしの ステージ（L420〜 で 2）では なく その 子の 学年で コメントを えらぶ（まえは 2年の 子に「よく 書けたね」・AI の 漢字） */
+export const yearlyCommentFor = (s: string | undefined, kana: boolean, schoolGrade: number | null | undefined): string => (s ? aiJaForChild(s, kana, schoolGrade) ?? YEARLY_COMMENT_KANA_JA : "");
 import { useKeepAwake } from "@/lib/device/away";
 
 export type YearlyPhase = "intro" | "listening" | "reading" | "speaking" | "writing" | "submitting" | "result";
@@ -70,6 +76,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
   const [outcome, setOutcome] = useState<SubmitOutcome | null>(initial?.outcome ?? null);
   // run20 D: 小1・小2 の 子どもは かな だけ
   const kana = useKanaMode();
+  const schoolGrade = useKanaModeValue().schoolGrade;
   // 改善ループ 127: 3〜6年は 学校で ならった 漢字だけ（まえは かなか 漢字かの 2つ だけで、3年にも「結果」「段階」など）
   const k = useK();
   const day = (d: string) => formatDayJa(d, kana);
@@ -282,13 +289,13 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
             return (
               <div key={p.id} className="rounded-xl bg-black/25 p-2">
                 <p lang="en" className="font-bold">🎤 {p.askEn}</p>
-                <p className="text-xs">{"●".repeat(s?.score ?? 0)}{"○".repeat((s?.max ?? 4) - (s?.score ?? 0))} {s?.commentJa}</p>
+                <p className="text-xs">{"●".repeat(s?.score ?? 0)}{"○".repeat((s?.max ?? 4) - (s?.score ?? 0))} {yearlyCommentFor(s?.commentJa, kana, schoolGrade)}</p>
                 {p.kind !== "readAloud" && <p lang="en" className="mt-1 text-xs text-[var(--ink-2)]">おてほん: {p.sample}</p>}
               </div>
             );
           })}
           <div className="rounded-xl bg-black/25 p-2">
-            <p className="font-bold">✏️ {k("書く", "かく")}：{r.detail.writing.score} / {r.detail.writing.max}　{r.detail.writing.commentJa}</p>
+            <p className="font-bold">✏️ {k("書く", "かく")}：{r.detail.writing.score} / {r.detail.writing.max}　{yearlyCommentFor(r.detail.writing.commentJa, kana, schoolGrade)}</p>
             <p lang="en" className="mt-1 text-xs text-[var(--ink-2)]">おてほん: {test.writing.sample}</p>
           </div>
         </div>

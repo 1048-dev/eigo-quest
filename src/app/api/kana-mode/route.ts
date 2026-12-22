@@ -47,7 +47,9 @@ export const GET = withOffline("kana-mode", async (req: Request) => {
         kana = kids.some((k, i) => isKanaFor(grades[i], lessons.get(k.id) ?? 1));
         // 改善ループ 128: みんな 3〜6年 なら、いちばん 下の 子の 学年の 漢字だけ（まえは 学年 なし = 漢字の 文 そのまま。
         // 「だれが あそぶ？」で 3年の 子にも「暗証番号が必要」）。学年の わからない 子が いれば いままでどおり
-        if (!kana && grades.every((g): g is number => typeof g === "number")) schoolGrade = Math.min(...grades);
+        // loop136: 学年の わからない 子が いても、わかる 子の いちばん 下の 学年で きめる（まえは 漢字の 文 そのまま → 3年の 子に「暗証番号」）
+        const known = grades.filter((g): g is number => typeof g === "number");
+        if (!kana && known.length) schoolGrade = Math.min(...known);
       } else kana = isKanaFor(null, currentLesson);
     } else if (learner.kind === "trial") {
       currentLesson = (await currentLessonOf([learner.userId])).get(learner.userId) ?? 1;
