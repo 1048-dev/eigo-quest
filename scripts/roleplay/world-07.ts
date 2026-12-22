@@ -331,7 +331,7 @@ export const WORLD_07: LessonRolePlay[] = [
 
   L(197, "riko", [
     T("Show me a picture of your friend! Who is this?", "ともだちの しゃしんを みせて！ これは だれ？", [
-      ["This is 〇〇.", "これは 〇〇。", "Oh! He looks nice!", "わあ！ やさしそう！"],
+      ["This is 〇〇.", "こちらは 〇〇。", "Oh! He looks nice!", "わあ！ やさしそう！"],
       ["This is my best friend!", "これは しんゆうだよ！", "Cool! He looks fun!", "いいね！ たのしそう！"],
       ["This is my little brother.", "こちらは おとうと。", "He's so cute!", "かわいいね！"],
     ]),
@@ -354,7 +354,7 @@ export const WORLD_07: LessonRolePlay[] = [
     T("Show me your photo! Who is this?", "しゃしんを みせて！ これは だれ？", [
       ["This is my mom.", "これは ママ。", "She looks so kind!", "やさしそう！"],
       ["This is my big sister.", "こちらは おねえちゃん。", "She has a nice smile!", "えがおが すてき！"],
-      ["This is 〇〇.", "これは 〇〇。", "Nice! Tell me about her!", "いいね！ おしえて！"],
+      ["This is 〇〇.", "こちらは 〇〇。", "Nice! Tell me about her!", "いいね！ おしえて！"],
     ]),
     T("What can she do?", "かのじょは なにが できる？", [
       ["She can play the piano.", "ピアノが ひけるよ。", "Wow! Me too!", "わあ！ わたしも！"],
@@ -393,8 +393,8 @@ export const WORLD_07: LessonRolePlay[] = [
 
   L(200, "birimo", [
     T("Welcome to the friend show! Who is your friend?", "ともだち しょうかいショーへ ようこそ！ きみの ともだちは だれ？", [
-      ["This is my best friend, 〇〇.", "これは しんゆうの 〇〇。", "Best friends! Yay!", "しんゆう！ やった！"],
-      ["This is 〇〇.", "これは 〇〇。", "Nice! Tell me more!", "いいね！ もっと おしえて！"],
+      ["This is my best friend, 〇〇.", "こちらは しんゆうの 〇〇。", "Best friends! Yay!", "しんゆう！ やった！"],
+      ["This is 〇〇.", "こちらは 〇〇。", "Nice! Tell me more!", "いいね！ もっと おしえて！"],
     ]),
     T("What can your friend do?", "きみの ともだちは なにが できる？", [
       ["He can run fast.", "はやく はしれるよ。", "Zoom! So fast!", "ビューン！ はやい！"],

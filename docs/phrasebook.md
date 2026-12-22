@@ -409,7 +409,7 @@ id: `agree`
 | Me neither. | 2+ | L368 | 0 / 40 / 8 / 2 / 3 | ✓ | After a negative sentence. |
 | I think so, too. / I don't think so. | 2+ | L400 | 0 / 62 / 8 / 23 / 3 | ✓ | L528. |
 | I agree. / I disagree. / I don't agree. | 3+ | L729 | 0 / 0 / 34 / 169 / 50 | ✓ |  |
-| I see your point, but ～. | 3+ | L823 | 0 / 0 / 32 / 283 / 29 | ✓ |  |
+| I see your point, but ～. | 3+ | L823 | 0 / 0 / 32 / 283 / 28 | ✓ |  |
 
 **Avoid**
 

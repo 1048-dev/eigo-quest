@@ -91,7 +91,7 @@ const SILENT: Record<string, { letter: string; meaning: string; kana: string; wr
   palm: { letter: "l", meaning: "てのひら", kana: "パーム", wrong: ["p", "m"] },
   walk: { letter: "l", meaning: "あるく", kana: "ウォーク", wrong: ["w", "k"] },
   talk: { letter: "l", meaning: "はなす", kana: "トーク", wrong: ["t", "k"] },
-  half: { letter: "l", meaning: "はんぶん", kana: "ハーフ", wrong: ["h", "f"] },
+  half: { letter: "l", meaning: "はんぶん", kana: "ハフ", wrong: ["h", "f"] },
   salmon: { letter: "l", meaning: "さけ（さかな）", kana: "サモン", wrong: ["s", "m"] },
   listen: { letter: "t", meaning: "きく", kana: "リスン", wrong: ["s", "n"] },
 };

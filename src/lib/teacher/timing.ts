@@ -121,7 +121,8 @@ export function lessonSlideVocabulary(lesson: LessonDef): Set<string> {
  */
 export function spokenInSegment(item: string, say: string | undefined, kind: string | undefined): boolean {
   // loop159: 「Your turn」（repeat）の 黒板も 先生が その セグメントで いう れいぶんを のせて よい（まえは ちがう 文が 出ていた: L718 Italy・L730 ball）
-  if ((kind !== "check" && kind !== "repeat") || !say) return false;
+  // loop161: フォニックスの スライドも 先生が いう ことば（L40「the snack, the shop」）なら よい
+  if ((kind !== "check" && kind !== "repeat" && kind !== "phonics") || !say) return false;
   // loop155: スライドの「___」は 先生が いう「blank」（「The races, blank, exciting.」→「The races ___ exciting.」）
   const words = (s: string) => s.toLowerCase().replace(/_{2,}/g, " blank ").replace(/[’‘]/g, "'").replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim();
   const it = words(item);

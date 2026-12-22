@@ -285,7 +285,7 @@ export const WORLD_27: LessonRolePlay[] = [
   ], ["Warm water, warm hearts! Let's drink our tea before it gets cold.", "あたたかい みずに、あたたかい こころ！ おちゃが さめない うちに のみましょう。"]),
 
   L(792, "birimo", [
-    T("Let's pretend I'm Granny Capy. It's a rainy afternoon. Let's talk in the lobby. What have you done for a long time?", "ぼくが カピーおばあちゃんって ことに しよう。あめの ごごね。ロビーで おしゃべり しましょう。あなたが ずっと つづけて いる ことは なに？", [
+    T("Let's pretend I'm Granny Capy. It's a rainy afternoon. Let's talk in the lobby. What's something you've done for a long time?", "ぼくが カピーおばあちゃんって ことに しよう。あめの ごごね。ロビーで おしゃべり しましょう。あなたが ずっと つづけて いる ことは なに？", [
       ["I've played the piano since I was five.", "5さいの ときから ピアノを ひいて いるよ。", "The piano! How lovely.", "ピアノ！ すてきね。"],
       ["I've done karate since I was seven.", "7さいの ときから からてを して いるよ。", "Karate! You must be strong.", "からて！ つよいのね。"],
     ]),
@@ -294,7 +294,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["Yes, but sometimes I skip it.", "うん、でも ときどき さぼっちゃう。", "Ha ha! Everyone takes a break sometimes.", "あはは！ だれでも ときどき あるわよ。"],
     ]),
     T("Now ask me the same question!", "こんどは わたしに おなじ ことを きいて！", [
-      ["What have you done for a long time?", "ずっと つづけて いる ことは なに？", "Good question! I've cooked since I was little.", "いい しつもん！ ちいさい ころから りょうりを して いるのよ。"],
+      ["What's something you've done for a long time?", "ずっと つづけて いる ことは なに？", "Good question! I've cooked since I was little.", "いい しつもん！ ちいさい ころから りょうりを して いるのよ。"],
       ["How about you? Do you have a long-time hobby?", "あなたは？ ながく つづけて いる しゅみは ある？", "Yes! I've baked cookies since I was little.", "ええ！ ちいさい ころから クッキーを やいて いるのよ。"],
     ]),
     T("Do you like cooking, too?", "あなたも りょうりは すき？", [

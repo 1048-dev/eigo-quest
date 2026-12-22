@@ -7183,7 +7183,7 @@
       "school": {
         "grade": "中3",
         "topic": "I've played the piano since I was five.：あめの ひ、やどの ロビーで、ずっと つづけて いる ことを はなす",
-        "grammar": "I've ～ since I was ～. / I've done ～ since ～. / What have you done for a long time?",
+        "grammar": "I've ～ since I was ～. / I've done ～ since ～. / What's something you've done for a long time?",
         "expressions": [
           {
             "en": "I've played the piano since I was five.",
@@ -7195,12 +7195,12 @@
             "ja": "7さいの ときから からてを して いるよ。"
           },
           {
-            "en": "What have you done for a long time?",
+            "en": "What's something you've done for a long time?",
             "ja": "なにを ながく つづけて いるの？"
           }
         ],
         "testPoints": [
-          "I've played the piano since I was five. で、いつから つづけて いるかを いい、What have you done for a long time? と きける",
+          "I've played the piano since I was five. で、いつから つづけて いるかを いい、What's something you've done for a long time? と きける",
           "since ＋ はじまりの とき（since I was five・since April・since Monday）"
         ]
       },
@@ -7271,14 +7271,14 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, I've lived here for ten years. Granny Capy came to the village ten years ago. Today, it's raining, so we stay inside the Spring Inn. There's an old piano in the lobby. Riko sits down and plays a gentle song. Granny Capy claps her paws. Riko says, I've played the piano since I was five. Say it with me. I've played the piano since I was five. Beautiful! Since tells us the starting point. Riko started at five, and she still plays today. Haru says, I've done karate since I was seven. Kiko loves drawing, and Birimo loves cooking. Granny Capy puts a poster on the lobby wall. Let's read it. \"Rainy Day Show at the Spring Inn! This evening, our guests will share their favorite things. Riko will play the piano. Haru will show some karate moves. Kiko will draw pictures of the springs. Birimo will cook sweet potato soup for everyone. Come to the lobby at six o'clock. Everyone is welcome!\" What will Kiko do? She will draw pictures of the springs. What time does the show start? At six o'clock. Now, phonics. Since I was five. Since is short. Five is strong. Since April. Since kindergarten. Kin-der-gar-ten. Since Monday. Monday is strong. What have you done for a long time? Tell a friend!",
+      "teacherScript": "Hello, everyone! Last time, we said, I've lived here for ten years. Granny Capy came to the village ten years ago. Today, it's raining, so we stay inside the Spring Inn. There's an old piano in the lobby. Riko sits down and plays a gentle song. Granny Capy claps her paws. Riko says, I've played the piano since I was five. Say it with me. I've played the piano since I was five. Beautiful! Since tells us the starting point. Riko started at five, and she still plays today. Haru says, I've done karate since I was seven. Kiko loves drawing, and Birimo loves cooking. Granny Capy puts a poster on the lobby wall. Let's read it. \"Rainy Day Show at the Spring Inn! This evening, our guests will share their favorite things. Riko will play the piano. Haru will show some karate moves. Kiko will draw pictures of the springs. Birimo will cook sweet potato soup for everyone. Come to the lobby at six o'clock. Everyone is welcome!\" What will Kiko do? She will draw pictures of the springs. What time does the show start? At six o'clock. Now, phonics. Since I was five. Since is short. Five is strong. Since April. Since kindergarten. Kin-der-gar-ten. Since Monday. Monday is strong. What's something you've done for a long time? Tell a friend!",
       "conversation": {
         "scene": "A rainy afternoon in the lobby of the Spring Inn",
         "sceneJa": "あめの ひ、いずみの やどの ロビーで すきな ことを はなす",
         "lines": [
           {
             "speaker": "Ms. Emma",
-            "en": "Riko, that was lovely! What have you done for a long time?",
+            "en": "Riko, that was lovely! What's something you've done for a long time?",
             "ja": "リコ、すてきだったわ！ なにを ながく つづけて いるの？"
           },
           {
@@ -7309,11 +7309,11 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが カピーおばあちゃんの やくを するよ。カピーおばあちゃんと、ずっと つづけて いる ことを はなそう。I've ～ since I was ～. を つかおう",
-          "starterEn": "Let's pretend I'm Granny Capy. It's a rainy afternoon. Let's talk in the lobby. What have you done for a long time?",
+          "starterEn": "Let's pretend I'm Granny Capy. It's a rainy afternoon. Let's talk in the lobby. What's something you've done for a long time?",
           "targetExpressions": [
             "I've played the piano since I was five.",
             "I've done karate since I was seven.",
-            "What have you done for a long time?"
+            "What's something you've done for a long time?"
           ]
         },
         "rolePlay": {
@@ -7321,7 +7321,7 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm Granny Capy. It's a rainy afternoon. Let's talk in the lobby. What have you done for a long time?",
+                "en": "Let's pretend I'm Granny Capy. It's a rainy afternoon. Let's talk in the lobby. What's something you've done for a long time?",
                 "ja": "ぼくが カピーおばあちゃんって ことに しよう。あめの ごごね。ロビーで おしゃべり しましょう。あなたが ずっと つづけて いる ことは なに？"
               },
               "answers": [
@@ -7374,7 +7374,7 @@
               },
               "answers": [
                 {
-                  "en": "What have you done for a long time?",
+                  "en": "What's something you've done for a long time?",
                   "ja": "ずっと つづけて いる ことは なに？",
                   "reply": {
                     "en": "Good question! I've cooked since I was little.",
@@ -7457,7 +7457,7 @@
       "recap": {
         "highlightsJa": [
           "I've played the piano since I was five.",
-          "I've done karate since I was seven. / What have you done for a long time?",
+          "I've done karate since I was seven. / What's something you've done for a long time?",
           "since I was five・since April・since kindergarten・since Monday"
         ]
       },
@@ -7482,15 +7482,15 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Say what you've done since you were little. I've played the piano since I was five. Ask, What have you done for a long time?",
+            "say": "Today's goal. Say what you've done since you were little. I've played the piano since I was five. Ask, What's something you've done for a long time?",
             "subtitleJa": "きょうの ゴール。ちいさい ころから ずっと して いる ことを いおう。「5さいの ときから ピアノを ひいて いるの。」 きいて みよう。「ながい あいだ して いる ことは なに？」",
-            "subtitleEn": "Today's goal. Say what you've done since you were little. I've played the piano since I was five. Ask, What have you done for a long time?",
+            "subtitleEn": "Today's goal. Say what you've done since you were little. I've played the piano since I was five. Ask, What's something you've done for a long time?",
             "gesture": "point",
             "slide": {
               "title": "Goal",
               "items": [
                 "I've played the piano since I was five.",
-                "What have you done for a long time?"
+                "What's something you've done for a long time?"
               ],
               "emoji": "🎯"
             }
@@ -7562,14 +7562,14 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "I say, Riko, that was lovely! What have you done for a long time? Riko says, I've played the piano since I was five.",
+            "say": "I say, Riko, that was lovely! What's something you've done for a long time? Riko says, I've played the piano since I was five.",
             "subtitleJa": "わたし「リコちゃん、すてきだった！ ながい あいだ して いる ことは なに？」 リコちゃん「5さいの ときから ピアノを ひいて いるの。」",
-            "subtitleEn": "I say, Riko, that was lovely! What have you done for a long time? Riko says, I've played the piano since I was five.",
+            "subtitleEn": "I say, Riko, that was lovely! What's something you've done for a long time? Riko says, I've played the piano since I was five.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
               "items": [
-                "Riko, that was lovely! What have you done for a long time?",
+                "Riko, that was lovely! What's something you've done for a long time?",
                 "I've played the piano since I was five."
               ],
               "emoji": "🎹"
@@ -7602,7 +7602,7 @@
             "slide": {
               "title": "Point",
               "items": [
-                "I've ～ since I was ～. / I've done ～ since ～. / What have you done for a long time?"
+                "I've ～ since I was ～. / I've done ～ since ～. / What's something you've done for a long time?"
               ],
               "emoji": "💡"
             }
@@ -7733,14 +7733,14 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "What have you done for a long time?",
+            "say": "What's something you've done for a long time?",
             "subtitleJa": "「ながい あいだ して いる ことは なに？」",
-            "subtitleEn": "What have you done for a long time?",
+            "subtitleEn": "What's something you've done for a long time?",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
               "items": [
-                "What have you done for a long time?"
+                "What's something you've done for a long time?"
               ],
               "emoji": "🎤"
             },
@@ -7749,14 +7749,14 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Your turn! What have you done for a long time? I've drawn pictures since I was six!",
+            "say": "Your turn! What's something you've done for a long time? I've drawn pictures since I was six!",
             "subtitleJa": "あなたの ばん！ ながい あいだ して いる ことは なに？「6さいの ときから えを かいて いるよ！」",
-            "subtitleEn": "Your turn! What have you done for a long time? I've drawn pictures since I was six!",
+            "subtitleEn": "Your turn! What's something you've done for a long time? I've drawn pictures since I was six!",
             "gesture": "open_hands",
             "slide": {
               "title": "Say it!",
               "items": [
-                "I've played the piano since I was five."
+                "I've drawn pictures since I was six!"
               ],
               "emoji": "🎤"
             },
@@ -7797,16 +7797,16 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Great job! You can say, I've played the piano since I was five. You can ask, What have you done for a long time? Next, go and talk with Birimo! See you!",
+            "say": "Great job! You can say, I've played the piano since I was five. You can ask, What's something you've done for a long time? Next, go and talk with Birimo! See you!",
             "subtitleJa": "よく できました！「5さいの ときから ピアノを ひいて いるの。」と いえるね。「ながい あいだ して いる ことは なに？」と きけるね。このあと ビリモと おはなし してね！ バイバイ！",
-            "subtitleEn": "Great job! You can say, I've played the piano since I was five. You can ask, What have you done for a long time? Next, go and talk with Birimo! See you!",
+            "subtitleEn": "Great job! You can say, I've played the piano since I was five. You can ask, What's something you've done for a long time? Next, go and talk with Birimo! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
               "items": [
                 "I've played the piano since I was five.",
                 "I've done karate since I was seven.",
-                "What have you done for a long time?"
+                "What's something you've done for a long time?"
               ],
               "emoji": "🌟"
             }

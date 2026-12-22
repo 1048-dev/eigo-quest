@@ -714,7 +714,7 @@ export const WORLD_28: LessonRolePlay[] = [
 
   L(839, "kiko", [
     T("Let's pretend I'm Iris. Hello! What's that in the box?", "わたしが イリスって ことに しよう。こんにちは！ はこの なかの それは なに？", [
-      ["It's mochi. Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet.", "おもちだよ。おもちは おこめの おかしの いっしゅ。やわらかくて あまいから、きっと きにいるよ。", "Soft and sweet? Yum!", "やわらかくて あまい？ おいしそう！"],
+      ["It's mochi. Mochi is a kind of rice cake. I think you'll love it because it's soft and chewy.", "おもちだよ。おもちは おこめで できた たべもの。やわらかくて もちもち だから、きっと きにいるよ。", "Soft and chewy? Yum!", "やわらかくて もちもち？ おいしそう！"],
       ["It's a gift for you! It's Japanese mochi.", "あなたへの プレゼント！ にほんの おもちだよ。", "A gift for me? Thank you!", "わたしに プレゼント？ ありがとう！"],
     ]),
     T("When do people eat mochi?", "おもちは いつ たべるの？", [

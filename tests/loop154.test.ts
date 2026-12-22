@@ -135,7 +135,10 @@ describe("9. ないよう", () => {
     expect(lessons.get(135)!.teacher.segments[4].say).toContain("まんなかの おとと おわりの おとが ちがうね");
   });
   it("L1127: 説得された ともだちは「いく かちが あった？」と きかない", () => {
-    expect(lessons.get(1127)!.conversation!.rolePlay!.turns[3].partner.en).toContain("You were right. How do you feel?");
+    // ループ 161: 「How do you feel?」→「Totally!」が あわない ので「It was so worth it! Don't you think?」に
+    const p = lessons.get(1127)!.conversation!.rolePlay!.turns[3].partner.en;
+    expect(p).toContain("You were right.");
+    expect(p).not.toContain("Was it worth it?");
   });
   it("L210: ひとを しょうかい するのは「こちらは」", () => {
     for (const a of lessons.get(210)!.conversation!.rolePlay!.turns[4].answers) expect(a.ja.startsWith("こちらは ")).toBe(true);
