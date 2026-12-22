@@ -105,7 +105,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
         </p>
       ) : (
       <label className="block">
-        <span className="text-xs font-bold text-[var(--ink-2)]">{supported ? "きこえた ことば（なおしても いいよ）" : "マイクが つかえないので、英語で 入力してね"}</span>
+        <span className="text-xs font-bold text-[var(--ink-2)]">{supported ? "きこえた ことば（なおしても いいよ）" : k("マイクが つかえないので、英語で 入力してね", "マイクが つかえないので、えいごで にゅうりょく してね")}</span>
         <textarea
           lang="en"
           value={value}
@@ -116,7 +116,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
           autoComplete="off"
           spellCheck={false}
           className="mt-1 w-full rounded-xl border border-[var(--gold)]/40 bg-black/30 p-2 text-base"
-          placeholder={supported ? "🎤 で 話すと ここに 出るよ" : "I like ..."}
+          placeholder={supported ? k("🎤 で 話すと ここに 出るよ", "🎤 で はなすと ここに でるよ") : "I like ..."}
         />
         <KeyboardHint text={value} />
       </label>

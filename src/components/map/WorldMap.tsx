@@ -16,7 +16,7 @@ import { MonsterArt } from "@/components/characters/MonsterArt";
 import { BirimoArt } from "@/components/characters/CharacterArt";
 import { pickCurrent } from "@/lib/domain/progression";
 import { worldNameFor } from "@/lib/game/worlds";
-import { useK, useKanaMode } from "@/lib/kana/KanaMode";
+import { useK } from "@/lib/kana/KanaMode";
 import { worldSrc } from "@/lib/art/renderedArt";
 import { scrollBehavior } from "@/lib/device/motion";
 import { AncientTree, At, Crystals, Fern, Fog, Motes, TempleGate } from "@/components/scene/CinematicScenery";
@@ -342,7 +342,6 @@ export function WorldMap({ nodes, autoScroll = true, dayDone = false }: { nodes:
 
 function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll, nextLesson }: { nodes: StageNode[]; current: StageNode | null; scrollKey: unknown; autoScroll: boolean; nextLesson: boolean }) {
   const router = useRouter();
-  const kana = useKanaMode();
   const k = useK();
   const artNear = useContext(MapArtNear);
   const currentRef = useRef<SVGGElement>(null);

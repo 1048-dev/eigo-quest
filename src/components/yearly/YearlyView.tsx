@@ -169,7 +169,8 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
                   <span className="block font-black">{SECTION[s].icon} {SECTION[s].ja}</span>
                   <span className="block text-xs text-[var(--ink-2)]">
                     {/* 改善ループ 125: 「（🔊で／きける）」と かっこの 中で 切れた → かっこは ひとかたまり */}
-                    {keepParens(s === "listening" ? `${test.listening.length}もん・${spec.formatJa.listening}` : s === "reading" ? `${test.reading.length}もん・${spec.formatJa.reading}` : s === "speaking" ? spec.formatJa.speaking : spec.formatJa.writing)}
+                    {/* 改善ループ 128: ステージ2 からの「絵の 説明」「意見文」なども 学年の 漢字（k）。まえは どの 子にも 漢字の まま */}
+                    {keepParens(s === "listening" ? `${test.listening.length}もん・${k(spec.formatJa.listening, spec.formatKana.listening)}` : s === "reading" ? `${test.reading.length}もん・${k(spec.formatJa.reading, spec.formatKana.reading)}` : k(spec.formatJa[s], spec.formatKana[s]))}
                   </span>
                 </li>
               ))}

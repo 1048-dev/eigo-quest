@@ -879,6 +879,8 @@ export const ChildSkillsSchema = z.object({
   /** 改善ループ 31: おぼえた たんごの 日ごとの 合計（へらない） */
   wordHistory: safeArray(z.object({ date: z.string(), total: num(0) })),
   weakest: safeArray(z.string()),
+  /** 改善ループ 128: まだ 1回も きかれて いない 力（「0%」の かわりに「まだ」。1・2年の 筆記 など） */
+  untried: safeArray(SKILL),
 });
 export type ChildSkills = z.output<typeof ChildSkillsSchema>;
 

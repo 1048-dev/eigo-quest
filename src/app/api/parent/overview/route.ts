@@ -23,6 +23,8 @@ export const GET = withAuthApi("parent-overview", async (req) => {
         scores: d.scores,
         wordHistory: learnedHistory(words, localDate(new Date())),
         weakest: d.weakest.flatMap((w) => (w ? [w.text] : [])),
+        // 改善ループ 128: まだ 1回も きかれて いない 力（子どもの 画面〈ループ 127〉と おなじ）
+        untried: d.untried ?? [],
       },
     });
   }

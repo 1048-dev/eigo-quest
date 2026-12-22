@@ -94,7 +94,13 @@ export function KanaModeProvider({ children, fixed }: { children: ReactNode; fix
   }, [load, path]);
 
   useEffect(() => {
-    const on = () => void load();
+    // 改善ループ 128: 子どもが かわった（きょうだいを えらびなおした・ログアウト）→ まえの 子の 値（5年の 漢字）を つかわない。
+    // こたえが くるまで かな（1・2年の きまりを やぶらない がわ）。まえは 1年の 子に まえの 子の 漢字の 画面が 出て いた
+    const on = () => {
+      try { window.localStorage.removeItem(STORE_KEY); } catch { /* つかえない */ }
+      setValue((prev) => (sameValue(prev, DEFAULT) ? prev : DEFAULT));
+      void load();
+    };
     window.addEventListener(ACCOUNT_EVENT, on);
     return () => window.removeEventListener(ACCOUNT_EVENT, on);
   }, [load]);

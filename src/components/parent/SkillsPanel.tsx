@@ -31,13 +31,16 @@ export function SkillsPanel({ childId, guard }: { childId: string; guard: Guard 
 
   if (error) return <div className="mt-2"><FormMessage error={error} /></div>;
   if (!skills) return <p className="mt-2 text-center text-xs text-[var(--ink-2)]" role="status">読み込み中…</p>;
+  const untried = new Set(skills.untried);
   return (
     <div className="mt-2 rounded-xl border border-[var(--sky)]/40 bg-black/25 p-3" data-testid="skills-panel">
       <p className="text-center text-xs text-[var(--ink-2)]">習ったことを、いま思い出せる度合いです。新しいことばが増えると、一時的に下がります。復習すると、また上がります。{UNASKED_NOTE_JA}</p>
       <MasteryRadar axes={SKILLS.map((s) => ({ key: s, label: LABEL[s], value: skills.scores[s] }))} />
       <dl className="grid grid-cols-3 gap-x-2 gap-y-1 text-center text-xs">
-        {SKILLS.map((s) => <div key={s}><dt className="text-[var(--ink-2)]">{LABEL[s]}</dt><dd className="font-black tabular-nums">{skills.scores[s]}%</dd></div>)}
+        {/* 改善ループ 128: まだ 1回も 出題されて いない 力は「0%」で なく「まだ」（1・2年の 筆記は ずっと 0% に 見えて いた） */}
+        {SKILLS.map((s) => <div key={s}><dt className="text-[var(--ink-2)]">{LABEL[s]}</dt><dd className="font-black tabular-nums" data-testid={`parent-skill-${s}`}>{untried.has(s) ? <span className="text-[var(--ink-2)]">まだ</span> : `${skills.scores[s]}%`}</dd></div>)}
       </dl>
+      {untried.size > 0 && <p className="mt-1 text-center text-xs text-[var(--ink-2)]" data-testid="parent-skill-untried">「まだ」は、まだ その力の問題が出ていない項目です。</p>}
       <h4 className="mt-3 text-sm font-black">おぼえた たんごの推移{skills.wordHistory.length > 0 && <span className="ml-1 text-xs text-[var(--ok)]">いま {skills.wordHistory.at(-1)!.total}こ</span>}</h4>
       <TrendLine points={skills.wordHistory.map((h) => ({ date: h.date, value: h.total }))} max={Math.max(1, skills.wordHistory.at(-1)?.total ?? 1)} unit="こ" label="おぼえた たんごの推移" />
       {skills.weakest.length > 0 && (

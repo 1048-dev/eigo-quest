@@ -6,6 +6,7 @@ import { hasJapanese, KEYBOARD_HINT_JA } from "@/lib/grading/localGrader";
 import { englishWords } from "@/lib/yearly/scoring";
 import { speakItem } from "@/lib/speech/tts";
 import type { WritingTask } from "@/lib/yearly/types";
+import { useK } from "@/lib/kana/KanaMode";
 
 /** ステージ1 の ことばの 選択肢: 3つの 絵の こたえ ぜんぶ（絵ごとに ならびを ずらす。きまった じゅんばん） */
 export function wordOptions(task: WritingTask, i: number): string[] {
@@ -28,6 +29,7 @@ export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
   /** run19: ステージ1 は タイプしない（🔊で えらぶ） */
   stage?: number;
 }) {
+  const k = useK();
   const count = englishWords(text).length;
   const soundPick = stage === 1 && task.kind === "words" && (task.items ?? []).length >= 2;
   return (
@@ -102,7 +104,8 @@ export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
           />
           <KeyboardHint text={text} />
           <span className="mt-1 block text-right text-xs font-bold text-[var(--ink-2)] tabular-nums">
-            {count} 語{task.minWords ? `（めやす ${task.minWords}〜${task.maxWords} 語）` : ""}
+            {/* 改善ループ 128: 「語」も 学年の 漢字（1・2年は「ご」） */}
+            {count} {k("語", "ご")}{task.minWords ? `（めやす ${task.minWords}〜${task.maxWords} ${k("語", "ご")}）` : ""}
           </span>
         </label>
       )}

@@ -14,7 +14,7 @@ import { AwayCard } from "@/components/common/AwayCard";
 import { hasAccountMark } from "@/lib/auth/accountMark";
 import { readLocalProgress } from "@/lib/offline/localProgress";
 import { MapResponseSchema } from "@/lib/api/contracts";
-import { useK, useKanaMode } from "@/lib/kana/KanaMode";
+import { useK } from "@/lib/kana/KanaMode";
 import { worldNameFor } from "@/lib/game/worlds";
 import { emojiFit, loadStickers, toSticker, type Sticker } from "@/lib/game/stickers";
 import { speak, stopSpeech } from "@/lib/speech/tts";
@@ -25,7 +25,6 @@ const PER_WORLD = 30;
 const SHOW_WORLDS = 3;
 
 export default function StickersPage() {
-  const kana = useKanaMode();
   const k = useK();
   const [cleared, setCleared] = useState<Set<number> | null>(null);
   const [offline, setOffline] = useState(false);
