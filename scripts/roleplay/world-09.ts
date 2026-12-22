@@ -48,7 +48,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["My favorite sport is 〇〇.", "いちばん すきな スポーツは 〇〇。", "Oh, nice!", "いいね！"],
     ]),
     T("OK, now you ask me!", "じゃあ、こんどは きみが きいてみて！", [
-      ["What's your favorite animal?", "いちばん すきな どうぶつは？", "My favorite animal is the rabbit! So fluffy!", "いちばん すきな どうぶつは うさぎ！ ふわふわ！"],
+      ["What's your favorite animal?", "いちばん すきな どうぶつは？", "My favorite animal is the panda! So cute!", "いちばん すきな どうぶつは パンダ！ かわいい！"],
       ["What's your favorite fruit?", "いちばん すきな くだものは？", "My favorite fruit is strawberries!", "いちばん すきな くだものは いちご！"],
     ]),
     T("Look, the stars are coming out! What's your favorite season?", "みて、ほしが でてきた！ いちばん すきな きせつは？", [
@@ -63,7 +63,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["Hi, Kiki! Please call me 〇〇.", "こんにちは、キキ！ 〇〇 って よんでね。", "OK! Nice to meet you!", "うん！ よろしくね！"],
       ["Please call me 〇〇.", "〇〇 って よんでね。", "Got it! Nice to meet you!", "わかった！ よろしくね！"],
     ]),
-    T("My birthday is March third. When is your birthday?", "わたしの たんじょうびは 3がつ みっか。きみの たんじょうびは いつ？", [
+    T("My birthday is December 8th. When is your birthday?", "わたしの たんじょうびは 12がつ ようか。きみの たんじょうびは いつ？", [
       ["My birthday is May 5th.", "たんじょうびは 5がつ いつか。", "Children's Day! Nice!", "こどもの ひ！ いいね！"],
       ["My birthday is in winter.", "たんじょうびは ふゆだよ。", "A winter birthday! Cool!", "ふゆの たんじょうび！ すてき！"],
       ["It's a secret!", "ひみつ！", "OK! That's fine!", "うん！ だいじょうぶ！"],
@@ -104,7 +104,7 @@ export const WORLD_09: LessonRolePlay[] = [
     ]),
     T("Ask me one more!", "もう ひとつ きいて！", [
       ["What's your favorite color?", "いちばん すきな いろは？", "My favorite color is sky blue!", "いちばん すきな いろは そらいろ！"],
-      ["What's your favorite food?", "いちばん すきな たべものは？", "My favorite food is cotton candy! It's fluffy!", "いちばん すきな たべものは わたあめ！ ふわふわ！"],
+      ["What's your favorite food?", "いちばん すきな たべものは？", "My favorite food is bread! It's soft and warm!", "いちばん すきな たべものは パン！ ふわふわで あったかい！"],
     ]),
   ], ["That was a fun quiz!", "たのしい クイズだったね！"]),
 

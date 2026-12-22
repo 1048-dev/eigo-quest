@@ -394,7 +394,7 @@ export const WORLD_11: LessonRolePlay[] = [
       ["Because it looks fun!", "たのしそう だから！", "Yes! It does!", "うん！ たのしそう！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
-      ["What club do you want to join?", "なにぶに はいりたい？", "I want to join the basketball team!", "ぼくは バスケットボールぶに はいりたい！"],
+      ["What club do you want to join?", "なにぶに はいりたい？", "I want to join the soccer team!", "ぼくは サッカーぶに はいりたい！"],
       ["Will you join the soccer team?", "サッカーぶに はいるの？", "No. I want to play basketball!", "ううん。ぼくは バスケットボールが したい！"],
     ]),
     T("Look at this player. He's so tall! Do you like basketball?", "この せんしゅを みて。すごく せが たかい！ きみは バスケットボール すき？", [
@@ -726,8 +726,8 @@ export const WORLD_11: LessonRolePlay[] = [
       ["I want to be 〇〇.", "〇〇 に なりたい。", "That's a great dream!", "すてきな ゆめだね！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
-      ["What do you want to be?", "しょうらい なにに なりたい？", "I want to be a basketball player!", "ぼくは バスケットボールの せんしゅに なりたい！"],
-      ["What club do you want to join?", "なにぶに はいりたい？", "I want to join the basketball team!", "ぼくは バスケットボールぶに はいりたい！"],
+      ["What do you want to be?", "しょうらい なにに なりたい？", "I want to be a soccer player!", "ぼくは サッカーせんしゅに なりたい！"],
+      ["What club do you want to join?", "なにぶに はいりたい？", "I want to join the soccer team!", "ぼくは サッカーぶに はいりたい！"],
     ]),
     T("This was a great walk. Anything to say to your friends?", "すてきな さんぽ だったね。ともだちに なにか いいたい ことは ある？", [
       ["Thank you for being kind to me.", "やさしく して くれて ありがとう。", "You're kind, too!", "きみも やさしいよ！"],

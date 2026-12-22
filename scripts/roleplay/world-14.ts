@@ -582,7 +582,7 @@ export const WORLD_14: LessonRolePlay[] = [
     ]),
     T("What makes you strong?", "なにを たべると つよく なる？", [
       ["Fish makes you strong!", "さかなで つよく なるよ！", "Yes! Kiko will be happy!", "そう！ キコが よろこぶね！"],
-      ["Eggs are good for you!", "たまごは からだに いいよ！", "Yes! Eggs are yummy, too.", "そう！ たまごも おいしいよね。"],
+      ["Eggs are good for you!", "たまごは からだに いいよ！", "Yes! Eggs are good for lots of people.", "うん！ たまごは みんなの からだに いいよね。"],
     ]),
     T("Can we put in some cake?", "ケーキも いれて いい？", [
       ["Yes, just a little. Don't eat too many sweets!", "うん、すこしだけね。あまい ものを たべすぎないで！", "OK! One small piece!", "わかった！ ちいさいのを 1つ！"],

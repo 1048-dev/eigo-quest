@@ -453,7 +453,7 @@
       "title": "A Birthday Present",
       "titleJa": "たんじょうびの プレゼント",
       "lines": [
-        { "en": "Riko's birthday is in July.", "ja": "リコの たんじょうびは 7がつです。" },
+        { "en": "Riko's birthday is in June.", "ja": "リコの たんじょうびは 6がつです。" },
         { "en": "Haru wants to give her a present.", "ja": "ハルは リコに プレゼントを あげたいと おもっています。" },
         { "en": "\"What can Riko do?\" he thinks.", "ja": "「リコは なにが できるかな？」と かんがえます。" },
         { "en": "\"She can swim well. She can play the piano. She can draw cute animals.\"", "ja": "「およぐのが じょうず。ピアノが ひける。かわいい どうぶつの えが かける。」" },
@@ -575,23 +575,23 @@
       "titleJa": "わたしの ゆめ",
       "lines": [
         { "en": "Ms. Emma asks, \"What do you want to be?\"", "ja": "エマせんせいが ききます。「しょうらい なにに なりたい？」" },
-        { "en": "Haru says, \"I want to be a pilot. I want to fly around the world.\"", "ja": "ハル「パイロットに なりたい。せかいじゅうを とびたいんだ。」" },
-        { "en": "Riko says, \"I want to be a vet. I love animals.\"", "ja": "リコ「じゅういに なりたい。どうぶつが だいすきなの。」" },
-        { "en": "Kiko says, \"I want to be a writer. I like making stories.\"", "ja": "キコ「さっかに なりたい。おはなしを つくるのが すきなの。」" },
+        { "en": "Haru says, \"I want to be a soccer player. I want to score lots of goals.\"", "ja": "ハル「サッカーせんしゅに なりたい。ゴールを たくさん きめたいんだ。」" },
+        { "en": "Riko says, \"I want to be a teacher. I want to teach children.\"", "ja": "リコ「せんせいに なりたい。こどもたちに おしえたいの。」" },
+        { "en": "Kiko says, \"I want to be a singer. I love music.\"", "ja": "キコ「かしゅに なりたい。おんがくが だいすきなの。」" },
         { "en": "Birimo thinks and thinks.", "ja": "ビリモは かんがえて かんがえます。" },
-        { "en": "\"I want to be... a teacher like Ms. Emma!\"", "ja": "「ぼくは……エマせんせいみたいな せんせいに なりたい！」" },
+        { "en": "\"I want to be... a baker!\"", "ja": "「ぼくは……パンやさんに なりたい！」" },
         { "en": "Ms. Emma smiles. \"Why?\"", "ja": "エマせんせいは にっこり。「どうして？」" },
-        { "en": "\"Because English is fun! I want to share it!\"", "ja": "「えいごは たのしいから！ みんなに つたえたいんだ！」" }
+        { "en": "\"Because I love bread! I want to share it!\"", "ja": "「パンが だいすきだから！ みんなに わけたいんだ！」" }
       ],
       "words": [
-        { "en": "pilot", "ja": "パイロット" },
-        { "en": "vet", "ja": "じゅうい" },
+        { "en": "soccer player", "ja": "サッカーせんしゅ" },
+        { "en": "singer", "ja": "かしゅ" },
         { "en": "because", "ja": "〜だから" }
       ],
       "questions": [
-        { "q": "What does Haru want to be?", "qJa": "ハルは なにに なりたい？", "choices": ["a vet", "a pilot", "a writer"], "answer": 1 },
-        { "q": "Why does Riko want to be a vet?", "qJa": "リコは どうして じゅういに なりたい？", "choices": ["She loves animals.", "She likes flying.", "She likes stories."], "answer": 0 },
-        { "q": "What does Birimo want to be?", "qJa": "ビリモは なにに なりたい？", "choices": ["a pilot", "a writer", "a teacher"], "answer": 2 }
+        { "q": "What does Haru want to be?", "qJa": "ハルは なにに なりたい？", "choices": ["a singer", "a soccer player", "a baker"], "answer": 1 },
+        { "q": "Why does Riko want to be a teacher?", "qJa": "リコは どうして せんせいに なりたい？", "choices": ["She wants to teach children.", "She likes flying.", "She loves bread."], "answer": 0 },
+        { "q": "What does Birimo want to be?", "qJa": "ビリモは なにに なりたい？", "choices": ["a soccer player", "a singer", "a baker"], "answer": 2 }
       ]
     }
   ]

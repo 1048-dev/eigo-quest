@@ -4710,13 +4710,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Being nervous is normal. Look, Kiko's rain cloud is getting smaller!",
-            "subtitleJa": "こたえは A！ きんちょう するのは ふつうの こと。見て、キコちゃんの 雨雲が 小さく なって きたよ！",
-            "subtitleEn": "It's A! Being nervous is normal. Look, Kiko's rain cloud is getting smaller!",
+            "say": "It's A! One mistake doesn't stop the music. And being nervous is normal. Look, Kiko's rain cloud is getting smaller!",
+            "subtitleJa": "こたえは A！ まちがいが 1つ あっても 音楽は とまらない。それに、きんちょう するのは ふつうの こと。見て、キコちゃんの 雨雲が 小さく なって きたよ！",
+            "subtitleEn": "It's A! One mistake doesn't stop the music. And being nervous is normal. Look, Kiko's rain cloud is getting smaller!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "One mistake doesn't stop the music.",
                 "Being nervous is normal."
               ],
               "emoji": "🎉"
@@ -15951,8 +15952,8 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "quote",
-                "headline"
+                "the exact words someone said",
+                "the big title at the top"
               ],
               "emoji": "❓"
             },

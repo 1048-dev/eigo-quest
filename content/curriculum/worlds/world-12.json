@@ -13070,8 +13070,8 @@
                   "en": "What is your favorite food?",
                   "ja": "いちばん すきな たべものは なに？",
                   "reply": {
-                    "en": "My favorite food is strawberries!",
-                    "ja": "いちばん すきな たべものは いちご！"
+                    "en": "I love fish! And strawberries, too!",
+                    "ja": "さかなが だいすき！ いちごも！"
                   }
                 }
               ]
@@ -14197,16 +14197,16 @@
         "lines": [
           {
             "speaker": "Riko",
-            "en": "Why do you like winter, Haru?",
-            "ja": "ハル、どうして ふゆが すきなの？"
+            "en": "Why do you like winter, Kiko?",
+            "ja": "キコ、どうして ふゆが すきなの？"
           },
           {
-            "speaker": "Haru",
+            "speaker": "Kiko",
             "en": "Because I can ski and play in the snow!",
             "ja": "スキーが できるし、ゆきで あそべるから！"
           },
           {
-            "speaker": "Kiko",
+            "speaker": "Haru",
             "en": "How do you go to school, Riko?",
             "ja": "リコは どうやって がっこうへ いくの？"
           },
@@ -14298,16 +14298,16 @@
             },
             {
               "partner": {
-                "en": "Winter is my favorite season! Now you ask me!",
-                "ja": "ふゆは ぼくの いちばん すきな きせつ！ こんどは きみが きいてみて！"
+                "en": "Summer is my favorite season! Now you ask me!",
+                "ja": "なつは ぼくの いちばん すきな きせつ！ こんどは きみが きいてみて！"
               },
               "answers": [
                 {
-                  "en": "Why do you like winter?",
-                  "ja": "どうして ふゆが すきなの？",
+                  "en": "Why do you like summer?",
+                  "ja": "どうして なつが すきなの？",
                   "reply": {
-                    "en": "Because I can play in the snow!",
-                    "ja": "ゆきで あそべるから！"
+                    "en": "Because I can swim in the sea!",
+                    "ja": "うみで およげるから！"
                   }
                 },
                 {
@@ -14482,14 +14482,14 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Riko asks, Why do you like winter, Haru? Haru grins. Because I can ski and play in the snow! Then Kiko asks, How do you go to school, Riko? Riko says, I walk with my friends.",
-            "subtitleJa": "リコちゃん「ハル、どうして ふゆが すきなの？」 ハルくんは にやり。「スキーが できるし、ゆきで あそべるから！」 つぎに キコちゃん「リコは どうやって がっこうへ いくの？」 リコちゃん「ともだちと あるいて いくよ。」",
-            "subtitleEn": "Riko asks, Why do you like winter, Haru? Haru grins. Because I can ski and play in the snow! Then Kiko asks, How do you go to school, Riko? Riko says, I walk with my friends.",
+            "say": "Riko asks, Why do you like winter, Kiko? Kiko grins. Because I can ski and play in the snow! Then Haru asks, How do you go to school, Riko? Riko says, I walk with my friends.",
+            "subtitleJa": "リコちゃん「キコ、どうして ふゆが すきなの？」 キコちゃんは にっこり。「スキーが できるし、ゆきで あそべるから！」 つぎに ハルくん「リコは どうやって がっこうへ いくの？」 リコちゃん「ともだちと あるいて いくよ。」",
+            "subtitleEn": "Riko asks, Why do you like winter, Kiko? Kiko grins. Because I can ski and play in the snow! Then Haru asks, How do you go to school, Riko? Riko says, I walk with my friends.",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "Why do you like winter, Haru?",
+                "Why do you like winter, Kiko?",
                 "Because I can ski and play in the snow!",
                 "How do you go to school, Riko?",
                 "I walk with my friends."

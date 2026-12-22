@@ -515,7 +515,7 @@ export const WORLD_12: LessonRolePlay[] = [
     ]),
     T("Now you interview me! Ask me a question!", "こんどは きみが わたしに インタビューして！ しつもんして！", [
       ["Who is your hero?", "きみの ヒーローは だれ？", "My hero is my grandma. She is so kind!", "わたしの ヒーローは おばあちゃん。とても やさしいの！"],
-      ["What is your favorite food?", "いちばん すきな たべものは なに？", "My favorite food is strawberries!", "いちばん すきな たべものは いちご！"],
+      ["What is your favorite food?", "いちばん すきな たべものは なに？", "I love fish! And strawberries, too!", "さかなが だいすき！ いちごも！"],
     ]),
     T("Good question! One more, please!", "いい しつもん！ もう ひとつ どうぞ！", [
       ["What is your favorite color?", "いちばん すきな いろは なに？", "My favorite color is pink!", "いちばん すきな いろは ピンク！"],
@@ -557,8 +557,8 @@ export const WORLD_12: LessonRolePlay[] = [
       ["Because I can swim in the sea.", "うみで およげるから。", "Swimming is fun!", "およぐのって たのしいよね！"],
       ["Because I can see flowers.", "はなが みられるから。", "Flowers are so pretty!", "はなって きれいだよね！"],
     ]),
-    T("Winter is my favorite season! Now you ask me!", "ふゆは ぼくの いちばん すきな きせつ！ こんどは きみが きいてみて！", [
-      ["Why do you like winter?", "どうして ふゆが すきなの？", "Because I can play in the snow!", "ゆきで あそべるから！"],
+    T("Summer is my favorite season! Now you ask me!", "なつは ぼくの いちばん すきな きせつ！ こんどは きみが きいてみて！", [
+      ["Why do you like summer?", "どうして なつが すきなの？", "Because I can swim in the sea!", "うみで およげるから！"],
       ["Why do you like soccer?", "どうして サッカーが すきなの？", "Because I can run with my friends!", "ともだちと はしれるから！"],
     ]),
     T("How do you go to school?", "どうやって がっこうへ いく？", [

@@ -4365,13 +4365,13 @@
         "lines": [
           {
             "speaker": "Kiko",
-            "en": "My birthday is July 3rd.",
-            "ja": "わたしの たんじょうびは 7がつ みっか。"
+            "en": "My birthday is December 8th.",
+            "ja": "わたしの たんじょうびは 12がつ ようか。"
           },
           {
             "speaker": "Haru",
-            "en": "July 3rd? My birthday is May 5th. I'm first!",
-            "ja": "7がつ みっか？ぼくは 5がつ いつか。ぼくが さき！"
+            "en": "December 8th? My birthday is May 5th. I'm first!",
+            "ja": "12がつ ようか？ぼくは 5がつ いつか。ぼくが さき！"
           },
           {
             "speaker": "Riko",
@@ -4613,15 +4613,15 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "The game starts! Kiko says, My birthday is July 3rd. Haru says, July 3rd? My birthday is May 5th. I'm first! 5がつは 7がつより さき だね。",
-            "subtitleJa": "ゲーム スタート！ キコちゃん「わたしの たんじょうびは 7がつ みっか。」 ハルくん「7がつ みっか？ぼくは 5がつ いつか。ぼくが さき！」 5がつは 7がつより さき だね。",
-            "subtitleEn": "The game starts! Kiko says, My birthday is July 3rd. Haru says, July 3rd? My birthday is May 5th. I'm first!",
+            "say": "The game starts! Kiko says, My birthday is December 8th. Haru says, December 8th? My birthday is May 5th. I'm first! 5がつは 12がつより さき だね。",
+            "subtitleJa": "ゲーム スタート！ キコちゃん「わたしの たんじょうびは 12がつ ようか。」 ハルくん「12がつ ようか？ぼくは 5がつ いつか。ぼくが さき！」 5がつは 12がつより さき だね。",
+            "subtitleEn": "The game starts! Kiko says, My birthday is December 8th. Haru says, December 8th? My birthday is May 5th. I'm first!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "My birthday is July 3rd.",
-                "July 3rd? My birthday is May 5th. I'm first!"
+                "My birthday is December 8th.",
+                "December 8th? My birthday is May 5th. I'm first!"
               ],
               "emoji": "🏞️"
             }
@@ -9242,11 +9242,11 @@
         "lines": [
           {
             "speaker": "Riko",
-            "en": "Can you swim, Kiko?",
-            "ja": "キコ、およげる？"
+            "en": "Can you swim, Birimo?",
+            "ja": "ビリモ、およげる？"
           },
           {
-            "speaker": "Kiko",
+            "speaker": "Birimo",
             "en": "No, I can't. But I can row a boat!",
             "ja": "ううん、およげない。でも ボートは こげる！"
           },
@@ -9261,9 +9261,9 @@
             "ja": "うん、およげる。はやく およげるよ！"
           },
           {
-            "speaker": "Birimo",
-            "en": "I can float! Look!",
-            "ja": "ぼくは うかべる！みて！"
+            "speaker": "Kiko",
+            "en": "I can swim, too! Splash!",
+            "ja": "わたしも およげるよ！ バシャッ！"
           }
         ],
         "aiTask": {
@@ -9488,14 +9488,14 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Riko asks, Can you swim, Kiko? Kiko says, No, I can't. But I can row a boat! Nice! キコちゃんは できる ことを いったね。",
-            "subtitleJa": "リコちゃん「キコ、およげる？」 キコちゃん「ううん、およげない。でも ボートは こげる！」 いいね！ キコちゃんは できる ことを いったね。",
-            "subtitleEn": "Riko asks, Can you swim, Kiko? Kiko says, No, I can't. But I can row a boat! Nice!",
+            "say": "Riko asks, Can you swim, Birimo? Birimo says, No, I can't. But I can row a boat! Nice! ビリモは できる ことを いったね。",
+            "subtitleJa": "リコちゃん「ビリモ、およげる？」 ビリモ「ううん、およげない。でも ボートは こげる！」 いいね！ ビリモは できる ことを いったね。",
+            "subtitleEn": "Riko asks, Can you swim, Birimo? Birimo says, No, I can't. But I can row a boat! Nice!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "Can you swim, Kiko?",
+                "Can you swim, Birimo?",
                 "No, I can't. But I can row a boat!"
               ],
               "emoji": "🚣"
@@ -9504,16 +9504,16 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Haru asks, Can you swim, Riko? Riko says, Yes, I can. I can swim fast! And Birimo says, I can float! Look! ビリモは ぷかぷか。",
-            "subtitleJa": "ハルくん「リコは およげる？」 リコちゃん「うん、およげる。はやく およげるよ！」 そして ビリモ「ぼくは うかべる！ みて！」 ビリモは ぷかぷか。",
-            "subtitleEn": "Haru asks, Can you swim, Riko? Riko says, Yes, I can. I can swim fast! And Birimo says, I can float! Look!",
+            "say": "Haru asks, Can you swim, Riko? Riko says, Yes, I can. I can swim fast! And Kiko says, I can swim, too! Splash! キコちゃんも およげるね。",
+            "subtitleJa": "ハルくん「リコは およげる？」 リコちゃん「うん、およげる。はやく およげるよ！」 そして キコちゃん「わたしも およげるよ！ バシャッ！」 キコちゃんも およげるね。",
+            "subtitleEn": "Haru asks, Can you swim, Riko? Riko says, Yes, I can. I can swim fast! And Kiko says, I can swim, too! Splash!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
                 "Can you swim, Riko?",
                 "Yes, I can. I can swim fast!",
-                "I can float! Look!"
+                "I can swim, too! Splash!"
               ],
               "emoji": "🏊"
             }
@@ -9692,9 +9692,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz time! Kiko can't swim, but she can row a boat. What does Kiko say? A, Yes, I can. Or B, No, I can't. But I can row a boat! どっちかな？",
-            "subtitleJa": "クイズ！ キコちゃんは およげないけど、ボートは こげる。キコちゃんは なんて いう？ A「うん、できる。」 B「ううん、できない。でも ボートは こげる！」 どっちかな？",
-            "subtitleEn": "Quiz time! Kiko can't swim, but she can row a boat. What does Kiko say? A, Yes, I can. Or B, No, I can't. But I can row a boat!",
+            "say": "Quiz time! Birimo can't swim, but he can row a boat. What does Birimo say? A, Yes, I can. Or B, No, I can't. But I can row a boat! どっちかな？",
+            "subtitleJa": "クイズ！ ビリモは およげないけど、ボートは こげる。ビリモは なんて いう？ A「うん、できる。」 B「ううん、できない。でも ボートは こげる！」 どっちかな？",
+            "subtitleEn": "Quiz time! Birimo can't swim, but he can row a boat. What does Birimo say? A, Yes, I can. Or B, No, I can't. But I can row a boat!",
             "gesture": "think",
             "slide": {
               "title": "クイズ",
@@ -18026,8 +18026,8 @@
           },
           {
             "speaker": "Riko",
-            "en": "My favorite subject is science. I have science on Thursday.",
-            "ja": "いちばん すきな きょうかは りか。もくようびに あるよ。"
+            "en": "My favorite subject is music. I have music on Thursday.",
+            "ja": "いちばん すきな きょうかは おんがく。もくようびに あるよ。"
           },
           {
             "speaker": "Kiko",
@@ -18309,14 +18309,14 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Riko is next. My favorite subject is science. I have science on Thursday. Then Kiko. This is my friend, Birimo. He is funny. He is good at eating! ともだちの しょうかい だね。",
-            "subtitleJa": "つぎは リコちゃん。「いちばん すきな きょうかは りか。もくようびに あるよ。」そして キコちゃん。「こちらは ともだちの ビリモ。おもしろいの。たべるのが とくい！」ともだちの しょうかい だね。",
-            "subtitleEn": "Riko is next. My favorite subject is science. I have science on Thursday. Then Kiko. This is my friend, Birimo. He is funny. He is good at eating!",
+            "say": "Riko is next. My favorite subject is music. I have music on Thursday. Then Kiko. This is my friend, Birimo. He is funny. He is good at eating! ともだちの しょうかい だね。",
+            "subtitleJa": "つぎは リコちゃん。「いちばん すきな きょうかは おんがく。もくようびに あるよ。」そして キコちゃん。「こちらは ともだちの ビリモ。おもしろいの。たべるのが とくい！」ともだちの しょうかい だね。",
+            "subtitleEn": "Riko is next. My favorite subject is music. I have music on Thursday. Then Kiko. This is my friend, Birimo. He is funny. He is good at eating!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "My favorite subject is science. I have science on Thursday.",
+                "My favorite subject is music. I have music on Thursday.",
                 "This is my friend, Birimo. He is funny. He is good at eating!"
               ],
               "emoji": "🎉"
