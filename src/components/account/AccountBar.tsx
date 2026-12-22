@@ -11,7 +11,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import { ChildResponseSchema, type AuthMeResponse } from "@/lib/api/contracts";
 import { hasAccountMark } from "@/lib/auth/accountMark";
-import { ACCOUNT_EVENT, avatarFor, fetchMe, lockParentArea, notifyAccountChanged, sendJson } from "@/lib/auth/client";
+import { ACCOUNT_EVENT, avatarFor, fetchMe, lockParentArea, sendJson } from "@/lib/auth/client";
 import type { AvatarCharacter } from "@/lib/domain/avatars";
 import { AvatarSheet } from "./AvatarPicker";
 import { ChildAvatar } from "./ChildAvatar";
@@ -102,7 +102,8 @@ export function AccountBar() {
     if (r.ok && r.data.ok) {
       setMe({ ...me, children: me.children.map((c) => (c.id === child.id ? { ...c, avatarCharacter: a } : c)) });
       setSheetOpen(false);
-      notifyAccountChanged();
+      // 改善ループ 129: 顔を かえた だけ（子どもは おなじ）→ notifyAccountChanged は よばない。まえは「子どもが かわった」
+      // あつかいで、5年の 子の 画面が いっしゅん ぜんぶ かなに なり、電波なしの「つづきから」の ための lastLearner も きえて いた
       return;
     }
     setAvatarError(r.error ?? "いまは かえられないみたい。あとで ためしてね。");

@@ -126,13 +126,16 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
         if (r.ok && r.data.ok) clearTestResume(s.learnerRef);
         // 改善ループ 26: はじめは 電波が なくても、いま サーバーに 入った → 「のこらないよ」と いわない
         if (!r.data.offline) setOffline(false);
+        // 改善ループ 129: ログインした 端末（「きろくしないで さいてんだけ」・電波なしの アリーナ）は おためしの きろくに 入れない。
+        // まえは きょうだいが「だれが あそぶ？」で えらぶと、まえの 子の ごうかくと コインを「ひきつぐ？」と きかれた
+        const trialDevice = !hasAccountMark();
         if (r.data.offline) {
           setOffline(true);
           // おためしモードで 合格 → この ブラウザの マップに だけ 反映（アリーナ・お宝は マップに 出ないので のぞく）
-          if (r.ok && r.data.passed && !/^(arena|treasure)-/.test(assessmentId)) recordLocalTestPass(assessmentId);
+          if (trialDevice && r.ok && r.data.passed && !/^(arena|treasure)-/.test(assessmentId)) recordLocalTestPass(assessmentId);
         }
         // おためしの きろく（オフラインのときだけ。つながるときは DB の おためし学習者に入る）: あとで 子どもに ひきつげる
-        if (r.ok && r.data.ok && r.data.offline) recordTrialTest(assessmentId, { passed: r.data.passed, coins: r.data.reward.total });
+        if (trialDevice && r.ok && r.data.ok && r.data.offline) recordTrialTest(assessmentId, { passed: r.data.passed, coins: r.data.reward.total });
         if (r.ok && r.data.ok) setResult(r.data);
         else setError(r.data.reasonJa || r.error || "もういちど ためしてね。");
       })

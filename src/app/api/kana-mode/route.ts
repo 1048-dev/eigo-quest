@@ -22,13 +22,16 @@ async function currentLessonOf(userIds: string[]): Promise<Map<string, number>> 
  *  - ログイン中で まだ だれも えらんで いない（だれが あそぶ？）→ 子どもの うち ひとりでも かなの 子が いれば かな（レッスンは いちばん 小さい 番号）
  *  - DB に つながらない → L1（かな。ブラウザの きろくで 画面が きめなおす）
  */
-export const GET = withOffline("kana-mode", async () => {
+export const GET = withOffline("kana-mode", async (req: Request) => {
   // 改善ループ 46: DB が いっしゅん とまった →「わからない」（まえは L1 と こたえ、5・6年の 画面が ぜんぶ かなに なった）
   const learner = await resolveLearner({ create: false, orThrow: true });
+  // 改善ループ 129: 「だれが あそぶ？」（?scope=family）は いま えらばれて いる 子では なく 家族 ぜんたいで きめる。
+  // まえは 5年の 子が「かわる」を おすと、つぎに えらぶ 1年の きょうだいにも 5年の 子の 漢字の 画面（1・2年の きまりを やぶる）
+  const family = new URL(req.url).searchParams.get("scope") === "family";
   let currentLesson = 1;
   let kana = true;
   let schoolGrade: number | null = null;
-  if (learner.kind === "child") {
+  if (learner.kind === "child" && !family) {
     currentLesson = (await currentLessonOf([learner.userId])).get(learner.userId) ?? 1;
     const me = await prisma.user.findUnique({ where: { id: learner.userId }, select: { schoolGrade: true, createdAt: true } });
     schoolGrade = me ? currentSchoolGrade(me.schoolGrade, me.createdAt) : null;

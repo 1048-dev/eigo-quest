@@ -10,7 +10,7 @@
  *   ページを うつる・あそぶ 子が かわる（ACCOUNT_EVENT）たびに きめなおす。
  */
 import { usePathname } from "next/navigation";
-import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { apiGet, isUnreachable } from "@/lib/api/client";
 import { KanaModeResponseSchema } from "@/lib/api/contracts";
 import { hasAccountMark } from "@/lib/auth/accountMark";
@@ -34,6 +34,8 @@ const DEFAULT: KanaModeValue = { kana: true, currentLesson: 1 };
 const OUTSIDE: KanaModeValue = { kana: false, currentLesson: 0 };
 const KanaModeContext = createContext<KanaModeValue>(OUTSIDE);
 const STORE_KEY = "eigo-quest:kana-mode:v1";
+/** 改善ループ 129: 子どもを えらぶ 画面（家族 ぜんたいの 値を つかう） */
+export const WHO_PATH = "/who";
 const PARENT_VALUE: KanaModeValue = { kana: false, currentLesson: 0 };
 
 /** 保護者が つかう 画面（かなモードに しない）。改善ループ 91: parentPaths.ts へ（api/client.ts からも つかう） */
@@ -69,13 +71,20 @@ export function KanaModeProvider({ children, fixed }: { children: ReactNode; fix
   // さいごに わかった 値を すぐ つかう（よみこみ中に 漢字 ⇄ かな が ちらつかない ように）
   useIsoLayoutEffect(() => {
     if (fixed) return;
+    // 改善ループ 129: 「だれが あそぶ？」では まえの 子の 値（5年の 漢字）を つかわない → こたえが くるまで かな
+    //（マップなど から「かわる」で きた ときも。画面の 部品は のこる ので 値を もどす）
+    if (path === WHO_PATH) { setValue((prev) => (sameValue(prev, DEFAULT) ? prev : DEFAULT)); return; }
     const s = readStored();
     if (s) setValue((prev) => (sameValue(prev, s) ? prev : s));
-  }, [fixed]);
+  }, [fixed, path]);
 
+  // 改善ループ 129: 「だれが あそぶ？」は 家族 ぜんたいの 値（いちばん 下の 子の 学年）。えらばれて いた 子の 値で 上書き しない ように のこさない
+  const pathRef = useRef(path);
+  pathRef.current = path;
   const load = useCallback(async () => {
     if (fixed) return;
-    const r = await apiGet("/api/kana-mode", KanaModeResponseSchema);
+    const family = pathRef.current === WHO_PATH;
+    const r = await apiGet(family ? "/api/kana-mode?scope=family" : "/api/kana-mode", KanaModeResponseSchema);
     // 改善ループ 43: ログインした 子は さいごに わかった 値の まま（まえは 電波が とぎれると Lesson 1 と おぼえなおし、5・6年の 画面が ぜんぶ かなに なった）
     if (hasAccountMark() && (r.ok ? r.data.offline : isUnreachable(r))) return;
     let next: KanaModeValue;
@@ -85,7 +94,7 @@ export function KanaModeProvider({ children, fixed }: { children: ReactNode; fix
       const n = currentLessonFrom(Object.keys(readLocalProgress().lessons).map(Number));
       next = { currentLesson: n, schoolGrade: null, kana: isKanaFor(null, n) };
     } else return;
-    store(next);
+    if (!family) store(next);
     setValue((prev) => (sameValue(prev, next) ? prev : next));
   }, [fixed]);
 

@@ -191,7 +191,11 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
       if (r && keep) { setSaveFailed({ logs: all, speedBest, conversationFinished }); return; }
       setSaveFailed(null);
       const off = offlineLessonComplete(lesson.lessonNo, { conversationFinished });
-      setOffline(true); recordLocalLesson(lesson.lessonNo); trialRecord(off.reward.total); setResult(off); return;
+      // 改善ループ 129: ログインした 端末の「きろくしないで おわる」は ほんとうに のこさない。まえは 端末で 1つの おためしの きろくに 入り、
+      // きょうだいが「だれが あそぶ？」で えらぶと「おためしで あそんだ きろくを ひきつぐ？」と 出て、まえの 子の クリアと コインが うつった
+      setOffline(true);
+      if (!hasAccountMark()) { recordLocalLesson(lesson.lessonNo); trialRecord(off.reward.total); }
+      setResult(off); return;
     }
     setSaveFailed(null);
     // はじめは 電波が なくても、いま サーバーに 入った → 「のこらないよ」と いわない
