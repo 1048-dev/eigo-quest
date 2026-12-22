@@ -78,23 +78,25 @@ function ConversationStep(props: ConversationProps) {
   const [mod, setMod] = useState<ConversationModule | null>(() => conversationModule);
   const [failed, setFailed] = useState(false);
   const [tryNo, setTryNo] = useState(0);
+  const manual = useRef(false);
   useEffect(() => {
     if (mod) return;
     let live = true;
     setFailed(false);
     // loop143: 「もういちど」・電波が もどった あとでも とれない チャンク（デプロイで 名前が かわった 404）は ページを 1回だけ 読みなおす
     // （電波が ない ときは reloadOnce が しない。とちゅうの レッスンは のこって いる）
-    loadConversation().then((m) => { if (live) setMod(m); }, (e) => { if (live && !(tryNo > 0 && reloadOnce(e))) setFailed(true); });
+    // loop144: 読みなおすのは「もういちど」を おした とき だけ（「online」は Wi-Fi に つながった だけで ネットが まだ の ことが ある → 読みなおすと オフラインの ページ）
+    loadConversation().then((m) => { if (live) setMod(m); }, (e) => { if (live && !(tryNo > 0 && manual.current && reloadOnce(e))) setFailed(true); });
     return () => { live = false; };
   }, [mod, tryNo]);
   useEffect(() => {
     if (!failed) return;
-    const h = () => setTryNo((n) => n + 1);
+    const h = () => { manual.current = false; setTryNo((n) => n + 1); };
     window.addEventListener("online", h);
     return () => window.removeEventListener("online", h);
   }, [failed]);
   if (mod) return <mod.ConversationStep {...props} />;
-  if (failed) return <ConversationUnavailable onDone={props.onDone} onRetry={() => setTryNo((n) => n + 1)} />;
+  if (failed) return <ConversationUnavailable onDone={props.onDone} onRetry={() => { manual.current = true; setTryNo((n) => n + 1); }} />;
   return <ConversationLoading />;
 }
 /** 改善ループ 130: おさらいで かいわの コインを もう もらった レッスン → 「🪙+5」と いわない（サーバーは 0 なのに 2 回 やくそく して いた） */

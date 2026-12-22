@@ -57,6 +57,15 @@ export function typedLine(text: string, warned: string | null): { send: string }
   return hasJapanese(t) && warned !== t ? { warn: t } : { send: t };
 }
 
+/**
+ * loop144: 🎤 で きこえた ものに 英語の ことば（2もじ いじょう）が ない（「8」「A」「um」「uh, 2」）。
+ * 1・2年の 子の「えーと…」が こう なり、そのまま おくって 6ターンの 1つを つかって いた。"Yes." "No." "OK." は ことば
+ */
+export function isNoiseTranscript(t: string): boolean {
+  // 「I'm 8.」は ことば（' を のぞいて Im）
+  return !/[a-z]{2,}/i.test(t.replace(/['’]/g, "").replace(/\b(?:u+h+|u+m+|e+r+m*|a+h+|h+m+|m+)\b/gi, " "));
+}
+
 export interface Bubble extends ConversationTurn { ja?: string }
 
 /**
@@ -169,6 +178,8 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
    * まえは きいて いる とちゅうで タップすると、タップと マイクの りょうほうを おくり、ふるい 候補で また ききはじめて あいての 声も とめた
    */
   const micTurn = useRef(0);
+  /** loop144: いま おくって いる（busy より はやく かわる） */
+  const sending = useRef(false);
   /** いまの 声の ばん（あたらしい 声・マイク・画面を はなれると かわる） */
   const voiceTurn = useRef(0);
   const stopMic = () => {
@@ -239,7 +250,9 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
 
   const send = async (raw: string) => {
     const said = raw.trim();
-    if (busy || done || !said) return;
+    // loop144: 🎤 の 結果の すぐ あとに ことばを タップ → busy が まだ false で 2回 おくって いた（すぐ かわる ref で とめる）
+    if (busy || sending.current || done || !said) return;
+    sending.current = true;
     setBusy(true);
     setText("");
     setHeardNothing(false);
@@ -270,6 +283,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     const finished = reply.done || childTurns + 1 >= maxTurns;
     if (finished) setDone(true);
     setBusy(false);
+    sending.current = false;
     void say(reply.replyEn);
   };
 
@@ -302,7 +316,8 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     listenRef.current = null;
     setListening(false);
     setInterim("");
-    if (o.kind === "heard" && o.transcript && !incomplete) { setMicTries(0); setNeedSlot(false); void send(tidySpoken(o.transcript)); return; }
+    // loop144: 「えーと」が「8」「A」「um」に なった だけ（英語の ことばが ない）は おくらない → きこえなかった と おなじ（ターンを つかわない）
+    if (o.kind === "heard" && o.transcript && !incomplete && (opts.includes(o.transcript) || !isNoiseTranscript(o.transcript))) { setMicTries(0); setNeedSlot(false); void send(tidySpoken(o.transcript)); return; }
     // 改善ループ 45: 電話・ロックで きれた → なにも なかった ことに（もどったら 🎤 を もういちど おせる）
     if (o.kind === "away") return;
     // 改善ループ 9:「I'm 〇〇.」の 〇〇（なまえ・こたえ）を いわなかった → 「きこえなかった」では なく 〇〇 を いれてと いう（お手本は よまない）

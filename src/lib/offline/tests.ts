@@ -60,7 +60,8 @@ export async function prefetchOfflineTest(id: string, maxLessons = 60): Promise<
 
 /** テストの 範囲の レッスンと、その 範囲の フォニックス問題（ワールド13〜範囲の さいごの ワールド。run8）を 読む */
 function loadRange(a: AssessmentDef): Promise<unknown> {
-  return Promise.all([ensureLessonsLoaded(a.rangeStart, a.rangeEnd), ensurePhonicsLoaded(a.rangeEnd)]);
+  // loop144: きいて えらぶ フォニックス（listenWordQuestion）は 9回 まえの ことばも つかう → まえの ワールドも 読む（サーバーと おなじ 問題に）
+  return Promise.all([ensureLessonsLoaded(Math.max(1, a.rangeStart - 9), a.rangeEnd), ensurePhonicsLoaded(a.rangeEnd)]);
 }
 
 export function offlineTestStart(id: string, opts: { arenaMode?: ArenaMode; kana?: boolean }): TestStartResponse {

@@ -5,7 +5,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { PublicQuestion } from "@/lib/curriculum/questions";
 import { playItemAudio, speakItem, stopSpeech } from "@/lib/speech/tts";
-import { scorePronunciation, SELF_SPOKEN_SCORE, spokenResult, spokenValue, type PronunciationResult } from "@/lib/speech/pronunciation";
+import { SELF_SPOKEN_SCORE, spokenResult, spokenValue, type PronunciationResult } from "@/lib/speech/pronunciation";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { matchSpeech } from "@/lib/speech/speechMatch";
 import { isAway, onAway } from "@/lib/device/away";
@@ -274,7 +274,8 @@ export function SpeakButton({ target, itemId, onDone, disabled, initial }: {
       {silent > 0 && state === "idle" && !last && (
         <div className="text-center" role="status">
           <p className="text-sm font-bold text-[var(--ink-2)]">うまく きこえなかったよ。「いってみる」を おして もういちど いってみよう。</p>
-          {silent >= 2 && <button className="btn btn-primary mt-2" disabled={disabled} onClick={() => onDone(scorePronunciation(target, "", 0))}>つぎへ ▶</button>}
+          {/* loop144: 2回 きこえない（マイクが ひろわない）は まちがいに しない → マイクが ない ときと おなじ「いえたよ！」 */}
+          {silent >= 2 && <button className="btn btn-primary mt-2" disabled={disabled} onClick={() => onDone({ transcript: "", confidence: 0, score: SELF_SPOKEN_SCORE, stars: 1, wordResults: [], self: true })}>いえたよ！</button>}
         </div>
       )}
       {state === "unsupported" && (

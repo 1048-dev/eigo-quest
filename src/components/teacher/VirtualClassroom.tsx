@@ -379,7 +379,8 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
       setReaction({ pool: emmaReactionPool(!!r.success), seed: s.index, n: (reaction?.n ?? 0) + 1 });
       const en = s.focus?.en ?? (s.slide.items.length === 1 ? s.slide.items[0] : s.speakTarget ?? "");
       const item = items?.find((it) => normKey(it.text) === normKey(en));
-      if (item && !speakLogs.current.has(item.id)) speakLogs.current.set(item.id, speakLog(item.id, r));
+      const lg = item && !speakLogs.current.has(item.id) ? speakLog(item.id, r) : null;
+      if (item && lg) speakLogs.current.set(item.id, lg);
       controls.speakDone(s.index);
     },
   };

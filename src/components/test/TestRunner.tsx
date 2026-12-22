@@ -199,7 +199,11 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
     // 改善ループ 143: ログインした 子の「きろくしないで さいてんだけ」→ コイン・🎟️・「ひらいた！」・「すすむ」は 出さない
     // （まえは「🪙 +300 ボスを たおした」「Lesson 31 へ すすむ」と 出て、おすと「まえの テストを クリアすると ひらくよ」）
     const unsaved = offline && hasAccountMark();
-    if (practicing) return <WrongPractice items={drill} passed={result.passed} strictness={kind === "MINI" || kind === "BOSS" ? "school" : "lenient"} onRetry={() => start()} onBack={() => { setPracticing(false); window.scrollTo({ top: 0 }); }} />;
+    // loop144: 電波なしで はじめた アリーナ・おたからは サーバーで さいてん できない（submit が いつも ブラウザ）→「つながったら きろくする」を 出さない
+    const canSaveLater = unsaved && !(session.offline && /^(arena|treasure)-/.test(assessmentId));
+    // loop144: けっかから「もういちど」は あたらしい テスト（のこした こたえ〈きろくしないで さいてんだけ〉で「つづきから」に ならない）
+    const again = () => { if (session.learnerRef) clearTestResume(session.learnerRef); start(); };
+    if (practicing) return <WrongPractice items={drill} passed={result.passed} strictness={kind === "MINI" || kind === "BOSS" ? "school" : "lenient"} onRetry={again} onBack={() => { setPracticing(false); window.scrollTo({ top: 0 }); }} />;
     return (
       <div className="space-y-4">
         <div className="card rpg-rivets p-6 text-center">
@@ -256,11 +260,11 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
         )}
 
         {/* 改善ループ 3: ひらいた レッスンへ そのまま（まえは マップに もどって さがす） */}
-        {unsaved && <button className="btn btn-coin block w-full" data-testid="test-save-later" onClick={() => submit(answers, { retry: true })}>つながったら きろくする ▶</button>}
+        {canSaveLater && <button className="btn btn-coin block w-full" data-testid="test-save-later" onClick={() => submit(answers, { retry: true })}>つながったら きろくする ▶</button>}
         {!unsaved && result.passed && result.unlocksLesson && result.dayDone && <p className="card p-4 text-center font-bold">きょうの レッスンは ここまで！ また あした あそぼうね。</p>}
         {!unsaved && result.passed && result.unlocksLesson && !result.dayDone && <Link className="btn btn-coin block w-full text-center" href={`/lesson/${result.unlocksLesson}`} data-testid="test-next-lesson">Lesson {result.unlocksLesson} へ すすむ ▶</Link>}
         <div className="flex gap-3">
-          {(!result.passed || kind === "ARENA") && <button className="btn btn-coin flex-1" onClick={() => start()}>{kind === "ARENA" ? "もういっしゅう！" : "もういちど！"}</button>}
+          {(!result.passed || kind === "ARENA") && <button className="btn btn-coin flex-1" onClick={again}>{kind === "ARENA" ? "もういっしゅう！" : "もういちど！"}</button>}
           <Link className="btn btn-primary flex-1 text-center" href="/map">マップへ</Link>
         </div>
       </div>

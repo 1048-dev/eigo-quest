@@ -381,7 +381,7 @@ export function Pronunciation({ items, onDone, initial }: { items: LearningItemD
       <p className="mt-2 text-4xl font-black" lang="en">{it.text}</p>
       <div className="mt-4">
         <SpeakCheck key={it.id} target={it.text} model={() => playItemAudio(audioKeyOf(it.id), it.text)}
-          onFinish={(r) => { setLogs((l) => [...l, speakLog(it.id, r)]); setFinished(true); }} />
+          onFinish={(r) => { const lg = speakLog(it.id, r); if (lg) setLogs((l) => [...l, lg]); setFinished(true); }} />
       </div>
       {finished && <NextBtn label="つぎの ことば ▶" onClick={() => { setFinished(false); setI(i + 1); }} />}
     </div>

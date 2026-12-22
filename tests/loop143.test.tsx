@@ -81,7 +81,7 @@ describe("4・5・8・9. 画面の つくり", () => {
     expect(v).toContain("if (want.current && activeRef.current && !gone.current && !document.hidden) void start();");
   });
   it("かいわの チャンク: もういちど でも だめなら reloadOnce", () => {
-    expect(src("src/components/lesson/LessonPlayer.tsx")).toContain("(e) => { if (live && !(tryNo > 0 && reloadOnce(e))) setFailed(true); }");
+    expect(src("src/components/lesson/LessonPlayer.tsx")).toContain("(e) => { if (live && !(tryNo > 0 && manual.current && reloadOnce(e))) setFailed(true); }"); // loop144: 「もういちど」だけ
   });
   it("エマ先生の 口は useReducedMotion（SVG・3DCG とも）", () => {
     const e = src("src/components/teacher/EmmaAnimated.tsx");
@@ -139,7 +139,7 @@ describe("6. おさらいの「もういちど おくる」", () => {
 describe("10. すぎた 月の レポート", () => {
   it("おくった ときの 力の バー・にがて・数を かえす（名前は いまの もの）。おくって いない 月は {}", async () => {
     const mastery = [{ skill: "LISTENING", labelJa: "きく", score: 80 }];
-    db.table("reportDelivery").push({ id: "d1", parentId: "p1", childId: "c1", childName: "まえ", month: "2026-12", summary: { childName: "まえ", month: "2026-12", overall: 66, streakDays: 9, mastery, weakSkills: [], weakItems: [] }, createdAt: new Date("2027-01-01T00:00:00Z"), expiresAt: new Date("2027-02-01T00:00:00Z") });
+    db.table("reportDelivery").push({ id: "d1", parentId: "p1", childId: "c1", childName: "まえ", month: "2026-12", trigger: "MONTHLY", status: "SENT", summary: { childName: "まえ", month: "2026-12", overall: 66, streakDays: 9, mastery, weakSkills: [], weakItems: [] }, createdAt: new Date("2027-01-01T00:00:00Z"), expiresAt: new Date("2027-02-01T00:00:00Z") });
     const s = await savedReportNumbers("c1", "2026-12");
     expect(s.overall).toBe(66);
     expect(s.streakDays).toBe(9);

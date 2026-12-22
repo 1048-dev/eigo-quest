@@ -119,7 +119,7 @@ describe("きろく（習熟度）", () => {
   });
   it("解答ログに ためした 回数・いえたか が のこる", () => {
     const s = run([{ type: "listen" }, miss, { type: "listen" }, hit, { type: "praised" }]);
-    const log = speakLog("item-1", s);
+    const log = speakLog("item-1", s)!;
     expect(log).toMatchObject({ itemId: "item-1", skill: "SPEAKING", questionType: "speak_check", correct: true, score: 0.75 });
     expect(log.answer).toContain("tries=2");
     expect(log.answer!.length).toBeLessThanOrEqual(200);

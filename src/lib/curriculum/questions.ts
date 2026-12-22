@@ -585,7 +585,15 @@ export function saysAnswer(q: Pick<Question, "promptJa" | "display" | "audioText
 function listenWordQuestion(item: LearningItemDef, rng: () => number): Pick<Question, "promptJa" | "choices" | "answer" | "explanationJa" | "display"> {
   const w = item.text;
   const near = itemsInRange(Math.max(1, item.lessonNo - 9), item.lessonNo).filter((i) => i.kind === "PHONICS").map((i) => i.text);
-  const words = [...new Set(near.filter((x) => x.toLowerCase() !== w.toLowerCase()))];
+  // 改善ループ 144: おなじ 音の ことば（see／sea・meet／meat）は 🔊 で くらべられない → こたえと おなじ 音・ほかと おなじ 音は 1つだけ
+  // （おなじ 音が ない 回は 1つも かわらない ので 乱数の つかいかたも おなじ）
+  const heardKeys = new Set([sound(w) || w.toLowerCase()]);
+  const words = [...new Set(near.filter((x) => x.toLowerCase() !== w.toLowerCase()))].filter((x) => {
+    const key = sound(x) || x.toLowerCase();
+    if (heardKeys.has(key)) return false;
+    heardKeys.add(key);
+    return true;
+  });
   const lesson = shuffle(words.filter((x) => getLesson(item.lessonNo)?.phonics.words.includes(x)), rng);
   // 改善ループ 30: 文の 中に ことばが 1つ（"We're free!"… と amazing）、ながい ことばに みじかい ことば（celebration と near）だと、きかなくても わかる
   const alike = (x: string) => /\s/.test(x) === /\s/.test(w) && x.length * 2 > w.length;

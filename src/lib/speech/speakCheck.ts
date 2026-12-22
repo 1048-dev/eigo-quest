@@ -86,8 +86,13 @@ export function speakScore(s: Pick<SpeakState, "success" | "mode" | "tries">): n
   return Math.max(0.5, 1 - 0.25 * Math.max(0, s.tries - 1));
 }
 
-/** おわった 結果 → 解答ログ（ためした 回数・きこえた 文は answer に のこす） */
-export function speakLog(itemId: string, s: SpeakState): AnswerLog {
+/**
+ * おわった 結果 → 解答ログ（ためした 回数・きこえた 文は answer に のこす）。
+ * loop144: 3回 なにも きこえずに「つぎへ」（マイクが ひろわない・iPhone の no-speech）は null（まちがいに しない。
+ * 子は なにも まちがえて いない のに ことばが「わすれた」に もどり、保護者の「はなす 力」が 下がって いた）
+ */
+export function speakLog(itemId: string, s: SpeakState): AnswerLog | null {
+  if (s.mode === "skip" && !s.heard && s.score === 0) return null;
   return {
     itemId,
     skill: "SPEAKING",

@@ -491,7 +491,8 @@ function savedNumbers(s: ReportSummary | null): Partial<ReportSummary> {
  * まえは いまの 記憶で 計算しなおし、LINE で とどいた PDF と ちがった。おくって いない・期限で きえた 月は {}（いままでどおり 計算）
  */
 export async function savedReportNumbers(childId: string, month: string): Promise<Partial<ReportSummary>> {
-  const row = await prisma.reportDelivery.findFirst({ where: { childId, month }, orderBy: { createdAt: "desc" }, select: { summary: true } }).catch(() => null);
+  // loop144: 月の とちゅうの「今すぐ送る」（MANUAL）・とどかなかった（FAILED・DRY_RUN・PENDING）は つかわない（月の とちゅうの 数に なる）
+  const row = await prisma.reportDelivery.findFirst({ where: { childId, month, trigger: "MONTHLY", status: "SENT" }, orderBy: { createdAt: "desc" }, select: { summary: true } }).catch(() => null);
   const s = parseSummary(row?.summary);
   if (!s) return {};
   // 名前は いまの 名前（あとで かえた ときも）
