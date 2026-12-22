@@ -8,6 +8,7 @@ import { useEffect, useRef, useState } from "react";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { isSpeechRecognitionSupported, listenFree, type Listening } from "@/lib/speech/recognition";
 import { speak, stopSpeech } from "@/lib/speech/tts";
+import { childRate } from "@/lib/speech/voice";
 import { joinSpoken } from "@/lib/yearly/audio";
 import type { SpeakingPrompt, YearlyTest } from "@/lib/yearly/types";
 import { KeyboardHint } from "@/components/yearly/WritingTaskView";
@@ -38,7 +39,8 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
   useEffect(() => {
     asking.current = prompt.id;
     setSupported(isSpeechRecognitionSupported());
-    void speak(prompt.askEn, stage <= 2 ? 0.85 : 0.95);
+    // loop134: その 子の 声の 速さ（childRate）に あわせる（聞く テスト〈ChoiceQuestion〉は みんな おなじ 速さの まま）
+    void speak(prompt.askEn, childRate(stage <= 2 ? 0.85 : 0.95));
     return () => {
       asking.current = "";
       const left = heard.current.trim();
@@ -73,7 +75,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
     <div className="space-y-3">
       <div className="flex items-end gap-3">
         <StandingFigure id={character} pose={listening ? "idle" : "point"} height={110} />
-        <button className="relative flex-1 rounded-2xl bg-[var(--surface)] p-3 text-left" disabled={listening} onClick={() => { stopSpeech(); void speak(prompt.askEn, 0.9); }} aria-label={`${prompt.askEn}（もういちど きく）`}>
+        <button className="relative flex-1 rounded-2xl bg-[var(--surface)] p-3 text-left" disabled={listening} onClick={() => { stopSpeech(); void speak(prompt.askEn, childRate(0.9)); }} aria-label={`${prompt.askEn}（もういちど きく）`}>
           <span lang="en" className="block text-lg font-black leading-snug">{prompt.askEn} <span aria-hidden className="text-base">🔊</span></span>
           {showJa && <span className="mt-1 block text-sm text-[var(--ink-2)]">{prompt.askJa}</span>}
         </button>

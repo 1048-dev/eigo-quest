@@ -15,6 +15,7 @@ import { AUTH_LIMITS, ChildResponseSchema, type AuthMeResponse, type Child } fro
 import { shouldOfferCarryOver, type ServerTrialStatus } from "@/lib/offline/trialLog";
 import { avatarFor, fetchMe, fetchTrialStatus, gradeLabel, lockParentArea, notifyAccountChanged, startTrial, sendJson } from "@/lib/auth/client";
 import { hasAccountMark, rememberAfterWho, takeAfterWho } from "@/lib/auth/accountMark";
+import { lastLearner, rememberLearner } from "@/lib/offline/lastLearner";
 import { AwayCard } from "@/components/common/AwayCard";
 import { useK } from "@/lib/kana/KanaMode";
 
@@ -40,7 +41,9 @@ export default function WhoPage() {
   }, [router]);
   useEffect(load, [load]);
   // loop133: ログインが きれて まわされて きた（?next=/lesson/12 など）→ この タブに おぼえて、えらんだ あと そこへ
-  useEffect(() => { rememberAfterWho(new URLSearchParams(window.location.search).get("next")); }, []);
+  // loop134: その とき この 端末で あそんで いた 子も おぼえる（えらんだ 子が ちがえば もどさない）
+  useEffect(() => { rememberAfterWho(new URLSearchParams(window.location.search).get("next"), Date.now(), lastLearner()); }, []);
+  const [chosenRef, setChosenRef] = useState<string | undefined>(undefined);
 
   const choose = async (id: string) => {
     setBusyId(id);
@@ -48,6 +51,11 @@ export default function WhoPage() {
     const r = await sendJson("POST", `/api/children/${encodeURIComponent(id)}/select`, ChildResponseSchema);
     if (r.ok && r.data.ok) {
       notifyAccountChanged();
+      // loop134: えらんだ 子を すぐ おぼえる（まえは マップ・レッスンを ひらく まで わからず、?next= で としょかん・シールへ じかに いくと
+      // その 子の 声の 速さ〈childRate〉で なく 端末の 速さ だった）。notifyAccountChanged の forgetLearner の あと
+      const ref = r.data.learnerRef;
+      rememberLearner(ref);
+      setChosenRef(ref);
       const index = me?.children.findIndex((c) => c.id === id) ?? -1;
       // この端末で おためしで あそんでいたら、さきに「ひきつぐ？」を きく（端末ごとに1回）
       // （ブラウザの きろく ＋ この端末の おためし学習者の きろく。どちらかに あれば）
@@ -55,7 +63,7 @@ export default function WhoPage() {
         const server = await fetchTrialStatus();
         if (shouldOfferCarryOver(server)) { setCarryFor({ child: me.children[index], index, server }); return; }
       }
-      router.push(takeAfterWho() ?? "/map");
+      router.push(takeAfterWho(Date.now(), ref) ?? "/map");
       return;
     }
     setBusyId(null);
@@ -168,7 +176,7 @@ export default function WhoPage() {
       </div>
 
       {carryFor && (
-        <TrialCarryDialog child={carryFor.child} index={carryFor.index} server={carryFor.server} onDone={() => { setCarryFor(null); router.push(takeAfterWho() ?? "/map"); }} />
+        <TrialCarryDialog child={carryFor.child} index={carryFor.index} server={carryFor.server} onDone={() => { setCarryFor(null); router.push(takeAfterWho(Date.now(), chosenRef) ?? "/map"); }} />
       )}
 
       <PinDialog open={pinFor !== null} onClose={() => setPinFor(null)}

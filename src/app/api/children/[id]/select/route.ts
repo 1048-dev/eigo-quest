@@ -3,6 +3,7 @@ import { authFail, authOk, withAuthApi } from "@/lib/auth/api";
 import { ChildIdSchema } from "@/lib/api/contracts";
 import { selectChild } from "@/lib/services/parentService";
 import { parentHasAccess } from "@/lib/billing/service";
+import { learnerRefOf } from "@/lib/auth/learnerRef";
 
 const PLAN_REQUIRED_KANA = "むりょうの きかんが おわったよ。おうちの ひとに みてもらってね。";
 
@@ -17,5 +18,6 @@ export const POST = withAuthApi<{ params: Promise<{ id: string }> }>("children-s
   if (!(await parentHasAccess(ctx.parent.id))) return authFail(PLAN_REQUIRED_KANA, 402, "PLAN_REQUIRED");
   const child = await selectChild(ctx.parent.id, ctx.session.id, id.data);
   if (!child) return authFail(NOT_FOUND_CHILD_JA, 404, "NOT_FOUND");
-  return authOk({ child, messageJa: `${child.nickname}さん、いっしょに がんばろう！` });
+  // loop134: えらんだ 子の しるし（画面が すぐ その 子の 声の 速さを つかう・?next= を ほかの 子に つかわない）
+  return authOk({ child, messageJa: `${child.nickname}さん、いっしょに がんばろう！`, learnerRef: learnerRefOf({ userId: child.id, kind: "child" }) });
 });

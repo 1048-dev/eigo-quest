@@ -81,8 +81,8 @@ describe("4. レッスンの おわりの 画面", () => {
     expect(s).toContain("{result.ok && !unsaved && (result.again");
     expect(s).toContain("!result.again && !unsaved && <Link href={`/lesson/${lesson.lessonNo + 1}`}");
   });
-  it("おさらいの あとは まとめテストへ さそわない・クイズの やりなおしは QUIZ_LOW だけ", () => {
-    expect(s).toContain("const gate = !result.again &&");
+  it("まとめテストは サーバーの nextTest の とおり（loop134: おさらいでも まだの テストは さそう・きろくしない おわりは さそわない）・クイズの やりなおしは QUIZ_LOW だけ", () => {
+    expect(s).toContain("const gate = !unsaved &&");
     expect(s).toContain('result.code === "QUIZ_LOW" && <button');
     expect(src("src/lib/services/progressService.ts")).toContain('7わり できたら クリアだよ。", code: "QUIZ_LOW"');
   });

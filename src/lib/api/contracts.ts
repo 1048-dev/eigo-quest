@@ -48,6 +48,9 @@ export const META = {
   offline: z.boolean().optional().catch(undefined),
 };
 
+/** loop134: 409 code "LOGIN_GONE"（子で はじめたのに ログインが きれた）の ときに 子どもに 見せる ことば（かなだけ） */
+export const LOGIN_GONE_KID_JA = "ログインが きれたみたい。おうちの ひとに ログインして もらってね。";
+
 const SKILL = z.enum(["SCHOOL_TEST", "PHONICS", "LISTENING", "SPEAKING", "VOCABULARY", "WRITING"]);
 
 export const UserSummarySchema = z.object({
@@ -181,6 +184,8 @@ export const GachaResponseSchema = z.object({
   coins: num(0),
   rareTickets: num(0),
   reasonJa: str(""),
+  /** loop134: 409 の わけ（"LOGIN_GONE" = ログインが きれた・"OTHER_CHILD" = べつの きょうだい） */
+  code: z.string().optional().catch(undefined),
 });
 export type GachaResponse = z.output<typeof GachaResponseSchema>;
 
@@ -383,6 +388,8 @@ export const RecapWatchedResponseSchema = z.object({
   /** 記録できたか（DB が止まっていると false） */
   saved: bool(false),
   messageJa: str("さいごまで みたね！ すごい！"),
+  /** loop134: 409 の わけ（"LOGIN_GONE" / "OTHER_CHILD"） */
+  code: z.string().optional().catch(undefined),
 });
 export type RecapWatchedResponse = z.output<typeof RecapWatchedResponseSchema>;
 
@@ -457,6 +464,8 @@ export const LibraryRewardResponseSchema = z.object({
   /** コインを 記録できたか（DB が 止まっていると false） */
   saved: bool(false),
   messageJa: str(""),
+  /** loop134: 409 の わけ（"LOGIN_GONE" / "OTHER_CHILD"） */
+  code: z.string().optional().catch(undefined),
 });
 export type LibraryRewardResponse = z.output<typeof LibraryRewardResponseSchema>;
 
@@ -464,6 +473,8 @@ export const LibraryTalkRequestSchema = z.object({
   themeId: z.string().max(40).catch(""),
   history: safeArray(ConversationTurnSchema).transform((h) => h.slice(-12)),
   childText: z.string().catch("").transform((s) => s.slice(0, 200)),
+  /** loop134: としょかんを ひらいた 子の しるし（GET /api/library の learnerRef） */
+  learnerRef: z.string().max(40).optional().catch(undefined),
 });
 export type LibraryTalkRequest = z.input<typeof LibraryTalkRequestSchema>;
 
@@ -775,7 +786,12 @@ export const ChildrenResponseSchema = z.object({
 });
 export type ChildrenResponse = z.output<typeof ChildrenResponseSchema>;
 
-export const ChildResponseSchema = z.object({ ...AUTH_META, child: nullable(ChildSchema) });
+export const ChildResponseSchema = z.object({
+  ...AUTH_META,
+  child: nullable(ChildSchema),
+  /** loop134: POST /api/children/:id/select だけ。えらんだ 子の 学習者の しるし（learnerRefOf） */
+  learnerRef: z.string().max(40).optional().catch(undefined),
+});
 export type ChildResponse = z.output<typeof ChildResponseSchema>;
 
 /** ひきつぎの結果（なにを いくつ ひきついだか）。alreadyCarried = この端末の きろくは もう ひきついである */

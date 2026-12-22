@@ -13,7 +13,7 @@ import { Portrait } from "@/components/characters/CharacterArt";
 import type { Pose } from "@/components/characters/StandingArt";
 import type { CharacterId } from "@/lib/game/characters";
 import { apiPost, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
-import { RecapWatchedResponseSchema, type RecapWatchedResponse } from "@/lib/api/contracts";
+import { LOGIN_GONE_KID_JA, RecapWatchedResponseSchema, type RecapWatchedResponse } from "@/lib/api/contracts";
 import { emojiFit } from "@/lib/game/stickers";
 import { focusLabel } from "@/lib/curriculum/phonicsButtons";
 import { recapProgress, speakerLabelJa, type RecapScript, type RecapSegment } from "@/lib/recap/script";
@@ -61,6 +61,8 @@ export const RECAP_TAP_GUARD_MS = 600;
 
 /** loop132: まとめを ひらいた 子と いま えらばれて いる 子が ちがう */
 export const RECAP_OTHER_CHILD_JA = "さいごまで みたね！ いまは べつの こが えらばれているよ。「だれが あそぶ？」で じぶんを えらんでね。";
+/** loop134: まとめを ひらいた あと ログインが きれた（「べつの こ」では ない） */
+export const RECAP_LOGIN_GONE_JA = `さいごまで みたね！ ${LOGIN_GONE_KID_JA}`;
 export const ignoreStopTap = (startedAt: number, now: number): boolean => now - startedAt < RECAP_TAP_GUARD_MS;
 
 const RECAP_AWAY_JA = "さいごまで みたね！ でんぱが とどかなくて コインは まだだよ。つながってから もういちど みてね。";
@@ -120,7 +122,7 @@ export function RecapPlayer({ script, offline = false, initial, learnerRef }: { 
     // 改善ループ 48: サーバーには とどいたが きろく できなかった（DB が いっしゅん とまった・こみあって いる）ときも、もういちど みれば おくる
     if (!r.ok || !r.data.saved) reportedRef.current = false;
     // loop132: べつの タブで きょうだいが えらばれて いた（コインは その 子に 入れて いない）
-    if (r.status === 409) { setReward({ ...r.data, ok: true, coinsAwarded: 0, saved: false, messageJa: RECAP_OTHER_CHILD_JA }); return; }
+    if (r.status === 409) { setReward({ ...r.data, ok: true, coinsAwarded: 0, saved: false, messageJa: r.data.code === "LOGIN_GONE" ? RECAP_LOGIN_GONE_JA : RECAP_OTHER_CHILD_JA }); return; }
     setReward(r.data);
   }, [script.lessonNo, offline, learnerRef]);
 

@@ -102,7 +102,10 @@ async function requestOnce<S extends z.ZodTypeAny>(url: string, schema: S, init:
 
   if (!res.ok) {
     const body = ErrorBodySchema.safeParse(raw ?? {});
-    const msg = (body.success && body.data.error) || (res.status >= 500 ? serverError() : networkError());
+    // loop134: 子どもの 画面（/who・アバター など）では サーバーの おとなの ことば（「ただいまアカウント機能を利用できません…」「エラーが発生しました…」）を
+    // 出さない。5xx で 漢字の ある ことばは 子ども むけの ことばに かえる（暗証番号・回数の ことばは おとな むけの まま: 4xx）
+    const told = body.success ? body.data.error : undefined;
+    const msg = (told && !(res.status >= 500 && !onParentPage() && /[\u4e00-\u9fff]/.test(told)) ? told : "") || (res.status >= 500 ? serverError() : networkError());
     return { data, ok: false, status: res.status, error: msg };
   }
   if (raw === undefined) {

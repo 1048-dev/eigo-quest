@@ -6,7 +6,7 @@
  * どちらでも スタンプ（1日1回）は この ブラウザに のこす。
  */
 import { apiGet, apiPost, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
-import { LibraryRewardResponseSchema, LibraryStatusResponseSchema } from "@/lib/api/contracts";
+import { LOGIN_GONE_KID_JA, LibraryRewardResponseSchema, LibraryStatusResponseSchema } from "@/lib/api/contracts";
 import { COIN_RULES } from "@/lib/domain/config";
 import { readLocalProgress } from "@/lib/offline/localProgress";
 import { hasStampToday, readLocalLibrary, recordLocalActivity, setLibraryOwner, type LocalLibrary } from "./localLibrary";
@@ -65,7 +65,8 @@ export async function finishActivity(activity: LibraryActivity, story: Pick<Stor
     return { completed: true, stampedNow: true, coinsAwarded: 0, messageJa: `${stampMsg} でんぱが とどかなくて コインは まだだよ。あとで もういちど やってみてね。` };
   }
   // loop132: べつの タブで きょうだいが えらばれて いた → コインは その 子に 入れない（サーバーが 409）
-  if (r.status === 409) return { completed: true, stampedNow: local.stampedNow, coinsAwarded: 0, messageJa: `${stampMsg} いまは べつの こが えらばれているよ。「だれが あそぶ？」で じぶんを えらんでね。` };
+  // loop134: ログインが きれた ときは「べつの こ」と いわない
+  if (r.status === 409) return { completed: true, stampedNow: local.stampedNow, coinsAwarded: 0, messageJa: r.data.code === "LOGIN_GONE" ? `${stampMsg} ${LOGIN_GONE_KID_JA}` : `${stampMsg} いまは べつの こが えらばれているよ。「だれが あそぶ？」で じぶんを えらんでね。` };
   if (!r.ok) return { completed: true, stampedNow: local.stampedNow, coinsAwarded: 0, messageJa: stampMsg };
   const coins = r.data.coinsAwarded;
   return { completed: true, stampedNow: local.stampedNow, coinsAwarded: coins, messageJa: coins > 0 ? `${stampMsg} 🪙+${coins}` : stampMsg };

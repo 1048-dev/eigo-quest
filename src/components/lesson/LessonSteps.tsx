@@ -13,6 +13,7 @@ import { EmmaReact, EmmaReactPreload } from "@/components/lesson/EmmaReact";
 import { useTapGuard } from "@/lib/device/tapGuard";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { playItemAudio, prefetchSpeech, speak, stopSpeech } from "@/lib/speech/tts";
+import { childRate } from "@/lib/speech/voice";
 import { QuestionView, type AnswerEvent } from "@/components/test/QuestionView";
 import { SpeakCheck } from "@/components/speech/SpeakCheck";
 import { speakLog } from "@/lib/speech/speakCheck";
@@ -151,12 +152,13 @@ export function Phonics({ focus, words, tipJa, examples, spoken, sounds, onDone,
       await new Promise((ok) => setTimeout(ok, 220));
       if (turn.current !== id) return;
     }
-    await speak(say, 0.6);
+    // loop134: その 子の 声の 速さ（childRate）に あわせる（まえは きまった 0.6・0.9 で「はやい」「ゆっくり」が きかなかった）
+    await speak(say, childRate(0.6));
     if (turn.current !== id) return;
-    await speak(say, 0.9);
+    await speak(say, childRate(0.9));
     if (turn.current === id) setLit(null);
   };
-  const sayExample = (example: string) => { turn.current++; setLit(null); stopSpeech(); void speak(example, 0.75); };
+  const sayExample = (example: string) => { turn.current++; setLit(null); stopSpeech(); void speak(example, childRate(0.75)); };
   return (
     <div className="card p-6">
       <p className="rounded-xl bg-[var(--bg)] p-3 text-sm">💡 {tipJa}</p>
@@ -392,14 +394,14 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
   const goOn = useRef<(() => void) | null>(null);
   useEffect(() => () => { turn.current++; goOn.current = null; clearTimeout(timer.current); stopSpeech(); }, []);
   const quiet = () => { turn.current++; stopSpeech(); setPlaying(false); };
-  const sayLine = (en: string) => { quiet(); void speak(en, 0.9); };
+  const sayLine = (en: string) => { quiet(); void speak(en, childRate(0.9)); };
   const playAll = async () => {
     quiet();
     const id = turn.current;
     const alive = () => turn.current === id;
     setPlaying(true);
     for (const l of lines) {
-      await playUncut(() => speak(l.en, 0.9), stopSpeech, alive);
+      await playUncut(() => speak(l.en, childRate(0.9)), stopSpeech, alive);
       if (!alive()) return;
     }
     setPlaying(false);
@@ -409,7 +411,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
     if (phase !== "questions" || !q?.audioText) return;
     // 改善ループ 45: 画面が かくれて いる あいだは ならさない（もどったら はじめから）
     let on = true;
-    const t = setTimeout(() => { stopSpeech(); void playUncut(() => speak(q.audioText!, 0.9), stopSpeech, () => on); }, 300);
+    const t = setTimeout(() => { stopSpeech(); void playUncut(() => speak(q.audioText!, childRate(0.9)), stopSpeech, () => on); }, 300);
     return () => { on = false; clearTimeout(t); stopSpeech(); };
   }, [phase, q]);
 

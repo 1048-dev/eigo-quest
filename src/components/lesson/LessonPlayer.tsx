@@ -230,10 +230,12 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   if (result?.code === "OTHER_CHILD" || result?.code === "LOGIN_GONE") return <OtherChildCard loginGone={result.code === "LOGIN_GONE"} />;
   if (result) {
     const isLast = lesson.lessonNo >= TOTAL_LESSONS;
-    // loop133: おさらい（まえに クリアずみ）の あとは まとめテスト・つぎの レッスンへ さそわない（どちらも もう おわった ところ → マップへ）
-    const gate = !result.again && /^(mini|boss)-/.test(result.nextTest ?? "") ? result.nextTest ?? "" : "";
     // loop133: ログインした 子の「きろくしないで おわる」→ コイン・クリアは のこらない（まえは「クリア！ 🪙 +25」と「のこらないよ」が いっしょに 出た）
     const unsaved = offline && hasAccountMark();
+    // loop134: まとめテスト・ボスは サーバーの nextTest の とおり（おさらいでも まだ ごうかく して いない テストは サーバーが かえす〈ループ 54〉。
+    // ループ 133 は おさらいの あと いつも けして いた → L10 の あと テストを しないで、つぎの 日 L10 を おさらいした 子が テストへ いけなかった）。
+    // きろくしないで おわった ときは サーバーが テストを ひらいて いない ので さそわない
+    const gate = !unsaved && /^(mini|boss)-/.test(result.nextTest ?? "") ? result.nextTest ?? "" : "";
     return (
       <div className="card rpg-rivets p-6 text-center">
         <div className="flex items-end justify-center gap-1" aria-hidden>

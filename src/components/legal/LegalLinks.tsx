@@ -6,13 +6,15 @@ import { LEGAL_DOCS, LEGAL_SLUGS } from "@/lib/legal/links";
 /** 登録画面の 同意の ことわり（メールでの 登録・LINE での 登録の 両方に 出す） */
 export function LegalConsentNote({ action }: { action: string }) {
   const link = "font-black text-[var(--volt)] underline underline-offset-4";
+  // loop134: /welcome（子どもの 画面・かなモード）にも 出る → LegalFooter と おなじく かなで（おとなの 画面では いままでどおり）
+  const k = useK();
   return (
     <p className="text-center text-xs text-[var(--ink-2)]">
       「{action}」を おすと、
-      <Link href={LEGAL_DOCS.terms.href} target="_blank" className={link}>{LEGAL_DOCS.terms.labelJa}</Link>
+      <Link href={LEGAL_DOCS.terms.href} target="_blank" className={link}>{k(LEGAL_DOCS.terms.labelJa, LEGAL_DOCS.terms.labelKana)}</Link>
       と
-      <Link href={LEGAL_DOCS.privacy.href} target="_blank" className={link}>{LEGAL_DOCS.privacy.labelJa}</Link>
-      に同意したことになります。
+      <Link href={LEGAL_DOCS.privacy.href} target="_blank" className={link}>{k(LEGAL_DOCS.privacy.labelJa, LEGAL_DOCS.privacy.labelKana)}</Link>
+      {k("に同意したことになります。", "に どういした ことに なります。")}
     </p>
   );
 }

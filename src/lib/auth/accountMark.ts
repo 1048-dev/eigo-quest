@@ -20,15 +20,20 @@ const AFTER_WHO_KEY = "eq.afterWho";
 const AFTER_WHO_MS = 15 * 60_000;
 export const safeAfterWho = (p: unknown): string | null =>
   typeof p === "string" && p.length <= 80 && /^\/[a-z0-9/_-]*$/i.test(p) && !p.includes("//") && isChildPage(p) && p !== "/map" ? p : null;
-export function rememberAfterWho(p: unknown, now = Date.now()) {
+/**
+ * loop134: who = まわされて きた ときに この 端末で さいごに あそんで いた 子の しるし（lastLearner()・わからなければ なし）。
+ * えらんだ 子（chosen）が ちがえば もどさない（まえは 15分 いないなら きょうだいでも その 子の /lesson/240 へ → 「まだ ひらいていない」）
+ */
+export function rememberAfterWho(p: unknown, now = Date.now(), who?: string) {
   const path = safeAfterWho(p);
   if (!path) return;
-  try { sessionStorage.setItem(AFTER_WHO_KEY, JSON.stringify({ path, at: now })); } catch { /* つかえない ときは マップへ */ }
+  try { sessionStorage.setItem(AFTER_WHO_KEY, JSON.stringify({ path, at: now, ...(who ? { who } : {}) })); } catch { /* つかえない ときは マップへ */ }
 }
-export function takeAfterWho(now = Date.now()): string | null {
+export function takeAfterWho(now = Date.now(), chosen?: string): string | null {
   try {
-    const v = JSON.parse(sessionStorage.getItem(AFTER_WHO_KEY) ?? "null") as { path?: unknown; at?: unknown } | null;
+    const v = JSON.parse(sessionStorage.getItem(AFTER_WHO_KEY) ?? "null") as { path?: unknown; at?: unknown; who?: unknown } | null;
     sessionStorage.removeItem(AFTER_WHO_KEY);
+    if (v && typeof v.who === "string" && chosen && v.who !== chosen) return null;
     return v && typeof v.at === "number" && now - v.at >= 0 && now - v.at < AFTER_WHO_MS ? safeAfterWho(v.path) : null;
   } catch {
     return null;

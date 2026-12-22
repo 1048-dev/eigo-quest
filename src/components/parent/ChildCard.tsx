@@ -105,6 +105,8 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
     setError(null);
     const name = nickname.trim();
     if (!name || name.length > AUTH_LIMITS.nicknameMax) { setError(`ニックネームは1〜${AUTH_LIMITS.nicknameMax}文字で入力してください。`); return; }
+    // loop134: 追加の フォームと おなじ（まえは サーバーの「ニックネーム（12文字まで）と学年…を確認してください」だけで わけが わからなかった）
+    if (/[<>]/.test(name)) { setError("ニックネームに < > は使えません。"); return; }
     const by = birthYear.trim();
     if (by && !/^(20\d{2})$/.test(by)) { setError("生まれ年は西暦4けたで入力してください（空欄でもかまいません）。"); return; }
     setBusy(true);

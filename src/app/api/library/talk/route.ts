@@ -1,4 +1,5 @@
-import { currentUserId } from "@/lib/auth";
+import { resolveLearner } from "@/lib/auth";
+import { learnerMismatch } from "@/lib/auth/learnerRef";
 import { isDbUp } from "@/lib/db";
 import { converse } from "@/lib/conversation/aiConversation";
 import { aiAllowed } from "@/lib/conversation/aiBudget";
@@ -27,9 +28,15 @@ export const POST = withApi("library-talk", async (req) => {
   let verified = false;
   try {
     if (await isDbUp()) {
-      const reached = await getReachedLesson(await currentUserId());
-      if (!isTalkUnlocked(theme, reached)) return jsonError(`Lesson ${Math.max(theme.unlockLesson, LIBRARY_RULES.freeTalkUnlockLesson)} を クリアすると ひらくよ。`, 403, { code: "LOCKED" });
-      verified = true;
+      // loop134: ひらいた 子（learnerRef）と いま えらばれて いる 子が ちがう・ログインが きれた → AI は つかわず 台本の 返事
+      // （まえは いまの 子で しらべて、L3 の きょうだいが えらばれると 403 → とちゅうから だまって 台本に。ログインが きれると おためし学習者も つくった）
+      const learner = await resolveLearner({ create: false });
+      const other = learner.kind === "none" || !!learnerMismatch(input.learnerRef, learner);
+      if (!other) {
+        const reached = await getReachedLesson(learner.userId);
+        if (!isTalkUnlocked(theme, reached)) return jsonError(`Lesson ${Math.max(theme.unlockLesson, LIBRARY_RULES.freeTalkUnlockLesson)} を クリアすると ひらくよ。`, 403, { code: "LOCKED" });
+      }
+      verified = !other;
     }
   } catch (e) {
     console.error(`[api:library-talk] could not check unlock; using scripted reply (${(e as Error)?.name ?? "Error"})`);
