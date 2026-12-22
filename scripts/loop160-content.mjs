@@ -8,12 +8,13 @@ const RP = (n) => `scripts/roleplay/world-${String(n).padStart(2, "0")}.ts`;
 
 /** ファイル まるごとの おきかえ [file, from, to]（from が もう ない ときは なにも しない） */
 export const RAW = [
-  // 1. L979: ごっこの あいては ハル（おべんとうを とりに もどりたい 子）。エンバーは「あとで」と とめる がわ
+  // 1. L979: あいて（キコ）は おべんとうを とりに もどりたい 子の やく。エンバーは「あとで」と とめる がわ。
+  //    あいては ほかの キャラを 名のらない（run19 P2 の きまり）ので「I'm Haru」とは いわない
   ...[W(33), RP(33)].flatMap((f) => [
-    [f, "Let's pretend I'm Ember. We're on the playground after the drill.", "Let's pretend I'm Haru. We're on the playground after the drill."],
-    [f, "わたしは エンバーって ことに しよう。くんれんの あと、", "わたしは ハルって ことに しよう。くんれんの あと、"],
-    [f, "Let's switch back! I'm Ember again. Later, do we go back by the stairs or the elevator?", "Let's switch back! I'm Haru again. Later, do we go back by the stairs or the elevator?"],
-    [f, "もとに もどろう！ わたしは また エンバー。あとで もどる ときは", "もとに もどろう！ わたしは また ハル。あとで もどる ときは"],
+    ...["Let's pretend I'm Ember. We're on the playground after the drill.", "Let's pretend I'm Haru. We're on the playground after the drill."].map((from) => [f, from, "Let's pretend I forgot my lunch box. We're on the playground after the drill."]),
+    ...["わたしは エンバーって ことに しよう。くんれんの あと、", "わたしは ハルって ことに しよう。くんれんの あと、"].map((from) => [f, from, "わたしが おべんとうばこを わすれた ことに しよう。くんれんの あと、"]),
+    ...["Let's switch back! I'm Ember again. Later, do we go back by the stairs or the elevator?", "Let's switch back! I'm Haru again. Later, do we go back by the stairs or the elevator?"].map((from) => [f, from, "Let's switch back! Later, do we go back by the stairs or the elevator?"]),
+    ...["もとに もどろう！ わたしは また エンバー。あとで もどる ときは", "もとに もどろう！ わたしは また ハル。あとで もどる ときは"].map((from) => [f, from, "もとに もどろう！ あとで もどる ときは"]),
     // L980: エンバーは しかいを えらぶ がわ。しかいは ビリモ（あいて）と きみ
     [f, "Let's pretend I'm Ember. We're the hosts of the drill today!", "We're the hosts of the drill today!"],
     [f, "ぼくは エンバーって ことに しよう。きょうは ぼくたちが くんれんの しかい", "きょうは ぼくたちが くんれんの しかい"],

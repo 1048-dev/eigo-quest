@@ -11813,7 +11813,7 @@
         ],
         "aiTask": {
           "goalJa": "キコが エンバーの やくを するよ。エンバーが「もどって いい？」と きいて きたら、Don't go back inside unless an adult says it's safe. を つかって やさしく とめよう",
-          "starterEn": "Let's pretend I'm Haru. We're on the playground after the drill. Oh no! My lunch box is still in the classroom! Can I go back and get it?",
+          "starterEn": "Let's pretend I forgot my lunch box. We're on the playground after the drill. Oh no! My lunch box is still in the classroom! Can I go back and get it?",
           "targetExpressions": [
             "Don't go back inside unless an adult says it's safe.",
             "Can I go back and get my lunch box? ― Not now. It can wait.",
@@ -11825,8 +11825,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm Haru. We're on the playground after the drill. Oh no! My lunch box is still in the classroom! Can I go back and get it?",
-                "ja": "わたしは ハルって ことに しよう。くんれんの あと、こうていに いるよ。あっ、たいへん！ おべんとうばこが まだ きょうしつに ある！ もどって とって きても いい？"
+                "en": "Let's pretend I forgot my lunch box. We're on the playground after the drill. Oh no! My lunch box is still in the classroom! Can I go back and get it?",
+                "ja": "わたしが おべんとうばこを わすれた ことに しよう。くんれんの あと、こうていに いるよ。あっ、たいへん！ おべんとうばこが まだ きょうしつに ある！ もどって とって きても いい？"
               },
               "answers": [
                 {
@@ -11921,8 +11921,8 @@
             },
             {
               "partner": {
-                "en": "Let's switch back! I'm Haru again. Later, do we go back by the stairs or the elevator?",
-                "ja": "もとに もどろう！ わたしは また ハル。あとで もどる ときは、かいだん？ それとも エレベーター？"
+                "en": "Let's switch back! Later, do we go back by the stairs or the elevator?",
+                "ja": "もとに もどろう！ あとで もどる ときは、かいだん？ それとも エレベーター？"
               },
               "answers": [
                 {

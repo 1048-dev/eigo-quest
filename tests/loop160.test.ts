@@ -52,9 +52,9 @@ describe("ループ 160", () => {
 
   it("ロールプレイ: ごっこの やくが はなしと あう・ねらいの 文の かたち", () => {
     const t979 = lesson(979).conversation!.rolePlay!.turns;
-    expect(t979[0].partner.en).toMatch(/^Let's pretend I'm Haru\./);
-    expect(t979[0].partner.ja).toMatch(/^わたしは ハルって/);
-    expect(t979[4].partner.en).toContain("I'm Haru again.");
+    expect(t979[0].partner.en).toMatch(/^Let's pretend I forgot my lunch box\./);
+    expect(t979[0].partner.ja).toMatch(/^わたしが おべんとうばこを わすれた ことに しよう。/);
+    expect(t979[4].partner.en).toMatch(/^Let's switch back! Later,/);
     expect(JSON.stringify(lesson(979).conversation!.rolePlay)).not.toContain("Ember");
     const t980 = lesson(980).conversation!.rolePlay!.turns;
     expect(t980[0].partner.en).toMatch(/^We're the hosts of the drill today!/);
@@ -65,7 +65,7 @@ describe("ループ 160", () => {
     expect(s1158).not.toContain("Your faucet will save");
     expect(s1158).toContain("If everyone in our class turns off the faucet");
     // ロールプレイの 台本（scripts/roleplay）も おなじ
-    expect(readFileSync("scripts/roleplay/world-33.ts", "utf8")).toContain("Let's pretend I'm Haru. We're on the playground");
+    expect(readFileSync("scripts/roleplay/world-33.ts", "utf8")).toContain("Let's pretend I forgot my lunch box. We're on the playground");
     expect(readFileSync("scripts/roleplay/world-21.ts", "utf8")).toContain("So you and Kiko didn't eat the pie!");
     expect(readFileSync("scripts/roleplay/world-39.ts", "utf8")).toContain("Great! That will save so much water.");
   });

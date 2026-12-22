@@ -442,7 +442,7 @@ export const WORLD_33: LessonRolePlay[] = [
   ], ["All the cards are in order! Now we know the steps.", "カードが ぜんぶ ならんだ！ これで てじゅんが わかったね。"]),
 
   L(979, "kiko", [
-    T("Let's pretend I'm Haru. We're on the playground after the drill. Oh no! My lunch box is still in the classroom! Can I go back and get it?", "わたしは ハルって ことに しよう。くんれんの あと、こうていに いるよ。あっ、たいへん！ おべんとうばこが まだ きょうしつに ある！ もどって とって きても いい？", [
+    T("Let's pretend I forgot my lunch box. We're on the playground after the drill. Oh no! My lunch box is still in the classroom! Can I go back and get it?", "わたしが おべんとうばこを わすれた ことに しよう。くんれんの あと、こうていに いるよ。あっ、たいへん！ おべんとうばこが まだ きょうしつに ある！ もどって とって きても いい？", [
       ["Not now. It can wait.", "いまは だめ。あとで いいよ。", "But my rice balls are in there!", "でも おにぎりが はいってるのに！"],
       ["Wait! The building isn't safe yet.", "まって！ たてものは まだ あんぜん じゃ ないよ。", "Not safe? But I'm so hungry!", "あんぜん じゃ ないの？ でも すごく おなかが すいたよ！"],
     ]),
@@ -458,7 +458,7 @@ export const WORLD_33: LessonRolePlay[] = [
       ["Can I go back and get my lunch box?", "もどって おべんとうばこを とって きても いい？", "Not now. It can wait.", "いまは だめ。あとで いいよ。"],
       ["Oh no! Can I go back and get my lunch box?", "たいへん！ もどって おべんとうばこを とって きても いい？", "Not now. It can wait. Safety comes first!", "いまは だめ。あとで いいよ。あんぜんが いちばん！"],
     ]),
-    T("Let's switch back! I'm Haru again. Later, do we go back by the stairs or the elevator?", "もとに もどろう！ わたしは また ハル。あとで もどる ときは、かいだん？ それとも エレベーター？", [
+    T("Let's switch back! Later, do we go back by the stairs or the elevator?", "もとに もどろう！ あとで もどる ときは、かいだん？ それとも エレベーター？", [
       ["The stairs! And only when an adult says it's safe.", "かいだん！ それに、おとなが あんぜん だと いった とき だけ。", "Got it! The stairs, and only with an adult's OK.", "わかった！ かいだんで、おとなが いいと いった とき だけね。"],
       ["The stairs. Never use the elevator.", "かいだん。エレベーターは ぜったいに つかわない。", "Right! The elevator might stop.", "そうだね！ エレベーターは とまる かも しれないもんね。"],
     ]),
