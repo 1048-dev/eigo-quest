@@ -74,13 +74,13 @@ export const RAW = [
 /** [lesson, path, from, to]  from が null なら まるごと かえる（こたえ・「Your turn」の 黒板 ＝ その セグメントで 先生が いう ことば） */
 export const OPS = [
   [718, "teacher.segments.17.slide.items", null, ["I haven't been abroad yet. I want to visit Canada someday!"]],
-  [718, "teacher.segments.19.slide.items", null, ["Yes, I have.", "No, I haven't."]],
+  [718, "teacher.segments.19.slide.items", null, ["I have.", "No, I haven't."]],
   [199, "teacher.segments.18.slide.items", null, ["She is good at drawing.", "She is good at soccer."]],
   [199, "teacher.segments.19.slide.items", null, ["She is good at drawing."]],
   [730, "teacher.segments.17.slide.items", null, ["It must be a pencil because you can write with it!"]],
   [512, "teacher.segments.18.slide.items", null, ["The cat is shorter than the giraffe."]],
   [584, "teacher.segments.19.slide.items", null, ["They were too loud."]],
-  [233, "teacher.segments.19.slide.items", null, ["I like swimming."]],
+  [233, "teacher.segments.19.slide.items", null, ["A pool for swimming."]],
   [738, "teacher.segments.17.slide.items", null, ["It's a huge bed!", "It's a tiny eraser!"]],
   [803, "teacher.segments.17.slide.items", null, ["You can draw her a picture.", "You can call her."]],
   [715, "teacher.segments.17.slide.items", null, ["First, we'll go to the park.", "Then, we'll have lunch.", "Finally, we'll go home."]],
@@ -88,7 +88,7 @@ export const OPS = [
   [961, "teacher.segments.18.slide.items", null, ["That tree is a cherry tree."]],
   [1164, "teacher.segments.8.slide.items", null, ["That's a great point. However, someone needs to look after the shelf."]],
   [1164, "teacher.segments.18.slide.items", null, ["That's a great point.", "That's wrong."]],
-  [856, "teacher.segments.6.slide.items", null, ["Cool? I touched it. It's warm, not cold!", "What do you mean by \"cool\"?", "Here, it means great.", "Oh, it means great!"]],
+  // L856 s6（expressions）は レッスンの 文しか のせられない（unknownSlideItems）ので そのまま
   [856, "teacher.segments.19.slide.items", null, ["A galley is a kitchen on a ship."]],
   // アメリカ英語の ことば（vocab と ことばの スライド）
   [954, "vocab.2.en", null, "faucet"],
