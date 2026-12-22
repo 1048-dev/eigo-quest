@@ -12,7 +12,7 @@ import { vttUrlFor } from "@/lib/teacher/media";
 import type { TeacherSegmentKind } from "@/lib/domain/types";
 import { EmmaAnimated, EmmaPhoto, type EmmaGesture } from "./EmmaAnimated";
 import { backgroundSrc, hasEmmaArt } from "@/lib/art/renderedArt";
-import { EMMA_REACTION_MS, emmaPosePool, emmaReactionPool, type EmmaPhotoPose } from "@/lib/teacher/emmaPose";
+import { EMMA_REACTION_MS, emmaPosePool, emmaReactionPool, reactionPoolWhile, type EmmaPhotoPose } from "@/lib/teacher/emmaPose";
 import { useTeacherPlayer, type PlayerState } from "./useTeacherPlayer";
 import { ReportEnglishButton } from "@/components/common/ReportEnglishButton";
 import { speakItem } from "@/lib/speech/tts";
@@ -180,7 +180,13 @@ function Countdown({ left, total, prompt, mic, compact }: { left: number; total:
 // ---------------------------------------------------------------------------
 interface MicApi { on: boolean; level: number; error: string; toggle: () => void }
 
-function useMicMeter(): MicApi {
+/**
+ * loop142: マイクを つかうのは メーターが 見える とき（active ＝ こどもの ばん）だけ。まえは 1回 ON に すると レッスンの あいだ ずっと
+ * マイクが ひらき（iPhone は 録音モードに なり エマ先生の 声が 小さく／受話口から 出る ことが ある）、1秒に 15回 教室 ぜんぶを 描きなおし、
+ * 画面を かくしても とまらなかった。いまは ON の まま でも こどもの ばんが おわれば マイクを はなし、つぎの ばんで また つける。
+ * メーターは 10だん の だんが かわった ときだけ 描く。AudioContext は resume（iPhone で 0 の まま に ならない）
+ */
+function useMicMeter(active: boolean): MicApi {
   const [on, setOn] = useState(false);
   const [level, setLevel] = useState(0);
   const [error, setError] = useState("");
@@ -188,47 +194,71 @@ function useMicMeter(): MicApi {
   /** 改善ループ 44: マイクを まって いる あいだに 画面を はなれた → とどいた マイクは すぐ はなす（まえは つきっぱなし） */
   const gone = useRef(false);
   const asking = useRef(false);
-  const stop = () => { stopRef.current(); stopRef.current = () => {}; setOn(false); setLevel(0); };
+  const want = useRef(false);
+  const activeRef = useRef(active);
+  activeRef.current = active;
+  /** release の たびに ふえる（まって いる あいだに はなした マイクは とどいても すぐ とじる） */
+  const gen = useRef(0);
+  const release = () => { gen.current++; stopRef.current(); stopRef.current = () => {}; setLevel(0); };
   useEffect(() => { gone.current = false; return () => { gone.current = true; stopRef.current(); }; }, []);
-  const toggle = async () => {
-    if (on) { stop(); return; }
-    if (asking.current) return; // つづけて おしても マイクは 1つ
+  const start = async (): Promise<boolean> => {
+    if (asking.current) return true; // つづけて おしても マイクは 1つ
     asking.current = true;
-    setError("");
+    const myGen = gen.current;
     try {
       if (!navigator.mediaDevices?.getUserMedia) throw new Error("no mic");
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      if (gone.current) { stream.getTracks().forEach((tr) => tr.stop()); return; }
+      if (gone.current || !want.current || !activeRef.current || myGen !== gen.current) { stream.getTracks().forEach((tr) => tr.stop()); return true; }
       const Ctx = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
-      if (!Ctx) throw new Error("no audio");
+      if (!Ctx) { stream.getTracks().forEach((tr) => tr.stop()); throw new Error("no audio"); }
       const ctx = new Ctx();
+      void ctx.resume?.().catch(() => {});
       const an = ctx.createAnalyser();
       an.fftSize = 512;
       ctx.createMediaStreamSource(stream).connect(an);
       const buf = new Uint8Array(an.fftSize);
       let raf = 0;
       let last = 0;
+      let shown = -1;
       const loop = (t: number) => {
         if (t - last > 66) {
           an.getByteTimeDomainData(buf);
           let sum = 0;
           for (const b of buf) sum += ((b - 128) / 128) ** 2;
-          setLevel(Math.min(1, Math.sqrt(sum / buf.length) * 4));
+          const v = Math.round(Math.min(1, Math.sqrt(sum / buf.length) * 4) * 10) / 10;
+          if (v !== shown) { shown = v; setLevel(v); }
           last = t;
         }
         raf = requestAnimationFrame(loop);
       };
       raf = requestAnimationFrame(loop);
       stopRef.current = () => { cancelAnimationFrame(raf); stream.getTracks().forEach((tr) => tr.stop()); void ctx.close().catch(() => {}); };
-      setOn(true);
+      return true;
     } catch {
-      setError("マイクは つかわなくても だいじょうぶ！");
-      setOn(false);
+      return false;
     } finally {
       asking.current = false;
     }
   };
-  return { on, level, error, toggle: () => void toggle() };
+  // こどもの ばんの あいだ だけ マイクを ひらく・画面を かくしたら はなす
+  useEffect(() => {
+    if (!on || !active) { release(); return; }
+    const vis = () => { if (document.hidden) release(); else if (want.current) void start(); };
+    void start().then((ok) => { if (!ok && !gone.current) { want.current = false; setOn(false); setError("マイクは つかわなくても だいじょうぶ！"); } });
+    document.addEventListener("visibilitychange", vis);
+    return () => { document.removeEventListener("visibilitychange", vis); release(); };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [on, active]);
+  const toggle = () => {
+    if (on) { want.current = false; setOn(false); return; }
+    setError("");
+    want.current = true;
+    setOn(true);
+    // ボタンを おした しゅんかんに マイクの きょかを きく（iPhone は ユーザーの そうさの なかで ないと だめな ことが ある）。メーターは こどもの ばんだけ
+    // （いまが こどもの ばん でなければ、とどいた マイクは start が すぐ とじる）
+    void start().then((ok) => { if (!ok) { want.current = false; setOn(false); setError("マイクは つかわなくても だいじょうぶ！"); } });
+  };
+  return { on, level, error, toggle };
 }
 
 function MicBar({ level }: { level: number }) {
@@ -354,11 +384,13 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
     heldForReport.current = false;
   };
   const [sub, setSub] = useState<SubMode>(initial?.sub ?? "both");
-  const mic = useMicMeter();
+  const mic = useMicMeter(state.phase === "pausing" && !state.paused);
   const kanaMode = useKanaModeValue().kana;
   const seg = timeline.segments[state.index];
   const gesture = gestureFor(seg, state);
-  const posePool = reaction?.pool ?? emmaPosePool({ gesture, kind: seg?.kind, phase: state.paused ? "ready" : state.phase });
+  const posePhase = state.paused ? "ready" : state.phase;
+  // loop142: ほめる ポーズの まま 話しはじめたら 口の ある ポーズに
+  const posePool = (reaction && reactionPoolWhile(reaction.pool, posePhase)) ?? emmaPosePool({ gesture, kind: seg?.kind, phase: posePhase });
   // おなじ パートの なかでも ばめん（話す → こどもの ばん）が かわれば ちがう ポーズに
   const poseSeed = reaction ? reaction.seed : state.index * 3 + (state.phase === "speaking" ? 0 : 1);
   const rate = state.rate;
@@ -390,7 +422,7 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
         <div className="relative mx-auto h-[220px] w-[220px] sm:h-auto sm:w-full sm:max-w-none sm:aspect-square">
           {photoTeacher
             ? <EmmaPhoto gesture={gesture} pool={posePool} seed={poseSeed} talking={state.phase === "speaking" && !state.paused} getViseme={getViseme} getLevel={getLevel} label={teacherName} />
-            : <EmmaAnimated gesture={gesture} getViseme={state.phase === "speaking" ? getViseme : undefined} label={teacherName} />}
+            : <EmmaAnimated gesture={gesture} getViseme={state.phase === "speaking" && !state.paused ? getViseme : undefined} label={teacherName} />}
           <span className="absolute left-2 top-2 rounded-full bg-black/55 px-2 py-0.5 text-[11px] font-black text-white backdrop-blur">👩‍🏫 {teacherName}</span>
         </div>
         {/* 黒板 */}

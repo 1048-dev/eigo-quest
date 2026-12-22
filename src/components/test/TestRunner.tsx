@@ -77,7 +77,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
     // 改善ループ 3: まえの 問題も けす（「もういちど！」の あと、あたらしい 問題が とどくまで まえの 1問めが 見えて、こたえると ずれた）
     setSession(null);
     setResult(null); setIdx(0); setAnswers([]); setError(null); setSubmitFailed(false); setResume(null); setStartFailed(false); setPracticing(false);
-    apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/start`, TestStartResponseSchema, { arenaMode, reviewAlertId }, { timeoutMs: 10_000, retries: 1 }).then(async (res) => {
+    apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/start`, TestStartResponseSchema, { arenaMode, reviewAlertId, kana: kanaRef.current }, { timeoutMs: 10_000, retries: 1 }).then(async (res) => {
       // loop138: 無料体験が おわった（402）→ おくった ときと おなじ カード（まえは ふつうの エラーの 文）
       if (res.status === 402) { setOtherChild("plan"); return; }
       if (!practice && (isUnreachable(res) || res.data.offline) && hasAccountMark()) { setStartFailed(true); return; }

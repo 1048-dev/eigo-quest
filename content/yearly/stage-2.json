@@ -9,7 +9,7 @@
     {
       "id": "y2-l01", "skill": "listening", "format": "picture",
       "audio": [{ "speaker": "N", "en": "The girl is riding a bike." }],
-      "promptJa": "きいて あう 絵を えらぼう",
+      "promptJa": "きいて あう えを えらぼう",
       "choices": ["👧🚲", "👧🏊", "👦🚲"],
       "alt": ["a girl riding a bike", "a girl swimming", "a boy riding a bike"],
       "answer": 0
@@ -17,7 +17,7 @@
     {
       "id": "y2-l02", "skill": "listening", "format": "picture",
       "audio": [{ "speaker": "N", "en": "It was snowy yesterday, so we made a snowman." }],
-      "promptJa": "きのうは どんな 日？",
+      "promptJa": "きのうは どんな ひ？",
       "choices": ["🏖️☀️", "⛄❄️", "🌧️☂️"],
       "alt": ["a sunny beach", "a snowman in the snow", "an umbrella in the rain"],
       "answer": 1
@@ -90,7 +90,7 @@
         { "speaker": "A", "en": "That sounds fun!" }
       ],
       "prompt": "What will Mia do on Sunday?",
-      "promptJa": "ミアの 日よう日の よていは？",
+      "promptJa": "ミアの にちようびの よていは？",
       "choices": ["Go swimming.", "Clean her room.", "Bake cookies with her grandma.", "Buy cookies at a store."],
       "answer": 2
     },
@@ -236,7 +236,7 @@
     {
       "id": "y2-r07", "skill": "reading", "format": "grammar",
       "prompt": "We ( ) to the aquarium last Sunday.",
-      "promptJa": "last Sunday に 気を つけよう",
+      "promptJa": "last Sunday に きを つけよう",
       "choices": ["go", "are going", "went", "will go"],
       "answer": 2
     },
@@ -304,7 +304,7 @@
       {
         "id": "y2-s1", "kind": "picture",
         "askEn": "Look at the picture. What are the people doing?",
-        "askJa": "絵を みてね。ひとたちは なにを しているかな？",
+        "askJa": "えを みてね。ひとたちは なにを しているかな？",
         "picture": {
           "emoji": "🏞️👦⚽👧🚲🐕",
           "descriptionEn": "This is a park. A boy is playing soccer. A girl is riding a bike. A dog is running."
@@ -342,7 +342,7 @@
   "writing": {
     "kind": "sentences",
     "promptEn": "Write three sentences about your favorite day of the week.",
-    "promptJa": "いちばん すきな ようびに ついて、えいごで 3つの 文を 書こう。",
+    "promptJa": "いちばん すきな ようびに ついて、えいごで 3つの ぶんを かこう。",
     "targetSentences": 3,
     "minWords": 12,
     "maxWords": 40,

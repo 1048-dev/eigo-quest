@@ -165,6 +165,19 @@ export function lessonStudyDay(now: Date, sinceStartMs?: number): string {
   const startDay = localDate(new Date(now.getTime() - sinceStartMs));
   return startDay < today ? startDay : today;
 }
+/**
+ * loop142: テストを かぞえる 日。きょう（0時の あと）に おわった レッスンが はじめた 日（きのう）で かぞえられて いて、
+ * それが MIDNIGHT_LESSON_MS いない なら、おなじ すわった 時間の つづき ＝ その 日。ほかは きょう
+ */
+export async function sittingDay(userId: string, now: Date): Promise<string> {
+  const today = localDate(now);
+  const last = await prisma.lessonProgress.findFirst({
+    where: { userId, status: "COMPLETED", completedAt: { gte: new Date(now.getTime() - MIDNIGHT_LESSON_MS), lte: now } },
+    orderBy: { completedAt: "desc" }, select: { completedAt: true, completedOn: true },
+  }).catch(() => null);
+  if (!last?.completedAt || !last.completedOn) return today;
+  return last.completedOn < today && localDate(last.completedAt) === today ? last.completedOn : today;
+}
 /** 改善ループ 40: クリアして すぐ（1分 いない）に おなじ レッスンが また とどいた ＝ おなじ ものが 2回 おくられた（レッスンは 1分では おわらない） */
 const DOUBLE_SEND_MS = 60_000;
 
@@ -202,14 +215,15 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
     // なので 上では わからない）→ この 回の こたえが もう ある なら 2回 きろくしない（まちがいを 2回 かぞえて 記憶が 2ばい へった）。
     // ごほうびは この 回に もらった ぶん（かいわの +5 など）を かえす
     if (alreadyCompleted && input.retry && input.sinceStartMs != null && input.logs.length > 0) {
-      const start = new Date(now.getTime() - input.sinceStartMs - 5_000);
+      // loop142: とちゅうの レッスンは 6日 のこる → さがす はばは RETRY_WINDOW_MS まで（べつの 日の おさらいを「もう おくった」と まちがえない）
+      const start = new Date(now.getTime() - Math.min(input.sinceStartMs, RETRY_WINDOW_MS) - 5_000);
       const sent = await tx.itemResponse.findFirst({
         where: { userId, attemptId: null, itemId: { in: [...new Set(input.logs.map((l) => l.itemId))] }, createdAt: { gte: start, lt: now } },
         orderBy: { createdAt: "desc" }, select: { createdAt: true },
       });
       if (sent) {
         const rows = await tx.coinLedger.findMany({ where: { userId, refType: { in: ["lesson", "conversation"] }, refId: `${lessonNo}`, createdAt: { gte: start } }, orderBy: { amount: "desc" }, select: { amount: true, reason: true } });
-        return { ok: true as const, reward: rewardFromLessonLedger(rows), streakReward: await sentStreakReward(tx, userId, localDate(sent.createdAt), sent.createdAt), nextTest, again: true };
+        return { ok: true as const, reward: rewardFromLessonLedger(rows), streakReward: await sentStreakReward(tx, userId, lessonStudyDay(sent.createdAt, input.sinceStartMs - (now.getTime() - sent.createdAt.getTime())), sent.createdAt), nextTest, again: true };
       }
     }
     // 今日これまでに完了した新しいレッスン数（今回を含まない）→ 1日の回数でコインが変わる
@@ -315,7 +329,9 @@ export async function submitTest(
   }
   const score = feedback.filter((f) => f.correct).length / Math.max(1, questions.length);
   const passed = score >= a.passRate;
-  const today = localDate(now);
+  // loop142: 0時を またいで おわった レッスン（loop141 で はじめた 日の ぶん）の すぐ あとの テストも おなじ 日。まえは 23:40〜0:10 の
+  // レッスン（12/30）の あと 0:15 の テストが 12/31 に なり、1回 すわった だけで れんぞくが 2日 ふえた
+  const today = await sittingDay(userId, now);
   const source: AttemptSource = a.kind === "ARENA" ? "ARENA" : a.kind === "TREASURE" ? "TREASURE_ALERT" : "NORMAL";
   // TREASURE は動的ID（treasure-12）なので Assessment テーブルの共通行 "treasure" にぶら下げる
   const assessmentRowId = a.kind === "TREASURE" ? "treasure" : a.id;

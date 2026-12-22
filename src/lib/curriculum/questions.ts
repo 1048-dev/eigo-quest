@@ -11,6 +11,7 @@ import { shuffle } from "./shuffle";
 import { canPicture, isPictureEmoji } from "./emoji";
 import { MeaningSet, emojiKey } from "./choiceMeaning";
 import { pictureClash } from "./pictureClash";
+import { speechWords } from "@/lib/speech/speechMatch";
 import { FIRST_LAZY_PHONICS_WORLD, LAST_PHONICS_WORLD, assertPhonicsLoaded, worldPhonics, type WorldPhonicsQuestion } from "./phonicsWorlds";
 import { focusExampleWord, spokenPhonicsWord } from "./phonicsButtons";
 import { VOWEL_TEAMS, VOWEL_TEAM_INTRO, possibleSounds, shortVowelOf, teamSound } from "./vowelTeams";
@@ -471,6 +472,14 @@ function lazyWorldQuestion(item: LearningItemDef, rng: () => number): WorldPhoni
   return null;
 }
 
+const SOUND_CACHE = new Map<string, string>();
+/** loop142: ことばの 音の かぎ（おなじ 音の ことばは おなじ かぎ。speechMatch の SAME） */
+function sound(s: string): string {
+  let v = SOUND_CACHE.get(s);
+  if (v === undefined) { v = speechWords(s).join(" "); SOUND_CACHE.set(s, v); }
+  return v;
+}
+
 function distractors(target: LearningItemDef, pool: readonly LearningItemDef[], n: number, rng: () => number, taken: readonly LearningItemDef[] = []) {
   // おなじ ことば・おなじ 日本語の 項目が べつの 回にも あるので、選択肢が かさならないように 1つずつに する
   const norm = (s: string) => s.trim().toLowerCase();
@@ -480,10 +489,15 @@ function distractors(target: LearningItemDef, pool: readonly LearningItemDef[], 
   const jaSet = new MeaningSet();
   const textSet = new MeaningSet();
   for (const c of [target, ...taken]) { jaSet.add(c.ja); textSet.add(c.text); }
+  // loop142: おなじ 音の ことば（sun／son・see／sea・hear／here）を ならべない。かなモードの「きこえた ことばは どれ？」で 2つが
+  // おなじ 音に なり、絵の 問題でも「sun」に ☀️ と 👦 が ならんだ。乱数は つかわない（おなじ seed で おなじ 問題）
+  const seenSound = new Set([target, ...taken].map((t) => sound(t.text)).filter(Boolean));
   for (const p of shuffle(pool, rng)) {
     if (out.length >= n) break;
     if (p.id === target.id || p.kind !== target.kind) continue;
     if (seenText.has(norm(p.text)) || seenJa.has(p.ja.trim())) continue;
+    const ps = sound(p.text);
+    if (ps && seenSound.has(ps)) continue;
     // run20 C: 意味の かさなる ことば（さようなら／バイバイ・「げんき？」と「げんき？ ― げんきだよ。」）は ならべない
     // （絵の 選択肢の おなじ 絵文字は pictureDistractors と distinctKey が のぞく）
     if (jaSet.clashes(p.ja) || textSet.clashes(p.text)) continue;
@@ -491,6 +505,7 @@ function distractors(target: LearningItemDef, pool: readonly LearningItemDef[], 
     textSet.add(p.text);
     seenText.add(norm(p.text));
     seenJa.add(p.ja.trim());
+    if (ps) seenSound.add(ps);
     out.push(p);
   }
   return out;

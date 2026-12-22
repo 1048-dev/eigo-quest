@@ -6,6 +6,8 @@ import { yearlySpec } from "./spec";
 import type { ChoiceItem, YearlyTest } from "./types";
 
 const JA = /[぀-ヿ㐀-鿿]/;
+/** loop142: 漢字 */
+const KANJI = /[㐀-鿿]/;
 const LATIN = /[A-Za-z]/;
 /** 個人情報を きく ことば（AI の しけんかんは 本名・年齢・住所・学校名などを きかない） */
 export const PERSONAL_INFO = /\b(your (full |real )?name|address|what school|which school|name of your school|phone|e-?mail address|how old|your birthday|where do you live)\b/i;
@@ -25,6 +27,8 @@ export function validateChoiceItem(item: ChoiceItem, test: Pick<YearlyTest, "sta
   if (item.choices.some((c) => !c.trim() || JA.test(c))) at("選択肢が からっぽ か 日本語");
   if (item.promptJa != null && test.stage >= 3) at("ステージ3 以上は 日本語の ヒントを 出さない");
   if (item.promptJa != null && !JA.test(item.promptJa)) at("promptJa に 日本語が ない");
+  // loop142: ステージ1・2 は 1・2年の 子も うける → ヒントは かな だけ（まえは 絵・日・気 が 出て いた）
+  if (item.promptJa != null && test.stage <= 2 && KANJI.test(item.promptJa)) at("ステージ1・2 の promptJa に 漢字");
   if (item.prompt && JA.test(item.prompt)) at("prompt に 日本語");
 
   if (skill === "listening") {
@@ -90,6 +94,7 @@ export function validateYearlyTest(test: YearlyTest): string[] {
     const pa = (m: string) => at(`${p.id}: ${m}`);
     if (!new RegExp(`^y${test.stage}-s\\d$`).test(p.id)) pa("id の 形（y1-s1 のように）");
     if (!p.askEn.trim() || JA.test(p.askEn) || !JA.test(p.askJa)) pa("askEn / askJa");
+    if (test.stage <= 2 && (KANJI.test(p.askJa) || KANJI.test(sp.introJa ?? ""))) pa("ステージ1・2 の askJa / introJa に 漢字");
     if (PERSONAL_INFO.test(p.askEn)) pa("個人情報を きいている");
     if (p.kind === "picture" && (!p.picture?.emoji || !p.picture.descriptionEn)) pa("picture に 絵が ない");
     if (p.kind === "readAloud" && (!p.readText || p.readText.split(/\s+/).length < 8)) pa("readAloud の 文（8 語 以上）");
@@ -104,6 +109,7 @@ export function validateYearlyTest(test: YearlyTest): string[] {
   const w = test.writing;
   if (w.kind !== spec.writing) at(`writing は ${spec.writing}`);
   if (!w.promptEn || JA.test(w.promptEn) || !JA.test(w.promptJa) || !w.sample.trim()) at("writing の promptEn / promptJa / sample");
+  if (test.stage <= 2 && KANJI.test(w.promptJa)) at("ステージ1・2 の writing の promptJa に 漢字");
   if (PERSONAL_INFO.test(w.promptEn)) at("writing が 個人情報を きいている");
   if (w.kind === "words") {
     if (!w.items || w.items.length !== 3) at("words は 3 つ");

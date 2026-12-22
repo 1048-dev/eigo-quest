@@ -6,7 +6,8 @@ import { hasJapanese, KEYBOARD_HINT_JA } from "@/lib/grading/localGrader";
 import { englishWords } from "@/lib/yearly/scoring";
 import { speakItem } from "@/lib/speech/tts";
 import type { WritingTask } from "@/lib/yearly/types";
-import { useK } from "@/lib/kana/KanaMode";
+import { useK, useKanaMode } from "@/lib/kana/KanaMode";
+import { contentJaForChild } from "@/lib/kana/gradeKanji";
 
 /** ステージ1 の ことばの 選択肢: 3つの 絵の こたえ ぜんぶ（絵ごとに ならびを ずらす。きまった じゅんばん） */
 export function wordOptions(task: WritingTask, i: number): string[] {
@@ -37,13 +38,15 @@ export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
   stage?: number;
 }) {
   const k = useK();
+  // loop142: 1・2年（かなモード）の 子には 漢字の 問題文を 出さない
+  const promptJa = contentJaForChild(task.promptJa, useKanaMode());
   const count = englishWords(text).length;
   const soundPick = stage === 1 && task.kind === "words" && (task.items ?? []).length >= 2;
   return (
     <div className="space-y-3">
       <div className="rounded-2xl bg-[var(--surface)] p-3">
         <p lang="en" className="font-black leading-snug">{task.promptEn}</p>
-        <p className="mt-1 text-sm text-[var(--ink-2)]">{soundPick ? "えを みて、🔊で きいて あう ことばを えらぼう。" : task.promptJa}</p>
+        <p className="mt-1 text-sm text-[var(--ink-2)]">{soundPick ? "えを みて、🔊で きいて あう ことばを えらぼう。" : promptJa}</p>
       </div>
 
       {task.email && (

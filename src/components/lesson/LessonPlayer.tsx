@@ -52,7 +52,10 @@ const FeedbackButton = dynamic(() => import("@/components/common/FeedbackButton"
  * よさん 230 kB を こえた（エマ先生の うごき ループ 116〜119）。かいわは いつも さいごの ステップ なので、ページが ひらいて 3 秒で
  * しずかに 読みはじめれば まず まに あう（先生の 教室〈LessonSteps の loadClassroom〉と おなじ やりかた・retryImport で やりなおし）。
  */
-const loadConversation = () => retryImport(() => import("@/components/lesson/ConversationStep"));
+type ConversationModule = typeof import("@/components/lesson/ConversationStep");
+/** loop142: とれた チャンクは ここに おぼえる（つぎの レッスンでも すぐ）。しっぱいは おぼえない（next/dynamic は おぼえて しまい、電波が もどっても ページの あいだ ずっと「よみこめなかった」だった） */
+let conversationModule: ConversationModule | null = null;
+const loadConversation = () => retryImport(() => import("@/components/lesson/ConversationStep")).then((m) => (conversationModule = m));
 if (typeof window !== "undefined") setTimeout(() => void loadConversation().catch(() => undefined), 3000);
 const ConversationLoading = () => <div className="card p-6 text-center text-sm font-bold text-[var(--ink-2)]" data-testid="conversation-loading">💬 おしゃべりの じゅんびを しているよ…</div>;
 /**
@@ -60,16 +63,38 @@ const ConversationLoading = () => <div className="card p-6 text-center text-sm f
  * オフラインの ページに なって この 回の レッスンが きえた。いまは「もういちど／きょうは とばす」の カード（とばしても レッスンは クリア）
  */
 type ConversationProps = ComponentProps<typeof ConversationStepT>;
-function ConversationUnavailable({ onDone }: ConversationProps) {
+function ConversationUnavailable({ onDone, onRetry }: Pick<ConversationProps, "onDone"> & { onRetry: () => void }) {
   return (
     <div className="card p-6 text-center" data-testid="conversation-unavailable" role="alert">
       <p className="font-bold">💬 おしゃべりが よみこめなかったよ。でんぱが もどったら「もういちど」を おしてね。</p>
-      <button type="button" className="btn btn-coin mt-4 w-full" onClick={() => window.location.reload()}>もういちど</button>
+      {/* loop142: ページを 読みなおさない（まえは reload → 電波が ない まま おすと ページごと ひらけなかった） */}
+      <button type="button" className="btn btn-coin mt-4 w-full" onClick={onRetry}>もういちど</button>
       <button type="button" className="btn btn-primary mt-3 w-full" onClick={() => onDone([], false, 0)}>きょうは とばす</button>
     </div>
   );
 }
-const ConversationStep = dynamic(() => loadConversation().then((m) => m.ConversationStep, () => ConversationUnavailable), { ssr: false, loading: ConversationLoading });
+/** loop142: かいわの チャンクを よむ。だめなら カード →「もういちど」か 電波が もどった ときに また よむ（ページは そのまま） */
+function ConversationStep(props: ConversationProps) {
+  const [mod, setMod] = useState<ConversationModule | null>(() => conversationModule);
+  const [failed, setFailed] = useState(false);
+  const [tryNo, setTryNo] = useState(0);
+  useEffect(() => {
+    if (mod) return;
+    let live = true;
+    setFailed(false);
+    loadConversation().then((m) => { if (live) setMod(m); }, () => { if (live) setFailed(true); });
+    return () => { live = false; };
+  }, [mod, tryNo]);
+  useEffect(() => {
+    if (!failed) return;
+    const h = () => setTryNo((n) => n + 1);
+    window.addEventListener("online", h);
+    return () => window.removeEventListener("online", h);
+  }, [failed]);
+  if (mod) return <mod.ConversationStep {...props} />;
+  if (failed) return <ConversationUnavailable onDone={props.onDone} onRetry={() => setTryNo((n) => n + 1)} />;
+  return <ConversationLoading />;
+}
 /** 改善ループ 130: おさらいで かいわの コインを もう もらった レッスン → 「🪙+5」と いわない（サーバーは 0 なのに 2 回 やくそく して いた） */
 const REVIEW_CONVERSATION: ConversationVariant = { coinNote: null, doneText: "かいわ クリア！" };
 
@@ -385,8 +410,9 @@ export function LessonPlayer({ data: rawData, offline: offlineAtStart, initial }
         ? <EmmaSays items={byIds(s.itemIds)} lessonNo={lesson.lessonNo} actions={Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]))} onDone={next} />
         : <TprDrill items={byIds(s.itemIds)} actions={Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]))} onDone={next} older={older} />)}
       {s.kind === "phonics" && <Phonics focus={s.focus} words={s.words} tipJa={s.tipJa} examples={s.examples} spoken={s.spoken} sounds={s.sounds} onDone={next} />}
-      {/* 改善ループ 129: 1・2年の 子（かなモード）は L401 いこうも タイプ しない →「おとで えらぼう」 */}
-      {s.kind === "school_expressions" && <SchoolExpressions items={byIds(s.itemIds)} testPoints={s.testPoints} mode={kanaMode.kana && (s.listen ?? []).length > 0 ? "listen" : s.mode} listen={s.listen} writeItems={byIds(s.wordItemIds)} onDone={next} />}
+      {/* 改善ループ 129: 1・2年の 子（かなモード）は L401 いこうも タイプ しない →「おとで えらぼう」
+          loop142: えらぶ 問題が ない ときも（まえは かく ステップに なり、いみを かくした ので「かいてみよう：「」」が 空）。リスト ＋ つぎへ だけ */}
+      {s.kind === "school_expressions" && <SchoolExpressions items={byIds(s.itemIds)} testPoints={s.testPoints} mode={kanaMode.kana ? "listen" : s.mode} listen={s.listen} writeItems={byIds(s.wordItemIds)} onDone={next} />}
       {s.kind === "passage" && <PassageReading mode={s.mode} lines={s.lines} questions={s.questions} onDone={next} />}
       {s.kind === "pronunciation" &&<Pronunciation items={byIds(s.itemIds)} onDone={next} />}
       {s.kind === "quiz" && (quizAgain?.ask ? (

@@ -159,6 +159,7 @@ describe("loop140 そのほか", () => {
     expect(g).toContain("if (stale.current) {");
     expect(g).toContain("stale.current = true; setMsg(LOST_REPLY_JA)");
     expect(g).toContain('document.addEventListener("visibilitychange", h);');
-    expect(src("src/components/lesson/LessonPlayer.tsx")).toContain("loadConversation().then((m) => m.ConversationStep, () => ConversationUnavailable)");
+    // loop142: next/dynamic を やめ、カードの「もういちど」で ページを 読みなおさず また よむ
+    expect(src("src/components/lesson/LessonPlayer.tsx")).toContain("if (failed) return <ConversationUnavailable onDone={props.onDone} onRetry={() => setTryNo((n) => n + 1)} />;");
   });
 });

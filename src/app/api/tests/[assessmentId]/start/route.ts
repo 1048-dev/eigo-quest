@@ -11,6 +11,8 @@ import { e2eAnswersOf } from "@/lib/offline/tests";
 const Body = z.object({
   arenaMode: z.enum(["MIXED", "LISTENING", "SPEAKING", "WRITING"]).optional().catch(undefined),
   reviewAlertId: z.string().optional().catch(undefined),
+  // loop142: サーバーの DB が とまった ときの 出題（offlineTestStart）だけ つかう。ふつうの 出題は サーバーが きめる（kanaForUser）
+  kana: z.boolean().optional().catch(undefined),
 }).catch({});
 
 /** POST /api/tests/:id/start — 出題（正解は伏せて返す）。body: { arenaMode?, reviewAlertId? } */

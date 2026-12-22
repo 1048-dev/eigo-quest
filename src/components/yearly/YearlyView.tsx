@@ -25,6 +25,7 @@ import { loadYearlyState, submitYearlyTest, type SubmitOutcome, type YearlyState
 import { yearlySpec } from "@/lib/yearly/spec";
 import type { YearlyAnswers, YearlyTest } from "@/lib/yearly/types";
 import { useK, useKanaMode, useKanaModeValue } from "@/lib/kana/KanaMode";
+import { contentJaForChild } from "@/lib/kana/gradeKanji";
 import { aiJaForChild } from "@/lib/kana/gradeKanji";
 
 /** loop136: ふりかえりの コメントに その 子が まだ ならって いない 漢字が ある ときの かわり（かなだけ） */
@@ -341,7 +342,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
     const p = test.speaking.prompts[idx];
     body = (
       <>
-        {idx === 0 && <p className="rounded-xl bg-black/25 p-2 text-sm"><span lang="en">{test.speaking.introEn}</span><br /><span className="text-xs text-[var(--ink-2)]">{test.speaking.introJa}</span></p>}
+        {idx === 0 && <p className="rounded-xl bg-black/25 p-2 text-sm"><span lang="en">{test.speaking.introEn}</span><br /><span className="text-xs text-[var(--ink-2)]">{/* loop142 */}{contentJaForChild(test.speaking.introJa, kana)}</span></p>}
         <SpeakingTask key={p.id} prompt={p} character={test.character} stage={test.stage} value={answers.speaking[p.id] ?? ""} onChange={(t) => setAnswers((a) => ({ ...a, speaking: { ...a.speaking, [p.id]: t } }))} />
       </>
     );

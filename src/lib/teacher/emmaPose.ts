@@ -84,6 +84,15 @@ function posePoolFor(ctx: EmmaPoseContext): readonly EmmaPhotoPose[] {
 export function emmaReactionPool(success: boolean): readonly EmmaPhotoPose[] {
   return success ? ["clap", "cheer", "fist_pump", "high_five", "happy", "thumbs_up", "clap_high", "ok_sign", "star", "cheeks"] : ["so_close", "encourage", "calm_smile"];
 }
+/**
+ * loop142: ほめる ポーズの あいだに つぎの パートを 話しはじめたら、口の 絵が ある ほめる ポーズ（happy など）だけ。
+ * 1つも なければ undefined（ふつうの 話す ポーズへ）。まえは 13 の うち 12 が 口の ない 絵で、さいしょの 1〜2 秒 口が とまって いた
+ */
+export function reactionPoolWhile(pool: readonly EmmaPhotoPose[], phase: EmmaPoseContext["phase"]): readonly EmmaPhotoPose[] | undefined {
+  if (phase !== "speaking") return pool;
+  const talking = pool.filter(hasEmmaMouth);
+  return talking.length ? talking : undefined;
+}
 /** ほめる・はげます ポーズを 出して おく 時間 */
 export const EMMA_REACTION_MS = 2200;
 

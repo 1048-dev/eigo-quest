@@ -1,5 +1,6 @@
 "use client";
-import { useK } from "@/lib/kana/KanaMode";
+import { useK, useKanaMode } from "@/lib/kana/KanaMode";
+import { contentJaForChild } from "@/lib/kana/gradeKanji";
 /**
  * 力だめしの「話す」: AI の キャラクターが しつもんを 読み上げ → 子どもが マイクで こたえる（使えない ときは 入力）。
  * 採点は さいごに まとめて（サーバーで AI、つながらない ときは ルール）。ここでは こたえを あつめるだけ。
@@ -22,6 +23,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
 }) {
   const [listening, setListening] = useState(false);
   const [showJa, setShowJa] = useState(stage <= 2);
+  const askJa = contentJaForChild(prompt.askJa, useKanaMode());
   const [supported, setSupported] = useState(false);
   const [missed, setMissed] = useState(false);
   const [interim, setInterim] = useState("");
@@ -77,10 +79,11 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
         <StandingFigure id={character} pose={listening ? "idle" : "point"} height={110} />
         <button className="relative flex-1 rounded-2xl bg-[var(--surface)] p-3 text-left" disabled={listening} onClick={() => { stopSpeech(); void speak(prompt.askEn, childRate(0.9)); }} aria-label={`${prompt.askEn}（もういちど きく）`}>
           <span lang="en" className="block text-lg font-black leading-snug">{prompt.askEn} <span aria-hidden className="text-base">🔊</span></span>
-          {showJa && <span className="mt-1 block text-sm text-[var(--ink-2)]">{prompt.askJa}</span>}
+          {/* loop142: 1・2年（かなモード）の 子には 漢字の ヒントを 出さない（英語と 🔊 は そのまま） */}
+          {showJa && askJa && <span className="mt-1 block text-sm text-[var(--ink-2)]">{askJa}</span>}
         </button>
       </div>
-      {!showJa && <button className="text-xs font-bold text-[var(--ink-2)] underline" onClick={() => setShowJa(true)}>{k("あ 日本語の ヒントを みる", "あ にほんごの ヒントを みる")}</button>}
+      {!showJa && askJa && <button className="text-xs font-bold text-[var(--ink-2)] underline" onClick={() => setShowJa(true)}>{k("あ 日本語の ヒントを みる", "あ にほんごの ヒントを みる")}</button>}
 
       {prompt.picture && (
         <div className="rounded-2xl bg-[var(--surface)] p-4 text-center text-5xl leading-snug tracking-widest" role="img" aria-label={prompt.picture.descriptionEn}>

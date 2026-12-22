@@ -30,6 +30,10 @@ const SAME: string[][] = [
   ["there", "their"], ["meet", "meat"], ["week", "weak"], ["sun", "son"], ["night", "knight"], ["oh", "o"], ["yes", "yeah", "yep", "yup"],
   ["okay", "ok"], ["mom", "mum", "mommy", "mummy"], ["color", "colour"], ["hello", "hallo", "hullo"], ["mister", "mr"], ["miss", "ms", "mrs"],
   ["grey", "gray"], ["dad", "daddy"], ["doctor", "dr"],
+  // loop142: 選択肢の「おなじ 音」さがしにも つかう（きこえた ことばは どれ？ で 2つが おなじ 音に ならない）
+  ["flower", "flour"], ["new", "knew"], ["pair", "pear"], ["bear", "bare"], ["hour", "our"], ["deer", "dear"], ["wait", "weight"],
+  ["tail", "tale"], ["sail", "sale"], ["road", "rode"], ["mail", "male"], ["be", "bee"], ["hole", "whole"], ["piece", "peace"],
+  ["plane", "plain"], ["way", "weigh"], ["not", "knot"], ["which", "witch"], ["wear", "where"], ["ant", "aunt"], ["stair", "stare"],
 ];
 const CANON = new Map<string, string>();
 for (const g of SAME) for (const w of g) if (!CANON.has(w)) CANON.set(w, g[0]);
