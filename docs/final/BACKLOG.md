@@ -2,6 +2,33 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 145（2026-12-22）— **ちがう ことば → だまる の ログ・かいわの 数の こたえ・ちからだめし ステージ1 の いえたよ！・listenFree の マイクの わけ・かいわの マイクを もういちど・Siri オフ・中1 の 漢字・すぎた 月の コメント・学年の よみなおし・電波なしの テストの まえの ワールド**
+
+owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は なし。C: の あきが **1.18〜1.29 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。git の ごみは 0。QA は **コードを 読んで**（サブエージェント 3 つ: まだ 本番に ない ループ 144 の 差分／BACKLOG の のこり〈中1・ステージ1 の マイク・かいわの マイク・Siri・すぎた 月の コメント・9/1〉／3〜6年の 学年の 漢字の なおしかた）16 こ 見つけ、上の 10 こ を なおした。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **「いってみよう」で ちがう ことば（dog）→ だまる 2回 →「つぎへ」が ログ なし**（loop144 の null は さいごの heard だけ 見て いた。まちがえた ことが きえる） | speakCheck speakLog | 中 | なおした: heardAny（1回でも きこえた）を のこし、その ときは まちがいの ログ |
+| 2 | **かいわで「How many hours do you sleep?」に「Nine!」→ 認識は「9」→ loop144 の ノイズ あつかいで おくれず「きこえなかった」3回**（数の しつもん 約 70） | ConversationStep isNoiseTranscript | 中 | なおした: さいごの あいての ことばが 数を きく・候補に 数が ある ときは 数字を こたえに（expectsNumber） |
+| 3 | **ちからだめし ステージ1（1・2年）で マイクが ない・ゆるされない → はなす 0/4**（タイプ できない。ぜんたい 70点まで） | SpeakingTask・scoring | 高 | なおした: マイクが つかえない ステージ1 に「いえたよ！」（4 の うち 2）。ステージ2〜 は うけとらない・AI の 点で 上書きしない・AI には 空で おくる |
+| 4 | **iPhone の ホーム画面アプリで ちからだめしの 🎤 → 25〜60秒「おわったら タップ」→「おおきな こえで」**（listenFree に ホーム画面の きまりが なかった） | recognition listenFree | 中 | なおした: はじまらずに おわる → rememberMicBlockedHere・issue「unavailable」。not-allowed は denied。SpeakingTask は マイクなしの 画面に |
+| 5 | かいわで マイクが 1回 だめ（「ゆるさない」・ほかの アプリ）→ その かいわ ずっと 🎤 なし | ConversationStep | 中 | なおした: 「🎤 マイクを もういちど ためす」（SpeakCheck と おなじ） |
+| 6 | **Safari の service-not-allowed（Siri・音声入力 オフ）を「マイクを ゆるして」**（ゆるして ある ので なおせない） | recognition・ConversationStep・SpeakCheck | 中 | なおした: unavailable（reason service-not-allowed）・「せっていで Siri か おんせいにゅうりょく を オンに」（ホーム画面アプリは いままでどおり） |
+| 7 | **6年生が 中1 に なった 4〜8月、6年の 漢字が かなに もどる**（schoolGrade が 6 で とまり、maxKanjiGrade が 5） | schoolGrade・kana-mode route | 中 | なおした: kana-mode だけ 7 まで（KANJI_SCHOOL_GRADE_MAX）。maxKanjiGrade は 6 で とまる。ほかの 学年の つかいかたは 6 の まま |
+| 8 | **すぎた 月の レポートの コメント「『読む』がまだ伸びしろ」が いまの にがて**（バーと にがては loop143 で その 月の もの） | monthlyReport・monthlyDeliveryService・parent/report | 低〜中 | なおした: おくる ときに commentJa も のこす。古い きろく（loop143〜144）は のこした にがてで にがての 文だけ 書きなおす（withSavedSummary） |
+| 9 | ひらいた ままの 画面で 4月1日・9月1日を またいでも 漢字の 学年が かわらない | KanaMode | 低 | なおした: もどって きたら（visibilitychange）よみなおす・useK は 学期で つくりなおす |
+| 10 | loop144 の「9回 まえの ワールドも 読む」で、電波なしで まえの ワールドが ブラウザに ない と テストが はじまらない | offline/tests.ts loadRange | 低〜中 | なおした: まえの ワールドは「とれたら」（とれない ときは loop144 まえと おなじ） |
+
+のこした（きめた）: **テストの はつおんで 2回 きこえない →「いえたよ！」（loop144）は のこす**（マイクを ことわった 子は まえから どの テストでも「いえたよ！」で せいかい。ひろわない マイクの 子だけ 損に しない。あらたな ぬけみちは ない）。
+のこした（つぎの こうほ）: **3〜6年の 子に まだ ならって いない 学年の 漢字**（L601〜）。しらべた こと: レッスンの 日本語に かなの 文は ない（jaKana・ふりがな・読みの 辞書 なし）。L801〜 で 小3（2年まで）より 上の 漢字の ある 文 2,687（ja 991・subtitleJa 924・testPoints 311）。文は ことばごとに スペースが ある ので、**ことば → よみ の 表**（src/lib/kana/readings.json・2年まで で 1,032 語・3年まで 357・4年まで 167）を つくり、`jaForGrade(text, kana, schoolGrade)` で ならって いない 漢字の ある ことばだけ よみに（表に ない ことばが あれば いままでの かくす）。**声（say・en・audioText）は かえない**（timeline の titleJa → say は サーバーで つくる ので、かえるのは 画面に とどいた データだけ）。gradeKanji.ts:5 の「文の とちゅうで まぜない」と ぶつかる → ことばごとで いく（文ぜんぶ かな は 2,148 語 いる）。つかう ところ: LessonPlayer・LessonSteps・ConversationStep・QuestionView・TestRunner・WrongPractice・library・StoryQuiz・ReadAlong・RecapPlayer・SpeakingTask・WritingTaskView・YearlyView・stickers・StoryView・VirtualClassroom。
+しらべて ただしかった: listenWordQuestion の おなじ 音（3,953 問・4 択 より すくない もの 0）・savedReportNumbers・sending ref・TestRunner の もういちど・LessonPlayer の 読みなおし・speakLog の よびだし（null を うける）。
+
+テスト: tests/loop145.test.tsx（16）・loop144（ノイズ・電波なしの ソースの きまりを あたらしく）・loop25（service-not-allowed）。
+
+### つぎの ループの こうほ
+- **さいしょに**: C: の あきが 4 GB に なったら ビルド → QA（ループ 125〜145）→ check:all → deploy:lean → verify:prod。**ループ 125〜145 は まだ 本番に ない**。ブラウザで: ちからだめし ステージ1 で マイクを ことわる →「いえたよ！」・かいわで マイク だめ →「もういちど ためす」。
+- 3〜6年の 学年の 漢字（上の 表を つくる。数ループ）。
+
 ## ループ 144（2026-12-22）— **きこえた ことばは どれ？ の おなじ 音・すぎた 月の レポートは 月末の ものだけ・電波なしの テストの データ・きこえない マイクは まちがいに しない・かいわの ノイズと 2回 おくり・もういちど／つながったら きろくする・チャンクの 読みなおし**
 
 owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は なし。C: の あきが **1.23 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。git の ごみは 0。QA は **コードを 読んで**（サブエージェント 3 つ: まだ 本番に ない ループ 143 の 差分／3〜6年の 子の 学年の 漢字／マイクが ない・ひろわない 子の かいわと はつおん）19 こ 見つけ、上の 10 こ を なおした。

@@ -104,7 +104,8 @@ describe("6・7. かいわの 🎤", () => {
     for (const t of ["8", "A", "um", "Uh, 2.", "hmm", "", "8 9"]) expect(isNoiseTranscript(t)).toBe(true);
     for (const t of ["Yes.", "No", "OK.", "I'm 8.", "I like dogs.", "Hi!", "Oh, nice."]) expect(isNoiseTranscript(t)).toBe(false);
     const c = src("src/components/lesson/ConversationStep.tsx");
-    expect(c).toContain("!incomplete && (opts.includes(o.transcript) || !isNoiseTranscript(o.transcript))) {");
+    // loop145: 数を きかれた ときの 数字は こたえ（numberOk）
+    expect(c).toContain("!incomplete && (opts.includes(o.transcript) || !isNoiseTranscript(o.transcript, numberOk))) {");
   });
   it("おくる ときは ref で すぐ とめる", () => {
     const c = src("src/components/lesson/ConversationStep.tsx");
