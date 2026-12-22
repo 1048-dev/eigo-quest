@@ -35,7 +35,8 @@ const report = (m: ReturnType<typeof month>) => buildMonthlyReport({
   completedLessons: new Map(Array.from({ length: 30 }, (_, i) => [i + 1, `2026-12-${String(i + 1).padStart(2, "0")}`])),
   attempts: [],
   mastery: m,
-  words: new Map(),
+  // 改善ループ 129: おぼえた たんごが 0こ だと 思い出せる 割合の ことわりは 出ない（ほんとうの 子は こたえて いれば 1こ いじょう）
+  words: new Map([["apple", "2026-12-01"]]),
   now,
 });
 /** かんたんな PDF の 文字（16進の UTF-16BE）を もどす */
