@@ -23,6 +23,13 @@ const { resetAllLimiters } = await import("@/lib/auth/rateLimit");
 const { isKanaFor, isKanaLesson, KANA_MAX_GRADE } = await import("@/lib/kana");
 const { KanaModeResponseSchema } = await import("@/lib/api/contracts");
 
+const { GRADE_KANJI, kanjiAllLearned, maxKanjiGrade, pickForGrade, inSecondTermOrLater } = await import("@/lib/kana/gradeKanji");
+const { renderToStaticMarkup } = await import("react-dom/server");
+const { KanaModeProvider, K, useK } = await import("@/lib/kana/KanaMode");
+const { createElement } = await import("react");
+const may = new Date("2026-05-10T03:00:00Z");
+const dec = new Date("2026-12-22T03:00:00Z");
+
 type AnyHandler = (req: Request, ctx: never) => Promise<Response>;
 async function call(handler: AnyHandler, method: string, body?: unknown, params: Record<string, string> = {}) {
   const req = new Request("http://localhost:3000/api/test", { method, headers: { "content-type": "application/json" }, body: body === undefined ? undefined : JSON.stringify(body) });
@@ -110,6 +117,48 @@ describe("GET /api/kana-mode", () => {
     const old = KanaModeResponseSchema.parse({ currentLesson: 5, kana: true });
     expect(old.kana).toBe(true);
     expect(old.schoolGrade ?? null).toBeNull();
+  });
+});
+
+describe("小3〜6: 学校で ならった 漢字だけ（gradeKanji）", () => {
+
+  it("学年別漢字配当表: 80・160・200・202・193・191 字（ぜんぶで 1,026・かさなり なし）", () => {
+    expect(GRADE_KANJI.map((s) => [...s].length)).toEqual([80, 160, 200, 202, 193, 191]);
+    expect(new Set(GRADE_KANJI.join("")).size).toBe(1026);
+  });
+
+  it("じぶんの 学年の 漢字は 2学期（9月）から", () => {
+    expect(inSecondTermOrLater(may)).toBe(false);
+    expect(inSecondTermOrLater(dec)).toBe(true);
+    expect(inSecondTermOrLater(new Date("2027-02-01T03:00:00Z"))).toBe(true);
+    expect(maxKanjiGrade(3, may)).toBe(2);
+    expect(maxKanjiGrade(3, dec)).toBe(3);
+    expect(maxKanjiGrade(6, dec)).toBe(6);
+  });
+
+  it("ならって いない 漢字が 1 つでも あれば かなの 文・表に ない 漢字（召喚）は 6年でも かな", () => {
+    expect(kanjiAllLearned("今日の 学校", 2)).toBe(true);
+    expect(kanjiAllLearned("駅へ 行く", 2)).toBe(false); // 駅 = 3年
+    expect(kanjiAllLearned("駅へ 行く", 3)).toBe(true);
+    expect(kanjiAllLearned("人々", 1)).toBe(true);
+    expect(pickForGrade(false, 6, "召喚の 神殿", "しょうかんの しんでん", dec)).toBe("しょうかんの しんでん");
+    expect(pickForGrade(false, 3, "駅に ついた", "えきに ついた", may)).toBe("えきに ついた");
+    expect(pickForGrade(false, 3, "駅に ついた", "えきに ついた", dec)).toBe("駅に ついた");
+    expect(pickForGrade(true, 6, "駅", "えき", dec)).toBe("えき");
+    expect(pickForGrade(false, null, "召喚", "しょうかん", dec)).toBe("召喚"); // 学年が わからない ときは いままでどおり
+  });
+
+  it("useK と <K>: provider の 学年で えらぶ（学年なし・provider の そとは 漢字の 文）", () => {
+    function Probe() {
+      const k = useK();
+      return createElement("p", null, `${k("学校", "がっこう")}|${k("召喚", "しょうかん")}|`, createElement(K, { kanji: "今日", kana: "きょう" }));
+    }
+    const html = (fixed?: { kana: boolean; currentLesson: number; schoolGrade?: number | null }) =>
+      renderToStaticMarkup(fixed ? createElement(KanaModeProvider, { fixed, children: createElement(Probe) }) : createElement(Probe));
+    expect(html({ kana: false, currentLesson: 3, schoolGrade: 4 })).toContain("学校|しょうかん|今日");
+    expect(html({ kana: true, currentLesson: 3, schoolGrade: 1 })).toContain("がっこう|しょうかん|きょう");
+    expect(html({ kana: false, currentLesson: 600 })).toContain("学校|召喚|今日");
+    expect(html()).toContain("学校|召喚|今日");
   });
 });
 

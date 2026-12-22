@@ -18,6 +18,7 @@ import { ACCOUNT_EVENT } from "@/lib/auth/client";
 import { readLocalProgress } from "@/lib/offline/localProgress";
 import { currentLessonFrom, isKanaFor } from "./index";
 import { isParentPath } from "./parentPaths";
+import { kanjiAllLearned, maxKanjiGrade, pickForGrade } from "./gradeKanji";
 
 export interface KanaModeValue {
   /** true = ひらがな・カタカナ だけ（小1・小2） */
@@ -116,11 +117,18 @@ export type KFn = (kanji: string, kana: string) => string;
 
 /** 文を えらぶ 関数: k("漢字の 文", "かなの ぶん") */
 export function useK(): KFn {
-  const kana = useKanaMode();
-  return useMemo<KFn>(() => (kanji, kanaText) => (kana ? kanaText : kanji), [kana]);
+  const { kana, schoolGrade } = useContext(KanaModeContext);
+  return useMemo<KFn>(() => {
+    if (kana) return (_kanji, kanaText) => kanaText;
+    // 改善ループ 126: 小3〜6 は 学校で ならった 漢字だけ（まだの 漢字が ある 文は かなの 文）
+    if (typeof schoolGrade !== "number") return (kanji) => kanji;
+    const max = maxKanjiGrade(schoolGrade);
+    return (kanji, kanaText) => (kanjiAllLearned(kanji, max) ? kanji : kanaText);
+  }, [kana, schoolGrade]);
 }
 
 /** サーバーコンポーネントからも つかえる 文の えらびかた */
 export function K({ kanji, kana }: { kanji: string; kana: string }) {
-  return <>{useKanaMode() ? kana : kanji}</>;
+  const v = useContext(KanaModeContext);
+  return <>{pickForGrade(v.kana, v.schoolGrade, kanji, kana)}</>;
 }

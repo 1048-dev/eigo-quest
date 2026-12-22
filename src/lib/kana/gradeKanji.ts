@@ -1,0 +1,56 @@
+/**
+ * 改善ループ 126（オーナーの きめた こと 12/22）: 小3〜6 の 子には「学校で もう ならった 漢字」だけ 見せる。
+ *   ならった 漢字 = ひとつ 下の 学年までの 漢字 ＋ 2学期（9月）からは じぶんの 学年の 漢字。
+ *   画面の 文は `k("漢字の 文", "かなの ぶん")` で 2 とおり ある ので、漢字の 文に まだ ならって いない 漢字が
+ *   1 つでも あれば かなの 文に する（文の とちゅうで 漢字と かなを まぜない）。
+ *
+ * 学年別漢字配当表（2020年度からの 1,026 字）: https://ja.wikipedia.org/wiki/学年別漢字配当表
+ */
+import { localDate } from "@/lib/domain/dates";
+import { KANJI_RE_G } from "./index";
+
+export const GRADE_KANJI: readonly string[] = [
+  "一右雨円王音下火花貝学気九休玉金空月犬見五口校左三山子四糸字耳七車手十出女小上森人水正生青夕石赤千川先早草足村大男竹中虫町天田土二日入年白八百文木本名目立力林六",
+  "引羽雲園遠何科夏家歌画回会海絵外角楽活間丸岩顔汽記帰弓牛魚京強教近兄形計元言原戸古午後語工公広交光考行高黄合谷国黒今才細作算止市矢姉思紙寺自時室社弱首秋週春書少場色食心新親図数西声星晴切雪船線前組走多太体台地池知茶昼長鳥朝直通弟店点電刀冬当東答頭同道読内南肉馬売買麦半番父風分聞米歩母方北毎妹万明鳴毛門夜野友用曜来里理話",
+  "悪安暗医委意育員院飲運泳駅央横屋温化荷界開階寒感漢館岸起期客究急級宮球去橋業曲局銀区苦具君係軽血決研県庫湖向幸港号根祭皿仕死使始指歯詩次事持式実写者主守取酒受州拾終習集住重宿所暑助昭消商章勝乗植申身神真深進世整昔全相送想息速族他打対待代第題炭短談着注柱丁帳調追定庭笛鉄転都度投豆島湯登等動童農波配倍箱畑発反坂板皮悲美鼻筆氷表秒病品負部服福物平返勉放味命面問役薬由油有遊予羊洋葉陽様落流旅両緑礼列練路和",
+  "愛案以衣位茨印英栄媛塩岡億加果貨課芽賀改械害街各覚潟完官管関観願岐希季旗器機議求泣給挙漁共協鏡競極熊訓軍郡群径景芸欠結建健験固功好香候康佐差菜最埼材崎昨札刷察参産散残氏司試児治滋辞鹿失借種周祝順初松笑唱焼照城縄臣信井成省清静席積折節説浅戦選然争倉巣束側続卒孫帯隊達単置仲沖兆低底的典伝徒努灯働特徳栃奈梨熱念敗梅博阪飯飛必票標不夫付府阜富副兵別辺変便包法望牧末満未民無約勇要養浴利陸良料量輪類令冷例連老労録",
+  "圧囲移因永営衛易益液演応往桜可仮価河過快解格確額刊幹慣眼紀基寄規喜技義逆久旧救居許境均禁句型経潔件険検限現減故個護効厚耕航鉱構興講告混査再災妻採際在財罪殺雑酸賛士支史志枝師資飼示似識質舎謝授修述術準序招証象賞条状常情織職制性政勢精製税責績接設絶祖素総造像増則測属率損貸態団断築貯張停提程適統堂銅導得毒独任燃能破犯判版比肥非費備評貧布婦武復複仏粉編弁保墓報豊防貿暴脈務夢迷綿輸余容略留領歴",
+  "胃異遺域宇映延沿恩我灰拡革閣割株干巻看簡危机揮貴疑吸供胸郷勤筋系敬警劇激穴券絹権憲源厳己呼誤后孝皇紅降鋼刻穀骨困砂座済裁策冊蚕至私姿視詞誌磁射捨尺若樹収宗就衆従縦縮熟純処署諸除承将傷障蒸針仁垂推寸盛聖誠舌宣専泉洗染銭善奏窓創装層操蔵臓存尊退宅担探誕段暖値宙忠著庁頂腸潮賃痛敵展討党糖届難乳認納脳派拝背肺俳班晩否批秘俵腹奮並陛閉片補暮宝訪亡忘棒枚幕密盟模訳郵優預幼欲翌乱卵覧裏律臨朗論",
+];
+
+/** 漢字 → ならう 学年（1〜6）。表に ない 漢字は undefined（中学 いこう） */
+const GRADE_OF = new Map<string, number>();
+GRADE_KANJI.forEach((s, i) => { for (const ch of s) GRADE_OF.set(ch, i + 1); });
+
+export const kanjiGrade = (ch: string): number | undefined => GRADE_OF.get(ch);
+
+/** 2学期（9月〜3月）なら じぶんの 学年の 漢字も ならった ことに する */
+export function inSecondTermOrLater(now = new Date()): boolean {
+  const m = Number(localDate(now).split("-")[1]);
+  return m >= 9 || m <= 3;
+}
+
+/** その 学年の 子が いま 読める いちばん 上の 学年の 漢字（小3 の 4〜8月 = 2・9月から = 3） */
+export function maxKanjiGrade(schoolGrade: number, now = new Date()): number {
+  return Math.min(6, inSecondTermOrLater(now) ? schoolGrade : schoolGrade - 1);
+}
+
+/** 文の 漢字が ぜんぶ ならった 漢字か（「々」は まえの 字と おなじ あつかい） */
+export function kanjiAllLearned(text: string, maxGrade: number): boolean {
+  for (const ch of text.match(KANJI_RE_G) ?? []) {
+    if (ch === "々") continue;
+    const g = GRADE_OF.get(ch);
+    if (g === undefined || g > maxGrade) return false;
+  }
+  return true;
+}
+
+/**
+ * 子どもの 画面の 文を えらぶ: かなモード → かな。学年が わかる 小3〜6 → ならった 漢字だけ なら 漢字の 文、
+ * そうで なければ かなの 文。学年が わからない → 漢字の 文（いままでどおり）。
+ */
+export function pickForGrade(kana: boolean, schoolGrade: number | null | undefined, kanji: string, kanaText: string, now = new Date()): string {
+  if (kana) return kanaText;
+  if (typeof schoolGrade !== "number" || !Number.isFinite(schoolGrade)) return kanji;
+  return kanjiAllLearned(kanji, maxKanjiGrade(schoolGrade, now)) ? kanji : kanaText;
+}
