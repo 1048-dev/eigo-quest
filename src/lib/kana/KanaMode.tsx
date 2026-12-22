@@ -74,7 +74,13 @@ export function KanaModeProvider({ children, fixed }: { children: ReactNode; fix
     if (fixed) return;
     // 改善ループ 129: 「だれが あそぶ？」では まえの 子の 値（5年の 漢字）を つかわない → こたえが くるまで かな
     //（マップなど から「かわる」で きた ときも。画面の 部品は のこる ので 値を もどす）
-    if (path === WHO_PATH) { setValue((prev) => (sameValue(prev, DEFAULT) ? prev : DEFAULT)); return; }
+    // loop148: のこした 値も けす（えらぶ おくりが サーバーには とどき、返事だけ 時間切れ → notifyAccountChanged が よばれず、
+    // 1年の 子の マップで まえの 5年の 子の 値（漢字）を よみ、電波が わるいと そのまま のこって いた）
+    if (path === WHO_PATH) {
+      try { window.localStorage.removeItem(STORE_KEY); } catch { /* つかえない */ }
+      setValue((prev) => (sameValue(prev, DEFAULT) ? prev : DEFAULT));
+      return;
+    }
     const s = readStored();
     if (s) setValue((prev) => (sameValue(prev, s) ? prev : s));
   }, [fixed, path]);

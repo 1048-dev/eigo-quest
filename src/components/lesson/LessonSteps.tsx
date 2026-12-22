@@ -286,7 +286,9 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
   const core = mode === "word" ? writeItems ?? [] : items.filter((i) => i.schoolCore);
   // loop136: テストの ポイントは その 子が まだ ならって いない 漢字が あれば 出さない（かなの 書きかえは ない。まえは 3年の 4〜8月に「複数形」「命令文」）
   const kanaMode = useKanaModeValue();
-  const points = testPoints.filter((t) => aiJaForChild(t, kanaMode.kana, kanaMode.schoolGrade) !== undefined);
+  // loop148: 小3〜6 は さきに よみに して から（まえは「複数形」などが きえて いた）
+  const gradeJa = useGradeJa();
+  const points = testPoints.map((t) => gradeJa(t)).filter((t) => aiJaForChild(t, kanaMode.kana, kanaMode.schoolGrade) !== undefined);
   const [k, setK] = useState(initial?.index ?? 0);
   const [text, setText] = useState(initial?.text ?? "");
   const [res, setRes] = useState<{ verdict: string; feedbackJa: string } | null>(initial?.res ?? null);
@@ -335,7 +337,7 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
           <input value={text} maxLength={ANSWER_MAX} lang="en" enterKeyHint="done" onChange={(e) => { setText(e.target.value); setRes(null); if (kanaHint && !hasJapanese(e.target.value)) setKanaHint(false); }} className="mt-2 w-full rounded-xl border-y-4 border-double border-[var(--ink-2)]/40 bg-[var(--bg)] p-3 text-xl" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} disabled={checking}
             aria-label={`「${target.ja}」を えいごで かく`} {...(process.env.E2E === "1" ? { "data-e2e-answer": target.text } : {})} />
           {kanaHint && <p className="mt-2 text-sm font-bold text-[var(--ng)]" role="alert">⌨️ {KEYBOARD_HINT_JA}</p>}
-          {res && <p className={`mt-2 font-bold ${res.verdict === "PASS" ? "text-[var(--ok)]" : res.verdict === "RETRY" ? "text-[var(--coin)]" : "text-[var(--ng)]"}`}>{res.verdict === "PASS" ? "⭕ ごうかく" : res.verdict === "RETRY" ? "🟡 さいちょうせん" : "❌ ざんねん"}：{writtenFeedbackForChild(res, kanaMode.kana, kanaMode.schoolGrade).replace(/^ざんねん！/, "")}</p>}
+          {res && <p className={`mt-2 font-bold ${res.verdict === "PASS" ? "text-[var(--ok)]" : res.verdict === "RETRY" ? "text-[var(--coin)]" : "text-[var(--ng)]"}`}>{res.verdict === "PASS" ? "⭕ ごうかく" : res.verdict === "RETRY" ? "🟡 さいちょうせん" : "❌ ざんねん"}：{writtenFeedbackForChild(res, kanaMode.kana, kanaMode.schoolGrade, undefined, gradeJa).replace(/^ざんねん！/, "")}</p>}
           <div className="mt-3 flex gap-2">
             <button type="submit" className="btn btn-coin flex-1" disabled={checking || !text.trim() || !!res}>{checking ? "さいてんちゅう…" : "さいてん"}</button>
             {/* 改善ループ 53: キーボードを かえられない 子も つぎの ことば・文へ すすめる（ループ 51 で、しらせ だけで「つぎ」が 出なく なって いた） */}

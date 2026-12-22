@@ -67,9 +67,10 @@ export function clearLessonResume(ref: string): void {
  * loop140: さいごの きろく（/complete）を おくる まえに この 端末に のこす。おくれなかった あと iPhone が ねて タブが すてられても、
  * ひらきなおすと「もういちど おくる」の 画面から（まえは メモリだけ → かいわを もう 1回・サーバーに 入って いたら「おさらい」で コインなし）。
  * サーバーは 6時間 いないの retry を おなじ クリアと して あつかう ので 6時間まで。とどいたら けす
+ * loop148: 6時間 → 24時間（サーバーは 26時間）。12/31 23:50 に おくれず 1/1 朝 ひらくと きえて いて、やりなおした レッスンが 1/1 に なり れんぞくが きれた
  */
 export const LESSON_UNSENT_KEY = "eq-lesson-unsent-v1";
-export const LESSON_UNSENT_MS = 6 * 60 * 60 * 1000;
+export const LESSON_UNSENT_MS = 24 * 60 * 60 * 1000;
 
 export interface LessonUnsent {
   ref: string;
@@ -80,6 +81,8 @@ export interface LessonUnsent {
   conversationFinished: boolean;
   /** レッスンを はじめた 時刻（sinceStartMs を ひらきなおしの 時刻に しない） */
   startedAt: number;
+  /** loop148: さいしょに おくろうと した 時刻（retry の sinceFinishMs。サーバーが おわった 日で かぞえる）。古い きろくには ない */
+  finishedAt?: number;
   at: number;
 }
 

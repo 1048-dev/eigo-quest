@@ -23,7 +23,7 @@ export const POST = withApi("library-talk", async (req) => {
   const theme = await loadTalkTheme(input.themeId);
   if (!theme) return jsonError("その テーマは みつからないよ。", 404);
   const conversation = themeConversation(theme);
-  const args = { conversation, character: theme.character, history: input.history, childText: input.childText, maxTurns: FREE_TALK_TURNS, mode: "free" as const, stage: theme.stage };
+  const args = { conversation, character: theme.character, history: input.history, childText: input.childText, maxTurns: FREE_TALK_TURNS, mode: "free" as const, stage: theme.stage, kanjiMax: input.kanjiMax };
 
   let verified = false;
   try {

@@ -27,7 +27,7 @@ import { COIN_RULES } from "@/lib/domain/config";
 import { KANA_MAX_LESSON } from "@/lib/kana";
 import { useKanaModeValue } from "@/lib/kana/KanaMode";
 import { aiJaForChild, contentJaForChild } from "@/lib/kana/gradeKanji";
-import { useGradeJa } from "@/lib/kana/useGradeJa";
+import { gradeMaxFor, useGradeJa } from "@/lib/kana/useGradeJa";
 import { playUncut, useKeepAwake } from "@/lib/device/away";
 import { scrollBehavior } from "@/lib/device/motion";
 
@@ -272,7 +272,10 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setKanaWarned(null);
     const history: ConversationTurn[] = bubbles.map(({ role, text: t }) => ({ role, text: t }));
     setBubbles((b) => [...b, { role: "child", text: said }]);
-    const r = away.current ? null : await apiPost(endpoint.url, ConversationResponseSchema, { ...endpoint.body, history, childText: said });
+    // loop148: 子が 読める 漢字の 学年を AI に つたえる（やくが 漢字で 出せなく ならない ように）
+    const kanaNow = kanaMode.kana || (!variant.endpoint && (kanaMode.schoolGrade ?? null) === null && lessonNo <= KANA_MAX_LESSON);
+    const kanjiMax = kanaNow ? 0 : (gradeMaxFor(false, kanaMode.schoolGrade) ?? undefined);
+    const r = away.current ? null : await apiPost(endpoint.url, ConversationResponseSchema, { ...endpoint.body, history, childText: said, ...(kanjiMax !== undefined ? { kanjiMax } : {}) });
     // 改善ループ 41: 返事を まって いる あいだに「◀ マップ」「ここで おわりにする」→ まえは つぎの 画面で あいての 声が ながれた
     if (!alive.current) return;
     if (r && isUnreachable(r)) away.current = true;
@@ -284,9 +287,10 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
         })();
     // loop133: AI の 日本語は 漢字の チェックを とおって いない → 1・2年（かな）に 漢字・小3〜6 に まだ ならって いない 漢字なら 出さない
     // loop134: 学年が わからない 子の L400 までは かな（LessonPlayer と おなじ きまり。まえは kanaMode.kana だけ → L401 いこうの 子の おさらいで 漢字）
-    const aiKana = kanaMode.kana || (!variant.endpoint && (kanaMode.schoolGrade ?? null) === null && lessonNo <= KANA_MAX_LESSON);
+    const aiKana = kanaNow;
     // loop139: 台本の 返事（サーバーの レッスンは lessonForChild を とおって いない）も 1・2年（かな）なら 漢字の ある やくを 出さない
-    const jaOk = (t: string | undefined) => (reply.source === "ai" ? aiJaForChild(t, aiKana, kanaMode.schoolGrade) : contentJaForChild(t, kanaMode.kana) || undefined);
+    // loop148: 小3〜6 は まだ ならって いない 漢字の ことばを さきに よみに して から しらべる（まえは 宇宙 1 語で やくが まるごと きえた）
+    const jaOk = (t: string | undefined) => (reply.source === "ai" ? aiJaForChild(t ? gradeJa(t) : t, aiKana, kanaMode.schoolGrade) : contentJaForChild(t, kanaMode.kana) || undefined);
     setBubbles((b) => [...b, { role: "ai", text: reply.replyEn, ja: jaOk(reply.replyJa) }]);
     setSuggestions(reply.suggestions);
     setSuggestionsJa((reply.suggestionsJa ?? []).map((t) => jaOk(t) ?? ""));

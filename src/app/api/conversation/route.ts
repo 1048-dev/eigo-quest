@@ -14,7 +14,7 @@ export const POST = withApi("conversation", async (req) => {
   const parsed = ConversationRequestSchema.safeParse(await readJsonBody(req));
   const input = parsed.success ? parsed.data : ConversationRequestSchema.parse({});
   const conversation = getLesson(input.lessonNo)?.conversation ?? GENERIC_CONVERSATION;
-  const args = { conversation, character: input.character, lessonNo: input.lessonNo, history: input.history, childText: input.childText, maxTurns: conversationMaxTurns(conversation) };
+  const args = { conversation, character: input.character, lessonNo: input.lessonNo, history: input.history, childText: input.childText, maxTurns: conversationMaxTurns(conversation), kanjiMax: input.kanjiMax };
   // FINAL 8: AI の 回数の 上限（IP・1日）を こえたら 台本の 返事
   const r = (await aiAllowed(req)) ? await converse(args).catch(() => scriptedReply(args)) : scriptedReply(args);
   return jsonOk({ success: true, ...r, suggestionsJa: r.suggestionsJa ?? [] } satisfies ConversationResponse);

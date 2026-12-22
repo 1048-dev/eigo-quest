@@ -722,11 +722,17 @@ export function letterTip(item: Pick<LearningItemDef, "lessonNo" | "ja">, letter
   const key = `${item.lessonNo}:${letter}`;
   if (!letterTipCache.has(key)) {
     let tip: string | null = null;
+    // loop148: ブラウザで まだ 読んで いない レッスンが あった ときは「なし」を おぼえない（電波なしの テストで 一度 みじかい 解説に なると
+    // その ページの あいだ ずっと サーバーと ちがう 解説の まま だった）
+    let missing = false;
     for (let n = 1; n < item.lessonNo && !tip; n++) {
-      const p = getLesson(n)?.phonics;
+      const l = getLesson(n);
+      if (!l) { missing = true; continue; }
+      const p = l.phonics;
       if (!p?.focus.includes(letter) && !(letter === "q" && p?.focus.includes("qu"))) continue;
       tip = partOf(p.tipJa);
     }
+    if (tip === null && missing) return item.ja;
     letterTipCache.set(key, tip);
   }
   return letterTipCache.get(key) ?? item.ja;

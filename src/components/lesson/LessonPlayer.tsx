@@ -232,12 +232,15 @@ export function LessonPlayer({ data: rawData, offline: offlineAtStart, initial }
   // 改善ループ 129: この レッスンを はじめた とき（サーバーが「もう きろくずみ」を この 回の ものか みわける）
   const startedAt = useRef(0);
   useEffect(() => { startedAt.current = Date.now(); }, []);
+  // loop148: さいしょに おくろうと した 時刻（もういちど おくる ときも かわらない）→ サーバーは その 日で かぞえる
+  const finishedAt = useRef(0);
   // loop140: まえに おくれなかった さいごの きろく（タブが すてられた あと ひらきなおした）→「もういちど おくる」から
   useEffect(() => {
     if (initial) return;
     const u = loadLessonUnsent({ ref: resumeId.ref, lessonNo: lesson.lessonNo });
     if (!u) return;
     startedAt.current = u.startedAt;
+    finishedAt.current = typeof u.finishedAt === "number" ? u.finishedAt : 0;
     setQuizScore(u.quizScore);
     setSaveFailed({ logs: u.logs, speedBest: u.speedBest, conversationFinished: u.conversationFinished });
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -251,11 +254,12 @@ export function LessonPlayer({ data: rawData, offline: offlineAtStart, initial }
     const all = [...(opts.prevLogs ?? logs), ...more];
     setLogs(all);
     setSaving(true);
+    if (!opts.retry || !finishedAt.current) finishedAt.current = Date.now();
     // loop140: おくる まえに この 端末に のこす（とちゅうで タブが すてられても ひらきなおして おくれる）
     if (opts.localOnly) clearLessonUnsent(resumeId.ref);
-    else saveLessonUnsent({ ref: resumeId.ref, lessonNo: lesson.lessonNo, logs: all.slice(-200), speedBest, quizScore, conversationFinished, startedAt: startedAt.current || Date.now() });
+    else saveLessonUnsent({ ref: resumeId.ref, lessonNo: lesson.lessonNo, logs: all.slice(-200), speedBest, quizScore, conversationFinished, startedAt: startedAt.current || Date.now(), finishedAt: finishedAt.current });
     // 「きろくしないで おわる」: サーバーに おくらない
-    const r = opts.localOnly ? null : await apiPost(`/api/lessons/${lesson.lessonNo}/complete`, LessonCompleteResponseSchema, { quizScore, speedListeningBest: speedBest, logs: all.slice(-200), conversationFinished, learnerRef, retry: opts.retry, sinceStartMs: startedAt.current ? Math.min(7 * 24 * 3600_000, Math.max(0, Math.round(Date.now() - startedAt.current))) : undefined }, { timeoutMs: SAVE_TIMEOUT_MS });
+    const r = opts.localOnly ? null : await apiPost(`/api/lessons/${lesson.lessonNo}/complete`, LessonCompleteResponseSchema, { quizScore, speedListeningBest: speedBest, logs: all.slice(-200), conversationFinished, learnerRef, retry: opts.retry, sinceStartMs: startedAt.current ? Math.min(7 * 24 * 3600_000, Math.max(0, Math.round(Date.now() - startedAt.current))) : undefined, sinceFinishMs: opts.retry && finishedAt.current ? Math.min(7 * 24 * 3600_000, Math.max(0, Math.round(Date.now() - finishedAt.current))) : undefined }, { timeoutMs: SAVE_TIMEOUT_MS });
     setSaving(false);
     // おためしモード: この ブラウザに だけ クリアを おぼえておく（マップに ✓ と「きょうのまとめ」が 出る）
     // おためしの きろく（あとで 保護者が登録したら 子どもに ひきつげる）: オフラインのときだけ ブラウザに のこす。

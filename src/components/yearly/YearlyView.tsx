@@ -34,7 +34,8 @@ export const YEARLY_COMMENT_KANA_JA = "がんばったね！";
 /** loop136: 力だめしの ステージ（L420〜 で 2）では なく その 子の 学年で コメントを えらぶ（まえは 2年の 子に「よく 書けたね」・AI の 漢字） */
 /** loop137: 力だめしの レベルの きごう（A1 → A2）は 5・6年 だけ（学年が わからない ときは かなモード で なければ 出す） */
 export const showLevelMark = (kana: boolean, schoolGrade: number | null | undefined): boolean => !kana && (schoolGrade == null || schoolGrade >= 5);
-export const yearlyCommentFor = (s: string | undefined, kana: boolean, schoolGrade: number | null | undefined): string => (s ? aiJaForChild(s, kana, schoolGrade) ?? YEARLY_COMMENT_KANA_JA : "");
+// loop148: toGrade（小3〜6 の よみ）を さきに（まえは まだ ならって いない 漢字 1 語で AI の コメントが きまった 文に なった）
+export const yearlyCommentFor = (s: string | undefined, kana: boolean, schoolGrade: number | null | undefined, toGrade?: (t: string) => string): string => (s ? aiJaForChild(toGrade ? toGrade(s) : s, kana, schoolGrade) ?? YEARLY_COMMENT_KANA_JA : "");
 import { useKeepAwake } from "@/lib/device/away";
 
 export type YearlyPhase = "intro" | "listening" | "reading" | "speaking" | "writing" | "submitting" | "result";
@@ -295,13 +296,13 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
             return (
               <div key={p.id} className="rounded-xl bg-black/25 p-2">
                 <p lang="en" className="font-bold">🎤 {p.askEn}</p>
-                <p className="text-xs">{"●".repeat(s?.score ?? 0)}{"○".repeat((s?.max ?? 4) - (s?.score ?? 0))} {yearlyCommentFor(s?.commentJa, kana, schoolGrade)}</p>
+                <p className="text-xs">{"●".repeat(s?.score ?? 0)}{"○".repeat((s?.max ?? 4) - (s?.score ?? 0))} {yearlyCommentFor(s?.commentJa, kana, schoolGrade, gradeJa)}</p>
                 {p.kind !== "readAloud" && <p lang="en" className="mt-1 text-xs text-[var(--ink-2)]">おてほん: {p.sample}</p>}
               </div>
             );
           })}
           <div className="rounded-xl bg-black/25 p-2">
-            <p className="font-bold">✏️ {k("書く", "かく")}：{r.detail.writing.score} / {r.detail.writing.max}　{yearlyCommentFor(r.detail.writing.commentJa, kana, schoolGrade)}</p>
+            <p className="font-bold">✏️ {k("書く", "かく")}：{r.detail.writing.score} / {r.detail.writing.max}　{yearlyCommentFor(r.detail.writing.commentJa, kana, schoolGrade, gradeJa)}</p>
             <p lang="en" className="mt-1 text-xs text-[var(--ink-2)]">おてほん: {test.writing.sample}</p>
           </div>
         </div>

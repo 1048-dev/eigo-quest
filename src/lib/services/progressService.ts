@@ -34,9 +34,12 @@ async function loadProgress(userId: string) {
     prisma.testAttempt.findMany({ where: { userId, passed: true, source: "NORMAL" }, orderBy: { createdAt: "asc" } }),
   ]);
   const completedLessons = new Map(lessons.map((l) => [l.lessonNo, l.completedOn!]));
+  // loop148: 0時を またいで おわった レッスン（completedOn は はじめた 日）は おわった 日も（復習クエストの「あした」）
+  const finishedLate = new Map<number, string>();
+  for (const l of lessons) if (l.completedAt && l.completedOn && localDate(l.completedAt) > l.completedOn) finishedLate.set(l.lessonNo, localDate(l.completedAt));
   const passedTests = new Map<string, string>();
   for (const a of passed) if (!passedTests.has(a.assessmentId)) passedTests.set(a.assessmentId, a.takenOn);
-  return { completedLessons, passedTests };
+  return { completedLessons, passedTests, finishedLate };
 }
 
 async function loadMemories(userId: string): Promise<Map<string, MemoryState>> {
@@ -48,7 +51,7 @@ async function loadMemories(userId: string): Promise<Map<string, MemoryState>> {
 // マップ（ステージ）
 // ---------------------------------------------------------------------------
 export async function getStageMap(userId: string, now = new Date()) {
-  const { completedLessons, passedTests } = await loadProgress(userId);
+  const { completedLessons, passedTests, finishedLate } = await loadProgress(userId);
   const map = buildStageMap({
     totalLessons: TOTAL_LESSONS,
     lessonsPerWorld: CURRICULUM_RULES.lessonsPerWorld,
@@ -57,6 +60,7 @@ export async function getStageMap(userId: string, now = new Date()) {
     gateTestAfter: gateTestAfterLesson,
     reviewQuestFor,
     today: localDate(now),
+    reviewWaitDay: finishedLate,
     skipDailyLock: process.env.SKIP_DAILY_LOCK === "1",
   });
   return { ...map, arenas: listArenas(ASSESSMENTS, passedTests) };
@@ -149,8 +153,26 @@ async function touchStreak(tx: Tx, userId: string, today: string): Promise<Rewar
 // ---------------------------------------------------------------------------
 // レッスン完了
 // ---------------------------------------------------------------------------
-/** 改善ループ 4: 「もういちど おくる」（retry）で、まえの きろくと おなじ ものと みなす 時間 */
-const RETRY_WINDOW_MS = 6 * 3600_000;
+/**
+ * 改善ループ 4: 「もういちど おくる」（retry）で、まえの きろくと おなじ ものと みなす 時間。
+ * loop148: 6時間 → 26時間。画面は テストの こたえを 1日（TEST_RESUME_MS）のこし、つぎの 日 ひらくと retry で おくりなおす。
+ * 6時間 だと 20時に とどいて いた テストを 朝 また きろくし、コイン・れんぞく・まちがいの かず・「つまずき」が 2回に なった。
+ * テストは 問題・こたえ・かかった 時間 ぜんぶ おなじ とき だけ、レッスンは この 回（sinceStartMs）の クリア だけ おなじと みる
+ */
+const RETRY_WINDOW_MS = 26 * 3600_000;
+/** loop148: retry の sinceFinishMs を しんじる ながさ（画面の LESSON_UNSENT_MS 24時間 ＋ ゆとり） */
+const RETRY_FINISH_MAX_MS = 26 * 3600_000;
+
+/**
+ * loop148: retry の レッスンを かぞえる 日。おくれなかった 12/31 23:50 の レッスンを 1/1 8:00 に おくりなおすと、まえは いまの 時刻で
+ * かぞえて 1/1 に なり 12/31 が きえて れんぞくが 1 に もどった → さいしょに おくろうと した 時刻（sinceFinishMs）で かぞえる
+ */
+export function retryStudyDay(now: Date, sinceStartMs?: number, sinceFinishMs?: number): string {
+  if (sinceFinishMs == null || !Number.isFinite(sinceFinishMs) || sinceFinishMs <= 0 || sinceFinishMs > RETRY_FINISH_MAX_MS) return lessonStudyDay(now, sinceStartMs);
+  const finishedAt = new Date(now.getTime() - sinceFinishMs);
+  const start = sinceStartMs != null && sinceStartMs >= sinceFinishMs ? sinceStartMs - sinceFinishMs : undefined;
+  return lessonStudyDay(finishedAt, start);
+}
 /** loop141: よる 0時を またいで おわった レッスンを はじめた 日で かぞえる ながさ（これより ながい ときは おわった 日） */
 export const MIDNIGHT_LESSON_MS = 3 * 3600_000;
 
@@ -175,14 +197,24 @@ export async function sittingDay(userId: string, now: Date): Promise<string> {
     where: { userId, status: "COMPLETED", completedAt: { gte: new Date(now.getTime() - MIDNIGHT_LESSON_MS), lte: now } },
     orderBy: { completedAt: "desc" }, select: { completedAt: true, completedOn: true },
   }).catch(() => null);
-  if (!last?.completedAt || !last.completedOn) return today;
-  return last.completedOn < today && localDate(last.completedAt) === today ? last.completedOn : today;
+  if (last?.completedAt && last.completedOn && last.completedOn < today && localDate(last.completedAt) === today) return last.completedOn;
+  // loop148: おさらい（クリアずみの レッスンを もういちど）は completedAt が かわらない ので 上では わからない。23:40〜0:10 の おさらい
+  // （12/31 で かぞえた）の あと 0:15 の テストが 1/1 に なり、1回 すわった だけで れんぞくが 2日 ふえた →
+  // きょう（0時の あと）に レッスンの こたえが 入って いて、れんぞくの さいごの 日が まだ きのう ＝ その レッスンは きのうで かぞえた
+  const resp = await prisma.itemResponse.findFirst({
+    where: { userId, attemptId: null, createdAt: { gte: new Date(now.getTime() - MIDNIGHT_LESSON_MS), lte: now } },
+    orderBy: { createdAt: "desc" }, select: { createdAt: true },
+  }).catch(() => null);
+  if (!resp || localDate(resp.createdAt) !== today) return today;
+  const u = await prisma.user.findUnique({ where: { id: userId }, select: { lastStudyDate: true } }).catch(() => null);
+  const day = u?.lastStudyDate;
+  return day && day < today && day >= localDate(new Date(resp.createdAt.getTime() - MIDNIGHT_LESSON_MS)) ? day : today;
 }
 /** 改善ループ 40: クリアして すぐ（1分 いない）に おなじ レッスンが また とどいた ＝ おなじ ものが 2回 おくられた（レッスンは 1分では おわらない） */
 const DOUBLE_SEND_MS = 60_000;
 
 /** retry: まえに おくったが 返事が とどかなかった。もう きろくずみなら、2回 きろくせず その ときの ごほうびを かえす */
-export async function completeLesson(userId: string, lessonNo: number, input: { quizScore: number; speedListeningBest?: number; logs: AnswerLog[]; conversationFinished?: boolean; retry?: boolean; sinceStartMs?: number }, now = new Date()) {
+export async function completeLesson(userId: string, lessonNo: number, input: { quizScore: number; speedListeningBest?: number; logs: AnswerLog[]; conversationFinished?: boolean; retry?: boolean; sinceStartMs?: number; sinceFinishMs?: number }, now = new Date()) {
   const { nodes } = await getStageMap(userId, now);
   const guard = canStartLesson(nodes, lessonNo);
   if (!guard.ok) return { ok: false as const, reasonJa: guard.reasonJa };
@@ -192,7 +224,7 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
   if (input.quizScore < CURRICULUM_RULES.lessonQuizPassRate) {
     return { ok: false as const, reasonJa: "クイズを もう いっかい やってみよう！7わり できたら クリアだよ。", code: "QUIZ_LOW" };
   }
-  const today = lessonStudyDay(now, input.sinceStartMs);
+  const today = input.retry ? retryStudyDay(now, input.sinceStartMs, input.sinceFinishMs) : lessonStudyDay(now, input.sinceStartMs);
 
   return prisma.$transaction(async (tx) => {
     // loop137: おなじ 子の レッスンの おくりを 1つずつ（まえは 2つ どうじに とどくと 2つめが ごほうびの キーで ぶつかって 500 →「もういちど おくる」）

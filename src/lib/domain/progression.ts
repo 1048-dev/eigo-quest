@@ -36,6 +36,11 @@ export interface ProgressInput {
   /** レッスン n の復習クエスト（DAILY_CHECK）。省略時は復習クエストをマップに出さない */
   reviewQuestFor?: (n: number) => AssessmentDef | undefined;
   today: string;
+  /**
+   * loop148: lessonNo → 復習クエストを「あした」まで まつ 日（0時を またいで おわった レッスンの おわった 日）。
+   * 23:30〜0:10 の レッスンは 12/31 で かぞえる が、0:11 に もう 復習クエストが ひらき「あした また」に ならなかった。なければ completedOn
+   */
+  reviewWaitDay?: ReadonlyMap<number, string>;
   /** 開発・保護者モード用: 復習クエストの「翌日まで待つ」を無効化（ゲートには影響しない） */
   skipDailyLock?: boolean;
 }
@@ -73,7 +78,7 @@ export function buildStageMap(p: ProgressInput): { nodes: StageNode[]; current: 
       let status: NodeStatus;
       if (p.passedTests.has(review.id)) status = "CLEARED";
       else if (completedOn === undefined) status = "LOCKED";
-      else if (!p.skipDailyLock && completedOn >= p.today) status = "WAIT_TOMORROW";
+      else if (!p.skipDailyLock && (completedOn >= p.today || (p.reviewWaitDay?.get(n) ?? "") >= p.today)) status = "WAIT_TOMORROW";
       else status = "AVAILABLE";
       nodes.push({ key: `T-${review.id}`, type: "CHECK", lessonNo: n, assessmentId: review.id, world, status });
     }

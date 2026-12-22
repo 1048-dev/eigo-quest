@@ -63,6 +63,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   const [submitting, setSubmitting] = useState(initial?.submitting ?? false);
   const [offline, setOffline] = useState(!!initial?.session.offline);
   const [submitFailed, setSubmitFailed] = useState(!!initial?.submitFailed);
+  const [localBlocked, setLocalBlocked] = useState(false);
   /** 改善ループ 26: 問題が サーバーから とどかなかった（ログインした 子には、だまって きろくの のこらない テストを はじめない） */
   const [startFailed, setStartFailed] = useState(false);
   /** 改善ループ 33: まちがえた 問題だけの れんしゅうを して いる */
@@ -79,7 +80,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   const start = useCallback((practice = false) => {
     // 改善ループ 3: まえの 問題も けす（「もういちど！」の あと、あたらしい 問題が とどくまで まえの 1問めが 見えて、こたえると ずれた）
     setSession(null);
-    setResult(null); setIdx(0); setAnswers([]); setError(null); setSubmitFailed(false); setResume(null); setStartFailed(false); setPracticing(false);
+    setResult(null); setIdx(0); setAnswers([]); setError(null); setSubmitFailed(false); setLocalBlocked(false); setResume(null); setStartFailed(false); setPracticing(false);
     apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/start`, TestStartResponseSchema, { arenaMode, reviewAlertId, kana: kanaRef.current }, { timeoutMs: 10_000, retries: 1 }).then(async (res) => {
       // loop138: 無料体験が おわった（402）→ おくった ときと おなじ カード（まえは ふつうの エラーの 文）
       if (res.status === 402) { setOtherChild("plan"); return; }
@@ -152,7 +153,9 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
       })
       // run10 P4: 電波が なく、ブラウザの 採点に いる データも 読めなかった → こたえは のこして「もう一回 さいてん」
       // （まえは さいごの 問題に もどるだけで、おしても なにも おきなかった）
-      .catch(() => setSubmitFailed(true))
+      // loop148: サーバーの テストを ブラウザで さいてん する のに まえの レッスンが ない（lookback-missing）→「さいてんだけ」は できない と いう
+      // （まえは おなじ「でんぱが とどかないみたい」が また 出て、ボタンを おしても なにも かわらなかった）
+      .catch((e: unknown) => { setSubmitFailed(true); if (e instanceof Error && e.message === "lookback-missing") setLocalBlocked(true); })
       .finally(() => setSubmitting(false));
   }, [session, assessmentId, arenaMode, reviewAlertId, mode]);
 
@@ -186,7 +189,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
         <h2 className="font-title mt-2 text-xl text-[var(--gold-dark)]">でんぱが とどかないみたい</h2>
         <p className="mt-2 text-[var(--ink-2)]">こたえは ぜんぶ のこっているよ。つながったら「もういちど さいてん」を おしてね。</p>
         <button className="btn btn-coin mt-4 w-full" onClick={() => submit(answers, { retry: true })}>もういちど さいてん</button>
-        {(!session.offline || hasAccountMark()) && (
+        {localBlocked && <p className="mt-3 text-sm font-bold text-[var(--ink-2)]" data-testid="test-local-blocked">この テストは つながってから さいてん できるよ。</p>}
+        {(!session.offline || hasAccountMark()) && !localBlocked && (
           <button className="mt-3 text-sm font-bold text-[var(--ink-2)] underline underline-offset-4" onClick={() => submit(answers, { localOnly: true })}>
             きろくしないで さいてんだけ する
           </button>
@@ -256,7 +260,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
                 return (
                 <li key={f.questionId} className="relative rounded-xl bg-[var(--bg)] p-3 pr-16">
                   <ListenAgain q={q} answer={f.correctAnswer} />
-                  <p className="font-bold">{f.verdict === "RETRY" ? "🟡 おしい！" : "❌"} {writtenFeedbackForChild(f, kanaMode.kana, kanaMode.schoolGrade)}</p>
+                  <p className="font-bold">{f.verdict === "RETRY" ? "🟡 おしい！" : "❌"} {writtenFeedbackForChild(f, kanaMode.kana, kanaMode.schoolGrade, undefined, gradeJa)}</p>
                   {explain && <p className="mt-1 text-sm">{tidyNestedParens(explain)}</p>}
                   {answer && <p className="mt-1 text-sm">こたえ: <b>{answer}</b></p>}
                 </li>

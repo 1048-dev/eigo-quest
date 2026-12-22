@@ -71,8 +71,9 @@ export function aiJaForChild(text: string | undefined, kana: boolean, schoolGrad
  * loop138: 書く 問題の 採点の ことば（AI の ことばは「ひらがな多め」と たのむ だけ）を その 子の 学年で 見る。
  * まだ ならって いない 漢字が あれば、かなの みじかい ことばに（かいわの AI と おなじ aiJaForChild）
  */
-export function writtenFeedbackForChild(res: { verdict?: string; feedbackJa: string }, kana: boolean, schoolGrade: number | null | undefined, now = new Date()): string {
-  const ok = aiJaForChild(res.feedbackJa, kana, schoolGrade, now);
+export function writtenFeedbackForChild(res: { verdict?: string; feedbackJa: string }, kana: boolean, schoolGrade: number | null | undefined, now = new Date(), toGrade?: (t: string) => string): string {
+  // loop148: 小3〜6 は まだ ならって いない 漢字の ことばを さきに よみに（まえは 1 語で AI の ことばが まるごと きまった 文に なった）
+  const ok = aiJaForChild(res.feedbackJa && toGrade ? toGrade(res.feedbackJa) : res.feedbackJa, kana, schoolGrade, now);
   if (ok !== undefined) return ok;
   if (!res.feedbackJa) return "";
   return res.verdict === "PASS" ? "よく かけたね！" : res.verdict === "RETRY" ? "おしい！ もういちど かいてみよう。" : "もういちど かいてみよう！";

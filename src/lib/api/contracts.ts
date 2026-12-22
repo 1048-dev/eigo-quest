@@ -415,6 +415,8 @@ export const ConversationRequestSchema = z.object({
   // run20: ロールプレイ台本は さいだい 8 ターン（1 + 2×8 = 17）。履歴から いまの ターンを きめるので 20 まで のこす
   history: safeArray(ConversationTurnSchema).transform((h) => h.slice(-20)),
   childText: z.string().catch("").transform((s) => s.slice(0, 200)),
+  /** loop148: 子が 読める 漢字の 学年（0 = ひらがな・カタカナ だけ）。AI の replyJa の 書きかただけに つかう（なければ いままでどおり） */
+  kanjiMax: z.number().int().min(0).max(6).optional().catch(undefined),
 });
 export type ConversationRequest = z.input<typeof ConversationRequestSchema>;
 export const ConversationResponseSchema = z.object({
@@ -483,6 +485,8 @@ export const LibraryTalkRequestSchema = z.object({
   childText: z.string().catch("").transform((s) => s.slice(0, 200)),
   /** loop134: としょかんを ひらいた 子の しるし（GET /api/library の learnerRef） */
   learnerRef: z.string().max(40).optional().catch(undefined),
+  /** loop148: 子が 読める 漢字の 学年（0 = かな だけ）。AI の replyJa の 書きかた だけ */
+  kanjiMax: z.number().int().min(0).max(6).optional().catch(undefined),
 });
 export type LibraryTalkRequest = z.input<typeof LibraryTalkRequestSchema>;
 
