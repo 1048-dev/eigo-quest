@@ -289,7 +289,7 @@ export const WORLD_04: LessonRolePlay[] = [
   ], ["What a great quiz show!", "すてきな クイズたいかいだったね！"]),
 
   L(106, "riko", [
-    T("Let's read a picture book! Rustle, rustle... Who are you?", "えほんを よもう！ がさ がさ… あなたは だれ？", [
+    T("Let's read a picture book! Rustle, rustle... Who are you?", "えほんを よもう！ ガサガサ… あなたは だれ？", [
       ["I'm a rabbit.", "うさぎだよ。", "Hello, Rabbit! Hop, hop!", "こんにちは、うさぎさん！ ぴょん ぴょん！"],
       ["I'm a bear.", "くまだよ。", "Hello, Bear! Roar!", "こんにちは、くまさん！ ガオー！"],
       ["I'm a 〇〇.", "〇〇 だよ。", "Hello! Nice to meet you!", "こんにちは！ はじめまして！"],

@@ -78,7 +78,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("Let's switch back! I'm the clerk again. Your whole group is here now. How many tickets do you need?", "また こうたい！ ぼくが えきいんさんに もどるね。グループの みんなが きたね。きっぷは なんまい いりますか？", [
       ["Five one-way tickets to Star Station, please.", "スター・ステーションまで かたみちの きっぷを 5まい ください。", "Five tickets. Here you are!", "5まい ですね。はい、どうぞ！"],
-      ["Five round-trip tickets to Moon Lake, please.", "ムーン・レイクまで おうふくの きっぷを 5まい ください。", "Five round trips. Here you are!", "おうふくで 5まい ですね。はい、どうぞ！"],
+      ["We need five one-way tickets, please.", "かたみちの きっぷを 5まい おねがいします。", "Five one-way tickets. Here you are!", "かたみちで 5まい ですね。はい、どうぞ！"],
     ]),
   ], ["Thank you! Have a great trip!", "ありがとう ございました！ よい たびを！"]),
 

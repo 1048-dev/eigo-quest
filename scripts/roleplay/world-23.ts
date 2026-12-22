@@ -595,7 +595,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["It's seven centimeters. It grows every day!", "7センチメートル。まいにち のびてるよ！", "Every day! Amazing!", "まいにち！ すごい！"],
     ]),
     T("Does it have any flowers yet?", "もう はなは さいた？", [
-      ["Not yet. Maybe next week!", "まだだよ。らいしゅう かも！", "Me neither! Birimo's flower was really Dr. Moss's flower pot.", "ぼくのも まだ！ ビリモの はなは ほんとうは モスはかせの うえきばち だったよ。"],
+      ["Not yet. Maybe next week!", "まだだよ。らいしゅう かも！", "Mine neither! Birimo's flower was really Dr. Moss's flower pot.", "ぼくのも まだ！ ビリモの はなは ほんとうは モスはかせの うえきばち だったよ。"],
       ["No, not yet. But it has six leaves now.", "ううん、まだ。でも いまは はっぱが 6まい あるよ。", "Six leaves! Flowers will come soon.", "6まい！ もうすぐ はなも さくね。"],
     ]),
     T("Now tell your whole diary to everyone! Start with day five!", "じゃあ、みんなに にっきを ぜんぶ はっぴょうして！ いつかめから どうぞ！", [

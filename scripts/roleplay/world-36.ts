@@ -681,7 +681,7 @@ export const WORLD_36: LessonRolePlay[] = [
       ["We can use less plastic and bring our own bottles.", "プラスチックを へらして、じぶんの すいとうを もって いけるよ。", "OK! I'll take my water bottle to school.", "わかった！ がっこうに すいとうを もって いくね。"],
       ["We can bring our own bottles. For example, I always take my water bottle on trips.", "じぶんの すいとうを もって いけるよ。たとえば、わたしは りょこうに いつも すいとうを もって いくんだ。", "Me too! I'll bring mine on trips.", "ぼくも！ りょこうに もって いくよ。"],
     ]),
-    T("I have one more idea. Let's share what we learned with our families!", "もう 1つ アイデアが あるよ。まなんだ ことを かぞくに つたえよう！", [
+    T("Let's really do it! Let's share what we learned with our families!", "ほんとうに やろう！ まなんだ ことを かぞくに つたえよう！", [
       ["That's a great idea!", "それは すてきな かんがえ だね！", "Thanks! I'll tell my family tonight.", "ありがとう！ こんや かぞくに はなすよ。"],
       ["That's a great idea! Your family will be happy to learn.", "それは すてきな かんがえ だね！ かぞくも しれて よろこぶよ。", "I hope so! I'll tell them about Lumi, too.", "そうだと いいな！ ルミの ことも はなすよ。"],
     ]),

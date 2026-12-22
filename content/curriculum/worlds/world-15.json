@@ -4470,8 +4470,8 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "rabbit",
-                "rock"
+                "It's in front of the rock.",
+                "It's behind the rock."
               ],
               "emoji": "❓"
             },
@@ -6427,14 +6427,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Two lambs, so are. Boing, boing! Great job!",
+            "say": "It's B! The lambs are jumping. Two lambs, so are. Boing, boing! Great job!",
             "subtitleJa": "こたえは B！ こひつじは 2ひき だから are。ぴょん ぴょん！ よく できました！",
-            "subtitleEn": "It's B! Two lambs, so are. Boing, boing! Great job!",
+            "subtitleEn": "It's B! The lambs are jumping. Two lambs, so are. Boing, boing! Great job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "The cows are sleeping. The lambs are jumping."
+                "The lambs are jumping."
               ],
               "emoji": "🐑"
             }
@@ -12371,8 +12371,8 @@
                   "en": "Let's look at my picture.",
                   "ja": "わたしの えを みてください。",
                   "reply": {
-                    "en": "Yes! I'm ready!",
-                    "ja": "うん！ じゅんび できたよ！"
+                    "en": "OK! Show me!",
+                    "ja": "うん！ みせて！"
                   }
                 },
                 {
@@ -12844,14 +12844,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! I think tells everyone your idea. Super presenter!",
+            "say": "It's A! I think she's kind. I think tells everyone your idea. Super presenter!",
             "subtitleJa": "こたえは A！ I think で じぶんの かんがえを つたえられるね。すごい はっぴょうしゃ！",
-            "subtitleEn": "It's A! I think tells everyone your idea. Super presenter!",
+            "subtitleEn": "It's A! I think she's kind. I think tells everyone your idea. Super presenter!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "A girl is holding an umbrella. I think she's kind."
+                "I think she's kind."
               ],
               "emoji": "💗"
             }

@@ -422,8 +422,8 @@ export const WORLD_25: LessonRolePlay[] = [
 
   L(738, "riko", [
     T("We're in a new room! What's in front of us?", "あたらしい へやに きたよ！ めの まえには なにが ある？", [
-      ["It's a huge rock with a tiny hole.", "ちいさな あなが ある、とても おおきな いわ だよ。", "Wow! It's taller than a house!", "わあ！ いえより たかいね！"],
-      ["There's a huge rock!", "とても おおきな いわが ある！", "Wow! It's taller than a house!", "わあ！ いえより たかいね！"],
+      ["It's a huge rock with a tiny hole.", "ちいさな あなが ある、とても おおきな いわ だよ。", "Wow! It's as tall as a house!", "わあ！ いえと おなじくらい たかいね！"],
+      ["There's a huge rock!", "とても おおきな いわが ある！", "Wow! It's as tall as a house!", "わあ！ いえと おなじくらい たかいね！"],
     ]),
     T("Look around the room. What else can you see?", "へやを みまわして みて。ほかに なにが みえる？", [
       ["Look at that giant mushroom!", "あの きょだいな キノコを みて！", "A giant mushroom! Don't eat it!", "きょだいな キノコ！ たべちゃ だめだよ！"],

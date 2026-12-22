@@ -464,7 +464,7 @@ export const WORLD_15: LessonRolePlay[] = [
 
   L(440, "riko", [
     T("Welcome to the Picture Talk Show! Please start!", "えの はっぴょうかいへ ようこそ！ はじめて！", [
-      ["Let's look at my picture.", "わたしの えを みてください。", "Yes! I'm ready!", "うん！ じゅんび できたよ！"],
+      ["Let's look at my picture.", "わたしの えを みてください。", "OK! Show me!", "うん！ みせて！"],
       ["Hello, everyone! Here's my picture.", "みなさん、こんにちは！ これが わたしの えです。", "Wow! It's colorful!", "わあ！ カラフル だね！"],
     ]),
     T("What's happening in the picture?", "えの なかでは なにが おきてる？", [

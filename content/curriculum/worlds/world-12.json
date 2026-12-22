@@ -1874,7 +1874,8 @@
             "slide": {
               "title": "クイズ",
               "items": [
-                "Is he your brother?"
+                "Yes, he is.",
+                "Yes, I am."
               ],
               "emoji": "❓"
             },
@@ -12791,15 +12792,14 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "It's A! What happened, plus how it was. Superstar answer! さすが！",
+            "say": "It's A! I saw many stars at camp. It was beautiful. What happened, plus how it was. Superstar answer! さすが！",
             "subtitleJa": "こたえは A！ できごと と きもちが セットだね。スーパースターの こたえ！ さすが！",
-            "subtitleEn": "It's A! What happened, plus how it was. Superstar answer!",
+            "subtitleEn": "It's A! I saw many stars at camp. It was beautiful. What happened, plus how it was. Superstar answer!",
             "gesture": "clap",
             "slide": {
               "title": "こたえ",
               "items": [
-                "I saw ～.",
-                "It was ～."
+                "I saw many stars at camp. It was beautiful."
               ],
               "emoji": "🎉"
             }

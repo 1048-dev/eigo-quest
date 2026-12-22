@@ -70,7 +70,7 @@ id: `greeting`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good morning! / Good afternoon! / Good evening! | 1+ | L3 | 367 / 163 / 69 / 59 / 58 |  | Time-of-day greetings (school textbook unit). |
+| Good morning! / Good afternoon! / Good evening! | 1+ | L3 | 368 / 163 / 69 / 59 / 58 |  | Time-of-day greetings (school textbook unit). |
 | Hi, everyone! / Good morning, everyone! | 1+ | L4 | 142 / 160 / 98 / 140 / 114 |  | Teacher opening. |
 | Welcome back! | 1+ | L71 | 28 / 13 / 14 / 12 / 6 |  | Teacher opening for a lesson that continues a story. |
 | Hi there! / Hey! | 1+ | L84 | 24 / 49 / 17 / 19 / 22 |  | Casual, between friends. |
@@ -255,7 +255,7 @@ id: `praise`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1337 / 805 / 689 / 653 / 381 |  |  |
-| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 213 / 155 / 134 / 253 / 101 |  |  |
+| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 213 / 155 / 134 / 252 / 101 |  |  |
 | You said "～" so clearly! | 1+ | - | 0 / 0 / 0 / 0 / 0 |  | Praise the specific thing. |
 
 **Avoid**
@@ -406,7 +406,7 @@ id: `agree`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | You're right. / Good idea! / That's a good idea. | 1+ | L22 | 59 / 112 / 129 / 147 / 48 |  |  |
-| Me neither. | 2+ | L368 | 0 / 40 / 8 / 2 / 3 | ✓ | After a negative sentence. |
+| Me neither. | 2+ | L368 | 0 / 40 / 7 / 2 / 3 | ✓ | After a negative sentence. |
 | I think so, too. / I don't think so. | 2+ | L400 | 0 / 62 / 8 / 23 / 3 | ✓ | L528. |
 | I agree. / I disagree. / I don't agree. | 3+ | L729 | 0 / 0 / 34 / 169 / 50 | ✓ |  |
 | I see your point, but ～. | 3+ | L823 | 0 / 0 / 32 / 284 / 29 | ✓ |  |
@@ -525,7 +525,7 @@ id: `opinion`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| ～ because ～. | 1+ | L312 | 187 / 293 / 454 / 798 / 735 |  | Simple reasons (I like dogs because they're cute.). |
+| ～ because ～. | 1+ | L312 | 187 / 293 / 454 / 798 / 736 |  | Simple reasons (I like dogs because they're cute.). |
 | I think ～. | 2+ | L386 | 0 / 388 / 386 / 826 / 265 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 40 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 44 / 143 / 26 |  | Ms. Emma asks it from Stage 1. |
