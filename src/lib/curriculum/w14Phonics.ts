@@ -54,7 +54,7 @@ export function pluralSpelling(word: string): PluralSpelling | null {
 
 export const PLURAL_WHY: Record<PluralKind, (base: string) => string> = {
   es: (b) => `${b} は s・x・ch・sh で おわるので es を つけるよ（「イズ」と よむ）。`,
-  oes: (b) => `${b} は しいん＋o で おわるので es を つけるよ。`,
+  oes: (b) => `${b} は es を つける ことばだよ（しいん＋o で おわる ことばに おおい。piano → pianos の ように s だけの ことばも あるよ）。`,
   ies: (b) => `${b} は y の まえが しいんなので、y を i に かえて es を つけるよ。`,
   ys: (b) => `${b} は y の まえが ぼいん（a e i o u）なので、そのまま s を つけるよ。`,
   ves: (b) => `${b} は f / fe で おわるので、f を v に かえて es を つけるよ。`,

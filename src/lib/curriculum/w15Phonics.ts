@@ -153,7 +153,7 @@ export function contractionWhy(full: string, answer: string): string {
 
 export type Y3Sound = "イェ" | "イー" | "アイ";
 export const Y3_SOUNDS: readonly Y3Sound[] = ["イェ", "イー", "アイ"];
-export const Y3_LABEL: Record<Y3Sound, string> = { "イェ": "イェ（yes の y）", "イー": "イー（happy の y）", "アイ": "アイ（fly の y）" };
+export const Y3_LABEL: Record<Y3Sound, string> = { "イェ": "イェ・ヤ（yes の y）", "イー": "イー（happy の y）", "アイ": "アイ（fly の y）" };
 
 /**
  * y の おと。y で はじまる → イェ、子音＋y で おわる ことばは ワールド10 の きまり（ほかに 母音が あれば イー、なければ アイ）。
@@ -167,7 +167,7 @@ export function y3Sound(word: string): Y3Sound | null {
 }
 
 export const Y3_WHY: Record<Y3Sound, string> = {
-  "イェ": "ことばの はじめの y は「イェ」（yes の y）。yard の「ヤ」・yawn の「ヨ」の ように、つぎの おとに すべる おとだよ。",
-  "イー": "happy の ように、y の ほかにも a・i・u・e・o が ある ことばの おわりの y は「イー」。",
+  "イェ": "ことばの はじめの y は、yes の「イェ」・yard の「ヤ」・yawn の「ヨ」の ように、つぎの おとに すべる おとだよ。",
+  "イー": "happy の ように、y の ほかにも a・i・u・e・o が ある ことばの おわりの y は「イー」（day・boy・key の ように ay・oy・ey で おわる ときは べつ）。",
   "アイ": "fly の ように、y の ほかに a・i・u・e・o が ない ことばの おわりの y は「アイ」。",
 };

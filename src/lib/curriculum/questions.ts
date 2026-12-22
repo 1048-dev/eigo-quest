@@ -155,6 +155,18 @@ export const SUFFIXES = ["ing", "s"] as const;
  *   st ↔ nt のような 2文字目が同じものを優先＝聞きくらべ）
  * - -s / -ing → 「おわりに ついている のは どれ？」
  */
+/**
+ * おわりの「s」の せつめい。class・tennis の s は ことばの いちぶ、ワールド13（L361〜）の うごきの s は
+ * he・she の s（「ふたつ いじょう」では ない）、has は have の かたち。
+ */
+export function endingSWhy(text: string, lessonNo: number): string {
+  const w = text.toLowerCase();
+  if (/(ss|is|us)$/.test(w)) return `${text} は おわりが「s」。この s は ことばの いちぶ だよ。`;
+  if (w === "has") return "has は have の かたち。he・she や ほかの ひと ひとりの ときに つかうよ。";
+  if (lessonNo >= 361) return `${text} の おわりの「s」は、he・she や ほかの ひと ひとりの ことを いう ときに うごきに つけるよ。`;
+  return `${text} は おわりに「s」。ふたつ いじょうの ときに つけるよ。`;
+}
+
 export function endingQuestion(item: LearningItemDef, rng: () => number): Pick<Question, "promptJa" | "choices" | "answer" | "explanationJa"> | null {
   // ワールド10 の "-y" "-le" は w10Question で 問う（語末ブレンドの 選択肢に しない）
   const known: readonly string[] = [...SUFFIXES, ...FINAL_BLENDS];
@@ -169,7 +181,7 @@ export function endingQuestion(item: LearningItemDef, rng: () => number): Pick<Q
     const others = [...pool.filter((e) => (SUFFIXES as readonly string[]).includes(e)), ...shuffle(pool.filter((e) => !(SUFFIXES as readonly string[]).includes(e)), rng)].slice(0, 3);
     return { promptJa: "おわりに ついている のは どれ？", choices: shuffle([end, ...others], rng).map((e) => ({ id: e, label: e })), answer: end,
       explanationJa: end === "s"
-        ? `${item.text} は おわりに「s」。ふたつ いじょうの ときに つけるよ。`
+        ? endingSWhy(item.text, item.lessonNo)
         : `${item.text} は おわりに「ing」。「〜している」の いみに なるよ。` };
   }
   const blends = pool.filter((e) => (FINAL_BLENDS as readonly string[]).includes(e));
@@ -328,7 +340,11 @@ export function w10Question(item: LearningItemDef, rng: () => number): Pick<Ques
       if (s.length === 0 || s.some((x) => x !== s[0])) continue;
       const answer = CG_LETTER[f][s[0]];
       const kana = CG_KANA[f][s[0]];
-      const why = s[0] === "soft" ? `${f} の あとに e・i・y が くると「${kana}」に なるよ。` : `${f} の あとが e・i・y では ない ときは「${kana}」だよ。`;
+      const why = s[0] === "soft"
+        ? (f === "g" ? "g の あとに e・i・y が くると「ジ」に なる ことが おおいよ（get・give・girl は「グ」）。" : `${f} の あとに e・i・y が くると「${kana}」に なるよ。`)
+        : f === "g" && /g[eiy]/.test(w)
+          ? `${item.text} は とくべつ。g の あとに e・i・y が あっても「${kana}」の まま だよ。`
+          : `${f} の あとが e・i・y では ない ときは「${kana}」だよ。`;
       return { promptJa: `この ことばの ${f} は どの おと？`, display: item.text, choices: pick(CG_CHOICES[f]), answer,
         explanationJa: `${item.text} の ${f} は「${kana}」（${answer} と おなじ おと）。${why}` };
     }

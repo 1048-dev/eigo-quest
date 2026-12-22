@@ -51,7 +51,7 @@ export function w13Question(item: LearningItemDef, rng: () => number): Pick<Ques
       const sound = b.answer === "tch" || b.answer === "ch" ? "チ" : "ヂ";
       return { promptJa: "＿ に はいる つづりは どれ？", display: b.display, choices: pick(CH_CHOICES[b.answer]), answer: b.answer,
         explanationJa: short
-          ? `${item.text} は「${b.answer}」。みじかい ぼいん（${b.before}）の すぐ あとの「${sound}」は ${b.answer} と かくよ。`
+          ? `${item.text} は「${b.answer}」。みじかい ぼいん（${b.before}）の すぐ あとの「${sound}」は ${b.answer} と かく ことが おおいよ。`
           : `${item.text} は「${b.answer}」。みじかい ぼいんの すぐ あと では ない（${b.before} の あと）ので ${b.answer} と かくよ。` };
     }
   }

@@ -133,7 +133,7 @@ export function ppWhy(q: PpQuestion): string {
     double: `${q.answer} の まんなかは みじかい おと なので、もじを かさねて en を つける（${q.misspell} では ない）。`,
     wn: "おわりが w・n に なる なかま（flown・drawn・grown）。",
   };
-  return `${q.base} → ${q.past} → ${q.answer}。have / has の あとには 3つめの かたち（${q.answer}）を つかうよ。${tail[q.trap]}`;
+  return `${q.base} → ${q.past} → ${q.answer}。「～した ことが ある」の have / has の あとには 3つめの かたち（${q.answer}）を つかうよ。${tail[q.trap]}`;
 }
 
 // ---------------------------------------------------------------------------
