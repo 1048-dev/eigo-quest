@@ -22,7 +22,7 @@ import type { AssessmentDef, LearningItemDef, LessonConversation, LessonDef, Mem
 import { gradeLocally, normalizeInput } from "../../src/lib/grading/localGrader";
 import { offlineTestSubmit } from "../../src/lib/offline/tests";
 import { buildTeacherTimeline } from "../../src/lib/teacher/timeline";
-import { TEACHER_MIN_MS, TEACHER_TIMELINE_MAX_MS, lessonSlideVocabulary } from "../../src/lib/teacher/timing";
+import { TEACHER_MIN_MS, TEACHER_TIMELINE_MAX_MS, lessonSlideVocabulary, spokenInSegment } from "../../src/lib/teacher/timing";
 import { unspokenItems } from "../../src/lib/teacher/listenFirst";
 import { RECAP_TIMING, buildRecapScript, introducedCharacter, recapSpeakerIssues } from "../../src/lib/recap/script";
 import { simulateConversation } from "../../src/lib/conversation/simulate";
@@ -370,7 +370,7 @@ export function teacherProblems(lesson: LessonDef): { problems: string[]; ms: nu
     if (!s.subtitleJa.trim() && !s.subtitleEn.trim()) out.push(`${at}: 字幕が ない`);
     if (lesson.world <= 20 && !s.subtitleJa.trim()) out.push(`${at}: 日本語字幕が ない`);
     for (const x of [s.say, s.subtitleJa, s.subtitleEn, s.slide.title, ...s.slide.items]) if (TEMPLATE_BUG.test(x)) out.push(`${at}: 「${x}」`);
-    for (const it of s.slide.items) if (!vocab.has(norm(it))) out.push(`${at}: スライドの「${it}」が レッスンに ない`);
+    for (const it of s.slide.items) if (!vocab.has(norm(it)) && !spokenInSegment(it, s.say, s.kind)) out.push(`${at}: スライドの「${it}」が レッスンに ない`);
     // run15: 黒板の 英語は かならず 声で きこえる
     for (const it of unspokenItems(s)) out.push(`${at}: 黒板の「${it}」が 声で きこえない`);
   }

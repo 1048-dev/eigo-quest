@@ -115,13 +115,24 @@ export function lessonSlideVocabulary(lesson: LessonDef): Set<string> {
   return out;
 }
 
+/**
+ * loop154: クイズ（check）の スライドの A・B は、その セグメントで 先生が 声で いう 文なら よい
+ * （まえは レッスンの ことば だけ → こたえの 文 だけを のせて、こたえが さきに 見えて いた）
+ */
+export function spokenInSegment(item: string, say: string | undefined, kind: string | undefined): boolean {
+  if (kind !== "check" || !say) return false;
+  const words = (s: string) => s.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim();
+  const it = words(item);
+  return it.length > 0 && ` ${words(say)} `.includes(` ${it} `);
+}
+
 /** レッスンに ない スライドの ことば（空なら OK） */
 export function unknownSlideItems(lesson: LessonDef): string[] {
   if (!lesson.teacher) return [];
   const ok = lessonSlideVocabulary(lesson);
   const bad: string[] = [];
   for (const s of lesson.teacher.segments) {
-    for (const it of s.slide?.items ?? []) if (!ok.has(norm(it))) bad.push(it);
+    for (const it of s.slide?.items ?? []) if (!ok.has(norm(it)) && !spokenInSegment(it, s.say, s.kind)) bad.push(it);
   }
   return bad;
 }

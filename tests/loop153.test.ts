@@ -73,7 +73,7 @@ describe("4〜7. 画面と ひきつぎ", () => {
     expect(s).toContain("もういちど よもう（${best}もん せいかい）");
   });
   it("ひきついだ テストの createdAt は その 日の 昼", () => {
-    expect(src("src/lib/services/trialCarryService.ts")).toContain("createdAt: atNoonJst(t.takenOn)");
+    expect(src("src/lib/services/trialCarryService.ts")).toContain("createdAt: notAfter(atNoonJst(t.takenOn), now)");
   });
 });
 
