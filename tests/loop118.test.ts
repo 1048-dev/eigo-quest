@@ -23,7 +23,7 @@ describe("改善ループ 118: クイズの あとの エマ先生", () => {
   it("せいかい → ほめる ポーズ・まちがい → おしい！／がんばれ（つづけて おなじ 絵に ならない）", () => {
     for (let i = 0; i < 12; i++) {
       expect(emmaReactionPool(true)).toContain(emmaReactPose(true, i));
-      expect(["so_close", "encourage"]).toContain(emmaReactPose(false, i));
+      expect(["so_close", "encourage", "calm_smile"]).toContain(emmaReactPose(false, i)); // 改善ループ 126: しずかな えがお
       expect(emmaReactPose(true, i)).not.toBe(emmaReactPose(true, i + 1));
       expect(emmaReactPose(false, i)).not.toBe(emmaReactPose(false, i + 1));
     }
@@ -72,7 +72,7 @@ describe("改善ループ 118: クイズの あとの エマ先生", () => {
     const { hasEmmaMouth } = await import("@/lib/teacher/emmaMouth");
     expect(hasEmmaMouth("point_up")).toBe(true);
     expect(hasEmmaMouth("present")).toBe(true);
-    expect(Object.keys(EMMA_MOUTH).length).toBe(9);
+    expect(Object.keys(EMMA_MOUTH).length).toBe(10); // 改善ループ 126: picture_card
     const html = renderToStaticMarkup(createElement((await import("@/components/teacher/EmmaAnimated")).EmmaPhoto, { gesture: "talk", pool: ["present"], seed: 0, talking: true, getViseme: () => "a" as never }));
     expect(html).toContain("/art/characters/mouth/emma-present-a.webp");
   });

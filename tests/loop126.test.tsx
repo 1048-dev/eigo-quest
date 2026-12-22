@@ -30,6 +30,8 @@ const { createElement } = await import("react");
 const may = new Date("2026-05-10T03:00:00Z");
 const dec = new Date("2026-12-22T03:00:00Z");
 
+const { EMMA_PHOTO_POSES, emmaPosePool, emmaReactionPool } = await import("@/lib/teacher/emmaPose");
+const { hasEmmaMouth } = await import("@/lib/teacher/emmaMouth");
 type AnyHandler = (req: Request, ctx: never) => Promise<Response>;
 async function call(handler: AnyHandler, method: string, body?: unknown, params: Record<string, string> = {}) {
   const req = new Request("http://localhost:3000/api/test", { method, headers: { "content-type": "application/json" }, body: body === undefined ? undefined : JSON.stringify(body) });
@@ -159,6 +161,37 @@ describe("小3〜6: 学校で ならった 漢字だけ（gradeKanji）", () => 
     expect(html({ kana: true, currentLesson: 3, schoolGrade: 1 })).toContain("がっこう|しょうかん|きょう");
     expect(html({ kana: false, currentLesson: 600 })).toContain("学校|召喚|今日");
     expect(html()).toContain("学校|召喚|今日");
+  });
+});
+
+describe("エマ先生の ポーズ 40（PLAN Dec 22 Emma 3）", () => {
+  const NEW = ["thumbs_up", "cheeks", "bow", "point_you", "writing", "picture_card", "count_fingers", "clap_high", "calm_smile",
+    "your_turn", "stretch", "ok_sign", "peace", "star", "magnifier", "hands_hips", "wink"];
+
+  it("40 ポーズ・あたらしい 17 は どこかの ばめんで 出る", () => {
+    expect(EMMA_PHOTO_POSES.length).toBe(40);
+    const used = new Set<string>([...emmaReactionPool(true), ...emmaReactionPool(false), "stretch"]);
+    const gestures = ["rest", "talk", "wave", "point", "nod", "clap", "think", "open_hands", "mime"];
+    const kinds = [undefined, "greet", "goal", "words", "expressions", "phonics", "tpr", "repeat", "check", "wrap"] as const;
+    for (const gesture of gestures) for (const kind of kinds) for (const phase of [undefined, "listening", "pausing", "done"]) {
+      for (const p of emmaPosePool({ gesture, kind, phase })) used.add(p);
+    }
+    for (const p of NEW) expect(used.has(p), p).toBe(true);
+  });
+
+  it("話す ばめんに 出す あたらしい ポーズは 口の 絵が ある ものだけ（ない と 話して いても 口が うごかない）", () => {
+    const talking = ["talk", "point", "open_hands"];
+    const kinds = [undefined, "greet", "goal", "words", "expressions", "phonics", "repeat", "wrap"] as const;
+    for (const gesture of talking) for (const kind of kinds) {
+      for (const p of emmaPosePool({ gesture, kind })) if (NEW.includes(p)) expect(hasEmmaMouth(p), `${gesture}/${kind}: ${p}`).toBe(true);
+    }
+  });
+
+  it("ことばを おしえる ときは 絵カード（口 あり）・きょうは おしまい → のび", () => {
+    expect(emmaPosePool({ gesture: "point", kind: "words" })[0]).toBe("picture_card");
+    expect(hasEmmaMouth("picture_card")).toBe(true);
+    const player = readFileSync("src/components/lesson/LessonPlayer.tsx", "utf8");
+    expect(player).toMatch(/<EmmaBust pose="stretch"[^>]*testId="emma-day-done"/);
   });
 });
 

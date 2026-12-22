@@ -33,6 +33,7 @@ import { KANA_MAX_LESSON, teacherNameKana } from "@/lib/kana";
 import { pickForGrade } from "@/lib/kana/gradeKanji";
 import type { TeacherPlace } from "@/components/teacher/VirtualClassroom";
 import { EmmaSays, FindPictures, hintKeyFor, MysteryCards, QuizShowRun, StepHint } from "@/components/lesson/LessonGames";
+import { EmmaBust } from "@/components/lesson/EmmaReact";
 import { useKeepAwake } from "@/lib/device/away";
 import { VARIETY_LAST_LESSON } from "@/lib/curriculum/variety";
 import { prefetchSpeech } from "@/lib/speech/tts";
@@ -237,7 +238,13 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         {result.ok && (result.reward?.rareGachaTickets ?? 0) > 0 && <p className="mt-1 text-lg font-black">🎟️ レアガチャけん ×{result.reward.rareGachaTickets}</p>}
         {result.ok && isLast && <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>}
         {result.ok && isLast && <p className="mt-1 text-[var(--ink-2)]">{TOTAL_LESSONS}こ ぜんぶの レッスンを クリアしたよ！ ほんとうに すごい！</p>}
-        {result.ok && !isLast && result.dayDone && <p className="mt-3 font-bold text-[var(--ink-2)]" data-testid="lesson-day-done">きょうの レッスンは ここまで！ また あした あそぼうね。</p>}
+        {/* 改善ループ 126（PLAN Dec 22 Emma 3）: きょうは おしまい → エマ先生が のびを して「また あした」 */}
+        {result.ok && !isLast && result.dayDone && (
+          <div className="mt-3 flex items-center justify-center gap-3">
+            <EmmaBust pose="stretch" size={64} testId="emma-day-done" />
+            <p className="min-w-0 text-left font-bold text-[var(--ink-2)]" data-testid="lesson-day-done">きょうの レッスンは ここまで！ また あした あそぼうね。</p>
+          </div>
+        )}
         {result.ok && (gate
           ? <Link href={`/test/${encodeURIComponent(gate)}`} className="btn btn-coin mt-4 w-full">{gate.startsWith("boss-") ? (isLast ? "さいごの ボスに いどむ！" : "ボスに いどむ！") : "まとめテストへ"}</Link>
           : !isLast && !result.dayDone && <Link href={`/lesson/${lesson.lessonNo + 1}`} className="btn btn-coin mt-4 w-full">つぎのレッスンへ</Link>)}

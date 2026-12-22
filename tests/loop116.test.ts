@@ -20,8 +20,8 @@ const CHAR = path.join(ROOT, "public/art/characters");
 const OLD7 = ["idle", "wave", "point", "nod", "clap", "think", "open_hands"];
 
 describe("絵の ファイル", () => {
-  it("23 ポーズ ぜんぶ 470×800 の WebP が あり、1 まい 40 KB いか", async () => {
-    expect(EMMA_PHOTO_POSES.length).toBe(23);
+  it("40 ポーズ ぜんぶ 470×800 の WebP が あり、1 まい 40 KB いか（改善ループ 126: 23 → 40）", async () => {
+    expect(EMMA_PHOTO_POSES.length).toBe(40);
     for (const p of EMMA_PHOTO_POSES) {
       const src = emmaPoseSrc(p);
       expect(src, p).toBe(`/art/characters/emma-${p}.webp`);
@@ -40,7 +40,7 @@ describe("絵の ファイル", () => {
   });
   it("art-generate の motion は べつの 120 回の 上限", () => {
     const s = readFileSync(path.join(ROOT, "scripts/art-generate.ts"), "utf8");
-    expect(s).toContain('const CALL_CAP = MOTION ? 120');
+    expect(s).toContain('const CALL_CAP = MOTION ? 180'); // 改善ループ 126: PLAN Dec 22 で ＋60
     expect(s).toContain('"motion-prompts.md"');
   });
   it("ない ときの もどり先は いつもの 7 まい", () => {
@@ -65,8 +65,8 @@ describe("ばめんで えらぶ", () => {
   });
   it("こどもの ばん（いう）は きく ポーズ・クイズは かんがえる ポーズ・おわりは さようなら", () => {
     expect(emmaPosePool({ gesture: "open_hands", kind: "repeat", phase: "listening" })).toContain("listen");
-    expect(emmaPosePool({ gesture: "think", kind: "check", phase: "pausing" })).toEqual(["think", "think_hard", "head_tilt"]);
-    expect(emmaPosePool({ gesture: "rest", phase: "done" })).toEqual(["goodbye"]);
+    expect(emmaPosePool({ gesture: "think", kind: "check", phase: "pausing" })).toEqual(["think", "think_hard", "head_tilt", "magnifier", "writing", "calm_smile"]);
+    expect(emmaPosePool({ gesture: "rest", phase: "done" })).toEqual(["goodbye", "bow", "wink"]); // 改善ループ 126
     expect(emmaPosePool({ gesture: "rest", kind: "words", phase: "ready" })).toEqual(["idle"]);
     // 子どもが いう ばんに「しーっ」は 出さない
     for (const kind of ["words", "repeat", "phonics", "tpr", "expressions"] as const) {
@@ -103,8 +103,10 @@ describe("ばめんで えらぶ", () => {
 });
 
 describe("まばたき（B）", () => {
-  it("23 ポーズ ぜんぶに 目を とじた 小さな 絵が あり、顔の 目の 高さに ある", async () => {
+  it("目を あけた ポーズ ぜんぶに 目を とじた 小さな 絵が あり、顔の 目の 高さに ある（bow・stretch・wink は はじめから 目を とじて いる）", async () => {
+    const EYES_CLOSED: readonly string[] = ["bow", "stretch", "wink"];
     for (const p of EMMA_PHOTO_POSES) {
+      if (EYES_CLOSED.includes(p)) { expect(EMMA_BLINK[p], p).toBeUndefined(); continue; }
       const b = EMMA_BLINK[p];
       expect(b, p).toBeTruthy();
       // 立ち絵 470×800 の 目の 高さ（あたまの てっぺんは 30 px くらい）・はばは 目 2つ ぶん だけ

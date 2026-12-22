@@ -3,4 +3,7 @@
 export const EMMA_MOTION_POSES: ReadonlySet<string> = new Set([
   "happy", "surprised", "laugh", "listen", "fist_pump", "high_five", "head_tilt", "book",
   "point_up", "shh", "so_close", "encourage", "think_hard", "goodbye", "cheer", "present",
+  // 改善ループ 126（PLAN「Update Dec 22 Emma fix」3）: 17 まい（ぜんぶで 40）
+  "thumbs_up", "cheeks", "bow", "point_you", "writing", "picture_card", "count_fingers", "clap_high", "calm_smile",
+  "your_turn", "stretch", "ok_sign", "peace", "star", "magnifier", "hands_hips", "wink",
 ]);

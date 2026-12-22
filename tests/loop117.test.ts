@@ -26,7 +26,7 @@ const POSES = Object.keys(EMMA_MOUTH);
 describe("改善ループ 117: エマ先生の 口の 絵", () => {
   it("7 ポーズ × 口 6 の 小さな 絵が あり、大きさが 一覧の 箱と おなじ", async () => {
     // 改善ループ 118: point_up・present を たして 9 ポーズ
-    expect(POSES.sort()).toEqual(["book", "goodbye", "happy", "nod", "open_hands", "point", "point_up", "present", "think"]);
+    expect(POSES.sort()).toEqual(["book", "goodbye", "happy", "nod", "open_hands", "picture_card", "point", "point_up", "present", "think"]); // 改善ループ 126: picture_card
     expect([...EMMA_MOUTH_SHAPES]).toEqual(["small", "a", "e", "o", "u", "f"]);
     for (const pose of POSES) {
       const box = EMMA_MOUTH[pose];
@@ -46,7 +46,7 @@ describe("改善ループ 117: エマ先生の 口の 絵", () => {
 
   it("プロンプト 42 行・Gemini は 120 回 まで", () => {
     const md = readFileSync(path.join(ROOT, "docs", "final", "art", "motion-prompts.md"), "utf8");
-    expect(md.match(/^- `emma-[a-z_]+-m-[a-z]+`:/gm)?.length).toBe(54); // 改善ループ 118: 42 → 54
+    expect(md.match(/^- `emma-[a-z_]+-m-[a-z]+`:/gm)?.length).toBe(60); // 改善ループ 118: 42 → 54・126: → 60（picture_card）
     const state = path.join(ROOT, ".motion-art", "state.json");
     // 改善ループ 126: PLAN「Update Dec 22 Emma fix」で ＋60（120 → 180）
     if (existsSync(state)) expect(JSON.parse(readFileSync(state, "utf8")).calls).toBeLessThanOrEqual(180);

@@ -13,6 +13,9 @@ export const EMMA_PHOTO_POSES = [
   // 改善ループ 116 の 16 まい
   "happy", "surprised", "laugh", "listen", "fist_pump", "high_five", "head_tilt", "book",
   "point_up", "shh", "so_close", "encourage", "think_hard", "goodbye", "cheer", "present",
+  // 改善ループ 126（PLAN「Update Dec 22 Emma fix」3）の 17 まい（ぜんぶで 40）
+  "thumbs_up", "cheeks", "bow", "point_you", "writing", "picture_card", "count_fingers", "clap_high", "calm_smile",
+  "your_turn", "stretch", "ok_sign", "peace", "star", "magnifier", "hands_hips", "wink",
 ] as const;
 export type EmmaPhotoPose = (typeof EMMA_PHOTO_POSES)[number];
 
@@ -25,27 +28,31 @@ export interface EmmaPoseContext {
 }
 
 /** ジェスチャー → ポーズの なかま（さいしょが いつもの 絵） */
+// 改善ループ 126: 40 ポーズに（おなじ なかまの 絵が ふえて、まいにち おなじ 絵に なりにくい）。
+// 話す ばめん（point・open_hands・talk・あいさつ・ことば・まとめ）は 口の 絵が ある ポーズだけ（ない と 話して いても 口が うごかない）。
+// あたらしい ポーズで 口が あるのは picture_card だけ → ほかは ほめる・きく・かんがえる・うなずく・さようなら で つかう。
 const BY_GESTURE: Record<string, readonly EmmaPhotoPose[]> = {
   rest: ["idle"],
-  wave: ["wave", "happy", "high_five"],
-  point: ["point", "point_up", "present"],
-  nod: ["nod", "encourage", "listen"],
-  clap: ["clap", "cheer", "fist_pump", "laugh", "happy", "surprised", "high_five"],
-  think: ["think", "think_hard", "head_tilt"],
+  wave: ["wave", "happy", "high_five", "wink"],
+  point: ["point", "point_up", "present", "picture_card"],
+  nod: ["nod", "encourage", "listen", "thumbs_up", "ok_sign"],
+  clap: ["clap", "cheer", "fist_pump", "laugh", "happy", "surprised", "high_five", "clap_high", "thumbs_up", "star", "cheeks", "peace"],
+  think: ["think", "think_hard", "head_tilt", "magnifier", "count_fingers"],
   open_hands: ["open_hands", "present", "happy"],
-  talk: ["open_hands", "present", "point_up", "idle"],
+  talk: ["open_hands", "present", "point_up", "idle", "picture_card"],
   mime: ["open_hands", "encourage", "cheer"],
 };
 
 /** ばめんで かえる ところ（ジェスチャーより さきに 見る） */
 export function emmaPosePool(ctx: EmmaPoseContext): readonly EmmaPhotoPose[] {
   const { gesture, kind, phase } = ctx;
-  if (phase === "done") return gesture === "clap" ? ["cheer", "clap", "fist_pump"] : ["goodbye"];
+  if (phase === "done") return gesture === "clap" ? ["cheer", "clap", "fist_pump", "clap_high", "hands_hips"] : ["goodbye", "bow", "wink"];
   // 子どもの ばん: いう → きいてるよ・がんばれ／かんがえる → かんがえる なかま
   if (phase === "listening" || phase === "pausing") {
-    if (kind === "check") return ["think", "think_hard", "head_tilt"];
-    if (kind === "tpr") return ["encourage", "cheer", "open_hands"];
-    return ["listen", "encourage", "nod"];
+    if (kind === "check") return ["think", "think_hard", "head_tilt", "magnifier", "writing", "calm_smile"];
+    if (kind === "tpr") return ["encourage", "cheer", "open_hands", "your_turn"];
+    // 改善ループ 126:「きみの ばん」（てのひらを さしだす・きみを ゆびさす）も
+    return ["listen", "encourage", "nod", "your_turn", "point_you"];
   }
   if (gesture === "rest") return BY_GESTURE.rest;
   // フォニックス: 「よく きいてね」
@@ -55,12 +62,14 @@ export function emmaPosePool(ctx: EmmaPoseContext): readonly EmmaPhotoPose[] {
   // まとめの さいご（「See you!」）
   if (kind === "wrap" && gesture === "talk") return ["goodbye", "happy", "laugh"];
   if (kind === "greet" && gesture === "talk") return ["happy", "open_hands", "present"];
+  // 改善ループ 126: ことばを おしえる ときは 絵カードを もって（口の 絵 あり）
+  if (kind === "words" && (gesture === "point" || gesture === "talk")) return ["picture_card", "point", "present"];
   return BY_GESTURE[gesture] ?? BY_GESTURE.talk;
 }
 
 /** 「いってみよう」の あと（すこしの あいだ）: いえた → ほめる・いえなかった／とばした → おしい！・がんばれ */
 export function emmaReactionPool(success: boolean): readonly EmmaPhotoPose[] {
-  return success ? ["clap", "cheer", "fist_pump", "high_five", "happy"] : ["so_close", "encourage"];
+  return success ? ["clap", "cheer", "fist_pump", "high_five", "happy", "thumbs_up", "clap_high", "ok_sign", "star", "cheeks"] : ["so_close", "encourage", "calm_smile"];
 }
 /** ほめる・はげます ポーズを 出して おく 時間 */
 export const EMMA_REACTION_MS = 2200;
@@ -80,4 +89,6 @@ export const EMMA_POSE_FALLBACK: Record<EmmaPhotoPose, EmmaPhotoPose> = {
   idle: "idle", wave: "wave", point: "point", nod: "nod", clap: "clap", think: "think", open_hands: "open_hands",
   happy: "clap", surprised: "open_hands", laugh: "clap", listen: "nod", fist_pump: "clap", high_five: "wave", head_tilt: "think", book: "open_hands",
   point_up: "point", shh: "point", so_close: "nod", encourage: "nod", think_hard: "think", goodbye: "wave", cheer: "clap", present: "open_hands",
+  thumbs_up: "nod", cheeks: "clap", bow: "wave", point_you: "point", writing: "point", picture_card: "point", count_fingers: "think", clap_high: "clap",
+  calm_smile: "idle", your_turn: "open_hands", stretch: "idle", ok_sign: "nod", peace: "wave", star: "clap", magnifier: "think", hands_hips: "clap", wink: "wave",
 };

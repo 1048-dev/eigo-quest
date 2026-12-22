@@ -71,6 +71,9 @@ type Pt = readonly [number, number];
  */
 const PROTECT: Readonly<Record<string, readonly (readonly Pt[])[]>> = {
   "emma-book": [[[425, 366], [430, 363], [527, 361], [548, 357], [642, 349], [666, 505], [551, 526], [442, 526]], [[424, 300], [480, 300], [500, 366], [430, 366]]],
+  // 改善ループ 126: しろい ボード・しろい カード（すけて いた）
+  "emma-writing": [[[558, 362], [716, 376], [666, 562], [507, 541]]],
+  "emma-picture_card": [[[524, 267], [725, 292], [700, 546], [501, 535]]],
 };
 const inside = (poly: readonly Pt[], x: number, y: number) => {
   let hit = false;
@@ -227,7 +230,7 @@ export async function place(im: Img, cw: number, ch: number, boxW: number, boxH:
 async function processAll(): Promise<string[]> {
   // -blink（目を とじた 絵）は scripts/emma-blink-patch.ts が 目の まわりだけ つかう
   // 改善ループ 117: -m-<shape>（口）は scripts/emma-mouth-patch.ts・mouthcard-（フォニックスの 口の カード）は scripts/mouth-card-process.ts
-  const files = readdirSync(RAW).filter((f) => f.endsWith(".jpg") && !/\.c\d\.jpg$/.test(f) && !f.endsWith("-blink.jpg") && !/-m-[a-z]+\.jpg$/.test(f) && !f.startsWith("mouthcard-")).sort();
+  const files = readdirSync(RAW).filter((f) => f.endsWith(".jpg") && !/\.c\d\.jpg$/.test(f) && !f.endsWith("-blink.jpg") && !/-m-[a-z]+\.jpg$/.test(f) && !f.startsWith("mouthcard-") && !f.startsWith("mc3d-")).sort(); // 改善ループ 126: mc3d- も 口の カード
   mkdirSync(BEFORE, { recursive: true });
   const done: string[] = [];
   for (const f of files) {
