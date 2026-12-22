@@ -21,6 +21,7 @@ let netFails = 0;
 
 const HELP_KEY = "eq-mic-help-v1";
 const BLOCKED_KEY = "eq-mic-blocked-help-v1";
+const SIRI_HELP_KEY = "eq-mic-siri-help-v1";
 /** マイクの 説明を この 端末で まだ 見せて いないか（見せたら おぼえる） */
 function takeHelpOnce(key = HELP_KEY): boolean {
   try {
@@ -124,8 +125,10 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
     else if (o.kind === "silence") dispatch({ type: "silence" });
     else {
       if (o.kind === "denied" || o.reason !== "network" || ++netFails >= 2) micBlocked = o.kind;
-      setSiriOff(o.kind === "unavailable" && o.reason === SIRI_OFF);
-      if (takeHelpOnce(BLOCKED_KEY)) setHelp(true);
+      const siri = o.kind === "unavailable" && o.reason === SIRI_OFF;
+      setSiriOff(siri);
+      // loop146: Siri の しらせは べつの キー（まえは「ゆるして」の 1回で つかいきって いて、いまの 家族には 出なかった）
+      if (takeHelpOnce(siri ? SIRI_HELP_KEY : BLOCKED_KEY)) setHelp(true);
       dispatch({ type: o.kind });
     }
   }, [target]);

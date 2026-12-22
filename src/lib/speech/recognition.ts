@@ -4,7 +4,7 @@
  * 使えないブラウザ・マイク拒否・聞きとれないときは "" を返す（例外を投げない）。
  */
 import { onAway } from "@/lib/device/away";
-import { isIosHomeScreenApp, micBlockedHere, rememberMicBlockedHere } from "@/lib/device/homeScreen";
+import { isAppleSpeechDevice, isIosHomeScreenApp, micBlockedHere, rememberMicBlockedHere } from "@/lib/device/homeScreen";
 
 type Rec = {
   lang: string; interimResults: boolean; maxAlternatives: number; continuous: boolean;
@@ -18,7 +18,8 @@ export function isSpeechRecognitionSupported(): boolean {
   return typeof window !== "undefined" && !micBlockedHere() && !!((window as any).SpeechRecognition || (window as any).webkitSpeechRecognition);
 }
 
-export type MicIssue = "denied" | "unavailable" | null;
+/** loop146: "siri" = アップルの きかいで Siri・音声入力が オフ（service-not-allowed） */
+export type MicIssue = "denied" | "unavailable" | "siri" | null;
 
 export interface Listening {
   result: Promise<string>;
@@ -166,7 +167,8 @@ export function listenForTarget(
         if (homeApp && err === "service-not-allowed") blockedHere();
         else if (err === "not-allowed") finish({ kind: "denied" });
         // loop145: Safari の service-not-allowed は Siri・音声入力が オフ（マイクは ゆるされて いる）→「マイクを ゆるして」では なおせない
-        else if (err === "service-not-allowed") finish({ kind: "unavailable", reason: SIRI_OFF });
+        // loop146: 「Siri を オンに」は アップルの きかい だけ（ほかは「この きかいでは つかえない」）
+        else if (err === "service-not-allowed") finish({ kind: "unavailable", reason: isAppleSpeechDevice() ? SIRI_OFF : "service-off" });
         else if (err === "audio-capture" || err === "network" || err === "language-not-supported") finish({ kind: "unavailable", reason: err });
         // no-speech / aborted は onend で きまる
       };
@@ -198,6 +200,8 @@ export function listenFree(timeoutMs = 15_000, onInterim?: (text: string) => voi
   let rec: Rec | null = null;
   let end: () => void = () => undefined;
   let issue: MicIssue = null;
+  // loop146: 子が「おわったら タップ」で とめた（はじまる まえの 2回 タップを ホーム画面の「つかえない」に しない）
+  let userStopped = false;
   const result = new Promise<string>((resolve) => {
     try {
       const Ctor = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
@@ -219,7 +223,7 @@ export function listenFree(timeoutMs = 15_000, onInterim?: (text: string) => voi
       const finish = () => {
         if (done) return;
         done = true; clearTimeout(quiet); clearTimeout(last); clearTimeout(max);
-        if (homeApp && !began && !text.trim() && !issue) { rememberMicBlockedHere(); issue = "unavailable"; }
+        if (homeApp && !began && !userStopped && !text.trim() && !issue) { rememberMicBlockedHere(); issue = "unavailable"; }
         resolve(text.trim());
       };
       // stop() の あと さいごの 結果が 来るのを すこしだけ 待つ（onend が 来ない ブラウザ対策）
@@ -238,6 +242,7 @@ export function listenFree(timeoutMs = 15_000, onInterim?: (text: string) => voi
         // loop145: ことわられた・つかえない を「きこえなかった」と わける（ちからだめし ステージ1 の「いえたよ！」）
         if (homeApp && err === "service-not-allowed") { rememberMicBlockedHere(); issue = "unavailable"; }
         else if (err === "not-allowed") issue = "denied";
+        else if (err === "service-not-allowed" && isAppleSpeechDevice()) issue = "siri";
         else if (err === "service-not-allowed" || err === "audio-capture" || err === "language-not-supported" || err === "network") issue = "unavailable";
         finish();
       };
@@ -248,5 +253,5 @@ export function listenFree(timeoutMs = 15_000, onInterim?: (text: string) => voi
       resolve("");
     }
   });
-  return { result, stop: () => end(), issue: () => issue };
+  return { result, stop: () => { userStopped = true; end(); }, issue: () => issue };
 }

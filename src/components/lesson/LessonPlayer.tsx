@@ -32,8 +32,9 @@ import { ReportEnglishButton } from "@/components/common/ReportEnglishButton";
 import { LessonCompleteResponseSchema, type LessonCompleteResponse, type LessonResponse } from "@/lib/api/contracts";
 import { useKanaModeValue } from "@/lib/kana/KanaMode";
 import { KANA_MAX_LESSON, teacherNameKana } from "@/lib/kana";
-import { contentJaForChild, pickForGrade } from "@/lib/kana/gradeKanji";
+import { contentJaForChild, maxKanjiGrade, pickForGrade } from "@/lib/kana/gradeKanji";
 import { lessonForChild } from "@/lib/kana/lessonForChild";
+import { loadReadings, readingsIfLoaded, type Readings } from "@/lib/kana/readings";
 import type { TeacherPlace } from "@/components/teacher/VirtualClassroom";
 import type { ConversationVariant } from "@/components/lesson/ConversationStep";
 import { EmmaSays, FindPictures, hintKeyFor, MysteryCards, QuizShowRun, StepHint } from "@/components/lesson/LessonGames";
@@ -117,7 +118,19 @@ export type LoadedLesson = LessonResponse & { lesson: NonNullable<LessonResponse
 export function LessonPlayer({ data: rawData, offline: offlineAtStart, initial }: { data: LoadedLesson; offline: boolean; initial?: { step?: number; result?: LessonCompleteResponse } }) {
   const kanaMode = useKanaModeValue();
   // loop138: 1・2年（かなモード）の 子が L401〜 に すすんだ とき、漢字の ある たすけの 日本語（字幕・やく・こつ など）は 出さない
-  const data = useMemo(() => lessonForChild(rawData, kanaMode.kana), [rawData, kanaMode.kana]);
+  // loop146: 小3〜6 の 子は まだ ならって いない 漢字の ある ことばを よみに（ことば → よみ の 表は この とき だけ よみこむ）
+  const gradeMax = !kanaMode.kana && typeof kanaMode.schoolGrade === "number" && kanaMode.schoolGrade >= 3 ? maxKanjiGrade(kanaMode.schoolGrade) : null;
+  const [readings, setReadings] = useState<Readings | null>(() => readingsIfLoaded());
+  useEffect(() => {
+    if (gradeMax === null || readings) return;
+    let alive = true;
+    void loadReadings().then((r) => { if (alive) setReadings(r); });
+    return () => { alive = false; };
+  }, [gradeMax, readings]);
+  const data = useMemo(
+    () => lessonForChild(rawData, kanaMode.kana, gradeMax !== null && readings ? { maxGrade: gradeMax, readings } : null),
+    [rawData, kanaMode.kana, gradeMax, readings],
+  );
   const [offline, setOffline] = useState(offlineAtStart);
   // FINAL 10: さいごの きろくが 電波で おくれなかった（もういちど おくる ための 中身）
   const [saveFailed, setSaveFailed] = useState<{ logs: AnswerLog[]; speedBest: number; conversationFinished: boolean } | null>(null);

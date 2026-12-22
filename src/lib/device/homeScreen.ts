@@ -12,6 +12,19 @@ export function isIosHomeScreenApp(): boolean {
   return typeof navigator !== "undefined" && (navigator as Navigator & { standalone?: boolean }).standalone === true;
 }
 
+/**
+ * loop146: Siri・音声入力の せっていが ある アップルの きかい（iPhone・iPad の どの ブラウザも・Mac の Safari）。
+ * service-not-allowed を「Siri を オンに」と いうのは ここ だけ（Android・Windows の 家族に「Siri」と いわない）
+ */
+export function isAppleSpeechDevice(): boolean {
+  if (typeof navigator === "undefined") return false;
+  const ua = navigator.userAgent ?? "";
+  if (/iPhone|iPad|iPod/.test(ua)) return true;
+  // iPadOS の Safari は Mac の ふり（タッチで わける）
+  if (/Macintosh/.test(ua) && (navigator.maxTouchPoints ?? 0) > 1) return true;
+  return /Macintosh/.test(ua) && /Safari/.test(ua) && !/Chrome|Chromium|CriOS|Edg|Firefox|FxiOS|OPR/.test(ua);
+}
+
 /** この アプリで マイクの 聞きとりが つかえなかった（ひらいて いる あいだ おぼえる。localStorage が つかえなくても よい） */
 export function rememberMicBlockedHere(): void {
   try { window.sessionStorage.setItem(KEY, "1"); } catch { /* つかえない */ }

@@ -12,6 +12,7 @@
  * かなモード で ない 子（3〜6年・学年が わからない）は なにも かえない。
  */
 import { kanjiAllLearned } from "./gradeKanji";
+import { jaForGrade, type Readings } from "./readings";
 
 /** かなモードの 子に 出さない キー（文字列） */
 const HIDE_KEYS = new Set(["subtitleJa", "sceneJa", "tipJa", "titleJa", "speakerJa"]);
@@ -47,8 +48,40 @@ function walk(v: unknown, key: string, parents: string[]): unknown {
   return v;
 }
 
-/** レッスンの データ（GET /api/lessons/:n・内蔵の レッスン）を その 子むけに。かなモード で なければ おなじ ものを かえす */
-export function lessonForChild<T>(data: T, kana: boolean): T {
-  if (!kana) return data;
-  return walk(data, "", []) as T;
+/**
+ * loop146: 小3〜6 の 子に 見せる「たすけの 日本語」の キー（〜Ja・ja・TPR の action）。
+ * 声に なる もの（say・en・audioText・teacherScript）・こたえ・問題文（prompt・label）は かえない。
+ */
+const isGradeKey = (key: string, parents: string[]) => key === "ja" || (key.endsWith("Ja") && key !== "audioJa") || (key === "action" && parents.includes("tpr"));
+
+function walkGrade(v: unknown, key: string, parents: string[], maxGrade: number, table: Readings): unknown {
+  if (typeof v === "string") return isGradeKey(key, parents) ? jaForGrade(v, maxGrade, table) : v;
+  if (Array.isArray(v)) {
+    let changed = false;
+    const out = v.map((x) => { const y = walkGrade(x, key, parents, maxGrade, table); if (y !== x) changed = true; return y; });
+    return changed ? out : v;
+  }
+  if (v && typeof v === "object") {
+    const next = key ? [...parents, key] : parents;
+    let changed = false;
+    const out: Record<string, unknown> = {};
+    for (const [k2, x] of Object.entries(v as Record<string, unknown>)) {
+      const y = walkGrade(x, k2, next, maxGrade, table);
+      if (y !== x) changed = true;
+      out[k2] = y;
+    }
+    return changed ? out : v;
+  }
+  return v;
+}
+
+/**
+ * レッスンの データ（GET /api/lessons/:n・内蔵の レッスン）を その 子むけに。かなモード で なければ おなじ ものを かえす。
+ * loop146: grade（小3〜6 の いま 読める 漢字の 学年 maxKanjiGrade と ことば → よみ の 表）が あれば、
+ * ならって いない 漢字の ある ことばを よみに する（表に ない ことばは そのまま）。
+ */
+export function lessonForChild<T>(data: T, kana: boolean, grade?: { maxGrade: number; readings: Readings } | null): T {
+  if (kana) return walk(data, "", []) as T;
+  if (!grade) return data;
+  return walkGrade(data, "", [], grade.maxGrade, grade.readings) as T;
 }

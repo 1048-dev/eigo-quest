@@ -7,7 +7,7 @@ import { contentJaForChild } from "@/lib/kana/gradeKanji";
  */
 import { useEffect, useRef, useState } from "react";
 import { StandingFigure } from "@/components/characters/StandingArt";
-import { isSpeechRecognitionSupported, listenFree, type Listening } from "@/lib/speech/recognition";
+import { SIRI_OFF_JA, isSpeechRecognitionSupported, listenFree, type Listening } from "@/lib/speech/recognition";
 import { speak, stopSpeech } from "@/lib/speech/tts";
 import { childRate } from "@/lib/speech/voice";
 import { joinSpoken } from "@/lib/yearly/audio";
@@ -27,6 +27,8 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
   const askJa = contentJaForChild(prompt.askJa, useKanaMode());
   const [supported, setSupported] = useState(false);
   const [missed, setMissed] = useState(false);
+  // loop146: Siri・音声入力が オフ（アップルの きかい）→ マイクが きえた わけと なおしかたを 出す
+  const [siriOff, setSiriOff] = useState(false);
   const [interim, setInterim] = useState("");
   const rec = useRef<Listening | null>(null);
   /** いまの 問題（つぎの 問題へ すすんだ あとに とどいた 結果は つかわない。そこまでに きこえた ぶんは すすむ ときに のこす） */
@@ -43,6 +45,8 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
   useEffect(() => {
     asking.current = prompt.id;
     setSupported(isSpeechRecognitionSupported());
+    // loop146: まえの 問題の「きこえなかった」を のこさない
+    setMissed(false);
     // loop134: その 子の 声の 速さ（childRate）に あわせる（聞く テスト〈ChoiceQuestion〉は みんな おなじ 速さの まま）
     void speak(prompt.askEn, childRate(stage <= 2 ? 0.85 : 0.95));
     return () => {
@@ -73,7 +77,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
     setInterim("");
     // loop145: マイクが ゆるされない・つかえない（iPhone の ホーム画面 など）→「きこえなかった」では なく マイクなしの 画面に
     const issue = rec.current?.issue?.() ?? null;
-    if (!text && issue) { setSupported(false); setMissed(false); return; }
+    if (!text && issue) { setSupported(false); setMissed(false); setSiriOff(issue === "siri"); return; }
     setMissed(!text);
     if (text) addAnswer(text);
   };
@@ -106,7 +110,9 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
       )}
       {listening && interim && <p className="text-center text-sm text-[var(--ink-2)]" lang="en">“{interim}”</p>}
       {missed && !listening && <p className="text-center text-sm font-bold" role="status">うまく きこえなかったよ。もういちど おして、おおきな こえで いってみよう。{stage === 1 ? "こえに だして いえたら、つぎへ すすんでも いいよ。" : ""}</p>}
-      {stage === 1 && !supported && !value && (
+      {siriOff && !supported && <p className="text-center text-sm font-bold" role="status" data-testid="yearly-siri">{SIRI_OFF_JA}</p>}
+      {/* loop146: マイクは あるが きこえなかった 1・2年も「いえたよ！」（まえは マイクを ことわった 子の ほうが 点が たかかった） */}
+      {stage === 1 && (!supported || (missed && !listening)) && !value && (
         // loop145: マイクが ない・ゆるされない 1・2年は タイプ できない → まえは「はなす」が 0点（ぜんたいも 70点まで）
         <button className="btn btn-coin w-full" onClick={() => onChange(YEARLY_SELF_SPOKEN)} data-testid="yearly-self">いえたよ！</button>
       )}

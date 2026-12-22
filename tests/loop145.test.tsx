@@ -70,7 +70,8 @@ describe("3. ちからだめし ステージ1 の いえたよ！", () => {
   it("画面: マイクが つかえない 1・2年に いえたよ！・listenFree の issue を みる", () => {
     const s = src("src/components/yearly/SpeakingTask.tsx");
     expect(s).toContain('onClick={() => onChange(YEARLY_SELF_SPOKEN)} data-testid="yearly-self">いえたよ！</button>');
-    expect(s).toContain("if (!text && issue) { setSupported(false); setMissed(false); return; }");
+    // loop146: Siri オフ の わけも のこす
+    expect(s).toContain("if (!text && issue) { setSupported(false); setMissed(false); setSiriOff(issue === \"siri\"); return; }");
   });
 });
 
@@ -102,13 +103,15 @@ describe("4・6. マイクの わけ（listenFree・listenForTarget）", () => {
     expect(await free()).toEqual({ text: "", issue: "unavailable" });
     expect(store.size).toBe(1);
   });
-  it("listenForTarget: Siri オフは unavailable（reason service-not-allowed）", async () => {
+  it("listenForTarget: Siri オフは unavailable（reason service-not-allowed。loop146: アップルの きかい だけ）", async () => {
     setup(undefined, (r) => r.onerror?.({ error: "service-not-allowed" }));
+    vi.stubGlobal("navigator", { userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1" });
     expect(await listenForTarget("dog", matchSpeech, { timeoutMs: 30 }).result).toEqual({ kind: "unavailable", reason: "service-not-allowed" });
   });
   it("画面: Siri オフの しらせ（かいわ・いってみよう）", () => {
     expect(src("src/components/lesson/ConversationStep.tsx")).toContain('setMicIssue(o.kind === "unavailable" && o.reason === SIRI_OFF ? "siri" : o.kind);');
-    expect(src("src/components/speech/SpeakCheck.tsx")).toContain('setSiriOff(o.kind === "unavailable" && o.reason === SIRI_OFF);');
+    // loop146: const siri = … → setSiriOff(siri)
+    expect(src("src/components/speech/SpeakCheck.tsx")).toContain('const siri = o.kind === "unavailable" && o.reason === SIRI_OFF;');
   });
 });
 

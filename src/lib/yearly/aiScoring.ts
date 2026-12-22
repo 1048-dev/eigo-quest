@@ -82,7 +82,8 @@ export async function scoreOpenTasks(test: YearlyTest, answers: YearlyAnswers): 
   const rule = ruleOpenScores(test, answers);
   if (!process.env.ANTHROPIC_API_KEY) return rule;
   // なにも 話していない・書いていない ときは AI に きかない
-  const anything = Object.values(answers.speaking).some((t) => t.trim()) || !!answers.writingText?.trim();
+  // loop146: 「いえたよ！」（じぶんで いえた）だけ の ときも きかない（AI には 空で おくり、点は ルールの まま ＝ むだな よびだし）
+  const anything = Object.values(answers.speaking).some((t) => t.trim() && !isYearlySelfSpoken(t)) || !!answers.writingText?.trim();
   if (!anything) return rule;
   if (!(await aiAllowed(null))) return rule; // FINAL 8: サイト全体の 1日の AI の 上限
   try {

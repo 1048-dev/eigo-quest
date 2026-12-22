@@ -70,7 +70,8 @@ export function isNoiseTranscript(t: string, numberOk = false): boolean {
 
 /** loop145: 数で こたえる ばんか（さいごの あいての ことば・こたえの 候補に 数が ある） */
 const ASKS_NUMBER = /\b(?:how (?:many|old|much|long|tall|far)|what time|what number|what(?:'s| is) the (?:date|number|score|price))\b/i;
-const NUMBER_WORD = /\d|\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand)\b/i;
+// loop146: 「one」は のぞく（This one, please. / the red one の「えーと」→「8」を また おくって いた。数の しつもんは ASKS_NUMBER で わかる）
+const NUMBER_WORD = /\d|\b(?:zero|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand)\b/i;
 export const expectsNumber = (lastAiText: string | undefined, suggestions: readonly string[]) =>
   ASKS_NUMBER.test(lastAiText ?? "") || suggestions.some((s) => NUMBER_WORD.test(s));
 
