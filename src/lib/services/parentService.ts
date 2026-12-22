@@ -18,7 +18,7 @@ import { defaultAvatarForNewChild, isAvatarCharacter, type AvatarCharacter } fro
 import { AUTH_LIMITS, type Child, type ChildOverview, type ParentSettings } from "@/lib/api/contracts";
 import { dummyHash, hashSecret, verifySecret } from "@/lib/auth/password";
 import { learnedBetween } from "@/lib/report/learnedWords";
-import { computeUserMastery, loadLearnedWords, loadLessonDays } from "@/lib/services/progressService";
+import { computeUserMastery, finalBossPassed, loadLearnedWords, loadLessonDays } from "@/lib/services/progressService";
 import { dailyLimitFor, parseParentSettings, withDailyLimit } from "@/lib/services/dailyLimit";
 import { deleteDeliveriesForChildren } from "@/lib/services/monthlyDeliveryService";
 import { getChildYearly } from "@/lib/services/yearlyService";
@@ -316,7 +316,7 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
       wordsLearned: words.size,
       wordsThisWeek: learnedBetween(words, shiftDay(today, -(WEEK_DAYS - 1)), today),
       yearly,
-      week: buildWeeklyDigest({ completedLessons, attempts, lessonDays, today }),
+      week: buildWeeklyDigest({ completedLessons, attempts, lessonDays, today, finalBossPassed: await finalBossPassed(c.id, lessonsDone) }),
       reports: reportLinks(completedLessons, now, c.createdAt),
     };
   }));

@@ -732,7 +732,8 @@ export function letterTip(item: Pick<LearningItemDef, "lessonNo" | "ja">, letter
       if (!p?.focus.includes(letter) && !(letter === "q" && p?.focus.includes("qu"))) continue;
       tip = partOf(p.tipJa);
     }
-    if (tip === null && missing) return item.ja;
+    // loop149: 見つかった ときも、まえに 読んで いない レッスンが あれば おぼえない（その レッスンの ほうが サーバーの こたえ かも しれない）
+    if (missing) return tip ?? item.ja;
     letterTipCache.set(key, tip);
   }
   return letterTipCache.get(key) ?? item.ja;

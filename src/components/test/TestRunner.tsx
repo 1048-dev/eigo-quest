@@ -230,13 +230,15 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
           <EmmaResult passed={result.passed} seed={Math.round(result.score * 100) + session.questions.length} />
           {!unsaved && result.reward.coins.map((c, i) => <p key={i} className="mt-2 text-lg font-black text-[var(--coin)]">🪙 +{c.amount} {k(c.labelJa, c.labelKana || c.labelJa)}</p>)}
           {!unsaved && result.reward.rareGachaTickets > 0 && <p className="mt-2 text-lg font-black">🎟️ レアガチャけん ×{result.reward.rareGachaTickets}</p>}
-          {result.passed && kind === "BOSS" && session.assessment.rangeEnd >= TOTAL_LESSONS && (
+          {/* loop149: きろく できなかった ときは 出さない（サーバーでは まだ ボスが ひらいた まま・マップに ぜんぶクリアが ない） */}
+          {!unsaved && result.passed && kind === "BOSS" && session.assessment.rangeEnd >= TOTAL_LESSONS && (
             <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>
           )}
           {/* 改善ループ 89: ごうかくずみの テストを もういちど → もう ひらいて いる レッスンを「ひらいた！」と いわない（「Lesson N へ すすむ」は のこす） */}
           {!unsaved && result.unlocksLesson && !result.alreadyPassed && <p className="mt-2 font-bold">🔓 Lesson {result.unlocksLesson} がひらいた！</p>}
           {/* 改善ループ 60: ボスで アリーナも ひらくのに、どこにも 出なかった（はじめて ひらく L30 の 子は きづかない） */}
-          {kind === "BOSS" && result.unlocksLesson && !result.alreadyPassed && !offline && <p className="mt-1 font-bold">🏟️ あたらしい ふくしゅうアリーナも ひらいた！</p>}
+          {/* loop149: さいごの ボス（ひらく レッスンが ない）でも アリーナは ひらく */}
+          {kind === "BOSS" && result.passed && (result.unlocksLesson || session.assessment.rangeEnd >= TOTAL_LESSONS) && !result.alreadyPassed && !offline && !unsaved && <p className="mt-1 font-bold">🏟️ あたらしい ふくしゅうアリーナも ひらいた！</p>}
           {offline && <div className="mt-3"><OfflineNote show note="こんかいの きろくと コインは のこらないよ" /></div>}
         </div>
 

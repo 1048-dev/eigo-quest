@@ -25,7 +25,7 @@ import { renderReportPdf, type ReportRenderer } from "@/lib/report/pdf";
 import { staticWorkbook, workbookFor, workbookPackFromPath, workbookUrl, type WorksheetProvider } from "@/lib/report/workbooks";
 import { isValidKey } from "@/lib/storage/types";
 import { buildMonthlyFlexMessage, canPush, downloadUrl, lineMessagingConfig, pushMessage, type LineMessagingConfig } from "@/lib/line/messaging";
-import { computeUserMastery, loadLearnedWords, loadLessonDays } from "@/lib/services/progressService";
+import { computeUserMastery, finalBossPassed, loadLearnedWords, loadLessonDays } from "@/lib/services/progressService";
 
 export const DELIVERY_TTL_MS = 30 * 86_400_000;
 /** 「今すぐ送る」: 前回から10分はあける・24時間に3回まで */
@@ -95,7 +95,7 @@ export async function buildReportForChild(childId: string, month: string, now = 
   // 改善ループ 43: now より あとの きろくは 入れない。まえは リンクを 20日 あとに ひらくと、その日までの レッスンで 作られ、
   // ページの 数・いっしょに とどいた ワークブックの 番号と PDF が ちがって いた
   const until = <K,>(m: ReadonlyMap<K, string>) => new Map([...m].filter(([, day]) => day <= today));
-  return buildMonthlyReport({ child, month, completedLessons: until(completedLessons), attempts: attempts.filter((a) => a.takenOn <= today), lessonDays: studyDaysBefore, mastery: result, words: until(words), now, createdAt });
+  return buildMonthlyReport({ child, month, completedLessons: until(completedLessons), attempts: attempts.filter((a) => a.takenOn <= today), lessonDays: studyDaysBefore, finalBossPassed: await finalBossPassed(childId, until(completedLessons).size), mastery: result, words: until(words), now, createdAt });
 }
 
 interface PreparedPackage {

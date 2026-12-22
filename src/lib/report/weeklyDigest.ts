@@ -73,7 +73,8 @@ export function stuckTest(completed: ReadonlyMap<number, string>, attempts: read
   for (const [id, n] of fails) {
     const t = getAssessment(id);
     if (n < STUCK_FAILS || !t || (t.kind !== "MINI" && t.kind !== "BOSS")) continue;
-    if (t.unlocksLesson == null || completed.has(t.unlocksLesson)) continue;
+    // loop149: さいごの ボス（ひらく レッスンが ない）も（ごうかくした テストは 上で のぞいて ある）
+    if (t.unlocksLesson != null && completed.has(t.unlocksLesson)) continue;
     if (!out || t.rangeEnd > out.end) out = { kind: t.kind, start: t.rangeStart, end: t.rangeEnd, fails: n };
   }
   return out;
@@ -165,7 +166,12 @@ export function upcomingTopics(completed: ReadonlyMap<number, string>, total = T
   return out;
 }
 
-export function weeklyCommentJa(d: Pick<WeeklyDigest, "lessonsThisWeek" | "lessonsLastWeek" | "studyDaysThisWeek">, lessonsDone: number, total = TOTAL_LESSONS): string {
+/** loop149: レッスンは ぜんぶ おわり、さいごの ボスが まだ */
+export const FINAL_BOSS_AHEAD_JA = "すべてのレッスンを終えました。あとは最後のボステスト（これまでの まとめ）だけです。合格すると 復習アリーナが ひらきます。";
+
+export function weeklyCommentJa(d: Pick<WeeklyDigest, "lessonsThisWeek" | "lessonsLastWeek" | "studyDaysThisWeek">, lessonsDone: number, total = TOTAL_LESSONS, finalBossPassed = true): string {
+  // loop149: さいごの ボスの まえに「復習アリーナで」と 出して いた（アリーナは ボスの あとに ひらく）
+  if (lessonsDone >= total && !finalBossPassed) return FINAL_BOSS_AHEAD_JA;
   if (lessonsDone >= total) return "すべてのレッスンを終えました。復習アリーナで にがてな ところを くり返すと、さらに定着します。";
   if (d.lessonsThisWeek === 0) {
     return lessonsDone === 0
@@ -187,6 +193,8 @@ export function buildWeeklyDigest(input: {
   /** 改善ループ 59: レッスンを した 日（クリアずみの レッスンの おさらいも） */
   lessonDays?: ReadonlySet<string>;
   today: string;
+  /** loop149: さいごの ボスに ごうかく したか（ない ときは した ことに する） */
+  finalBossPassed?: boolean;
 }): WeeklyDigest {
   const { completedLessons, attempts, today } = input;
   const start = shiftDay(today, -(WEEK_DAYS - 1));
@@ -233,7 +241,7 @@ export function buildWeeklyDigest(input: {
     learned,
     learnedMore: Math.max(0, thisWeek.length - learned.length),
     upcoming: upcomingTopics(completedLessons),
-    commentJa: weeklyCommentJa(base, completedLessons.size),
+    commentJa: weeklyCommentJa(base, completedLessons.size, TOTAL_LESSONS, input.finalBossPassed ?? true),
     stuck: stuckTest(completedLessons, attempts),
   };
 }

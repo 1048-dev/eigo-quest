@@ -19,7 +19,7 @@ import { daysBetween, localDate } from "@/lib/domain/dates";
 import { SKILL_LABELS_JA, weakSkillsOf, type MasteryResult } from "@/lib/domain/mastery";
 import { SKILLS, type Skill } from "@/lib/domain/types";
 import { learnedBetween, type LearnedWords } from "./learnedWords";
-import { countPassedTests, parentTopicJa } from "./weeklyDigest";
+import { countPassedTests, FINAL_BOSS_AHEAD_JA, parentTopicJa } from "./weeklyDigest";
 import { WORLD_COUNT, worldName } from "@/lib/game/worlds";
 
 // ---------------------------------------------------------------------------
@@ -103,6 +103,8 @@ export interface ReportInput {
   attempts: readonly { assessmentId: string; passed: boolean; takenOn: string; source?: string; score?: number }[];
   /** 改善ループ 59: レッスンを した 日（クリアずみの レッスンの おさらいも。ほかの 月の 日が 入って いても よい） */
   lessonDays?: ReadonlySet<string>;
+  /** loop149: さいごの ボスに ごうかく したか（ない ときは した ことに する） */
+  finalBossPassed?: boolean;
   mastery: MasteryResult;
   /** おぼえた たんご（単語 → はじめて 正解した 日） */
   words: LearnedWords;
@@ -261,7 +263,7 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
     nextLessonNo: next,
     nextTopics,
     nextPhonics: phonics,
-    commentJa: commentFor(summary, weakSkills[0]?.labelJa ?? null, monthSpan(month, localDate(input.createdAt ?? now), [...completedLessons.values()], studyDays)),
+    commentJa: commentFor(summary, weakSkills[0]?.labelJa ?? null, monthSpan(month, localDate(input.createdAt ?? now), [...completedLessons.values()], studyDays), input.finalBossPassed ?? true),
   };
 }
 
@@ -288,7 +290,8 @@ export function monthSpan(month: string, today: string, lessonDays: readonly str
  * 改善ループ 58: まえは 日数だけで きめたので、12/19 に はじめて まいにち した 子の 12月や、月の はじめの 子に「少しずつ」、
  * 13日 れんぞくの 子の 1月1日に「この月はレッスンがありませんでした。…再開してみましょう」と 出た（「この1週間」は「ほぼ毎日」）→ 学習できた 日の うちの 割合も 見る
  */
-export function commentFor(s: Pick<ReportSummary, "lessonsThisMonth" | "studyDaysThisMonth" | "streakDays" | "lessonsDone" | "totalLessons">, weakestLabel: string | null, span?: { days: number; justStarted: boolean }): string {
+export function commentFor(s: Pick<ReportSummary, "lessonsThisMonth" | "studyDaysThisMonth" | "streakDays" | "lessonsDone" | "totalLessons">, weakestLabel: string | null, span?: { days: number; justStarted: boolean }, finalBossPassed = true): string {
+  if (s.lessonsDone >= s.totalLessons && !finalBossPassed) return FINAL_BOSS_AHEAD_JA;
   if (s.lessonsDone >= s.totalLessons) return "すべてのレッスンを終えました。復習アリーナで、にがてな所をくり返すと、さらに定着します。";
   if (s.lessonsThisMonth === 0) {
     return s.lessonsDone === 0

@@ -167,7 +167,10 @@ export function layoutReport(c: Canvas, r: MonthlyReport, level = 0): { dropped:
 
   heading("おうちの方へ");
   para(r.commentJa, 10, 10);
-  para("「1か月ワークブック」（このレポートと同じ画面から開けます）は、これから進む 20 レッスンと連動しています。1日1枚を目安に、アプリのあとで取り組んでください。", 8.5, 10, GREY);
+  // loop149: ぜんぶ おわった 子に「これから進む 20 レッスン」と いわない
+  para(r.nextLessonNo
+    ? "「1か月ワークブック」（このレポートと同じ画面から開けます）は、これから進む 20 レッスンと連動しています。1日1枚を目安に、アプリのあとで取り組んでください。"
+    : "これまでの「1か月ワークブック」（このレポートと同じ画面から開けます）で、にがてな所を くり返し 復習できます。", 8.5, 10, GREY);
   const footer = "Eigo Quest 学習レポート";
   c.text(A4_W / 2 - c.width(footer, 8) / 2, 24, footer, 8, GREY);
   return { dropped };

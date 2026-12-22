@@ -335,8 +335,10 @@ export function LessonPlayer({ data: rawData, offline: offlineAtStart, initial }
           <ul className="mt-1 text-sm font-bold text-[var(--ink-2)]">{result.reward.coins.map((c, i) => <li key={i}>{k(c.labelJa, c.labelKana || c.labelJa)} +{c.amount}</li>)}</ul>
         )}
         {result.ok && !unsaved && (result.reward?.rareGachaTickets ?? 0) > 0 && <p className="mt-1 text-lg font-black">🎟️ レアガチャけん ×{result.reward.rareGachaTickets}</p>}
-        {result.ok && !unsaved && isLast && <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>}
-        {result.ok && !unsaved && isLast && <p className="mt-1 text-[var(--ink-2)]">{TOTAL_LESSONS}こ ぜんぶの レッスンを クリアしたよ！ ほんとうに すごい！</p>}
+        {/* loop149: さいごの ボスが まだ の ときは「ぜんぶクリア」と いわない（マップの ぜんぶクリアは ボスの あと） */}
+        {result.ok && !unsaved && isLast && !gate.startsWith("boss-") && <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>}
+        {result.ok && !unsaved && isLast && !gate.startsWith("boss-") && <p className="mt-1 text-[var(--ink-2)]">{TOTAL_LESSONS}こ ぜんぶの レッスンを クリアしたよ！ ほんとうに すごい！</p>}
+        {result.ok && !unsaved && isLast && gate.startsWith("boss-") && <p className="font-title mt-3 text-2xl text-[var(--coin)]">さいごの レッスン クリア！ あとは さいごの ボスだけ！</p>}
         {/* 改善ループ 126（PLAN Dec 22 Emma 3）: きょうは おしまい → エマ先生が のびを して「また あした」 */}
         {result.ok && !isLast && result.dayDone && (
           <div className="mt-3 flex items-center justify-center gap-3">

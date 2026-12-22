@@ -112,7 +112,8 @@ export function pickCurrent<N extends Pick<StageNode, "type" | "status" | "lesso
   return (
     recent.reduce<N | undefined>((best, x) => (!best || x.lessonNo > best.lessonNo ? x : best), undefined) ??
     nodes.find((x) => x.type !== "CHECK" && x.status === "AVAILABLE") ??
-    nodes.find((x) => x.status === "AVAILABLE") ??
+    // loop149: のこりは 古い 復習だけ（ぜんぶ クリアの あと など）→ いちばん あたらしい もの（まえは Lesson 2 を さし、マップが ワールド1 に もどった）
+    nodes.filter((x) => x.status === "AVAILABLE").reduce<N | undefined>((best, x) => (!best || x.lessonNo > best.lessonNo ? x : best), undefined) ??
     nodes.find((x) => x.status === "WAIT_TOMORROW") ??
     null
   );
