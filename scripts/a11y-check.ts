@@ -112,6 +112,7 @@ async function parentPages(browser: Browser, base: string, log: (s: string) => v
     out.push(await audit(page, "おうちの方（お子さまを追加）", ""));
     log(`  ・おうちの方（お子さまを追加）`);
     await form.getByLabel("ニックネーム").fill("そら");
+    await form.getByRole("radio", { name: "1年", exact: true }).check({ force: true }); // loop153: 学年は えらぶ まで 未選択
     await form.getByRole("button", { name: "追加する" }).click();
     await page.getByRole("heading", { name: /そら/ }).first().waitFor();
     await settle(page);

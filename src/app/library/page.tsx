@@ -49,7 +49,7 @@ function StoryRow({ s, open, best }: { s: StoryMeta; open: boolean; best?: numbe
         <span className="block text-xs text-[var(--ink-2)]">{gradeJa(contentJaForChild(s.titleJa, kana) ?? "")} <span className="inline-block whitespace-nowrap">（やく{s.minutes}ぷん）</span></span>
       </span>
       {open ? (
-        <span className="shrink-0 text-sm font-black" aria-label={best !== undefined ? `よんだ（${best}もん せいかい）` : "まだ よんでいない"}>
+        <span className="shrink-0 text-sm font-black" aria-label={best === undefined ? "まだ よんでいない" : best >= LIBRARY_RULES.storyPassCorrect ? `よめた（${best}もん せいかい）` : `もういちど よもう（${best}もん せいかい）`}>
           {/* loop152: 0もん せいかいでも ⭐ が 1こ ついて いた */}
           {best !== undefined ? (best > 0 ? "⭐".repeat(best) : "📖") : "▶"}
         </span>

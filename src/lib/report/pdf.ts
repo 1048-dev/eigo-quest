@@ -38,6 +38,11 @@ function clean(s: unknown): string {
   return String(s ?? "").replace(/[\u0000-\u001f\u007f]/g, " ");
 }
 
+/** loop153: ニックネームの 絵文字（🌸 など）は 日本語フォントに ない → □ に なる。PDF では けす */
+export function nameForPdf(name: unknown): string {
+  return clean(name).replace(/[\p{Extended_Pictographic}\u200d\ufe0e\ufe0f]|\p{Emoji_Modifier}/gu, "").trim() || "お子さま";
+}
+
 // ---------------------------------------------------------------------------
 // 描画の手順（どちらのエンジンでも同じレイアウト）
 // ---------------------------------------------------------------------------
@@ -102,7 +107,7 @@ export function layoutReport(c: Canvas, r: MonthlyReport, level = 0): { dropped:
   // 見出しの帯
   c.rect(MARGIN, y - 46, A4_W - 2 * MARGIN, 50, BLUE);
   c.text(MARGIN + 14, y - 19, clean(`${r.monthLabelJa}の 学習レポート`), 18, [1, 1, 1]);
-  c.text(MARGIN + 14, y - 37, clean(`${r.childName} さん ／ 作成日 ${r.generatedOn} ／ おうちの方へ`), 9, [1, 1, 1]);
+  c.text(MARGIN + 14, y - 37, clean(`${nameForPdf(r.childName)} さん ／ 作成日 ${r.generatedOn} ／ おうちの方へ`), 9, [1, 1, 1]);
   y -= 72;
 
   // 改善ループ 31: いちばん 大きい 数は「おぼえた たんご」（へらない）
@@ -214,7 +219,7 @@ export async function renderReportWithPdfLib(r: MonthlyReport, opts: { fontFile?
     width: (s, size) => font.widthOfTextAtSize(s, size),
   }, r);
   const when = opts.now ?? new Date();
-  doc.setTitle(clean(`Eigo Quest ${r.monthLabelJa}の学習レポート（${r.childName}）`));
+  doc.setTitle(clean(`Eigo Quest ${r.monthLabelJa}の学習レポート（${nameForPdf(r.childName)}）`));
   doc.setProducer("Eigo Quest");
   doc.setCreator("Eigo Quest");
   doc.setCreationDate(when);

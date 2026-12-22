@@ -18,7 +18,7 @@ import { DEFAULT_USER, MapResponseSchema, TreasureAlertResponseSchema, type MapR
 import { companionLine, OFFLINE_LINE } from "@/lib/game/companion";
 import { COIN_RULES } from "@/lib/domain/config";
 import { useK, useKanaMode, type KFn } from "@/lib/kana/KanaMode";
-import { rememberLearner } from "@/lib/offline/lastLearner";
+import { lastLearner, rememberLearner } from "@/lib/offline/lastLearner";
 import { useOnReturn } from "@/components/common/useOnReturn";
 import { FirstTimeGuide } from "@/components/common/FirstTimeGuide";
 
@@ -146,7 +146,7 @@ export default function MapPage() {
       )}
 
       {/* FINAL 5: はじめての 子に エマせんせいの つかいかた（ふさがない カード） */}
-      {!(data.planLocked && !data.user) && <FirstTimeGuide lessonsCleared={lessonsCleared} learnerRef={data.learnerRef} />}
+      {!(data.planLocked && !data.user) && <FirstTimeGuide lessonsCleared={lessonsCleared} learnerRef={data.learnerRef ?? (offline ? lastLearner() : undefined)} />}
 
       {/* FINAL 8: おためしが おわって 申し込みが ない（課金が 有効な ときだけ）。きろくは のこる */}
       {data.planLocked && (

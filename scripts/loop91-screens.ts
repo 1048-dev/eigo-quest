@@ -207,6 +207,7 @@ async function main() {
         const form = page.getByRole("form", { name: "お子さまを追加" });
         await form.getByLabel("ニックネーム").fill("ナナ");
         await form.getByLabel("生まれ年（西暦・任意）").fill("2018");
+        await form.getByRole("radio", { name: "1年", exact: true }).check({ force: true }); // loop153
         let posts = 0;
         // 1回めは サーバーまで とどいて 子が できるが、返事が とちゅうで きれる
         await page.route("**/api/children", async (route) => {

@@ -185,6 +185,8 @@ export async function carryOverTrial(
           data: {
             userId, assessmentId: t.assessmentId, source: "NORMAL", score: getAssessment(t.assessmentId)?.passRate ?? 1,
             passed: true, isFirstAttempt: false, coinsAwarded: 0, takenOn: t.takenOn,
+            // loop153: createdAt も その 日の 昼（まえは ひきついだ 時刻 → 0時すぎの ひきつぎの あとの テストが sittingDay で きのうに）
+            createdAt: atNoonJst(t.takenOn),
           },
         });
       }

@@ -60,6 +60,7 @@ async function parentCookie(base: string): Promise<string | null> {
     await form.or(addButton).first().waitFor();
     if ((await form.count()) === 0) await addButton.click();
     await form.getByLabel("ニックネーム").fill("そら");
+    await form.getByRole("radio", { name: "1年", exact: true }).check({ force: true }); // loop153: 学年は えらぶ まで 未選択
     await form.getByRole("button", { name: "追加する" }).click();
     await page.getByRole("heading", { name: /そら/ }).first().waitFor();
     const cookies = await page.context().cookies();

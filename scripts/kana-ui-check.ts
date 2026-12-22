@@ -168,6 +168,7 @@ async function setup(page: Page, base: string, db: PrismaClient) {
     await form.or(add).first().waitFor();
     if ((await form.count()) === 0) await add.click();
     await form.getByLabel("ニックネーム").fill(c.nickname);
+    await form.getByRole("radio", { name: "1年", exact: true }).check({ force: true }); // loop153: 学年は えらぶ まで 未選択
     await form.getByRole("button", { name: "追加する" }).click();
     await page.getByRole("heading", { name: new RegExp(c.nickname) }).first().waitFor();
     const row = await db.user.findFirstOrThrow({ where: { parentId: parent.id, nickname: c.nickname }, select: { id: true } });

@@ -221,6 +221,7 @@ async function main() {
       await page.getByLabel("暗証番号（確認）").fill(PIN);
       await page.getByRole("button", { name: "登録する" }).click();
       await page.getByLabel("ニックネーム").fill("ハナ", { timeout: 45_000 });
+      await page.getByRole("radio", { name: "1年", exact: true }).check({ force: true }); // loop153
       await page.getByRole("button", { name: "追加する" }).click();
       await page.getByRole("heading", { name: "ハナ さん" }).waitFor({ timeout: 30_000 });
       await page.waitForTimeout(1500);

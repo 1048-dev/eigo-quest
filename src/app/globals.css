@@ -375,7 +375,7 @@ input, textarea { color: inherit; }
 /* 改善ループ 120: 1 コマめは いつも 下に 出して おき、2 コマめ だけ かさねる（まえは 入れかわる とちゅうで うしろの くらい 色が すけた） */
 @keyframes mouthcard-to { 0%, 30% { opacity: 0 } 40%, 92% { opacity: 1 } 100% { opacity: 0 } }
 .mouthcard-to { animation: mouthcard-to 2.8s ease-in-out infinite; }
-@media (prefers-reduced-motion: reduce) { .mouthcard-from { animation: none; opacity: 0; } .mouthcard-to { animation: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .mouthcard-from { animation: none; opacity: 0; } .mouthcard-to { animation: none; opacity: 1; } .mouthcard-hold-from .mouthcard-from { opacity: 1; } .mouthcard-hold-from .mouthcard-to { opacity: 0; } }
 .font-chalk { text-shadow: 0 0 1px rgba(255,255,255,.35), 0 1px 0 rgba(0,0,0,.3); letter-spacing: .01em; }
 @keyframes ring-pop { 0% { transform: scale(.7); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
 .ring-pop { animation: ring-pop .28s cubic-bezier(.34,1.5,.6,1) both; }

@@ -56,8 +56,9 @@ export function SideMouth({ v, labels = false }: { v: SideView; labels?: boolean
 export function MouthCard({ card }: { card: Card }) {
   const [f0, f1] = card.frontFrames;
   const [s0, s1] = card.sideFrames;
+  // loop153: うごきを へらす 設定では 2コマめ だけ → b・p は とじた くちびるが 見えなかった（cup と おなじ 絵）。b・p は 1コマめで とめる
   return (
-    <figure className="card overflow-hidden p-3" data-testid="mouth-card" data-mouth-card={card.key} aria-label={`${card.label} の くち: ${card.hintJa}`}>
+    <figure className={`card overflow-hidden p-3${card.key === "b" || card.key === "p" ? " mouthcard-hold-from" : ""}`} data-testid="mouth-card" data-mouth-card={card.key} aria-label={`${card.label} の くち: ${card.hintJa}`}>
       <figcaption className="mb-2 flex flex-wrap items-baseline gap-x-2">
         <span className="text-2xl font-black text-[var(--accent)]">{card.label}</span>
         <span className="text-sm font-bold text-[var(--ink-2)]">{card.example}</span>

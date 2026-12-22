@@ -574,6 +574,7 @@ async function parentLane(browser: Browser) {
       if ((await form.count()) === 0) await add.click();
       await form.getByLabel("ニックネーム").fill(nickname);
       await form.getByRole("radio", { name: label }).check({ force: true });
+      await form.getByRole("radio", { name: "1年", exact: true }).check({ force: true }); // loop153: 学年は えらぶ まで 未選択
       await form.getByRole("button", { name: "追加する" }).click();
       await A.page.getByRole("heading", { name: new RegExp(nickname) }).first().waitFor();
       const row = await db.user.findFirst({ where: { parentId, nickname }, select: { id: true, nickname: true, avatarCharacter: true } });

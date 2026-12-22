@@ -174,7 +174,7 @@ describe("改善ループ 117: フォニックスの 口の カード（D）", (
     const p30 = getLesson(30)!.phonics;
     expect(renderToStaticMarkup(createElement(MouthCards, { focus: p30.focus, sounds: p30.sounds }))).not.toContain("mouth-card");
     const css = readFileSync(path.join(ROOT, "src", "app", "globals.css"), "utf8");
-    expect(css).toMatch(/prefers-reduced-motion: reduce\) \{ \.mouthcard-from \{ animation: none; opacity: 0; \} \.mouthcard-to \{ animation: none; opacity: 1; \} \}/);
+    expect(css).toMatch(/prefers-reduced-motion: reduce\) \{ \.mouthcard-from \{ animation: none; opacity: 0; \} \.mouthcard-to \{ animation: none; opacity: 1; \} /); // loop153: b・p の 1コマめ が つづく
   });
 
   it("フォニックスの ステップに sounds が わたる", () => {

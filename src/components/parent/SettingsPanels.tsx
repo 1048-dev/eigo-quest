@@ -20,7 +20,8 @@ export function AddChildForm({ guard, onAdded, onCancel, siblings = [] }: { guar
   const [nickname, setNickname] = useState("");
   // はじめは きょうだいが まだ使っていない顔（お子さまと いっしょに えらんでください）
   const [avatar, setAvatar] = useState<AvatarCharacter>(() => defaultAvatarForNewChild(siblings));
-  const [grade, setGrade] = useState(1);
+  // loop153: はじめは 未選択（まえは 1年 → 5年の 子を そのまま 追加すると 1年の かなモードに）
+  const [grade, setGrade] = useState<number | null>(null);
   const [birthYear, setBirthYear] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -31,12 +32,13 @@ export function AddChildForm({ guard, onAdded, onCancel, siblings = [] }: { guar
     const name = cleanNickname(nickname);
     if (!name || nicknameLength(name) > AUTH_LIMITS.nicknameMax) { setError(`ニックネームは1〜${AUTH_LIMITS.nicknameMax}文字で入力してください。`); return; }
     if (/[<>]/.test(name)) { setError("ニックネームに < > は使えません。"); return; }
+    if (grade == null) { setError("学年を選んでください。"); return; }
     if (birthYear && !/^20\d{2}$/.test(birthYear)) { setError("生まれ年は西暦4けたで入力してください（空欄でもかまいません）。"); return; }
     setBusy(true);
     const r = await sendJson("POST", "/api/children", ChildResponseSchema, { nickname: name, schoolGrade: grade, avatarCharacter: avatar, ...(birthYear ? { birthYear: Number(birthYear) } : {}) });
     setBusy(false);
     if (!guard(r)) return;
-    if (r.ok && r.data.ok) { setNickname(""); setBirthYear(""); onAdded(r.data.messageJa || "お子さまを追加しました。"); }
+    if (r.ok && r.data.ok) { setNickname(""); setBirthYear(""); setGrade(null); onAdded(r.data.messageJa || "お子さまを追加しました。"); }
     else setError(r.error ?? "追加できませんでした。");
   };
 

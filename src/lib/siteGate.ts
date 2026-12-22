@@ -39,6 +39,9 @@ export function isGateExempt(pathname: string): boolean {
   if (p === GUIDE_PATH) return true;
   // 改善ループ 25: ホーム画面の アイコンと アプリの 名まえ（manifest）。スマホは cookie なしで とりに くる ことが ある（中身は 名まえと 絵だけ）
   if (HOME_SCREEN_FILES.has(p)) return true;
+  // 改善ループ 153: LINE の「PDFをひらく」（/d/<トークン> と /d/<トークン>/<ファイル>）。LINE の 中の ブラウザには 合い言葉の cookie が ない
+  // → 合い言葉の 画面で とまって いた。トークンが 合い言葉（ランダム・30日・その 配信だけ）。CSS・JS は ゲートの 中の まま（文と リンクは 出る）
+  if (/^\/d\/[A-Za-z0-9_-]{43}(\/[a-z]{1,20})?$/.test(p)) return true;
   return p === "/api/cron" || p.startsWith("/api/cron/");
 }
 
@@ -163,7 +166,7 @@ ${line}${message}
 <form method="post" action="${GATE_LOGIN_PATH}">
 <input type="hidden" name="next" value="${escapeHtml(nextPath)}">
 <label for="eq-gate-password">合い言葉</label>
-<input id="eq-gate-password" name="password" type="password" autocomplete="current-password" required autofocus maxlength="1024">
+<input id="eq-gate-password" name="password" type="password" autocomplete="off" required autofocus maxlength="1024">
 <button type="submit">入る</button>
 </form>
 <p class="guide"><a href="${GUIDE_PATH}">はじめての方へ：ご利用ガイド</a></p>

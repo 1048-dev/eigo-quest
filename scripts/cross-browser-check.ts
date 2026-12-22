@@ -411,6 +411,7 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
         await form.or(add).first().waitFor();
         if ((await form.count()) === 0) await add.click();
         await form.getByLabel("ニックネーム").fill("そら");
+        await form.getByRole("radio", { name: "1年", exact: true }).check({ force: true }); // loop153: 学年は えらぶ まで 未選択
         await form.getByRole("button", { name: "追加する" }).click();
         await tab.page.getByRole("heading", { name: /そら/ }).first().waitFor();
         await tab.page.waitForLoadState("networkidle", { timeout: 20_000 }).catch(() => undefined);

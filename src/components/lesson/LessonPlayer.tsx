@@ -361,7 +361,7 @@ export function LessonPlayer({ data: rawData, offline: offlineAtStart, initial }
             <span className="min-w-0">
               <span className="block text-sm font-black text-[var(--gold-dark)]">{result.again ? "もって いる シール" : "シールを ゲット！"}</span>
               <span className="block text-lg font-black [overflow-wrap:anywhere]" lang="en">{sticker.text}</span>
-              <span className="block text-sm text-[var(--ink-2)]">{gradeJa(contentJaForChild(sticker.ja, kanaMode.kana) ?? "")}</span>
+              <span className="block text-sm text-[var(--ink-2)]">{gradeJa(contentJaForChild(sticker.ja, kana) ?? "")}</span>
             </span>
           </div>
         )}

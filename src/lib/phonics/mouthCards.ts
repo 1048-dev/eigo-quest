@@ -85,6 +85,23 @@ const BY_IPA: Record<string, MouthCardKey> = {
  */
 export function mouthCardsFor(focus: readonly string[], sounds: readonly string[] | undefined): MouthCard[] {
   if (!sounds?.length || focus.length === 0 || focus.length > 2) return [];
-  const keys = sounds.map((s) => BY_IPA[s.trim()]).filter((k): k is MouthCardKey => !!k);
+  const keyOf = (s: string | undefined): MouthCardKey | undefined => (s ? BY_IPA[s.trim()] : undefined);
+  let keys: MouthCardKey[];
+  if (focus.length === sounds.length) {
+    keys = sounds.map(keyOf).filter((k): k is MouthCardKey => !!k);
+  } else {
+    // loop153: 音が focus より 多い ときは focus の 1つめ = さいしょの 音 だけ（まえは ぜんぶの 音から 2まい →
+    // L444 の y（/i/ /aɪ/ /j/）に yes の カード・L561 の ou（/aʊ/ /ʌ/）に cup の カード・L87 の th＋wh で w が きえた）
+    const first = keyOf(sounds[0]);
+    keys = first ? [first] : [];
+    if (focus.length === 1) {
+      if (first === "th" && sounds.some((s) => s.trim() === "/ð/")) keys.push("dh");
+    } else {
+      // 2つめの focus は その つづりで はじまる カードの 音（wh → w・a → a の /æ/）
+      const f2 = focus[1]!.toLowerCase().replace(/[^a-z]/g, "");
+      const k2 = sounds.slice(1).map(keyOf).find((k) => !!k && !keys.includes(k) && f2.startsWith(MOUTH_CARDS[k].label));
+      if (k2) keys.push(k2);
+    }
+  }
   return [...new Set(keys)].slice(0, 2).map((k) => MOUTH_CARDS[k]);
 }

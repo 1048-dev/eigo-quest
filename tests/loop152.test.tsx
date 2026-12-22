@@ -137,7 +137,7 @@ describe("8. としょかんの ⭐", () => {
 
 describe("9. シールの やく", () => {
   it("gradeJa を とおす", () => {
-    expect(src("src/components/lesson/LessonPlayer.tsx")).toContain('{gradeJa(contentJaForChild(sticker.ja, kanaMode.kana) ?? "")}');
+    expect(src("src/components/lesson/LessonPlayer.tsx")).toContain('{gradeJa(contentJaForChild(sticker.ja, kana) ?? "")}');
   });
 });
 

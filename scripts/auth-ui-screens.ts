@@ -133,6 +133,7 @@ async function flow() {
     await page.getByRole("button", { name: "＋ お子さまを追加" }).click();
     await page.getByLabel("ニックネーム").last().fill("りこちゃん");
     await page.getByLabel("生まれ年（西暦・任意）").last().fill("2019");
+    await page.getByRole("radio", { name: "1年", exact: true }).last().check({ force: true }); // loop153
     await page.getByRole("button", { name: "追加する" }).click();
     await page.getByRole("heading", { name: "りこちゃん さん" }).waitFor();
     check("2人追加できた", (await page.getByRole("article").count()) === 2);
