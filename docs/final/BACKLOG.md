@@ -24,6 +24,7 @@ owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は な�
 きめた こと:
 - L363「Haru likes dolphins!」は t1 で ハルが「Me too!」と いって いる ので そのまま。L303「Last photo! … at the castle?」は しゃしんが おしろ なので そのまま。L110「Are you a bear? ― Yes, I am! Roar!」は ごっこあそびの じょうだん（めあての Yes, I am を のこす）。
 - L1045 の「Talk」の 黒板（かいわの 文 まるごと）は ループ 166 の きめた こと どおり そのまま。L388・L464 の 🔊 は run19 の きまり（絵の ない ことば）なので そのまま。L417「そらに C を かいて」は「そらがき」の しぜんな いいかた。
+- L316 は さいしょ ハルを バスケに そろえたが、ループ 163 で「ワールド 11 の ハルは サッカー」と きめて いた（tests/loop163・164 の dry run が おちた）→ はんたいに、バスケへの「ぼくも！」と「サッカーぶに はいるの？ ― ううん、バスケ」を サッカーに そろえた。L736 は ループ 97 の「Good guess! But we eat on a table.」を「That works, too! But the door's answer is a table.」に（tests/loop97 を あたらしい へんじに）。
 - L395 の こたえの 黒板は 先生が いう「some milk」（「We need some milk.」は その セグメントで いわない → unknownSlideItems）。
 
 のこした（つぎの こうほ）:
@@ -32,7 +33,7 @@ owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は な�
 - L955 leaky 🚱・L571 かいわの 黒板・L106 ガサガサ／がさ がさ・L1061 さお／ルアー・L270 ポイントの 黒板（ループ 166 の スクリプトの to を かえる）・L685「Me neither!」の へんじ。
 - 1・2年の クイズの 黒板 61（`node .tmp/scan163.mjs`）。月の ワークブック PDF の かな版（高）。
 
-テスト: tests/loop167.test.ts（5: dry run 0（166・167）・ロールプレイ 9・IPA・黒板 と unknownSlideItems 19 レッスン・おだんご なし）。
+テスト: tests/loop167.test.ts（5: dry run 0（166・167）・ロールプレイ 9・IPA・黒板 と unknownSlideItems 19 レッスン・おだんご なし）。vitest **282 ファイル・5,398 こ** ぜんぶ PASS（4 つに わけて）。tsc PASS（tests も）。
 
 ### つぎの ループの こうほ
 - **さいしょに**: C: の あきが 4 GB に なったら ビルド → QA（ループ 125〜167）→ check:all → deploy:lean → verify:prod。**ループ 125〜167 は まだ 本番に ない**。
