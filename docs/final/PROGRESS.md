@@ -4562,3 +4562,40 @@ node の スキャン: `.tmp/scan160.mjs`（クイズの 黒板: OK 519・かん
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スキャンの スクリプトを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts は ぜんぶ おわって いる。
+
+## 改善ループ 161（2026-12-23）— L979・L980 の 目標・L792 の しつもん・L1127・おもち・こちらは・クイズ／こたえの 黒板 11・だれの ことばか・テストが ないようを かきかえて いた バグ（ビルド・デプロイ なし）
+
+owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あたらしい Update も なし。C: の あきが **約 0.98 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。git の ごみは 0。
+
+### QA
+サブエージェント 3 つ（前景・ならべて）で コードと ないようを 読んだ:
+1. ループ 160 の 差分 → L979／L980 の goalJa が のこって いた・L1199／L1117 の 黒板が 小文字・L739 "correct"。
+2. ランダム 25 レッスン（11,50,78,109,151,172,200,341,355,404,451,457,638,660,670,731,741,792,839,929,939,1057,1082,1127,1131）→ L792 の しつもん・L1127・L200／L1057 の 黒板・L660／L939 の こたえ・L839 おもち・L200 これは・L451／L638。
+3. **あたらしい レンズ: フォニックスの れいの ことば**（1,200 レッスンの phonics ＋ makeQuestion phonics_sound）→ ほぼ ただしい。L40 の スライド・half ハーフ・your／button／wizard（よわい れい）。
+
+### なおした こと（10）
+1. L979・L980 の goalJa（エンバーの やく では ない）。
+2. L792「What's something you've done for a long time?」（25 か所 ＋ 台本）。
+3. L1127「It was so worth it! Don't you think?」→「Totally! I'm on cloud nine.」（ループ 154 の きまりも まもる）。
+4. L839・L840 おもち「soft and chewy」「やわらかくて もちもち」「おこめで できた たべもの」。
+5. ワールド 7「これは 〇〇」→「こちらは 〇〇」。
+6. クイズの 黒板 A と B: L200・L1057・L929。
+7. こたえの 黒板: L660 courage・L739「A carrot!」・L939（みみの はなしを とり「To keep warm.」）。
+8. Your turn の 黒板 L792・L939・大文字の 黒板 L1199・L1117。
+9. L451「And I say,」・L638「Birimo says,」（マントの ばめんを とる）。
+10. L40 the の スライド（spokenInSegment に phonics も）・half「ハフ」。
+ほか（どうぐ）: tests/loop160 が scripts/loop160-content.mjs を import すると --dry なしで ないようを かきかえて いた → loop160／161 の スクリプトは main の ときだけ うごく。scripts/loop161-content.mjs（2かい うごかしても おなじ）。
+
+声: `npm run tts:generate -- --reserve 20000`（disk-guard --min 150）で **28 文**（character-cost 1,594・--quota-used は つかって いない）。のこり 約 **158,240**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,697 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（tests も ふくめて）。vitest **276 ファイル・5,350 こ** ぜんぶ PASS（4 つに わけて 2かい。1かいめの あと git status で world-38／40 が かわって いて、loop160 の import が 黒板を もどした のを 見つけた → なおして 2かいめ PASS・そのあと git status は きれい）。roleplay:merge（7・27・28・38）・phrasebook:doc。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜161 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜161）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 161「のこした」。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スクリプトを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts は ぜんぶ おわって いる。
