@@ -15,6 +15,7 @@ import { emmaPoseSrc, emmaSrc } from "@/lib/art/renderedArt";
 import { EMMA_BLINK } from "@/lib/art/emmaBlinkManifest";
 import { EMMA_MOUTH, EMMA_MOUTH_SHAPES, type EmmaMouthShape } from "@/lib/art/emmaMouthManifest";
 import { emmaMouthShape } from "@/lib/teacher/emmaMouth";
+import { useReducedMotion } from "@/lib/device/motion";
 import { EMMA_POSE_FALLBACK, emmaPosePool, pickEmmaPose, type EmmaPhotoPose } from "@/lib/teacher/emmaPose";
 
 export type EmmaGesture = "rest" | "talk" | "wave" | "point" | "nod" | "clap" | "think" | "open_hands" | "mime";
@@ -154,8 +155,9 @@ function MouthShape({ v }: { v: Viseme }) {
 /** 口だけ 自分の rAF で 更新（ほかの 部品は 再描画しない） */
 function LiveMouth({ getViseme }: { getViseme?: () => Viseme }) {
   const [v, setV] = useState<Viseme>("rest");
+  const still = useReducedMotion();
   useEffect(() => {
-    if (!getViseme) { setV("rest"); return; }
+    if (!getViseme || still) { setV("rest"); return; }
     let raf = 0;
     let last: Viseme = "rest";
     let lastAt = 0;
@@ -169,7 +171,7 @@ function LiveMouth({ getViseme }: { getViseme?: () => Viseme }) {
     };
     raf = requestAnimationFrame(loop);
     return () => cancelAnimationFrame(raf);
-  }, [getViseme]);
+  }, [getViseme, still]);
   return <MouthShape v={v} />;
 }
 
@@ -181,8 +183,9 @@ function LiveMouth({ getViseme }: { getViseme?: () => Viseme }) {
 function PhotoMouth({ pose, getViseme, getLevel }: { pose: string; getViseme: () => Viseme; getLevel?: () => number | null }) {
   const box = EMMA_MOUTH[pose];
   const [shape, setShape] = useState<EmmaMouthShape | null>(null);
+  const still = useReducedMotion();
   useEffect(() => {
-    if (typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+    if (still) return;
     let raf = 0;
     let last: EmmaMouthShape | null = null;
     let lastAt = 0;
@@ -195,7 +198,7 @@ function PhotoMouth({ pose, getViseme, getLevel }: { pose: string; getViseme: ()
     };
     raf = requestAnimationFrame(loop);
     return () => { cancelAnimationFrame(raf); setShape(null); };
-  }, [getViseme, getLevel]);
+  }, [getViseme, getLevel, still]);
   if (!box) return null;
   const style = { left: `${(box.x / 470) * 100}%`, top: `${(box.y / 800) * 100}%`, width: `${(box.w / 470) * 100}%`, height: `${(box.h / 800) * 100}%` };
   return (

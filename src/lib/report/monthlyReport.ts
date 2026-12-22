@@ -141,6 +141,13 @@ export interface ReportSummary {
   pack?: number;
   packStart?: number;
   packEnd?: number;
+  /**
+   * loop143: おくった ときの 力の バー・にがて（あとから つくりなおせない。記憶は いまの じょうたいしか ない ので、12月の PDF を
+   * 1月に ひらくと バーが いまの 記憶で 出て、LINE で おくった ものと ちがった）。古い きろくには 無い
+   */
+  mastery?: { skill: Skill; labelJa: string; score: number; untried?: boolean }[];
+  weakSkills?: { skill: Skill; labelJa: string; score: number }[];
+  weakItems?: { text: string; ja: string; lessonNo: number }[];
 }
 
 export interface MonthlyReport extends ReportSummary {

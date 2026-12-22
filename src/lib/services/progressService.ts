@@ -215,14 +215,27 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
     // なので 上では わからない）→ この 回の こたえが もう ある なら 2回 きろくしない（まちがいを 2回 かぞえて 記憶が 2ばい へった）。
     // ごほうびは この 回に もらった ぶん（かいわの +5 など）を かえす
     if (alreadyCompleted && input.retry && input.sinceStartMs != null && input.logs.length > 0) {
-      // loop142: とちゅうの レッスンは 6日 のこる → さがす はばは RETRY_WINDOW_MS まで（べつの 日の おさらいを「もう おくった」と まちがえない）
-      const start = new Date(now.getTime() - Math.min(input.sinceStartMs, RETRY_WINDOW_MS) - 5_000);
-      const sent = await tx.itemResponse.findFirst({
+      // loop143: さがす はばは この 回を はじめてから ぜんぶ（loop142 の 6時間 だと、6日 のこる とちゅうの おさらいで まえの おくりが
+      // 6時間 より まえに とどいて いた とき こたえを 2回 きろくした）。かわりに「この 回の こたえ ぜんぶ（ことば × 問題の かたち）が
+      // おなじ 時刻に 入って いる おくり」だけを「もう とどいた」と みる（1回の おくりは ぜんぶ おなじ createdAt。ほかの レッスンの
+      // クイズが おなじ ことばを すこし ふくんで いても まちがえない）
+      const start = new Date(now.getTime() - input.sinceStartMs - 5_000);
+      const want = new Set(input.logs.map((l) => `${l.itemId}|${l.questionType}`));
+      const rowsIn = await tx.itemResponse.findMany({
         where: { userId, attemptId: null, itemId: { in: [...new Set(input.logs.map((l) => l.itemId))] }, createdAt: { gte: start, lt: now } },
-        orderBy: { createdAt: "desc" }, select: { createdAt: true },
+        orderBy: { createdAt: "desc" }, select: { createdAt: true, itemId: true, questionType: true },
       });
+      const batches = new Map<number, Set<string>>();
+      for (const r of rowsIn) {
+        const t = r.createdAt.getTime();
+        const b = batches.get(t) ?? new Set<string>();
+        b.add(`${r.itemId}|${r.questionType}`);
+        batches.set(t, b);
+      }
+      const sentAt = [...batches.entries()].filter(([, b]) => [...want].every((k) => b.has(k))).map(([t]) => t).sort((a, b) => b - a)[0];
+      const sent = sentAt == null ? null : { createdAt: new Date(sentAt) };
       if (sent) {
-        const rows = await tx.coinLedger.findMany({ where: { userId, refType: { in: ["lesson", "conversation"] }, refId: `${lessonNo}`, createdAt: { gte: start } }, orderBy: { amount: "desc" }, select: { amount: true, reason: true } });
+        const rows = await tx.coinLedger.findMany({ where: { userId, refType: { in: ["lesson", "conversation"] }, refId: `${lessonNo}`, createdAt: { gte: new Date(sent.createdAt.getTime() - 60_000) } }, orderBy: { amount: "desc" }, select: { amount: true, reason: true } });
         return { ok: true as const, reward: rewardFromLessonLedger(rows), streakReward: await sentStreakReward(tx, userId, lessonStudyDay(sent.createdAt, input.sinceStartMs - (now.getTime() - sent.createdAt.getTime())), sent.createdAt), nextTest, again: true };
       }
     }

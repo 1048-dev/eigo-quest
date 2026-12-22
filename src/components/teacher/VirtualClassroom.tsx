@@ -194,6 +194,8 @@ function useMicMeter(active: boolean): MicApi {
   /** 改善ループ 44: マイクを まって いる あいだに 画面を はなれた → とどいた マイクは すぐ はなす（まえは つきっぱなし） */
   const gone = useRef(false);
   const asking = useRef(false);
+  /** loop143: まって いる あいだに また start が よばれた（こどもの ばんが はじまった・画面が もどった）→ おわったら もういちど */
+  const again = useRef(false);
   const want = useRef(false);
   const activeRef = useRef(active);
   activeRef.current = active;
@@ -202,9 +204,12 @@ function useMicMeter(active: boolean): MicApi {
   const release = () => { gen.current++; stopRef.current(); stopRef.current = () => {}; setLevel(0); };
   useEffect(() => { gone.current = false; return () => { gone.current = true; stopRef.current(); }; }, []);
   const start = async (): Promise<boolean> => {
-    if (asking.current) return true; // つづけて おしても マイクは 1つ
+    if (asking.current) { again.current = true; return true; } // つづけて おしても マイクは 1つ
     asking.current = true;
+    again.current = false;
     const myGen = gen.current;
+    let attached = false;
+    let failed = false;
     try {
       if (!navigator.mediaDevices?.getUserMedia) throw new Error("no mic");
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
@@ -233,11 +238,19 @@ function useMicMeter(active: boolean): MicApi {
       };
       raf = requestAnimationFrame(loop);
       stopRef.current = () => { cancelAnimationFrame(raf); stream.getTracks().forEach((tr) => tr.stop()); void ctx.close().catch(() => {}); };
+      attached = true;
       return true;
     } catch {
+      failed = true;
       return false;
     } finally {
       asking.current = false;
+      // loop143: きょかを まって いる あいだに こどもの ばんが はじまった → とどいた マイクは ふるい ばんの もの として すてた ので、もういちど とる
+      // （まえは その ばん ずっと メーターが 0）
+      if (again.current && !attached && !failed) {
+        again.current = false;
+        if (want.current && activeRef.current && !gone.current && !document.hidden) void start();
+      }
     }
   };
   // こどもの ばんの あいだ だけ マイクを ひらく・画面を かくしたら はなす

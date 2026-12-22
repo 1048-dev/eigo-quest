@@ -4,7 +4,7 @@ import { parentReportLimiter } from "@/lib/auth/rateLimit";
 import { isValidMonth, monthOf, reportAsOf } from "@/lib/report/monthlyReport";
 import { renderReportPdf } from "@/lib/report/pdf";
 import { reportContentDisposition } from "@/lib/report/fileName";
-import { buildReportForChild } from "@/lib/services/monthlyDeliveryService";
+import { buildReportForChild, savedReportNumbers } from "@/lib/services/monthlyDeliveryService";
 import { getOwnedChild } from "@/lib/services/parentService";
 
 export const runtime = "nodejs";
@@ -39,7 +39,9 @@ const reportPdf = withAuthApi("parent-report", async (req) => {
   // 改善ループ 129: すぎた 月は その 月の おわり までの きろく（LINE で とどいた レポートと おなじ 数に ちかづける）
   const report = await buildReportForChild(child.id, month, reportAsOf(month, now), now);
   if (!report) return authFail(CHILD_NOT_FOUND_JA, 404, "NOT_FOUND");
-  const { bytes } = await renderReportPdf(report);
+  // loop143: すぎた 月は おくった ときの 数（力の バー・思い出せる 割合・連続）を つかう（LINE の PDF と おなじ）
+  const saved = month < monthOf(now) ? await savedReportNumbers(child.id, month) : {};
+  const { bytes } = await renderReportPdf({ ...report, ...saved });
   return new Response(new Uint8Array(bytes), {
     headers: {
       "cache-control": "private, no-store",

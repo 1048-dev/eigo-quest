@@ -7,6 +7,8 @@
  * ほどけない ブラウザ・よめない とき は null（口は 文字の 口だけ で うごく）。
  */
 
+import { prefetchedSrc } from "./ttsAudio";
+
 export const ENVELOPE_FRAME_MS = 20;
 
 /** サンプル → 20 ms ごとの 大きさ（RMS を 95 パーセンタイルで 1 に そろえる・0〜1） */
@@ -53,7 +55,11 @@ async function decodeEnvelope(url: string): Promise<Float32Array | null> {
     if (typeof window === "undefined" || typeof fetch !== "function") return null;
     const Ctx = (window as unknown as { OfflineAudioContext?: typeof OfflineAudioContext }).OfflineAudioContext;
     if (!Ctx) return null;
-    const res = await fetch(url);
+    // loop143: さきに とって ある 音（blob:）が あれば それを よむ（まえは おなじ mp3 を もう 1回 とって いた）。
+    // blob: は 120 秒で すてる ので、よめなければ ふつうの URL
+    const local = prefetchedSrc(url).replace(/#.*$/, "");
+    let res: Response | null = local !== url ? await fetch(local).catch(() => null) : null;
+    if (!res?.ok) res = await fetch(url);
     if (!res.ok) return null;
     const buf = await res.arrayBuffer();
     // 22.05 kHz・モノラルに ほどく（メモリを へらす）。音は ならさない

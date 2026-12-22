@@ -130,7 +130,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
         // はじめた 子と ちがう 子が えらばれて いる: きろくして いない。「つづきから」の ために こたえは のこす
         if (r.data.code === "OTHER_CHILD" || r.data.code === "LOGIN_GONE" || r.data.code === "PLAN_REQUIRED") { setOtherChild(r.data.code === "LOGIN_GONE" ? "login" : r.data.code === "PLAN_REQUIRED" ? "plan" : "other"); return; }
         // 改善ループ 46: さいてん できた ときだけ けす（まえは ことわられても〈合い言葉の 期限など〉ボスの 30問の こたえが きえた）
-        if (r.ok && r.data.ok) clearTestResume(s.learnerRef);
+        // 改善ループ 143: ログインした 端末で ブラウザだけで さいてんした ときは けさない（「つながったら きろくする」で あとから おくれる）
+        if (r.ok && r.data.ok && !(r.data.offline && hasAccountMark())) clearTestResume(s.learnerRef);
         // 改善ループ 26: はじめは 電波が なくても、いま サーバーに 入った → 「のこらないよ」と いわない
         if (!r.data.offline) setOffline(false);
         // 改善ループ 129: ログインした 端末（「きろくしないで さいてんだけ」・電波なしの アリーナ）は おためしの きろくに 入れない。
@@ -195,6 +196,9 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   if (result) {
     const wrong = result.feedback.filter((f) => !f.correct);
     const drill = practiceItems(session.questions, result.feedback);
+    // 改善ループ 143: ログインした 子の「きろくしないで さいてんだけ」→ コイン・🎟️・「ひらいた！」・「すすむ」は 出さない
+    // （まえは「🪙 +300 ボスを たおした」「Lesson 31 へ すすむ」と 出て、おすと「まえの テストを クリアすると ひらくよ」）
+    const unsaved = offline && hasAccountMark();
     if (practicing) return <WrongPractice items={drill} passed={result.passed} strictness={kind === "MINI" || kind === "BOSS" ? "school" : "lenient"} onRetry={() => start()} onBack={() => { setPracticing(false); window.scrollTo({ top: 0 }); }} />;
     return (
       <div className="space-y-4">
@@ -213,13 +217,13 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
           <p className="mt-1 text-[var(--ink-2)]">せいかいりつ {Math.round(result.score * 100)}%（ごうかくライン {Math.round(result.passRate * 100)}%）</p>
           {/* 改善ループ 119: エマ先生も けっかに（ごうかく → おおよろこび・まだ → はげます。おなじ テストの くりかえしでも 点で かわる） */}
           <EmmaResult passed={result.passed} seed={Math.round(result.score * 100) + session.questions.length} />
-          {result.reward.coins.map((c, i) => <p key={i} className="mt-2 text-lg font-black text-[var(--coin)]">🪙 +{c.amount} {k(c.labelJa, c.labelKana || c.labelJa)}</p>)}
-          {result.reward.rareGachaTickets > 0 && <p className="mt-2 text-lg font-black">🎟️ レアガチャけん ×{result.reward.rareGachaTickets}</p>}
+          {!unsaved && result.reward.coins.map((c, i) => <p key={i} className="mt-2 text-lg font-black text-[var(--coin)]">🪙 +{c.amount} {k(c.labelJa, c.labelKana || c.labelJa)}</p>)}
+          {!unsaved && result.reward.rareGachaTickets > 0 && <p className="mt-2 text-lg font-black">🎟️ レアガチャけん ×{result.reward.rareGachaTickets}</p>}
           {result.passed && kind === "BOSS" && session.assessment.rangeEnd >= TOTAL_LESSONS && (
             <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>
           )}
           {/* 改善ループ 89: ごうかくずみの テストを もういちど → もう ひらいて いる レッスンを「ひらいた！」と いわない（「Lesson N へ すすむ」は のこす） */}
-          {result.unlocksLesson && !result.alreadyPassed && <p className="mt-2 font-bold">🔓 Lesson {result.unlocksLesson} がひらいた！</p>}
+          {!unsaved && result.unlocksLesson && !result.alreadyPassed && <p className="mt-2 font-bold">🔓 Lesson {result.unlocksLesson} がひらいた！</p>}
           {/* 改善ループ 60: ボスで アリーナも ひらくのに、どこにも 出なかった（はじめて ひらく L30 の 子は きづかない） */}
           {kind === "BOSS" && result.unlocksLesson && !result.alreadyPassed && !offline && <p className="mt-1 font-bold">🏟️ あたらしい ふくしゅうアリーナも ひらいた！</p>}
           {offline && <div className="mt-3"><OfflineNote show note="こんかいの きろくと コインは のこらないよ" /></div>}
@@ -252,8 +256,9 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
         )}
 
         {/* 改善ループ 3: ひらいた レッスンへ そのまま（まえは マップに もどって さがす） */}
-        {result.passed && result.unlocksLesson && result.dayDone && <p className="card p-4 text-center font-bold">きょうの レッスンは ここまで！ また あした あそぼうね。</p>}
-        {result.passed && result.unlocksLesson && !result.dayDone && <Link className="btn btn-coin block w-full text-center" href={`/lesson/${result.unlocksLesson}`} data-testid="test-next-lesson">Lesson {result.unlocksLesson} へ すすむ ▶</Link>}
+        {unsaved && <button className="btn btn-coin block w-full" data-testid="test-save-later" onClick={() => submit(answers, { retry: true })}>つながったら きろくする ▶</button>}
+        {!unsaved && result.passed && result.unlocksLesson && result.dayDone && <p className="card p-4 text-center font-bold">きょうの レッスンは ここまで！ また あした あそぼうね。</p>}
+        {!unsaved && result.passed && result.unlocksLesson && !result.dayDone && <Link className="btn btn-coin block w-full text-center" href={`/lesson/${result.unlocksLesson}`} data-testid="test-next-lesson">Lesson {result.unlocksLesson} へ すすむ ▶</Link>}
         <div className="flex gap-3">
           {(!result.passed || kind === "ARENA") && <button className="btn btn-coin flex-1" onClick={() => start()}>{kind === "ARENA" ? "もういっしゅう！" : "もういちど！"}</button>}
           <Link className="btn btn-primary flex-1 text-center" href="/map">マップへ</Link>

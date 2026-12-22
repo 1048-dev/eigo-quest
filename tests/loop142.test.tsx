@@ -42,7 +42,8 @@ describe("1. 0時を またいだ レッスンの あとの テスト", () => {
   it("submitTest は sittingDay で きめる・もういちど おくる レッスンの さがす はばは 6時間まで", () => {
     const ps = src("src/lib/services/progressService.ts");
     expect(ps).toContain("const today = await sittingDay(userId, now);");
-    expect(ps).toContain("Math.min(input.sinceStartMs, RETRY_WINDOW_MS)");
+    // loop143: はばは この 回 ぜんぶに もどし、かわりに おなじ 時刻の おくりが この 回の こたえを ぜんぶ ふくむか で みる
+    expect(ps).toContain("const start = new Date(now.getTime() - input.sinceStartMs - 5_000);");
     expect(ps).not.toContain("sentStreakReward(tx, userId, localDate(sent.createdAt)");
   });
 });
@@ -55,7 +56,7 @@ describe("2. 1・2年は かかない", () => {
 
 describe("3. おなじ 音の 選択肢", () => {
   it("SAME に よく ある おなじ 音の ことば", () => {
-    for (const [a, b] of [["sun", "son"], ["flower", "flour"], ["hour", "our"], ["pear", "pair"], ["be", "bee"], ["where", "wear"]]) {
+    for (const [a, b] of [["sun", "son"], ["flower", "flour"], ["hour", "our"], ["pear", "pair"], ["where", "wear"]]) {
       expect(speechWords(a)).toEqual(speechWords(b));
     }
     expect(speechWords("sun")).not.toEqual(speechWords("sea"));

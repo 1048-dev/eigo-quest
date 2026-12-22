@@ -141,6 +141,7 @@ async function preparePackage(
     lessonsDone: report.lessonsDone, totalLessons: report.totalLessons, world: report.world, worldNameJa: report.worldNameJa,
     stage: report.stage, stageNameJa: report.stageNameJa, level: report.level, schoolLineJa: report.schoolLineJa, wordsLearned: report.wordsLearned, wordsThisMonth: report.wordsThisMonth,
     pack: report.pack, packStart: report.packStart, packEnd: report.packEnd,
+    mastery: report.mastery, weakSkills: report.weakSkills, weakItems: report.weakItems,
   };
   const token = newToken();
   const row = await prisma.reportDelivery.create({
@@ -482,7 +483,21 @@ export function deliveryFileFor(view: DeliveryView, fileId: string): ResolvedDel
 
 /** 送った ときの 要約（古い 記録に ない 項目は のぞく） */
 function savedNumbers(s: ReportSummary | null): Partial<ReportSummary> {
-  return Object.fromEntries(Object.entries(s ?? {}).filter(([, v]) => v !== undefined && v !== null));
+  return Object.fromEntries(Object.entries(s ?? {}).filter(([, v]) => v !== undefined && v !== null && !(Array.isArray(v) && v.some((x) => !x || typeof x !== "object"))));
+}
+
+/**
+ * loop143: 保護者ページで すぎた 月の レポートを ひらく とき、その 月に おくった レポートの 数（連続・思い出せる 割合・力の バー・にがて）。
+ * まえは いまの 記憶で 計算しなおし、LINE で とどいた PDF と ちがった。おくって いない・期限で きえた 月は {}（いままでどおり 計算）
+ */
+export async function savedReportNumbers(childId: string, month: string): Promise<Partial<ReportSummary>> {
+  const row = await prisma.reportDelivery.findFirst({ where: { childId, month }, orderBy: { createdAt: "desc" }, select: { summary: true } }).catch(() => null);
+  const s = parseSummary(row?.summary);
+  if (!s) return {};
+  // 名前は いまの 名前（あとで かえた ときも）
+  const { childName: _name, ...rest } = savedNumbers(s);
+  void _name;
+  return rest;
 }
 
 /**

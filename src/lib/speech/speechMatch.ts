@@ -32,11 +32,20 @@ const SAME: string[][] = [
   ["grey", "gray"], ["dad", "daddy"], ["doctor", "dr"],
   // loop142: 選択肢の「おなじ 音」さがしにも つかう（きこえた ことばは どれ？ で 2つが おなじ 音に ならない）
   ["flower", "flour"], ["new", "knew"], ["pair", "pear"], ["bear", "bare"], ["hour", "our"], ["deer", "dear"], ["wait", "weight"],
-  ["tail", "tale"], ["sail", "sale"], ["road", "rode"], ["mail", "male"], ["be", "bee"], ["hole", "whole"], ["piece", "peace"],
-  ["plane", "plain"], ["way", "weigh"], ["not", "knot"], ["which", "witch"], ["wear", "where"], ["ant", "aunt"], ["stair", "stare"],
+  ["tail", "tale"], ["sail", "sale"], ["road", "rode"], ["mail", "male"], ["hole", "whole"], ["piece", "peace"],
+  ["plane", "plain"], ["way", "weigh"], ["which", "witch"], ["wear", "where"], ["ant", "aunt"], ["stair", "stare"],
 ];
 const CANON = new Map<string, string>();
 for (const g of SAME) for (const w of g) if (!CANON.has(w)) CANON.set(w, g[0]);
+/**
+ * loop143: 選択肢の「おなじ 音」さがし だけに つかう 組（かたほうが 小さな ことば）。SAME に 入れると「A bee.」の bee が be ＝ 小さな ことば
+ * あつかいに なり、はつおんの さいてんで 0.4 の 重さに なって いた
+ */
+const SOUND_ONLY = new Map<string, string>([["bee", "be"], ["knot", "not"]]);
+/** 音が おなじ なら おなじ かぎ（選択肢で おなじ 音の ことばを 2つ ならべない ため） */
+export function soundWords(s: string): string[] {
+  return speechWords(s).map((w) => SOUND_ONLY.get(w) ?? w);
+}
 
 /** 小さな ことば（いえなくても 大きく へらさない） */
 const LIGHT = new Set(["a", "an", "the", "is", "am", "are", "to", "of", "and", "i", "you", "it", "in", "on", "at", "do", "does", "be", "my", "your", "this", "that", "us", "can", "not"]);

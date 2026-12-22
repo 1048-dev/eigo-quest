@@ -16,7 +16,7 @@ import { lastLearner, rememberLearner } from "@/lib/offline/lastLearner";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { Flashcards, PassageReading, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "@/components/lesson/LessonSteps";
 import { gradeBand } from "@/lib/curriculum/stages";
-import { retryImport } from "@/lib/device/freshPage";
+import { reloadOnce, retryImport } from "@/lib/device/freshPage";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { apiPost, canResend, SAVE_TIMEOUT_MS } from "@/lib/api/client";
 import { OnlineRetry } from "@/components/common/OnlineRetry";
@@ -82,7 +82,9 @@ function ConversationStep(props: ConversationProps) {
     if (mod) return;
     let live = true;
     setFailed(false);
-    loadConversation().then((m) => { if (live) setMod(m); }, () => { if (live) setFailed(true); });
+    // loop143: 「もういちど」・電波が もどった あとでも とれない チャンク（デプロイで 名前が かわった 404）は ページを 1回だけ 読みなおす
+    // （電波が ない ときは reloadOnce が しない。とちゅうの レッスンは のこって いる）
+    loadConversation().then((m) => { if (live) setMod(m); }, (e) => { if (live && !(tryNo > 0 && reloadOnce(e))) setFailed(true); });
     return () => { live = false; };
   }, [mod, tryNo]);
   useEffect(() => {

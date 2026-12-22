@@ -11,7 +11,7 @@ import { shuffle } from "./shuffle";
 import { canPicture, isPictureEmoji } from "./emoji";
 import { MeaningSet, emojiKey } from "./choiceMeaning";
 import { pictureClash } from "./pictureClash";
-import { speechWords } from "@/lib/speech/speechMatch";
+import { soundWords } from "@/lib/speech/speechMatch";
 import { FIRST_LAZY_PHONICS_WORLD, LAST_PHONICS_WORLD, assertPhonicsLoaded, worldPhonics, type WorldPhonicsQuestion } from "./phonicsWorlds";
 import { focusExampleWord, spokenPhonicsWord } from "./phonicsButtons";
 import { VOWEL_TEAMS, VOWEL_TEAM_INTRO, possibleSounds, shortVowelOf, teamSound } from "./vowelTeams";
@@ -476,7 +476,7 @@ const SOUND_CACHE = new Map<string, string>();
 /** loop142: ことばの 音の かぎ（おなじ 音の ことばは おなじ かぎ。speechMatch の SAME） */
 function sound(s: string): string {
   let v = SOUND_CACHE.get(s);
-  if (v === undefined) { v = speechWords(s).join(" "); SOUND_CACHE.set(s, v); }
+  if (v === undefined) { v = soundWords(s).join(" "); SOUND_CACHE.set(s, v); }
   return v;
 }
 
@@ -794,7 +794,10 @@ function kanaSafeQuestion(item: LearningItemDef, type: QuestionType, pool: reado
   const q = makeQuestion(item, type, pool, rng, idx, plain);
   if (q.type === "phonics_sound") {
     // loop141: まんなかに 大きく 出る display（「OK!（やる気 いっぱい）」など）の 漢字も みる
-    if (promptOkForKana(q.promptJa) && !hasKanjiText(q.display) && !(q.choices ?? []).some((c) => hasKanjiText(c.label))) return q;
+    // loop143: 英語の 文を よまないと こたえられない 問題（「ぶんに あう ことばは どれ？」の meet／meat・「＿＿ に 入る」・つづりの 選択肢）も かえる。
+    // おなじ 音の ことばは 🔊 では くらべられない ので、きいて えらぶ 問題に する
+    const reads = questionDemands(q, "listen").reading || /＿/.test(q.display ?? "") || /ぶんに あう/.test(q.promptJa);
+    if (!reads && promptOkForKana(q.promptJa) && !hasKanjiText(q.display) && !(q.choices ?? []).some((c) => hasKanjiText(c.label))) return q;
     const w = listenWordQuestion(item, rng);
     // loop141: おてほんの 音も その ことば（まえは もとの 問題の 文・よみかたの 音の ままで、せいかいの 🔊 と ちがった）
     const spoken = spokenPhonicsWord(item.text, getLesson(item.lessonNo)?.phonics.focus ?? [], getLesson(item.lessonNo)?.phonics.words ?? []);
@@ -803,7 +806,9 @@ function kanaSafeQuestion(item: LearningItemDef, type: QuestionType, pool: reado
   if (q.type === "listen_choose") return hasKanjiText(q.explanationJa) ? { ...q, explanationJa: `「${item.text}」は ${item.emoji ?? ""} だよ。もういちど きいてみよう！` } : q;
   const kanji = hasKanjiText(q.promptJa) || (q.choices ?? []).some((c) => hasKanjiText(c.label));
   // タイプ（spell）は 1・2年に 出さない（run19）。ほかは 漢字が なければ そのまま
-  if (q.type !== "spell" && (!kanji || (q.type !== "meaning_choose" && q.type !== "expression_choose"))) return q;
+  // loop143: 漢字が なくても 🔊 の ない 英語の 文を よんで えらぶ 問題（L801〜「「…」を えいごに すると？」396 問）も かえる
+  const choose = q.type === "meaning_choose" || q.type === "expression_choose";
+  if (q.type !== "spell" && (!choose || (!kanji && !questionDemands(q, "listen").reading))) return q;
   if (canPicture(item)) {
     const p = makeQuestion(item, "listen_choose", pool, rng, idx, plain);
     if (p.type === "listen_choose") return { ...p, explanationJa: `「${item.text}」は ${item.emoji ?? ""} だよ。もういちど きいてみよう！` };
