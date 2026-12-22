@@ -169,6 +169,6 @@ describe("9. 1・2年の 子の がっこう（L401〜）", () => {
     }
   });
   it("画面: かなモードの 子は listen", () => {
-    expect(src("src/components/lesson/LessonPlayer.tsx")).toMatch(/mode=\{kanaMode\.kana && \(s\.listen \?\? \[\]\)\.length > 0 \? "listen" : s\.mode\}/);
+    expect(src("src/components/lesson/LessonPlayer.tsx")).toContain('mode={kanaMode.kana ? "listen" : s.mode}'); // loop142: えらぶ 問題が なくても かかない
   });
 });
