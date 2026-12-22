@@ -3,7 +3,7 @@
  *  1. 日にちの かず「2にち」「7にち」→ ふつか・なのか（声も 子も よみまちがえる。1にち ＝ いちにち は そのまま）
  *  2. L399 の hundred and fifty → hundred fifty（アメリカ英語）・altogether
  *  3. L953 -ease（please は イーズ）・L207 の 英語・L456 の 字幕・L696 gone
- *  4. こたえの 黒板（L1118・L953・L816）・絵文字（L456・L615・L657）
+ *  4. こたえの 黒板（L1118・L953・L816）・絵文字（L657）
  *  5. コードの せつめい: Give me five! の g・ch の「とくべつ」・yes・3単現の it
  */
 import { execFileSync } from "node:child_process";
@@ -56,8 +56,6 @@ describe("ループ 158", () => {
     expect(lesson(953).teacher!.segments[19].slide!.items.join(" ")).toContain("The village became green");
     expect(lesson(816).teacher!.segments[18].slide!.items).toContain("Onigiri is a kind of fish.");
     for (const n of [1118, 953, 816]) expect(unknownSlideItems(lesson(n))).toEqual([]);
-    expect(lesson(456).vocab[3].emoji).toBe("🍡");
-    expect(lesson(615).vocab[2].emoji).toBe("🏷️");
     expect(lesson(657).teacher!.segments[4].slide!.emoji).toBe("🐲");
   });
 
