@@ -549,7 +549,7 @@ export const WORLD_06: LessonRolePlay[] = [
       ["What's this letter?", "これは なんの もじ？", "Hmm... It's a small q!", "うーん… こもじの q！"],
       ["What's this letter, Riko?", "リコ、これは なんの もじ？", "Easy! It's a small r!", "かんたん！ こもじの r！"],
     ]),
-    T("Look at the points! We have three!", "ポイントを みて！ 3ポイントだよ！", [
+    T("Look at the points! We have two!", "ポイントを みて！ 2ポイントだよ！", [
       ["Yay! We win!", "やった！ かった！", "We're the winners!", "わたしたちの ゆうしょう！"],
       ["Hooray! High five!", "わーい！ ハイタッチ！", "High five!", "ハイタッチ！"],
     ]),

@@ -468,7 +468,7 @@
         { "en": "well", "ja": "じょうずに" }
       ],
       "questions": [
-        { "q": "When is Riko's birthday?", "qJa": "リコの たんじょうびは いつ？", "choices": ["in June", "in July", "in August"], "answer": 1 },
+        { "q": "When is Riko's birthday?", "qJa": "リコの たんじょうびは いつ？", "choices": ["in June", "in July", "in August"], "answer": 0 },
         { "q": "What does Haru buy?", "qJa": "ハルは なにを かった？", "choices": ["colored pencils", "a piano", "a swimsuit"], "answer": 0 },
         { "q": "What does Riko draw?", "qJa": "リコは なにを かいた？", "choices": ["a cute cat", "a cake", "a picture of Haru"], "answer": 2 }
       ]

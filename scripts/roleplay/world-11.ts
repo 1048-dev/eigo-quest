@@ -9,7 +9,7 @@ import { L, T, type LessonRolePlay } from "./helpers";
 export const WORLD_11: LessonRolePlay[] = [
   L(301, "haru", [
     T("Welcome to the City of Dreams! Let's make our memory album! What's your best memory?", "ゆめのみやこへ ようこそ！ おもいでアルバムを つくろう！ きみの いちばんの おもいでは？", [
-      ["My best memory is our school trip.", "いちばんの おもいでは えんそく。", "Me too! The trip was so fun!", "ぼくも！ りょこう、すごく たのしかったね！"],
+      ["My best memory is our school trip.", "いちばんの おもいでは えんそく。", "Me too! The trip was so fun!", "ぼくも！ えんそく、すごく たのしかったね！"],
       ["My best memory is sports day.", "いちばんの おもいでは うんどうかい。", "Nice! You ran so fast!", "いいね！ すごく はやく はしってたね！"],
       ["My best memory is 〇〇.", "いちばんの おもいでは 〇〇。", "Oh, nice!", "いいね！"],
     ]),

@@ -306,7 +306,7 @@ id: `classroom`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 122 / 125 / 90 / 88 / 57 |  |  |
-| Can you ～? | 1+ | L9 | 159 / 209 / 345 / 165 / 146 |  | Softer than Please + verb (style guide §4). |
+| Can you ～? | 1+ | L9 | 158 / 209 / 345 / 165 / 146 |  | Softer than Please + verb (style guide §4). |
 
 **Avoid**
 

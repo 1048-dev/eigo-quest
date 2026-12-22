@@ -15148,8 +15148,8 @@
                   "en": "Can you swim?",
                   "ja": "およげる？",
                   "reply": {
-                    "en": "Yes, I can! Splash, splash!",
-                    "ja": "うん、できる！ バシャ バシャ！"
+                    "en": "No, I can't! But I can fly!",
+                    "ja": "ううん、およげない！ でも とべるよ！"
                   }
                 }
               ]
@@ -15446,15 +15446,15 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "クイズだよ。Can you swim? と きかれた。およげる ときは なんて こたえる？ Yes, I can. それとも Your turn. かんがえてね。",
-            "subtitleJa": "クイズ！「およげる？」と きかれて、およげる ときの こたえは「うん、できる」と「きみの ばん」の どっち？",
-            "subtitleEn": "Yes, I can. / Your turn.",
+            "say": "クイズだよ。Can you swim? と きかれた。およげる ときは なんて こたえる？ Yes, I can. それとも No, I can't. かんがえてね。",
+            "subtitleJa": "クイズ！「およげる？」と きかれて、およげる ときの こたえは「うん、できる」と「ううん、できない」の どっち？",
+            "subtitleEn": "Yes, I can. / No, I can't.",
             "gesture": "think",
             "slide": {
               "title": "クイズ",
               "items": [
-                "Can you swim?",
-                "Yes, I can."
+                "Yes, I can.",
+                "No, I can't."
               ],
               "emoji": "❓"
             },

@@ -15140,8 +15140,8 @@
                   "en": "Eggs are good for you!",
                   "ja": "たまごは からだに いいよ！",
                   "reply": {
-                    "en": "Yes! Eggs are good for lots of people.",
-                    "ja": "うん！ たまごは みんなの からだに いいよね。"
+                    "en": "Yes, for many people! But I can't eat eggs.",
+                    "ja": "うん、おおくの ひとにはね！ でも わたしは たまごが たべられないの。"
                   }
                 }
               ]
@@ -15652,14 +15652,14 @@
             "ja": "きょうは わたしが しんさいんよ。おべんとうに ついて おしえてね。"
           },
           {
-            "speaker": "Riko",
+            "speaker": "Haru",
             "en": "My lunch box has rice, eggs and broccoli. It's colorful and healthy.",
-            "ja": "わたしの おべんとうには、ごはん、たまご、ブロッコリーが はいっています。カラフルで けんこうに いいです。"
+            "ja": "ぼくの おべんとうには、ごはん、たまご、ブロッコリーが はいっています。カラフルで けんこうに いいです。"
           },
           {
-            "speaker": "Haru",
+            "speaker": "Riko",
             "en": "My lunch box has rice balls, tomatoes and cucumbers. The tomatoes are red, and the cucumbers are green.",
-            "ja": "ぼくの おべんとうは おにぎり、トマト、きゅうり。トマトは あかくて、きゅうりは みどり。"
+            "ja": "わたしの おべんとうは おにぎり、トマト、きゅうり。トマトは あかくて、きゅうりは みどり。"
           },
           {
             "speaker": "Kiko",
@@ -15955,9 +15955,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Let's listen. I say, I'm the judge today. Please tell me about your lunch box. Riko says, My lunch box has rice, eggs and broccoli. It's colorful and healthy.",
-            "subtitleJa": "きいてね。わたし「きょうは わたしが しんさいんよ。おべんとうに ついて おしえてね。」 リコちゃん「わたしの おべんとうには、ごはん、たまご、ブロッコリーが はいっています。カラフルで けんこうに いいです。」",
-            "subtitleEn": "Let's listen. I say, I'm the judge today. Please tell me about your lunch box. Riko says, My lunch box has rice, eggs and broccoli. It's colorful and healthy.",
+            "say": "Let's listen. I say, I'm the judge today. Please tell me about your lunch box. Haru says, My lunch box has rice, eggs and broccoli. It's colorful and healthy.",
+            "subtitleJa": "きいてね。わたし「きょうは わたしが しんさいんよ。おべんとうに ついて おしえてね。」 ハルくん「ぼくの おべんとうには、ごはん、たまご、ブロッコリーが はいっています。カラフルで けんこうに いいです。」",
+            "subtitleEn": "Let's listen. I say, I'm the judge today. Please tell me about your lunch box. Haru says, My lunch box has rice, eggs and broccoli. It's colorful and healthy.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -15971,9 +15971,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Haru says, The tomatoes are red, and the cucumbers are green. Kiko says, Fish, fish and fish! Birimo says, Mine has one sandwich and fifteen cookies. Please try it! And the winner is, all of you!",
-            "subtitleJa": "ハルくん「トマトは あかくて、きゅうりは みどり。」 キコちゃん「さかな、さかな、さかな！」 ビリモ「ぼくのは サンドイッチ ひとつと クッキー 15まい。たべてみて！」 そして ゆうしょうは… みんな！",
-            "subtitleEn": "Haru says, The tomatoes are red, and the cucumbers are green. Kiko says, Fish, fish and fish! Birimo says, Mine has one sandwich and fifteen cookies. Please try it! And the winner is, all of you!",
+            "say": "Riko says, The tomatoes are red, and the cucumbers are green. Kiko says, Fish, fish and fish! Birimo says, Mine has one sandwich and fifteen cookies. Please try it! And the winner is, all of you!",
+            "subtitleJa": "リコちゃん「トマトは あかくて、きゅうりは みどり。」 キコちゃん「さかな、さかな、さかな！」 ビリモ「ぼくのは サンドイッチ ひとつと クッキー 15まい。たべてみて！」 そして ゆうしょうは… みんな！",
+            "subtitleEn": "Riko says, The tomatoes are red, and the cucumbers are green. Kiko says, Fish, fish and fish! Birimo says, Mine has one sandwich and fifteen cookies. Please try it! And the winner is, all of you!",
             "gesture": "clap",
             "slide": {
               "title": "Talk",
@@ -16187,7 +16187,7 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "Ha ha! Everyone did a great job. The winner is... all of you!"
+                "The judge picks the winner."
               ],
               "emoji": "🏆"
             }

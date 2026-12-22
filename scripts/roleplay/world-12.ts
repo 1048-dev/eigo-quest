@@ -515,7 +515,7 @@ export const WORLD_12: LessonRolePlay[] = [
     ]),
     T("Now you interview me! Ask me a question!", "こんどは きみが わたしに インタビューして！ しつもんして！", [
       ["Who is your hero?", "きみの ヒーローは だれ？", "My hero is my grandma. She is so kind!", "わたしの ヒーローは おばあちゃん。とても やさしいの！"],
-      ["What is your favorite food?", "いちばん すきな たべものは なに？", "I love fish! And strawberries, too!", "さかなが だいすき！ いちごも！"],
+      ["What is your favorite food?", "いちばん すきな たべものは なに？", "My favorite food is fish! I like strawberries, too!", "いちばん すきな たべものは さかな！ いちごも すき！"],
     ]),
     T("Good question! One more, please!", "いい しつもん！ もう ひとつ どうぞ！", [
       ["What is your favorite color?", "いちばん すきな いろは なに？", "My favorite color is pink!", "いちばん すきな いろは ピンク！"],

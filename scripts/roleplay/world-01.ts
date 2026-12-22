@@ -435,7 +435,7 @@ export const WORLD_01: LessonRolePlay[] = [
     ]),
     T("Now you ask me!", "こんどは ぼくに きいてみて！", [
       ["Can you fly?", "とべる？", "Yes, I can! Look! I'm flying!", "うん、とべる！ みて！ とんでるよ！"],
-      ["Can you swim?", "およげる？", "Yes, I can! Splash, splash!", "うん、できる！ バシャ バシャ！"],
+      ["Can you swim?", "およげる？", "No, I can't! But I can fly!", "ううん、およげない！ でも とべるよ！"],
     ]),
   ], ["Let's have fun on sports day!", "うんどうかい、たのしもうね！"]),
 

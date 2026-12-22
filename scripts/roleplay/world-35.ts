@@ -699,7 +699,7 @@ export const WORLD_35: LessonRolePlay[] = [
     ]),
     T("Hey, look at that old bookshelf in the library! What do you see?", "ねえ、としょしつの ふるい ほんだなを みて！ なにが みえる？", [
       ["Look at this old map!", "この ふるい ちずを みて！", "Wow! It goes down, down to the bottom of the sea!", "わあ！ ふかく ふかく、うみの そこまで つづいてる！"],
-      ["Look at this old map! It goes down, down to the bottom of the sea!", "この ふるい ちずを みて！ ふかく ふかく、うみの そこまで つづいてる！", "There are tiny shining domes. It says, “Deep Sea City!”", "ちいさな ひかる ドームが ある。「ディープシー・シティ」って かいて あるよ！"],
+      ["Look at this old map! It goes down, down to the bottom of the sea!", "この ふるい ちずを みて！ ふかく ふかく、うみの そこまで つづいてる！", "There are tiny shining domes. It says, “Deep Sea City!”", "ちいさな ひかる ドームが ある。「しんかいの みやこ」って かいて あるよ！"],
     ]),
   ], ["What a mystery! I can't wait to find out where this map leads!", "ふしぎだね！ この ちずが どこへ つづくのか、はやく しりたいな！"]),
 
