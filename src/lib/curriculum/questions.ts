@@ -541,6 +541,13 @@ const labelLen = (s: string) => [...s.replace(/\s/g, "")].length;
  * おなじ かたちの ことばを さいごの 1〜2つと 入れかえる（この 問題の 範囲 → まえの 30 レッスンの じゅん。なければ そのまま）。
  * 乱数は べつに つくるので、ほかの 問題は かわらない
  */
+/**
+ * loop147: まえの レッスンを みる いちばん 下（テストを 電波なしで ブラウザが つくった とき、ブラウザに ない まえの ワールドを つかわない）。
+ * buildTestQuestions の あいだ だけ かわる（同期 なので ほかの 出題には ひびかない）。ふだんは 1（いままでどおり）
+ */
+let lookbackFloor = 1;
+const lookback = (lessonNo: number, n: number) => Math.max(lookbackFloor, 1, lessonNo - n);
+
 export function matchShape(item: LearningItemDef, ds: readonly LearningItemDef[], pool: readonly LearningItemDef[], labelOf: (i: LearningItemDef) => string, idx: number): LearningItemDef[] {
   const right = labelOf(item);
   const size = labelLen(right);
@@ -551,7 +558,7 @@ export function matchShape(item: LearningItemDef, ds: readonly LearningItemDef[]
   let miss = missing();
   if (!miss.length || out.length < 2) return out;
   const rng = seededRng(hashSeed(`shape:${item.id}:${idx}`));
-  const wider = itemsInRange(Math.max(1, item.lessonNo - 29), item.lessonNo);
+  const wider = itemsInRange(lookback(item.lessonNo, 29), item.lessonNo);
   for (let at = out.length - 1; at >= 1 && miss.length; at--) {
     const keep = out.filter((_, i) => i !== at);
     // のこして おく ものが やくに たって いる（その 1つだけが あう かたち）なら、その ものは かえない
@@ -584,7 +591,7 @@ export function saysAnswer(q: Pick<Question, "promptJa" | "display" | "audioText
  */
 function listenWordQuestion(item: LearningItemDef, rng: () => number): Pick<Question, "promptJa" | "choices" | "answer" | "explanationJa" | "display"> {
   const w = item.text;
-  const near = itemsInRange(Math.max(1, item.lessonNo - 9), item.lessonNo).filter((i) => i.kind === "PHONICS").map((i) => i.text);
+  const near = itemsInRange(lookback(item.lessonNo, 9), item.lessonNo).filter((i) => i.kind === "PHONICS").map((i) => i.text);
   // 改善ループ 144: おなじ 音の ことば（see／sea・meet／meat）は 🔊 で くらべられない → こたえと おなじ 音・ほかと おなじ 音は 1つだけ
   // （おなじ 音が ない 回は 1つも かわらない ので 乱数の つかいかたも おなじ）
   const heardKeys = new Set([sound(w) || w.toLowerCase()]);
@@ -860,7 +867,7 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
     // 2択だと あてずっぽうでも 半分 あたるので 4択に そろえる。プールで たりる ときは 乱数の 使いかたも 今までと おなじ
     if (ds.length < n) {
       const inPool = new Set(pool.map((p) => p.id));
-      const wider = itemsInRange(Math.max(1, item.lessonNo - 29), item.lessonNo).filter((p) => !inPool.has(p.id));
+      const wider = itemsInRange(lookback(item.lessonNo, 29), item.lessonNo).filter((p) => !inPool.has(p.id));
       ds.push(...pickDistractors(wider, n - ds.length, ds, distinctKey));
     }
     optItems = shuffle([item, ...(distinctKey ? ds : matchShape(item, ds, pool, labelOf, idx))], rng);
@@ -878,7 +885,7 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
       const ds = pictureDistractors(item, pool, 3, rng);
       if (ds.length < 3) {
         const inPool = new Set(pool.map((p) => p.id));
-        const wider = itemsInRange(Math.max(1, item.lessonNo - 29), item.lessonNo).filter((p) => !inPool.has(p.id));
+        const wider = itemsInRange(lookback(item.lessonNo, 29), item.lessonNo).filter((p) => !inPool.has(p.id));
         ds.push(...pictureDistractors(item, wider, 3 - ds.length, rng, ds));
       }
       if (ds.length < 3) return makeQuestion(item, "meaning_choose", pool, rng, idx, ctx);
@@ -1055,6 +1062,12 @@ export interface BuildTestOptions {
    * 範囲の 中の ちがう 項目が そろって いる ときだけ つかう
    */
   askedKeys?: readonly string[];
+  /**
+   * loop147: まえの レッスンを みる いちばん 下（電波なしで ブラウザが つくった テスト。ブラウザに あった まえの レッスンだけ）。
+   * さいてんの ときも おなじ 値で つくる（まえは サーバーが まえの ワールド ありで つくりなおし、選択肢と こたえの 記号が ずれて ×に なった）。
+   * 範囲の はじめ より 上には しない。なし = 1（いままでどおり）
+   */
+  minLesson?: number;
 }
 
 /** askedKeys → 項目（数が ちがう・範囲の そと・かさなりが あれば undefined） */
@@ -1087,6 +1100,17 @@ function atLeastHalf(ranked: readonly LearningItemDef[], count: number, wanted: 
 }
 
 export function buildTestQuestions(a: AssessmentDef, o: BuildTestOptions): Question[] {
+  const floor = typeof o.minLesson === "number" && Number.isInteger(o.minLesson) ? Math.min(Math.max(1, o.minLesson), a.rangeStart) : 1;
+  const before = lookbackFloor;
+  lookbackFloor = floor;
+  try {
+    return buildTestQuestionsInner(a, o);
+  } finally {
+    lookbackFloor = before;
+  }
+}
+
+function buildTestQuestionsInner(a: AssessmentDef, o: BuildTestOptions): Question[] {
   const rng = seededRng(o.seed);
   const pool = itemsInRange(a.rangeStart, a.rangeEnd);
   const allowSpeak = o.arenaMode === "SPEAKING" || o.arenaMode === "MIXED";

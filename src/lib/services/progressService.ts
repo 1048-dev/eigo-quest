@@ -322,7 +322,7 @@ export interface QuestionFeedback {
 
 export async function submitTest(
   userId: string,
-  input: { assessmentId: string; seed: number; answers: SubmittedAnswer[]; arenaMode?: ArenaMode; reviewAlertId?: string; askedKeys?: string[]; retry?: boolean; kana?: boolean },
+  input: { assessmentId: string; seed: number; answers: SubmittedAnswer[]; arenaMode?: ArenaMode; reviewAlertId?: string; askedKeys?: string[]; retry?: boolean; kana?: boolean; minLesson?: number },
   now = new Date(),
 ) {
   const started = await startTestQuestionsForGrading(userId, input, now);
@@ -418,7 +418,7 @@ async function findSameAttempt(tx: Tx, userId: string, assessmentId: string, log
   return rows.length > 0 && sign(rows) === sign(logs) ? last : null;
 }
 
-async function startTestQuestionsForGrading(userId: string, input: { assessmentId: string; seed: number; arenaMode?: ArenaMode; reviewAlertId?: string; askedKeys?: string[]; kana?: boolean }, now: Date) {
+async function startTestQuestionsForGrading(userId: string, input: { assessmentId: string; seed: number; arenaMode?: ArenaMode; reviewAlertId?: string; askedKeys?: string[]; kana?: boolean; minLesson?: number }, now: Date) {
   const a = getAssessment(input.assessmentId) ?? treasureAssessment(input.assessmentId);
   if (!a) return { ok: false as const, reasonJa: "テストが みつからないよ" };
   let fixedItemIds: string[] | undefined;
@@ -432,7 +432,8 @@ async function startTestQuestionsForGrading(userId: string, input: { assessmentI
   // 学年の かわりめ（4月1日・保護者が 学年を かえた）や 電波なしの 出題（kana なし）で 問題が ずれ、ただしい こたえが ×に なった。
   // kana は 問題の 形だけを かえる（どちらでも 正解の しるしは サーバーが つくる）ので 画面の 値を しんじて よい
   const kana = typeof input.kana === "boolean" ? input.kana : await kanaForUser(userId, now);
-  const questions = buildTestQuestions(a, { seed: input.seed, memories, now, arenaMode: input.arenaMode, fixedItemIds, askedKeys: input.askedKeys, kana });
+  // loop147: 電波なしで ブラウザが つくった テストは、ブラウザに あった まえの レッスン だけで つくりなおす（minLesson。選択肢を せまく する だけ・正解の しるしは サーバーが つくる）
+  const questions = buildTestQuestions(a, { seed: input.seed, memories, now, arenaMode: input.arenaMode, fixedItemIds, askedKeys: input.askedKeys, kana, minLesson: input.minLesson });
   return { ok: true as const, assessment: a, questions };
 }
 

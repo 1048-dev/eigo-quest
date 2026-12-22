@@ -111,7 +111,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
     const askedKeys = s.offline ? undefined : s.questions.map((q) => q.audioKey);
     setSubmitting(true);
     setSubmitFailed(false);
-    const local = async () => ({ ok: true, error: null as string | null, data: await loadOfflineTestSubmit(assessmentId, { seed: s.seed, arenaMode: mode, answers: next, askedKeys, kana: s.kana }) });
+    const local = async () => ({ ok: true, error: null as string | null, data: await loadOfflineTestSubmit(assessmentId, { seed: s.seed, arenaMode: mode, answers: next, askedKeys, kana: s.kana, minLesson: s.offline ? s.minLesson : undefined }) });
     (async () => {
       // 「きろくしないで さいてんだけ」: サーバーに おくらず ブラウザで 採点
       if (opts.localOnly) return local();
@@ -119,7 +119,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
       if (s.offline && /^(arena|treasure)-/.test(assessmentId)) return local();
       const keep = !s.offline || hasAccountMark();
       const res = await apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/submit`, TestSubmitResponseSchema,
-        { seed: s.seed, kana: s.kana, arenaMode, reviewAlertId, answers: next, askedKeys, learnerRef: s.offline ? lastLearner() : s.learnerRef, retry: opts.retry }, { timeoutMs: SAVE_TIMEOUT_MS });
+        { seed: s.seed, kana: s.kana, minLesson: s.offline ? s.minLesson : undefined, arenaMode, reviewAlertId, answers: next, askedKeys, learnerRef: s.offline ? lastLearner() : s.learnerRef, retry: opts.retry }, { timeoutMs: SAVE_TIMEOUT_MS });
       // 改善ループ 4: つながって はじめた テストで「offline」の 返事 ＝ サーバーの DB が いっしゅん とまった（きろくは 入って いない）→ もういちど
       if (!canResend(res) && (!keep || !res.data.offline)) return res;
       // FINAL 10: サーバーに つながって はじめた テストで、さいごに 電波が きれた → きろくを のこす ために「もういちど さいてん」

@@ -19,6 +19,8 @@ const Body = z.object({
   retry: z.boolean().optional(),
   /** loop141: 出題の ときの かなモード（start の 返事の kana。なければ サーバーが きめる） */
   kana: z.boolean().optional(),
+  /** loop147: 電波なしで ブラウザが つくった テストの まえの レッスンの いちばん 下（start の 返事の minLesson） */
+  minLesson: z.number().int().min(1).max(1200).optional(),
   answers: z.array(z.object({ questionId: z.string(), value: z.string().transform(clipAnswer), responseMs: z.number().int().optional() })).max(60),
 });
 

@@ -341,6 +341,8 @@ export const TestStartResponseSchema = z.object({
   seed: num(0),
   /** loop141: 出題に つかった かなモード（さいてんで おなじ 問題を つくる。学年の かわりめ・電波なしの 出題でも ずれない） */
   kana: z.boolean().optional().catch(undefined),
+  /** loop147: 電波なしで ブラウザが つくった とき、まえの レッスンを みた いちばん 下（さいてんで おなじ 問題を つくる） */
+  minLesson: z.number().int().positive().optional().catch(undefined),
   questions: safeArray(PublicQuestionSchema),
   /** E2E=1 の ビルドだけ: 問題 id → 正解（クリックの ロボット用。src/lib/e2e.ts） */
   e2eAnswers: z.record(z.string()).optional().catch(undefined),

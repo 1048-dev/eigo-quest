@@ -2,7 +2,7 @@
  * テストのオフライン処理（DBなし）。出題は本物と同じ seed から作り、採点はルール採点（localGrader）で行う。
  * 記録・コインは保存されない（offline: true）。
  */
-import { ensureLessonsLoaded, getAssessment } from "@/lib/curriculum";
+import { ensureLessonsLoaded, getAssessment, getLesson } from "@/lib/curriculum";
 import { buildTestQuestions, hashSeed, toPublic, type Question } from "@/lib/curriculum/questions";
 import { ensurePhonicsLoaded } from "@/lib/curriculum/phonicsWorlds";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
@@ -41,9 +41,12 @@ export async function loadOfflineTestStart(id: string, opts: { arenaMode?: Arena
   return offlineTestStart(id, opts);
 }
 
-export async function loadOfflineTestSubmit(id: string, body: { seed?: unknown; arenaMode?: ArenaMode; answers?: unknown; askedKeys?: string[]; kana?: boolean }): Promise<TestSubmitResponse> {
+export async function loadOfflineTestSubmit(id: string, body: { seed?: unknown; arenaMode?: ArenaMode; answers?: unknown; askedKeys?: string[]; kana?: boolean; minLesson?: number }): Promise<TestSubmitResponse> {
   const a = assessmentOf(id);
   if (a) await loadRange(a);
+  // loop147: サーバーが つくった テスト（minLesson なし）を ブラウザで さいてん する のに まえの レッスンが ない →
+  // ちがう 選択肢で さいてんして ただしい こたえを × に しない（こたえは のこして「もういちど さいてん」）
+  if (a && typeof body.minLesson !== "number" && loadedFloor(a) > fullFloor(a)) throw new Error("lookback-missing");
   return offlineTestSubmit(id, body);
 }
 
@@ -58,11 +61,25 @@ export async function prefetchOfflineTest(id: string, maxLessons = 60): Promise<
   return true;
 }
 
+/**
+ * loop147: 問題を つくる ときに まえの レッスンを みる はば（questions.ts の lookback: 選択肢を うめる 29・きいて えらぶ 9）。
+ * loop144 は 9 だけ 読んで いたので、まえの ワールドが あっても 選択肢が サーバーと ずれる ことが あった
+ */
+export const TEST_LOOKBACK = 29;
+const fullFloor = (a: AssessmentDef) => Math.max(1, a.rangeStart - TEST_LOOKBACK);
+/** ブラウザに つづけて ある まえの レッスンの いちばん 下（範囲の すぐ まえから さかのぼる） */
+export function loadedFloor(a: AssessmentDef): number {
+  let n = a.rangeStart;
+  while (n - 1 >= fullFloor(a) && getLesson(n - 1)) n--;
+  return n;
+}
+
 /** テストの 範囲の レッスンと、その 範囲の フォニックス問題（ワールド13〜範囲の さいごの ワールド。run8）を 読む */
 function loadRange(a: AssessmentDef): Promise<unknown> {
   // loop144: きいて えらぶ フォニックス（listenWordQuestion）は 9回 まえの ことばも つかう → まえの ワールドも 読む（サーバーと おなじ 問題に）
   // loop145: まえの ワールドは「とれたら」（電波なしで まだ ブラウザに ない ときに テストぜんたいを はじめられなく しない。とれない ときは まえと おなじ）
-  const before = a.rangeStart > 1 ? ensureLessonsLoaded(Math.max(1, a.rangeStart - 9), a.rangeStart - 1).catch(() => undefined) : undefined;
+  // loop147: 29回 まえまで 読む。とれなかった ときは minLesson（ブラウザに ある ところ まで）で つくり、さいてんも おなじ 値で
+  const before = a.rangeStart > 1 ? ensureLessonsLoaded(fullFloor(a), a.rangeStart - 1).catch(() => undefined) : undefined;
   return Promise.all([ensureLessonsLoaded(a.rangeStart, a.rangeEnd), ensurePhonicsLoaded(a.rangeEnd), before]);
 }
 
@@ -72,8 +89,11 @@ export function offlineTestStart(id: string, opts: { arenaMode?: ArenaMode; kana
   const seed = hashSeed(`offline:${id}:${Date.now()}`);
   // loop141: 1・2年（かなモード）の 子は 電波なしでも サーバーと おなじ かなの 問題（さいてんも この kana で）
   const kana = opts.kana === true;
-  const questions = buildTestQuestions(a, { seed, arenaMode: opts.arenaMode, kana });
-  return { success: true, offline: true, assessment: a, seed, kana, questions: questions.map(toPublic), ...e2eAnswersOf(questions) };
+  // loop147: まえの レッスンが ブラウザに ない ときは ある ところ まで で つくる（さいてんの ときも この 値を おくる）
+  const floor = loadedFloor(a);
+  const minLesson = floor > fullFloor(a) ? floor : undefined;
+  const questions = buildTestQuestions(a, { seed, arenaMode: opts.arenaMode, kana, minLesson });
+  return { success: true, offline: true, assessment: a, seed, kana, ...(minLesson ? { minLesson } : {}), questions: questions.map(toPublic), ...e2eAnswersOf(questions) };
 }
 
 function grade(q: Question, value: string, strictness: "lenient" | "school") {
@@ -92,13 +112,14 @@ function grade(q: Question, value: string, strictness: "lenient" | "school") {
 }
 
 /** askedKeys: サーバーが 出題した テスト（アリーナ・おたから）を ブラウザで 採点する とき。ブラウザが 出題した ものには つけない */
-export function offlineTestSubmit(id: string, body: { seed?: unknown; arenaMode?: ArenaMode; answers?: unknown; askedKeys?: string[]; kana?: unknown }): TestSubmitResponse {
+export function offlineTestSubmit(id: string, body: { seed?: unknown; arenaMode?: ArenaMode; answers?: unknown; askedKeys?: string[]; kana?: unknown; minLesson?: unknown }): TestSubmitResponse {
   const a = assessmentOf(id);
   const empty: TestSubmitResponse = { success: true, offline: true, ok: true, reasonJa: "", score: 0, passed: false, passRate: 0.8, feedback: [], reward: { total: 0, rareGachaTickets: 0, coins: [] }, unlocksLesson: null };
   if (!a) return empty;
   const seed = typeof body.seed === "number" && Number.isFinite(body.seed) ? body.seed : 0;
   const answers = Array.isArray(body.answers) ? (body.answers as { questionId?: unknown; value?: unknown }[]) : [];
-  const questions = buildTestQuestions(a, { seed, arenaMode: body.arenaMode, askedKeys: body.askedKeys, kana: body.kana === true });
+  const minLesson = typeof body.minLesson === "number" ? body.minLesson : undefined;
+  const questions = buildTestQuestions(a, { seed, arenaMode: body.arenaMode, askedKeys: body.askedKeys, kana: body.kana === true, minLesson });
   const strictness = a.kind === "MINI" || a.kind === "BOSS" ? "school" : "lenient";
   const feedback = questions.map((q) => {
     const ans = answers.find((x) => x?.questionId === q.id);
