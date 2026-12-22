@@ -2,6 +2,43 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 166（2026-12-23）— **英語の ぶんぽう（L474 more best・Tell about 9・Yes, I mind・ことばたらず 3・場面 2）・L689 たねが・黒板 7**
+
+owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は なし。C: の あきが **約 0.93〜0.97 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。git の ごみは 0。QA は **コードと ないようを 読んで**（サブエージェント 3 つ・前景: ループ 165 の 差分（→ ティアゴ・字幕・漢字は きれい。大文字の 強勢が say・字幕・phonics に のこる）／ランダム 25 レッスン: 191,207,270,282,291,469,499,570,571,618,629,679,687,689,707,737,740,774,818,831,858,942,1019,1045,1189／**あたらしい レンズ: 英語の ぶんぽう**（約 14.9 万 文・ちがう 文 約 8.1 万・パターン 約 120 → ひっかかり 約 2,500 の 99% いじょうは まちがい では ない（わざとの まちがい例・文字の 名前）。ほんとうの まちがいは 6 しゅるい だけ → くりかえさない））。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **L474 ロールプレイの さいご**「Let's make more best days together!」（比較が 2じゅう・めあての best day の すぐ そば） | world-16 ＋ 台本 | 中〜高 | なおした:「more great days」／「もっと すてきな ひ」。声 あり |
+| 2 | **「Tell about ～」**（us／me が ない）: L625・L638・L665・L716（2）・L724・L838（2）・L1018 の きょうの めあて ほか | world-21〜34 | 中 | なおした: Tell us about／Talk about／Tell us what you did／Tell what something is like, using words。声 あり |
+| 3 | **クイズの まちがいの こたえ「Yes, I mind.」**（しぜんな 英語 では ない） | L1019・L1045 | 中 | なおした:「Yes, I would.」（日本語は「はい、いやです。」の まま） |
+| 4 | **ことばたらずの 先生の ことば**: L892「More fast friend talk!」・L634「Three person endings.」・L212「More long oo.」 | world-30・22・08 | 低〜中 | なおした: More fast, friendly English!／Three endings for people.／More long oo words. |
+| 5 | **場面の 文**: L327「A friends' dream quiz show」・L131「The seven day rooms」 | world-11・05 | 低 | なおした（表示 だけ） |
+| 6 | **L689 こたえの 黒板**に クイズと かんけい ない「If you heat ice, it melts.」 | world-23 | 中 | なおした:「Paper is made from trees.」 |
+| 7 | **L270 ポイントの 黒板**: I usually と I went の つかいわけ なのに I usually の 文が なく「Australia」の 文 | world-09 | 中 | なおした（かいわの I usually の 文） |
+| 8 | **こたえ／Say it の 黒板に 先生が いわない つづき**: L1045（2）「Should we put them in rows?」・L740「Here's a tiny hint…」・L1189（こたえの 文を 先生が いわない） | world-35・25・40 | 中 | なおした（L1189 は 先生も こたえの 文を いう。声 あり） |
+| 9 | **L737 おとの 黒板が 発音記号（IPA）だけ** | world-25 | 中 | なおした: begin／finish／quick／simple |
+| 10 | **L689「ねむる たねは めを さますと よそうするよ」**（たねが よそうする ように よめる） | world-23 ＋ 台本（4＋1） | 低〜中 | なおした:「たねが」 |
+
+声: tts:generate --reserve 20000（disk-guard --min 150）で **21 文**（character-cost 1,507）。のこり 約 **141,300**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,702 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+きめた こと:
+- **ことば まるごとの 大文字**（L767・L1154 の say／字幕・L766・L768・L776・L780・L1027・L1186・L1189「looking BACK」）は そのまま。tests/run19-p7-p9 で「I want the RED cape.」は 強勢の しるし では ない（つよく いう ことばの しめし）と きまって いる。ループ 165 で 黒板だけ ふつうの 文字に したのは そのまま に する。
+- L369 まとめ「Yes, she does, or No, he doesn't.」は めあての 表現（Does he drink milk? ― No, he doesn't.）どおり なので そのまま。L774 の「What happened next? ― The lights went out!」も めあての 表現。
+- 「Talk」の 黒板の かいわの 文（L571・L629・L942・L1019）は かいわの 文 そのもの なので そのまま。L291／L618「I saw … → みつけたよ」は しぜんな やく なので そのまま。
+
+のこした（つぎの こうほ）:
+- 「Your turn」の 黒板が れいぶん（L707・L689・L740・L774・L942・L1019・L1045・L858「basket」・L1189）→「～」の かたちに する か（unknownSlideItems の きまりと あわせて）。
+- L689 ポイントの 黒板（ice の 文 ＋ storeroom の 文。ことばの きまりで かいわの 文 まるごと）・L737 seg9 に start／end／fast／easy が ない・L570 seg9 に question が ない・qu は「クw」。
+- L774 の かいわ: The door is locked ↔ opened the gate（ドアと もん）・おひめさまが じぶんの ことを「The princess…」。
+- L898「fix them … fix it」・L891「It's B! No, …」の きこえかた。L291 の beach（すなはま／ビーチ）。
+- 1・2年の クイズの 黒板 61・こたえの 黒板の のこり（`node .tmp/scan163.mjs`）。月の ワークブック PDF の かな版（高）。
+
+テスト: tests/loop166.test.ts（5: dry run 0（165・166）・ぶんぽう（ぜんぶの ワールドに more best／Tell about／Yes, I mind が ない）・先生の ことば／場面・L689・黒板 と unknownSlideItems 20 レッスン）。vitest **281 ファイル・5,393 こ** ぜんぶ PASS（4 つに わけて。shard 4 は threads で 2かい Segmentation fault → `--pool=forks --maxWorkers=1` で PASS）。tsc PASS（tests も）。
+
+### つぎの ループの こうほ
+- **さいしょに**: C: の あきが 4 GB に なったら ビルド → QA（ループ 125〜166）→ check:all → deploy:lean → verify:prod。**ループ 125〜166 は まだ 本番に ない**。
+- 上の「のこした」。
+
 ## ループ 165（2026-12-23）— **じじつの まちがい（オオカミ・ながれぼし・ゆげ）・ワールド 39 マテオ → ティアゴ・ループ 164 の のこり（L1198・ワールド名・字幕）・こたえ／クイズの 黒板 14・黒板の 大文字の 強勢**
 
 owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は なし。C: の あきが **約 0.93 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。QA は **コードと ないようを 読んで**（サブエージェント 3 つ・前景: ループ 164 の 差分（→ L1198 の のこり・ひの しま・字幕 2・レオ）／ランダム 25 レッスン: 16,61,68,130,296,406,455,494,506,555,572,767,773,802,858,869,876,891,898,958,986,1019,1087,1095,1154／**あたらしい レンズ: じじつの ただしさ**（4〜6年・図書館・年の テストで 約 2,400 文・図書館の クイズの こたえ 300 → まちがいは 5 だけ））。

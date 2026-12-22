@@ -4750,3 +4750,41 @@ owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あ�
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スクリプトを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
+
+
+## 改善ループ 166（2026-12-23）— 英語の ぶんぽう（L474 more best・Tell about 9・Yes, I mind・ことばたらず 3・場面 2）・L689 たねが・黒板 7（ビルド・デプロイ なし）
+
+owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あたらしい Update も なし。C: の あきが **約 0.93〜0.97 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。git の ごみは 0。
+
+### QA
+サブエージェント 3 つ（前景・ならべて）で コードと ないようを 読んだ:
+1. ループ 165 の 差分 → ティアゴ・字幕・漢字・じじつは きれい。ことば まるごとの 大文字が say・字幕・phonics に のこる（→ run19-p7-p9 の テストで ゆるされて いる ので そのまま と きめた）・L415 の 黒板・L898／L891 の いいかた。
+2. ランダム 25 レッスン（191,207,270,282,291,469,499,570,571,618,629,679,687,689,707,737,740,774,818,831,858,942,1019,1045,1189）→ 黒板（L689・L270・L1045・L740・L1189・L737）・「Yes, I mind.」・L689 の「たねは」など 15。
+3. **あたらしい レンズ: 英語の ぶんぽう**（約 14.9 万 文・ちがう 文 約 8.1 万・パターン 約 120・ひっかかり 約 2,500 → ほんとうの まちがい 6 しゅるい だけ。くりかえさない）。
+
+### なおした こと（10）
+1. L474 ロールプレイ「more best days」→「more great days」（日本語「もっと すてきな ひ」）。
+2. 「Tell about ～」9 か所 → Tell us about／Talk about ほか（L625・L638・L665・L716・L724・L838・L1018）。
+3. L1019・L1045 クイズの「Yes, I mind.」→「Yes, I would.」。
+4. L892・L634・L212 の ことばたらずの 先生の ことば。
+5. L327・L131 の 場面の 文。
+6. L689 こたえの 黒板 → Paper is made from trees.
+7. L270 ポイントの 黒板に I usually の 文。
+8. L1045（2）・L740・L1189 の こたえ／Say it の 黒板（L1189 は 先生も こたえの 文を いう）。
+9. L737 おとの 黒板（IPA → begin／finish／quick／simple）。
+10. L689「ねむる たねが めを さますと よそう」（JSON 4・台本 1）。
+どうぐ: scripts/loop166-content.mjs（2かい うごかしても おなじ）。roleplay:merge（16・23 を 1つずつ）・stickers:index（かわらず）・phrasebook:doc。
+
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **21 文**（character-cost 1,507・--quota-used は つかって いない）。のこり 約 **141,300**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,702 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（tests も ふくめて）。vitest **281 ファイル・5,393 こ** ぜんぶ PASS（4 つに わけて。shard 4 は threads で 2かい Segmentation fault（--maxWorkers=1 でも）→ `--pool=forks --maxWorkers=1 --shard=4/4` で 68 ファイル・784 こ PASS）。loop165・166 の スクリプトの --dry は どれも 0。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜166 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜166）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 166「のこした」。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スクリプトを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
