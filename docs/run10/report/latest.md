@@ -1,16 +1,15 @@
 # check:all レポート（さいごの 実行）
 
-- 日時: 2026-12-21T21:37:58.167Z
-- コミット: e78caf4 改善ループ 125: スピードリスニングの はやさの ことば・アリーナ／ランキングの ことば・ちからだめしの はじめ・図鑑の ながさ など（10（コミット前の 変更あり）
-- コマンド: `npm run check:all -- --only english-lint,tsc,build,bundle`
-- けっか: **PASS**（4 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 10m36s
+- 日時: 2026-12-21T23:04:29.803Z
+- コミット: d7f919a 改善ループ 125: テストの 道具（miniRender）に useContext（コミット前の 変更あり）
+- コマンド: `npm run check:all -- --only data,emoji,render`
+- けっか: **PASS**（3 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 16m27s
 
 | # | name | result | count | time | note |
 |---|---|---|---|---|---|
-| 1 | english:lint（ぜんぶ） | ✅ PASS | 198665 strings / 1756 units・error 0 warn 527 info 713 | 25s |  |
-| 2 | tsc | ✅ PASS | 0 errors | 29s |  |
-| 3 | next build | ✅ PASS | 102 routes | 9m33s |  |
-| 4 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 204/230 kB・/lesson/[lessonNo] 218/230 kB | 4s |  |
+| 1 | データの 確認（Phase 2） | ✅ PASS | レッスン 1,200・テスト 2,719・問題 442,929・おはなし 100・力だめし 5・問題の ある データ 0 | 7m51s |  |
+| 2 | 絵文字（Unicode 14+・おなじ 絵・文字・絵にできない ことば） | ✅ PASS | レッスン 1,200・ことばとうごき 9,614・テスト 2,719・問題 256,020・絵を えらぶ 問題 35,196・としょかんと力だめし 144・ファイル 508・問題 0 | 4m26s |  |
+| 3 | 画面の 描画（Phase 3） | ✅ PASS | レッスン 1,200・テスト 3,035・おはなし 100・力だめし 5・描画 381,166・問題 0 | 4m04s |  |
 
 ## JS の 大きさ（First Load JS）
 
