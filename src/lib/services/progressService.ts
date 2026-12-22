@@ -7,6 +7,7 @@ import { prisma } from "@/lib/db";
 import { earlierLessonItemIds, learnedWordsOf, unclearItemIds, type LearnedWords } from "@/lib/report/learnedWords";
 import { ALL_ITEMS, ASSESSMENTS, TOTAL_LESSONS, gateTestAfterLesson, getAssessment, getItem, itemsInRange, reviewQuestFor } from "@/lib/curriculum";
 import { buildTestQuestions, hashSeed, type Question } from "@/lib/curriculum/questions";
+import { kanaForUser } from "@/lib/services/kanaService";
 import { COIN_RULES, CURRICULUM_RULES, MEMORY_RULES } from "@/lib/domain/config";
 import { daysBetween, endOfLocalDay, localDate } from "@/lib/domain/dates";
 import { mergeRewards, nextStreak, rewardForConversation, rewardForLesson, rewardFromLessonLedger, rewardForStreak, rewardForTest, type Reward } from "@/lib/domain/coins";
@@ -244,7 +245,9 @@ export async function startTest(userId: string, assessmentId: string, opts: { ar
 
   const seed = hashSeed(`${userId}:${a.id}:${now.getTime()}`);
   const memories = a.kind === "ARENA" ? await loadMemories(userId) : undefined;
-  const questions = buildTestQuestions(a, { seed, memories, now, arenaMode: opts.arenaMode, fixedItemIds });
+  // loop140: 1・2年（かなモード）の 子には 漢字の いみを えらぶ 問題を 出さない（さいてんも おなじ kana で つくりなおす）
+  const kana = await kanaForUser(userId, now);
+  const questions = buildTestQuestions(a, { seed, memories, now, arenaMode: opts.arenaMode, fixedItemIds, kana });
   return { ok: true as const, assessment: a, seed, questions };
 }
 
@@ -380,7 +383,8 @@ async function startTestQuestionsForGrading(userId: string, input: { assessmentI
   }
   // アリーナは 出題した ときの 記憶で えらぶ → 画面が 出題の 問題の しるし（askedKeys）を いっしょに おくる（なければ いまの 記憶で）
   const memories = a.kind === "ARENA" ? await loadMemories(userId) : undefined;
-  const questions = buildTestQuestions(a, { seed: input.seed, memories, now, arenaMode: input.arenaMode, fixedItemIds, askedKeys: input.askedKeys });
+  const kana = await kanaForUser(userId, now);
+  const questions = buildTestQuestions(a, { seed: input.seed, memories, now, arenaMode: input.arenaMode, fixedItemIds, askedKeys: input.askedKeys, kana });
   return { ok: true as const, assessment: a, questions };
 }
 

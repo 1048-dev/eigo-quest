@@ -8,6 +8,7 @@
  */
 import { localDate } from "@/lib/domain/dates";
 import { KANJI_RE_G } from "./index";
+import { isPictureEmoji } from "@/lib/curriculum/emoji";
 
 export const GRADE_KANJI: readonly string[] = [
   "一右雨円王音下火花貝学気九休玉金空月犬見五口校左三山子四糸字耳七車手十出女小上森人水正生青夕石赤千川先早草足村大男竹中虫町天田土二日入年白八百文木本名目立力林六",
@@ -96,7 +97,8 @@ export function choiceLabelForChild(label: string, type: string, kana: boolean):
   if (!kana || type !== "tpr_reflex" || kanjiAllLearned(label, 0)) return label;
   const sp = label.indexOf(" ");
   const pic = sp > 0 ? label.slice(0, sp).trim() : "";
-  return pic && /\p{Extended_Pictographic}/u.test(pic) ? pic : label;
+  // loop140: 1️⃣ の ような キーキャップも 絵（isPictureEmoji）。まえは Extended_Pictographic だけで、漢字の 文が のこった
+  return pic && isPictureEmoji(pic) ? pic : label;
 }
 
 /** loop139: 漢字の ある きまった 問題文の かな（L631〜 の フォニックス など。声には ならない 文） */
@@ -112,6 +114,11 @@ const PROMPT_KANA: Record<string, string> = {
   "アメリカ英語の やわらかい t。きこえる 音に ちかいのは どれ？": "アメリカの えいごの やわらかい t。きこえる おとに ちかいのは どれ？",
 };
 export const PROMPT_KANA_FALLBACK = "あう ものを えらぼう！";
+
+/** loop140: かなモードの 子に そのまま（または きまった かなの 文で）見せられる 問題文か。だめなら サーバーで 問題を かえる（questions.ts） */
+export function promptOkForKana(prompt: string | undefined): boolean {
+  return !prompt || kanjiAllLearned(prompt, 0) || prompt in PROMPT_KANA;
+}
 
 /** loop139: かなモードの 子に 見せる 問題文。漢字が あれば きまった かなの 文（なければ みじかい かなの ことば） */
 export function promptJaForChild(prompt: string | undefined, kana: boolean): string | undefined {

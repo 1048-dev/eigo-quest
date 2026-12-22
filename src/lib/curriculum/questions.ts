@@ -18,7 +18,8 @@ import { R_MOUTH, R_VOWELS, R_VOWEL_INTRO, findRSpellings, rSound, shortVowelOfR
 import { CG_CHOICES, CG_KANA, CG_LETTER, W10_INTRO as W10_INTRO_MAP, W10_TEAMS, Y_TEAM, cgSounds, w10TeamSound, ySound } from "./w10Phonics";
 import { ED_KANA, ED_LABEL, ER_MORE_WORDS, SIGHT_TIP, W11_INTRO as W11_INTRO_MAP, W11_SIGHT_WORDS, edSound } from "./w11Phonics";
 import { W12_INTRO as W12_INTRO_MAP, W12_SIGHT_TIP, W12_SIGHT_WORDS, W12_START, W12_SYLLABLE_START, syllablesOf } from "./w12Phonics";
-import { gradeBand, type GradeBand } from "./stages";
+import { gradeBand, LISTEN_BAND_LAST_LESSON, type GradeBand } from "./stages";
+import { kanjiAllLearned, promptOkForKana } from "@/lib/kana/gradeKanji";
 import { questionDemands } from "./questionDemands";
 import { buildPassage, type PassageStep } from "./passage";
 import { BOSS_SHOW_EVERY, FIND_MAX, FIND_MIN, lessonVariety, type CardGame, type QuizShow, type TprGame } from "./variety";
@@ -762,9 +763,42 @@ export function nestedCommand(a: string, b: string): boolean {
 export interface MakeQuestionContext {
   /** だれ（どの レッスンまで すすんだ 子）に 出すか。学年の 段階（gradeBand）を きめる。省略時は 項目の レッスン */
   lessonNo?: number;
+  /**
+   * loop140: かなモードの 子（1・2年）に 出す。漢字の いみ・問題文が ないと こたえられない 問題（meaning_choose・expression_choose・
+   * 漢字の 問題文の フォニックス）と タイプ（spell）は、絵を えらぶ／きいた 英語を えらぶ 問題に かえる（kanaSafeQuestion）。
+   * テストは 出題と さいてんで おなじ kana を つかう こと（おなじ 乱数で おなじ 問題に なる）
+   */
+  kana?: boolean;
+}
+
+const hasKanjiText = (s: string | undefined) => !!s && !kanjiAllLearned(s, 0);
+
+/** loop140: かなモードの 子に そのまま 出せない 問題を かえる（ふつうに つくって、だめなら かえる。乱数の 使いかたは kana ごとに いつも おなじ） */
+function kanaSafeQuestion(item: LearningItemDef, type: QuestionType, pool: readonly LearningItemDef[], rng: () => number, idx: number, ctx: MakeQuestionContext): Question {
+  const plain = { ...ctx, kana: false };
+  const q = makeQuestion(item, type, pool, rng, idx, plain);
+  if (q.type === "phonics_sound") {
+    if (promptOkForKana(q.promptJa) && !(q.choices ?? []).some((c) => hasKanjiText(c.label))) return q;
+    const w = listenWordQuestion(item, rng);
+    return { ...q, ...w, explanationJa: w.explanationJa };
+  }
+  if (q.type === "listen_choose") return hasKanjiText(q.explanationJa) ? { ...q, explanationJa: `「${item.text}」は ${item.emoji ?? ""} だよ。もういちど きいてみよう！` } : q;
+  const kanji = hasKanjiText(q.promptJa) || (q.choices ?? []).some((c) => hasKanjiText(c.label));
+  // タイプ（spell）は 1・2年に 出さない（run19）。ほかは 漢字が なければ そのまま
+  if (q.type !== "spell" && (!kanji || (q.type !== "meaning_choose" && q.type !== "expression_choose"))) return q;
+  if (canPicture(item)) {
+    const p = makeQuestion(item, "listen_choose", pool, rng, idx, plain);
+    if (p.type === "listen_choose") return { ...p, explanationJa: `「${item.text}」は ${item.emoji ?? ""} だよ。もういちど きいてみよう！` };
+  }
+  // 絵に できない ことば・文: きこえた 英語を 4つの 英語から えらぶ（どの 選択肢にも 🔊。3・4年の 文を えらぶ 問題と おなじ つくり）
+  const e = makeQuestion(item, "expression_choose", pool, rng, idx, { ...plain, lessonNo: LISTEN_BAND_LAST_LESSON + 1 });
+  const what = /\s/.test(item.text) ? "えいご" : "ことば";
+  return { ...e, skill: q.skill === "WRITING" ? "VOCABULARY" : q.skill, promptJa: `きこえた ${what}は どれ？ 🔊で きいて くらべよう`, audioText: item.text, display: "🔊",
+    explanationJa: `せいかいは「${item.text}」。もういちど きいてみよう！` };
 }
 
 export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: readonly LearningItemDef[], rng: () => number, idx: number, ctx: MakeQuestionContext = {}): Question {
+  if (ctx.kana) return kanaSafeQuestion(item, type, pool, rng, idx, ctx);
   const band: GradeBand = gradeBand(ctx.lessonNo ?? item.lessonNo);
   const base = { id: `q${idx}`, itemId: item.id };
   // 選択肢IDは位置ベースの記号（a,b,c,d）。正解はその記号。
@@ -977,6 +1011,8 @@ export function typesFor(item: LearningItemDef, allowSpeak: boolean, opts: Types
 // ---------------------------------------------------------------------------
 export interface BuildTestOptions {
   seed: number;
+  /** loop140: かなモードの 子（出題と さいてんで おなじ 値） */
+  kana?: boolean;
   memories?: ReadonlyMap<string, MemoryState>;
   now?: Date;
   arenaMode?: ArenaMode;
@@ -1068,7 +1104,7 @@ export function buildTestQuestions(a: AssessmentDef, o: BuildTestOptions): Quest
     // モードに あう 形式が ない（リスニングで 学校の 表現 など）→ ふつうの 形式。リスニングの ときは タイプに しない
     if (types.length === 0) types = typesFor(item, false, opts).filter((t) => o.arenaMode !== "LISTENING" || t !== "spell");
     const type = types[Math.floor(rng() * types.length)];
-    return makeQuestion(item, type, pool, rng, idx, { lessonNo: a.rangeEnd });
+    return makeQuestion(item, type, pool, rng, idx, { lessonNo: a.rangeEnd, kana: !!o.kana });
   });
 }
 
@@ -1181,7 +1217,7 @@ export const MIX_BACK = 10;
  * さいごの 1つを、まえの 10 レッスンの「おなじ 問いかたで こたえが ちがう」ことばに かえる。
  * 改善ループ 30: おなじ 問いかたが なければ ほかの 問いかたの ことばに（はじめて ならう 形の 回）。5つ いじょう おなじ ときは 2つ（L35 は a が 6回）
  */
-function mixPhonics(lesson: LessonDef, questions: Question[], pool: readonly LearningItemDef[], seed: number): Question[] {
+function mixPhonics(lesson: LessonDef, questions: Question[], pool: readonly LearningItemDef[], seed: number, kana = false): Question[] {
   const right = (q: Question) => q.choices?.find((c) => c.id === q.answer)?.label;
   const ph = questions.filter((q) => q.type === "phonics_sound");
   const last = ph.at(-1);
@@ -1195,7 +1231,7 @@ function mixPhonics(lesson: LessonDef, questions: Question[], pool: readonly Lea
     for (const it of before) {
       if (!spots.length) return out;
       if (asked.has(it.text.toLowerCase())) continue;
-      const q = makeQuestion(it, "phonics_sound", pool, rng, spots[spots.length - 1], { lessonNo: lesson.lessonNo });
+      const q = makeQuestion(it, "phonics_sound", pool, rng, spots[spots.length - 1], { lessonNo: lesson.lessonNo, kana });
       if ((same && q.promptJa !== last.promptJa) || right(q) === right(last)) continue;
       out[spots.pop()!] = q;
       asked.add(it.text.toLowerCase());
@@ -1204,7 +1240,9 @@ function mixPhonics(lesson: LessonDef, questions: Question[], pool: readonly Lea
   return out;
 }
 
-export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): LessonStep[] {
+/** loop140: opts.kana = かなモードの 子（1・2年）に 出す（kanaSafeQuestion）。省略時は いままでどおり */
+export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo, opts: { kana?: boolean } = {}): LessonStep[] {
+  const kana = !!opts.kana;
   const rng = seededRng(seed);
   const items = itemsOfLesson(lesson);
   const ids = (k: LearningItemDef["kind"]) => items.filter((i) => i.kind === k).map((i) => i.id);
@@ -1246,7 +1284,7 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): Less
     schoolStep(lesson, items),
     ...(passage ? [passage] : []),
     { kind: "pronunciation", minutes: 3, itemIds: [...ids("WORD").slice(0, 3), ...ids("EXPRESSION").slice(0, 1)] },
-    { kind: "quiz", minutes: 4, questions: mixPhonics(lesson, quizItems.map((it, i) => makeQuestion(it, quizType(it, i), quizPool, rng, i)), quizPool, seed),
+    { kind: "quiz", minutes: 4, questions: mixPhonics(lesson, quizItems.map((it, i) => makeQuestion(it, quizType(it, i), quizPool, rng, i, { kana })), quizPool, seed, kana),
       ...(variety.quiz !== "check" && (variety.quiz !== "boss_show" || reviewPool.length) ? { show: variety.quiz } : {}) },
     {
       kind: "speed_listening",
@@ -1254,7 +1292,7 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): Less
       rounds: SPEED_ROUNDS.map((rate, r) => ({
         rate,
         questions: shuffle(todays, rng).slice(0, 4).map((it, i) => {
-          const q = makeQuestion(it, it.kind === "COMMAND" ? "tpr_reflex" : "listen_choose", reflexPool, rng, r * 10 + i);
+          const q = makeQuestion(it, it.kind === "COMMAND" ? "tpr_reflex" : "listen_choose", reflexPool, rng, r * 10 + i, { kana });
           const read = gradeBand(lesson.lessonNo) === "listen" && q.type !== "listen_choose";
           return { ...q, playbackRate: rate, timeLimitMs: Math.round((read ? SPEED_READ_MS : SPEED_MS) / rate) };
         }),
