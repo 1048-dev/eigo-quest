@@ -47,6 +47,8 @@ const CATALOG = {
 
 /** "YYYY-MM-DD" → その日の お昼（日本時間）。completedAt 用 */
 const atNoonJst = (d: string) => new Date(`${d}T12:00:00+09:00`);
+/** loop154: その 日の 昼。ただし いまより あとには しない（午前の ひきつぎで きょうの 行が みらいに なり、つぎの テストの おくりなおしで ひきついだ 行を「おなじ 回」と まちがえた） */
+const notAfter = (d: Date, now: Date) => (d.getTime() > now.getTime() ? now : d);
 
 class AlreadyCarried extends Error {}
 
@@ -176,8 +178,8 @@ export async function carryOverTrial(
       for (const l of plan.lessons) {
         await tx.lessonProgress.upsert({
           where: { userId_lessonNo: { userId, lessonNo: l.lessonNo } },
-          create: { userId, lessonNo: l.lessonNo, status: "COMPLETED", completedAt: atNoonJst(l.completedOn), completedOn: l.completedOn },
-          update: { status: "COMPLETED", completedAt: atNoonJst(l.completedOn), completedOn: l.completedOn },
+          create: { userId, lessonNo: l.lessonNo, status: "COMPLETED", completedAt: notAfter(atNoonJst(l.completedOn), now), completedOn: l.completedOn },
+          update: { status: "COMPLETED", completedAt: notAfter(atNoonJst(l.completedOn), now), completedOn: l.completedOn },
         });
       }
       for (const t of plan.tests) {
@@ -186,7 +188,7 @@ export async function carryOverTrial(
             userId, assessmentId: t.assessmentId, source: "NORMAL", score: getAssessment(t.assessmentId)?.passRate ?? 1,
             passed: true, isFirstAttempt: false, coinsAwarded: 0, takenOn: t.takenOn,
             // loop153: createdAt も その 日の 昼（まえは ひきついだ 時刻 → 0時すぎの ひきつぎの あとの テストが sittingDay で きのうに）
-            createdAt: atNoonJst(t.takenOn),
+            createdAt: notAfter(atNoonJst(t.takenOn), now),
           },
         });
       }

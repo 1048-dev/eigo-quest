@@ -14,7 +14,7 @@ import type { MapResponse } from "@/lib/api/contracts";
 import { COIN_RULES } from "@/lib/domain/config";
 import type { CharacterId } from "@/lib/game/characters";
 import { gradeBand } from "@/lib/curriculum/stages";
-import { useK } from "@/lib/kana/KanaMode";
+import { useK, useKanaMode } from "@/lib/kana/KanaMode";
 
 const MODES: { mode: string; label: string; buddy: CharacterId }[] = [
   { mode: "MIXED", label: "ミックス", buddy: "haru" },
@@ -29,6 +29,9 @@ const RECENT_ARENAS = 3;
 export function ArenaList({ arenas, offline }: { arenas: MapResponse["arenas"]; offline: boolean }) {
   const [showOlder, setShowOlder] = useState(false);
   const k = useK();
+  // loop154: 1・2年（かなモード）の 子は L400 より さきの アリーナでも タイプしない →「ひっき」は 出さない（サーバーも 書く 問題を きく 問題に かえる）
+  const kanaKid = useKanaMode();
+  const noWriting = (end: number) => kanaKid || gradeBand(end) === "listen";
 
   // 改善ループ 2: あたらしく ひらいた アリーナを 上に。まだの アリーナは つぎの 2つ だけ 見せる（まえは 古い じゅんで 🔒 も ぜんぶ ならび、スマホで 画面 20まい ぶん）
   const all = arenas.map((a, i) => ({ a, i }));
@@ -68,9 +71,9 @@ export function ArenaList({ arenas, offline }: { arenas: MapResponse["arenas"]; 
           <p className="font-title text-lg text-[var(--gold-dark)]">{a.unlocked ? "🏟️" : "🔒"} {k(a.titleJa, a.titleKana || a.titleJa)}</p>
           {!a.unlocked && <p className="mt-1 text-sm font-bold">Lesson {a.assessment.rangeEnd} の ボスを たおすと ひらくよ</p>}
           {a.unlocked && (
-            <div className={`mt-3 grid gap-2 ${gradeBand(a.assessment.rangeEnd) === "listen" ? "grid-cols-3" : "grid-cols-2 sm:grid-cols-4"}`}>
+            <div className={`mt-3 grid gap-2 ${noWriting(a.assessment.rangeEnd) ? "grid-cols-3" : "grid-cols-2 sm:grid-cols-4"}`}>
               {/* run19 P1: 1・2年（L1〜400 の アリーナ）は タイプしない →「ひっき」は 出さない */}
-              {MODES.filter((m) => m.mode !== "WRITING" || gradeBand(a.assessment.rangeEnd) !== "listen").map((m) => (
+              {MODES.filter((m) => m.mode !== "WRITING" || !noWriting(a.assessment.rangeEnd)).map((m) => (
                 <Link key={m.mode} href={`/test/${encodeURIComponent(a.assessment.id)}?mode=${m.mode}`}
                   className="btn btn-tight whitespace-nowrap px-1 py-2 text-sm">
                   <span className="flex flex-col items-center gap-1"><Portrait id={m.buddy} size={34} />{m.label}</span>

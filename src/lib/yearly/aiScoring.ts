@@ -97,7 +97,8 @@ export async function scoreOpenTasks(test: YearlyTest, answers: YearlyAnswers): 
         system: buildScoringPrompt(test),
         messages: [{ role: "user", content: buildScoringRequest(test, answers) }],
       },
-      { timeout: 25_000 },
+      // loop154: SDK の 自動の やりなおし（2回）で 25秒 × 3 に なり、ブラウザの 45秒を こえて「でんぱが とどかない」に なって いた → やりなおさない（だめなら ルールの 点）
+      { timeout: 25_000, maxRetries: 0 },
     );
     if (response.stop_reason === "refusal" || !response.parsed_output) return rule;
     return mergeAiScores(rule, response.parsed_output, test, answers);

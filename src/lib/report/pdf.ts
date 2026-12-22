@@ -40,7 +40,13 @@ function clean(s: unknown): string {
 
 /** loop153: ニックネームの 絵文字（🌸 など）は 日本語フォントに ない → □ に なる。PDF では けす */
 export function nameForPdf(name: unknown): string {
-  return clean(name).replace(/[\p{Extended_Pictographic}\u200d\ufe0e\ufe0f]|\p{Emoji_Modifier}/gu, "").trim() || "お子さま";
+  return clean(name).replace(/[\p{Extended_Pictographic}\p{Regional_Indicator}\u200d\u20e3\ufe0e\ufe0f\u{E0020}-\u{E007F}]|\p{Emoji_Modifier}/gu, "").trim() || "お子さま";
+}
+
+/** loop154: 名前が 絵文字 だけ（のこらない）ときは「お子さま」（「お子さま さん」に しない） */
+export function childLabelForPdf(name: unknown): string {
+  const n = nameForPdf(name);
+  return n === "お子さま" ? n : `${n} さん`;
 }
 
 // ---------------------------------------------------------------------------
@@ -107,7 +113,7 @@ export function layoutReport(c: Canvas, r: MonthlyReport, level = 0): { dropped:
   // 見出しの帯
   c.rect(MARGIN, y - 46, A4_W - 2 * MARGIN, 50, BLUE);
   c.text(MARGIN + 14, y - 19, clean(`${r.monthLabelJa}の 学習レポート`), 18, [1, 1, 1]);
-  c.text(MARGIN + 14, y - 37, clean(`${nameForPdf(r.childName)} さん ／ 作成日 ${r.generatedOn} ／ おうちの方へ`), 9, [1, 1, 1]);
+  c.text(MARGIN + 14, y - 37, clean(`${childLabelForPdf(r.childName)} ／ 作成日 ${r.generatedOn} ／ おうちの方へ`), 9, [1, 1, 1]);
   y -= 72;
 
   // 改善ループ 31: いちばん 大きい 数は「おぼえた たんご」（へらない）

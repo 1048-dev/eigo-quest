@@ -333,7 +333,7 @@ export const WORLD_07: LessonRolePlay[] = [
     T("Show me a picture of your friend! Who is this?", "ともだちの しゃしんを みせて！ これは だれ？", [
       ["This is 〇〇.", "これは 〇〇。", "Oh! He looks nice!", "わあ！ やさしそう！"],
       ["This is my best friend!", "これは しんゆうだよ！", "Cool! He looks fun!", "いいね！ たのしそう！"],
-      ["This is my little brother.", "これは おとうと。", "He's so cute!", "かわいいね！"],
+      ["This is my little brother.", "こちらは おとうと。", "He's so cute!", "かわいいね！"],
     ]),
     T("What can he do?", "かれは なにが できる？", [
       ["He can run fast.", "はやく はしれるよ。", "Wow! Zoom!", "わあ！ ビューン！"],
@@ -353,7 +353,7 @@ export const WORLD_07: LessonRolePlay[] = [
   L(198, "riko", [
     T("Show me your photo! Who is this?", "しゃしんを みせて！ これは だれ？", [
       ["This is my mom.", "これは ママ。", "She looks so kind!", "やさしそう！"],
-      ["This is my big sister.", "これは おねえちゃん。", "She has a nice smile!", "えがおが すてき！"],
+      ["This is my big sister.", "こちらは おねえちゃん。", "She has a nice smile!", "えがおが すてき！"],
       ["This is 〇〇.", "これは 〇〇。", "Nice! Tell me about her!", "いいね！ おしえて！"],
     ]),
     T("What can she do?", "かのじょは なにが できる？", [
@@ -647,8 +647,8 @@ export const WORLD_07: LessonRolePlay[] = [
       ["My favorite subject is 〇〇.", "いちばん すきな きょうかは 〇〇。", "Oh, nice!", "いいね！"],
     ]),
     T("Now introduce someone!", "こんどは だれかを しょうかいして！", [
-      ["This is my brother. He can swim fast.", "これは おとうと。はやく およげるよ。", "Wow! Like a fish!", "わあ！ さかなみたい！"],
-      ["This is my sister. She can sing well.", "これは おねえちゃん。うたが じょうずだよ。", "Wow! Clap, clap!", "わあ！ パチ パチ！"],
+      ["This is my brother. He can swim fast.", "こちらは おとうと。はやく およげるよ。", "Wow! Like a fish!", "わあ！ さかなみたい！"],
+      ["This is my sister. She can sing well.", "こちらは おねえちゃん。うたが じょうずだよ。", "Wow! Clap, clap!", "わあ！ パチ パチ！"],
     ]),
   ], ["What a wonderful show! Thank you!", "すばらしい はっぴょう！ ありがとう！"]),
 ];

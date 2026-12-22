@@ -72,7 +72,8 @@ export function MouthCard({ card }: { card: Card }) {
           <img src={`/art/phonics/mouth/${f1}.webp`} alt="" aria-hidden decoding="async" loading="lazy" className="mouthcard-to absolute inset-0 h-full w-full object-cover" />
         </div>
         <div className="relative aspect-square overflow-hidden rounded-xl">
-          <div className="mouthcard-from absolute inset-0"><SideMouth v={s0} /></div>
+          {/* loop154: b・p は うごきを へらす 設定で 1コマめで とまる → 1コマめにも した・は・くちびるの 字 */}
+          <div className="mouthcard-from absolute inset-0"><SideMouth v={s0} labels={card.key === "b" || card.key === "p"} /></div>
           <div className="mouthcard-to absolute inset-0"><SideMouth v={s1} labels /></div>
         </div>
       </div>

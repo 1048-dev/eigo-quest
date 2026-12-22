@@ -41,7 +41,8 @@ export default function RankingPage() {
       <HeroScene title="ランキング" subtitle={k("ぜんこくの冒険者と きそおう！", "ぜんこくの ぼうけんしゃと きそおう！")} variant="ranking" />
       <OfflineNote show={offline} note={k("ランキングは つながると見られるよ", "ランキングは つながると みられるよ")} />
       <div className="flex gap-2"><Tab on={scope === "national"} onClick={() => setScope("national")}>ぜんこく</Tab><Tab on={scope === "friends"} onClick={() => setScope("friends")}>かぞく</Tab></div>
-      <div className="flex gap-2"><Tab on={metric === "coins"} onClick={() => setMetric("coins")}>こんしゅうの コイン</Tab><Tab on={metric === "streak"} onClick={() => setMetric("streak")}>{k("れんぞく日数", "れんぞく にっすう")}</Tab></div>
+      {/* loop154: コインは「いまから 7日」（月曜で きれない）→「こんしゅう」では なく「さいきん 7にち」 */}
+      <div className="flex gap-2"><Tab on={metric === "coins"} onClick={() => setMetric("coins")}>さいきん 7にちの コイン</Tab><Tab on={metric === "streak"} onClick={() => setMetric("streak")}>{k("れんぞく日数", "れんぞく にっすう")}</Tab></div>
       <ol className="card rpg-rivets divide-y-2 divide-dashed divide-[var(--parchment-edge)]">
         {(rows ?? []).map((r, i) => (
           <li key={r.userId} className={`flex items-center gap-3 p-3 ${r.isMe ? "bg-[var(--surface)]" : ""}`}>
@@ -53,8 +54,8 @@ export default function RankingPage() {
         ))}
         {rows === null && <li className="p-6 text-center text-[var(--ink-2)]" role="status">よみこみちゅう…</li>}
         {/* 改善ループ 125: ほかの 子だけ のって いて、じぶんの 行が ない とき（こんしゅう まだ 0 コイン など）に なにも いわなかった */}
-        {!!rows?.length && !offline && !rows.some((r) => r.isMe) && <li className="p-4 text-center text-sm font-bold text-[var(--ink-2)]" data-testid="ranking-not-me">{rows.length >= RANKING_SHOWN ? k("ここには 上から 50人の 子が のって いるよ。きみも この ちょうしで がんばろう！", "ここには うえから 50にんの こが のって いるよ。きみも この ちょうしで がんばろう！") : metric === "coins" ? k("今週 レッスンを クリアして コインを あつめると、きみの 名前も のるよ！", "こんしゅう レッスンを クリアして コインを あつめると、きみの なまえも のるよ！") : k("毎日 つづけると、きみの 名前も のるよ！", "まいにち つづけると、きみの なまえも のるよ！")}</li>}
-        {rows?.length === 0 && <li className="p-6 text-center text-[var(--ink-2)]">{offline ? "いまは みられないよ" : metric === "coins" ? k("今週 レッスンを クリアすると、ここに 名前が のるよ！", "こんしゅう レッスンを クリアすると、ここに なまえが のるよ！") : k("毎日 つづけると、ここに 名前が のるよ！", "まいにち つづけると、ここに なまえが のるよ！")}</li>}
+        {!!rows?.length && !offline && !rows.some((r) => r.isMe) && <li className="p-4 text-center text-sm font-bold text-[var(--ink-2)]" data-testid="ranking-not-me">{rows.length >= RANKING_SHOWN ? k("ここには 上から 50人の 子が のって いるよ。きみも この ちょうしで がんばろう！", "ここには うえから 50にんの こが のって いるよ。きみも この ちょうしで がんばろう！") : metric === "coins" ? k("この 1週間で レッスンを クリアして コインを あつめると、きみの 名前も のるよ！", "この 1しゅうかんで レッスンを クリアして コインを あつめると、きみの なまえも のるよ！") : k("毎日 つづけると、きみの 名前も のるよ！", "まいにち つづけると、きみの なまえも のるよ！")}</li>}
+        {rows?.length === 0 && <li className="p-6 text-center text-[var(--ink-2)]">{offline ? "いまは みられないよ" : metric === "coins" ? k("この 1週間で レッスンを クリアすると、ここに 名前が のるよ！", "この 1しゅうかんで レッスンを クリアすると、ここに なまえが のるよ！") : k("毎日 つづけると、ここに 名前が のるよ！", "まいにち つづけると、ここに なまえが のるよ！")}</li>}
       </ol>
     </div>
   );

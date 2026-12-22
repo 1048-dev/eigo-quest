@@ -434,7 +434,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Because it's only twenty minutes longer. We'll have time.", "20ぷん ながい だけ だから。まにあうよ。", "Only twenty minutes? OK, that's not so bad.", "20ぷん だけ？ それなら いいかも。"],
       ["Because the view is magical. I'll walk with you.", "けしきが まほう みたい だから。いっしょに あるくよ。", "You'll walk with me? OK, I'll try.", "いっしょに あるいて くれるの？ じゃあ がんばる。"],
     ]),
-    T("We made it! Wow, look down! The valleys are full of clouds! So, was the long walk worth it?", "ついた！ わあ、したを みて！ たにが くもで いっぱい！ それで、ながい みちは いく かちが あった？", [
+    T("We made it! Wow, look down! The valleys are full of clouds! You were right. How do you feel?", "ついた！ わあ、したを みて！ たにが くもで いっぱい！ きみの いう とおり だった。どんな きもち？", [
       ["Totally! I'm on cloud nine.", "もちろん！ さいこうの きぶん。", "Me too! The clouds are turning pink!", "わたしも！ くもが ピンクに なって きた！"],
       ["Yes! It really looks like a sea!", "うん！ ほんとうに うみ みたい！", "It does! The clouds are turning pink!", "ほんとうね！ くもが ピンクに なって きた！"],
     ]),

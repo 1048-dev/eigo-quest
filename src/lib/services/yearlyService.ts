@@ -14,6 +14,7 @@ import { testStageFor, yearlyAvailability, type YearlyAvailability } from "@/lib
 import { loadYearlyTest } from "@/lib/yearly/catalog";
 import { buildResult, growthBetween, sanitizeAnswers } from "@/lib/yearly/scoring";
 import { scoreOpenTasks } from "@/lib/yearly/aiScoring";
+import { kanaForUser } from "@/lib/services/kanaService";
 import type { SkillScores, YearlyAnswers, YearlyGrowth, YearlyResult, YearlyResultDetail } from "@/lib/yearly/types";
 
 /** 一覧・保護者ページ用の 結果（1問ずつの こたえは ふくまない） */
@@ -71,14 +72,16 @@ export interface YearlyStatus {
 }
 
 export async function getYearlyStatus(userId: string, now = new Date()): Promise<YearlyStatus> {
-  const [reachedLesson, user, history] = await Promise.all([
+  const [reachedLesson, user, history, kana] = await Promise.all([
     getReachedLesson(userId),
     prisma.user.findUnique({ where: { id: userId }, select: { isTrial: true, parentId: true } }),
     listYearlyResults(userId),
+    kanaForUser(userId, now),
   ]);
   const isTrial = isTrialUser(user);
   return {
-    stage: testStageFor(reachedLesson),
+    // loop154: 1・2年（かなモード）の 子は L420 を こえても ステージ1（タイプなし・えらぶ・いえたよ！）。まえは ステージ2 の 入力らん
+    stage: kana ? 1 : testStageFor(reachedLesson),
     reachedLesson,
     isTrial,
     availability: yearlyAvailability({ isTrial, takenDays: history.map((h) => h.takenOn), today: localDate(now) }),

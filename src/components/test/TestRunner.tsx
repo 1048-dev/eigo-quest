@@ -175,9 +175,10 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
     return <AwayCard testId="test-start-failed" note="もんだいが とどかなかったよ。でんぱの ある ところで もういちど つないでね。" retryLabel="もういちど つなぐ" onRetry={() => start()}
       back={{ href: "/map", label: "マップへ" }} practice={{ label: "れんしゅうだけ する（きろくは のこらない ことが あるよ）", onClick: () => start(true) }} />;
   }
+  // loop154: 402（プランが おわった）は session が ない まま → まえは「じゅんびちゅう…」で とまり、カードが 出なかった
+  if (otherChild) return <OtherChildCard loginGone={otherChild === "login"} plan={otherChild === "plan"} />;
   if (!session) return <p className="p-8 text-center">じゅんびちゅう…</p>;
   const kind = session.assessment.kind;
-  if (otherChild) return <OtherChildCard loginGone={otherChild === "login"} plan={otherChild === "plan"} />;
 
   if (submitting) return <p className="p-8 text-center text-xl font-black">さいてんちゅう… ✏️</p>;
 
