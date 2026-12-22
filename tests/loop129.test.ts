@@ -69,7 +69,8 @@ describe("4. すぎた 月の レポート", () => {
     expect(reportAsOf("2026-12", now)).toBe(now);
   });
   it("おうちの方の PDF は reportAsOf を つかう", () => {
-    expect(src("src/app/api/parent/report/route.ts")).toMatch(/buildReportForChild\(child\.id, month, reportAsOf\(month, now\)\)/);
+    // ループ 131: 作成日（4つめ）も わたす
+    expect(src("src/app/api/parent/report/route.ts")).toMatch(/buildReportForChild\(child\.id, month, reportAsOf\(month, now\), now\)/);
   });
 });
 
