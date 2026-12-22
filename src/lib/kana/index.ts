@@ -17,6 +17,19 @@ export function isKanaLesson(currentLesson: number): boolean {
   return !Number.isFinite(currentLesson) || currentLesson <= KANA_MAX_LESSON;
 }
 
+/** かなモードに なる さいごの 学年（小1・小2。0 = 未就学も かな） */
+export const KANA_MAX_GRADE = 2;
+
+/**
+ * 改善ループ 126（オーナーの きめた こと 12/22）: かなモードは 子どもの いまの 学年で きめる（レッスンの 番号では ない）。
+ *  - 学年が わかる（0〜6）: 小1・小2（と 未就学）は どの レッスンでも かな、小3〜6 は L1 でも 漢字の 文
+ *  - 学年が わからない（おためし・学年未設定）: いままでどおり レッスンの 番号（L400 まで かな）
+ */
+export function isKanaFor(schoolGrade: number | null | undefined, currentLesson: number): boolean {
+  if (typeof schoolGrade === "number" && Number.isFinite(schoolGrade)) return schoolGrade <= KANA_MAX_GRADE;
+  return isKanaLesson(currentLesson);
+}
+
 /** クリアした レッスン番号から いまの レッスン（いちばん 大きい 番号 + 1。なにも なければ 1） */
 export function currentLessonFrom(completed: Iterable<number>): number {
   let max = 0;

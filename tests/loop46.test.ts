@@ -113,7 +113,8 @@ describe("DB が いっしゅん とまった とき（ログインした 子）
     const undo = blipOnce();
     try {
       expect((await call(kanaMode.GET, "GET")).body.offline).toBe(true);
-      expect((await call(kanaMode.GET, "GET")).body).toEqual({ success: true, currentLesson: 4, kana: true });
+      // 改善ループ 126: かなは 学年で きめる（5年の 子は L4 でも 漢字の 文）
+      expect((await call(kanaMode.GET, "GET")).body).toEqual({ success: true, currentLesson: 4, kana: false, schoolGrade: 5 });
     } finally { undo(); }
   });
 

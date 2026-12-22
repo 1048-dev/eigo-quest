@@ -28,7 +28,7 @@ import { worldName } from "@/lib/game/worlds";
 import { OfflineNote } from "@/components/common/OfflineNote";
 import { ReportEnglishButton } from "@/components/common/ReportEnglishButton";
 import { LessonCompleteResponseSchema, type LessonCompleteResponse, type LessonResponse } from "@/lib/api/contracts";
-import { useKanaMode } from "@/lib/kana/KanaMode";
+import { useKanaModeValue } from "@/lib/kana/KanaMode";
 import { KANA_MAX_LESSON, teacherNameKana } from "@/lib/kana";
 import type { TeacherPlace } from "@/components/teacher/VirtualClassroom";
 import { EmmaSays, FindPictures, hintKeyFor, MysteryCards, QuizShowRun, StepHint } from "@/components/lesson/LessonGames";
@@ -88,7 +88,9 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
 
   const lesson = data.lesson;
   // run20 D: 小1・小2 の 子ども、または L400 までの レッスンは かな だけ
-  const kana = useKanaMode() || lesson.lessonNo <= KANA_MAX_LESSON;
+  // 改善ループ 126: 学年が わかる 子は 学年だけで きめる（小3〜6 は L1 でも 漢字の 文）。学年が わからない ときは いままでどおり
+  const kanaMode = useKanaModeValue();
+  const kana = kanaMode.kana || ((kanaMode.schoolGrade ?? null) === null && lesson.lessonNo <= KANA_MAX_LESSON);
   const k = (kanji: string, kanaText: string) => (kana ? kanaText : kanji);
   const items = data.items ?? [];
   const steps = (data.steps ?? []) as LessonStep[];

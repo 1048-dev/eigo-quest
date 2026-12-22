@@ -1,9 +1,10 @@
 /**
- * run20 D: 小1・小2（いまの レッスンが L1〜400）の 子どもの 画面に 漢字が ないかを ブラウザで たしかめる（Playwright / chromium）。
- *   保護者を 登録して 子どもを 3人（L1・L300・L500）つくり、進みぐあいを DB に 直接 入れる。
- *   L1・L300 の 子として 子どもの 画面を ぜんぶ スマホ（390x844）で ひらき、`document.body.innerText` に 漢字が あれば 失敗。
+ * run20 D: 小1・小2 の 子どもの 画面に 漢字が ないかを ブラウザで たしかめる（Playwright / chromium）。
+ *   改善ループ 126: かなモードは 子どもの 学年で きまる（オーナー 12/22）。子どもを 5人 つくり、学年と 進みぐあいを DB に 直接 入れる:
+ *   1年 L1・2年 L300（画面を ぜんぶ たどる）・1年 L500（はじめの 画面だけ）= かな ／ 5年 L500・3年 L30 = 漢字の 文。
+ *   かなの 子として 子どもの 画面を スマホ（390x844）で ひらき、`document.body.innerText` に 漢字が あれば 失敗。
  *   画面から 子どもの 画面への リンク（レッスン・テスト・まとめ・としょかんの 本 など）も たどる。ガチャの 召喚・図鑑の カードも ひらく。
- *   L500 の 子は 「いままでの 文（漢字あり）」の まま かを たしかめる（ステータスに 漢字が なければ 失敗）。
+ *   3年・5年 の 子は 「いままでの 文（漢字あり）」の まま かを たしかめる（ステータスに 漢字が なければ 失敗）。
  *   保護者の 画面（/parent・/admin・ログイン・とうろく・規約など）は しらべない。
  *
  *   npm run check:kana-ui                    # 使いすての DB（5544）+ next start（next build は すんでいること）
@@ -108,10 +109,15 @@ async function newCtx(browser: Browser): Promise<BrowserContext> {
 }
 
 const CHILDREN = [
-  { nickname: "あお", lesson: 1, expectKana: true },
-  { nickname: "みどり", lesson: 300, expectKana: true },
-  { nickname: "あか", lesson: 500, expectKana: false },
+  { nickname: "あお", grade: 1, lesson: 1, expectKana: true, crawl: true },
+  { nickname: "みどり", grade: 2, lesson: 300, expectKana: true, crawl: true },
+  { nickname: "きいろ", grade: 1, lesson: 500, expectKana: true, crawl: false },
+  { nickname: "あか", grade: 5, lesson: 500, expectKana: false, crawl: false },
+  { nickname: "しろ", grade: 3, lesson: 30, expectKana: false, crawl: false },
 ] as const;
+const labelOf = (c: (typeof CHILDREN)[number]) => `${c.nickname}（${c.grade}年・L${c.lesson}）`;
+const KANA_LABELS = new Set<string>(CHILDREN.filter((c) => c.expectKana).map(labelOf));
+const isKanaRow = (r: { child: string }) => KANA_LABELS.has(r.child);
 
 /** レッスン 1〜to と その あいだの まとめ・ボスを 合格ずみに する（DB に 直接。e2e-check と おなじ） */
 async function seedProgress(db: PrismaClient, userId: string, to: number) {
@@ -148,6 +154,7 @@ async function setup(page: Page, base: string, db: PrismaClient) {
     await form.getByRole("button", { name: "追加する" }).click();
     await page.getByRole("heading", { name: new RegExp(c.nickname) }).first().waitFor();
     const row = await db.user.findFirstOrThrow({ where: { parentId: parent.id, nickname: c.nickname }, select: { id: true } });
+    await db.user.update({ where: { id: row.id }, data: { schoolGrade: c.grade } });
     await seedProgress(db, row.id, c.lesson - 1);
   }
 }
@@ -180,7 +187,7 @@ let dbRef: PrismaClient | null = null;
 async function visitChild(browser: Browser, base: string, c: (typeof CHILDREN)[number], log: (s: string) => void): Promise<ScreenResult[]> {
   const ctx = await newCtx(browser);
   const page = await ctx.newPage();
-  const label = `${c.nickname}（L${c.lesson}）`;
+  const label = labelOf(c);
   const out: ScreenResult[] = [];
   const push = async (r: ScreenResult) => {
     out.push(r);
@@ -201,7 +208,7 @@ async function visitChild(browser: Browser, base: string, c: (typeof CHILDREN)[n
       if (FOLLOW_FROM.includes(s.url)) for (const h of await collectLinks(page)) links.add(h);
       if (s.url === "/who") await choose(page, base, c.nickname); // だれが あそぶ？ で えらびなおす
     }
-    if (!c.expectKana) return out;
+    if (!c.crawl) return out;
     // お宝アラート → マップの ポップアップ・お宝の テスト
     const alert = dbRef ? await seedTreasureAlert(dbRef, c.nickname) : null;
     if (alert) {
@@ -264,14 +271,14 @@ async function visitChild(browser: Browser, base: string, c: (typeof CHILDREN)[n
 let sharedCookies: Promise<Parameters<BrowserContext["addCookies"]>[0]> | null = null;
 
 function render(results: ScreenResult[], base: string): string {
-  const kanaRows = results.filter((r) => !r.child.includes("L500"));
+  const kanaRows = results.filter(isKanaRow);
   const bad = kanaRows.filter((r) => r.hits.length || r.error);
-  const sanity = results.filter((r) => r.child.includes("L500"));
+  const sanity = results.filter((r) => !isKanaRow(r));
   const lines = [
     "# 小1・小2 の 画面の 漢字（run20 D）",
     "",
     `- 日時: ${new Date().toISOString()}・サーバー: ${base}・画面 390x844・\`npm run check:kana-ui\``,
-    "- L1・L300 の 子どもで 子どもの 画面を ひらき、`document.body.innerText` と aria-label に 漢字（[\\u3400-\\u9FFF] など）が あれば 失敗。保護者の 画面は のぞく。",
+    "- 1・2年の 子どもで 子どもの 画面を ひらき、`document.body.innerText` と aria-label に 漢字（[\\u3400-\\u9FFF] など）が あれば 失敗。保護者の 画面は のぞく。",
     `- しらべた 画面 ${kanaRows.length}・漢字の あった 画面 ${kanaRows.filter((r) => r.hits.length).length}・ひらけなかった 画面 ${kanaRows.filter((r) => r.error).length}`,
     "",
     "| 子ども | 画面 | URL | 漢字 |",
@@ -288,8 +295,8 @@ function render(results: ScreenResult[], base: string): string {
       lines.push("");
     }
   }
-  lines.push("## L500 の 子（いままでの 文の まま か）", "");
-  for (const r of sanity) lines.push(`- ${r.name}（${r.url}）: 漢字 ${r.hits.length} か所${r.error ? `・ひらけない: ${r.error}` : ""}`);
+  lines.push("## 3・5年の 子（いままでの 文の まま か）", "");
+  for (const r of sanity) lines.push(`- ${r.child} ${r.name}（${r.url}）: 漢字 ${r.hits.length} か所${r.error ? `・ひらけない: ${r.error}` : ""}`);
   lines.push("");
   return lines.join("\n");
 }
@@ -326,17 +333,18 @@ async function main() {
     for (const c of CHILDREN) results.push(...(await visitChild(browser, srv.base, c, log)));
     mkdirSync(path.dirname(OUT), { recursive: true });
     writeFileSync(OUT, render(results, srv.base));
-    const kanaRows = results.filter((r) => !r.child.includes("L500"));
+    const kanaRows = results.filter(isKanaRow);
     const hits = kanaRows.reduce((n, r) => n + r.hits.length, 0);
     const errors = kanaRows.filter((r) => r.error);
     for (const r of kanaRows) for (const h of r.hits) console.log(`    ${r.child} ${r.name}: 「${h.chars}」… ${h.snippet}`);
     for (const e of errors) console.log(`  ✖ ${e.child} ${e.name}: ${e.error}`);
-    const sanity = results.filter((r) => r.child.includes("L500"));
-    const sanityDash = sanity.find((r) => r.name === "ステータス");
-    const sanityOk = !!sanityDash && sanityDash.hits.length > 0 && !sanity.some((r) => r.error);
-    console.log(`  L500 の 子: ステータスの 漢字 ${sanityDash?.hits.length ?? "?"} か所 → ${sanityOk ? "いままでの 文の まま" : "✖ かなモードに なっている？"}`);
+    const sanity = results.filter((r) => !isKanaRow(r));
+    const sanityDash = sanity.filter((r) => r.name === "ステータス");
+    const sanityLabels = CHILDREN.filter((c) => !c.expectKana).map(labelOf);
+    const sanityOk = sanityLabels.every((l) => sanityDash.some((r) => r.child === l && r.hits.length > 0)) && !sanity.some((r) => r.error);
+    console.log(`  3・5年の 子: ステータスの 漢字 ${sanityDash.map((r) => `${r.child} ${r.hits.length}`).join("・") || "?"} か所 → ${sanityOk ? "いままでの 文の まま" : "✖ かなモードに なっている？"}`);
     console.log(`→ ${path.relative(process.cwd(), OUT)}`);
-    console.log(`CHECK-SUMMARY: ${kanaRows.length} screens・kanji ${hits}・errors ${errors.length}・L500 ${sanityOk ? "ok" : "ng"}`);
+    console.log(`CHECK-SUMMARY: ${kanaRows.length} screens・kanji ${hits}・errors ${errors.length}・kanji-kids ${sanityOk ? "ok" : "ng"}`);
     code = hits === 0 && errors.length === 0 && sanityOk ? 0 : 1;
   } finally {
     await browser?.close().catch(() => undefined);

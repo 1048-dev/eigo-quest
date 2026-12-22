@@ -1,7 +1,8 @@
 import { loadParent, resolveLearner } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { jsonOk, withOffline } from "@/lib/api/server";
-import { isKanaLesson } from "@/lib/kana";
+import { isKanaFor } from "@/lib/kana";
+import { currentSchoolGrade } from "@/lib/domain/schoolGrade";
 import type { KanaModeResponse } from "@/lib/api/contracts";
 
 export const dynamic = "force-dynamic";
@@ -15,25 +16,36 @@ async function currentLessonOf(userIds: string[]): Promise<Map<string, number>> 
 }
 
 /**
- * GET /api/kana-mode — run20 D: いま あそんでいる 子どもの いまの レッスンと「かなモード」（L400 まで = 小1・小2）。
+ * GET /api/kana-mode — run20 D: いま あそんでいる 子どもの いまの レッスンと「かなモード」。
+ *  改善ループ 126: かなは 子どもの いまの 学年で きめる（小1・小2 = かな・小3〜6 = 漢字）。学年が ない ときだけ レッスン（L400 まで かな）
  *  - えらんだ 子ども → その 子・おためし → おためし学習者（ここでは つくらない。いなければ L1）
- *  - ログイン中で まだ だれも えらんで いない（だれが あそぶ？）→ 子どもの うち いちばん 小さい レッスン（ひとりでも 小1・小2 なら かな）
+ *  - ログイン中で まだ だれも えらんで いない（だれが あそぶ？）→ 子どもの うち ひとりでも かなの 子が いれば かな（レッスンは いちばん 小さい 番号）
  *  - DB に つながらない → L1（かな。ブラウザの きろくで 画面が きめなおす）
  */
 export const GET = withOffline("kana-mode", async () => {
   // 改善ループ 46: DB が いっしゅん とまった →「わからない」（まえは L1 と こたえ、5・6年の 画面が ぜんぶ かなに なった）
   const learner = await resolveLearner({ create: false, orThrow: true });
   let currentLesson = 1;
+  let kana = true;
+  let schoolGrade: number | null = null;
   if (learner.kind === "child") {
     currentLesson = (await currentLessonOf([learner.userId])).get(learner.userId) ?? 1;
+    const me = await prisma.user.findUnique({ where: { id: learner.userId }, select: { schoolGrade: true, createdAt: true } });
+    schoolGrade = me ? currentSchoolGrade(me.schoolGrade, me.createdAt) : null;
+    kana = isKanaFor(schoolGrade, currentLesson);
   } else {
     const ctx = await loadParent();
     if (ctx) {
-      const kids = await prisma.user.findMany({ where: { parentId: ctx.parent.id }, select: { id: true } });
-      if (kids.length) currentLesson = Math.min(...(await currentLessonOf(kids.map((k) => k.id))).values());
+      const kids = await prisma.user.findMany({ where: { parentId: ctx.parent.id }, select: { id: true, schoolGrade: true, createdAt: true } });
+      if (kids.length) {
+        const lessons = await currentLessonOf(kids.map((k) => k.id));
+        currentLesson = Math.min(...lessons.values());
+        kana = kids.some((k) => isKanaFor(currentSchoolGrade(k.schoolGrade, k.createdAt), lessons.get(k.id) ?? 1));
+      } else kana = isKanaFor(null, currentLesson);
     } else if (learner.kind === "trial") {
       currentLesson = (await currentLessonOf([learner.userId])).get(learner.userId) ?? 1;
+      kana = isKanaFor(null, currentLesson);
     }
   }
-  return jsonOk({ currentLesson, kana: isKanaLesson(currentLesson) } satisfies KanaModeResponse);
-}, () => ({ currentLesson: 1, kana: true }));
+  return jsonOk({ currentLesson, kana, schoolGrade } satisfies KanaModeResponse);
+}, () => ({ currentLesson: 1, kana: true, schoolGrade: null }));

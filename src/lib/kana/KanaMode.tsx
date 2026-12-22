@@ -1,7 +1,8 @@
 "use client";
 /**
  * run20 D: 「かなモード」の きりかえ（React の context）。
- *   いま あそんでいる 子どもの いまの レッスンが L400 まで（小1・小2）なら、子どもの 画面の 文を ひらがな・カタカナに する。
+ *   いま あそんでいる 子どもが 小1・小2 なら、子どもの 画面の 文を ひらがな・カタカナに する。
+ *   改善ループ 126: 子どもの 学年で きめる（オーナー 12/22）。学年が わからない（おためし）ときだけ レッスン（L400 まで）。
  *   画面は `const k = useK(); k("漢字の 文", "かなの ぶん")` か `<K kanji="…" kana="…" />` で 文を えらぶ（DOM は さわらない）。
  *
  * きめかた: /api/kana-mode（えらんだ 子ども・おためし学習者の クリアした レッスン）。つながらない ときは
@@ -15,7 +16,7 @@ import { KanaModeResponseSchema } from "@/lib/api/contracts";
 import { hasAccountMark } from "@/lib/auth/accountMark";
 import { ACCOUNT_EVENT } from "@/lib/auth/client";
 import { readLocalProgress } from "@/lib/offline/localProgress";
-import { currentLessonFrom, isKanaLesson } from "./index";
+import { currentLessonFrom, isKanaFor } from "./index";
 import { isParentPath } from "./parentPaths";
 
 export interface KanaModeValue {
@@ -23,6 +24,8 @@ export interface KanaModeValue {
   kana: boolean;
   /** いまの レッスン（わからない ときは 1） */
   currentLesson: number;
+  /** 改善ループ 126: いまの 学年（0〜6）。わからない ときは null か なし */
+  schoolGrade?: number | null;
 }
 
 const DEFAULT: KanaModeValue = { kana: true, currentLesson: 1 };
@@ -40,17 +43,22 @@ const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayout
 
 function readStored(): KanaModeValue | null {
   try {
-    const v = JSON.parse(window.localStorage.getItem(STORE_KEY) ?? "null") as { currentLesson?: unknown } | null;
+    const v = JSON.parse(window.localStorage.getItem(STORE_KEY) ?? "null") as { currentLesson?: unknown; schoolGrade?: unknown; kana?: unknown } | null;
     const n = Number(v?.currentLesson);
-    return Number.isInteger(n) && n >= 1 ? { currentLesson: n, kana: isKanaLesson(n) } : null;
+    const g = typeof v?.schoolGrade === "number" && Number.isInteger(v.schoolGrade) ? v.schoolGrade : null;
+    // 改善ループ 126: かなか どうかも おぼえる（まえの 形 = レッスンだけ の ときは レッスンで きめる）
+    const kana = typeof v?.kana === "boolean" ? v.kana : isKanaFor(g, n);
+    return Number.isInteger(n) && n >= 1 ? { currentLesson: n, schoolGrade: g, kana } : null;
   } catch {
     return null;
   }
 }
 
 function store(v: KanaModeValue) {
-  try { window.localStorage.setItem(STORE_KEY, JSON.stringify({ currentLesson: v.currentLesson })); } catch { /* つかえない ときは むし */ }
+  try { window.localStorage.setItem(STORE_KEY, JSON.stringify({ currentLesson: v.currentLesson, schoolGrade: v.schoolGrade ?? null, kana: v.kana })); } catch { /* つかえない ときは むし */ }
 }
+
+const sameValue = (a: KanaModeValue, b: KanaModeValue) => a.currentLesson === b.currentLesson && a.kana === b.kana && (a.schoolGrade ?? null) === (b.schoolGrade ?? null);
 
 /** テスト・ストーリー用: 値を きめうちで わたす（fixed）。ふつうは なにも わたさない */
 export function KanaModeProvider({ children, fixed }: { children: ReactNode; fixed?: KanaModeValue }) {
@@ -61,7 +69,7 @@ export function KanaModeProvider({ children, fixed }: { children: ReactNode; fix
   useIsoLayoutEffect(() => {
     if (fixed) return;
     const s = readStored();
-    if (s) setValue((prev) => (prev.currentLesson === s.currentLesson ? prev : s));
+    if (s) setValue((prev) => (sameValue(prev, s) ? prev : s));
   }, [fixed]);
 
   const load = useCallback(async () => {
@@ -69,13 +77,15 @@ export function KanaModeProvider({ children, fixed }: { children: ReactNode; fix
     const r = await apiGet("/api/kana-mode", KanaModeResponseSchema);
     // 改善ループ 43: ログインした 子は さいごに わかった 値の まま（まえは 電波が とぎれると Lesson 1 と おぼえなおし、5・6年の 画面が ぜんぶ かなに なった）
     if (hasAccountMark() && (r.ok ? r.data.offline : isUnreachable(r))) return;
-    let n: number;
-    if (r.ok && !r.data.offline) n = r.data.currentLesson;
-    else if (r.ok || isUnreachable(r)) n = currentLessonFrom(Object.keys(readLocalProgress().lessons).map(Number));
-    else return;
-    const next = { currentLesson: n, kana: isKanaLesson(n) };
+    let next: KanaModeValue;
+    // 改善ループ 126: かなか どうかは サーバーが 学年で きめた 値（学年が ない ときは レッスンで きめて ある）
+    if (r.ok && !r.data.offline) next = { currentLesson: r.data.currentLesson, schoolGrade: r.data.schoolGrade ?? null, kana: r.data.kana };
+    else if (r.ok || isUnreachable(r)) {
+      const n = currentLessonFrom(Object.keys(readLocalProgress().lessons).map(Number));
+      next = { currentLesson: n, schoolGrade: null, kana: isKanaFor(null, n) };
+    } else return;
     store(next);
-    setValue((prev) => (prev.currentLesson === next.currentLesson ? prev : next));
+    setValue((prev) => (sameValue(prev, next) ? prev : next));
   }, [fixed]);
 
   useEffect(() => {

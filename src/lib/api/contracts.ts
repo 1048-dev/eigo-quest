@@ -971,6 +971,8 @@ export const KanaModeResponseSchema = z.object({
   ...META,
   currentLesson: num(1),
   kana: bool(true),
+  /** 改善ループ 126: えらんだ 子の いまの 学年（0〜6）。わからない ときは null（かなは レッスンで きめた） */
+  schoolGrade: z.number().int().nullable().optional().catch(null),
 });
 export type KanaModeResponse = z.output<typeof KanaModeResponseSchema>;
 
