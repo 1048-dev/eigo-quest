@@ -11,7 +11,7 @@ import Link from "next/link";
 import { FormMessage } from "@/components/account/Form";
 import { apiGet, apiPost } from "@/lib/api/client";
 import { BillingStatusResponseSchema, BillingUrlResponseSchema, type BillingInfo } from "@/lib/api/contracts";
-import { formatDateJa } from "@/lib/billing/access";
+import { formatDateTimeJa } from "@/lib/billing/access";
 import { priceTextJa } from "@/lib/billing/pricing";
 import type { Guard } from "./ChildCard";
 
@@ -98,7 +98,7 @@ export function BillingPanel({ guard, onLoaded, initial }: { guard: Guard; onLoa
             {info.canCheckout && (
               <p className="text-[11px] leading-relaxed text-[var(--ink-2)]" data-testid="checkout-terms">
                 {priceTextJa(info.priceJpy)}・1か月ごとの自動更新。
-                {info.kind === "trial" && info.endsAt ? `無料体験中にお申し込みいただいても、${formatDateJa(new Date(info.endsAt))}までは請求されません。` : "お申し込みの日に初回分を請求します。"}
+                {info.kind === "trial" && info.endsAt ? `無料体験中にお申し込みいただいても、${formatDateTimeJa(new Date(info.endsAt))}までは請求されません。` : "お申し込みの日に初回分を請求します。"}
                 解約はこのページからいつでもできます。
               </p>
             )}

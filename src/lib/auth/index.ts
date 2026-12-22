@@ -76,6 +76,8 @@ export type LearnerKind = "child" | "trial" | "none";
 export interface ResolvedLearner {
   userId: string;
   kind: LearnerKind;
+  /** loop135: none の わけ。"PLAN" = 無料体験が おわって プランが ない（課金 ON の とき）→ 402。まえは 503「でんぱが とどかない」→ 2かいめは「ログインが きれた」 */
+  reason?: "PLAN";
 }
 
 /**
@@ -102,11 +104,14 @@ export async function resolveLearner(opts: { create?: boolean; orThrow?: boolean
           // えらんだ 子を はずす ので、つぎに「だれが あそぶ？」で 402（プランの ご案内）に なる
           if (!(await parentHasAccess(ctx.parent.id, { now }))) {
             await prisma.session.update({ where: { id: ctx.session.id }, data: { selectedChildId: null } }).catch(() => {});
-            return none;
+            return { ...none, reason: "PLAN" };
           }
           return { userId: child.id, kind: "child" };
         }
       }
+      // loop135: ログインして いて だれも えらばれて いない（上で はずした つぎの おくりなおし）・プランが ない → おためしに しない
+      // （まえは おためし学習者に なり「ログインが きれたみたい」。課金 OFF の ときは parentHasAccess が すぐ true）
+      if (ctx && !childId && !(await parentHasAccess(ctx.parent.id, { now }))) return { ...none, reason: "PLAN" };
     }
     const trial = opts.create === false ? await currentTrialLearner() : await getOrCreateTrialLearner(now);
     return trial ? { userId: trial.id, kind: "trial" } : none;

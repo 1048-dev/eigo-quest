@@ -153,7 +153,7 @@ export function Phonics({ focus, words, tipJa, examples, spoken, sounds, onDone,
       if (turn.current !== id) return;
     }
     // loop134: その 子の 声の 速さ（childRate）に あわせる（まえは きまった 0.6・0.9 で「はやい」「ゆっくり」が きかなかった）
-    await speak(say, childRate(0.6));
+    await speak(say, childRate(0.6, 0.5)); // loop135: 「ゆっくり」(0.85) → 0.51（まえは 0.6 に もどり ふつうと おなじ）
     if (turn.current !== id) return;
     await speak(say, childRate(0.9));
     if (turn.current === id) setLit(null);

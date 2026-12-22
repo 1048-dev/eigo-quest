@@ -33,8 +33,15 @@ export default function DashboardPage() {
 
   useEffect(() => {
     let alive = true;
+    // loop135: はじめに 見せた 子の しるし。よみなおしで ちがう 子（べつの タブで きょうだいを えらんだ・ログインが きれた）に なったら
+    // 画面は まえの 子の まま（まえは 30秒で だまって きょうだいの 名前・コインに かわった）
+    let shownRef: string | undefined;
     const load = () => apiGet("/api/dashboard", DashboardResponseSchema).then((r) => {
       if (!alive) return;
+      if (r.ok && r.data.learnerRef) {
+        if (shownRef?.startsWith("c") && r.data.learnerRef !== shownRef) return;
+        shownRef = r.data.learnerRef; // おためしで ひらいて あとから ログインした ときは あたらしい 子に かわって よい
+      }
       // 再読み込みに失敗しても、前回の正しいデータは消さない
       // DB が いっしゅん とまった ときの からっぽの データで、ログインした 子の 数を 上書きしない
       if (r.ok && !(r.data.offline && hasAccountMark())) { setD(r.data); setOffline(!!r.data.offline); return; }

@@ -63,7 +63,7 @@ export default function WhoPage() {
         const server = await fetchTrialStatus();
         if (shouldOfferCarryOver(server)) { setCarryFor({ child: me.children[index], index, server }); return; }
       }
-      router.push(takeAfterWho(Date.now(), ref) ?? "/map");
+      router.push(takeAfterWho(Date.now(), ref, me?.children.length) ?? "/map");
       return;
     }
     setBusyId(null);
@@ -176,7 +176,7 @@ export default function WhoPage() {
       </div>
 
       {carryFor && (
-        <TrialCarryDialog child={carryFor.child} index={carryFor.index} server={carryFor.server} onDone={() => { setCarryFor(null); router.push(takeAfterWho(Date.now(), chosenRef) ?? "/map"); }} />
+        <TrialCarryDialog child={carryFor.child} index={carryFor.index} server={carryFor.server} onDone={() => { setCarryFor(null); router.push(takeAfterWho(Date.now(), chosenRef, me.children.length) ?? "/map"); }} />
       )}
 
       <PinDialog open={pinFor !== null} onClose={() => setPinFor(null)}

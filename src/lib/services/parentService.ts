@@ -182,7 +182,10 @@ export async function createChild(parentId: string, input: { nickname: string; s
   const siblings = await prisma.user.findMany({ where: { parentId }, select: CHILD_SELECT, orderBy: { createdAt: "asc" } });
   // まえは おなじ お子さまが 2人 できた（どちらで あそぶかで 記録が わかれる）
   const sent = siblings.find((x) => x.nickname === input.nickname && x.schoolGrade === input.schoolGrade && (x.birthYear ?? null) === (input.birthYear ?? null)
-    && !!x.createdAt && now.getTime() - x.createdAt.getTime() < SAME_CHILD_MS);
+    && !!x.createdAt && now.getTime() - x.createdAt.getTime() < SAME_CHILD_MS
+    // loop135: キャラクターも おなじ ときだけ（おくりなおしは おなじ 顔。フォームは きょうだいが まだ つかって いない 顔を さきに えらぶ ので、
+    // 生まれ年なしで おなじ 名前の ふたごを つづけて 入れると、まえは 2人めが できずに「追加しました」だけ だった）
+    && (!input.avatarCharacter || x.avatarCharacter === input.avatarCharacter));
   if (sent) return { ok: true, child: toChild(sent) };
   if (siblings.length >= AUTH_LIMITS.maxChildren) return { ok: false, reason: "TOO_MANY" };
   const avatarCharacter = input.avatarCharacter ?? defaultAvatarForNewChild(siblings.map((x) => x.avatarCharacter));

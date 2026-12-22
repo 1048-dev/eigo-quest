@@ -209,6 +209,27 @@ export function streakAsOf(
   return n;
 }
 
+/**
+ * loop135: すぎた 月の「最長連続」。さいごに べんきょうした 日が asOf より あと なら、asOf までの べんきょうした 日で いちばん 長い 連続
+ * （まえは いまの longestStreak で、11月の レポートに 12月に できた「最長 22日」が 出た）。いまの 月は そのまま
+ */
+export function longestStreakAsOf(
+  u: { longestStreak: number; lastStudyDate: string | null },
+  studyDays: Iterable<string>,
+  asOf: string,
+): number {
+  if (!u.lastStudyDate || u.lastStudyDate <= asOf) return u.longestStreak;
+  const days = [...new Set([...studyDays].filter((d) => d <= asOf))].sort();
+  const dayNo = (d: string) => Math.round(Date.parse(d + "T00:00:00Z") / 86_400_000);
+  let best = 0;
+  let run = 0;
+  for (let i = 0; i < days.length; i++) {
+    run = i > 0 && dayNo(days[i]) - dayNo(days[i - 1]) === 1 ? run + 1 : 1;
+    best = Math.max(best, run);
+  }
+  return Math.min(best, u.longestStreak);
+}
+
 /** 連続日数の更新（同日2回目は変化なし、1日空いたらリセット） */
 export function nextStreak(prev: { streakDays: number; lastStudyDate: string | null }, today: string, daysBetween: (a: string, b: string) => number): number {
   if (!prev.lastStudyDate) return 1;

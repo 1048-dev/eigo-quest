@@ -7,6 +7,7 @@
 import { createHash } from "node:crypto";
 import { jsonError } from "@/lib/api/server";
 import type { ResolvedLearner } from "@/lib/auth";
+import { PLAN_ENDED_KID_JA } from "@/lib/api/contracts";
 
 /** "c…" = 保護者の お子さま・"t…" = おためし（または まだ だれでも ない） */
 export const learnerRefOf = (l: ResolvedLearner) => (l.kind === "child" ? "c" : "t") + createHash("sha256").update(`lesson-resume:${l.userId}`).digest("base64url").slice(0, 16);
@@ -21,6 +22,8 @@ export const LOGIN_GONE_MESSAGE = "ログインが きれたみたい。おう�
  */
 export function learnerMismatch(ref: string | undefined, learner: ResolvedLearner): Response | null {
   if (!ref?.startsWith("c") || ref === learnerRefOf(learner)) return null;
+  // loop135: 無料体験が おわった（課金 ON）。まえは 503 →「でんぱが とどかない」・おくりなおすと「ログインが きれた」
+  if (learner.kind === "none" && learner.reason === "PLAN") return jsonError(PLAN_ENDED_KID_JA, 402, { code: "PLAN_REQUIRED" });
   // DB が いっしゅん とまって だれか わからない → 「もういちど おくる」（5xx）
   if (learner.kind === "none") return jsonError("もう いっかい ためしてね。", 503);
   // loop133: 子で はじめたのに いまは おためし ＝ ログインが きれた・ログアウトした（だれも えらばれて いない）。

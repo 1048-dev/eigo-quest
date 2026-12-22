@@ -146,7 +146,7 @@ async function main() {
       const drawn = await line.waitFor({ timeout: 20_000 }).then(() => true, () => false);
       if (drawn) await line.scrollIntoViewIfNeeded();
       await shot(f.page, "words-trend");
-      check("words", t.includes(`おぼえた たんご ${want}`) && t.includes(`+${gain} こ（今週）`) && big >= 40 && !whole.includes("習得率") && drawn, `${t}（ほんとう ${want}・今週 ${gain}・字 ${big}px・推移の 線 ${drawn ? "あり" : "なし"}）`);
+      check("words", t.includes(`おぼえた たんご ${want}`) && t.includes(`+${gain} こ（この1週間）`) && big >= 40 && !whole.includes("習得率") && drawn, `${t}（ほんとう ${want}・今週 ${gain}・字 ${big}px・推移の 線 ${drawn ? "あり" : "なし"}）`);
       await f.ctx.close();
     });
 

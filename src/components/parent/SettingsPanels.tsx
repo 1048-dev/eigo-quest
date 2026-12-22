@@ -10,7 +10,7 @@ import { FormMessage, PasswordField, PinField, TextField } from "@/components/ac
 import { LineLoginButton } from "@/components/account/LineLoginButton";
 import { defaultAvatarForNewChild, type AvatarCharacter } from "@/lib/domain/avatars";
 import {
-  AUTH_LIMITS, AuthResultResponseSchema, ChildResponseSchema, LineMonthlyResponseSchema, PASSWORD_RULES_JA, ParentSettingsResponseSchema, type LineMonthlyStatus,
+  AUTH_LIMITS, AuthResultResponseSchema, cleanNickname, ChildResponseSchema, LineMonthlyResponseSchema, PASSWORD_RULES_JA, ParentSettingsResponseSchema, type LineMonthlyStatus,
 } from "@/lib/api/contracts";
 import { passwordChecks, sendJson } from "@/lib/auth/client";
 import { GradeSelect, type Guard } from "./ChildCard";
@@ -27,7 +27,7 @@ export function AddChildForm({ guard, onAdded, onCancel, siblings = [] }: { guar
   const submit = async (ev: FormEvent) => {
     ev.preventDefault();
     setError(null);
-    const name = nickname.trim();
+    const name = cleanNickname(nickname);
     if (!name || name.length > AUTH_LIMITS.nicknameMax) { setError(`ニックネームは1〜${AUTH_LIMITS.nicknameMax}文字で入力してください。`); return; }
     if (/[<>]/.test(name)) { setError("ニックネームに < > は使えません。"); return; }
     if (birthYear && !/^20\d{2}$/.test(birthYear)) { setError("生まれ年は西暦4けたで入力してください（空欄でもかまいません）。"); return; }

@@ -89,7 +89,7 @@ describe("おうちの方の ページ・レポート・LINE", () => {
     const [c] = await getParentOverview("p1", at("2026-12-06"));
     const child = ChildOverviewSchema.parse(JSON.parse(JSON.stringify(c)));
     const html = renderToStaticMarkup(<ChildCard child={child} index={0} birthYear={null} guard={() => true} onChanged={() => {}} />);
-    expect(html).toMatch(/おぼえた たんご.*text-5xl">2<.*\+1 こ（今週）/s);
+    expect(html).toMatch(/おぼえた たんご.*text-5xl">2<.*\+1 こ（この1週間）/s);
     expect(html).toContain("いま思い出せる割合");
     expect(html).not.toContain("習得率");
     // カードの なかの % は ことわりと 進みぐあいだけ

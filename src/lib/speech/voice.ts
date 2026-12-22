@@ -85,9 +85,10 @@ export function loadSpeechRate(): SpeechRate {
  * （まえは 🐢 = 0.75・シール = 0.85 で、「はやい」に した 6年の 子も「ゆっくり」に した 1年の 子も おなじ）。
  * factor = その 画面の もとの 速さ（ふつうの 子の とき）。0.6〜1.2 に おさめる
  */
-export function childRate(factor = 1): number {
+export function childRate(factor = 1, min = 0.6): number {
+  // loop135: min = いちばん おそい 速さ。フォニックスの 1回め（0.6）は「ゆっくり」でも 0.6 に もどり ふつうと おなじ だった → 0.5 まで
   const r = loadSpeechRate() * factor;
-  return Math.round(Math.min(1.2, Math.max(0.6, r)) * 100) / 100;
+  return Math.round(Math.min(1.2, Math.max(min, r)) * 100) / 100;
 }
 
 export function saveSpeechRate(r: number): SpeechRate {

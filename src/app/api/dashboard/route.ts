@@ -1,4 +1,5 @@
-import { currentUserId } from "@/lib/auth";
+import { resolveLearner } from "@/lib/auth";
+import { learnerRefOf } from "@/lib/auth/learnerRef";
 import { prisma } from "@/lib/db";
 import { isAvatarCharacter } from "@/lib/domain/avatars";
 import { currentStreak } from "@/lib/domain/coins";
@@ -11,12 +12,15 @@ import type { DashboardResponse } from "@/lib/api/contracts";
 
 /** GET /api/dashboard — リアルタイム習得率（6軸 + 総合 + 進捗 + 推移 + にがて項目）+ ステータスボード用のユーザー情報 */
 export const GET = withOffline("dashboard", async () => {
-  const userId = await currentUserId();
+  // loop135: しるしも かえす（30秒の よみなおしで、べつの タブで えらばれた きょうだいの 数に かわらない ように）
+  const learner = await resolveLearner({ create: true });
+  const userId = learner.userId;
   const [d, user] = await Promise.all([
     getDashboard(userId),
     prisma.user.findUnique({ where: { id: userId }, select: { nickname: true, coins: true, streakDays: true, lastStudyDate: true, avatarCharacter: true } }),
   ]);
   return jsonOk({
+    ...(learner.kind === "none" ? {} : { learnerRef: learnerRefOf(learner) }),
     user: user && { nickname: user.nickname, coins: user.coins, streakDays: currentStreak(user, localDate(new Date())), avatar: isAvatarCharacter(user.avatarCharacter) ? user.avatarCharacter : null },
     scores: d.scores,
     overall: d.overall,

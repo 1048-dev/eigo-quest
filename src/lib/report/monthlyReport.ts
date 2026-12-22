@@ -14,7 +14,7 @@
 import { getItem, getLesson, TOTAL_LESSONS } from "@/lib/curriculum";
 import { levelOfLesson, monthPackOfLesson, schoolGradeCompleted, stageDef, stageOfLesson, type MonthPack } from "@/lib/curriculum/stages";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
-import { attemptCountsForStreak, streakAsOf } from "@/lib/domain/coins";
+import { attemptCountsForStreak, longestStreakAsOf, streakAsOf } from "@/lib/domain/coins";
 import { daysBetween, localDate } from "@/lib/domain/dates";
 import { SKILL_LABELS_JA, weakSkillsOf, type MasteryResult } from "@/lib/domain/mastery";
 import { SKILLS, type Skill } from "@/lib/domain/types";
@@ -210,6 +210,7 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
     }
   }
 
+  const allStudyDays = [...completedLessons.values(), ...attempts.filter(attemptCountsForStreak).map((a) => a.takenOn), ...(input.lessonDays ?? [])];
   const world = currentWorld(completedLessons);
   // いまの いる レッスン（つぎに進む レッスン。全部おわっていれば さいご）→ ステージ・レベル・ワークブック
   const here = Math.max(1, Math.min(next ?? TOTAL_LESSONS, TOTAL_LESSONS));
@@ -224,8 +225,8 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
     studyDaysThisMonth: studyDays.size,
     testsPassedThisMonth: countPassedTests(monthAttempts),
     // 改善ループ 130: すぎた 月（さいごに べんきょうした 日が now より あと）は いまの 連続で なく その 日までの 連続
-    streakDays: streakAsOf(child, [...completedLessons.values(), ...attempts.filter(attemptCountsForStreak).map((a) => a.takenOn), ...(input.lessonDays ?? [])], localDate(now)),
-    longestStreak: child.longestStreak,
+    streakDays: streakAsOf(child, allStudyDays, localDate(now)),
+    longestStreak: longestStreakAsOf(child, allStudyDays, localDate(now)), // loop135: すぎた 月は その 月の おわりまでの 最長
     overall: mastery.overall,
     lessonsDone,
     totalLessons: TOTAL_LESSONS,

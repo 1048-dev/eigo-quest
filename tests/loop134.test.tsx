@@ -96,7 +96,7 @@ describe("3・4. /who の ?next= と えらんだ 子", () => {
     expect(src("src/app/api/children/[id]/select/route.ts")).toContain('learnerRef: learnerRefOf({ userId: child.id, kind: "child" })');
     const who = src("src/app/who/page.tsx");
     expect(who).toContain("rememberLearner(ref);");
-    expect(who).toContain("takeAfterWho(Date.now(), ref)");
+    expect(who).toContain("takeAfterWho(Date.now(), ref, me?.children.length)");
     expect(who).toContain("Date.now(), lastLearner())");
   });
 });
@@ -110,13 +110,13 @@ describe("5. AI の 日本語（学年が わからない 子）", () => {
 describe("6. としょかんの フリートーク", () => {
   it("ひらいた 子と いまの 子が ちがう → 403 に しないで 台本の 返事", async () => {
     current = { userId: "k2", kind: "child" };
-    const res = await talkRoute.POST(new Request("http://localhost/api/library/talk", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ themeId: "t-food", history: [], childText: "I like curry.", learnerRef: refA }) }));
+    const res = await (talkRoute.POST as (r: Request) => Promise<Response>)(new Request("http://localhost/api/library/talk", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ themeId: "t-food", history: [], childText: "I like curry.", learnerRef: refA }) }));
     expect(res.status).toBe(200);
     expect(await res.json()).toMatchObject({ success: true, source: "script" });
   });
   it("おなじ 子で まだ ひらいて いなければ いままでどおり 403", async () => {
     current = { userId: "k2", kind: "child" };
-    const res = await talkRoute.POST(new Request("http://localhost/api/library/talk", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ themeId: "t-food", history: [], childText: "I like curry.", learnerRef: refB }) }));
+    const res = await (talkRoute.POST as (r: Request) => Promise<Response>)(new Request("http://localhost/api/library/talk", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ themeId: "t-food", history: [], childText: "I like curry.", learnerRef: refB }) }));
     expect(res.status).toBe(403);
   });
   it("画面が learnerRef を おくる", () => {
@@ -128,7 +128,7 @@ describe("7. きまった 速さの 声", () => {
   it("レッスンの フォニックス・よみもの・力だめしの はなす は childRate", () => {
     const steps = src("src/components/lesson/LessonSteps.tsx");
     expect(steps).not.toMatch(/speak\((say|example|en|l\.en|q\.audioText!), 0\.\d+\)/);
-    expect(steps).toContain("speak(say, childRate(0.6))");
+    expect(steps).toContain("speak(say, childRate(0.6, 0.5))");
     expect(steps).toContain("speak(q.audioText!, childRate(0.9))");
     expect(src("src/components/yearly/SpeakingTask.tsx")).toContain("childRate(stage <= 2 ? 0.85 : 0.95)");
   });

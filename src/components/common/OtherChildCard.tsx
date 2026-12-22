@@ -8,7 +8,16 @@
 import Link from "next/link";
 import { StandingFigure } from "@/components/characters/StandingArt";
 
-export function OtherChildCard({ loginGone = false }: { loginGone?: boolean }) {
+export function OtherChildCard({ loginGone = false, plan = false }: { loginGone?: boolean; plan?: boolean }) {
+  // loop135: plan = 無料体験が おわった（課金 ON の とき・402 PLAN_REQUIRED）。まえは「でんぱが とどかない」→「ログインが きれた」
+  if (plan) return (
+    <div className="card rpg-rivets p-6 text-center" data-testid="plan-ended" role="status">
+      <div className="flex justify-center" aria-hidden><StandingFigure id="birimo" mood="worried" height={100} /></div>
+      <h2 className="font-title mt-2 text-xl text-[var(--gold-dark)]">むりょうの きかんが おわったよ</h2>
+      <p className="mt-2 text-[var(--ink-2)]">がんばった きろくは ちゃんと のこっているよ。おうちの ひとに みてもらってね。</p>
+      <Link href="/who" className="btn btn-coin mt-4 w-full" data-testid="other-child-who">だれが あそぶ？</Link>
+    </div>
+  );
   return (
     <div className="card rpg-rivets p-6 text-center" data-testid={loginGone ? "login-gone" : "other-child"} role="status">
       <div className="flex justify-center" aria-hidden><StandingFigure id="birimo" mood="worried" height={100} /></div>

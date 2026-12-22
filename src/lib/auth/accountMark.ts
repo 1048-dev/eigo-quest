@@ -29,11 +29,14 @@ export function rememberAfterWho(p: unknown, now = Date.now(), who?: string) {
   if (!path) return;
   try { sessionStorage.setItem(AFTER_WHO_KEY, JSON.stringify({ path, at: now, ...(who ? { who } : {}) })); } catch { /* つかえない ときは マップへ */ }
 }
-export function takeAfterWho(now = Date.now(), chosen?: string): string | null {
+export function takeAfterWho(now = Date.now(), chosen?: string, children = 1): string | null {
   try {
     const v = JSON.parse(sessionStorage.getItem(AFTER_WHO_KEY) ?? "null") as { path?: unknown; at?: unknown; who?: unknown } | null;
     sessionStorage.removeItem(AFTER_WHO_KEY);
     if (v && typeof v.who === "string" && chosen && v.who !== chosen) return null;
+    // loop135: だれだったか わからない（ログアウトで lastLearner が きえた）＋ きょうだいが いる → どの 子の パスか わからない ので マップ
+    // （まえは 上の 子の /lesson/240 に 下の 子が とんで「まだ ひらいていない」）
+    if (v && typeof v.who !== "string" && children > 1) return null;
     return v && typeof v.at === "number" && now - v.at >= 0 && now - v.at < AFTER_WHO_MS ? safeAfterWho(v.path) : null;
   } catch {
     return null;

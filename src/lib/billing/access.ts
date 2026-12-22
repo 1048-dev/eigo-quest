@@ -116,16 +116,27 @@ export function formatDateJa(x: Date, timeZone = "Asia/Tokyo"): string {
   return `${get("year")}年${get("month")}月${get("day")}日`;
 }
 
+/**
+ * loop135: 2026年12月29日 21:00（日本時間）。無料体験は 登録した 時刻に おわる ので、日づけ だけだと
+ * 「29日まで」を その日 いっぱいと よんだ 家で、夜の とちゅうに 子どもが つかえなく なった
+ */
+export function formatDateTimeJa(x: Date, timeZone = "Asia/Tokyo"): string {
+  const parts = new Intl.DateTimeFormat("ja-JP", { timeZone, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(x);
+  const get = (t: string) => parts.find((p) => p.type === t)?.value ?? "";
+  return `${formatDateJa(x, timeZone)} ${get("hour")}:${get("minute")}`;
+}
+
 /** 保護者ページ・料金ページに 出す ひとこと（おとなむけ） */
 export function planLabelJa(s: PlanState): string {
   const d = formatDateJa;
+  const dt = formatDateTimeJa;
   switch (s.kind) {
     case "free":
       return "現在はお支払いの登録がないため、料金はかかっていません。";
     case "trial":
       return s.subscribed
-        ? `無料体験中（${d(s.endsAt)}まで・あと${s.daysLeft}日）。お申し込みずみのため、無料体験のあとに月額のお支払いが始まります。`
-        : `無料体験中（${d(s.endsAt)}まで・あと${s.daysLeft}日）。続けて使うには、無料体験中にお申し込みください（無料体験の期間中は請求されません）。`;
+        ? `無料体験中（${dt(s.endsAt)}まで・あと${s.daysLeft}日）。お申し込みずみのため、無料体験のあとに月額のお支払いが始まります。`
+        : `無料体験中（${dt(s.endsAt)}まで・あと${s.daysLeft}日）。続けて使うには、無料体験中にお申し込みください（無料体験の期間中は請求されません）。`;
     case "active":
       if (s.cancelAtPeriodEnd && s.renewsAt) return `解約の手続きずみです。${d(s.renewsAt)}までお使いいただけます（それ以降の請求はありません）。`;
       return s.renewsAt ? `月額プランをご利用中です（次回の更新日: ${d(s.renewsAt)}）。` : "月額プランをご利用中です。";

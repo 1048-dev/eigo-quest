@@ -227,7 +227,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
     );
   }
 
-  if (result?.code === "OTHER_CHILD" || result?.code === "LOGIN_GONE") return <OtherChildCard loginGone={result.code === "LOGIN_GONE"} />;
+  if (result?.code === "OTHER_CHILD" || result?.code === "LOGIN_GONE" || result?.code === "PLAN_REQUIRED") return <OtherChildCard loginGone={result.code === "LOGIN_GONE"} plan={result.code === "PLAN_REQUIRED"} />;
   if (result) {
     const isLast = lesson.lessonNo >= TOTAL_LESSONS;
     // loop133: ログインした 子の「きろくしないで おわる」→ コイン・クリアは のこらない（まえは「クリア！ 🪙 +25」と「のこらないよ」が いっしょに 出た）

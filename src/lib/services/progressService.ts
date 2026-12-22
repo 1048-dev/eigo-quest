@@ -492,7 +492,10 @@ export async function getDashboard(userId: string, now = new Date()) {
   const date = localDate(now);
   const s = result.scores;
   const snap = { schoolTest: s.SCHOOL_TEST, phonics: s.PHONICS, listening: s.LISTENING, speaking: s.SPEAKING, vocabulary: s.VOCABULARY, writing: s.WRITING, overall: result.overall, coverage: result.coverage };
-  await prisma.masterySnapshot.upsert({ where: { userId_date: { userId, date } }, create: { userId, date, ...snap }, update: snap });
+  // loop135: ステータスは 30秒ごとに よみなおす。きょうの 行が もう おなじ 値なら かかない（まえは 1タブ 1時間に 120 回 かいて いた）
+  const todayRow = history.find((h) => h.date === date) as Record<string, unknown> | undefined;
+  const same = !!todayRow && (Object.keys(snap) as (keyof typeof snap)[]).every((k) => todayRow[k] === snap[k]);
+  if (!same) await prisma.masterySnapshot.upsert({ where: { userId_date: { userId, date } }, create: { userId, date, ...snap }, update: snap });
 
   return {
     ...result,

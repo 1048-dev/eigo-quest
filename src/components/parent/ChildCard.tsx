@@ -8,7 +8,7 @@ import { Gauge } from "@/components/game/StatusBoard";
 import { YearlyResultCard } from "@/components/yearly/YearlyResultCard";
 import { SkillsPanel } from "@/components/parent/SkillsPanel";
 import { ReportLinks, WeeklyPanel } from "@/components/parent/WeeklyPanel";
-import { AUTH_LIMITS, ChildResponseSchema, ParentSettingsResponseSchema, AuthResultResponseSchema, type ChildOverview } from "@/lib/api/contracts";
+import { AUTH_LIMITS, cleanNickname, ChildResponseSchema, ParentSettingsResponseSchema, AuthResultResponseSchema, type ChildOverview } from "@/lib/api/contracts";
 import { avatarFor, sendJson } from "@/lib/auth/client";
 import { recallNoteJa } from "@/lib/report/recallNote";
 import type { AvatarCharacter } from "@/lib/domain/avatars";
@@ -103,7 +103,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
   const saveEdit = async (ev: FormEvent) => {
     ev.preventDefault();
     setError(null);
-    const name = nickname.trim();
+    const name = cleanNickname(nickname);
     if (!name || name.length > AUTH_LIMITS.nicknameMax) { setError(`ニックネームは1〜${AUTH_LIMITS.nicknameMax}文字で入力してください。`); return; }
     // loop134: 追加の フォームと おなじ（まえは サーバーの「ニックネーム（12文字まで）と学年…を確認してください」だけで わけが わからなかった）
     if (/[<>]/.test(name)) { setError("ニックネームに < > は使えません。"); return; }
@@ -143,7 +143,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
       <div className="mt-3 rounded-xl border-2 border-[var(--gold)] bg-black/30 p-3 text-center" data-testid="words-learned">
         <p className="text-sm font-black">おぼえた たんご</p>
         <p className="font-title leading-tight text-[var(--volt)] tabular-nums"><span className="text-5xl">{child.wordsLearned}</span><span className="ml-1 text-xl">こ</span></p>
-        {child.wordsThisWeek > 0 && <p className="text-base font-black text-[var(--ok)] tabular-nums">+{child.wordsThisWeek} こ（今週）</p>}
+        {child.wordsThisWeek > 0 && <p className="text-base font-black text-[var(--ok)] tabular-nums">+{child.wordsThisWeek} こ（この1週間）</p>}{/* loop135: かずは きょうまでの 7日（月曜の あさに 先週の ぶんを「今週」と 出して いた）。下の 週の パネルと おなじ ことば */}
         <p className="mt-1 text-xs text-[var(--ink-2)]">
           {child.wordsLearned > 0 ? "クイズやテストで、1回は正解できた単語の数です。" : "レッスンのクイズで正解した単語が、ここに増えていきます。"}
           {child.wordsLearned > 0 && <span className="mt-0.5 block">{recallNoteJa(child.masteryOverall)}</span>}

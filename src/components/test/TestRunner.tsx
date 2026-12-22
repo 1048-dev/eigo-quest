@@ -55,7 +55,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   const [answers, setAnswers] = useState<TestAnswer[]>([]);
   // 改善ループ 4: とちゅうで やめた（読みなおした）テストの「つづきから」。まえは ボスの 29問めでも 1問めに もどった
   const [resume, setResume] = useState<TestResume | null>(null);
-  const [otherChild, setOtherChild] = useState<false | "other" | "login">(false);
+  const [otherChild, setOtherChild] = useState<false | "other" | "login" | "plan">(false);
   const resumeKey = testResumeKey(assessmentId, arenaMode, reviewAlertId);
   const [result, setResult] = useState<TestSubmitResponse | null>(initial?.result ?? null);
   const [submitting, setSubmitting] = useState(initial?.submitting ?? false);
@@ -121,7 +121,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
       .then((r) => {
         if (!r) { setSubmitFailed(true); return; }
         // はじめた 子と ちがう 子が えらばれて いる: きろくして いない。「つづきから」の ために こたえは のこす
-        if (r.data.code === "OTHER_CHILD" || r.data.code === "LOGIN_GONE") { setOtherChild(r.data.code === "LOGIN_GONE" ? "login" : "other"); return; }
+        if (r.data.code === "OTHER_CHILD" || r.data.code === "LOGIN_GONE" || r.data.code === "PLAN_REQUIRED") { setOtherChild(r.data.code === "LOGIN_GONE" ? "login" : r.data.code === "PLAN_REQUIRED" ? "plan" : "other"); return; }
         // 改善ループ 46: さいてん できた ときだけ けす（まえは ことわられても〈合い言葉の 期限など〉ボスの 30問の こたえが きえた）
         if (r.ok && r.data.ok) clearTestResume(s.learnerRef);
         // 改善ループ 26: はじめは 電波が なくても、いま サーバーに 入った → 「のこらないよ」と いわない
@@ -163,7 +163,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   }
   if (!session) return <p className="p-8 text-center">じゅんびちゅう…</p>;
   const kind = session.assessment.kind;
-  if (otherChild) return <OtherChildCard loginGone={otherChild === "login"} />;
+  if (otherChild) return <OtherChildCard loginGone={otherChild === "login"} plan={otherChild === "plan"} />;
 
   if (submitting) return <p className="p-8 text-center text-xl font-black">さいてんちゅう… ✏️</p>;
 

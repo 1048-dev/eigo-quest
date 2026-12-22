@@ -50,6 +50,8 @@ export const META = {
 
 /** loop134: 409 code "LOGIN_GONE"（子で はじめたのに ログインが きれた）の ときに 子どもに 見せる ことば（かなだけ） */
 export const LOGIN_GONE_KID_JA = "ログインが きれたみたい。おうちの ひとに ログインして もらってね。";
+/** loop135: 402 code "PLAN_REQUIRED"（無料体験が おわった・課金 ON の とき）の ことば（かなだけ。/who の 402 と おなじ） */
+export const PLAN_ENDED_KID_JA = "むりょうの きかんが おわったよ。おうちの ひとに みてもらってね。";
 
 const SKILL = z.enum(["SCHOOL_TEST", "PHONICS", "LISTENING", "SPEAKING", "VOCABULARY", "WRITING"]);
 
@@ -129,6 +131,8 @@ const ScoresSchema = z.object({
 });
 export const DashboardResponseSchema = z.object({
   ...META,
+  /** loop135: いま 見せて いる 子の しるし（よみなおしで かわったら 画面は まえの 子の まま） */
+  learnerRef: z.string().optional().catch(undefined),
   user: nullable(UserSummarySchema),
   scores: ScoresSchema.catch({ SCHOOL_TEST: 0, PHONICS: 0, LISTENING: 0, SPEAKING: 0, VOCABULARY: 0, WRITING: 0 }),
   overall: num(0),
@@ -662,7 +666,14 @@ const PasswordInput = z.string().min(AUTH_LIMITS.passwordMin).max(AUTH_LIMITS.pa
   .refine((s) => /[A-Za-z]/.test(s) && /[0-9]/.test(s), { message: "password must contain letters and digits" });
 const PinInput = z.string().regex(/^\d{4}$/);
 const ChildIdInput = z.string().min(1).max(64).regex(/^[A-Za-z0-9_-]+$/);
-const NicknameInput = z.string().trim().min(1).max(AUTH_LIMITS.nicknameMax)
+/**
+ * loop135: 見えない 文字（ゼロ幅・向きを かえる しるし・BOM）を けしてから trim。
+ * まえは "\u200B" だけの 名前が とおり、/who で 名前が からっぽ・U+202E は うしろの 文字を さかさに した。
+ */
+export function cleanNickname(s: string): string {
+  return s.replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/g, "").trim();
+}
+const NicknameInput = z.string().transform(cleanNickname).pipe(z.string().min(1).max(AUTH_LIMITS.nicknameMax))
   // 制御文字・HTML の山かっこは入れない
   .refine((s) => !/[\u0000-\u001f\u007f<>]/.test(s), { message: "invalid characters" });
 const SchoolGradeInput = z.number().int().min(1).max(6);
