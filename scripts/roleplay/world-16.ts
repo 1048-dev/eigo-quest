@@ -589,7 +589,7 @@ export const WORLD_16: LessonRolePlay[] = [
       ["Today is fun, too!", "きょうも たのしい！", "Yes! What a beautiful sunset!", "うん！ ゆうひが きれい！"],
       ["Today was a great day!", "きょうは さいこうの ひ だった！", "I think so, too! The view is amazing!", "わたしも そう おもう！ けしきが すごい！"],
     ]),
-  ], ["Let's make more best days together!", "いっしょに もっと いちばんの ひを つくろうね！"]),
+  ], ["Let's make more great days together!", "いっしょに もっと すてきな ひを つくろうね！"]),
 
   L(475, "riko", [
     T("Let's do a memory interview! I'm the interviewer. Are you ready?", "おもいで インタビューを しよう！ わたしが インタビュアー。じゅんびは いい？", [

@@ -2299,9 +2299,9 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Describe. Tell about something with words. Describe!",
+            "say": "Describe. Tell what something is like, using words. Describe!",
             "subtitleJa": "describe。ことばで せつめいする こと。describe！",
-            "subtitleEn": "Describe. Tell about something with words. Describe!",
+            "subtitleEn": "Describe. Tell what something is like, using words. Describe!",
             "gesture": "open_hands",
             "slide": {
               "title": "Words",
@@ -10800,10 +10800,10 @@
             "slide": {
               "title": "Sounds",
               "items": [
-                "/bɪˈɡɪn/",
-                "/ˈfɪn.ɪʃ/",
-                "/kwɪk/",
-                "/ˈsɪm.pəl/"
+                "begin",
+                "finish",
+                "quick",
+                "simple"
               ],
               "emoji": "🗣️"
             },
@@ -12902,7 +12902,7 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "No, I'm not! Here's a tiny hint. You look at me in the morning."
+                "No, I'm not!"
               ],
               "emoji": "🎉"
             }

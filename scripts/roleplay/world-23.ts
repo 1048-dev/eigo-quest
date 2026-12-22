@@ -691,7 +691,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["Let's keep it somewhere cold.", "どこか さむい ところに おこう。", "Good idea! The fridge is perfect.", "いい かんがえ！ れいぞうこが ぴったり。"],
     ]),
     T("What do you predict?", "どう よそうする？", [
-      ["I predict the Sleeping Seed will wake up.", "ねむる たねは めを さますと よそうするよ。", "I hope so!", "そう だと いいな！"],
+      ["I predict the Sleeping Seed will wake up.", "ねむる たねが めを さますと よそうするよ。", "I hope so!", "そう だと いいな！"],
       ["I think it will wake up in spring!", "はるに めを さますと おもう！", "Spring! I hope so!", "はる！ そう だと いいな！"],
     ]),
     T("It's our last day here. How do you feel?", "ここに いるのも きょうで さいご。どんな きもち？", [

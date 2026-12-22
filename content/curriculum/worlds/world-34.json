@@ -17507,9 +17507,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Tell about your trip, like a travel journal. What did you do, and what was the best part?",
+            "say": "Today's goal. Tell us about your trip, like a travel journal. What did you do, and what was the best part?",
             "subtitleJa": "きょうの ゴール。りょこうきの ように、たびの ことを はなそう。なにを したか、そして いちばん よかったのは なにか。",
-            "subtitleEn": "Today's goal. Tell about your trip, like a travel journal. What did you do, and what was the best part?",
+            "subtitleEn": "Today's goal. Tell us about your trip, like a travel journal. What did you do, and what was the best part?",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -18470,15 +18470,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! Someone asks, Would you mind helping us? You want to help. What do you say? A, Not at all. B, Yes, I mind. Think!",
-            "subtitleJa": "クイズ！ だれかに「てつだって いただけますか？」と きかれたよ。てつだいたい ときは？ A、Not at all。B、Yes, I mind。かんがえて！",
-            "subtitleEn": "Quiz time! Someone asks, Would you mind helping us? You want to help. What do you say? A, Not at all. B, Yes, I mind. Think!",
+            "say": "Quiz time! Someone asks, Would you mind helping us? You want to help. What do you say? A, Not at all. B, Yes, I would. Think!",
+            "subtitleJa": "クイズ！ だれかに「てつだって いただけますか？」と きかれたよ。てつだいたい ときは？ A、Not at all。B、Yes, I would。かんがえて！",
+            "subtitleEn": "Quiz time! Someone asks, Would you mind helping us? You want to help. What do you say? A, Not at all. B, Yes, I would. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
               "items": [
                 "Not at all.",
-                "Yes, I mind."
+                "Yes, I would."
               ],
               "emoji": "❓"
             },

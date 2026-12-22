@@ -2887,9 +2887,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Tell about what you did. Today, I observed a leaf. I used a microscope and a ruler. It was fifteen centimeters long.",
+            "say": "Today's goal. Tell us what you did. Today, I observed a leaf. I used a microscope and a ruler. It was fifteen centimeters long.",
             "subtitleJa": "きょうの ゴール。じぶんが した ことを はなそう。「きょう、はっぱを かんさつしました。けんびきょうと じょうぎを つかいました。15 センチメートルの ながさでした。」",
-            "subtitleEn": "Today's goal. Tell about what you did. Today, I observed a leaf. I used a microscope and a ruler. It was fifteen centimeters long.",
+            "subtitleEn": "Today's goal. Tell us what you did. Today, I observed a leaf. I used a microscope and a ruler. It was fifteen centimeters long.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -18099,7 +18099,7 @@
           },
           {
             "en": "I predict the Sleeping Seed will wake up.",
-            "ja": "ねむる たねは めを さますと よそうするよ。"
+            "ja": "ねむる たねが めを さますと よそうするよ。"
           }
         ],
         "testPoints": [
@@ -18212,7 +18212,7 @@
           {
             "speaker": "Birimo",
             "en": "Let's put it in the fridge. I predict the Sleeping Seed will wake up!",
-            "ja": "れいぞうこに いれよう。ねむる たねは めを さますと よそうするよ！"
+            "ja": "れいぞうこに いれよう。ねむる たねが めを さますと よそうするよ！"
           },
           {
             "speaker": "Ms. Emma",
@@ -18336,7 +18336,7 @@
               "answers": [
                 {
                   "en": "I predict the Sleeping Seed will wake up.",
-                  "ja": "ねむる たねは めを さますと よそうするよ。",
+                  "ja": "ねむる たねが めを さますと よそうするよ。",
                   "reply": {
                     "en": "I hope so!",
                     "ja": "そう だと いいな！"
@@ -18666,7 +18666,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "I predict the Sleeping Seed will wake up.",
-            "subtitleJa": "「ねむる たねは めを さますと よそうするよ。」",
+            "subtitleJa": "「ねむる たねが めを さますと よそうするよ。」",
             "subtitleEn": "I predict the Sleeping Seed will wake up.",
             "gesture": "nod",
             "slide": {
@@ -18721,7 +18721,7 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "If you heat ice, it melts. Paper is made from trees."
+                "Paper is made from trees."
               ],
               "emoji": "🎉"
             }
