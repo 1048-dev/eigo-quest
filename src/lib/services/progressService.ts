@@ -145,10 +145,28 @@ async function touchStreak(tx: Tx, userId: string, today: string): Promise<Rewar
   const u = await tx.user.findUniqueOrThrow({ where: { id: userId } });
   if (u.lastStudyDate === today) return NO_REWARD;
   // loop141: よる 0時を またいだ レッスン（きのうの 日で かぞえる）が、もう きょうの 日に なった れんぞくを もどさない
-  if (u.lastStudyDate && u.lastStudyDate > today) return NO_REWARD;
+  if (u.lastStudyDate && u.lastStudyDate > today) return fillStreakGap(tx, userId, today, u);
   const streak = nextStreak({ streakDays: u.streakDays, lastStudyDate: u.lastStudyDate }, today, daysBetween);
   await tx.user.update({ where: { id: userId }, data: { streakDays: streak, longestStreak: Math.max(u.longestStreak, streak), lastStudyDate: today } });
   return rewardForStreak(streak);
+}
+
+/**
+ * loop150: きのう（today）の ぶんが あとから とどいた（12/31 23:50 に おくれなかった レッスンを、1/1 に テストを して から おくりなおした）。
+ * まえは テストで 1/1 が さきに かぞえられて いて（12/30 → 1/1 で れんぞく 1）、12/31 は なにも しなかった → れんぞく 1 の まま・
+ * 12/31 の 台帳も なく、保護者の 日も 1/1 に なった。lastStudyDate が today の つぎの 日で、today の 台帳が まだ ない とき だけ、
+ * 台帳の 日を さかのぼって れんぞくを たてなおす（へらさない。おためしから ひきついだ 日は 台帳が ない ので すくなめ）
+ */
+async function fillStreakGap(tx: Tx, userId: string, today: string, u: { lastStudyDate: string | null; streakDays: number; longestStreak: number }): Promise<Reward> {
+  if (u.lastStudyDate !== shiftDay(today, 1)) return NO_REWARD;
+  if ((await tx.coinLedger.count({ where: { userId, refType: "streak", refId: today } })) > 0) return NO_REWARD;
+  const rows = await tx.coinLedger.findMany({ where: { userId, refType: "streak", refId: { gte: shiftDay(today, -400), lt: today } }, select: { refId: true } });
+  const days = new Set(rows.map((r) => r.refId));
+  let run = 0;
+  for (let d = shiftDay(today, -1); days.has(d); d = shiftDay(d, -1)) run++;
+  const streak = Math.max(u.streakDays, run + 2);
+  await tx.user.update({ where: { id: userId }, data: { streakDays: streak, longestStreak: Math.max(u.longestStreak, streak) } });
+  return rewardForStreak(run + 1);
 }
 
 // ---------------------------------------------------------------------------
@@ -190,7 +208,11 @@ const LEGACY_LESSON_RETRY_MS = 6 * 3600_000;
 export async function trustedFinishMs(userId: string, lessonNo: number, now: Date, sinceStartMs?: number, sinceFinishMs?: number): Promise<number | undefined> {
   if (sinceFinishMs == null || !Number.isFinite(sinceFinishMs) || sinceFinishMs <= 0 || sinceFinishMs > RETRY_FINISH_MAX_MS) return undefined;
   if (sinceStartMs != null && sinceStartMs < sinceFinishMs) return undefined;
-  const n = await prisma.lessonStepReach.count({ where: { userId, lessonNo, reachedAt: { lte: new Date(now.getTime() - sinceFinishMs + 60_000) } } }).catch(() => 0);
+  // loop150: まだ クリアして いない レッスンは、この 回（sinceStartMs）の あいだに ひらいた きろく だけ（まえは 1週間 まえに 1回 ひらいた
+  // だけの レッスンを いま おわって「26時間 まえ」と おくると きのうで かぞえ、1日の 回数・れんぞくを ごまかせた）
+  const done = sinceStartMs != null && (await prisma.lessonProgress.count({ where: { userId, lessonNo, status: "COMPLETED" } }).catch(() => 1)) > 0;
+  const from = sinceStartMs != null && !done ? { gte: new Date(now.getTime() - sinceStartMs - 60_000) } : {};
+  const n = await prisma.lessonStepReach.count({ where: { userId, lessonNo, reachedAt: { ...from, lte: new Date(now.getTime() - sinceFinishMs + 60_000) } } }).catch(() => 0);
   return n > 0 ? sinceFinishMs : undefined;
 }
 
@@ -215,7 +237,7 @@ export async function sittingDay(userId: string, now: Date): Promise<string> {
     where: { userId, status: "COMPLETED", completedAt: { gte: new Date(now.getTime() - MIDNIGHT_LESSON_MS), lte: now } },
     orderBy: { completedAt: "desc" }, select: { completedAt: true, completedOn: true },
   }).catch(() => null);
-  if (last?.completedAt && last.completedOn && last.completedOn < today && localDate(last.completedAt) === today) return last.completedOn;
+  if (last?.completedAt && last.completedOn && last.completedOn < today && localDate(last.completedAt) === today && finishedJustAfterMidnight(last.completedAt, last.completedOn)) return last.completedOn; // loop150: つぎの 日に おくりなおした レッスン（12/31 を 1/1 8:00）の あとの テストは きょう
   // loop148: おさらい（クリアずみの レッスンを もういちど）は completedAt が かわらない ので 上では わからない。23:40〜0:10 の おさらい
   // （12/31 で かぞえた）の あと 0:15 の テストが 1/1 に なり、1回 すわった だけで れんぞくが 2日 ふえた →
   // きょう（0時の あと）に レッスンの こたえが 入って いて、れんぞくの さいごの 日が まだ きのう ＝ その レッスンは きのうで かぞえた
@@ -511,7 +533,11 @@ export async function getOrCreateTreasureAlert(userId: string, now = new Date(),
     return todays.status === "OFFERED" || todays.status === "ACCEPTED" ? { show: true, alert: todays, messageJa: alertMessage(todays.lessonNo) } : { show: false };
   }
   const [memories, { completedLessons }] = await Promise.all([loadMemories(userId), loadProgress(userId)]);
-  const current = Math.max(0, ...completedLessons.keys()) + 1;
+  // loop150: のぞくのは きのう・きょう した いちばん さきの レッスン だけ。まえは いつも さいごに クリアした レッスンを のぞき、
+  // L1200 を おえた 子（ほかに すすむ レッスンが ない）や 2週間 やすんだ 子の さいごの レッスンが ずっと おたからに 出なかった
+  const yesterday = shiftDay(today, -1);
+  const recent = [...completedLessons].filter(([, d]) => d >= yesterday).map(([n]) => n);
+  const current = recent.length > 0 ? Math.max(...recent) + 1 : Math.max(0, ...completedLessons.keys()) + 2;
   const candidates = findForgettingLessons(ALL_ITEMS, memories, current, now);
   const decision = decideTreasureAlert({ candidates, alreadyOfferedToday: false, rng: rng ?? dayRng(hashSeed(`treasure:${userId}:${today}`)) });
   if (!decision.show || !decision.candidate) return { show: false };
@@ -600,16 +626,18 @@ export async function loadLessonDays(userId: string, from: string, to: string): 
 }
 
 /** loop149: さいごの ボスに ごうかく したか（レッスンが ぜんぶ おわった 子 だけ 読む。読めない ときは した ことに する） */
-export async function finalBossPassed(userId: string, lessonsDone: number): Promise<boolean> {
+export async function finalBossPassed(userId: string, lessonsDone: number, asOf?: string): Promise<boolean> {
   if (lessonsDone < TOTAL_LESSONS) return true;
-  return prisma.testAttempt.count({ where: { userId, assessmentId: `boss-1-${TOTAL_LESSONS}`, passed: true, source: "NORMAL" } }).then((n) => n > 0, () => true);
+  // loop150: すぎた 月の レポート（asOf ＝ 月末）は その 日 までの ごうかく だけ（12/5 の ごうかくが 11月の コメントに 出た）
+  return prisma.testAttempt.count({ where: { userId, assessmentId: `boss-1-${TOTAL_LESSONS}`, passed: true, source: "NORMAL", ...(asOf ? { takenOn: { lte: asOf } } : {}) } }).then((n) => n > 0, () => true);
 }
 
 /** loop149: 1回の レッスンの おくり（時刻 at）を かぞえた 日。台帳が ない（古い・ひきついだ）ときは 時計の 日 */
 export function countedDay(at: Date, ledger: { refId: string | null; createdAt: Date }[]): string {
   const d = localDate(at);
   const t = at.getTime();
-  const exact = ledger.find((l) => l.refId && Math.abs(l.createdAt.getTime() - t) <= 60_000);
+  // loop150: その 日か まえの 日の 台帳 だけ（12/31 23:59:40 の 2回めの レッスンを 1/1 0:00:30 の 台帳で 1/1 に しない）
+  const exact = ledger.find((l) => l.refId && (l.refId === d || l.refId === shiftDay(d, -1)) && Math.abs(l.createdAt.getTime() - t) <= 60_000);
   if (exact?.refId) return exact.refId;
   // その 日が もう かぞえて あった（その 日の さいしょの おくりでは ない）
   if (ledger.some((l) => l.refId === d && l.createdAt.getTime() <= t + 60_000)) return d;

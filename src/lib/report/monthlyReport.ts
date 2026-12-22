@@ -187,7 +187,7 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
 
   const lessonDays = [...completedLessons.values()].filter((d) => inMonth(d, month));
   const monthAttempts = attempts.filter((a) => inMonth(a.takenOn, month));
-  const studyDays = new Set([...lessonDays, ...monthAttempts.map((a) => a.takenOn), ...[...(input.lessonDays ?? [])].filter((d) => inMonth(d, month))]);
+  const studyDays = new Set([...lessonDays, ...monthAttempts.filter(attemptCountsForStreak).map((a) => a.takenOn), ...[...(input.lessonDays ?? [])].filter((d) => inMonth(d, month))]);
 
   const lessonsDone = completedLessons.size;
   const untried = new Set(mastery.untried ?? []);

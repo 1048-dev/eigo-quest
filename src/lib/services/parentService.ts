@@ -288,7 +288,7 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
       // FINAL 7: この1週間と 前の 1週間の テスト（ふくしゅう・アリーナ・お宝 ふくむ）
       prisma.testAttempt.findMany({
         where: { userId: c.id, takenOn: { gte: shiftDay(today, -(WEEK_DAYS * 2 - 1)), lte: today } },
-        select: { assessmentId: true, passed: true, takenOn: true },
+        select: { assessmentId: true, passed: true, takenOn: true, source: true, score: true },
       }),
       loadLessonDays(c.id, shiftDay(today, -(WEEK_DAYS - 1)), today),
     ]);

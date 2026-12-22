@@ -147,6 +147,7 @@ label{display:block;font-weight:600;margin-bottom:6px}
 input{box-sizing:border-box;width:100%;font-size:1rem;padding:10px 12px;border:1px solid #cbd5e1;border-radius:10px}
 button{margin-top:16px;width:100%;font-size:1rem;padding:12px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-weight:700;cursor:pointer}
 .err{color:#b91c1c;font-weight:600}
+.kid{font-size:.95rem;color:#475569}
 .guide{margin:18px 0 0;text-align:center;font-size:.95rem}
 .guide a{color:#2563eb;font-weight:700}
 .line{background:#fef3c7;border-radius:10px;padding:10px 12px;font-size:.95rem}
@@ -157,6 +158,7 @@ button{margin-top:16px;width:100%;font-size:1rem;padding:12px;border:0;border-ra
 <main>
 <h1>試験公開中です</h1>
 <p>試験公開中です。合い言葉を入力してください。</p>
+<p class="kid">おうちの ひとに あいことばを いれて もらってね。</p>
 ${line}${message}
 <form method="post" action="${GATE_LOGIN_PATH}">
 <input type="hidden" name="next" value="${escapeHtml(nextPath)}">

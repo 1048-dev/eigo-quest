@@ -8,6 +8,7 @@
  */
 import { getAssessment, getLesson, TOTAL_LESSONS } from "@/lib/curriculum";
 import type { LessonDef } from "@/lib/domain/types";
+import { attemptCountsForStreak } from "@/lib/domain/coins";
 
 export const WEEK_DAYS = 7;
 /** 一覧に 出す レッスンの 上限（それより 多い 週は「ほか N回」） */
@@ -65,7 +66,7 @@ export interface StuckTest {
 const STUCK_FAILS = 2;
 
 /** attempts（直近 2週間）から、つぎの レッスンを とめて いる テストを さがす。合格ずみ・さきへ 進んだ テストは 出さない */
-export function stuckTest(completed: ReadonlyMap<number, string>, attempts: readonly { passed: boolean; assessmentId: string }[]): StuckTest | null {
+export function stuckTest(completed: ReadonlyMap<number, string>, attempts: readonly { passed: boolean; assessmentId: string }[], finalBossPassed = false): StuckTest | null {
   const fails = new Map<string, number>();
   for (const a of attempts) if (!a.passed) fails.set(a.assessmentId, (fails.get(a.assessmentId) ?? 0) + 1);
   for (const a of attempts) if (a.passed) fails.delete(a.assessmentId);
@@ -75,6 +76,8 @@ export function stuckTest(completed: ReadonlyMap<number, string>, attempts: read
     if (n < STUCK_FAILS || !t || (t.kind !== "MINI" && t.kind !== "BOSS")) continue;
     // loop149: さいごの ボス（ひらく レッスンが ない）も（ごうかくした テストは 上で のぞいて ある）
     if (t.unlocksLesson != null && completed.has(t.unlocksLesson)) continue;
+    // loop150: 3週間 まえに ごうかくした さいごの ボスを もういちど して おちた だけ（2週間の attempts には ごうかくが ない）
+    if (t.unlocksLesson == null && finalBossPassed) continue;
     if (!out || t.rangeEnd > out.end) out = { kind: t.kind, start: t.rangeStart, end: t.rangeEnd, fails: n };
   }
   return out;
@@ -167,7 +170,7 @@ export function upcomingTopics(completed: ReadonlyMap<number, string>, total = T
 }
 
 /** loop149: レッスンは ぜんぶ おわり、さいごの ボスが まだ */
-export const FINAL_BOSS_AHEAD_JA = "すべてのレッスンを終えました。あとは最後のボステスト（これまでの まとめ）だけです。合格すると 復習アリーナが ひらきます。";
+export const FINAL_BOSS_AHEAD_JA = "すべてのレッスンを終えました。あとは最後のボステスト（これまでの まとめ）だけです。合格すると 最後の 復習アリーナ（1〜1200）も ひらきます。";
 
 export function weeklyCommentJa(d: Pick<WeeklyDigest, "lessonsThisWeek" | "lessonsLastWeek" | "studyDaysThisWeek">, lessonsDone: number, total = TOTAL_LESSONS, finalBossPassed = true): string {
   // loop149: さいごの ボスの まえに「復習アリーナで」と 出して いた（アリーナは ボスの あとに ひらく）
@@ -189,7 +192,7 @@ export function weeklyCommentJa(d: Pick<WeeklyDigest, "lessonsThisWeek" | "lesso
 
 export function buildWeeklyDigest(input: {
   completedLessons: ReadonlyMap<number, string>;
-  attempts: readonly { passed: boolean; takenOn: string; assessmentId: string }[];
+  attempts: readonly { passed: boolean; takenOn: string; assessmentId: string; source?: string | null; score?: number | null }[];
   /** 改善ループ 59: レッスンを した 日（クリアずみの レッスンの おさらいも） */
   lessonDays?: ReadonlySet<string>;
   today: string;
@@ -215,6 +218,8 @@ export function buildWeeklyDigest(input: {
   }
   const weekAttempts = attempts.filter((a) => inWeek(a.takenOn));
   for (const a of weekAttempts) testCount.set(a.takenOn, (testCount.get(a.takenOn) ?? 0) + 1);
+  // loop150: べんきょうした 日は れんぞくと おなじ きまり（てきとうに おした アリーナ・おちた おたからは 入れない）
+  const studyTestDays = new Set(weekAttempts.filter(attemptCountsForStreak).map((a) => a.takenOn));
 
   const days = Array.from({ length: WEEK_DAYS }, (_, i) => {
     const date = shiftDay(start, i);
@@ -232,7 +237,7 @@ export function buildWeeklyDigest(input: {
   const base = {
     lessonsThisWeek: thisWeek.length,
     lessonsLastWeek,
-    studyDaysThisWeek: days.filter((d) => d.lessons > 0 || d.tests > 0 || d.review).length,
+    studyDaysThisWeek: days.filter((d) => d.lessons > 0 || studyTestDays.has(d.date) || d.review).length,
   };
   return {
     days,
@@ -242,6 +247,6 @@ export function buildWeeklyDigest(input: {
     learnedMore: Math.max(0, thisWeek.length - learned.length),
     upcoming: upcomingTopics(completedLessons),
     commentJa: weeklyCommentJa(base, completedLessons.size, TOTAL_LESSONS, input.finalBossPassed ?? true),
-    stuck: stuckTest(completedLessons, attempts),
+    stuck: stuckTest(completedLessons, attempts, input.finalBossPassed === true),
   };
 }

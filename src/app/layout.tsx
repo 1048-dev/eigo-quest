@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title: "英語クエスト",
   description: "ハルたちと毎日30分のえいご大冒険",
   // 改善ループ 25: ホーム画面の アイコンの 名まえ。capable は つけない（iPhone の ホーム画面の アプリでは マイクの 聞きとりが つかえない → Safari で ひらく ほうが よい）
-  appleWebApp: { capable: false, title: "英語クエスト" },
+  appleWebApp: { capable: false, title: "えいごクエスト" }, // loop150: アイコンの 名まえは かな
 };
 /** 上の バーの 色（Android の Chrome・ホーム画面の アプリ） */
 export const viewport: Viewport = { themeColor: "#0e2020" };

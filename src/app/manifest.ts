@@ -11,7 +11,8 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
     name: "英語クエスト",
-    short_name: "英語クエスト",
+    // loop150: ホーム画面の アイコンの 下の 名まえは かな（1・2年の 子が タップする。アプリの 中の /welcome・/who・/map も「えいごクエスト」）
+    short_name: "えいごクエスト",
     description: "ハルたちと毎日30分のえいご大冒険",
     lang: "ja",
     start_url: "/",
