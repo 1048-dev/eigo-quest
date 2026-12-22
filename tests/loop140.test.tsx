@@ -160,6 +160,6 @@ describe("loop140 そのほか", () => {
     expect(g).toContain("stale.current = true; setMsg(LOST_REPLY_JA)");
     expect(g).toContain('document.addEventListener("visibilitychange", h);');
     // loop142: next/dynamic を やめ、カードの「もういちど」で ページを 読みなおさず また よむ
-    expect(src("src/components/lesson/LessonPlayer.tsx")).toContain("if (failed) return <ConversationUnavailable onDone={props.onDone} onRetry={() => setTryNo((n) => n + 1)} />;");
+    expect(src("src/components/lesson/LessonPlayer.tsx")).toContain("if (failed) return <ConversationUnavailable onDone={props.onDone} onRetry={() => { manual.current = true; setTryNo((n) => n + 1); }} />;"); // loop144: 読みなおしは「もういちど」だけ
   });
 });
