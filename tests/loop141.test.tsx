@@ -134,7 +134,7 @@ describe("loop141 休んだ 子・夜の 0時", () => {
     expect(lessonStudyDay(now, MIDNIGHT_LESSON_MS + 1)).toBe("2027-01-01");
     expect(lessonStudyDay(now)).toBe("2027-01-01");
     const ps = src("src/lib/services/progressService.ts");
-    expect(ps).toContain("const today = lessonStudyDay(now, input.sinceStartMs);");
+    expect(ps).toContain("const today = input.retry ? retryStudyDay(now, input.sinceStartMs, input.sinceFinishMs) : lessonStudyDay(now, input.sinceStartMs);"); // loop148
     expect(ps).toContain("if (u.lastStudyDate && u.lastStudyDate > today) return NO_REWARD;");
   });
 

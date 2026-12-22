@@ -103,7 +103,7 @@ describe("3・4. /who の ?next= と えらんだ 子", () => {
 
 describe("5. AI の 日本語（学年が わからない 子）", () => {
   it("L400 までは かなの きまり（LessonPlayer と おなじ）", () => {
-    expect(src("src/components/lesson/ConversationStep.tsx")).toContain("const aiKana = kanaMode.kana || (!variant.endpoint && (kanaMode.schoolGrade ?? null) === null && lessonNo <= KANA_MAX_LESSON);");
+    expect(src("src/components/lesson/ConversationStep.tsx")).toContain("const kanaNow = kanaMode.kana || (!variant.endpoint && (kanaMode.schoolGrade ?? null) === null && lessonNo <= KANA_MAX_LESSON);"); // loop148: kanaNow → aiKana
   });
 });
 

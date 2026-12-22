@@ -96,7 +96,7 @@ describe("6. テストの ポイントの 漢字", () => {
     expect(aiJaForChild("複数形の つづり", false, 6, new Date("2026-05-10T03:00:00Z"))).toBe("複数形の つづり");
     expect(aiJaForChild("複数形の つづり", true, 2)).toBeUndefined();
     const s = src("src/components/lesson/LessonSteps.tsx");
-    expect(s).toContain("const points = testPoints.filter(");
+    expect(s).toContain("const points = testPoints.map((t) => gradeJa(t)).filter("); // loop148: よみに してから
     expect(s).toContain("points.length > 0 && <ul");
   });
 });

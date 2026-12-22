@@ -47,7 +47,8 @@ describe("2. 「だれが あそぶ？」は 家族 ぜんたい", () => {
     expect(s).toMatch(/export const WHO_PATH = "\/who"/);
     expect(s).toMatch(/family \? "\/api\/kana-mode\?scope=family" : "\/api\/kana-mode"/);
     expect(s).toMatch(/if \(!family\) store\(next\)/);
-    expect(s).toMatch(/if \(path === WHO_PATH\) \{ setValue\(\(prev\) => \(sameValue\(prev, DEFAULT\) \? prev : DEFAULT\)\); return; \}/);
+    // loop148: のこした 値も けす
+    expect(s).toMatch(/if \(path === WHO_PATH\) \{\n\s+try \{ window\.localStorage\.removeItem\(STORE_KEY\); \} catch \{[^}]*\}\n\s+setValue\(\(prev\) => \(sameValue\(prev, DEFAULT\) \? prev : DEFAULT\)\);\n\s+return;\n\s+\}/);
   });
 });
 

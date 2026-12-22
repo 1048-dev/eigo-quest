@@ -177,7 +177,8 @@ describe("とちゅうで 電波が なくなった テスト（run10 P4 で 見
     expect(await prefetchOfflineTest("nope")).toBe(false);
     const src = readFileSync(path.join(ROOT, "src/components/test/TestRunner.tsx"), "utf8");
     expect(src).toMatch(/void prefetchOfflineTest\(assessmentId\)/);
-    expect(src).toMatch(/\.catch\(\(\) => setSubmitFailed\(true\)\)/);
+    // loop148: lookback-missing の ときは「さいてんだけ」を 出さない しらせも
+    expect(src).toMatch(/\.catch\(\(e: unknown\) => \{ setSubmitFailed\(true\);/);
   });
 });
 

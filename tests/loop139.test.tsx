@@ -66,7 +66,7 @@ describe("1・2年（かなモード）の クイズの 文字", () => {
 
 describe("1・2年（かなモード）の かいわ・テスト・まとめ・おとで えらぼう（ソース）", () => {
   it("台本の 返事も contentJaForChild", () => {
-    expect(src("src/components/lesson/ConversationStep.tsx")).toMatch(/reply\.source === "ai" \? aiJaForChild\(t, aiKana, kanaMode\.schoolGrade\) : contentJaForChild\(t, kanaMode\.kana\) \|\| undefined/);
+    expect(src("src/components/lesson/ConversationStep.tsx")).toMatch(/reply\.source === "ai" \? aiJaForChild\(t \? gradeJa\(t\) : t, aiKana, kanaMode\.schoolGrade\) : contentJaForChild\(t, kanaMode\.kana\) \|\| undefined/); // loop148
   });
   it("テストの かいせつ・こたえ・れんしゅう", () => {
     const t = src("src/components/test/TestRunner.tsx");

@@ -81,8 +81,8 @@ describe("6. 書く 問題の AI の ことば", () => {
     expect(writtenFeedbackForChild({ verdict: "PASS", feedbackJa: "" }, true, 1)).toBe("");
   });
   it("レッスン・テストの 画面で つかう", () => {
-    expect(src("src/components/lesson/LessonSteps.tsx")).toContain("writtenFeedbackForChild(res, kanaMode.kana, kanaMode.schoolGrade)");
-    expect(src("src/components/test/TestRunner.tsx")).toContain("writtenFeedbackForChild(f, kanaMode.kana, kanaMode.schoolGrade)");
+    expect(src("src/components/lesson/LessonSteps.tsx")).toContain("writtenFeedbackForChild(res, kanaMode.kana, kanaMode.schoolGrade, undefined, gradeJa)");
+    expect(src("src/components/test/TestRunner.tsx")).toContain("writtenFeedbackForChild(f, kanaMode.kana, kanaMode.schoolGrade, undefined, gradeJa)");
   });
 });
 
