@@ -1,6 +1,6 @@
 import { requireParent } from "@/lib/auth";
 import { authFail, authOk, parseBody, tooManyAttempts, withAuthApi, WRONG_PASSWORD_JA } from "@/lib/auth/api";
-import { reauthLimiter } from "@/lib/auth/rateLimit";
+import { pinDayLimiter, pinLimiter, reauthLimiter } from "@/lib/auth/rateLimit";
 import { isLineReauthFresh } from "@/lib/auth/session";
 import { isLineLoginConfigured } from "@/lib/auth/line";
 import { ResetPinRequestSchema } from "@/lib/api/contracts";
@@ -45,5 +45,8 @@ export const POST = withAuthApi("reset-pin", async (req) => {
     );
   }
   await resetParentPin(ctx.parent.id, ctx.session.id, newPin);
+  // 本人確認ずみの あたらしい暗証番号: きょうだいが まちがえて ためた 回数（15分・24時間）を けす（けさないと 正しい 新しい暗証番号でも「回数が多すぎ」）
+  await pinLimiter.reset(`pin:${ctx.parent.id}`);
+  await pinDayLimiter.reset(`pin:${ctx.parent.id}`);
   return authOk({ messageJa: "新しい暗証番号を設定しました。" });
 });

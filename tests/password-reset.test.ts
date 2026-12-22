@@ -97,13 +97,15 @@ async function forgotFor(email: string, headers: Record<string, string> = {}) {
 
 /** モックの LINE（line-login.test と同じ形） */
 let lineSub = LINE_A;
+/** LINE で さいごに ログインした 時刻（秒）。null = いま */
+let lineAuthTime: number | null = null;
 const fetchMock = vi.fn(async (input: RequestInfo | URL, init?: RequestInit) => {
   const url = String(input);
   const body = new URLSearchParams(String(init?.body ?? ""));
   if (url === L.LINE_TOKEN_URL) return Response.json({ id_token: "fake.id.token" });
   if (url === L.LINE_VERIFY_URL) {
     const now = Math.floor(Date.now() / 1000);
-    return Response.json({ iss: L.LINE_ISSUER, sub: lineSub, aud: LINE_ENV.LINE_LOGIN_CHANNEL_ID, exp: now + 3600, iat: now, nonce: body.get("nonce"), name: "ママ" });
+    return Response.json({ iss: L.LINE_ISSUER, sub: lineSub, aud: LINE_ENV.LINE_LOGIN_CHANNEL_ID, exp: now + 3600, iat: now, auth_time: lineAuthTime ?? now, nonce: body.get("nonce"), name: "ママ" });
   }
   return new Response("not found", { status: 404 });
 });
@@ -133,6 +135,7 @@ beforeEach(() => {
   vi.stubEnv("MAIL_OUTBOX_DIR", OUTBOX);
   vi.stubEnv("APP_BASE_URL", BASE);
   for (const [k, v] of Object.entries(LINE_ENV)) vi.stubEnv(k, v);
+  lineAuthTime = null;
   lineSub = LINE_A;
   vi.stubGlobal("fetch", fetchMock);
   vi.spyOn(console, "log").mockImplementation(() => {});
@@ -432,6 +435,36 @@ describe("暗証番号を忘れた", () => {
     expect((await call(me.GET, "GET")).body.pinUnlocked).toBe(true);
     // しるしは 1回で消える
     expect((await call(resetPin.POST, "POST", { newPin: "8888" })).body.code).toBe("REAUTH_REQUIRED");
+  });
+
+  it("ループ 130: 自動ログイン（まえの LINE ログインの まま）では 本人確認に ならない・LINE へは 自動ログインなしで 行く", async () => {
+    await lineOnlyParent();
+    db.table("session")[0].pinVerifiedAt = null;
+    lineAuthTime = Math.floor(Date.now() / 1000) - 3 * 24 * 3600; // 3日まえに ログインした LINE（家族の スマホ）
+    const { start, cb } = await lineFlow("reauth");
+    const loc = new URL(start.path, "https://access.line.me");
+    expect(loc.searchParams.get("disable_auto_login")).toBe("true");
+    expect(loc.searchParams.get("disable_ios_auto_login")).toBe("true");
+    expect(loc.searchParams.get("max_age")).toBe(String(L.REAUTH_MAX_AGE_SEC));
+    expect(loc.searchParams.get("bot_prompt")).toBeNull();
+    expect(cb!.path).toBe("/forgot-pin?line=reauth_stale");
+    expect(db.table("session")[0].lineReauthAt ?? null).toBeNull();
+    expect((await call(resetPin.POST, "POST", { newPin: "7777" })).body.code).toBe("REAUTH_REQUIRED");
+    // ふつうの LINE ログインは いままでどおり（auth_time を 見ない・友だち追加の さそい）
+    jar.clear();
+    const login = await lineFlow("login");
+    expect(new URL(login.start.path, "https://access.line.me").searchParams.get("bot_prompt")).toBe("aggressive");
+  });
+
+  it("ループ 130: 暗証番号を まちがえすぎた あとでも、リセットした 新しい暗証番号は すぐ つかえる", async () => {
+    await lineOnlyParent();
+    db.table("session")[0].pinVerifiedAt = null;
+    for (let i = 0; i < 5; i++) await call(verifyPin.POST, "POST", { pin: "0000" });
+    expect((await call(verifyPin.POST, "POST", { pin: "4321" })).status).toBe(429);
+    await lineFlow("reauth");
+    expect((await call(resetPin.POST, "POST", { newPin: "7777" })).status).toBe(200);
+    db.table("session")[0].pinVerifiedAt = null;
+    expect((await call(verifyPin.POST, "POST", { pin: "7777" })).status).toBe(200);
   });
 
   it("LINE の本人確認から 10分すぎたら だめ", async () => {

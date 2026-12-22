@@ -160,6 +160,9 @@ export async function takeOAuthCookie(): Promise<LineOAuthState | null> {
   }
 }
 
+/** 「暗証番号を忘れた」の LINE 本人確認: この秒数より前の ログインは 認めない */
+export const REAUTH_MAX_AGE_SEC = 120;
+
 export function authorizeUrl(cfg: LineConfig, s: LineOAuthState): string {
   const u = new URL(LINE_AUTHORIZE_URL);
   u.searchParams.set("response_type", "code");
@@ -170,8 +173,18 @@ export function authorizeUrl(cfg: LineConfig, s: LineOAuthState): string {
   u.searchParams.set("nonce", s.nonce);
   u.searchParams.set("code_challenge", codeChallenge(s.codeVerifier));
   u.searchParams.set("code_challenge_method", "S256");
-  // ログインのついでに 公式アカウント（月ごとのレポートを送る）を友だち追加してもらう
-  u.searchParams.set("bot_prompt", "aggressive");
+  if (s.mode === "reauth") {
+    // 「暗証番号を忘れた」の本人確認: 家族で使う スマホでは 保護者の LINE が ログインしたまま のことが多く、
+    // 自動ログインだと 子どもでも「確認」が終わってしまう → LINE のログイン画面（メール・パスワード／QR）を必ず出す。
+    // max_age で「いま ログインした」ことを ID トークンの auth_time に入れてもらい、コールバックで確かめる。
+    u.searchParams.set("disable_auto_login", "true");
+    u.searchParams.set("disable_ios_auto_login", "true");
+    u.searchParams.set("prompt", "consent");
+    u.searchParams.set("max_age", String(REAUTH_MAX_AGE_SEC));
+  } else {
+    // ログインのついでに 公式アカウント（月ごとのレポートを送る）を友だち追加してもらう
+    u.searchParams.set("bot_prompt", "aggressive");
+  }
   return u.toString();
 }
 
@@ -183,6 +196,7 @@ export type LineFailReason =
   | "TOKEN_EXCHANGE_FAILED"
   | "NONCE_MISMATCH"
   | "TOKEN_EXPIRED"
+  | "REAUTH_STALE" // 暗証番号を忘れた: いま ログインしなおして いない（自動ログイン）
   | "INVALID_TOKEN";
 
 export class LineAuthError extends Error {
@@ -195,6 +209,8 @@ export class LineAuthError extends Error {
 export interface LineIdentity {
   lineUserId: string;
   displayName: string | null;
+  /** LINE で さいごに ログインした 時刻（秒）。max_age を つけたときだけ 入る */
+  authTime?: number | null;
 }
 
 type Fetch = typeof fetch;
@@ -272,7 +288,8 @@ export async function verifyIdToken(cfg: LineConfig, idToken: string, nonce: str
   const sub = p.sub;
   if (typeof sub !== "string" || !/^U[0-9a-f]{32}$/i.test(sub)) throw new LineAuthError("INVALID_TOKEN");
   const name = typeof p.name === "string" ? p.name.replace(/[\u0000-\u001f\u007f]/g, "").trim().slice(0, 100) : "";
-  return { lineUserId: sub, displayName: name || null };
+  const authTime = typeof p.auth_time === "number" && Number.isFinite(p.auth_time) ? p.auth_time : null;
+  return { lineUserId: sub, displayName: name || null, authTime };
 }
 
 /** コールバックの検証をまとめて行う */
@@ -286,6 +303,14 @@ export async function completeLineLogin(
   const oauth = checkState(saved, query.state, now);
   const idToken = await exchangeCode(cfg, query.code ?? "", oauth.codeVerifier, fetchImpl);
   const identity = await verifyIdToken(cfg, idToken, oauth.nonce, fetchImpl, now);
+  // 本人確認（reauth）は この ながれの 中で ログインした ときだけ。auth_time が ない・古い（自動ログイン・まえの ログインの まま）は 受けつけない
+  if (oauth.mode === "reauth") {
+    const at = identity.authTime;
+    const flowStartMs = oauth.expiresAt - LINE_OAUTH_TTL_MS;
+    if (typeof at !== "number" || at * 1000 < flowStartMs - REAUTH_MAX_AGE_SEC * 1000) {
+      throw new LineAuthError("REAUTH_STALE");
+    }
+  }
   return { oauth, identity };
 }
 
@@ -314,5 +339,6 @@ export const LINE_REASON_QUERY: Record<LineFailReason, string> = {
   TOKEN_EXCHANGE_FAILED: "error",
   NONCE_MISMATCH: "nonce",
   TOKEN_EXPIRED: "expired",
+  REAUTH_STALE: "reauth_stale",
   INVALID_TOKEN: "error",
 };

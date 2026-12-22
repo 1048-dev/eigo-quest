@@ -21,6 +21,7 @@ const MESSAGES: Record<string, LineNotice> = {
   has_other_line: { kind: "error", text: "すでに別の LINE アカウントと連携しています。先に連携を解除してください。" },
   reauth_ok: { kind: "ok", text: "LINE で本人確認ができました。10分以内に新しい暗証番号を決めてください。" },
   reauth_mismatch: { kind: "error", text: "このアカウントと連携している LINE アカウントと違うため、本人確認ができませんでした。連携している LINE アカウントでお試しください。" },
+  reauth_stale: { kind: "error", text: "本人確認のため、LINE のログイン画面で メールアドレスとパスワード（または QR コード）で ログインしなおしてください。もう一度「LINEで本人確認する」からお試しください。" },
   reauth_not_linked: { kind: "error", text: "このアカウントは LINE と連携していません。アカウントのパスワードで本人確認してください。" },
   rate_limited: { kind: "error", text: "登録の回数が多すぎます。しばらく待ってからもう一度お試しください。" },
 };
