@@ -68,7 +68,12 @@ export function scaledScores(stage: number, s: SkillScores): SkillScores & { tot
   };
 }
 
-export function growthBetween(prev: Pick<YearlyResult, "takenOn" | "stage" | "band" | "scaled">, cur: Pick<YearlyResult, "band" | "scaled">): YearlyGrowth {
+/**
+ * loop155: ステージが さがった（ループ 154 で 1・2年の 子は L420 を こえても ステージ1）ときは くらべない（null）。
+ * まえは ステージ2 の 150〜 と ステージ1 の 〜200 を くらべて 大きな マイナスを 出して いた
+ */
+export function growthBetween(prev: Pick<YearlyResult, "takenOn" | "stage" | "band" | "scaled">, cur: Pick<YearlyResult, "band" | "scaled"> & { stage?: number }): YearlyGrowth | null {
+  if (typeof cur.stage === "number" && cur.stage < prev.stage) return null;
   const d = (k: keyof YearlyResult["scaled"]) => cur.scaled[k] - prev.scaled[k];
   return {
     previousTakenOn: prev.takenOn,

@@ -554,7 +554,7 @@ export function yearlyCases(test: YearlyTest): RenderCase[] {
   };
   const result = buildResult(test, sanitizeAnswers(test, sample), "2026-11-27");
   const prev = buildResult(test, sanitizeAnswers(test, { choices: {}, speaking: {}, writingText: "", writingWords: [] }), "2025-11-20");
-  const growth = growthBetween(prev, result);
+  const growth = growthBetween(prev, result)!;
   const summary = (r: typeof result, id: string) => ({ id, stage: r.stage, takenOn: r.takenOn, scores: r.scores, total: r.total, band: r.band, scaled: r.scaled, gradedBy: r.gradedBy });
   const out: RenderCase[] = [
     { where: `${Y} はじめに`, el: <YearlyView state={state} test={test} />, expect: ["年に1回の 力だめし", test.titleJa, test.levelJa, `${test.listening.length}もん`, `${test.reading.length}もん`, "はじめる ▶", "おためしでは 1 かいだけ 受けられるよ。"] },

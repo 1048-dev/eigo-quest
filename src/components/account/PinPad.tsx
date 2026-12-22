@@ -101,6 +101,8 @@ export function PinDialog({ open, onClose, onUnlocked, onNotLoggedIn }: { open: 
     <div className="fixed inset-0 z-50 grid place-items-center bg-black/70 p-4 backdrop-blur-sm" onClick={onClose}>
       <div role="dialog" aria-modal="true" aria-labelledby="pin-title" className="card rpg-rivets w-full max-w-sm p-5" onClick={(e) => e.stopPropagation()}>
         <h2 id="pin-title" className="rpg-title text-center text-lg">おうちの方の 暗証番号</h2>
+        {/* loop155: 1・2年の 子が おしても よめる ひとこと（ゲートの 画面・ごいけんの まどと おなじ） */}
+        <p className="mt-1 text-center text-sm font-bold" data-testid="pin-kid-note">おうちの ひとに わたしてね</p>
         <p className="mb-3 mt-1 text-center text-xs text-[var(--ink-2)]">保護者の方が 4けたの暗証番号を入力してください。</p>
         <PinPad onUnlocked={onUnlocked} onNotLoggedIn={onNotLoggedIn} />
         <div className="mt-4 text-center">

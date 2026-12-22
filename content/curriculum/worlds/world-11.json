@@ -599,7 +599,7 @@
               "title": "クイズ",
               "items": [
                 "jumped",
-                "Jump high."
+                "jump"
               ],
               "emoji": "❓"
             },
@@ -4414,7 +4414,9 @@
             "slide": {
               "title": "クイズ",
               "items": [
-                "The races were exciting."
+                "The races ___ exciting.",
+                "was",
+                "were"
               ],
               "emoji": "❓"
             },
@@ -5649,7 +5651,9 @@
             "slide": {
               "title": "クイズ",
               "items": [
-                "There were many people."
+                "There ___ many people.",
+                "was",
+                "were"
               ],
               "emoji": "❓"
             },
@@ -7596,7 +7600,8 @@
             "slide": {
               "title": "クイズ",
               "items": [
-                "Because ～."
+                "Because I like buses.",
+                "Yes, I do."
               ],
               "emoji": "❓"
             },
@@ -17143,7 +17148,8 @@
             "slide": {
               "title": "クイズ",
               "items": [
-                "She wants to be ～."
+                "She want to be a singer.",
+                "She wants to be a singer."
               ],
               "emoji": "❓"
             },

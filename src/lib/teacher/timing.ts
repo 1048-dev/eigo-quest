@@ -121,7 +121,8 @@ export function lessonSlideVocabulary(lesson: LessonDef): Set<string> {
  */
 export function spokenInSegment(item: string, say: string | undefined, kind: string | undefined): boolean {
   if (kind !== "check" || !say) return false;
-  const words = (s: string) => s.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim();
+  // loop155: スライドの「___」は 先生が いう「blank」（「The races, blank, exciting.」→「The races ___ exciting.」）
+  const words = (s: string) => s.toLowerCase().replace(/_{2,}/g, " blank ").replace(/[’‘]/g, "'").replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim();
   const it = words(item);
   return it.length > 0 && ` ${words(say)} `.includes(` ${it} `);
 }

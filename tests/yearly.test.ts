@@ -302,7 +302,7 @@ describe("ちから スコアと のび", () => {
     const t2 = TESTS[1];
     const half: YearlyAnswers = { ...modelAnswers(t2), speaking: {}, writingText: "" };
     const cur = scoring.buildResult(t2, half, "2026-11-25");
-    const g = scoring.growthBetween(prev, cur);
+    const g = scoring.growthBetween(prev, cur)!;
     expect(g.previousStage).toBe(1);
     expect(g.previousTakenOn).toBe("2025-11-25");
     expect(g.delta.listening).toBe(cur.scaled.listening - prev.scaled.listening);

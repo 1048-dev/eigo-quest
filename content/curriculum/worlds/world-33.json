@@ -3674,9 +3674,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! Add A, N, C, E, and a word becomes a thing. Distant means far away. Distance is how far. Enter, entrance. The e goes away!",
-            "subtitleJa": "おとの じかん！ ance を つけると ものの なまえに なるよ。distant は「とおい」。distance は「きょり」。enter から entrance。er の e が きえるよ！",
-            "subtitleEn": "Sound time! Add A, N, C, E, and a word becomes a thing. Distant means far away. Distance is how far. Enter, entrance. The e goes away!",
+            "say": "Sound time! End with A, N, C, E, and a word becomes a thing. Distant means far away. Distance is how far. The T changes to C, E. Enter, entrance. The e goes away!",
+            "subtitleJa": "おとの じかん！ ance で おわると ものの なまえに なるよ。distant は「とおい」。distance は「きょり」。t が ce に かわるね。enter から entrance。er の e が きえるよ！",
+            "subtitleEn": "Sound time! End with A, N, C, E, and a word becomes a thing. Distant means far away. Distance is how far. The T changes to C, E. Enter, entrance. The e goes away!",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -3837,7 +3837,8 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "During the shaking, stay away from windows and tall shelves."
+                "next to a tall shelf",
+                "under a strong table"
               ],
               "emoji": "❓"
             },

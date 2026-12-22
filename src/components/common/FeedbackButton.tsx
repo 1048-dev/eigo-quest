@@ -83,8 +83,9 @@ export function FeedbackButton({ page, lessonNo, variant = "inline", initialPhas
   else if (phase === "done") {
     body = (
       <div className={variant === "inline" ? "mt-4" : "mt-3"}>
-        <p className="text-sm font-bold text-[var(--ink-2)]" role="status" data-testid="feedback-done">{thanks}</p>
-        <button type="button" className="mt-1 text-xs font-bold text-[var(--ink-2)] underline underline-offset-2" onClick={() => setPhase("open")}>続けて送る</button>
+        {/* loop155: おくった あとの 2行も レッスンの おわりの 画面（子の 画面）に のこる ので 1・2年は かな（保護者の ページは そのまま） */}
+        <p className="text-sm font-bold text-[var(--ink-2)]" role="status" data-testid="feedback-done">{k(thanks, "おくったよ。ありがとう！")}</p>
+        <button type="button" className="mt-1 text-xs font-bold text-[var(--ink-2)] underline underline-offset-2" onClick={() => setPhase("open")}>{k("続けて送る", "もう いちど おくる")}</button>
       </div>
     );
   } else {
