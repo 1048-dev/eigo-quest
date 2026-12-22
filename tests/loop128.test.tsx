@@ -92,7 +92,7 @@ describe("3. 話して いる エマ先生は 口の ある ポーズ", () => {
 describe("4. 3〜6年は L400 までの かいわも タイプできる", () => {
   it("学年が わかる 子は かなモード（1・2年）だけ タイプ なし・学年が ない ときは L400 まで", () => {
     const conv = src("src/components/lesson/ConversationStep.tsx");
-    expect(conv).toMatch(/noTyping = !variant\.endpoint && \(kanaMode\.kana \|\| \(\(kanaMode\.schoolGrade \?\? null\) === null && lessonNo <= KANA_MAX_LESSON\)\)/);
+    expect(conv).toMatch(/noTyping = kanaMode\.kana \|\| \(!variant\.endpoint && \(kanaMode\.schoolGrade \?\? null\) === null && lessonNo <= KANA_MAX_LESSON\)/ /* loop152: としょかんも かなモードは タイプなし */);
   });
 });
 

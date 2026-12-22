@@ -201,7 +201,7 @@ describe("画面の きまり（ソース）", () => {
   const provider = readFileSync("src/lib/kana/KanaMode.tsx", "utf8");
   it("かいわ: 1・2年（かなモード）の 子は L401 いこうも タイプしない", () => {
     // 改善ループ 128: 学年が わかる 3〜6年は L400 までも タイプできる（画面と おなじ きまり）
-    expect(conv).toMatch(/noTyping = !variant\.endpoint && \(kanaMode\.kana \|\| \(\(kanaMode\.schoolGrade \?\? null\) === null && lessonNo <= KANA_MAX_LESSON\)\)/);
+    expect(conv).toMatch(/noTyping = kanaMode\.kana \|\| \(!variant\.endpoint && \(kanaMode\.schoolGrade \?\? null\) === null && lessonNo <= KANA_MAX_LESSON\)/ /* loop152: としょかんも かなモードは タイプなし */);
   });
   it("レッスン: 学年が わかる 子は 学年だけ（L400 までの きまりは 学年が ない ときだけ）", () => {
     expect(player).toMatch(/kanaMode\.kana \|\| \(\(kanaMode\.schoolGrade \?\? null\) === null && lesson\.lessonNo <= KANA_MAX_LESSON\)/);
