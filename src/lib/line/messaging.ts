@@ -12,7 +12,7 @@
 import { externalBrowserUrl } from "@/lib/device/inApp";
 import { createHmac, randomUUID, timingSafeEqual } from "node:crypto";
 import { summaryLinesJa, wordsHeadlineJa, type ReportSummary } from "@/lib/report/monthlyReport";
-import { recallNoteJa } from "@/lib/report/recallNote";
+import { recallNoteJa, showRecallNote } from "@/lib/report/recallNote";
 
 export const LINE_PUSH_URL = "https://api.line.me/v2/bot/message/push";
 export const LINE_BUTTON_LABEL = "PDFをひらく";
@@ -106,7 +106,8 @@ function bubble(item: DeliveryMessageItem) {
         { type: "text", text: words.value, size: "3xl", weight: "bold", color: ACCENT },
         ...(words.plus ? [{ type: "text", text: words.plus, size: "md", weight: "bold", color: LINE_GREEN }] : []),
         ...summaryLinesJa(s).map((text) => ({ type: "text", text, size: "sm", color: "#555555", wrap: true })),
-        { type: "text", text: recallNoteJa(s.overall), size: "xxs", color: "#888888", wrap: true },
+        // 改善ループ 129: おぼえた たんごが 0こ なら 出さない
+        ...(showRecallNote(s.wordsLearned) ? [{ type: "text", text: recallNoteJa(s.overall), size: "xxs", color: "#888888", wrap: true }] : []),
         { type: "separator", margin: "md" },
         { type: "text", text: "学習レポートと 1か月ワークブック（PDF）をお届けします。リンクの有効期限は30日です。", size: "xs", color: "#888888", wrap: true, margin: "md" },
       ],

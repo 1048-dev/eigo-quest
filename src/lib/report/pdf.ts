@@ -8,7 +8,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { shortMonthJa, wordsHeadlineJa, type MonthlyReport } from "./monthlyReport";
-import { recallNoteJa, UNASKED_NOTE_JA } from "./recallNote";
+import { recallNoteJa, showRecallNote, UNASKED_NOTE_JA, UNTRIED_NOTE_JA } from "./recallNote";
 
 export type ReportEngine = "pdf-lib" | "basic";
 export type ReportRenderer = (report: MonthlyReport) => Promise<{ bytes: Uint8Array; engine: ReportEngine }>;
@@ -143,13 +143,18 @@ export function layoutReport(c: Canvas, r: MonthlyReport, level = 0): { dropped:
   for (const m of r.mastery.slice(0, 6)) {
     const score = Math.max(0, Math.min(100, Number(m.score) || 0));
     c.text(MARGIN + 10, y, clean(m.labelJa), 9.5, INK);
+    // 改善ループ 129: まだ 出題されて いない 力は「0」で なく「まだ」（おうちの方の ページ〈ループ 128〉と おなじ。1・2年の 筆記は 毎月 0 だった）
+    if (m.untried) { c.rect(barX, y - 2, barW, 10, TRACK); c.text(barX + barW + 8, y, "まだ", 9.5, GREY); y -= fit.bar; continue; }
     c.rect(barX, y - 2, barW, 10, TRACK);
     if (score > 0) c.rect(barX, y - 2, Math.max(4, (barW * score) / 100), 10, score >= 60 ? BLUE : COIN);
     c.text(barX + barW + 8, y, String(Math.round(score)), 9.5, INK);
     y -= fit.bar;
   }
 
-  para(`全体では ${recallNoteJa(r.overall)}。復習すると、また上がります。${UNASKED_NOTE_JA}`, 8.5, 10, GREY);
+  // 改善ループ 129: おぼえた たんごが 0こ の 子には「思い出せる 割合 0%（一時的に 下がります）」を 出さない（ChildCard と おなじ）
+  const untriedNote = r.mastery.some((m) => m.untried) ? UNTRIED_NOTE_JA : "";
+  if (showRecallNote(r.wordsLearned)) para(`全体では ${recallNoteJa(r.overall)}。復習すると、また上がります。${UNASKED_NOTE_JA}${untriedNote}`, 8.5, 10, GREY);
+  else if (untriedNote) para(untriedNote, 8.5, 10, GREY);
 
   heading("にがて（伸びしろ）");
   if (r.weakSkills.length === 0 && r.weakItems.length === 0) para("まだ学習の記録が少ないため、にがての判定はこれからです。", 9.5, 10, GREY);

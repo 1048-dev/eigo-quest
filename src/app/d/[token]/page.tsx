@@ -5,7 +5,7 @@
  */
 import type { Metadata } from "next";
 import Link from "next/link";
-import { recallNoteJa } from "@/lib/report/recallNote";
+import { recallNoteJa, showRecallNote } from "@/lib/report/recallNote";
 import { summaryLinesJa, wordsHeadlineJa } from "@/lib/report/monthlyReport";
 import { lookupDeliveryLink } from "@/lib/services/deliveryLink";
 import { deliveryFileFor } from "@/lib/services/monthlyDeliveryService";
@@ -70,7 +70,8 @@ export default async function DownloadPage({ params }: { params: Promise<{ token
             <ul className="mt-2 space-y-1 text-sm">
               {summaryLinesJa(s).map((l) => <li key={l}>{l}</li>)}
             </ul>
-            <p className="mt-2 text-xs text-[var(--ink-2)]">{recallNoteJa(s.overall)}</p>
+            {/* 改善ループ 129: おぼえた たんごが 0こ なら 出さない */}
+            {showRecallNote(s.wordsLearned) && <p className="mt-2 text-xs text-[var(--ink-2)]">{recallNoteJa(s.overall)}</p>}
           </>
         )}
       </section>

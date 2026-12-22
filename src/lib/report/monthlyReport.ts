@@ -57,6 +57,17 @@ export function inMonth(day: string | null | undefined, month: string): boolean 
 }
 
 /** DB で月の範囲を文字列で絞りこむための上下限（"YYYY-MM-01" 〜 "YYYY-MM-31"） */
+/**
+ * 改善ループ 129: おうちの方の ページで ひらく「すぎた 月」の レポートは、その 月の おわり（日本時間 23:59:59）までの きろくで 作る。
+ * まえは きょう までの きろくで、11月の レポートに 12月に おぼえた たんご・いまの ステージ・「Lesson X から」まで 入り、
+ * 12/1 に LINE で とどいた おなじ 月の レポートと 数が ちがって いた。いまの 月は いままでどおり now
+ */
+export function reportAsOf(month: string, now: Date): Date {
+  if (month >= monthOf(now)) return now;
+  const end = new Date(`${monthDayRange(month).lte}T23:59:59+09:00`);
+  return Number.isNaN(end.getTime()) || end > now ? now : end;
+}
+
 export function monthDayRange(month: string): { gte: string; lte: string } {
   return { gte: `${month}-01`, lte: `${month}-31` };
 }
@@ -138,7 +149,8 @@ export interface MonthlyReport extends ReportSummary {
   packStart: number;
   packEnd: number;
   generatedOn: string;
-  mastery: { skill: Skill; labelJa: string; score: number }[];
+  /** 改善ループ 129: untried = まだ 1回も 出題されて いない 力（PDF は「まだ」。古い きろくには 無い） */
+  mastery: { skill: Skill; labelJa: string; score: number; untried?: boolean }[];
   weakSkills: { skill: Skill; labelJa: string; score: number }[];
   weakItems: { text: string; ja: string; lessonNo: number }[];
   nextLessonNo: number | null;
@@ -162,7 +174,8 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
   const studyDays = new Set([...lessonDays, ...monthAttempts.map((a) => a.takenOn), ...[...(input.lessonDays ?? [])].filter((d) => inMonth(d, month))]);
 
   const lessonsDone = completedLessons.size;
-  const masteryList = SKILLS.map((skill) => ({ skill, labelJa: SKILL_LABELS_JA[skill], score: mastery.scores[skill] ?? 0 }));
+  const untried = new Set(mastery.untried ?? []);
+  const masteryList = SKILLS.map((skill) => ({ skill, labelJa: SKILL_LABELS_JA[skill], score: mastery.scores[skill] ?? 0, ...(untried.has(skill) ? { untried: true } : {}) }));
   const weakSkills = lessonsDone === 0 ? [] : weakSkillsOf(mastery, { farthestLesson: Math.max(0, ...completedLessons.keys()) }).slice(0, 2).map((skill) => masteryList.find((m) => m.skill === skill)!);
 
   const weakItems = lessonsDone === 0 ? [] : mastery.weakestItemIds
