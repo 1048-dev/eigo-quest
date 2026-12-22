@@ -35,13 +35,16 @@ describe("loop141 テストの かなモードは 出題と さいてんで お�
     const a = ASSESSMENTS.find((x) => x.kind === "BOSS" && x.rangeEnd > 600)!;
     const s = offlineTestStart(a.id, { kana: true });
     expect(s.kana).toBe(true);
-    const qs = buildTestQuestions(a, { seed: s.seed, kana: true });
-    expect(s.questions.map((q) => q.id)).toEqual(qs.map((q) => q.id));
+    expect(JSON.stringify(s.questions.map((q) => [q.id, q.promptJa]))).toBe(JSON.stringify(buildTestQuestions(a, { seed: s.seed, kana: true }).map((q) => [q.id, q.promptJa])));
+    // kana で 問題が かわる seed（start の seed は 時刻 なので ここでは きまった seed で さいてん）
+    const seed = [...Array(40).keys()].map((i) => 1000 + i).find((x) => JSON.stringify(buildTestQuestions(a, { seed: x, kana: true })) !== JSON.stringify(buildTestQuestions(a, { seed: x })))!;
+    expect(seed).toBeDefined();
+    const qs = buildTestQuestions(a, { seed, kana: true });
     const answers = qs.map((q) => ({ questionId: q.id, value: q.answer }));
-    const ok = offlineTestSubmit(a.id, { seed: s.seed, answers, kana: true });
+    const ok = offlineTestSubmit(a.id, { seed, answers, kana: true });
     const graded = ok.feedback.filter((f) => qs.find((q) => q.id === f.questionId)?.type !== "speak");
     expect(graded.every((f) => f.correct)).toBe(true);
-    const off = offlineTestSubmit(a.id, { seed: s.seed, answers, kana: false });
+    const off = offlineTestSubmit(a.id, { seed, answers, kana: false });
     expect(off.score).toBeLessThan(ok.score);
     expect(offlineTestStart(a.id, {}).kana).toBe(false);
   });

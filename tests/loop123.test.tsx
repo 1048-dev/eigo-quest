@@ -41,7 +41,7 @@ describe("改善ループ 123: 保護者ページ", () => {
   });
   it("ほんとうに へった 週は へったと 出す", () => {
     const w = buildWeeklyDigest({ today, completedLessons: new Map([[1, "2026-12-09"], [2, "2026-12-10"], [3, "2026-12-18"]]), attempts: [] });
-    expect(renderToStaticMarkup(<WeeklyPanel week={w} newWords={0} />)).toContain("先週より -1回");
+    expect(renderToStaticMarkup(<WeeklyPanel week={w} newWords={0} />)).toContain("（先週は 2回）"); // loop141: へった 週は マイナスで なく 先週の 回数
   });
   it("「・」で はじまる 行を つくらない・ワークブックの（Lesson ○〜○）は ひとかたまり", () => {
     expect(renderToStaticMarkup(<WeeklyPanel week={daily(0)} newWords={0} />)).not.toMatch(/>・(学習した日|合格したテスト)/);

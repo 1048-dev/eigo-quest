@@ -104,6 +104,6 @@ describe("この1週間", () => {
     expect(html([])).not.toContain("先週");
     // 改善ループ 129: 先週が 0回 なら くらべない（登録した ばかりの 子に「先週より +1回」と のびた ように 見えた）
     expect(html(["2026-12-19"])).not.toContain("先週");
-    expect(html(["2026-12-10"])).toContain("先週より -1回");
+    expect(html(["2026-12-10"])).toContain("（先週は 1回）"); // loop141: マイナスで 出さない
   });
 });
