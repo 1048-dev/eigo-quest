@@ -29,7 +29,8 @@ import { TOTAL_LESSONS } from "@/lib/curriculum";
 import type { ArenaMode } from "@/lib/domain/arena";
 import { OfflineNote } from "@/components/common/OfflineNote";
 import { TestStartResponseSchema, TestSubmitResponseSchema, type TestStartResponse, type TestSubmitResponse } from "@/lib/api/contracts";
-import { useK } from "@/lib/kana/KanaMode";
+import { useK, useKanaModeValue } from "@/lib/kana/KanaMode";
+import { writtenFeedbackForChild } from "@/lib/kana/gradeKanji";
 import { useKeepAwake } from "@/lib/device/away";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 
@@ -66,6 +67,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   /** 改善ループ 33: まちがえた 問題だけの れんしゅうを して いる */
   const [practicing, setPracticing] = useState(false);
   const k = useK();
+  const kanaMode = useKanaModeValue();
   const mode = arenaMode as ArenaMode | undefined;
 
   const start = useCallback((practice = false) => {
@@ -73,6 +75,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
     setSession(null);
     setResult(null); setIdx(0); setAnswers([]); setError(null); setSubmitFailed(false); setResume(null); setStartFailed(false); setPracticing(false);
     apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/start`, TestStartResponseSchema, { arenaMode, reviewAlertId }, { timeoutMs: 10_000, retries: 1 }).then(async (res) => {
+      // loop138: 無料体験が おわった（402）→ おくった ときと おなじ カード（まえは ふつうの エラーの 文）
+      if (res.status === 402) { setOtherChild("plan"); return; }
       if (!practice && (isUnreachable(res) || res.data.offline) && hasAccountMark()) { setStartFailed(true); return; }
       // サーバーに届かない → 同じ問題をブラウザで作って、そのまま挑戦できる（範囲の ワールドの JSON を あとから 読む）
       const r = isUnreachable(res) ? { ...res, ok: true, error: null, data: await loadOfflineTestStart(assessmentId, { arenaMode: mode }) } : res;
@@ -229,7 +233,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
               {wrong.map((f) => (
                 <li key={f.questionId} className="relative rounded-xl bg-[var(--bg)] p-3 pr-16">
                   <ListenAgain q={session.questions.find((x) => x.id === f.questionId)} answer={f.correctAnswer} />
-                  <p className="font-bold">{f.verdict === "RETRY" ? "🟡 おしい！" : "❌"} {f.feedbackJa}</p>
+                  <p className="font-bold">{f.verdict === "RETRY" ? "🟡 おしい！" : "❌"} {writtenFeedbackForChild(f, kanaMode.kana, kanaMode.schoolGrade)}</p>
                   {f.explanationJa && <p className="mt-1 text-sm">{tidyNestedParens(f.explanationJa)}</p>}
                   {f.correctAnswer && <p className="mt-1 text-sm">こたえ: <b>{f.correctAnswer}</b></p>}
                 </li>

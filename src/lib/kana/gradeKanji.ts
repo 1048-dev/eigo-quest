@@ -65,3 +65,24 @@ export function aiJaForChild(text: string | undefined, kana: boolean, schoolGrad
   if (typeof schoolGrade !== "number" || !Number.isFinite(schoolGrade)) return text;
   return kanjiAllLearned(text, maxKanjiGrade(schoolGrade, now)) ? text : undefined;
 }
+
+/**
+ * loop138: 書く 問題の 採点の ことば（AI の ことばは「ひらがな多め」と たのむ だけ）を その 子の 学年で 見る。
+ * まだ ならって いない 漢字が あれば、かなの みじかい ことばに（かいわの AI と おなじ aiJaForChild）
+ */
+export function writtenFeedbackForChild(res: { verdict?: string; feedbackJa: string }, kana: boolean, schoolGrade: number | null | undefined, now = new Date()): string {
+  const ok = aiJaForChild(res.feedbackJa, kana, schoolGrade, now);
+  if (ok !== undefined) return ok;
+  if (!res.feedbackJa) return "";
+  return res.verdict === "PASS" ? "よく かけたね！" : res.verdict === "RETRY" ? "おしい！ もういちど かいてみよう。" : "もういちど かいてみよう！";
+}
+
+/**
+ * loop138: 1・2年（かなモード）の 子が L401〜 に すすんだ とき、レッスンの 中身の 日本語（エマの 字幕・かいわの やく・
+ * ことばの いみ など。かなの 書きかえは ない）に 漢字が あれば その 文を 出さない（英語・絵・声は そのまま）。
+ * かなモード で ない 子（3〜6年・学年が わからない）は そのまま。
+ */
+export function contentJaForChild(text: string | undefined, kana: boolean): string | undefined {
+  if (!kana || !text) return text;
+  return kanjiAllLearned(text, 0) ? text : "";
+}

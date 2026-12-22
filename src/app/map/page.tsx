@@ -58,6 +58,13 @@ export default function MapPage() {
     const offlineMod = loadOfflineMap();
     apiGet("/api/map", MapResponseSchema).then(async (r) => {
       if (!alive) return;
+      // loop138: プランが おわって だれも えらべない（ステージ なしの planLocked）→ そのまま 出す
+      // （まえは ステージが 0 で「とどかない」と みなされ、でんぱの カードや 内蔵の L1 マップに なった）
+      if (r.ok && r.data.planLocked && !r.data.user && !r.data.offline) {
+        setData(r.data);
+        setOffline(false);
+        return;
+      }
       // サーバーに届かない・中身が空 → 内蔵データ（Lesson 1 から遊べるマップ）に切り替える
       const usable = r.ok && (r.data.nodes ?? []).length > 0;
       // もどって きた ときの 読みなおしが とどかない → いまの マップの まま

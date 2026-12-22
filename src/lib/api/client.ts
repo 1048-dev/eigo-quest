@@ -20,6 +20,9 @@ export interface ApiResult<T> {
 
 const NETWORK_ERROR_KID = "つうしんが うまく いかなかったよ。すこし まって もう いっかい ためしてね。";
 const SERVER_ERROR_KID = "サーバーで もんだいが おきたよ。じかんを おいて ためしてね。";
+/** loop138: 子どもの 画面の 401・403（BAD_ORIGIN） */
+export const LOGIN_GONE_KID = "ログインが きれたみたい。おうちの ひとに みてもらってね。";
+export const PAGE_OLD_KID = "がめんが ふるく なったみたい。もういちど ひらいてね。";
 /** 改善ループ 91: 保護者の 画面（おうちの方・ログイン・登録 など）では おとなの 文で（まえは おうちの方の ページにも 子どもむけの「〜よ。」が 出た） */
 export const NETWORK_ERROR_ADULT = "通信がうまくいきませんでした。電波のよい場所で、少し待ってからもう一度お試しください。";
 export const SERVER_ERROR_ADULT = "サーバーで問題が起きました。時間をおいてもう一度お試しください。";
@@ -105,6 +108,12 @@ async function requestOnce<S extends z.ZodTypeAny>(url: string, schema: S, init:
     // loop134: 子どもの 画面（/who・アバター など）では サーバーの おとなの ことば（「ただいまアカウント機能を利用できません…」「エラーが発生しました…」）を
     // 出さない。5xx で 漢字の ある ことばは 子ども むけの ことばに かえる（暗証番号・回数の ことばは おとな むけの まま: 4xx）
     const told = body.success ? body.data.error : undefined;
+    const code = raw && typeof raw === "object" && typeof (raw as { code?: unknown }).code === "string" ? (raw as { code: string }).code : "";
+    // loop138: ログインが きれた（401 NOT_LOGGED_IN「ログインしてください。」）・ページが ふるい（403 BAD_ORIGIN）も 子どもの 画面では かなで
+    // （まえは マップで キャラを えらぶ・/who の「はい、ひきつぐ」で 1年の 子に 漢字の 赤い 文）
+    if (!onParentPage() && (code === "NOT_LOGGED_IN" || code === "BAD_ORIGIN") && told && /[\u4e00-\u9fff]/.test(told)) {
+      return { data, ok: false, status: res.status, error: code === "NOT_LOGGED_IN" ? LOGIN_GONE_KID : PAGE_OLD_KID };
+    }
     const msg = (told && !(res.status >= 500 && !onParentPage() && /[\u4e00-\u9fff]/.test(told)) ? told : "") || (res.status >= 500 ? serverError() : networkError());
     return { data, ok: false, status: res.status, error: msg };
   }

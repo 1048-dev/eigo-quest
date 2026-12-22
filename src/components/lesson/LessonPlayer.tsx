@@ -4,7 +4,7 @@
  * 教師動画 → フラッシュカード → TPR → フォニックス → 学校テスト対策 → 発音 → 確認クイズ → スピードリスニング → AIキャラと かいわ → 完了（コイン）
  * run10 P3: ページから 分けた（npm run check:render が 1,200 レッスン ぜんぶの 画面を サーバーで 描いて たしかめる）。
  */
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import type { LessonStep, Question } from "@/lib/curriculum/questions";
@@ -30,7 +30,8 @@ import { ReportEnglishButton } from "@/components/common/ReportEnglishButton";
 import { LessonCompleteResponseSchema, type LessonCompleteResponse, type LessonResponse } from "@/lib/api/contracts";
 import { useKanaModeValue } from "@/lib/kana/KanaMode";
 import { KANA_MAX_LESSON, teacherNameKana } from "@/lib/kana";
-import { pickForGrade } from "@/lib/kana/gradeKanji";
+import { contentJaForChild, pickForGrade } from "@/lib/kana/gradeKanji";
+import { lessonForChild } from "@/lib/kana/lessonForChild";
 import type { TeacherPlace } from "@/components/teacher/VirtualClassroom";
 import type { ConversationVariant } from "@/components/lesson/ConversationStep";
 import { EmmaSays, FindPictures, hintKeyFor, MysteryCards, QuizShowRun, StepHint } from "@/components/lesson/LessonGames";
@@ -68,7 +69,10 @@ export const STEP_LABEL: Record<LessonStep["kind"], string> = {
 export type LoadedLesson = LessonResponse & { lesson: NonNullable<LessonResponse["lesson"]> };
 
 /** initial: はじめの 状態（npm run check:render が とちゅう・おわりの 画面を サーバーで 描くため。ふだんは わたさない） */
-export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data: LoadedLesson; offline: boolean; initial?: { step?: number; result?: LessonCompleteResponse } }) {
+export function LessonPlayer({ data: rawData, offline: offlineAtStart, initial }: { data: LoadedLesson; offline: boolean; initial?: { step?: number; result?: LessonCompleteResponse } }) {
+  const kanaMode = useKanaModeValue();
+  // loop138: 1・2年（かなモード）の 子が L401〜 に すすんだ とき、漢字の ある たすけの 日本語（字幕・やく・こつ など）は 出さない
+  const data = useMemo(() => lessonForChild(rawData, kanaMode.kana), [rawData, kanaMode.kana]);
   const [offline, setOffline] = useState(offlineAtStart);
   // FINAL 10: さいごの きろくが 電波で おくれなかった（もういちど おくる ための 中身）
   const [saveFailed, setSaveFailed] = useState<{ logs: AnswerLog[]; speedBest: number; conversationFinished: boolean } | null>(null);
@@ -94,7 +98,6 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   const lesson = data.lesson;
   // run20 D: 小1・小2 の 子ども、または L400 までの レッスンは かな だけ
   // 改善ループ 126: 学年が わかる 子は 学年だけで きめる（小3〜6 は L1 でも 漢字の 文）。学年が わからない ときは いままでどおり
-  const kanaMode = useKanaModeValue();
   const kana = kanaMode.kana || ((kanaMode.schoolGrade ?? null) === null && lesson.lessonNo <= KANA_MAX_LESSON);
   const k = (kanji: string, kanaText: string) => pickForGrade(kana, kanaMode.schoolGrade, kanji, kanaText);
   const items = data.items ?? [];
@@ -276,7 +279,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
             <span className="min-w-0">
               <span className="block text-sm font-black text-[var(--gold-dark)]">{result.again ? "もって いる シール" : "シールを ゲット！"}</span>
               <span className="block text-lg font-black [overflow-wrap:anywhere]" lang="en">{sticker.text}</span>
-              <span className="block text-sm text-[var(--ink-2)]">{sticker.ja}</span>
+              <span className="block text-sm text-[var(--ink-2)]">{contentJaForChild(sticker.ja, kanaMode.kana)}</span>
             </span>
           </div>
         )}

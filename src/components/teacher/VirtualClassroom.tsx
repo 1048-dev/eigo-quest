@@ -21,6 +21,8 @@ import { speakLog, type SpeakState } from "@/lib/speech/speakCheck";
 import { normKey } from "@/lib/teacher/listenFirst";
 import type { LearningItemDef } from "@/lib/domain/types";
 import type { AnswerLog } from "@/lib/services/progressService";
+import { useKanaModeValue } from "@/lib/kana/KanaMode";
+import { contentJaForChild } from "@/lib/kana/gradeKanji";
 
 const KIND_COLOR: Record<TeacherSegmentKind, string> = {
   greet: "#f2c14e", goal: "#ff9f43", words: "#4fc3f7", expressions: "#7e8cff", phonics: "#c77dff",
@@ -353,6 +355,7 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
   };
   const [sub, setSub] = useState<SubMode>(initial?.sub ?? "both");
   const mic = useMicMeter();
+  const kanaMode = useKanaModeValue().kana;
   const seg = timeline.segments[state.index];
   const gesture = gestureFor(seg, state);
   const posePool = reaction?.pool ?? emmaPosePool({ gesture, kind: seg?.kind, phase: state.paused ? "ready" : state.phase });
@@ -361,7 +364,8 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
   const rate = state.rate;
   const started = state.phase !== "ready";
   const showEn = (sub === "both" || sub === "en") && !!seg?.subtitleEn;
-  const showJa = (sub === "both" || sub === "ja") && !!seg?.subtitleJa;
+  // loop138: 1・2年（かなモード）の 子には 漢字の ある 字幕を 出さない（L401〜 の 台本・ことばの いみから つくった 字幕。英語の 字幕は そのまま）
+  const showJa = (sub === "both" || sub === "ja") && !!contentJaForChild(seg?.subtitleJa, kanaMode);
   // 黒板の ことばを タップ → もういちど きく。先生が 話して いる ときは 一時停止してから（さいかいは ▶）
   const sayItem = (text: string) => {
     if (state.phase === "speaking" && !state.paused) {

@@ -63,6 +63,12 @@ function ParentPage() {
     params.get("welcome") === "1" ? "ご登録ありがとうございます。まずはお子さまを追加してください。" : lineMsg?.kind === "ok" ? lineMsg.text : null,
   );
   const [error, setError] = useState<string | null>(lineMsg?.kind === "error" ? lineMsg.text : PDF_NOTICE[params.get("pdf") ?? ""] ?? null);
+  // loop138: ?add=1&welcome=1・?line=・?pdf= は 1回 よんだら アドレスから けす（まえは 子を 追加した あとに もどる・よみなおすと
+  // 「まずはお子さまを追加してください」と 追加の フォームが また ひらき、おなじ 子を 2回 追加しやすかった）
+  useEffect(() => {
+    if (["add", "welcome", "line", "pdf"].some((x) => params.has(x))) router.replace(`/parent${window.location.hash}`, { scroll: false });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   /** お子さまを 追加した すぐ あと → つぎに する ことの ボタン */
   const [added, setAdded] = useState(false);
   const loaded = useRef(false);

@@ -7,6 +7,7 @@ import { use, useEffect, useState } from "react";
 import Link from "next/link";
 import { LessonPlayer, type LoadedLesson } from "@/components/lesson/LessonPlayer";
 import { StandingFigure } from "@/components/characters/StandingArt";
+import { OtherChildCard } from "@/components/common/OtherChildCard";
 import { apiGet, isUnreachable } from "@/lib/api/client";
 import { LessonResponseSchema } from "@/lib/api/contracts";
 
@@ -15,11 +16,14 @@ export default function LessonPage({ params }: { params: Promise<{ lessonNo: str
   const [data, setData] = useState<LoadedLesson | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [offline, setOffline] = useState(false);
+  /** loop138: 無料体験が おわった（402 PLAN_REQUIRED）→ ほかの 画面と おなじ カード（まえは ふつうの エラーの 文と マップへ） */
+  const [planEnded, setPlanEnded] = useState(false);
 
   useEffect(() => {
     let alive = true;
     apiGet(`/api/lessons/${encodeURIComponent(lessonNo)}`, LessonResponseSchema).then(async (r) => {
       if (!alive) return;
+      if (r.status === 402) { setPlanEnded(true); return; }
       if (r.ok && r.data.lesson && r.data.steps.length > 0) { setData(r.data as LoadedLesson); setOffline(!!r.data.offline); return; }
       // サーバーに届かない → 内蔵の教材でそのままレッスンできる（そのワールドの JSON だけを あとから 読む）
       if (isUnreachable(r) || (r.ok && !r.data.lesson)) {
@@ -34,6 +38,7 @@ export default function LessonPage({ params }: { params: Promise<{ lessonNo: str
     return () => { alive = false; };
   }, [lessonNo]);
 
+  if (planEnded) return <OtherChildCard plan />;
   if (error) {
     return (
       <div className="card rpg-rivets mt-6 flex flex-col items-center p-6 text-center font-bold">

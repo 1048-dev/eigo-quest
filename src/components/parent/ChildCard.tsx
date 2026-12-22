@@ -11,6 +11,7 @@ import { ReportLinks, WeeklyPanel } from "@/components/parent/WeeklyPanel";
 import { AUTH_LIMITS, cleanNickname, ChildResponseSchema, ParentSettingsResponseSchema, AuthResultResponseSchema, type ChildOverview } from "@/lib/api/contracts";
 import { avatarFor, sendJson } from "@/lib/auth/client";
 import { recallNoteJa } from "@/lib/report/recallNote";
+import { localDate } from "@/lib/domain/dates";
 import type { AvatarCharacter } from "@/lib/domain/avatars";
 import type { ApiResult } from "@/lib/api/client";
 
@@ -23,9 +24,11 @@ export function formatStudyDate(d: string | null, today = new Date()): string {
   if (!d) return "まだ学習していません";
   const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d);
   if (!m) return d;
-  const date = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
-  const base = new Date(today.getFullYear(), today.getMonth(), today.getDate());
-  const diff = Math.round((base.getTime() - date.getTime()) / 86_400_000);
+  // loop138: 「今日」は 日本時間で（サーバーの 最終学習日は 日本時間。まえは 端末の 時間帯で、海外から 見ると ずれた）
+  const t = /^(\d{4})-(\d{2})-(\d{2})/.exec(localDate(today));
+  const date = Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+  const base = t ? Date.UTC(Number(t[1]), Number(t[2]) - 1, Number(t[3])) : date;
+  const diff = Math.round((base - date) / 86_400_000);
   const rel = diff === 0 ? "今日" : diff === 1 ? "昨日" : diff > 1 ? `${diff}日前` : "";
   return `${Number(m[2])}月${Number(m[3])}日${rel ? `（${rel}）` : ""}`;
 }

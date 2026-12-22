@@ -10,6 +10,7 @@ import { Portrait } from "@/components/characters/CharacterArt";
 import { apiGet } from "@/lib/api/client";
 import { offlineDashboard } from "@/lib/offline";
 import { AwayCard } from "@/components/common/AwayCard";
+import { OtherChildCard } from "@/components/common/OtherChildCard";
 import { hasAccountMark } from "@/lib/auth/accountMark";
 import { DashboardResponseSchema, DEFAULT_USER, type DashboardResponse } from "@/lib/api/contracts";
 import { coveragePercent, SKILL_LABELS_JA, SKILL_LABELS_KANA } from "@/lib/domain/mastery";
@@ -28,6 +29,8 @@ const WEAK_MONSTERS = ["mon-019", "mon-080", "mon-089", "mon-070", "mon-014"];
 export default function DashboardPage() {
   const [d, setD] = useState<DashboardResponse | null>(null);
   const [offline, setOffline] = useState(false);
+  /** loop138: 無料体験が おわった（402 PLAN_REQUIRED）。まえは「でんぱが とどかない」カード・まえの 数に オフラインの しるし */
+  const [planEnded, setPlanEnded] = useState(false);
   const k = useK();
   const kana = useKanaMode();
 
@@ -38,6 +41,7 @@ export default function DashboardPage() {
     let shownRef: string | undefined;
     const load = () => apiGet("/api/dashboard", DashboardResponseSchema).then((r) => {
       if (!alive) return;
+      if (r.status === 402) { setPlanEnded(true); return; }
       if (r.ok && r.data.learnerRef) {
         if (shownRef?.startsWith("c") && r.data.learnerRef !== shownRef) return;
         shownRef = r.data.learnerRef; // おためしで ひらいて あとから ログインした ときは あたらしい 子に かわって よい
@@ -58,6 +62,7 @@ export default function DashboardPage() {
     return () => { alive = false; clearInterval(id); document.removeEventListener("visibilitychange", onVisible); };
   }, []);
 
+  if (planEnded) return <OtherChildCard plan />;
   if (!d) return <p className="rpg-title p-8 text-center text-xl">ステータスを よみこみちゅう…</p>;
 
   // 改善ループ 26: ログインした 子に「0こ・🔒」の 画面を 見せない（きろくが きえた ように 見えた）

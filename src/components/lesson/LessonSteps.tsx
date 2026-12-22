@@ -26,7 +26,7 @@ import { GradeResponseSchema } from "@/lib/api/contracts";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 import { speedLabel } from "@/lib/curriculum/speedLabel";
 import { useKanaMode, useKanaModeValue } from "@/lib/kana/KanaMode";
-import { aiJaForChild } from "@/lib/kana/gradeKanji";
+import { aiJaForChild, writtenFeedbackForChild } from "@/lib/kana/gradeKanji";
 import { ANSWER_MAX } from "@/lib/domain/clipAnswer";
 import { isAway, playUncut, whenBack } from "@/lib/device/away";
 import { retryImport } from "@/lib/device/freshPage";
@@ -124,7 +124,7 @@ export function TprDrill({ items, actions, onDone, initial, older = false }: { i
       <p className="font-bold text-[var(--ink-2)]">{older ? "Listen and do — えいごの しじを きいて うごこう" : "せんせいの えいごを きいて うごこう！"}</p>
       <p className={older ? "my-3 text-4xl" : "my-4 text-7xl"}>{it.emoji}</p>
       <p className={`${older ? "text-2xl" : "text-4xl"} font-black [overflow-wrap:anywhere]`}>{it.text}</p>
-      <p className="mt-2 text-[var(--ink-2)]">{it.ja} — {actions[it.text]}</p>
+      <p className="mt-2 text-[var(--ink-2)]">{it.ja}{actions[it.text] ? ` — ${actions[it.text]}` : ""}</p>
       <div className="mt-5 flex gap-3">
         <button className="btn flex-1 bg-[var(--surface)]" onClick={() => playItemAudio(audioKeyOf(it.id), it.text)}>🔊 きく</button>
         <button className="btn btn-primary flex-1" onClick={() => guard(() => setRound(round + 1))}>できた！</button>
@@ -162,7 +162,7 @@ export function Phonics({ focus, words, tipJa, examples, spoken, sounds, onDone,
   const sayExample = (example: string) => { turn.current++; setLit(null); stopSpeech(); void speak(example, childRate(0.75)); };
   return (
     <div className="card p-6">
-      <p className="rounded-xl bg-[var(--bg)] p-3 text-sm">💡 {tipJa}</p>
+      {tipJa && <p className="rounded-xl bg-[var(--bg)] p-3 text-sm">💡 {tipJa}</p>}
       <MouthCards focus={focus} sounds={sounds} />
       <div className="mt-4 flex flex-wrap justify-center gap-3">
         {focus.map((f, i) => {
@@ -319,7 +319,7 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
           <input value={text} maxLength={ANSWER_MAX} lang="en" enterKeyHint="done" onChange={(e) => { setText(e.target.value); setRes(null); if (kanaHint && !hasJapanese(e.target.value)) setKanaHint(false); }} className="mt-2 w-full rounded-xl border-y-4 border-double border-[var(--ink-2)]/40 bg-[var(--bg)] p-3 text-xl" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} disabled={checking}
             aria-label={`「${target.ja}」を えいごで かく`} {...(process.env.E2E === "1" ? { "data-e2e-answer": target.text } : {})} />
           {kanaHint && <p className="mt-2 text-sm font-bold text-[var(--ng)]" role="alert">⌨️ {KEYBOARD_HINT_JA}</p>}
-          {res && <p className={`mt-2 font-bold ${res.verdict === "PASS" ? "text-[var(--ok)]" : res.verdict === "RETRY" ? "text-[var(--coin)]" : "text-[var(--ng)]"}`}>{res.verdict === "PASS" ? "⭕ ごうかく" : res.verdict === "RETRY" ? "🟡 さいちょうせん" : "❌ ざんねん"}：{res.feedbackJa.replace(/^ざんねん！/, "")}</p>}
+          {res && <p className={`mt-2 font-bold ${res.verdict === "PASS" ? "text-[var(--ok)]" : res.verdict === "RETRY" ? "text-[var(--coin)]" : "text-[var(--ng)]"}`}>{res.verdict === "PASS" ? "⭕ ごうかく" : res.verdict === "RETRY" ? "🟡 さいちょうせん" : "❌ ざんねん"}：{writtenFeedbackForChild(res, kanaMode.kana, kanaMode.schoolGrade).replace(/^ざんねん！/, "")}</p>}
           <div className="mt-3 flex gap-2">
             <button type="submit" className="btn btn-coin flex-1" disabled={checking || !text.trim() || !!res}>{checking ? "さいてんちゅう…" : "さいてん"}</button>
             {/* 改善ループ 53: キーボードを かえられない 子も つぎの ことば・文へ すすめる（ループ 51 で、しらせ だけで「つぎ」が 出なく なって いた） */}

@@ -285,6 +285,8 @@ export function autoScript(lesson: TimelineLesson, partner?: string): TeacherSeg
   const tpr = lesson.tpr.filter((t) => t.en.trim()).slice(0, 4);
   const lines = (lesson.conversation?.lines ?? []).filter((l) => l.en.trim()).slice(0, 2);
   const titleEn = /^lesson\s+\d+/i.test(lesson.title) ? lesson.title.replace(/^lesson\s+\d+\s*/i, "") || lesson.title : lesson.title;
+  // loop138: 1・2年の 子の L401〜 では 漢字の 題を 出さない（lessonForChild が ""）→「」の かわりに 英語の 題
+  const titleJa = lesson.titleJa || titleEn;
   const out: TeacherSegment[] = [];
   const H = enOnly
     ? { words: "Words", expr: "Listen", phonics: "Sounds", tpr: "Let's move!", say: "Say it!", quiz: "Quiz", wrap: "Today's wrap-up", goal: "Today's goal" }
@@ -292,8 +294,8 @@ export function autoScript(lesson: TimelineLesson, partner?: string): TeacherSeg
 
   // 1. greet
   out.push(jaLed
-    ? { kind: "greet", lang: "mix", say: `Hello, everyone! こんにちは！ エマせんせい だよ。きょうの レッスンは「${lesson.titleJa}」。いっしょに がんばろうね！`, subtitleJa: `みなさん、こんにちは！ きょうの レッスンは「${lesson.titleJa}」。いっしょに がんばろうね！`, subtitleEn: "Hello, everyone!", slide: { title: lesson.title, items: [], emoji: "👋" }, gesture: "wave" }
-    : { kind: "greet", lang: "en", say: `Hello, everyone! It's me, Ms. Emma. Welcome to today's lesson: ${titleEn}. Are you ready? Let's go!`, subtitleJa: `みなさん、こんにちは！ エマせんせい です。きょうの レッスンは「${lesson.titleJa}」。じゅんびは いい？ いこう！`, subtitleEn: `Hello, everyone! Welcome to today's lesson: ${titleEn}.`, slide: { title: lesson.title, items: [], emoji: "👋" }, gesture: "wave" });
+    ? { kind: "greet", lang: "mix", say: `Hello, everyone! こんにちは！ エマせんせい だよ。きょうの レッスンは「${titleJa}」。いっしょに がんばろうね！`, subtitleJa: `みなさん、こんにちは！ きょうの レッスンは「${titleJa}」。いっしょに がんばろうね！`, subtitleEn: "Hello, everyone!", slide: { title: lesson.title, items: [], emoji: "👋" }, gesture: "wave" }
+    : { kind: "greet", lang: "en", say: `Hello, everyone! It's me, Ms. Emma. Welcome to today's lesson: ${titleEn}. Are you ready? Let's go!`, subtitleJa: `みなさん、こんにちは！ エマせんせい です。きょうの レッスンは「${titleJa}」。じゅんびは いい？ いこう！`, subtitleEn: `Hello, everyone! Welcome to today's lesson: ${titleEn}.`, slide: { title: lesson.title, items: [], emoji: "👋" }, gesture: "wave" });
 
   // 2. goal
   out.push(jaLed

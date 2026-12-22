@@ -334,7 +334,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
       <div className="card p-6 text-center">
         <p className="font-title text-lg">💬 {name}と おはなし しよう！</p>
         <div className="my-3 flex justify-center"><StandingFigure id={character} pose="wave" height={150} /></div>
-        {sceneFits(conv.sceneJa, character) && <p className="text-sm text-[var(--ink-2)]">ばめん：{conv.sceneJa}</p>}
+        {!!conv.sceneJa && sceneFits(conv.sceneJa, character) &&<p className="text-sm text-[var(--ink-2)]">ばめん：{conv.sceneJa}</p>}
         <p className="mt-2 rounded-lg bg-[var(--surface)] p-3 font-bold">🎯 {conv.aiTask.goalJa}</p>
         <p className="mt-2 text-xs text-[var(--ink-2)]">{micOk ? "🎤 で えいごを はなしてね。ことばを タップしても いいよ。" : noTyping ? "ことばを タップして こたえてね。" : "ことばを タップするか、キーボードで いれてね。"}</p>
         {coinNote && <p className="mt-2 text-sm font-black text-[var(--coin)]">{coinNote}</p>}

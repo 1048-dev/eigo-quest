@@ -50,7 +50,9 @@ export function planState(p: BillingParent, cfg: Pick<BillingConfig, "enabled" |
   if (p.stripeSubscriptionId) {
     switch (p.subscriptionStatus) {
       case "TRIALING": {
-        const endsAt = p.trialEndsAt ?? p.currentPeriodEnd ?? trialEnd;
+        // loop138: 申し込んだ おためしの おわり ＝ はじめての 請求の 日（Stripe の currentPeriodEnd）。loop137 から trialEndsAt は
+        // アプリの おためしの おわり（のこり 49時間 より みじかいと Stripe は 49時間ご）→ まえは「のこり 0日」でも まだ 請求されて いなかった
+        const endsAt = p.currentPeriodEnd ?? p.trialEndsAt ?? trialEnd;
         return { kind: "trial", endsAt, daysLeft: daysLeft(endsAt, now), subscribed: true };
       }
       case "ACTIVE":
