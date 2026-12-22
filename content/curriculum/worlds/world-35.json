@@ -381,7 +381,7 @@
               "items": [
                 "branch"
               ],
-              "emoji": "🌳"
+              "emoji": "🌿"
             },
             "pauseMs": 2000
           },
@@ -1353,7 +1353,7 @@
       },
       "vocab": [
         {
-          "en": "break time",
+          "en": "recess",
           "ja": "休み時間",
           "emoji": "⏸️",
           "core": true,
@@ -1378,14 +1378,14 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Should students wear uniforms? Today, Olive rings her bell, and Amara raises her hand. She says, At my school, break time is only ten minutes. That's not enough time to go outside and come back! Olive says, Thank you, Amara. Who has an opinion? Remember to give a reason. Haru raises his hand and says, I think we should have longer breaks because we need time to relax. Say it with me. I think we should have longer breaks because we need time to relax. Excellent! An opinion is stronger with a reason and an example. Haru adds, For example, we can play outside and talk with our friends. Then Priya says, I partly agree. But then school will finish later. Both ideas are fair. Olive gives everyone a short article from the Hall's newsletter. Let's read the article. \"Do children need longer breaks? Some people say yes. After a good break, many children can concentrate better in class. Break time is also an important activity, because children make friends, solve small problems, and move their bodies. Other people worry about longer breaks. If breaks are longer, the school day may finish later, or there may be less time for lessons. One possibility is to keep the same schedule but add one long break at lunchtime.\" Why can children concentrate better? Because they had a good break. What is one possibility? One long break at lunchtime. Leo says, I like that idea. Kiko says, Me too, but let's ask the teachers what they think. Olive smiles and says, Good listeners make good speakers! Now, phonics. Active, drop the e, add i, t, y. Activity. Able changes b, l, e to b, i, l. Ability. Possible changes b, l, e to b, i, l, too. Possibility. Say the part before i, t, y strongly. Activity, ability, possibility. Next time, Priya brings the results of a survey about school rules!",
+      "teacherScript": "Hello, everyone! Last time, we said, Should students wear uniforms? Today, Olive rings her bell, and Amara raises her hand. She says, At my school, recess is only ten minutes. That's not enough time to go outside and come back! Olive says, Thank you, Amara. Who has an opinion? Remember to give a reason. Haru raises his hand and says, I think we should have longer breaks because we need time to relax. Say it with me. I think we should have longer breaks because we need time to relax. Excellent! An opinion is stronger with a reason and an example. Haru adds, For example, we can play outside and talk with our friends. Then Priya says, I partly agree. But then school will finish later. Both ideas are fair. Olive gives everyone a short article from the Hall's newsletter. Let's read the article. \"Do children need longer breaks? Some people say yes. After a good break, many children can concentrate better in class. Recess is also an important activity, because children make friends, solve small problems, and move their bodies. Other people worry about longer breaks. If breaks are longer, the school day may finish later, or there may be less time for lessons. One possibility is to keep the same schedule but add one long break at lunchtime.\" Why can children concentrate better? Because they had a good break. What is one possibility? One long break at lunchtime. Leo says, I like that idea. Kiko says, Me too, but let's ask the teachers what they think. Olive smiles and says, Good listeners make good speakers! Now, phonics. Active, drop the e, add i, t, y. Activity. Able changes b, l, e to b, i, l. Ability. Possible changes b, l, e to b, i, l, too. Possibility. Say the part before i, t, y strongly. Activity, ability, possibility. Next time, Priya brings the results of a survey about school rules!",
       "conversation": {
         "scene": "Talking about longer breaks at the Children's Council",
         "sceneJa": "こども議会で 休み時間を ながく するか 話しあう",
         "lines": [
           {
             "speaker": "Birimo",
-            "en": "I'm playing Amara! Our break time is only ten minutes. What do you think?",
+            "en": "I'm playing Amara! Our recess is only ten minutes. What do you think?",
             "ja": "ぼく、アマラの やく！ わたしの 学校の 休み時間は 10ぷんだけ。どう 思う？"
           },
           {
@@ -1421,7 +1421,7 @@
         ],
         "aiTask": {
           "goalJa": "キコが アマラの やくを するよ。アマラと 休み時間に ついて 話そう。アマラが Why? や Can you give me an example? と きくので、I think we should ～ because ～. For example, ～. で こたえよう。べつの 見かたも I partly agree. But ～. で 言って みよう",
-          "starterEn": "Let's pretend I'm Amara. Our break time is only ten minutes. What do you think?",
+          "starterEn": "Let's pretend I'm Amara. Our recess is only ten minutes. What do you think?",
           "targetExpressions": [
             "I think we should have longer breaks because we need time to relax.",
             "For example, we can play outside and talk with our friends.",
@@ -1433,7 +1433,7 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm Amara. Our break time is only ten minutes. What do you think?",
+                "en": "Let's pretend I'm Amara. Our recess is only ten minutes. What do you think?",
                 "ja": "わたしは アマラって ことに しよう。わたしたちの やすみじかんは たった 10ぷん なの。きみは どう おもう？"
               },
               "answers": [
@@ -1571,9 +1571,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hi, everyone! Last time, we talked about uniforms. Today, Amara raises her hand. At my school, break time is only ten minutes! Hmm. Is that enough?",
+            "say": "Hi, everyone! Last time, we talked about uniforms. Today, Amara raises her hand. At my school, recess is only ten minutes! Hmm. Is that enough?",
             "subtitleJa": "みんな、やあ！ まえの かいは せいふくに ついて 話したね。きょうは アマラが 手を あげるよ。「わたしの 学校の 休み時間は 10ぷんだけ！」 うーん。それで たりるかな？",
-            "subtitleEn": "Hi, everyone! Last time, we talked about uniforms. Today, Amara raises her hand. At my school, break time is only ten minutes! Hmm. Is that enough?",
+            "subtitleEn": "Hi, everyone! Last time, we talked about uniforms. Today, Amara raises her hand. At my school, recess is only ten minutes! Hmm. Is that enough?",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -1602,14 +1602,14 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Break time. The free time between lessons. No books, just fun! Break time!",
-            "subtitleJa": "break time。じゅぎょうと じゅぎょうの あいだの じゆうな 時間。本は なし、たのしむ だけ！ 休み時間！",
-            "subtitleEn": "Break time. The free time between lessons. No books, just fun! Break time!",
+            "say": "Recess. The free time between lessons. No books, just fun! Recess!",
+            "subtitleJa": "recess。じゅぎょうと じゅぎょうの あいだの じゆうな 時間。本は なし、たのしむ だけ！ 休み時間！",
+            "subtitleEn": "Recess. The free time between lessons. No books, just fun! Recess!",
             "gesture": "open_hands",
             "slide": {
               "title": "Words",
               "items": [
-                "break time"
+                "recess"
               ],
               "emoji": "⏸️"
             },
@@ -2654,7 +2654,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Most students want to choose their own seats. Today is our big school rules discussion. Olive rings her bell and says, Let's think about uniforms one more time. This time, let's look at both sides together. I hold out my right hand and say, On the one hand（いっぽうでは）, uniforms save time. Then I hold out my left hand and say, On the other hand, students can't choose their clothes. Say it with me. On the one hand, uniforms save time. On the other hand, students can't choose their clothes. Fantastic! This is a great way to show two points of view. Every idea has advantages and disadvantages. Birimo asks, What do you mean by save time? Leo answers, I mean we don't have to choose clothes every morning. Then Priya writes a summary on the big board. Let's read the summary. \"Our School Rules Discussion. Uniforms: On the one hand, they save time, and everyone looks equal. On the other hand, students can't choose their clothes, and uniforms can cost a lot. Longer breaks: On the one hand, they help us relax and concentrate. On the other hand, school may finish later. Choosing seats: Most students like it, but nobody should feel left out. Thank you for listening to each other!\" What is one disadvantage of uniforms? They can cost a lot. What is one advantage of longer breaks? They help us relax. Olive looks around the circle. She says, You shared your ideas kindly, and you listened so well. Suddenly, the Tree of Voices begins to shine. On the first empty branch, a golden leaf grows! Everyone cheers. Now, phonics. Let's review i, t, y words. Equal becomes equality. Responsible changes b, l, e to b, i, l and becomes responsibility. Major becomes majority. Say the part before i, t, y strongly. Equality, responsibility, majority. Next time, Amara tells us about a problem at break time. Is it fair or not fair?",
+      "teacherScript": "Hello, everyone! Last time, we said, Most students want to choose their own seats. Today is our big school rules discussion. Olive rings her bell and says, Let's think about uniforms one more time. This time, let's look at both sides together. I hold out my right hand and say, On the one hand（いっぽうでは）, uniforms save time. Then I hold out my left hand and say, On the other hand, students can't choose their clothes. Say it with me. On the one hand, uniforms save time. On the other hand, students can't choose their clothes. Fantastic! This is a great way to show two points of view. Every idea has advantages and disadvantages. Birimo asks, What do you mean by save time? Leo answers, I mean we don't have to choose clothes every morning. Then Priya writes a summary on the big board. Let's read the summary. \"Our School Rules Discussion. Uniforms: On the one hand, they save time, and everyone looks equal. On the other hand, students can't choose their clothes, and uniforms can cost a lot. Longer breaks: On the one hand, they help us relax and concentrate. On the other hand, school may finish later. Choosing seats: Most students like it, but nobody should feel left out. Thank you for listening to each other!\" What is one disadvantage of uniforms? They can cost a lot. What is one advantage of longer breaks? They help us relax. Olive looks around the circle. She says, You shared your ideas kindly, and you listened so well. Suddenly, the Tree of Voices begins to shine. On the first empty branch, a golden leaf grows! Everyone cheers. Now, phonics. Let's review i, t, y words. Equal becomes equality. Responsible changes b, l, e to b, i, l and becomes responsibility. Major becomes majority. Say the part before i, t, y strongly. Equality, responsibility, majority. Next time, Amara tells us about a problem at recess. Is it fair or not fair?",
       "conversation": {
         "scene": "The school rules discussion and the first golden leaf",
         "sceneJa": "学校の ルールの 話しあいと 1まいめの 金の 葉っぱ",
@@ -2757,7 +2757,7 @@
             },
             {
               "partner": {
-                "en": "Now, what about break time? Can you look at both sides?",
+                "en": "Now, what about recess? Can you look at both sides?",
                 "ja": "じゃあ、やすみじかんは？ りょうほうの みかたで かんがえられる？"
               },
               "answers": [
@@ -3327,9 +3327,9 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, On the one hand, uniforms save time. On the other hand, students can't choose their clothes. The first golden leaf is still shining on the Tree of Voices. Today, Olive rings her bell and says, Our next topic is fairness. Amara raises her hand. She looks a little sad. She says, At my school, there is only one soccer ball. Some older students take it every day, and the younger children just watch. Kiko frowns and says, It's not fair if only some people can play. Say it with me. It's not fair if only some people can play. Good! Amara wrote a short story about it for the council. Let's read Amara's story. \"Every day at break time, my friend Nina runs to the field with a big smile. But every day, the same older students are already there with the ball. They play well, and they have a lot of fun. Nina waits by the fence and hopes they will ask her to join. They never do. Nina thinks, Is that fair? I don't think so. But maybe they don't know that I want to play, too.\" Where does Nina wait? By the fence. What does Nina think the older students don't know? That she wants to play, too. Leo says, I see your point, but the older students got there first. Priya says, I partly agree, Leo. But the ball belongs to the whole school. Olive says, Thank you both. It's important to understand everyone, even the older students. Maybe nobody told them how Nina feels. Now, phonics. Inter means between, or with each other. Co means together. International means between nations, like our council. Interview means two people see each other and talk. Cooperate means work together. Next time, the council will think of ways for everyone to join in!",
+      "teacherScript": "Hello, everyone! Last time, we said, On the one hand, uniforms save time. On the other hand, students can't choose their clothes. The first golden leaf is still shining on the Tree of Voices. Today, Olive rings her bell and says, Our next topic is fairness. Amara raises her hand. She looks a little sad. She says, At my school, there is only one soccer ball. Some older students take it every day, and the younger children just watch. Kiko frowns and says, It's not fair if only some people can play. Say it with me. It's not fair if only some people can play. Good! Amara wrote a short story about it for the council. Let's read Amara's story. \"Every day at recess, my friend Nina runs to the field with a big smile. But every day, the same older students are already there with the ball. They play well, and they have a lot of fun. Nina waits by the fence and hopes they will ask her to join. They never do. Nina thinks, Is that fair? I don't think so. But maybe they don't know that I want to play, too.\" Where does Nina wait? By the fence. What does Nina think the older students don't know? That she wants to play, too. Leo says, I see your point, but the older students got there first. Priya says, I partly agree, Leo. But the ball belongs to the whole school. Olive says, Thank you both. It's important to understand everyone, even the older students. Maybe nobody told them how Nina feels. Now, phonics. Inter means between, or with each other. Co means together. International means between nations, like our council. Interview means two people see each other and talk. Cooperate means work together. Next time, the council will think of ways for everyone to join in!",
       "conversation": {
-        "scene": "Talking about fairness at break time",
+        "scene": "Talking about fairness at recess",
         "sceneJa": "休み時間の ボールの つかいかたが 公平か どうか 話しあう",
         "lines": [
           {
@@ -3967,14 +3967,14 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, It's not fair if only some people can play. Today, Olive rings her bell and says, Let's help Nina and the younger children. How can we make break time fair? Leo stands up. He says, I love soccer, and I want everyone to love it, too. Everyone should have a chance to try. Say it with me. Everyone should have a chance to try. Super! Riko asks, How about taking turns? Priya says, That's a good idea. Haru adds, Why don't we make mixed teams? Then big kids and small kids can play together. Leo wrote a plan for the council. Let's read Leo's plan. \"The Break Time Ball Plan. Everyone should have a chance to try. Monday and Wednesday: younger students use the ball. Tuesday and Thursday: older students use the ball. Friday: Mixed Team Day! We make teams with big and small players, so every team is fair. Older students can help younger players and teach them new tricks. Write your name on the sign-up sheet by the door. Let's play together!\" Who uses the ball on Monday? The younger students. What happens on Friday? We make mixed teams. Amara says, I like Mixed Team Day because the older and younger kids can interact and become friends. But Kiko says, I partly agree. A sign-up sheet might take a long time every day. Leo says, That's a good point. Maybe one helper can write the names each morning. Olive smiles. She says, Look how well you work together, like a pilot and a copilot! Now, phonics. Inter means between, or with each other. Interact means do things with each other. An intersection is the place between roads, where they cross. Co means together. A copilot flies a plane together with the pilot. Next time, we will learn what to do when someone is unkind to a friend.",
+      "teacherScript": "Hello, everyone! Last time, we said, It's not fair if only some people can play. Today, Olive rings her bell and says, Let's help Nina and the younger children. How can we make recess fair? Leo stands up. He says, I love soccer, and I want everyone to love it, too. Everyone should have a chance to try. Say it with me. Everyone should have a chance to try. Super! Riko asks, How about taking turns? Priya says, That's a good idea. Haru adds, Why don't we make mixed teams? Then big kids and small kids can play together. Leo wrote a plan for the council. Let's read Leo's plan. \"The Break Time Ball Plan. Everyone should have a chance to try. Monday and Wednesday: younger students use the ball. Tuesday and Thursday: older students use the ball. Friday: Mixed Team Day! We make teams with big and small players, so every team is fair. Older students can help younger players and teach them new tricks. Write your name on the sign-up sheet by the door. Let's play together!\" Who uses the ball on Monday? The younger students. What happens on Friday? We make mixed teams. Amara says, I like Mixed Team Day because the older and younger kids can interact and become friends. But Kiko says, I partly agree. A sign-up sheet might take a long time every day. Leo says, That's a good point. Maybe one helper can write the names each morning. Olive smiles. She says, Look how well you work together, like a pilot and a copilot! Now, phonics. Inter means between, or with each other. Interact means do things with each other. An intersection is the place between roads, where they cross. Co means together. A copilot flies a plane together with the pilot. Next time, we will learn what to do when someone is unkind to a friend.",
       "conversation": {
-        "scene": "Making a fair break time plan",
+        "scene": "Making a fair recess plan",
         "sceneJa": "休み時間を 公平に する アイデアを 出しあう",
         "lines": [
           {
             "speaker": "Ms. Emma",
-            "en": "How can we make break time fair for Nina and her friends?",
+            "en": "How can we make recess fair for Nina and her friends?",
             "ja": "ニーナや その 友だちに とって 休み時間を 公平に するには どう したら いいかしら？"
           },
           {
@@ -4010,7 +4010,7 @@
         ],
         "aiTask": {
           "goalJa": "キコが レオの やくを するよ。レオと 休み時間を 公平に する アイデアを 話しあおう。How about ～ing? / Why don't we ～? で ていあん して、レオに Why? と きかれたら Everyone should have a chance to ～. を つかって 理由を 言おう",
-          "starterEn": "Let's pretend I'm Leo. I love soccer! How can we make break time fair?",
+          "starterEn": "Let's pretend I'm Leo. I love soccer! How can we make recess fair?",
           "targetExpressions": [
             "Everyone should have a chance to try.",
             "How about taking turns? ― That's a good idea.",
@@ -4022,7 +4022,7 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm Leo. I love soccer! How can we make break time fair?",
+                "en": "Let's pretend I'm Leo. I love soccer! How can we make recess fair?",
                 "ja": "わたしは レオって ことに しよう。サッカーが だいすき！ どう すれば やすみじかんを こうへいに できる？"
               },
               "answers": [
@@ -4142,7 +4142,7 @@
             }
           ],
           "closing": {
-            "en": "Now break time is fair for everyone! Great job, everyone!",
+            "en": "Now recess is fair for everyone! Great job, everyone!",
             "ja": "これで やすみじかんは みんなに こうへい！ みんな、よく がんばったね！"
           }
         }
@@ -4608,7 +4608,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Everyone should have a chance to try. Today, Olive brings a picture book from the Hall's library. She says, Sometimes we see someone being unkind. What can we do? Let's think about it together. Then I say, Here are three important things. Never fight, and never laugh along. Stand up for your friend with calm, kind words. And always tell a teacher or another adult right away. You can say, Stop it. That's not kind. Say it with me. Stop it. That's not kind. Well done! Say it calmly, not angrily. Let's read the story. \"Tom loves drawing. One day, Mia picks up his picture and laughs. Your dog looks like a potato, she says, and she teases him in front of everyone. Tom looks down. His friend Sam stands up and says calmly, Stop it. That's not kind. Then Sam stands next to Tom and asks, Are you OK? I'll stay with you. Together, they tell their teacher right away. The next day, Mia comes to Tom and says, I'm sorry. I was wrong. Tom accepts her apology, and they draw a dog together.\" What does Sam say to Mia? Stop it. That's not kind. What does Mia do the next day? She says sorry. Priya says, I think telling a teacher is the most important part because adults can help. Amara says, I partly agree. Staying with Tom is important, too, because then he doesn't feel scared. Leo says, I like the ending. People can change. Olive nods and says, Different people can coexist when we are kind to each other. Now, phonics. Inter means between, or with each other. The internet connects computers with each other. Co means together. A coworker works together with you. Coexist means live together. Next time, we will learn how to invite someone to join us at break time!",
+      "teacherScript": "Hello, everyone! Last time, we said, Everyone should have a chance to try. Today, Olive brings a picture book from the Hall's library. She says, Sometimes we see someone being unkind. What can we do? Let's think about it together. Then I say, Here are three important things. Never fight, and never laugh along. Stand up for your friend with calm, kind words. And always tell a teacher or another adult right away. You can say, Stop it. That's not kind. Say it with me. Stop it. That's not kind. Well done! Say it calmly, not angrily. Let's read the story. \"Tom loves drawing. One day, Mia picks up his picture and laughs. Your dog looks like a potato, she says, and she teases him in front of everyone. Tom looks down. His friend Sam stands up and says calmly, Stop it. That's not kind. Then Sam stands next to Tom and asks, Are you OK? I'll stay with you. Together, they tell their teacher right away. The next day, Mia comes to Tom and says, I'm sorry. I was wrong. Tom accepts her apology, and they draw a dog together.\" What does Sam say to Mia? Stop it. That's not kind. What does Mia do the next day? She says sorry. Priya says, I think telling a teacher is the most important part because adults can help. Amara says, I partly agree. Staying with Tom is important, too, because then he doesn't feel scared. Leo says, I like the ending. People can change. Olive nods and says, Different people can coexist when we are kind to each other. Now, phonics. Inter means between, or with each other. The internet connects computers with each other. Co means together. A coworker works together with you. Coexist means live together. Next time, we will learn how to invite someone to join us at recess!",
       "conversation": {
         "scene": "Talking about a picture book story and practicing safe actions",
         "sceneJa": "えほんの お話を もとに、いじわるを 見た ときの あんぜんな 行動を れんしゅう する",
@@ -5249,7 +5249,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Stop it. That's not kind. Today, there is a short break between council meetings. Olive calls it an intermission. We go out to the Hall's garden and play a ball game with Leo and Amara. Then Kiko sees a new council child named Ken. He is sitting by himself on a bench, looking at a book. Kiko walks over with a smile. She says, Hi, Ken. Do you want to join us? Say it with me. Do you want to join us? Wonderful! Ken looks up and says, Sure! Thank you for asking. He kicks the ball, and everyone cheers. Later, Amara shows us a poster she made with Priya. Let's read the poster. \"How to Include Everyone. Look around at break time. Is anyone sitting by themselves? Walk over, smile, and say, Do you want to join us? Use their name if you know it. Some people may want quiet time, and that is OK, too. You can say, Maybe next time! Nobody should feel left out. A small question can start a big friendship.\" What can you say to invite someone? Do you want to join us? What if someone wants quiet time? That's OK. Say, Maybe next time. Haru says, I think we should always invite people because nobody likes to feel left out. Riko says, I partly agree. But some people really like reading quietly, so we should ask first and listen to the answer. Ken laughs. He says, Today I wanted to play. But tomorrow, I might want to finish my book! Amara and Priya are the coauthors of the poster, because they wrote it together. Now, phonics. Inter means between. An intermission is a break between parts of a show. Co means together. A coauthor writes a book together with someone. A costar acts in a movie together with another star. Next time, we will start a Kindness Campaign!",
+      "teacherScript": "Hello, everyone! Last time, we said, Stop it. That's not kind. Today, there is a short break between council meetings. Olive calls it an intermission. We go out to the Hall's garden and play a ball game with Leo and Amara. Then Kiko sees a new council child named Ken. He is sitting by himself on a bench, looking at a book. Kiko walks over with a smile. She says, Hi, Ken. Do you want to join us? Say it with me. Do you want to join us? Wonderful! Ken looks up and says, Sure! Thank you for asking. He kicks the ball, and everyone cheers. Later, Amara shows us a poster she made with Priya. Let's read the poster. \"How to Include Everyone. Look around at recess. Is anyone sitting by themselves? Walk over, smile, and say, Do you want to join us? Use their name if you know it. Some people may want quiet time, and that is OK, too. You can say, Maybe next time! Nobody should feel left out. A small question can start a big friendship.\" What can you say to invite someone? Do you want to join us? What if someone wants quiet time? That's OK. Say, Maybe next time. Haru says, I think we should always invite people because nobody likes to feel left out. Riko says, I partly agree. But some people really like reading quietly, so we should ask first and listen to the answer. Ken laughs. He says, Today I wanted to play. But tomorrow, I might want to finish my book! Amara and Priya are the coauthors of the poster, because they wrote it together. Now, phonics. Inter means between. An intermission is a break between parts of a show. Co means together. A coauthor writes a book together with someone. A costar acts in a movie together with another star. Next time, we will start a Kindness Campaign!",
       "conversation": {
         "scene": "Inviting Ken to play during the intermission in the Hall's garden",
         "sceneJa": "議事堂の にわで、ベンチに すわって いる ケンを あそびに さそう",
@@ -9271,7 +9271,7 @@
                   "en": "Yes. We have the right to play, so we should share the ball.",
                   "ja": "はい。わたしたちには あそぶ けんりが ある から、ボールを わけあうべき です。",
                   "reply": {
-                    "en": "Sharing the ball! Just like at break time!",
+                    "en": "Sharing the ball! Just like at recess!",
                     "ja": "ボールを わけあう！ やすみじかんの ときと おなじね！"
                   }
                 },
@@ -13875,7 +13875,7 @@
               "items": [
                 "reusable bottle"
               ],
-              "emoji": "🧴"
+              "emoji": "🔊"
             },
             "pauseMs": 2500
           },
@@ -14534,7 +14534,7 @@
               "items": [
                 "cage"
               ],
-              "emoji": "🐣"
+              "emoji": "🔊"
             },
             "pauseMs": 2000
           },
@@ -14566,7 +14566,7 @@
               "items": [
                 "forest"
               ],
-              "emoji": "🌳"
+              "emoji": "🌲"
             },
             "pauseMs": 2000
           },
@@ -16486,7 +16486,7 @@
               "items": [
                 "homework"
               ],
-              "emoji": "📚"
+              "emoji": "📝"
             },
             "pauseMs": 2000
           },
@@ -18490,7 +18490,7 @@
               "items": [
                 "dome"
               ],
-              "emoji": "🧼"
+              "emoji": "🔊"
             },
             "pauseMs": 2000
           },

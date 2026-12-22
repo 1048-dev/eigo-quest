@@ -82,7 +82,7 @@ describe("6. PDF の 名前", () => {
 describe("7. ことば", () => {
   it("ランキングは「さいきん 7にちの コイン」", () => {
     const s = src("src/app/ranking/page.tsx");
-    expect(s).toContain("さいきん 7にちの コイン");
+    expect(s).toContain("さいきん なのかかんの コイン"); // loop159: かなの 子は「ななにち」と よむ ので なのかかん
     expect(s).not.toContain(">こんしゅうの コイン<");
   });
   it("まちがい れんしゅうは「ぜんぶ できたね」", () => {

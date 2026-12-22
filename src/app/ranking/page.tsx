@@ -42,7 +42,7 @@ export default function RankingPage() {
       <OfflineNote show={offline} note={k("ランキングは つながると見られるよ", "ランキングは つながると みられるよ")} />
       <div className="flex gap-2"><Tab on={scope === "national"} onClick={() => setScope("national")}>ぜんこく</Tab><Tab on={scope === "friends"} onClick={() => setScope("friends")}>かぞく</Tab></div>
       {/* loop154: コインは「いまから 7日」（月曜で きれない）→「こんしゅう」では なく「さいきん 7にち」 */}
-      <div className="flex gap-2"><Tab on={metric === "coins"} onClick={() => setMetric("coins")}>さいきん 7にちの コイン</Tab><Tab on={metric === "streak"} onClick={() => setMetric("streak")}>{k("れんぞく日数", "れんぞく にっすう")}</Tab></div>
+      <div className="flex gap-2"><Tab on={metric === "coins"} onClick={() => setMetric("coins")}>{k("さいきん 7日間の コイン", "さいきん なのかかんの コイン")}</Tab><Tab on={metric === "streak"} onClick={() => setMetric("streak")}>{k("れんぞく日数", "れんぞく にっすう")}</Tab></div>
       <ol className="card rpg-rivets divide-y-2 divide-dashed divide-[var(--parchment-edge)]">
         {(rows ?? []).map((r, i) => (
           <li key={r.userId} className={`flex items-center gap-3 p-3 ${r.isMe ? "bg-[var(--surface)]" : ""}`}>

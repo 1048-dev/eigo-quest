@@ -4941,7 +4941,7 @@
               "items": [
                 "farmer"
               ],
-              "emoji": "🚜"
+              "emoji": "🧑‍🌾"
             },
             "pauseMs": 2000
           },
@@ -6253,7 +6253,7 @@
               "items": [
                 "poster"
               ],
-              "emoji": "🖼️"
+              "emoji": "🪧"
             },
             "pauseMs": 2000
           },
@@ -9142,7 +9142,7 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "They were too loud. He hid behind his mom at every festival parade."
+                "They were too loud."
               ],
               "emoji": "🎉"
             }
@@ -13445,7 +13445,7 @@
               "items": [
                 "friend"
               ],
-              "emoji": "👭"
+              "emoji": "🧑‍🤝‍🧑"
             },
             "pauseMs": 2000
           },
@@ -15769,7 +15769,7 @@
           "emoji": "🤝"
         },
         {
-          "en": "Throw your trash in the bin.",
+          "en": "Throw your trash in the trash can.",
           "ja": "ごみを ごみばこに すてて。",
           "action": "ごみを すてる まね",
           "emoji": "🗑️"
@@ -15829,7 +15829,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! The festival will be crowded, so let's review the rules. At the festival, you have to stay with your group. Say it with me. At the festival, you have to stay with your group. Good! You must not touch the fireworks. You should drink water. It's hot. have to と must は きまり、should は アドバイス。 If you get lost, don't walk around. Stay in one place and ask a festival helper for help. Let's practice. You have to throw your trash in the bin. You must not run near the fire. You should wear a hat. You should walk slowly, too. Now, phonics review. Write. Climb. Smiled. Running. Silent w, silent b, drop the e, double the n. Now, tell me one festival rule and one piece of advice.",
+      "teacherScript": "Hello, everyone! The festival will be crowded, so let's review the rules. At the festival, you have to stay with your group. Say it with me. At the festival, you have to stay with your group. Good! You must not touch the fireworks. You should drink water. It's hot. have to と must は きまり、should は アドバイス。 If you get lost, don't walk around. Stay in one place and ask a festival helper for help. Let's practice. You have to throw your trash in the trash can. You must not run near the fire. You should wear a hat. You should walk slowly, too. Now, phonics review. Write. Climb. Smiled. Running. Silent w, silent b, drop the e, double the n. Now, tell me one festival rule and one piece of advice.",
       "conversation": {
         "scene": "Explaining the festival rules",
         "sceneJa": "おまつりの きまりを せつめいする",
@@ -15866,7 +15866,7 @@
           },
           {
             "speaker": "Birimo",
-            "en": "OK! And we have to throw our trash in the bin.",
+            "en": "OK! And we have to throw our trash in the trash can.",
             "ja": "わかった！それと ごみは ごみばこに すてなきゃ ね。"
           }
         ],
@@ -16250,14 +16250,14 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Throw your trash in the bin. Toss! Now, drink some water. Gulp, gulp. Ahh!",
+            "say": "Throw your trash in the trash can. Toss! Now, drink some water. Gulp, gulp. Ahh!",
             "subtitleJa": "ごみを ごみばこに すてて。ぽいっ！ つぎは みずを のんで。ごくごく。ぷはー！",
-            "subtitleEn": "Throw your trash in the bin. Toss! Now, drink some water. Gulp, gulp. Ahh!",
+            "subtitleEn": "Throw your trash in the trash can. Toss! Now, drink some water. Gulp, gulp. Ahh!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
               "items": [
-                "Throw your trash in the bin.",
+                "Throw your trash in the trash can.",
                 "Drink some water."
               ],
               "emoji": "💧"
@@ -16267,16 +16267,16 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Speed challenge! Drink some water! Stay with your group! Throw your trash in the bin! Hold an adult's hand!",
+            "say": "Speed challenge! Drink some water! Stay with your group! Throw your trash in the trash can! Hold an adult's hand!",
             "subtitleJa": "スピード チャレンジ！ みずを のんで！ グループと いっしょに！ ごみを すてて！ おとなと てを つないで！",
-            "subtitleEn": "Speed challenge! Drink some water! Stay with your group! Throw your trash in the bin! Hold an adult's hand!",
+            "subtitleEn": "Speed challenge! Drink some water! Stay with your group! Throw your trash in the trash can! Hold an adult's hand!",
             "gesture": "mime",
             "slide": {
               "title": "Speed challenge",
               "items": [
                 "Drink some water.",
                 "Stay with your group.",
-                "Throw your trash in the bin.",
+                "Throw your trash in the trash can.",
                 "Hold an adult's hand."
               ],
               "emoji": "⚡"
@@ -18772,7 +18772,7 @@
               "items": [
                 "tomorrow"
               ],
-              "emoji": "🌅"
+              "emoji": "📅"
             },
             "pauseMs": 2000
           },

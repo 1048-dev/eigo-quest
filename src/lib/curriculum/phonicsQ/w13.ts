@@ -10,7 +10,8 @@ import { shuffle } from "../shuffle";
 import { CH_CHOICES, S_KANA, S_LABEL, W13_CH_FOCUS, W13_HE_FOCUS, W13_IZ_START, W13_START, W13_S_FOCUS, chBlank, heSpelling, sSound, type SSound } from "../w13Phonics";
 
 /** loop158: ch が「ク」と よまれる ことば（tch / ch の「チ」の 問題に しない） */
-export const CH_K_WORD = /(ache|echo|mechan|stomach|school|chorus|charact|christ|anchor|orchestr|chemi|techn|schedul|chaos|choir|psych|archit)/;
+// loop159: ache は teacher・reaches・peaches に ふくまれる ので ache の まえが e の ときは のぞく
+export const CH_K_WORD = /((?<!e)ache[sd]?\b|echo|mechan|stomach|school|chorus|charact|christ|anchor|orchestr|chemi|techn|schedul|chaos|choir|psych|archit)/;
 
 /**
  * ワールド13 の 回（L361〜）で、フォーカスに ワールド13 の つづりが あれば、フォーカスの 順に ことばに あうもので 問う。
@@ -56,14 +57,26 @@ export function w13Question(item: LearningItemDef, rng: () => number): Pick<Ques
       const vowelTeam = /[aeiou]/.test(b.before) && /[aeiou]/.test(w[at - 2] ?? "") ? w.slice(at - 2, at) : "";
       const short = b.answer === "tch" || b.answer === "dge";
       if (b.answer === "ch" && /[aeiou]/.test(b.before) && !vowelTeam) {
+        // loop159: じぶんの ことば（much）を「much も」と ならべない
+        const others = ["much", "rich", "which", "such"].filter((x) => !new RegExp(`\\b${x}\\b`).test(w)).slice(0, 3).join("・");
         return { promptJa: "＿ に はいる つづりは どれ？", display: b.display, choices: pick(CH_CHOICES[b.answer]), answer: b.answer,
-          explanationJa: `${item.text} は「${b.answer}」。みじかい ぼいんの あと だけど ${b.answer} と かく とくべつな ことば だよ（much・rich・which も）。` };
+          explanationJa: `${item.text} は「${b.answer}」。みじかい ぼいんの あと だけど ${b.answer} と かく とくべつな ことば だよ（${others} も）。` };
+      }
+      // loop159: touch の ou は みじかい「ア」の おと（ouch の ou とは ちがう）
+      if (b.answer === "ch" && vowelTeam === "ou" && /\btouch/.test(w)) {
+        return { promptJa: "＿ に はいる つづりは どれ？", display: b.display, choices: pick(CH_CHOICES[b.answer]), answer: b.answer,
+          explanationJa: `${item.text} は「${b.answer}」。touch の ou は みじかい「ア」の おと だけど、ch と かく とくべつな ことば だよ。` };
       }
       const sound = b.answer === "tch" || b.answer === "ch" ? "チ" : "ヂ";
+      // loop159: page・huge の a・u は みじかい ぼいん では なく、おわりの e で ながく よむ おと
+      const LONG: Record<string, string> = { a: "エイ", e: "イー", i: "アイ", o: "オウ", u: "ユー" };
+      const magicE = b.answer === "ge" && !vowelTeam && LONG[b.before] !== undefined;
       return { promptJa: "＿ に はいる つづりは どれ？", display: b.display, choices: pick(CH_CHOICES[b.answer]), answer: b.answer,
         explanationJa: short
           ? `${item.text} は「${b.answer}」。みじかい ぼいん（${b.before}）の すぐ あとの「${sound}」は ${b.answer} と かく ことが おおいよ。`
-          : `${item.text} は「${b.answer}」。みじかい ぼいんの すぐ あと では ない（${vowelTeam || b.before} の あと）ので ${b.answer} と かくよ。` };
+          : magicE
+            ? `${item.text} は「${b.answer}」。${b.before} は おわりの e で ながく「${LONG[b.before]}」と よむ おと。みじかい ぼいんの すぐ あと では ないので ${b.answer} と かくよ。`
+            : `${item.text} は「${b.answer}」。みじかい ぼいんの すぐ あと では ない（${vowelTeam || b.before} の あと）ので ${b.answer} と かくよ。` };
     }
   }
   return null;

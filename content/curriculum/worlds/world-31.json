@@ -872,7 +872,7 @@
                   "ja": "そこへ いくのに なんにちも かかったんだね。",
                   "reply": {
                     "en": "That's right! Ten days on foot!",
-                    "ja": "そのとおり！ あるいて 10にち！"
+                    "ja": "そのとおり！ あるいて とおか！"
                   }
                 },
                 {
@@ -1001,7 +1001,7 @@
               "items": [
                 "road"
               ],
-              "emoji": "🛤️"
+              "emoji": "🛣️"
             },
             "pauseMs": 2000
           },
@@ -1033,7 +1033,7 @@
               "items": [
                 "walking stick"
               ],
-              "emoji": "🦯"
+              "emoji": "🪵"
             },
             "pauseMs": 2500
           },
@@ -1249,7 +1249,7 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "People used to walk to faraway towns."
+                "People used to carry big packs."
               ],
               "emoji": "🎤"
             },
@@ -2314,7 +2314,7 @@
               "items": [
                 "spinning top"
               ],
-              "emoji": "🪀"
+              "emoji": "🔊"
             },
             "pauseMs": 2500
           },
@@ -6903,7 +6903,7 @@
               "items": [
                 "village"
               ],
-              "emoji": "🏡"
+              "emoji": "🏘️"
             },
             "pauseMs": 2000
           },
@@ -11192,18 +11192,18 @@
               "answers": [
                 {
                   "en": "Before the train was built, the trip took ten days.",
-                  "ja": "きしゃが できる まえは、たびに 10にち かかったんだよ。",
+                  "ja": "きしゃが できる まえは、たびに とおか かかったんだよ。",
                   "reply": {
                     "en": "Yes! Ten long days of walking.",
-                    "ja": "そう！ ながい ながい 10にちの あるき たび。"
+                    "ja": "そう！ ながい ながい とおかの あるき たび。"
                   }
                 },
                 {
                   "en": "I think before the train was built, the trip took ten days.",
-                  "ja": "きしゃが できる まえは、たびに 10にち かかったと おもう。",
+                  "ja": "きしゃが できる まえは、たびに とおか かかったと おもう。",
                   "reply": {
                     "en": "That's right! Ten days on foot.",
-                    "ja": "そのとおり！ あるいて 10にち。"
+                    "ja": "そのとおり！ あるいて とおか。"
                   }
                 }
               ]
@@ -11316,7 +11316,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Compare before and after. Before the train was built, the trip took ten days. After the railway opened, only one day!",
-            "subtitleJa": "きょうの ゴール。まえと あとを くらべよう。「きしゃが できる まえは、たびに 10にち かかった。」 てつどうが できた あとは、たった 1にち！",
+            "subtitleJa": "きょうの ゴール。まえと あとを くらべよう。「きしゃが できる まえは、たびに とおか かかった。」 てつどうが できた あとは、たった 1にち！",
             "subtitleEn": "Today's goal. Compare before and after. Before the train was built, the trip took ten days. After the railway opened, only one day!",
             "gesture": "point",
             "slide": {
@@ -11412,7 +11412,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru says, They walked over the mountains. Before the train was built, the trip took ten days. Riko says, After the railway opened, the trip took only one day. What a big change!",
-            "subtitleJa": "ハルくん「やまを こえて あるいたんだ。きしゃが できる まえは、たびに 10にち かかったよ。」 リコちゃん「てつどうが できた あとは、たった 1にちに なったの。大きな かわりかた！」",
+            "subtitleJa": "ハルくん「やまを こえて あるいたんだ。きしゃが できる まえは、たびに とおか かかったよ。」 リコちゃん「てつどうが できた あとは、たった 1にちに なったの。大きな かわりかた！」",
             "subtitleEn": "Haru says, They walked over the mountains. Before the train was built, the trip took ten days. Riko says, After the railway opened, the trip took only one day. What a big change!",
             "gesture": "open_hands",
             "slide": {
@@ -11535,7 +11535,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. Before the train was built, the trip took ten days.",
-            "subtitleJa": "まねして いってね。「きしゃが できる まえは、たびに 10にち かかった。」",
+            "subtitleJa": "まねして いってね。「きしゃが できる まえは、たびに とおか かかった。」",
             "subtitleEn": "Repeat after me. Before the train was built, the trip took ten days.",
             "gesture": "nod",
             "slide": {
@@ -11599,7 +11599,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz time! Before the train, how long was the trip? A, ten days. B, one day. Think!",
-            "subtitleJa": "クイズ！ きしゃが できる まえ、たびは どのくらい かかった？ A、10にち。B、1にち。かんがえて！",
+            "subtitleJa": "クイズ！ きしゃが できる まえ、たびは どのくらい かかった？ A、とおか。B、1にち。かんがえて！",
             "subtitleEn": "Quiz time! Before the train, how long was the trip? A, ten days. B, one day. Think!",
             "gesture": "think",
             "slide": {
@@ -11615,7 +11615,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A! Ten days. After the railway opened, only one day. Wow!",
-            "subtitleJa": "こたえは A！ 10にち。てつどうが できた あとは、たった 1にち。すごいね！",
+            "subtitleJa": "こたえは A！ とおか。てつどうが できた あとは、たった 1にち。すごいね！",
             "subtitleEn": "It's A! Ten days. After the railway opened, only one day. Wow!",
             "gesture": "clap",
             "slide": {

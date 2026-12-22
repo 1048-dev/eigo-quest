@@ -3001,7 +3001,7 @@
               "items": [
                 "clock"
               ],
-              "emoji": "🕙"
+              "emoji": "🕰️"
             },
             "pauseMs": 2000
           },
@@ -6254,7 +6254,7 @@
               "items": [
                 "bingo"
               ],
-              "emoji": "🎯"
+              "emoji": "🔊"
             },
             "pauseMs": 2000
           },
@@ -10128,7 +10128,7 @@
               "items": [
                 "lake"
               ],
-              "emoji": "🌊"
+              "emoji": "🏞️"
             },
             "pauseMs": 2000
           },
@@ -16199,8 +16199,9 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "first",
-                "then"
+                "First, we'll go to the park.",
+                "Then, we'll have lunch.",
+                "Finally, we'll go home."
               ],
               "emoji": "🎤"
             },
@@ -18169,7 +18170,7 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "I haven't been abroad yet. I want to visit Italy someday!"
+                "I haven't been abroad yet. I want to visit Canada someday!"
               ],
               "emoji": "🎤"
             },
@@ -18201,7 +18202,8 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "I've been to Canada once. It was amazing."
+                "Yes, I have.",
+                "No, I haven't."
               ],
               "emoji": "🎉"
             }

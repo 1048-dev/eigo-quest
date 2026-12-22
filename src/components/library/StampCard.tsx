@@ -28,7 +28,7 @@ export function StampCard({ local, rewardedToday, dailyCoins, offline, now = new
       <p className="mt-1 text-xs text-[var(--ink-2)]">
         {rewardedToday ? "また あした きてね。きょうも たくさん よんで いいよ！" : k("おはなしを 1つ よんで クイズに こたえるか、チャンツを さいごまで きくと もらえるよ（1日1かい）", "おはなしを 1つ よんで クイズに こたえるか、チャンツを さいごまで きくと もらえるよ（1にち 1かい）")}
       </p>
-      <ul className="mt-3 grid grid-cols-7 gap-1 text-center" aria-label={k("さいきん 7日の スタンプ", "さいきん 7にちの スタンプ")}>
+      <ul className="mt-3 grid grid-cols-7 gap-1 text-center" aria-label={k("さいきん 7日の スタンプ", "さいきん なのかかんの スタンプ")}>
         {days.map((d) => {
           const key = localDate(d);
           const has = stamps.has(key);

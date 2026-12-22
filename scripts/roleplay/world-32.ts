@@ -571,9 +571,9 @@ export const WORLD_32: LessonRolePlay[] = [
       ["We use about 200 liters of water a day.", "1にちに やく 200リットルの みずを つかうよ。", "That's right! That's a hundred big bottles!", "そのとおり！ おおきな ペットボトル 100ぽんぶん よ！"],
       ["I think we use about 200 liters of water a day.", "1にちに やく 200リットルの みずを つかうと おもう。", "Yes! That's a lot of water!", "そう！ すごく たくさんの みずね！"],
     ]),
-    T("In the morning, you brush your teeth. Do you turn off the tap?", "あさ、はを みがくよね。じゃぐちの みずは とめる？", [
-      ["Yes, I do! Leaving the tap running for 30 seconds wastes about 6 liters.", "うん、とめるよ！ じゃぐちを 30びょう だしっぱなしに すると、やく 6リットル むだに なるんだ。", "Wow. You know a lot!", "わあ、よく しってるね！"],
-      ["Not always. Sometimes I forget.", "いつもじゃ ない。ときどき わすれちゃう。", "Leaving the tap running for 30 seconds wastes about 6 liters. Let's turn it off!", "じゃぐちを 30びょう だしっぱなしに すると、やく 6リットル むだに なるの。とめようね！"],
+    T("In the morning, you brush your teeth. Do you turn off the faucet?", "あさ、はを みがくよね。じゃぐちの みずは とめる？", [
+      ["Yes, I do! Leaving the faucet running for 30 seconds wastes about 6 liters.", "うん、とめるよ！ じゃぐちを 30びょう だしっぱなしに すると、やく 6リットル むだに なるんだ。", "Wow. You know a lot!", "わあ、よく しってるね！"],
+      ["Not always. Sometimes I forget.", "いつもじゃ ない。ときどき わすれちゃう。", "Leaving the faucet running for 30 seconds wastes about 6 liters. Let's turn it off!", "じゃぐちを 30びょう だしっぱなしに すると、やく 6リットル むだに なるの。とめようね！"],
     ]),
     T("Now it's bath time. Ask me about the shower!", "こんどは おふろの じかん。シャワーの こと、きいて みて！", [
       ["How much water does a shower use?", "シャワーは どのくらい みずを つかうの？", "About 12 liters every minute.", "1ぷんごとに やく 12リットルよ。"],
@@ -585,7 +585,7 @@ export const WORLD_32: LessonRolePlay[] = [
     ]),
     T("Let's keep a water diary this week! What will you write first?", "こんしゅうは みずの にっきを つけよう！ さいしょに なにを かく？", [
       ["I'll write how long my shower is.", "シャワーの じかんを かくよ。", "Good! Let's use a timer.", "いいね！ タイマーを つかおう。"],
-      ["I'll write when I turn off the tap.", "じゃぐちを とめた ときの ことを かくよ。", "Nice! Little things add up.", "いいね！ ちいさな ことが つみかさなるの。"],
+      ["I'll write when I turn off the faucet.", "じゃぐちを とめた ときの ことを かくよ。", "Nice! Little things add up.", "いいね！ ちいさな ことが つみかさなるの。"],
       ["I'll write about 〇〇.", "〇〇 の ことを かくよ。", "Great! I can't wait to read it.", "いいね！ よむのが たのしみ。"],
     ]),
   ], ["Let's count our water together this week!", "こんしゅうは いっしょに みずを かぞえようね！"]),
@@ -596,8 +596,8 @@ export const WORLD_32: LessonRolePlay[] = [
       ["Yes! Hello, everyone! Welcome to our Save Water Campaign!", "うん！ みなさん、こんにちは！「みずを まもろう キャンペーン」へ ようこそ！", "What a big voice! Everyone is listening.", "おおきな こえ！ みんな きいてるよ。"],
     ]),
     T("How can we save water? Tell me your first idea!", "どう したら みずを せつやく できる？ 1つめの アイデアを おしえて！", [
-      ["We can save water by turning off the tap.", "じゃぐちを しめる ことで、みずを せつやく できます。", "Turning off the tap! That's easy.", "じゃぐちを しめる！ かんたん だね。"],
-      ["We can save water by turning off the tap when we brush our teeth.", "はを みがく ときに じゃぐちを しめる ことで、みずを せつやく できます。", "Great! Everyone can do that.", "いいね！ だれでも できるね。"],
+      ["We can save water by turning off the faucet.", "じゃぐちを しめる ことで、みずを せつやく できます。", "Turning off the faucet! That's easy.", "じゃぐちを しめる！ かんたん だね。"],
+      ["We can save water by turning off the faucet when we brush our teeth.", "はを みがく ときに じゃぐちを しめる ことで、みずを せつやく できます。", "Great! Everyone can do that.", "いいね！ だれでも できるね。"],
     ]),
     T("I have an idea, too! Ask me!", "わたしにも アイデアが あるの！ きいて みて！", [
       ["How else can we save water?", "ほかには どう やって みずを せつやく できる？", "We can take shorter showers. One minute less saves about 12 liters!", "シャワーを みじかく する こと。1ぷん へらすと やく 12リットル せつやく できるの！"],

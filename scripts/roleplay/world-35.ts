@@ -55,7 +55,7 @@ export const WORLD_35: LessonRolePlay[] = [
   ], ["Both sides have good reasons! You listened so well.", "どちらの がわにも いい りゆうが あるね！ とても よく きいて いたよ。"]),
 
   L(1023, "kiko", [
-    T("Let's pretend I'm Amara. Our break time is only ten minutes. What do you think?", "わたしは アマラって ことに しよう。わたしたちの やすみじかんは たった 10ぷん なの。きみは どう おもう？", [
+    T("Let's pretend I'm Amara. Our recess is only ten minutes. What do you think?", "わたしは アマラって ことに しよう。わたしたちの やすみじかんは たった 10ぷん なの。きみは どう おもう？", [
       ["I think we should have longer breaks because we need time to relax.", "のんびり する じかんが ひつよう だから、やすみじかんを ながく するべきだと おもう。", "Time to relax! I agree with that.", "のんびり する じかん！ それは さんせい。"],
       ["Ten minutes is too short! I think we need longer breaks.", "10ぷんは みじかすぎる！ やすみじかんは もっと ながい ほうが いいと おもう。", "Too short? I think so, too!", "みじかすぎる？ わたしも そう おもう！"],
     ]),
@@ -109,7 +109,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["I mean we don't have to choose clothes every morning.", "まいあさ ふくを えらばなくて いいって いう いみ。", "Oh, I see! Mornings are faster.", "ああ、なるほど！ あさが はやく なるんだね。"],
       ["I mean mornings are quick. We just put on our uniforms.", "あさが はやいって いう いみ。せいふくを きる だけ だから。", "That's clear! Now I understand.", "わかりやすい！ これで わかったよ。"],
     ]),
-    T("Now, what about break time? Can you look at both sides?", "じゃあ、やすみじかんは？ りょうほうの みかたで かんがえられる？", [
+    T("Now, what about recess? Can you look at both sides?", "じゃあ、やすみじかんは？ りょうほうの みかたで かんがえられる？", [
       ["Sure. On the one hand, longer breaks help us relax. On the other hand, school will finish later.", "うん。いっぽうでは、ながい やすみじかんで のんびり できる。もういっぽうでは、がっこうが おわるのが おそく なる。", "Very fair! You thought about both.", "とても こうへい！ りょうほうを かんがえたね。"],
       ["Sure. On the one hand, longer breaks are fun. On the other hand, we'll have less class time.", "うん。いっぽうでは、ながい やすみじかんは たのしい。もういっぽうでは、じゅぎょうの じかんが へる。", "Good thinking! Both sides are important.", "よく かんがえたね！ どちらの がわも たいせつだね。"],
     ]),
@@ -152,7 +152,7 @@ export const WORLD_35: LessonRolePlay[] = [
   ], ["You thought about everyone's feelings. That's how a council works!", "みんなの きもちを かんがえたね。それが こども ぎかいの やりかただよ！"]),
 
   L(1027, "kiko", [
-    T("Let's pretend I'm Leo. I love soccer! How can we make break time fair?", "わたしは レオって ことに しよう。サッカーが だいすき！ どう すれば やすみじかんを こうへいに できる？", [
+    T("Let's pretend I'm Leo. I love soccer! How can we make recess fair?", "わたしは レオって ことに しよう。サッカーが だいすき！ どう すれば やすみじかんを こうへいに できる？", [
       ["How about taking turns?", "じゅんばんこに するのは どう？", "Taking turns? Tell me more!", "じゅんばんこ？ もっと おしえて！"],
       ["How about taking turns? Younger kids on Monday, older kids on Tuesday.", "じゅんばんこに するのは どう？ げつようびは したの こ、かようびは うえの こ。", "Monday and Tuesday! That's easy to follow.", "げつようびと かようび！ わかりやすいね。"],
     ]),
@@ -172,7 +172,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["That's a good idea.", "それは いい かんがえ だね。", "Thanks! Let's make a sign-up sheet.", "ありがとう！ もうしこみひょうを つくろう。"],
       ["That's a good idea. Everyone should have a chance to try.", "それは いい かんがえ だね。みんなに やって みる チャンスが あるべき だもの。", "Exactly! Nobody will feel left out.", "そのとおり！ だれも なかまはずれに ならないね。"],
     ]),
-  ], ["Now break time is fair for everyone! Great job, everyone!", "これで やすみじかんは みんなに こうへい！ みんな、よく がんばったね！"]),
+  ], ["Now recess is fair for everyone! Great job, everyone!", "これで やすみじかんは みんなに こうへい！ みんな、よく がんばったね！"]),
 
   L(1028, "birimo", [
     T("Let's pretend I'm Olive. Ding! In this picture book, some kids are teasing a boy. What can you say to them?", "ぼくは オリーブって ことに しよう。チリン！ この えほんでは、なんにんかの こが おとこの こを からかって いるんだ。その こたちに なんて いえる？", [
@@ -355,7 +355,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Sure. For example, we don't talk when someone is speaking.", "はい。たとえば、だれかが はなして いる ときは しゃべりません。", "That's a kind way to listen.", "それは やさしい ききかた ね。"],
     ]),
     T("Great! Do you have a second point?", "いいね！ 2つめの ポイントは ある？", [
-      ["Yes. We have the right to play, so we should share the ball.", "はい。わたしたちには あそぶ けんりが ある から、ボールを わけあうべき です。", "Sharing the ball! Just like at break time!", "ボールを わけあう！ やすみじかんの ときと おなじね！"],
+      ["Yes. We have the right to play, so we should share the ball.", "はい。わたしたちには あそぶ けんりが ある から、ボールを わけあうべき です。", "Sharing the ball! Just like at recess!", "ボールを わけあう！ やすみじかんの ときと おなじね！"],
       ["Yes! We have the right to learn, so we should help each other.", "はい！ わたしたちには まなぶ けんりが ある から、たすけあうべき です。", "Helping each other! What a nice point.", "たすけあう こと！ すてきな ポイント ね。"],
     ]),
     T("Now let's switch! You're Olive, and I'm a speaker. I'd like to talk about rights and responsibilities!", "こんどは こうたい！ きみが オリーブで、わたしが はっぴょうする ひと。けんりと やくわりに ついて はなしたいです！", [

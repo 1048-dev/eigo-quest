@@ -8080,7 +8080,7 @@
               "items": [
                 "globe"
               ],
-              "emoji": "🌐"
+              "emoji": "🌍"
             },
             "pauseMs": 2000
           },
@@ -14947,7 +14947,7 @@
             "ja": "シャワーは どれくらい 水を つかうの？ ― 1ぷんで やく 12リットルだよ。"
           },
           {
-            "en": "Leaving the tap running for 30 seconds wastes about 6 liters.",
+            "en": "Leaving the faucet running for 30 seconds wastes about 6 liters.",
             "ja": "水を 30びょう だしっぱなしに すると、やく 6リットルも むだに なるんだ。"
           }
         ],
@@ -14964,7 +14964,7 @@
           "emoji": "🚿"
         },
         {
-          "en": "Brush your teeth. Turn off the tap!",
+          "en": "Brush your teeth. Turn off the faucet!",
           "ja": "はを みがいて。水を とめて！",
           "action": "はみがきを して から じゃぐちを キュッと しめる",
           "emoji": "🪥"
@@ -15011,7 +15011,7 @@
           "emoji": "🚿"
         },
         {
-          "en": "tap",
+          "en": "faucet",
           "ja": "じゃぐち",
           "emoji": "🚰"
         },
@@ -15022,7 +15022,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, People planted trees. As a result, the village became green again. Today, we are back at our camp. Dr. Mira Sands puts a big bottle on the table. It holds two liters of water. She asks, How much water do you use at home in one day? Haru guesses, Ten bottles? Kiko guesses, Fifty bottles? Dr. Mira smiles and shakes her head. In Japan, one person uses about 200 liters of water a day at home. That's a hundred of these bottles! So, We use about 200 liters of water a day. Say it with me. We use about 200 liters of water a day. Wonderful! Birimo's eyes go round. A hundred bottles? Where does it all go? Let's read Dr. Mira's water chart. \"Where Does Our Water Go? In Japan, one person uses about 200 liters of water a day at home. A shower uses about 12 liters a minute, so a five-minute shower uses about 60 liters. A newer toilet uses about 5 liters a flush. If you flush five times, that's about 25 liters. If you leave the tap running while you brush your teeth for 30 seconds, about 6 liters go down the drain. We also use water for cooking, washing dishes, and doing laundry.\" How much water does a five-minute shower use? About 60 liters. How much water does a newer toilet use in one flush? About 5 liters. Riko says, Leaving the tap running for 30 seconds wastes about 6 liters. That's three of these bottles! Now, phonics. Today's ending is o, u, n, t. It sounds like ount. Amount. Count. Account. Count means say the numbers, one, two, three. Amount means how much of something there is, like the amount of water in a bottle. An account is a report of what happened. Next time, we start a save-water campaign in Palm Village!",
+      "teacherScript": "Hello, everyone! Last time, we said, People planted trees. As a result, the village became green again. Today, we are back at our camp. Dr. Mira Sands puts a big bottle on the table. It holds two liters of water. She asks, How much water do you use at home in one day? Haru guesses, Ten bottles? Kiko guesses, Fifty bottles? Dr. Mira smiles and shakes her head. In Japan, one person uses about 200 liters of water a day at home. That's a hundred of these bottles! So, We use about 200 liters of water a day. Say it with me. We use about 200 liters of water a day. Wonderful! Birimo's eyes go round. A hundred bottles? Where does it all go? Let's read Dr. Mira's water chart. \"Where Does Our Water Go? In Japan, one person uses about 200 liters of water a day at home. A shower uses about 12 liters a minute, so a five-minute shower uses about 60 liters. A newer toilet uses about 5 liters a flush. If you flush five times, that's about 25 liters. If you leave the faucet running while you brush your teeth for 30 seconds, about 6 liters go down the drain. We also use water for cooking, washing dishes, and doing laundry.\" How much water does a five-minute shower use? About 60 liters. How much water does a newer toilet use in one flush? About 5 liters. Riko says, Leaving the faucet running for 30 seconds wastes about 6 liters. That's three of these bottles! Now, phonics. Today's ending is o, u, n, t. It sounds like ount. Amount. Count. Account. Count means say the numbers, one, two, three. Amount means how much of something there is, like the amount of water in a bottle. An account is a report of what happened. Next time, we start a save-water campaign in Palm Village!",
       "conversation": {
         "scene": "Counting how much water we use, back at camp",
         "sceneJa": "キャンプで、1日に つかう 水の りょうを かぞえる",
@@ -15069,7 +15069,7 @@
           "targetExpressions": [
             "We use about 200 liters of water a day.",
             "How much water does a shower use? ― About 12 liters a minute.",
-            "Leaving the tap running for 30 seconds wastes about 6 liters."
+            "Leaving the faucet running for 30 seconds wastes about 6 liters."
           ]
         },
         "rolePlay": {
@@ -15101,12 +15101,12 @@
             },
             {
               "partner": {
-                "en": "In the morning, you brush your teeth. Do you turn off the tap?",
+                "en": "In the morning, you brush your teeth. Do you turn off the faucet?",
                 "ja": "あさ、はを みがくよね。じゃぐちの みずは とめる？"
               },
               "answers": [
                 {
-                  "en": "Yes, I do! Leaving the tap running for 30 seconds wastes about 6 liters.",
+                  "en": "Yes, I do! Leaving the faucet running for 30 seconds wastes about 6 liters.",
                   "ja": "うん、とめるよ！ じゃぐちを 30びょう だしっぱなしに すると、やく 6リットル むだに なるんだ。",
                   "reply": {
                     "en": "Wow. You know a lot!",
@@ -15117,7 +15117,7 @@
                   "en": "Not always. Sometimes I forget.",
                   "ja": "いつもじゃ ない。ときどき わすれちゃう。",
                   "reply": {
-                    "en": "Leaving the tap running for 30 seconds wastes about 6 liters. Let's turn it off!",
+                    "en": "Leaving the faucet running for 30 seconds wastes about 6 liters. Let's turn it off!",
                     "ja": "じゃぐちを 30びょう だしっぱなしに すると、やく 6リットル むだに なるの。とめようね！"
                   }
                 }
@@ -15186,7 +15186,7 @@
                   }
                 },
                 {
-                  "en": "I'll write when I turn off the tap.",
+                  "en": "I'll write when I turn off the faucet.",
                   "ja": "じゃぐちを とめた ときの ことを かくよ。",
                   "reply": {
                     "en": "Nice! Little things add up.",
@@ -15213,7 +15213,7 @@
       "recap": {
         "highlightsJa": [
           "We use about 200 liters of water a day.",
-          "How much water does a shower use? ― About 12 liters a minute. / Leaving the tap running for 30 seconds wastes about 6 liters.",
+          "How much water does a shower use? ― About 12 liters a minute. / Leaving the faucet running for 30 seconds wastes about 6 liters.",
           "amount・count・account"
         ]
       },
@@ -15263,7 +15263,7 @@
               "items": [
                 "liter"
               ],
-              "emoji": "🧴"
+              "emoji": "🔊"
             },
             "pauseMs": 2000
           },
@@ -15286,14 +15286,14 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Tap. Turn it on, and water comes out. Turn it off, and it stops. Tap!",
-            "subtitleJa": "tap。ひねると 水が でる。しめると とまる。じゃぐち！",
-            "subtitleEn": "Tap. Turn it on, and water comes out. Turn it off, and it stops. Tap!",
+            "say": "Faucet. Turn it on, and water comes out. Turn it off, and it stops. Faucet!",
+            "subtitleJa": "faucet。ひねると 水が でる。しめると とまる。じゃぐち！",
+            "subtitleEn": "Faucet. Turn it on, and water comes out. Turn it off, and it stops. Faucet!",
             "gesture": "mime",
             "slide": {
               "title": "Words",
               "items": [
-                "tap"
+                "faucet"
               ],
               "emoji": "🚰"
             },
@@ -15389,15 +15389,15 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Let's move! Turn on the shower. Wash your hair! Now brush your teeth. Turn off the tap!",
+            "say": "Let's move! Turn on the shower. Wash your hair! Now brush your teeth. Turn off the faucet!",
             "subtitleJa": "からだを うごかそう！ シャワーを だして。かみを あらって！ こんどは はを みがいて。水を とめて！",
-            "subtitleEn": "Let's move! Turn on the shower. Wash your hair! Now brush your teeth. Turn off the tap!",
+            "subtitleEn": "Let's move! Turn on the shower. Wash your hair! Now brush your teeth. Turn off the faucet!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
               "items": [
                 "Turn on the shower. Wash your hair!",
-                "Brush your teeth. Turn off the tap!"
+                "Brush your teeth. Turn off the faucet!"
               ],
               "emoji": "🚿"
             },
@@ -15423,15 +15423,15 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Speed challenge! Shower! Brush! Tap off! Count! Write!",
+            "say": "Speed challenge! Shower! Brush! Faucet off! Count! Write!",
             "subtitleJa": "スピード チャレンジ！ シャワー！ はみがき！ 水を とめて！ かぞえて！ かいて！",
-            "subtitleEn": "Speed challenge! Shower! Brush! Tap off! Count! Write!",
+            "subtitleEn": "Speed challenge! Shower! Brush! Faucet off! Count! Write!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
               "items": [
                 "Turn on the shower. Wash your hair!",
-                "Brush your teeth. Turn off the tap!",
+                "Brush your teeth. Turn off the faucet!",
                 "Count the buckets. One, two, three!",
                 "Write the number in your water diary."
               ],
@@ -15474,14 +15474,14 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Leaving the tap running for thirty seconds wastes about six liters.",
+            "say": "Leaving the faucet running for thirty seconds wastes about six liters.",
             "subtitleJa": "「水を 30びょう だしっぱなしに すると、やく 6リットル むだに なる。」",
-            "subtitleEn": "Leaving the tap running for thirty seconds wastes about six liters.",
+            "subtitleEn": "Leaving the faucet running for thirty seconds wastes about six liters.",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
               "items": [
-                "Leaving the tap running for 30 seconds wastes about 6 liters."
+                "Leaving the faucet running for 30 seconds wastes about 6 liters."
               ],
               "emoji": "🎤"
             },
@@ -15506,14 +15506,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! You leave the tap running for thirty seconds. How much water goes down the drain? A, about six liters. B, about sixty liters. Think!",
+            "say": "Quiz time! You leave the faucet running for thirty seconds. How much water goes down the drain? A, about six liters. B, about sixty liters. Think!",
             "subtitleJa": "クイズ！ 水を 30びょう だしっぱなしに すると、どれくらい ながれて いく？ A、やく 6リットル。B、やく 60リットル。かんがえて！",
-            "subtitleEn": "Quiz time! You leave the tap running for thirty seconds. How much water goes down the drain? A, about six liters. B, about sixty liters. Think!",
+            "subtitleEn": "Quiz time! You leave the faucet running for thirty seconds. How much water goes down the drain? A, about six liters. B, about sixty liters. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
               "items": [
-                "Leaving the tap running for 30 seconds wastes about 6 liters."
+                "Leaving the faucet running for 30 seconds wastes about 6 liters."
               ],
               "emoji": "❓"
             },
@@ -15529,7 +15529,7 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "Leaving the tap running for 30 seconds wastes about 6 liters."
+                "Leaving the faucet running for 30 seconds wastes about 6 liters."
               ],
               "emoji": "🎉"
             }
@@ -15546,7 +15546,7 @@
               "items": [
                 "We use about 200 liters of water a day.",
                 "How much water does a shower use? ― About 12 liters a minute.",
-                "Leaving the tap running for 30 seconds wastes about 6 liters."
+                "Leaving the faucet running for 30 seconds wastes about 6 liters."
               ],
               "emoji": "🌟"
             }
@@ -15562,11 +15562,11 @@
       "titleJa": "水を まもろう キャンペーン",
       "school": {
         "grade": "高校初級",
-        "topic": "We can save water by turning off the tap.：パームむらの ひろばで「水を まもろう キャンペーン」を はっぴょうし、5つめの たいようの クリスタルが はまる",
+        "topic": "We can save water by turning off the faucet.：パームむらの ひろばで「水を まもろう キャンペーン」を はっぴょうし、5つめの たいようの クリスタルが はまる",
         "grammar": "We can save water by ～ing. / How else can we ～? ― We can ～. / Every drop counts!",
         "expressions": [
           {
-            "en": "We can save water by turning off the tap.",
+            "en": "We can save water by turning off the faucet.",
             "ja": "じゃぐちを しめる ことで、水を せつやく できるよ。",
             "core": true
           },
@@ -15580,7 +15580,7 @@
           }
         ],
         "testPoints": [
-          "We can save water by turning off the tap. で by ～ing（～する ことで）を つかって 水の せつやくの ほうほうを はっぴょう できる",
+          "We can save water by turning off the faucet. で by ～ing（～する ことで）を つかって 水の せつやくの ほうほうを はっぴょう できる",
           "データの つづりの まとめ（-age の average、-ure の temperature、-ease の increase、-ount の amount、1/4 = one quarter）"
         ]
       },
@@ -15592,7 +15592,7 @@
           "emoji": "🪧"
         },
         {
-          "en": "Turn off the tap. Click!",
+          "en": "Turn off the faucet. Click!",
           "ja": "じゃぐちを しめて。キュッ！",
           "action": "てくびを ひねって じゃぐちを しめる まね",
           "emoji": "🚰"
@@ -15661,7 +15661,7 @@
           "emoji": "🌧️"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, We use about 200 liters of water a day. Today is a big day. We are presenting our Save Water Campaign in the square of Palm Village. Fen, Dr. Mira, and many villagers sit on colorful rugs in the shade of the palm trees. Kiko holds up our poster. It has a big blue drop on it. Haru steps forward and says, We can save water by turning off the tap. Say it with me. We can save water by turning off the tap. Wonderful! By plus ing tells us how we do it. Riko asks, How else can we save water? Birimo says, We can take shorter showers. Let's read our campaign poster. \"Every Drop Counts! Join Our Save Water Campaign. One: Turn off the tap while you brush your teeth. You can save about 6 liters every 30 seconds. Two: Take shorter showers. One minute less saves about 12 liters. Three: Use the water from washing vegetables to water the plants. Four: Collect rainwater on rainy days. Five: If you see a leaky tap, tell an adult. Our goal is to cut our water use by one quarter. Small actions add up. Let's do it together!\" How much water can you save if your shower is one minute shorter? About 12 liters. What should you do if you see a leaky tap? Tell an adult. The villagers clap and cheer. Fen's big ears stand straight up. Then the Sun Compass begins to glow. Click! The fifth sun crystal clicks into place! Only one slot is empty now. Now, phonics. Let's review. Average ends like bridge. Temperature ends like picture. Increase ends like geese. Amount ends like count. One quarter. One, slash, four. That means one of four equal parts. Next time, we read a desert story about a girl who found water.",
+      "teacherScript": "Hello, everyone! Last time, we said, We use about 200 liters of water a day. Today is a big day. We are presenting our Save Water Campaign in the square of Palm Village. Fen, Dr. Mira, and many villagers sit on colorful rugs in the shade of the palm trees. Kiko holds up our poster. It has a big blue drop on it. Haru steps forward and says, We can save water by turning off the faucet. Say it with me. We can save water by turning off the faucet. Wonderful! By plus ing tells us how we do it. Riko asks, How else can we save water? Birimo says, We can take shorter showers. Let's read our campaign poster. \"Every Drop Counts! Join Our Save Water Campaign. One: Turn off the faucet while you brush your teeth. You can save about 6 liters every 30 seconds. Two: Take shorter showers. One minute less saves about 12 liters. Three: Use the water from washing vegetables to water the plants. Four: Collect rainwater on rainy days. Five: If you see a leaky faucet, tell an adult. Our goal is to cut our water use by one quarter. Small actions add up. Let's do it together!\" How much water can you save if your shower is one minute shorter? About 12 liters. What should you do if you see a leaky faucet? Tell an adult. The villagers clap and cheer. Fen's big ears stand straight up. Then the Sun Compass begins to glow. Click! The fifth sun crystal clicks into place! Only one slot is empty now. Now, phonics. Let's review. Average ends like bridge. Temperature ends like picture. Increase ends like geese. Amount ends like count. One quarter. One, slash, four. That means one of four equal parts. Next time, we read a desert story about a girl who found water.",
       "conversation": {
         "scene": "Presenting the Save Water Campaign in Palm Village",
         "sceneJa": "パームむらの ひろばで「水を まもろう キャンペーン」の はっぴょう",
@@ -15673,7 +15673,7 @@
           },
           {
             "speaker": "Haru",
-            "en": "We can save water by turning off the tap.",
+            "en": "We can save water by turning off the faucet.",
             "ja": "じゃぐちを しめる ことで、水を せつやく できます。"
           },
           {
@@ -15706,7 +15706,7 @@
           "goalJa": "キコが フェンの やくを するよ。フェンに「水を まもろう キャンペーン」を はっぴょうしよう。We can save water by ～ing. を 2つ いって、さいごに Every drop counts! で しめくくろう",
           "starterEn": "Let's pretend I'm Fen. Everyone is gathering in the village square. Are you ready to start?",
           "targetExpressions": [
-            "We can save water by turning off the tap.",
+            "We can save water by turning off the faucet.",
             "How else can we save water? ― We can take shorter showers.",
             "Every drop counts! Let's do it together."
           ]
@@ -15745,15 +15745,15 @@
               },
               "answers": [
                 {
-                  "en": "We can save water by turning off the tap.",
+                  "en": "We can save water by turning off the faucet.",
                   "ja": "じゃぐちを しめる ことで、みずを せつやく できます。",
                   "reply": {
-                    "en": "Turning off the tap! That's easy.",
+                    "en": "Turning off the faucet! That's easy.",
                     "ja": "じゃぐちを しめる！ かんたん だね。"
                   }
                 },
                 {
-                  "en": "We can save water by turning off the tap when we brush our teeth.",
+                  "en": "We can save water by turning off the faucet when we brush our teeth.",
                   "ja": "はを みがく ときに じゃぐちを しめる ことで、みずを せつやく できます。",
                   "reply": {
                     "en": "Great! Everyone can do that.",
@@ -15867,7 +15867,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "We can save water by turning off the tap.",
+          "We can save water by turning off the faucet.",
           "How else can we save water? ― We can take shorter showers. / Every drop counts! Let's do it together.",
           "average・temperature・increase・amount・1/4"
         ]
@@ -15893,14 +15893,14 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Tell people how to save water. We can save water by turning off the tap. By, plus an ing word, tells how.",
+            "say": "Today's goal. Tell people how to save water. We can save water by turning off the faucet. By, plus an ing word, tells how.",
             "subtitleJa": "きょうの ゴール。水の せつやくの しかたを つたえよう。「じゃぐちを しめる ことで、水を せつやく できる。」 by の あとに ing の ことばで「どう やって」が いえるよ。",
-            "subtitleEn": "Today's goal. Tell people how to save water. We can save water by turning off the tap. By, plus an ing word, tells how.",
+            "subtitleEn": "Today's goal. Tell people how to save water. We can save water by turning off the faucet. By, plus an ing word, tells how.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
               "items": [
-                "We can save water by turning off the tap."
+                "We can save water by turning off the faucet."
               ],
               "emoji": "🎯"
             }
@@ -15940,9 +15940,9 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Leaky. There's a tiny hole, and water comes out. Drip, drip. A leaky tap! Leaky!",
+            "say": "Leaky. There's a tiny hole, and water comes out. Drip, drip. A leaky faucet! Leaky!",
             "subtitleJa": "leaky。小さな あなが あって、水が でて くる。ポタ、ポタ。もれる じゃぐち！ もれる！",
-            "subtitleEn": "Leaky. There's a tiny hole, and water comes out. Drip, drip. A leaky tap! Leaky!",
+            "subtitleEn": "Leaky. There's a tiny hole, and water comes out. Drip, drip. A leaky faucet! Leaky!",
             "gesture": "mime",
             "slide": {
               "title": "Words",
@@ -15972,15 +15972,15 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Kiko holds up the poster. Welcome to our Save Water Campaign! Haru says, We can save water by turning off the tap. Riko asks, How else can we save water?",
+            "say": "Kiko holds up the poster. Welcome to our Save Water Campaign! Haru says, We can save water by turning off the faucet. Riko asks, How else can we save water?",
             "subtitleJa": "キコちゃんが ポスターを かかげる。「水を まもろう キャンペーンへ ようこそ！」 ハルくん「じゃぐちを しめる ことで、水を せつやく できます。」 リコちゃん「ほかに どう やって 水を せつやく できるかな？」",
-            "subtitleEn": "Kiko holds up the poster. Welcome to our Save Water Campaign! Haru says, We can save water by turning off the tap. Riko asks, How else can we save water?",
+            "subtitleEn": "Kiko holds up the poster. Welcome to our Save Water Campaign! Haru says, We can save water by turning off the faucet. Riko asks, How else can we save water?",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
               "items": [
                 "Welcome to our Save Water Campaign!",
-                "We can save water by turning off the tap.",
+                "We can save water by turning off the faucet.",
                 "How else can we save water?"
               ],
               "emoji": "🪧"
@@ -16063,15 +16063,15 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Let's move! Hold up your campaign poster. Up high! Now turn off the tap. Click!",
+            "say": "Let's move! Hold up your campaign poster. Up high! Now turn off the faucet. Click!",
             "subtitleJa": "からだを うごかそう！ キャンペーンの ポスターを かかげて。たかく！ こんどは じゃぐちを しめて。キュッ！",
-            "subtitleEn": "Let's move! Hold up your campaign poster. Up high! Now turn off the tap. Click!",
+            "subtitleEn": "Let's move! Hold up your campaign poster. Up high! Now turn off the faucet. Click!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
               "items": [
                 "Hold up your campaign poster.",
-                "Turn off the tap. Click!"
+                "Turn off the faucet. Click!"
               ],
               "emoji": "🪧"
             },
@@ -16097,15 +16097,15 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Speed challenge! Poster up! Tap off! Catch the rain! Click!",
+            "say": "Speed challenge! Poster up! Faucet off! Catch the rain! Click!",
             "subtitleJa": "スピード チャレンジ！ ポスターを あげて！ 水を とめて！ 雨を うけとめて！ カチッ！",
-            "subtitleEn": "Speed challenge! Poster up! Tap off! Catch the rain! Click!",
+            "subtitleEn": "Speed challenge! Poster up! Faucet off! Catch the rain! Click!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
               "items": [
                 "Hold up your campaign poster.",
-                "Turn off the tap. Click!",
+                "Turn off the faucet. Click!",
                 "Catch the raindrops in your hands.",
                 "Click the crystal into the Sun Compass."
               ],
@@ -16116,14 +16116,14 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Repeat after me. We can save water by turning off the tap.",
+            "say": "Repeat after me. We can save water by turning off the faucet.",
             "subtitleJa": "まねして いってね。「じゃぐちを しめる ことで、水を せつやく できる。」",
-            "subtitleEn": "Repeat after me. We can save water by turning off the tap.",
+            "subtitleEn": "Repeat after me. We can save water by turning off the faucet.",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
               "items": [
-                "We can save water by turning off the tap."
+                "We can save water by turning off the faucet."
               ],
               "emoji": "🎤"
             },
@@ -16180,9 +16180,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! We can save water by, what? A, turning off the tap. B, turn off the tap. Think!",
-            "subtitleJa": "クイズ！ We can save water by の あとは どっち？ A、turning off the tap。B、turn off the tap。かんがえて！",
-            "subtitleEn": "Quiz time! We can save water by, what? A, turning off the tap. B, turn off the tap. Think!",
+            "say": "Quiz time! We can save water by, what? A, turning off the faucet. B, turn off the faucet. Think!",
+            "subtitleJa": "クイズ！ We can save water by の あとは どっち？ A、turning off the faucet。B、turn off the faucet。かんがえて！",
+            "subtitleEn": "Quiz time! We can save water by, what? A, turning off the faucet. B, turn off the faucet. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
@@ -16196,14 +16196,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! By, then an ing word. By turning off the tap. You're a water hero!",
-            "subtitleJa": "こたえは A！ by の あとは ing の ことば。by turning off the tap。あなたは 水の ヒーローだね！",
-            "subtitleEn": "It's A! By, then an ing word. By turning off the tap. You're a water hero!",
+            "say": "It's A! By, then an ing word. By turning off the faucet. You're a water hero!",
+            "subtitleJa": "こたえは A！ by の あとは ing の ことば。by turning off the faucet。あなたは 水の ヒーローだね！",
+            "subtitleEn": "It's A! By, then an ing word. By turning off the faucet. You're a water hero!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "We can save water by turning off the tap."
+                "We can save water by turning off the faucet."
               ],
               "emoji": "🎉"
             }
@@ -16218,7 +16218,7 @@
             "slide": {
               "title": "Today's wrap-up",
               "items": [
-                "We can save water by turning off the tap.",
+                "We can save water by turning off the faucet.",
                 "How else can we save water? ― We can take shorter showers.",
                 "Every drop counts! Let's do it together."
               ],
@@ -16335,7 +16335,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, We can save water by turning off the tap. Tonight, we sit around a campfire under the stars. Fen pulls a small, sandy book out of his bag. He says, Everyone in the desert knows this story. Remember, it's a made-up story. Lina is not a real girl, but her story is like many true stories from dry places. Fen opens the book, and I say, Read the story of a girl who found water. Say it with me. Read the story of a girl who found water. Very good! Let's read it together. \"Lina lived in a small village in the eastern part of a dry valley. It hardly ever rained there, and the old well was almost empty. Every morning, Lina walked for an hour to get water. One day at sunrise, she saw something strange at the dry riverbed. Green plants were growing there, and little birds were hopping around them. But there was no water anywhere. Lina thought, Plants need water. Maybe there is water under the ground! She ran back and told the villagers. They dug and dug. At last, cool water came up. Because of Lina's sharp eyes, the village had water again.\" Why did Lina think there was water? Because she saw green plants and birds. What did the villagers do? They dug, and they found water. What is the lesson of the story? Look carefully, and you can find answers. Now, phonics. Let's review. Geology. Geo means earth, and logy means study. Geologists study rocks and the ground. Original. Origin plus a, l. Eastern. East plus e, r, n. Lina's village was in the eastern part of the valley. One third. One, slash, three. One of three equal parts. Moisture. The plants found moisture under the sand. Next time, it's the Geography Quiz Rally around the oasis!",
+      "teacherScript": "Hello, everyone! Last time, we said, We can save water by turning off the faucet. Tonight, we sit around a campfire under the stars. Fen pulls a small, sandy book out of his bag. He says, Everyone in the desert knows this story. Remember, it's a made-up story. Lina is not a real girl, but her story is like many true stories from dry places. Fen opens the book, and I say, Read the story of a girl who found water. Say it with me. Read the story of a girl who found water. Very good! Let's read it together. \"Lina lived in a small village in the eastern part of a dry valley. It hardly ever rained there, and the old well was almost empty. Every morning, Lina walked for an hour to get water. One day at sunrise, she saw something strange at the dry riverbed. Green plants were growing there, and little birds were hopping around them. But there was no water anywhere. Lina thought, Plants need water. Maybe there is water under the ground! She ran back and told the villagers. They dug and dug. At last, cool water came up. Because of Lina's sharp eyes, the village had water again.\" Why did Lina think there was water? Because she saw green plants and birds. What did the villagers do? They dug, and they found water. What is the lesson of the story? Look carefully, and you can find answers. Now, phonics. Let's review. Geology. Geo means earth, and logy means study. Geologists study rocks and the ground. Original. Origin plus a, l. Eastern. East plus e, r, n. Lina's village was in the eastern part of the valley. One third. One, slash, three. One of three equal parts. Moisture. The plants found moisture under the sand. Next time, it's the Geography Quiz Rally around the oasis!",
       "conversation": {
         "scene": "Reading Lina's story by the campfire",
         "sceneJa": "たき火の そばで リナの おはなしを よむ",
@@ -18835,7 +18835,7 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Your turn! How do you save water? I turn off the tap. Say yours!",
+            "say": "Your turn! How do you save water? I turn off the faucet. Say yours!",
             "subtitleJa": "あなたの ばん！ どうやって 水を せつやく する？「わたしは じゃぐちを しめるよ。」 あなたの ことを いって みて！",
             "gesture": "open_hands",
             "slide": {
@@ -18846,7 +18846,7 @@
               "emoji": "🎤"
             },
             "pauseMs": 5000,
-            "subtitleEn": "Your turn! How do you save water? I turn off the tap. Say yours!"
+            "subtitleEn": "Your turn! How do you save water? I turn off the faucet. Say yours!"
           },
           {
             "kind": "check",
@@ -19006,7 +19006,7 @@
           "emoji": "🌋"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Camels have humps so that they can go a long time without food. The graph shows how hot it is. Today is the World 32 Earth Festival at the oasis! Lanterns hang from the palm trees, and drums go boom, boom! Haru, Kiko, and Riko share their maps, posters, and reports. Fen, Humphrey, and Dr. Mira sit in the front row. Then Fen stands up and says, Hot deserts, cold deserts, rainforests, and icy lands. Every place is different. Every place on Earth has its own amazing story. Say it with me. Every place on Earth has its own amazing story. Wonderful! Let's read the festival poster. \"Welcome to the World 32 Earth Festival! Visit every stand around the oasis. At the climate stand, you can find out why it hardly ever rains in the desert. At the animal stand, you can learn why camels have wide feet. At the graph stand, you can read reports about water and trees. Don't miss the Save Water Corner! Learn how you can save water by turning off the tap. Thank you for exploring the Desert of the Sun with us!\" What can you learn at the animal stand? Why camels have wide feet. Is this a fact or an opinion? Every place on Earth has its own amazing story. It's an opinion, and a wonderful one! Suddenly, the Sun Compass shines like the sun itself. Click! The sixth sun crystal drops in. Congratulations! All six sun crystals are shining! The needle spins, then points to the sea. Far away, we see smoke rising from a volcano. It's the Island of Fire! Now, phonics. Let's review. Geography. Geo means earth. Global. Globe plus a, l. Northern. North plus e, r, n. Three million. Three, then two groups of zero zero zero. No s on million. Average. A, g, e sounds like the end of bridge. Goodbye, Fen! Goodbye, Humphrey and Dr. Mira! See you on the Island of Fire!",
+      "teacherScript": "Hello, everyone! Last time, we said, Camels have humps so that they can go a long time without food. The graph shows how hot it is. Today is the World 32 Earth Festival at the oasis! Lanterns hang from the palm trees, and drums go boom, boom! Haru, Kiko, and Riko share their maps, posters, and reports. Fen, Humphrey, and Dr. Mira sit in the front row. Then Fen stands up and says, Hot deserts, cold deserts, rainforests, and icy lands. Every place is different. Every place on Earth has its own amazing story. Say it with me. Every place on Earth has its own amazing story. Wonderful! Let's read the festival poster. \"Welcome to the World 32 Earth Festival! Visit every stand around the oasis. At the climate stand, you can find out why it hardly ever rains in the desert. At the animal stand, you can learn why camels have wide feet. At the graph stand, you can read reports about water and trees. Don't miss the Save Water Corner! Learn how you can save water by turning off the faucet. Thank you for exploring the Desert of the Sun with us!\" What can you learn at the animal stand? Why camels have wide feet. Is this a fact or an opinion? Every place on Earth has its own amazing story. It's an opinion, and a wonderful one! Suddenly, the Sun Compass shines like the sun itself. Click! The sixth sun crystal drops in. Congratulations! All six sun crystals are shining! The needle spins, then points to the sea. Far away, we see smoke rising from a volcano. It's the Island of Fire! Now, phonics. Let's review. Geography. Geo means earth. Global. Globe plus a, l. Northern. North plus e, r, n. Three million. Three, then two groups of zero zero zero. No s on million. Average. A, g, e sounds like the end of bridge. Goodbye, Fen! Goodbye, Humphrey and Dr. Mira! See you on the Island of Fire!",
       "conversation": {
         "scene": "The World 32 Earth Festival at the oasis",
         "sceneJa": "オアシスで ワールド32 ちきゅう フェスティバル",

@@ -41,7 +41,7 @@ export const WORLD_31: LessonRolePlay[] = [
       ["Wow, a horse! Did people ride horses?", "わあ、うま！ むかしの ひとは うまに のったの？", "Only some people did. Horses cost a lot of money.", "のった ひとは いちぶ だけ。うまは とても おかねが かかったの。"],
     ]),
     T("My last trip to a faraway town was very long. How long did it take, do you think?", "この まえの とおい まちへの たびは とても ながかったの。どのくらい かかったと おもう？", [
-      ["It took many days to get there.", "そこへ いくのに なんにちも かかったんだね。", "That's right! Ten days on foot!", "そのとおり！ あるいて 10にち！"],
+      ["It took many days to get there.", "そこへ いくのに なんにちも かかったんだね。", "That's right! Ten days on foot!", "そのとおり！ あるいて とおか！"],
       ["I think it took many days to get there.", "そこへ いくのに なんにちも かかったと おもう。", "You're right! My legs were so tired!", "あたり！ あしが すごく つかれたよ！"],
     ]),
     T("Now let's switch! I'm a kid from your time. Did people ride horses long ago?", "こんどは こうたい！ わたしは きみの じだいの こども。むかしの ひとは うまに のったの？", [
@@ -427,8 +427,8 @@ export const WORLD_31: LessonRolePlay[] = [
       ["Not really, but this one looks fun!", "あまり。でも これは たのしそう！", "Ha ha! It's a very fun train.", "あはは！ とても たのしい きしゃ なのよ。"],
     ]),
     T("Long ago, people walked over the mountains between the two towns. How long did the trip take?", "むかしは、2つの まちの あいだの やまを あるいて こえたの。たびに どのくらい かかった？", [
-      ["Before the train was built, the trip took ten days.", "きしゃが できる まえは、たびに 10にち かかったんだよ。", "Yes! Ten long days of walking.", "そう！ ながい ながい 10にちの あるき たび。"],
-      ["I think before the train was built, the trip took ten days.", "きしゃが できる まえは、たびに 10にち かかったと おもう。", "That's right! Ten days on foot.", "そのとおり！ あるいて 10にち。"],
+      ["Before the train was built, the trip took ten days.", "きしゃが できる まえは、たびに とおか かかったんだよ。", "Yes! Ten long days of walking.", "そう！ ながい ながい とおかの あるき たび。"],
+      ["I think before the train was built, the trip took ten days.", "きしゃが できる まえは、たびに とおか かかったと おもう。", "That's right! Ten days on foot.", "そのとおり！ あるいて とおか。"],
     ]),
     T("Then the railway came. What changed?", "それから てつどうが できたの。なにが かわった？", [
       ["After the railway opened, the trip took only one day.", "てつどうが できた あと、たびは たった 1にちに なったよ。", "Yes! What a big change!", "そう！ すごく おおきな かわりかた！"],
