@@ -72,7 +72,8 @@ describe("2. すぎた 月の レポート", () => {
 describe("3. 電波なしの テストの データ", () => {
   it("9回 まえの レッスンから 読む", () => {
     // loop145: まえの ワールドは「とれたら」（とれなくても テストは はじめられる）
-    expect(src("src/lib/offline/tests.ts")).toContain("ensureLessonsLoaded(Math.max(1, a.rangeStart - 9), a.rangeStart - 1).catch(() => undefined)");
+    // loop147: 29回 まえまで（fullFloor）。とれない ときは minLesson で つくる（tests/loop147）
+    expect(src("src/lib/offline/tests.ts")).toContain("ensureLessonsLoaded(fullFloor(a), a.rangeStart - 1).catch(() => undefined)");
   });
 });
 

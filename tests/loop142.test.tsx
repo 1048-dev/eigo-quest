@@ -126,8 +126,9 @@ describe("7. ちからだめしの 漢字", () => {
     expect(src("src/lib/yearly/validate.ts")).toContain("ステージ1・2 の promptJa に 漢字");
   });
   it("ステージ3〜 の ヒント・問題文・はじめの ことばは かなモードで 漢字なら 出さない", () => {
-    expect(src("src/components/yearly/SpeakingTask.tsx")).toContain("const askJa = contentJaForChild(prompt.askJa, useKanaMode());");
-    expect(src("src/components/yearly/WritingTaskView.tsx")).toContain("const promptJa = contentJaForChild(task.promptJa, useKanaMode());");
+    // loop147: その うえで 3〜6年の よみ（gradeJa）
+    expect(src("src/components/yearly/SpeakingTask.tsx")).toContain("const askJa = gradeJa(contentJaForChild(prompt.askJa, useKanaMode()) ?? \"\");");
+    expect(src("src/components/yearly/WritingTaskView.tsx")).toContain("const promptJa = gradeJa(contentJaForChild(task.promptJa, useKanaMode()) ?? \"\");");
     expect(src("src/components/yearly/YearlyView.tsx")).toContain("contentJaForChild(test.speaking.introJa, kana)");
   });
 });
