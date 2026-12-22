@@ -522,12 +522,12 @@ export const WORLD_40: LessonRolePlay[] = [
       ["Then I'll find a new dream and try my best.", "そしたら あたらしい ゆめを みつけて、がんばるよ。", "What a positive way to think!", "まえむきな かんがえかたね！"],
     ]),
     T("Now let's switch! You're the visitor, and I'm at my booth. Ask me about my dream!", "こんどは こうたい！ あなたが おきゃくさんで、わたしが ブースの ひと。わたしの ゆめの ことを きいて！", [
-      ["What's your dream?", "あなたの ゆめは なに？", "I'd like to be a music teacher and play the flute with children around the world.", "おんがくの せんせいに なって、せかいじゅうの こどもたちと フルートを ふきたいの。"],
-      ["What will you do first?", "さいしょに なにを するの？", "First, I'll practice the flute every day, because I want to be a music teacher!", "まず、まいにち フルートを れんしゅう する。おんがくの せんせいに なりたいから！"],
+      ["What's your dream?", "あなたの ゆめは なに？", "I'd like to write children's books and translate stories, so children everywhere can read them.", "こどもの ほんを かいたり、おはなしを ほんやく したり したいの。せかいじゅうの こどもたちが よめる ように。"],
+      ["What will you do first?", "さいしょに なにを するの？", "First, I'll read lots of picture books and practice translating every day!", "まず、えほんを たくさん よんで、まいにち ほんやくの れんしゅうを する！"],
     ]),
-    T("My booth has a flute and a big world map. Ask me one more question!", "わたしの ブースには フルートと おおきな せかいちずが あるの。もう 1つ しつもん して！", [
+    T("My booth has picture books and a big world map. Ask me one more question!", "わたしの ブースには えほんと おおきな せかいちずが あるの。もう 1つ しつもん して！", [
       ["What if your dream changes?", "もし ゆめが かわったら？", "Then I'll find a new one. Dreams can grow, too!", "そしたら あたらしい ゆめを みつけるわ。ゆめも そだつのよ！"],
-      ["Why do you like music?", "どうして おんがくが すきなの？", "Because music connects everyone!", "おんがくは みんなを つなぐから！"],
+      ["Why do you like stories?", "どうして おはなしが すきなの？", "Because stories connect everyone!", "おはなしは みんなを つなぐから！"],
     ]),
     T("Let's switch back! I'm a visitor again. Look! The fourth point of the star is glowing pink! What's happening?", "また こうたい！ わたしは また おきゃくさん。みて！ ほしの 4つめの さきが ピンクに ひかってる！ なにが おきてるの？", [
       ["The Ray of Dreams lit up!", "ゆめの ひかりが ともったんだ！", "It's so beautiful!", "とても きれい！"],

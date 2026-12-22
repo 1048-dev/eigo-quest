@@ -569,11 +569,11 @@ export const WORLD_13: LessonRolePlay[] = [
       ["Sorry? Can you say that again?", "えっ？ もう いちど いって くれる？", "A hedgehog! Near the boats!", "ハリネズミ！ ふねの ちかく！"],
       ["Oh, I got it! It's so cute!", "あ、わかった！ すごく かわいい！", "Yes! It's tiny!", "そう！ ちっちゃいね！"],
     ]),
-    T("The hedgehog eats porridge from the fridge on the bridge!", "ハリネズミが はしの うえで れいぞうこの おかゆを たべてる！", [
-      ["Can you speak more slowly, please?", "もっと ゆっくり はなして くれる？", "Sure! The hedgehog eats porridge. Slowly!", "いいよ！ ハリネズミが おかゆを たべる。ゆっくりね！"],
-      ["Sorry? Can you say that again?", "えっ？ もう いちど いって くれる？", "The hedgehog eats porridge!", "ハリネズミが おかゆを たべるの！"],
+    T("The hedgehog eats porridge from the fridge on the bridge!", "ハリネズミが はしの うえで れいぞうこの オートミールを たべてる！", [
+      ["Can you speak more slowly, please?", "もっと ゆっくり はなして くれる？", "Sure! The hedgehog eats porridge. Slowly!", "いいよ！ ハリネズミが オートミールを たべる。ゆっくりね！"],
+      ["Sorry? Can you say that again?", "えっ？ もう いちど いって くれる？", "The hedgehog eats porridge!", "ハリネズミが オートミールを たべるの！"],
     ]),
-    T("Porridge! From the fridge!", "おかゆ！ れいぞうこから！", [
+    T("Porridge! From the fridge!", "オートミール！ れいぞうこから！", [
       ["Oh, I got it. Thank you!", "あ、わかった。ありがとう！", "You're welcome! Ha ha!", "どういたしまして！ あはは！"],
       ["Sorry? From the bridge?", "えっ？ はしから？", "No, from the fridge!", "ちがうよ、れいぞうこから！"],
     ]),

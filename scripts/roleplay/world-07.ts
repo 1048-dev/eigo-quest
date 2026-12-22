@@ -332,7 +332,7 @@ export const WORLD_07: LessonRolePlay[] = [
   L(197, "riko", [
     T("Show me a picture of your friend! Who is this?", "ともだちの しゃしんを みせて！ これは だれ？", [
       ["This is 〇〇.", "こちらは 〇〇。", "Oh! He looks nice!", "わあ！ やさしそう！"],
-      ["This is my best friend!", "これは しんゆうだよ！", "Cool! He looks fun!", "いいね！ たのしそう！"],
+      ["This is my best friend!", "こちらは しんゆうだよ！", "Cool! He looks fun!", "いいね！ たのしそう！"],
       ["This is my little brother.", "こちらは おとうと。", "He's so cute!", "かわいいね！"],
     ]),
     T("What can he do?", "かれは なにが できる？", [
@@ -352,7 +352,7 @@ export const WORLD_07: LessonRolePlay[] = [
 
   L(198, "riko", [
     T("Show me your photo! Who is this?", "しゃしんを みせて！ これは だれ？", [
-      ["This is my mom.", "これは ママ。", "She looks so kind!", "やさしそう！"],
+      ["This is my mom.", "こちらは ママ。", "She looks so kind!", "やさしそう！"],
       ["This is my big sister.", "こちらは おねえちゃん。", "She has a nice smile!", "えがおが すてき！"],
       ["This is 〇〇.", "こちらは 〇〇。", "Nice! Tell me about her!", "いいね！ おしえて！"],
     ]),

@@ -65,8 +65,8 @@ export const OPS = [
   [792, "teacher.segments.17.slide.items", null, ["I've drawn pictures since I was six!"]],
   // 9. だれの ことばか わからない（L451 先生の こたえ・L638 ビリモの こたえ／おはなしに ない マントの ばめん）
   ...["say", "subtitleEn"].map((k) => [451, `teacher.segments.7.${k}`, "Riko asks, How long ago? Maybe a thousand years.", "Riko asks, How long ago? And I say, Maybe a thousand years ago."]),
-  ...["say", "subtitleEn"].map((k) => [638, `teacher.segments.7.${k}`, "Riko asks, Why did he want it? He wanted to control the storms. He tried to steal it at night. But Kai protected it! Silly Lord Grim tripped on his cape!", "Riko asks, Why did he want it? Birimo says, He wanted to control the storms. He tried to steal it at night. And I say, But Kai protected it! She's the protector of the village!"]),
-  [638, "teacher.segments.7.subtitleJa", null, "リコちゃん「どうして ほしかったの？」 ビリモ「あらしを あやつりたかったんだ。よるに ぬすもうと したんだよ。」 わたし「でも カイが まもったの！ カイは むらの まもりて なの！」"],
+  ...["say", "subtitleEn"].map((k) => [638, `teacher.segments.7.${k}`, "Riko asks, Why did he want it? He wanted to control the storms. He tried to steal it at night. But Kai protected it! Silly Lord Grim tripped on his cape!", "Riko asks, Why did he want it? Birimo says, He wanted to control the storms. He tried to steal it at night. Kiko says, But Kai protected it! She's the protector of the village!"]), // ループ 162: キコの ことば
+  [638, "teacher.segments.7.subtitleJa", null, "リコちゃん「どうして ほしかったの？」 ビリモ「あらしを あやつりたかったんだ。よるに ぬすもうと したんだよ。」 キコちゃん「でも カイが まもったの！ カイは むらの まもりて なの！」"], // ループ 162
   // 10. L40: the の スライドに i の おと（/ɪ/）と the の ことばが まざって いた
   [40, "teacher.segments.7.slide.items", null, ["the", "the snack", "the shop"]],
 ];

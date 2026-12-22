@@ -225,7 +225,7 @@ export const WORLD_21: LessonRolePlay[] = [
   ], ["Your room is great! Thanks for showing me!", "すてきな へや だね！ みせて くれて ありがとう！"]),
 
   L(610, "riko", [
-    T("Hello from far away! Can you hear me?", "とおくから こんにちは！ きこえる？", [
+    T("Let's pretend I'm your friend far away. Hello from far away! Can you hear me?", "わたしは とおくに すむ ともだちって ことに しよう。とおくから こんにちは！ きこえる？", [
       ["Yes, loud and clear! What time is it there?", "うん、はっきり きこえるよ！ そっちは なんじ？", "It's nine at night here. It's dark!", "こっちは よるの 9じ。まっくら だよ！"],
       ["Yes! Hi! What time is it there?", "うん！ やあ！ そっちは なんじ？", "It's nine at night. The stars are out!", "よるの 9じ。ほしが でてるよ！"],
     ]),
