@@ -187,7 +187,7 @@ const LEGACY_LESSON_RETRY_MS = 6 * 3600_000;
  * loop149: retry の sinceFinishMs を しんじるのは、その 時刻 まで に この レッスンを ひらいた きろく（lessonStepReach）が ある とき だけ。
  * まえは 新しい レッスンを いつでも「26時間 まえに おわった」と おくれば きのうで かぞえ、れんぞくを つなげ・1日の 回数を こえられた
  */
-async function trustedFinishMs(userId: string, lessonNo: number, now: Date, sinceStartMs?: number, sinceFinishMs?: number): Promise<number | undefined> {
+export async function trustedFinishMs(userId: string, lessonNo: number, now: Date, sinceStartMs?: number, sinceFinishMs?: number): Promise<number | undefined> {
   if (sinceFinishMs == null || !Number.isFinite(sinceFinishMs) || sinceFinishMs <= 0 || sinceFinishMs > RETRY_FINISH_MAX_MS) return undefined;
   if (sinceStartMs != null && sinceStartMs < sinceFinishMs) return undefined;
   const n = await prisma.lessonStepReach.count({ where: { userId, lessonNo, reachedAt: { lte: new Date(now.getTime() - sinceFinishMs + 60_000) } } }).catch(() => 0);
