@@ -8,7 +8,7 @@ import { Gauge } from "@/components/game/StatusBoard";
 import { YearlyResultCard } from "@/components/yearly/YearlyResultCard";
 import { SkillsPanel } from "@/components/parent/SkillsPanel";
 import { ReportLinks, WeeklyPanel } from "@/components/parent/WeeklyPanel";
-import { AUTH_LIMITS, cleanNickname, ChildResponseSchema, ParentSettingsResponseSchema, AuthResultResponseSchema, type ChildOverview } from "@/lib/api/contracts";
+import { AUTH_LIMITS, NICKNAME_INPUT_MAX, nicknameLength, cleanNickname, ChildResponseSchema, ParentSettingsResponseSchema, AuthResultResponseSchema, type ChildOverview } from "@/lib/api/contracts";
 import { avatarFor, sendJson } from "@/lib/auth/client";
 import { recallNoteJa } from "@/lib/report/recallNote";
 import { localDate } from "@/lib/domain/dates";
@@ -110,7 +110,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
     ev.preventDefault();
     setError(null);
     const name = cleanNickname(nickname);
-    if (!name || name.length > AUTH_LIMITS.nicknameMax) { setError(`ニックネームは1〜${AUTH_LIMITS.nicknameMax}文字で入力してください。`); return; }
+    if (!name || nicknameLength(name) > AUTH_LIMITS.nicknameMax) { setError(`ニックネームは1〜${AUTH_LIMITS.nicknameMax}文字で入力してください。`); return; }
     // loop134: 追加の フォームと おなじ（まえは サーバーの「ニックネーム（12文字まで）と学年…を確認してください」だけで わけが わからなかった）
     if (/[<>]/.test(name)) { setError("ニックネームに < > は使えません。"); return; }
     const by = birthYear.trim();
@@ -241,7 +241,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
       {mode === "edit" && (
         <form onSubmit={saveEdit} className="mt-3 space-y-3 rounded-xl border border-[var(--gold)]/40 bg-black/25 p-3" aria-label={`${child.nickname}さんの情報を編集`}>
           <FormMessage error={error} />
-          <TextField label="ニックネーム" value={nickname} maxLength={AUTH_LIMITS.nicknameMax} onChange={(e) => setNickname(e.target.value)} hint={`${AUTH_LIMITS.nicknameMax}文字まで。本名でなくてかまいません。`} />
+          <TextField label="ニックネーム" value={nickname} maxLength={NICKNAME_INPUT_MAX} onChange={(e) => setNickname(e.target.value)} hint={`${AUTH_LIMITS.nicknameMax}文字まで。本名でなくてかまいません。`} />
           {/* loop137: 学年が まだ ない 子は どれも えらんで いない ように 見せる（まえは 1年が えらばれて 見え、1年を おしても なにも おくらなかった） */}
           <GradeSelect value={child.schoolGrade == null && !gradeTouched ? null : grade} onChange={(g) => { setGrade(g); setGradeTouched(true); }} id={`grade-${child.id}`} />
           <p className="-mt-2 text-xs text-[var(--ink-2)]">学年を変えても、レッスンの記録や進みぐあいは変わりません（レッスンはどの学年でも Lesson 1 から順に進みます）。</p>
@@ -283,7 +283,8 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
 /** loop136: 学年を おくるか（いまの 学年 null は えらびなおした ときだけ）。おくらない ときは undefined */
 export function gradeChangeToSend(current: number | null | undefined, picked: number, touched: boolean): number | undefined {
   if (current == null) return touched ? picked : undefined;
-  return picked;
+  // loop152: 名前を なおす だけなら おくらない（中学生に なった 6年の 子は 6 と 見えて いて、おくると 1年 さげて しまい 6年の 漢字が かなに もどった）
+  return touched || picked !== current ? picked : undefined;
 }
 
 export function GradeSelect({ value, onChange, id }: { value: number | null; onChange: (g: number) => void; id: string }) {
@@ -298,6 +299,14 @@ export function GradeSelect({ value, onChange, id }: { value: number | null; onC
           </label>
         ))}
       </div>
+      {/* loop152: 春休みに「新4年生」の 4 を えらぶと 4月に 5年に なり、まだ ならって いない 漢字が 出た（4月に 自動で 上がる ことを どこにも 書いて いなかった） */}
+      <p className="mt-1 text-xs text-[var(--ink-2)]">{gradeHintJa()}</p>
     </fieldset>
   );
+}
+
+/** loop152: 学年の えらびかたの 1行（3月は「4月からの 学年」を えらばない ように） */
+export function gradeHintJa(now = new Date()): string {
+  const base = "いまの学年を選んでください（毎年4月に自動で1つ上がります）。";
+  return localDate(now).slice(5, 7) === "03" ? `${base}3月中は、4月からの新しい学年ではなく、いまの学年を選んでください。` : base;
 }

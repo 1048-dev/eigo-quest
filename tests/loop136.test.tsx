@@ -116,7 +116,10 @@ describe("8. 学年の ない 子", () => {
     expect(gradeChangeToSend(null, 1, false)).toBeUndefined();
     expect(gradeChangeToSend(undefined, 1, false)).toBeUndefined();
     expect(gradeChangeToSend(null, 3, true)).toBe(3);
-    expect(gradeChangeToSend(4, 4, false)).toBe(4);
+    // loop152: かえて いない 学年は おくらない（えらびなおした ときは おくる）
+    expect(gradeChangeToSend(4, 4, false)).toBeUndefined();
+    expect(gradeChangeToSend(4, 4, true)).toBe(4);
+    expect(gradeChangeToSend(4, 5, false)).toBe(5);
     expect(src("src/components/parent/ChildCard.tsx")).not.toContain("schoolGrade: grade, birthYear");
   });
 });

@@ -50,7 +50,8 @@ function StoryRow({ s, open, best }: { s: StoryMeta; open: boolean; best?: numbe
       </span>
       {open ? (
         <span className="shrink-0 text-sm font-black" aria-label={best !== undefined ? `よんだ（${best}もん せいかい）` : "まだ よんでいない"}>
-          {best !== undefined ? "⭐".repeat(Math.max(1, best)) : "▶"}
+          {/* loop152: 0もん せいかいでも ⭐ が 1こ ついて いた */}
+          {best !== undefined ? (best > 0 ? "⭐".repeat(best) : "📖") : "▶"}
         </span>
       ) : <Lock lesson={s.unlockLesson} />}
     </>

@@ -429,8 +429,16 @@ export async function verifyParentPin(parentId: string, pin: string): Promise<bo
   return verifySecret(pin, p?.pinHash ?? (await dummyHash())).then((ok) => ok && !!p);
 }
 
-export async function changeParentPin(parentId: string, newPin: string): Promise<void> {
-  await prisma.parent.update({ where: { id: parentId }, data: { pinHash: await hashSecret(newPin) } });
+/**
+ * loop152: 暗証番号を かえたら、ほかの 端末の「暗証番号を入力ずみ」も けす（まえは 子が 見て おぼえた 暗証番号で ひらいた
+ * 家の タブレットが、かえた あとも おうちの方の ページを ひらいた まま だった）。この 端末（keepSessionId）は そのまま
+ */
+export async function changeParentPin(parentId: string, newPin: string, keepSessionId?: string): Promise<void> {
+  const pinHash = await hashSecret(newPin);
+  await prisma.$transaction([
+    prisma.parent.update({ where: { id: parentId }, data: { pinHash } }),
+    prisma.session.updateMany({ where: { parentId, ...(keepSessionId ? { id: { not: keepSessionId } } : {}) }, data: { pinVerifiedAt: null } }),
+  ]);
 }
 
 export async function changeParentPassword(parentId: string, newPassword: string): Promise<void> {
@@ -451,6 +459,8 @@ export async function resetParentPin(parentId: string, sessionId: string, newPin
   await prisma.$transaction([
     prisma.parent.update({ where: { id: parentId }, data: { pinHash } }),
     prisma.session.update({ where: { id: sessionId }, data: { pinVerifiedAt: now, lineReauthAt: null } }),
+    // loop152: ほかの 端末は もう いちど 新しい 暗証番号を
+    prisma.session.updateMany({ where: { parentId, id: { not: sessionId } }, data: { pinVerifiedAt: null } }),
   ]);
 }
 

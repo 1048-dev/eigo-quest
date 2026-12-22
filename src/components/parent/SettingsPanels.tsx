@@ -11,6 +11,7 @@ import { LineLoginButton } from "@/components/account/LineLoginButton";
 import { defaultAvatarForNewChild, type AvatarCharacter } from "@/lib/domain/avatars";
 import {
   AUTH_LIMITS, AuthResultResponseSchema, cleanNickname, ChildResponseSchema, LineMonthlyResponseSchema, PASSWORD_RULES_JA, ParentSettingsResponseSchema, type LineMonthlyStatus,
+  NICKNAME_INPUT_MAX, nicknameLength,
 } from "@/lib/api/contracts";
 import { passwordChecks, sendJson } from "@/lib/auth/client";
 import { GradeSelect, type Guard } from "./ChildCard";
@@ -28,7 +29,7 @@ export function AddChildForm({ guard, onAdded, onCancel, siblings = [] }: { guar
     ev.preventDefault();
     setError(null);
     const name = cleanNickname(nickname);
-    if (!name || name.length > AUTH_LIMITS.nicknameMax) { setError(`ニックネームは1〜${AUTH_LIMITS.nicknameMax}文字で入力してください。`); return; }
+    if (!name || nicknameLength(name) > AUTH_LIMITS.nicknameMax) { setError(`ニックネームは1〜${AUTH_LIMITS.nicknameMax}文字で入力してください。`); return; }
     if (/[<>]/.test(name)) { setError("ニックネームに < > は使えません。"); return; }
     if (birthYear && !/^20\d{2}$/.test(birthYear)) { setError("生まれ年は西暦4けたで入力してください（空欄でもかまいません）。"); return; }
     setBusy(true);
@@ -42,7 +43,7 @@ export function AddChildForm({ guard, onAdded, onCancel, siblings = [] }: { guar
   return (
     <form onSubmit={submit} className="space-y-3" aria-label="お子さまを追加">
       <FormMessage error={error} />
-      <TextField label="ニックネーム" value={nickname} maxLength={AUTH_LIMITS.nicknameMax} onChange={(e) => setNickname(e.target.value)}
+      <TextField label="ニックネーム" value={nickname} maxLength={NICKNAME_INPUT_MAX} onChange={(e) => setNickname(e.target.value)}
         hint={`画面に表示される名前です（${AUTH_LIMITS.nicknameMax}文字まで）。本名でなくてかまいません。`} placeholder="例：はるくん" />
       <GradeSelect value={grade} onChange={setGrade} id="add-grade" />
       <AvatarPicker name="add-avatar" legend="キャラクター（あとからお子さまの画面でも変えられます）" value={avatar} onChange={setAvatar} size={44} />

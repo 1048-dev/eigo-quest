@@ -685,7 +685,17 @@ export function cleanNickname(s: string): string {
   // 見た目が 空 → ""（絵文字の ❤️ などの セレクタは けさない ため、ほかの 文字が あれば そのまま）
   return /^[\p{M}\p{Cf}\p{Zs}\u17B4\u17B5\u180B-\u180D\u{E0000}-\u{E007F}]*$/u.test(t) ? "" : t;
 }
-const NicknameInput = z.string().transform(cleanNickname).pipe(z.string().min(1).max(AUTH_LIMITS.nicknameMax))
+/**
+ * loop152: ニックネームの 文字数は 見える 文字で かぞえる（まえは UTF-16 で、🌸 が 2文字 → 「ゆいちゃん🌸🌸🌸🌸」の さいごの 🌸 が 入らなかった）
+ */
+export function nicknameLength(s: string): number {
+  const Seg = (Intl as { Segmenter?: new (l?: string, o?: { granularity: "grapheme" }) => { segment(t: string): Iterable<unknown> } }).Segmenter;
+  if (Seg) { let n = 0; for (const _ of new Seg("ja", { granularity: "grapheme" }).segment(s)) n++; return n; } // eslint-disable-line @typescript-eslint/no-unused-vars
+  return [...s].length;
+}
+/** 入力らんの maxLength（UTF-16。絵文字 だけ でも 12こ 入る はば） */
+export const NICKNAME_INPUT_MAX = AUTH_LIMITS.nicknameMax * 4;
+const NicknameInput = z.string().transform(cleanNickname).pipe(z.string().min(1).max(NICKNAME_INPUT_MAX).refine((s) => nicknameLength(s) <= AUTH_LIMITS.nicknameMax))
   // 制御文字・HTML の山かっこは入れない
   .refine((s) => !/[\u0000-\u001f\u007f<>]/.test(s), { message: "invalid characters" });
 const SchoolGradeInput = z.number().int().min(1).max(6);

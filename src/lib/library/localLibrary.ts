@@ -7,6 +7,7 @@
  *  - localStorage が 使えない・こわれた値 のときは「なにも ない」として あつかう。例外は 投げない
  */
 import { localDate } from "@/lib/domain/dates";
+import { LIBRARY_RULES } from "@/lib/domain/config";
 import { isActivityComplete, type LibraryActivity } from "./rules";
 import type { Story } from "./types";
 
@@ -106,7 +107,9 @@ function write(lib: LocalLibrary) {
 export const hasStampToday = (lib: LocalLibrary, now = new Date()) => lib.stamps.includes(localDate(now));
 
 /** よんだ おはなしの id（クイズを さいごまで やった もの） */
-export const readStoryIds = (lib: LocalLibrary) => new Set(Object.keys(lib.stories));
+/** loop152: よめた（storyPassCorrect 問 いじょう せいかい）おはなし だけ。まえは 0もん でも「よんだ」で、きょうの おすすめから きえた */
+export const readStoryIds = (lib: LocalLibrary) =>
+  new Set(Object.entries(lib.stories).filter(([, s]) => (s?.best ?? 0) >= LIBRARY_RULES.storyPassCorrect).map(([id]) => id));
 
 /** 今月の スタンプの数（保護者むけ・一覧の 表示用） */
 export function stampsThisMonth(lib: LocalLibrary, now = new Date()): number {

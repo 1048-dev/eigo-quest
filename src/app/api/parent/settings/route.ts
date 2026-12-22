@@ -53,7 +53,7 @@ export const PATCH = withAuthApi("parent-settings", async (req) => {
     settings = await setDailyLessonLimit(ctx.parent.id, dailyLessonLimit.childId, dailyLessonLimit.limit);
     if (!settings) return authFail(CHILD_NOT_FOUND_JA, 404, "NOT_FOUND");
   }
-  if (changePin) await changeParentPin(ctx.parent.id, changePin.newPin);
+  if (changePin) await changeParentPin(ctx.parent.id, changePin.newPin, ctx.session.id);
   if (changePassword) {
     await changeParentPassword(ctx.parent.id, changePassword.newPassword);
     await destroyOtherSessions(ctx.parent.id, ctx.session.id);

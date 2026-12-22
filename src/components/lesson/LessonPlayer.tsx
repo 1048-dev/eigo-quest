@@ -34,6 +34,7 @@ import { useKanaModeValue } from "@/lib/kana/KanaMode";
 import { KANA_MAX_LESSON, teacherNameKana } from "@/lib/kana";
 import { contentJaForChild, maxKanjiGrade, pickForGrade } from "@/lib/kana/gradeKanji";
 import { lessonForChild } from "@/lib/kana/lessonForChild";
+import { useGradeJa } from "@/lib/kana/useGradeJa";
 import { loadReadings, readingsIfLoaded, type Readings } from "@/lib/kana/readings";
 import type { TeacherPlace } from "@/components/teacher/VirtualClassroom";
 import type { ConversationVariant } from "@/components/lesson/ConversationStep";
@@ -117,6 +118,8 @@ export type LoadedLesson = LessonResponse & { lesson: NonNullable<LessonResponse
 /** initial: はじめの 状態（npm run check:render が とちゅう・おわりの 画面を サーバーで 描くため。ふだんは わたさない） */
 export function LessonPlayer({ data: rawData, offline: offlineAtStart, initial }: { data: LoadedLesson; offline: boolean; initial?: { step?: number; result?: LessonCompleteResponse } }) {
   const kanaMode = useKanaModeValue();
+  // loop152: おわりの シールの やくも 学年の 漢字に（/stickers と おなじ）
+  const gradeJa = useGradeJa();
   // loop138: 1・2年（かなモード）の 子が L401〜 に すすんだ とき、漢字の ある たすけの 日本語（字幕・やく・こつ など）は 出さない
   // loop146: 小3〜6 の 子は まだ ならって いない 漢字の ある ことばを よみに（ことば → よみ の 表は この とき だけ よみこむ）
   const gradeMax = !kanaMode.kana && typeof kanaMode.schoolGrade === "number" && kanaMode.schoolGrade >= 3 ? maxKanjiGrade(kanaMode.schoolGrade) : null;
@@ -358,7 +361,7 @@ export function LessonPlayer({ data: rawData, offline: offlineAtStart, initial }
             <span className="min-w-0">
               <span className="block text-sm font-black text-[var(--gold-dark)]">{result.again ? "もって いる シール" : "シールを ゲット！"}</span>
               <span className="block text-lg font-black [overflow-wrap:anywhere]" lang="en">{sticker.text}</span>
-              <span className="block text-sm text-[var(--ink-2)]">{contentJaForChild(sticker.ja, kanaMode.kana)}</span>
+              <span className="block text-sm text-[var(--ink-2)]">{gradeJa(contentJaForChild(sticker.ja, kanaMode.kana) ?? "")}</span>
             </span>
           </div>
         )}

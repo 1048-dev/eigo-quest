@@ -175,10 +175,16 @@ export async function fillStreakGap(tx: Tx, userId: string, today: string, u: { 
   const day = rewardForStreak(run + 1);
   // loop151: たてなおした れんぞくが 7・14・30日 などに なった とき、その ボーナスも（まえは 1/1 が れんぞく 1 で もらった だけで きえた）
   if (streak === u.streakDays) return day;
-  const extra = rewardForStreak(streak);
-  const bonus = extra.coins.slice(1); // [0] は まいにちボーナス（それは day の ぶん）
+  // loop152: さいごの 日 だけで なく、あいだの 日（1/1 が 7日め など）の ボーナスも（まだ もらって いない かず ＝ まえの れんぞくより 上）
+  const bonus: Reward["coins"] = [];
+  let tickets = 0;
+  for (let n = Math.max(u.streakDays, run + 1) + 1; n <= streak; n++) {
+    const r = rewardForStreak(n);
+    bonus.push(...r.coins.slice(1)); // [0] は まいにちボーナス（それは もう もらった・day の ぶん）
+    tickets += r.rareGachaTickets;
+  }
   if (bonus.length === 0) return day;
-  return { coins: [...day.coins, ...bonus], rareGachaTickets: day.rareGachaTickets + extra.rareGachaTickets, total: day.total + bonus.reduce((s, c) => s + c.amount, 0) };
+  return { coins: [...day.coins, ...bonus], rareGachaTickets: day.rareGachaTickets + tickets, total: day.total + bonus.reduce((s, c) => s + c.amount, 0) };
 }
 
 // ---------------------------------------------------------------------------
@@ -262,7 +268,16 @@ export async function sittingDay(userId: string, now: Date): Promise<string> {
     where: { userId, attemptId: null, createdAt: { gte: new Date(now.getTime() - SITTING_GAP_MS), lte: now } },
     orderBy: { createdAt: "desc" }, select: { createdAt: true },
   }).catch(() => null);
-  if (!resp || localDate(resp.createdAt) !== today) return today;
+  if (!resp || localDate(resp.createdAt) !== today) {
+    // loop152: レッスン（23:20〜0:05・12/31）→ 0:10 の ミニテスト（12/31）→ 1:00 の ボステスト。テストの こたえは attemptId が ある ので
+    // 上では 見えず、ボスが 1/1 に なって 1回 すわった だけで れんぞく +2 → 1時間 いないの まえの テストが きのうで かぞえられて いれば その 日
+    const prev = await prisma.testAttempt.findFirst({
+      where: { userId, createdAt: { gte: new Date(now.getTime() - SITTING_GAP_MS), lte: now } },
+      orderBy: { createdAt: "desc" }, select: { createdAt: true, takenOn: true },
+    }).catch(() => null);
+    if (prev && prev.takenOn < today && localDate(prev.createdAt) === today && prev.takenOn >= localDate(new Date(now.getTime() - MIDNIGHT_LESSON_MS))) return prev.takenOn;
+    return today;
+  }
   const u = await prisma.user.findUnique({ where: { id: userId }, select: { lastStudyDate: true } }).catch(() => null);
   const day = u?.lastStudyDate;
   return day && day < today && day >= localDate(new Date(resp.createdAt.getTime() - MIDNIGHT_LESSON_MS)) ? day : today;
@@ -656,7 +671,8 @@ export function countedDay(at: Date, ledger: { refId: string | null; createdAt: 
   // loop150: その 日か まえの 日の 台帳 だけ（12/31 23:59:40 の 2回めの レッスンを 1/1 0:00:30 の 台帳で 1/1 に しない）
   // loop151: 60秒 いないに 2行 ある（1/1 7:59:30 の テスト と 8:00 に おくりなおした 12/31 の レッスン）ときは いちばん ちかい 行
   const exact = ledger
-    .filter((l) => l.refId && (l.refId === d || l.refId === shiftDay(d, -1)) && Math.abs(l.createdAt.getTime() - t) <= 60_000)
+    // loop152: 2日 まえも（retry は 26時間 しんじる → 12/31 23:50 の おさらいを 1/2 0:30 に おくりなおすと 台帳は 12/31）
+    .filter((l) => l.refId && (l.refId === d || l.refId === shiftDay(d, -1) || l.refId === shiftDay(d, -2)) && Math.abs(l.createdAt.getTime() - t) <= 60_000)
     .sort((a, b) => Math.abs(a.createdAt.getTime() - t) - Math.abs(b.createdAt.getTime() - t))[0];
   if (exact?.refId) return exact.refId;
   // その 日が もう かぞえて あった（その 日の さいしょの おくりでは ない）

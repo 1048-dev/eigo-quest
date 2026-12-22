@@ -258,7 +258,8 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   // としょかんの フリートーク（variant.endpoint あり・lessonNo は いつも 1）は いままでどおり
   // 改善ループ 126: 1・2年の 子（学年で きめた かなモード）は L401 いこうでも タイプさせない
   // 改善ループ 128: 学年が わかる 3〜6年の 子は L400 までも タイプできる（画面と おなじ 学年の きまり。まえは 5年の 子も L1〜400 は ボタン だけ）
-  const noTyping = !variant.endpoint && (kanaMode.kana || ((kanaMode.schoolGrade ?? null) === null && lessonNo <= KANA_MAX_LESSON));
+  // loop152: としょかんの フリートークでも かなモードの 子（1・2年）は タイプさせない（えらぶ ことばが ない ときは 入力らんを のこす）
+  const noTyping = kanaMode.kana || (!variant.endpoint && (kanaMode.schoolGrade ?? null) === null && lessonNo <= KANA_MAX_LESSON);
 
   const send = async (raw: string) => {
     const said = raw.trim();
