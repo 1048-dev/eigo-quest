@@ -45,7 +45,7 @@ const tp = (n, k, from, to) => [n, `school.testPoints.${k}`, from, to];
 /** [lesson, path, from, to]  from が null なら まるごと かえる */
 export const OPS = [
   // 1. L657: クイズの B「キコの おわりかた」を こどもは きいて いない → 先生が キコの ことばも いう（声 あり）
-  ...sayEn(657, 7, "carries him home! I ask,", "carries him home! Kiko says, In my ending, Ember and Lulu come and help him. I ask,"),
+  ...sayEn(657, 7, "carries him home! I ask,", "carries him home! Kiko says, In my ending, Ember and Lulu come and help him. I say,"), // ループ 181 で I ask → I say, What great endings!
   ja(657, 7, "はこんで くれるんだ！」 わたし", "はこんで くれるんだ！」 キコちゃん「わたしの おわりかたでは、エンバーと ルルが たすけに くるの。」 わたし"),
   // L1117: クイズの こたえ「まちがいが 1つ あっても おんがくは とまらない」を こどもは きいて いない（声 あり）
   ...sayEn(1117, 8, "I practiced slowly and kept going. Here's", "I practiced slowly and kept going. One mistake doesn't stop the music. Here's"),

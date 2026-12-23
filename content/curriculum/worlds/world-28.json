@@ -2569,7 +2569,7 @@
               "title": "Quiz",
               "items": [
                 "That's interesting! We do it differently.",
-                "Chopsticks? Can you show me, too? Oops! My rice fell!"
+                "Oops! My rice fell!"
               ],
               "emoji": "❓"
             },
@@ -6519,9 +6519,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Say thank you at the end, then wave goodbye. Great job!",
-            "subtitleJa": "こたえは A！ さいごに ありがとうを いって、てを ふって さようなら。よく できました！",
-            "subtitleEn": "It's A! Say thank you at the end, then wave goodbye. Great job!",
+            "say": "It's A! Thank you for watching! See you in Japan! Then wave goodbye. Great job!",
+            "subtitleJa": "こたえは A！「みて くれて ありがとう！ にほんで あおうね！」 さいごに てを ふってね。よく できました！",
+            "subtitleEn": "It's A! Thank you for watching! See you in Japan! Then wave goodbye. Great job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -9094,14 +9094,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Another means one more. No bus today, Birimo! Great thinking!",
-            "subtitleJa": "こたえは A！ another は「もう 1つ」。きょうは バスじゃ ないよ、ビリモ！ よく かんがえたね！",
-            "subtitleEn": "It's A! Another means one more. No bus today, Birimo! Great thinking!",
+            "say": "It's A! Do you have another reason? Another means one more. Great thinking!",
+            "subtitleJa": "こたえは A！「ほかにも りゆうは ある？」 another は「もう 1つ」。よく かんがえたね！",
+            "subtitleEn": "It's A! Do you have another reason? Another means one more. Great thinking!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Do you have another reason? ― Yes. We can talk with friends."
+                "Do you have another reason?"
               ],
               "emoji": "🎉"
             }
@@ -13058,14 +13058,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Practice makes it easier. Sorry, Birimo, snacks come later! Well done!",
-            "subtitleJa": "こたえは A！ れんしゅう すると かんたんに なるよ。ごめんね ビリモ、おやつは あとでね！ よく できました！",
-            "subtitleEn": "It's A! Practice makes it easier. Sorry, Birimo, snacks come later! Well done!",
+            "say": "It's A! You should practice every day. Practice makes it easier. Well done!",
+            "subtitleJa": "こたえは A！「まいにち れんしゅう した ほうが いいよ。」 れんしゅう すると かんたんに なるよ。よく できました！",
+            "subtitleEn": "It's A! You should practice every day. Practice makes it easier. Well done!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "It's a little difficult. You should practice every day."
+                "You should practice every day."
               ],
               "emoji": "🎉"
             }
@@ -18128,7 +18128,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound review! Hamburger. Judo. In the sentence We eat lunch at school, at is quick. Made of sounds like may-duv.",
-            "subtitleJa": "おとの ふりかえり！ hamburger は 「ham」・bur・ger。judo は 「ju」・do。We eat lunch at school の at は よわく みじかく。made of は「メイダヴ」みたいに きこえるよ。",
+            "subtitleJa": "おとの ふりかえり！ hamburger は 「ham」・bur・ger。judo は 「ju」・do。We eat lunch at school の at は みじかく。made of は「メイダヴ」みたいに きこえるよ。",
             "subtitleEn": "Sound review! Hamburger. Judo. In the sentence We eat lunch at school, at is quick. Made of sounds like may-duv.",
             "gesture": "point",
             "slide": {

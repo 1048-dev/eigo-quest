@@ -201,7 +201,7 @@ id: `thanks`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Thank you very much! | 1+ | L29 | 5 / 2 / 1 / 3 / 2 |  |  |
-| Thank you for ～. | 1+ | L5 | 362 / 225 / 234 / 285 / 178 |  | Thank you for listening. (speeches) |
+| Thank you for ～. | 1+ | L5 | 362 / 225 / 236 / 289 / 178 |  | Thank you for listening. (speeches) |
 | No problem! | 2+ | L484 | 0 / 7 / 25 / 3 / 26 | ✓ | Casual reply to thanks or to a request. |
 | No worries! | 3+ | - | 0 / 0 / 0 / 0 / 0 | ✓ auto-fix | Casual; Stage 1–2 use No problem! (one casual reply). |
 | My pleasure. | 4+ | L998 | 0 / 0 / 0 / 4 / 0 | ✓ | Polite (hotel, guide). |
@@ -254,7 +254,7 @@ id: `praise`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1338 / 805 / 689 / 650 / 380 |  |  |
+| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1338 / 805 / 689 / 646 / 380 |  |  |
 | You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 213 / 155 / 134 / 251 / 100 |  |  |
 | You said "～" so clearly! | 1+ | - | 0 / 0 / 0 / 0 / 0 |  | Praise the specific thing. |
 
@@ -280,7 +280,7 @@ id: `encouragement`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Don't give up! / Keep going! / Keep trying! / Almost! / So close! / Take your time. | 1+ | L9 | 17 / 131 / 85 / 23 / 55 |  |  |
+| Don't give up! / Keep going! / Keep trying! / Almost! / So close! / Take your time. | 1+ | L9 | 17 / 131 / 85 / 23 / 57 |  |  |
 | Break a leg! | 3+ | L773 | 0 / 0 / 37 / 0 / 0 | ✓ | Idiom before a show (L773). |
 
 **Avoid**
@@ -306,7 +306,7 @@ id: `classroom`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 122 / 125 / 90 / 88 / 57 |  |  |
-| Can you ～? | 1+ | L9 | 158 / 209 / 345 / 165 / 142 |  | Softer than Please + verb (style guide §4). |
+| Can you ～? | 1+ | L9 | 158 / 209 / 344 / 165 / 142 |  | Softer than Please + verb (style guide §4). |
 
 **Avoid**
 
@@ -405,7 +405,7 @@ id: `agree`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| You're right. / Good idea! / That's a good idea. | 1+ | L22 | 59 / 112 / 129 / 147 / 48 |  |  |
+| You're right. / Good idea! / That's a good idea. | 1+ | L22 | 59 / 112 / 129 / 146 / 48 |  |  |
 | Me neither. | 2+ | L368 | 0 / 40 / 7 / 2 / 3 | ✓ | After a negative sentence. |
 | I think so, too. / I don't think so. | 2+ | L400 | 0 / 62 / 8 / 23 / 3 | ✓ | L528. |
 | I agree. / I disagree. / I don't agree. | 3+ | L729 | 0 / 0 / 34 / 169 / 49 | ✓ |  |
@@ -526,7 +526,7 @@ id: `opinion`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | ～ because ～. | 1+ | L312 | 187 / 293 / 454 / 797 / 741 |  | Simple reasons (I like dogs because they're cute.). |
-| I think ～. | 2+ | L386 | 0 / 388 / 386 / 834 / 272 | ✓ |  |
+| I think ～. | 2+ | L386 | 0 / 388 / 386 / 834 / 274 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 42 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 43 / 143 / 26 |  | Ms. Emma asks it from Stage 1. |
 | What's your opinion? | 3+ | L822 | 0 / 0 / 17 / 4 / 9 |  | L822. |

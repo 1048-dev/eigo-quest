@@ -528,7 +528,7 @@ export const WORLD_03: LessonRolePlay[] = [
     ]),
     T("We're at the port! Look at the flags! How many flags?", "みなとに ついた！ はたを みて！ はたは いくつ？", [
       ["Twelve flags!", "12まい！", "Wow, so many!", "わあ、たくさん！"],
-      ["Ten flags.", "10まい。", "Ten! Good counting!", "10まい！ かぞえるの じょうず！"],
+      ["Ten flags.", "10まい。", "Ten? Let's count again. Twelve!", "10まい？ もう いちど かぞえよう。12まい！"],
     ]),
     T("I like the blue flag. What color do you like?", "ぼくは あおい はたが すき。きみは なにいろが すき？", [
       ["I like the red flag!", "あかい はたが すき！", "Red is bright!", "あかは あかるいね！"],

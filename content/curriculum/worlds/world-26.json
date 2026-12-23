@@ -1678,9 +1678,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Riko says, I want to be the princess. Haru says, I want to be the dragon in the play. Dragons are so cool!",
-            "subtitleJa": "リコちゃん「わたしは おひめさまの やくが やりたい。」 ハルくん「ぼくは げきで ドラゴンの やくが やりたい。ドラゴンって かっこいい！」",
-            "subtitleEn": "Riko says, I want to be the princess. Haru says, I want to be the dragon in the play. Dragons are so cool!",
+            "say": "Riko says, I want to be the princess. She's brave and kind. Haru says, I want to be the dragon in the play. Dragons are so cool!",
+            "subtitleJa": "リコちゃん「わたしは おひめさまの やくが やりたい。ゆうかんで やさしいから。」 ハルくん「ぼくは げきで ドラゴンの やくが やりたい。ドラゴンって かっこいい！」",
+            "subtitleEn": "Riko says, I want to be the princess. She's brave and kind. Haru says, I want to be the dragon in the play. Dragons are so cool!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -1694,9 +1694,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Then Birimo says, Oh no! I want to be the dragon, too! So Haru says, Let's have an audition! A tryout!",
-            "subtitleJa": "すると ビリモが「えっ！ ぼくも ドラゴンの やくが やりたい！」 そこで ハルくんが「オーディションを しよう！」 ためしに やって みる ことだよ！",
-            "subtitleEn": "Then Birimo says, Oh no! I want to be the dragon, too! So Haru says, Let's have an audition! A tryout!",
+            "say": "Then Birimo says, Oh no! I want to be the dragon, too! So Haru says, You too, Birimo? Then let's have an audition! A tryout!",
+            "subtitleJa": "すると ビリモが「えっ！ ぼくも ドラゴンの やくが やりたい！」 そこで ハルくんが「ビリモも？ じゃあ オーディションを しよう！」 ためしに やって みる ことだよ！",
+            "subtitleEn": "Then Birimo says, Oh no! I want to be the dragon, too! So Haru says, You too, Birimo? Then let's have an audition! A tryout!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -1887,8 +1887,8 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "Oh no! The dragon is coming!",
-                "Oh no… I forgot my lines."
+                "Oh no!",
+                "Oh no…"
               ],
               "emoji": "❓"
             },
@@ -12258,7 +12258,7 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "Walk to the center. Then, look up."
+                "Walk to the door. Then, jump!"
               ],
               "emoji": "🎤"
             },

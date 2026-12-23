@@ -297,7 +297,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, everyone! Welcome to the Sky Continent, World Nine! Today we make This Is Me cards! そらの たいりくへ ようこそ！",
-            "subtitleJa": "みんな、こんにちは！ ワールド9、そらの たいりくへ ようこそ！ きょうは「これが わたし」カードを つくるよ！ そらの たいりくへ ようこそ！",
+            "subtitleJa": "みんな、こんにちは！ ワールド9、そらの たいりくへ ようこそ！ きょうは「これが わたし」カードを つくるよ！",
             "subtitleEn": "Hello, everyone! Welcome to the Sky Continent, World Nine! Today we make This Is Me cards!",
             "gesture": "wave",
             "slide": {
@@ -313,7 +313,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Say what you are good at. I'm good at drawing. And ask, What are you good at? とくいな ことを いおう。",
-            "subtitleJa": "きょうの ゴール。じぶんの とくいな ことを いおう。「わたしは えを かくのが とくい。」 そして「なにが とくい？」と きこう。とくいな ことを いおう。",
+            "subtitleJa": "きょうの ゴール。じぶんの とくいな ことを いおう。「わたしは えを かくのが とくい。」 そして「なにが とくい？」と きこう。",
             "subtitleEn": "Today's goal. Say what you are good at. I'm good at drawing. And ask, What are you good at?",
             "gesture": "point",
             "slide": {
@@ -477,7 +477,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "Let's move! Draw a star in the sky with your finger. Now, point to the car. ゆびで ほしを かいてね。",
-            "subtitleJa": "うごこう！ ゆびで そらに ほしを かいて。つぎは くるまを ゆびさして。ゆびで ほしを かいてね。",
+            "subtitleJa": "うごこう！ ゆびで そらに ほしを かいて。つぎは くるまを ゆびさして。",
             "subtitleEn": "Let's move! Draw a star in the sky with your finger. Now, point to the car.",
             "gesture": "mime",
             "slide": {
@@ -494,7 +494,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "Run in place. Fast, fast! Stop! Show me your card. Hold it up high! カードを みせて！",
-            "subtitleJa": "その ばで はしって。はやく、はやく！ とまって！ カードを みせて。たかく もちあげて！ カードを みせて！",
+            "subtitleJa": "その ばで はしって。はやく、はやく！ とまって！ カードを みせて。たかく もちあげて！",
             "subtitleEn": "Run in place. Fast, fast! Stop! Show me your card. Hold it up high!",
             "gesture": "mime",
             "slide": {
@@ -600,7 +600,8 @@
             "slide": {
               "title": "クイズ",
               "items": [
-                "I'm good at ～."
+                "I'm good at draw.",
+                "I'm good at drawing."
               ],
               "emoji": "❓"
             },
@@ -610,7 +611,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "It's B! I'm good at drawing. Don't forget the ing! You're a star! ing を わすれないでね。",
-            "subtitleJa": "こたえは B！「えを かくのが とくい。」 ing を わすれずに！ きみは スターだね！ ing を わすれないでね。",
+            "subtitleJa": "こたえは B！「えを かくのが とくい。」 ing を わすれずに！ きみは スターだね！",
             "subtitleEn": "It's B! I'm good at drawing. Don't forget the ing! You're a star!",
             "gesture": "clap",
             "slide": {
@@ -10762,7 +10763,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "Fly like a fairy. On your tiptoes! Now, get a haircut. Snip, snip! チョキ チョキ！",
-            "subtitleJa": "ようせいみたいに とんで。つまさきで ふわふわ！ つぎは かみを きって。チョキ、チョキ！ チョキ チョキ！",
+            "subtitleJa": "ようせいみたいに とんで。つまさきで ふわふわ！ つぎは かみを きって。チョキ、チョキ！",
             "subtitleEn": "Fly like a fairy. On your tiptoes! Now, get a haircut. Snip, snip!",
             "gesture": "mime",
             "slide": {
@@ -10846,7 +10847,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! Think of a fun day. It was... It doesn't have to be true. You can make it up! つくりばなしでも いいよ。",
-            "subtitleJa": "あなたの ばん！ たのしかった ひを おもいうかべて。It was…。ほんとうで なくても いいよ。おはなしを つくっても いい！ つくりばなしでも いいよ。",
+            "subtitleJa": "あなたの ばん！ たのしかった ひを おもいうかべて。It was…。ほんとうで なくても いいよ。おはなしを つくっても いい！",
             "subtitleEn": "Your turn! Think of a fun day. It was... It doesn't have to be true. You can make it up!",
             "gesture": "open_hands",
             "slide": {
@@ -10879,7 +10880,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "It's B! It was fun. Yesterday is in the past, so we use was. You're amazing! まえの ことは was！",
-            "subtitleJa": "こたえは B！「たのしかった。」 きのうは もう すぎた ことだから was。すごいね！ まえの ことは was！",
+            "subtitleJa": "こたえは B！「たのしかった。」 きのうは もう すぎた ことだから was。すごいね！",
             "subtitleEn": "It's B! It was fun. Yesterday is in the past, so we use was. You're amazing!",
             "gesture": "clap",
             "slide": {
