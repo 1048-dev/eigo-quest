@@ -7126,7 +7126,8 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "Do I have to ～?"
+                "Yes, you do.",
+                "Yes, I am."
               ],
               "emoji": "❓"
             },
@@ -8536,7 +8537,7 @@
         {
           "en": "nail",
           "ja": "くぎ",
-          "emoji": "🔨",
+          "emoji": "🔩",
           "abstract": true
         },
         {
@@ -8819,7 +8820,7 @@
               "items": [
                 "nail"
               ],
-              "emoji": "🔨"
+              "emoji": "🔩"
             },
             "pauseMs": 2000
           },
@@ -18934,7 +18935,7 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "You don't have to carry it alone. I'll help you.",
+                "You don't have to carry it alone.",
                 "We must put the tools back."
               ],
               "emoji": "❓"

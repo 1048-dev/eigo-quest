@@ -17,7 +17,7 @@ export const RP_OPS = [
     `["We need five one-way tickets, please.", "かたみちの きっぷを 5まい おねがいします。", "Five one-way tickets. Here you are!", "かたみちで 5まい ですね。はい、どうぞ！"]`],
   // 8. L1077: t3 で「かぞくに つたえよう」を えらんだ あとでも「もう 1つ アイデアが あるよ」と あたらしい ように いう
   [36, 1077, `T("I have one more idea. Let's share what we learned with our families!", "もう 1つ アイデアが あるよ。まなんだ ことを かぞくに つたえよう！"`,
-    `T("Let's really do it! Let's share what we learned with our families!", "ほんとうに やろう！ まなんだ ことを かぞくに つたえよう！"`],
+    `T("So let's start at home. Let's share what we learned with our families!", "じゃあ、まずは おうちから。まなんだ ことを かぞくに つたえよう！"`], // ループ 169 で かえた
   // 8. L440: こどもが「わたしの えを みてください」→ きいて いる リコが「じゅんび できたよ！」
   [15, 440, `"Let's look at my picture.", "わたしの えを みてください。", "Yes! I'm ready!", "うん！ じゅんび できたよ！"`,
     `"Let's look at my picture.", "わたしの えを みてください。", "OK! Show me!", "うん！ みせて！"`],

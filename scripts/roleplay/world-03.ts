@@ -458,7 +458,7 @@ export const WORLD_03: LessonRolePlay[] = [
       ["I don't like 〇〇.", "〇〇が すきじゃない。", "OK! Got it!", "わかった！"],
     ]),
     T("Thanks! Now you ask me!", "ありがとう！ こんどは ぼくに きいてみて！", [
-      ["What food do you like?", "なんの たべものが すき？", "I like curry and rice!", "カレーライスが すき！"],
+      ["What food do you like?", "なんの たべものが すき？", "I like pizza! Yummy!", "ピザが すき！ おいしいよね！"],
       ["What food do you like, Haru?", "ハルは どんな たべものが すき？", "I like pizza! Yummy!", "ピザが すき！ おいしいよね！"],
     ]),
   ], ["Our survey is done! Thank you!", "アンケート できた！ ありがとう！"]),

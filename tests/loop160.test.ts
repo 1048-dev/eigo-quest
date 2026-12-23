@@ -72,7 +72,7 @@ describe("ループ 160", () => {
 
   it("vocab と ことばの スライドの 絵文字が いみと あう", () => {
     const want: [number, string, string][] = [
-      [464, "rail", "🔊"], [503, "capsule", "🚀"], [554, "nail", "🔨"], [376, "net", "🐟"], [525, "hunter", "🦉"], [675, "fall", "⬇️"],
+      [464, "rail", "🔊"], [503, "capsule", "🚀"], [554, "nail", "🔩"], [376, "net", "🐟"], [525, "hunter", "🦉"], [675, "fall", "⬇️"],
       [818, "leaf", "🍃"], [873, "driver", "🚌"], [1094, "wagon", "🐴"], [450, "live show", "🎤"], [1166, "street light", "💡"],
     ];
     for (const [n, en, e] of want) {
