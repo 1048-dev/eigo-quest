@@ -57,7 +57,7 @@ export const WORLD_31: LessonRolePlay[] = [
 
   L(903, "kiko", [
     T("Let's pretend I'm Hana, a girl from long ago. This is my house. I'm writing a letter to my grandma. Do you write letters, too?", "わたしは むかしの おんなのこ、ハナって ことに しよう。ここが わたしの いえ。いま、おばあちゃんに てがみを かいて いるよ。きみも てがみを かく？", [
-      ["No, not often. I usually send messages.", "ううん、あまり かかない。たいてい メッセージを おくるよ。", "Messages? I don't know that word!", "メッセージ？ その ことば、しらない！"],
+      ["No, not often. I usually send messages.", "ううん、あまり かかない。たいてい メッセージを おくるよ。", "Messages? Do you mean letters?", "メッセージ？ てがみの こと？"],
       ["Yes, sometimes! I write to my grandma, too.", "うん、ときどき！ わたしも おばあちゃんに かくよ。", "Really? We're the same!", "ほんと？ わたしたち おなじだね！"],
     ]),
     T("In your time, how do you talk to faraway friends?", "きみの じだいでは、とおくの ともだちと どうやって はなすの？", [

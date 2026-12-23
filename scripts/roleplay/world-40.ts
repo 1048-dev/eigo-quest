@@ -320,15 +320,15 @@ export const WORLD_40: LessonRolePlay[] = [
       ["I think she likes the quiet park.", "しずかな こうえんが すきなんだと おもいます。", "That's a nice idea.", "すてきな かんがえ ですね。"],
     ]),
     T("How many children are flying a kite?", "たこを あげて いる こどもは なんにん ですか？", [
-      ["There are two children. They're flying a kite.", "2にん います。たこを あげて います。", "That's right. Good use of There are.", "そのとおり。There are が じょうずに つかえましたね。"],
-      ["There are two children. Their kite looks like a fish!", "2にん います。たこが さかなみたい です！", "Yes, a fish kite! And it's very high.", "そう、さかなの たこ！ とても たかく あがって いますね。"],
+      ["There are two children. They're flying a kite.", "ふたり います。たこを あげて います。", "That's right. Good use of There are.", "そのとおり。There are が じょうずに つかえましたね。"],
+      ["There are two children. Their kite looks like a fish!", "ふたり います。たこが さかなみたい です！", "Yes, a fish kite! And it's very high.", "そう、さかなの たこ！ とても たかく あがって いますね。"],
     ]),
     T("Now let's switch! You're the examiner, and I'm the student. Please ask me about the picture!", "こんどは こうたい！ あなたが めんせつかんで、わたしが せいと。えに ついて しつもん して ください！", [
       ["Look at the picture. What is the boy doing?", "えを みて ください。おとこのこは なにを して いますか？", "He's walking a dog. It has a red leash.", "いぬの さんぽを して います。あかい リードを つけて います。"],
       ["What is the girl doing?", "おんなのこは なにを して いますか？", "She's reading a book. She looks very happy.", "ほんを よんで います。とても たのしそう です。"],
     ]),
     T("I'm ready for another question!", "つぎの しつもんも どうぞ！", [
-      ["How many children are flying a kite?", "たこを あげて いる こどもは なんにん ですか？", "There are two children. Their kite is very high!", "2にん います。たこが とても たかく あがって います！"],
+      ["How many children are flying a kite?", "たこを あげて いる こどもは なんにん ですか？", "There are two children. Their kite is very high!", "ふたり います。たこが とても たかく あがって います！"],
       ["What is the man doing?", "おとこの ひとは なにを して いますか？", "He's selling ice cream from a cart.", "やたいで アイスクリームを うって います。"],
     ]),
   ], ["Let's switch back! I'm the examiner again. Your answers were clear and full. Excellent!", "また こうたい！ わたしは また めんせつかん。こたえが わかりやすくて、くわしかった です。すばらしい！"]),

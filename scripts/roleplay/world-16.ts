@@ -723,7 +723,7 @@ export const WORLD_16: LessonRolePlay[] = [
   L(480, "haru", [
     T("Welcome to our story show! Can you start our story?", "おはなし はっぴょうかいへ ようこそ！ おはなしを はじめて くれる？", [
       ["Sure! Once upon a time, four friends found a map.", "いいよ！ むかしむかし、4にんの ともだちが ちずを みつけました。", "A map! Great start!", "ちず！ いい はじまり！"],
-      ["OK! Once upon a time, two friends lived by the ruins.", "いいよ！ むかしむかし、いせきの そばに 2にんの ともだちが すんで いました。", "Two friends! Nice start!", "2にんの ともだち！ いい はじまり！"],
+      ["OK! Once upon a time, two friends lived by the ruins.", "いいよ！ むかしむかし、いせきの そばに ふたりの ともだちが すんで いました。", "Two friends! Nice start!", "ふたりの ともだち！ いい はじまり！"],
     ]),
     T("What did they do first?", "まず なにを したの？", [
       ["First, they walked to the ruins. Then, they found a key.", "まず、いせきまで あるきました。それから、かぎを みつけました。", "A key! Exciting!", "かぎ！ わくわく するね！"],

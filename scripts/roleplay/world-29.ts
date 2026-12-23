@@ -343,8 +343,8 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Let's vote. Raise your hand if you like the park.", "たすうけつで きめよう。こうえんが いい ひとは てを あげて。", "Six hands for the park!", "こうえんは 6にん！"],
     ]),
     T("Now ask about the beach!", "こんどは すなはまに ついて きいて。", [
-      ["Raise your hand if you like the beach.", "すなはまが いい ひとは てを あげて。", "Three hands for the beach. And one for the garden.", "すなはまは 3にん。にわは 1にん。"],
-      ["Next, raise your hand if you like the beach.", "つぎは、すなはまが いい ひとは てを あげて。", "Three for the beach, and one for the garden.", "すなはまは 3にん、にわは 1にん。"],
+      ["Raise your hand if you like the beach.", "すなはまが いい ひとは てを あげて。", "Three hands for the beach. And one for the garden.", "すなはまは 3にん。にわは ひとり。"],
+      ["Next, raise your hand if you like the beach.", "つぎは、すなはまが いい ひとは てを あげて。", "Three for the beach, and one for the garden.", "すなはまは 3にん、にわは ひとり。"],
     ]),
     T("Oh, Anchor was sleeping! Can you tell him what happened?", "あっ、アンカーが ねてたの！ なにが あったか おしえて あげて くれる？", [
       ["Sure! We said, “Let's vote.” Most people chose the park.", "いいよ！「たすうけつで きめよう」って いったの。いちばん おおかったのは こうえん。", "Woof! Anchor looks happy.", "ワン！ アンカー、うれしそう。"],

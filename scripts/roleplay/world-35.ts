@@ -84,7 +84,7 @@ export const WORLD_35: LessonRolePlay[] = [
     ]),
     T("Do you have a question about the results?", "けっかに ついて しつもんは ある？", [
       ["Yes. How many students want longer breaks?", "うん。やすみじかんを ながく したい せいとは なんにん？", "Let me check. Twelve out of twenty students do. That's more than half!", "しらべて みるね。20にん ちゅう 12にん だよ。はんぶんより おおいね！"],
-      ["Yes! How many students want more homework?", "うん！ しゅくだいを ふやしたい せいとは なんにん？", "Only two! Most kids don't want more homework.", "たった 2にん！ ほとんどの こは しゅくだいを ふやしたく ないんだ。"],
+      ["Yes! How many students want more homework?", "うん！ しゅくだいを ふやしたい せいとは なんにん？", "Only two! Most kids don't want more homework.", "たった ふたり！ ほとんどの こは しゅくだいを ふやしたく ないんだ。"],
     ]),
     T("Look at the homework bar. What does it show?", "しゅくだいの ぼうを みて。なにが わかる？", [
       ["Only a few students want more homework.", "しゅくだいを ふやしたい せいとは ほんの すこし だけ。", "Right! It's a very short bar.", "そう！ とても みじかい ぼうだね。"],
@@ -392,9 +392,9 @@ export const WORLD_35: LessonRolePlay[] = [
   ], ["What a great plan! Flowers will make our station bright!", "すてきな けいかく！ はなで えきが あかるく なるね！"]),
 
   L(1037, "haru", [
-    T("Let's pretend I'm Priya. My teacher and I got a little lost at the station. Do you have any ideas?", "ぼくは プリヤって ことに しよう。せんせいと ぼく、えきで ちょっと まよっちゃったんだ。なにか アイデアは ある？", [
+    T("Let's pretend I'm Priya. My teacher and I got a little lost at the station. Do you have any ideas?", "ぼくは プリヤって ことに しよう。せんせいと わたし、えきで ちょっと まよっちゃったの。なにか アイデアは ある？", [
       ["Yes! How about making a map for visitors?", "うん！ おとずれる ひとの ための ちずを つくるのは どう？", "A map! That would really help.", "ちず！ それは ほんとうに たすかる。"],
-      ["Yes. How about making a map for visitors? Many people get lost.", "うん。おとずれる ひとの ための ちずを つくるのは どう？ まよう ひとが おおいから。", "That's true. I'm not the only one!", "ほんとうだね。まよったのは ぼく だけじゃ ないんだ！"],
+      ["Yes. How about making a map for visitors? Many people get lost.", "うん。おとずれる ひとの ための ちずを つくるのは どう？ まよう ひとが おおいから。", "That's true. I'm not the only one!", "ほんとうだね。まよったのは わたし だけじゃ ないんだ！"],
     ]),
     T("Great idea! Now, ask the council a question about the map!", "いい アイデア！ じゃあ、ぎかいの みんなに ちずの ことで しつもん して！", [
       ["What should we put on the map?", "ちずには なにを のせたら いい？", "Good question! Let's brainstorm.", "いい しつもん！ アイデアを たくさん だそう。"],

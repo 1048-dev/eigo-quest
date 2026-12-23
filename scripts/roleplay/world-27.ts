@@ -243,8 +243,8 @@ export const WORLD_27: LessonRolePlay[] = [
       ["Six people sleep for nine hours or more.", "6にんが 9じかん いじょう ねます。", "Six! That's most people.", "6にん！ ほとんどの ひとだね。"],
     ]),
     T("And exercise? Look at the chart.", "それから うんどうは？ グラフを みて。", [
-      ["Only two people exercise every day.", "まいにち うんどう するのは 2にん だけ です。", "Only two! That's not many.", "2にん だけ！ すくないね。"],
-      ["Two people exercise every day. That's not many.", "まいにち うんどう するのは 2にん。すくないね。", "Right. We need more exercise!", "そうだね。もっと うんどう しなくちゃ！"],
+      ["Only two people exercise every day.", "まいにち うんどう するのは ふたり だけ です。", "Only two! That's not many.", "ふたり だけ！ すくないね。"],
+      ["Two people exercise every day. That's not many.", "まいにち うんどう するのは ふたり。すくないね。", "Right. We need more exercise!", "そうだね。もっと うんどう しなくちゃ！"],
     ]),
     T("Why do you think so few people exercise every day?", "どうして まいにち うんどう する ひとが すくないと おもう？", [
       ["I think people are busy.", "みんな いそがしいんだと おもう。", "That's a good point.", "いい ところに きが ついたね。"],

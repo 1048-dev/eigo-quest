@@ -669,14 +669,14 @@ export const WORLD_30: LessonRolePlay[] = [
     ]),
     T("Ask me a question about the article!", "きじの こと、しつもん してみて！", [
       ["Where did the robot plant the trees?", "ロボットは どこに きを うえたの？", "Good question! Let's look.", "いい しつもん！ みて みよう。"],
-      ["How many trees does it plant?", "きを なんぼん うえるの？", "Three hundred trees a day! Beep!", "1にちに 300ぼん！ ピッ！"],
+      ["How many trees does it plant?", "きを なんぼん うえるの？", "Three hundred trees a day! Beep!", "1にちに 300ぽん！ ピッ！"],
     ]),
     T("Look at the second line. Where did Rooty plant the trees?", "2ぎょうめを みて。ルーティは どこに きを うえた？", [
       ["It planted them on a mountain.", "やまに うえたよ。", "Right! A big, green mountain!", "せいかい！ おおきな みどりの やまだよ！"],
-      ["On a mountain! Three hundred trees a day!", "やまに！ 1にちに 300ぼん！", "Yes! So many trees!", "そう！ すごく たくさんの き！"],
+      ["On a mountain! Three hundred trees a day!", "やまに！ 1にちに 300ぽん！", "Yes! So many trees!", "そう！ すごく たくさんの き！"],
     ]),
     T("Rooty is the best robot ever! Is that a fact or an opinion?", "ルーティは さいこうの ロボット！ これは じじつ？ それとも いけん？", [
-      ["It's an opinion.", "それは いけん だよ。", "Right! Three hundred trees a day is a fact.", "せいかい！ 1にちに 300ぼんは じじつ だね。"],
+      ["It's an opinion.", "それは いけん だよ。", "Right! Three hundred trees a day is a fact.", "せいかい！ 1にちに 300ぽんは じじつ だね。"],
       ["It's an opinion. Some people like other robots.", "それは いけん だよ。ほかの ロボットが すきな ひとも いるもん。", "Yes! Opinions can be different.", "そう！ いけんは ひとに よって ちがうね。"],
     ]),
   ], ["Now you can find facts and opinions! Beep!", "これで じじつと いけんを みわけられるね！ ピッ！"]),
