@@ -260,8 +260,8 @@ export const WORLD_36: LessonRolePlay[] = [
       ["Wait! That's too long. Can you say it in one sentence?", "まって！ ながすぎるよ。1つの ぶんで いえる？", "One sentence? Oh no, I need help!", "1つの ぶん？ うーん、てつだって ほしいな！"],
     ]),
     T("Can you help me? What's the most important part?", "てつだって くれる？ いちばん だいじな ところは どこ？", [
-      ["They use a glowing lure.", "ひかる ルアーを つかう ところ。", "A glowing lure! Yes, that's the key.", "ひかる ルアー！ そう、それが だいじ なんだ。"],
-      ["They use a glowing lure. Small fish think it's food.", "ひかる ルアーを つかう ところ。ちいさな さかなは それを えさだと おもうんだ。", "Oh, I see! The light is a trick.", "なるほど！ ひかりは しかけ なんだ。"],
+      ["They use a glowing lure.", "ひかる さおを つかう ところ。", "A glowing lure! Yes, that's the key.", "ひかる さお！ そう、それが だいじ なんだ。"],
+      ["They use a glowing lure. Small fish think it's food.", "ひかる さおを つかう ところ。ちいさな さかなは それを えさだと おもうんだ。", "Oh, I see! The light is a trick.", "なるほど！ ひかりは しかけ なんだ。"],
     ]),
     T("So can you say it in one sentence?", "じゃあ、1つの ぶんで いえる？", [
       ["Sure! In short, anglerfish use light to catch food.", "いいよ！ つまり、チョウチンアンコウは ひかりを つかって えさを つかまえるんだ。", "That's so clear! Thank you!", "すごく わかりやすい！ ありがとう！"],

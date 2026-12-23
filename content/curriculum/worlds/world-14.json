@@ -675,7 +675,7 @@
           }
         ],
         "testPoints": [
-          "しつもんと「ない」ときは any、「ある」ときは some を つかえる",
+          "しつもんと「ない」ときは たいてい any、「ある」ときは some を つかえる",
           "ch で おわる ことばが 2つ いじょうの とき -es が つく かたち（peaches, lunches）が よめる"
         ]
       },
@@ -1063,9 +1063,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Here's the point. Questions use any. None? Use any, too. We don't have any. Yes? Use some. We have some. しつもん と ない は any, ある は some!",
-            "subtitleJa": "ポイント。しつもんは any。ない ときも any。We don't have any。ある ときは some。We have some。しつもん と ない は any、ある は some！",
-            "subtitleEn": "Here's the point. Questions use any. None? Use any, too. We don't have any. Yes? Use some. We have some.",
+            "say": "Here's the point. Most questions use any. None? Use any, too. We don't have any. Yes? Use some. We have some. しつもん と ない は たいてい any, ある は some!",
+            "subtitleJa": "ポイント。しつもんは たいてい any。ない ときも any。We don't have any。ある ときは some。We have some。しつもん と ない は たいてい any、ある は some！",
+            "subtitleEn": "Here's the point. Most questions use any. None? Use any, too. We don't have any. Yes? Use some. We have some.",
             "gesture": "nod",
             "slide": {
               "title": "Point",
@@ -15321,9 +15321,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Here's the point. Vegetables means more than one, so we say are. Rice is one thing, so we say gives, with an S. And cake is fine, just not too much!",
-            "subtitleJa": "ポイント。vegetables は たくさん だから are。rice は ひとつ だから gives と s が つくよ。ケーキも だいじょうぶ、たべすぎ なければ ね！",
-            "subtitleEn": "Here's the point. Vegetables means more than one, so we say are. Rice is one thing, so we say gives, with an S. And cake is fine, just not too much!",
+            "say": "Here's the point. Vegetables means more than one, so we say are. We don't count rice, so we say gives, with an S. And cake is fine, just not too much!",
+            "subtitleJa": "ポイント。vegetables は たくさん だから are。rice は かぞえない ことば だから gives と s が つくよ。ケーキも だいじょうぶ、たべすぎ なければ ね！",
+            "subtitleEn": "Here's the point. Vegetables means more than one, so we say are. We don't count rice, so we say gives, with an S. And cake is fine, just not too much!",
             "gesture": "nod",
             "slide": {
               "title": "Point",
@@ -15508,9 +15508,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Rice gives you energy. One thing, so gives. A gold star and a big piece of broccoli for you!",
-            "subtitleJa": "こたえは B！「ごはんは げんきの もとに なります。」 ひとつ だから gives。きんの ほしと おおきな ブロッコリーを プレゼント！",
-            "subtitleEn": "It's B! Rice gives you energy. One thing, so gives. A gold star and a big piece of broccoli for you!",
+            "say": "It's B! Rice gives you energy. We don't count rice, so gives. A gold star and a big piece of broccoli for you!",
+            "subtitleJa": "こたえは B！「ごはんは げんきの もとに なります。」 かぞえない ことば だから gives。きんの ほしと おおきな ブロッコリーを プレゼント！",
+            "subtitleEn": "It's B! Rice gives you energy. We don't count rice, so gives. A gold star and a big piece of broccoli for you!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
