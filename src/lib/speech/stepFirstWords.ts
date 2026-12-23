@@ -7,7 +7,7 @@
 import type { LearningItemDef } from "@/lib/domain/types";
 import type { LessonStep } from "@/lib/curriculum/questions";
 import { toPublic } from "@/lib/curriculum/publicQuestion";
-import { emmaSaysRounds } from "@/lib/curriculum/variety";
+import { emmaSaysRounds, findOrder } from "@/lib/curriculum/variety";
 
 export const STEP_FIRST_WORDS_MAX = 3;
 
@@ -19,9 +19,9 @@ export function stepFirstWords(step: LessonStep | undefined, byIds: (ids: string
     case "flashcards": {
       const items = byIds(step.itemIds);
       if (step.game === "find" && (step.findIds ?? []).length > 0) {
-        // FindPictures: きく じゅんばんは 奇数ばんめ → 偶数ばんめ
+        // FindPictures: きく じゅんばんは findOrder（改善ループ 177）
         const finds = (step.findIds ?? []).flatMap((id) => items.filter((i) => i.id === id));
-        out = texts([...finds.filter((_, n) => n % 2 === 1), ...finds.filter((_, n) => n % 2 === 0)]);
+        out = texts(findOrder(finds));
       } else out = texts(items);
       break;
     }

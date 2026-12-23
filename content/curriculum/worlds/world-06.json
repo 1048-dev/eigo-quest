@@ -15329,7 +15329,7 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、This is the ～. / I like ～. / This is my favorite place. で おきにいりの ばしょ スピーチを しよう（ほんとうの がっこうの なまえは いわなくて OK）",
-          "starterEn": "Let's practice your speech! Which place do you like?",
+          "starterEn": "Let's practice your speech! Show me your favorite place.",
           "targetExpressions": [
             "This is the ～.",
             "I like ～.",
@@ -15341,8 +15341,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's practice your speech! Which place do you like?",
-                "ja": "スピーチの れんしゅうを しよう！ どの ばしょが すき？"
+                "en": "Let's practice your speech! Show me your favorite place.",
+                "ja": "スピーチの れんしゅうを しよう！ きみの すきな ばしょを しょうかいして。"
               },
               "answers": [
                 {

@@ -842,11 +842,19 @@ function kanaSafeQuestion(item: LearningItemDef, type: QuestionType, pool: reado
     return { ...q, ...w, audioText: spoken, choices: w.choices?.map((c) => (c.id === w.answer ? { ...c, audio: spoken } : c)), explanationJa: w.explanationJa };
   }
   if (q.type === "listen_choose") return hasKanjiText(q.explanationJa) ? { ...q, explanationJa: `「${item.text}」は ${item.emoji ?? ""} だよ。もういちど きいてみよう！` } : q;
-  const kanji = hasKanjiText(q.promptJa) || (q.choices ?? []).some((c) => hasKanjiText(c.label));
+  // 改善ループ 177: うごきの 選択肢（「🥪 大きく ひとくち たべて。」）に 漢字が あれば、絵 だけに する（絵は いつも ぜんぶ ちがう・distinctKey）。
+  // 絵が ない 選択肢が あれば 下の「きこえた えいごは どれ？」へ
+  if (q.type === "tpr_reflex" && (q.choices ?? []).some((c) => hasKanjiText(c.label) || hasKanjiText(q.explanationJa))) {
+    const pics = (q.choices ?? []).map((c) => c.label.trim().split(/\s+/)[0] ?? "");
+    if (pics.every((p) => p && isPictureEmoji(p)) && new Set(pics.map((p) => emojiKey(p))).size === pics.length) {
+      return { ...q, choices: q.choices!.map((c, i) => ({ ...c, label: pics[i] })), explanationJa: `「${item.text}」は ${item.emoji ?? ""} だよ。もういちど きいてみよう！` };
+    }
+  }
+  const kanji =hasKanjiText(q.promptJa) || (q.choices ?? []).some((c) => hasKanjiText(c.label));
   // タイプ（spell）は 1・2年に 出さない（run19）。ほかは 漢字が なければ そのまま
   // loop143: 漢字が なくても 🔊 の ない 英語の 文を よんで えらぶ 問題（L801〜「「…」を えいごに すると？」396 問）も かえる
   const choose = q.type === "meaning_choose" || q.type === "expression_choose";
-  if (q.type !== "spell" && (!choose || (!kanji && !questionDemands(q, "listen").reading))) return q;
+  if (q.type !== "spell" && !(q.type === "tpr_reflex" && kanji) && (!choose || (!kanji && !questionDemands(q, "listen").reading))) return q;
   if (canPicture(item)) {
     const p = makeQuestion(item, "listen_choose", pool, rng, idx, plain);
     if (p.type === "listen_choose") return { ...p, explanationJa: `「${item.text}」は ${item.emoji ?? ""} だよ。もういちど きいてみよう！` };
@@ -1256,7 +1264,16 @@ function schoolListenPicks(lesson: LessonDef, exprs: readonly LearningItemDef[])
  * FINAL 5: カードの ステップ。find（おとを きいて えを さがす）は え に できて、えが かさならない ことばが 3つ いじょう あるとき だけ
  * （FIND_MAX まで。のこりの ことばは いつもの カードで みる）。たりなければ いつもの カード
  */
-function flashcardStep(itemIds: string[], items: readonly LearningItemDef[], game: CardGame): Extract<LessonStep, { kind: "flashcards" }> {
+function flashcardStep(allIds: string[], items: readonly LearningItemDef[], game: CardGame): Extract<LessonStep, { kind: "flashcards" }> {
+  // 改善ループ 177: めいれいと ことばが おなじ 英語（L27 run・swim・dance）なら カードは 1まい（めいれいを のこす）
+  const texts = new Set<string>();
+  const itemIds = allIds.filter((id) => {
+    const t = items.find((i) => i.id === id)?.text.trim().toLowerCase().replace(/[.!?]+$/, "");
+    if (!t) return true;
+    if (texts.has(t)) return false;
+    texts.add(t);
+    return true;
+  });
   const base = { kind: "flashcards" as const, minutes: 4, itemIds };
   if (game === "mystery") return { ...base, game };
   if (game !== "find") return base;
@@ -1269,12 +1286,21 @@ function flashcardStep(itemIds: string[], items: readonly LearningItemDef[], gam
     if (!it || !canPicture(it) || !key || seen.has(key)) continue;
     // 改善ループ 28: どちらの ことばにも みえる 絵（birthday 🥳 と party 🎉）は いっしょに ならべない（あとの ことばは いつもの カードで）
     if (chosen.some((c) => pictureClash(it.text, c.emoji) || pictureClash(c.text, it.emoji))) continue;
+    // 改善ループ 177: ことばが べつの めいれいの なかに ある（📄 paper と ✂️ Cut the paper.）と、きいて えらぶ とき どちらも あう
+    if (chosen.some((c) => wordInside(it.text, c.text) || wordInside(c.text, it.text))) continue;
     seen.add(key);
     chosen.push(it);
     findIds.push(id);
     if (findIds.length >= FIND_MAX) break;
   }
   return findIds.length >= FIND_MIN ? { ...base, game, findIds } : base;
+}
+
+/** 改善ループ 177: short が long の なかに ひとつの ことばとして ある（大文字・小文字・おわりの 記号は みない） */
+export function wordInside(short: string, long: string): boolean {
+  const norm = (s: string) => ` ${s.toLowerCase().replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim()} `;
+  const a = norm(short), b = norm(long);
+  return a.trim() !== "" && a !== b && b.includes(a);
 }
 
 export const SPEED_ROUNDS = [0.8, 1.0, 1.2] as const;

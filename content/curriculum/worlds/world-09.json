@@ -3906,7 +3906,7 @@
         {
           "en": "Point north.",
           "ja": "きたを ゆびさして。",
-          "action": "うえの ほうを ゆびさす",
+          "action": "ちずの うえの ほうを ゆびさす まね",
           "emoji": "🧭"
         }
       ],
@@ -4346,9 +4346,9 @@
           {
             "kind": "tpr",
             "lang": "mix",
-            "say": "Uh-oh, thunder! Hide from the storm. Crouch down! あたまを かかえて、しゃがんで！ Now, point north. Up, up!",
-            "subtitleJa": "あっ、かみなり！ あらしから かくれて。しゃがんで！ つぎは きたを ゆびさして。うえ、うえ！ あたまを かかえて、しゃがんで！",
-            "subtitleEn": "Uh-oh, thunder! Hide from the storm. Crouch down! Now, point north. Up, up!",
+            "say": "Uh-oh, thunder! Hide from the storm. Crouch down! あたまを かかえて、しゃがんで！ Now, point north. On a map, north is up!",
+            "subtitleJa": "あっ、かみなり！ あらしから かくれて。あたまを かかえて、しゃがんで！ つぎは きたを ゆびさして。ちずでは きたは うえ！",
+            "subtitleEn": "Uh-oh, thunder! Hide from the storm. Crouch down! Now, point north. On a map, north is up!",
             "gesture": "mime",
             "slide": {
               "title": "からだで やってみよう",

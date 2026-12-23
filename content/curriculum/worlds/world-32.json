@@ -12982,17 +12982,18 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! And look! Click! The fourth sun crystal is in! Wonderful!",
-            "subtitleJa": "こたえは A！ それに 見て！ カチッ！ 4つめの たいようの クリスタルが はまったよ！ すばらしい！",
+            "say": "It's A! Thank you for listening. And look! Click! The fourth sun crystal is in! Wonderful!",
+            "subtitleJa": "こたえは A！「きいて くれて ありがとう。」 それに 見て！ カチッ！ 4つめの たいようの クリスタルが はまったよ！ すばらしい！",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "The fourth sun crystal is in! Wonderful presentations, everyone!"
+                "Thank you for listening.",
+                "The fourth sun crystal is in!"
               ],
               "emoji": "💎"
             },
-            "subtitleEn": "It's A! And look! Click! The fourth sun crystal is in! Wonderful!"
+            "subtitleEn": "It's A! Thank you for listening. And look! Click! The fourth sun crystal is in! Wonderful!"
           },
           {
             "kind": "wrap",

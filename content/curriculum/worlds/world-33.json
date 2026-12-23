@@ -7765,13 +7765,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! The strap holds it, so it won't fall over. Super!",
-            "subtitleJa": "こたえは A！ ベルトで とめるから、たおれないね。すごい！",
-            "subtitleEn": "It's A! The strap holds it, so it won't fall over. Super!",
+            "say": "It's A, a strap! Fix tall furniture to the wall so that it won't fall over. The strap holds it. Super!",
+            "subtitleJa": "こたえは A、ベルト！「せの たかい かぐは たおれない ように かべに とめよう。」 ベルトで とめるよ。すごい！",
+            "subtitleEn": "It's A, a strap! Fix tall furniture to the wall so that it won't fall over. The strap holds it. Super!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "a strap",
                 "Fix tall furniture to the wall so that it won't fall over."
               ],
               "emoji": "🎉"
@@ -11021,14 +11022,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Don't go back. Your pencil case can wait. You're calm and clever!",
-            "subtitleJa": "こたえは B！ もどらない。ふでばこは あとで だいじょうぶ。おちついて いて、かしこいね！",
-            "subtitleEn": "It's B! Don't go back. Your pencil case can wait. You're calm and clever!",
+            "say": "It's B! Leave it and follow your teacher. Don't go back. Your pencil case can wait. You're calm and clever!",
+            "subtitleJa": "こたえは B！ おいて いって 先生に ついて いく。もどらない。ふでばこは あとで だいじょうぶ。おちついて いて、かしこいね！",
+            "subtitleEn": "It's B! Leave it and follow your teacher. Don't go back. Your pencil case can wait. You're calm and clever!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Stay calm. Follow your teacher."
+                "leave it and follow your teacher",
+                "Your pencil case can wait."
               ],
               "emoji": "🎉"
             }
@@ -11651,14 +11653,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Stairs, with your class. Never the elevator. You got the order right!",
-            "subtitleJa": "こたえは B！ クラスの みんなと かいだんで。エレベーターは つかわない。じゅんばん ばっちり！",
-            "subtitleEn": "It's B! Stairs, with your class. Never the elevator. You got the order right!",
+            "say": "It's B! Walk down the stairs with your class. Never the elevator. You got the order right!",
+            "subtitleJa": "こたえは B！ クラスの みんなと かいだんを おりる。エレベーターは つかわない。じゅんばん ばっちり！",
+            "subtitleEn": "It's B! Walk down the stairs with your class. Never the elevator. You got the order right!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "That's right! Then follow me down the stairs. No elevators!"
+                "walk down the stairs with your class",
+                "Never the elevator."
               ],
               "emoji": "🎉"
             }
@@ -12285,13 +12288,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Not yet. We wait for an adult. Great choice!",
-            "subtitleJa": "こたえは B！ まだ だめ。大人を まつよ。すばらしい せんたく！",
-            "subtitleEn": "It's B! Not yet. We wait for an adult. Great choice!",
+            "say": "It's B! No, not yet. We wait for an adult. Our things can wait, but our safety comes first. Great choice!",
+            "subtitleJa": "こたえは B！ ううん、まだ だめ。大人を まつよ。「ものは あとで いい。あんぜんが いちばん。」 すばらしい せんたく！",
+            "subtitleEn": "It's B! No, not yet. We wait for an adult. Our things can wait, but our safety comes first. Great choice!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "no, not yet",
                 "Our things can wait, but our safety comes first."
               ],
               "emoji": "🎉"
@@ -16163,13 +16167,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Down means the list is finished. Excellent!",
-            "subtitleJa": "こたえは B！ こえが さがると「これで おしまい」の あいず だよ。すばらしい！",
-            "subtitleEn": "It's B! Down means the list is finished. Excellent!",
+            "say": "It's B, on the last thing! Pack socks, gloves, and a warm hat. Down means the list is finished. Excellent!",
+            "subtitleJa": "こたえは B、さいごの もの！ Pack socks, gloves, and a warm hat。こえが さがると「これで おしまい」の あいず だよ。すばらしい！",
+            "subtitleEn": "It's B, on the last thing! Pack socks, gloves, and a warm hat. Down means the list is finished. Excellent!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "on the last thing",
                 "Pack socks, gloves, and a warm hat."
               ],
               "emoji": "🎉"

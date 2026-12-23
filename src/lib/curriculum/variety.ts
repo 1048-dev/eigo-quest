@@ -11,6 +11,7 @@
  * 純粋な 関数だけ（ブラウザでも つかう）。
  */
 import { gradeBand } from "./stages";
+import { shuffle } from "./shuffle";
 
 export type CardGame = "cards" | "mystery" | "find";
 export type TprGame = "drill" | "emma_says";
@@ -33,7 +34,9 @@ export function lessonVariety(lessonNo: number): LessonVariety {
   const week = Math.floor((lessonNo - 1) / BOSS_SHOW_EVERY);
   const day = (lessonNo - 1) % BOSS_SHOW_EVERY; // 0〜4（4 = 5かいめ）
   const CARDS: CardGame[] = ["cards", "mystery", "find"];
-  const cards = CARDS[(lessonNo - 1 + week) % CARDS.length];
+  // 改善ループ 177: まえは (n-1+week)%3 で、5日の かたちが ずっと おなじ（ボスの 日は いつも mystery・find は 4日め だけ）だった。
+  // 5 と 3 は わりきれない ので、(n-1)%3 なら 週ごとに ちがう 曜日に まわる
+  const cards = CARDS[(lessonNo - 1) % CARDS.length];
   const tpr: TprGame = lessonNo % 2 === 0 ? "emma_says" : "drill";
   let quiz: QuizShow;
   if (day === BOSS_SHOW_EVERY - 1) quiz = "boss_show";
@@ -58,10 +61,23 @@ export function emmaSaysRounds(itemIds: readonly string[], lessonNo: number): { 
   for (let t = 0; t < traps; t++) {
     const id = itemIds[(lessonNo + t * 2) % itemIds.length];
     // さいしょの 1つめは かならず エマせんせい（ルールが わかってから ひっかけ）
-    const at = 1 + ((lessonNo * 7 + t * 3) % out.length);
+    let at = 1 + ((lessonNo * 7 + t * 3) % out.length);
+    // 改善ループ 177: エマせんせいが いった すぐ あと（または すぐ まえ）に おなじ めいれいを おかない（3〜4つの とき いつも となりだった）
+    const clash = (p: number) => out[p - 1]?.id === id || out[p]?.id === id;
+    for (let k = 0; k < out.length && clash(at); k++) at = 1 + (at % out.length);
     out.splice(at, 0, { id, who: "birimo" });
   }
   return out;
+}
+
+/** 改善ループ 177: find の きく じゅんばん（id で きまる まぜかた・えの ならびと おなじ じゅんには しない）。
+ * まえは いつも 2・4・6・1・3・5 ばんめで、きかなくても じゅんに おせば すすめた */
+export function findOrder<T extends { id: string }>(finds: readonly T[]): T[] {
+  let h = 2166136261;
+  for (const ch of finds.map((f) => f.id).join("|")) h = Math.imul(h ^ ch.charCodeAt(0), 16777619) >>> 0;
+  const rng = () => { h = (Math.imul(h, 1664525) + 1013904223) >>> 0; return h / 4294967296; };
+  const out = shuffle(finds, rng);
+  return out.length > 1 && out.every((f, i) => f.id === finds[i].id) ? [...out.slice(1), out[0]] : out;
 }
 
 // ---------------------------------------------------------------------------

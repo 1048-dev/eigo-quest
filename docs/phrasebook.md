@@ -201,7 +201,7 @@ id: `thanks`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Thank you very much! | 1+ | L29 | 5 / 2 / 1 / 3 / 2 |  |  |
-| Thank you for ～. | 1+ | L5 | 362 / 225 / 234 / 282 / 178 |  | Thank you for listening. (speeches) |
+| Thank you for ～. | 1+ | L5 | 362 / 225 / 234 / 285 / 178 |  | Thank you for listening. (speeches) |
 | No problem! | 2+ | L484 | 0 / 7 / 25 / 3 / 26 | ✓ | Casual reply to thanks or to a request. |
 | No worries! | 3+ | - | 0 / 0 / 0 / 0 / 0 | ✓ auto-fix | Casual; Stage 1–2 use No problem! (one casual reply). |
 | My pleasure. | 4+ | L998 | 0 / 0 / 0 / 4 / 0 | ✓ | Polite (hotel, guide). |
@@ -254,8 +254,8 @@ id: `praise`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1338 / 805 / 689 / 651 / 380 |  |  |
-| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 213 / 155 / 134 / 252 / 100 |  |  |
+| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1338 / 805 / 689 / 650 / 380 |  |  |
+| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 213 / 155 / 134 / 251 / 100 |  |  |
 | You said "～" so clearly! | 1+ | - | 0 / 0 / 0 / 0 / 0 |  | Praise the specific thing. |
 
 **Avoid**

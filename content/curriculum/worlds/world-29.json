@@ -8424,17 +8424,17 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Wait, then ask kindly. Now the lamp shines brighter. Excellent!",
-            "subtitleJa": "こたえは B！ まってから やさしく きこう。ほら、ランプが もっと あかるく なったよ。すばらしい！",
+            "say": "It's B! Wait for a pause and say, Can I say something? Now the lamp shines brighter. Excellent!",
+            "subtitleJa": "こたえは B！ ちょっと とまるのを まって Can I say something? と いう。ほら、ランプが もっと あかるく なったよ。すばらしい！",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Can I say something?"
+                "Wait for a pause and say, Can I say something?"
               ],
               "emoji": "🎉"
             },
-            "subtitleEn": "It's B! Wait, then ask kindly. Now the lamp shines brighter. Excellent!"
+            "subtitleEn": "It's B! Wait for a pause and say, Can I say something? Now the lamp shines brighter. Excellent!"
           },
           {
             "kind": "wrap",

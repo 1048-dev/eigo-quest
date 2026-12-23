@@ -9760,14 +9760,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Two reasons should be different. How about this? Second, we can share them with friends! Nice job!",
-            "subtitleJa": "こたえは B！ 2つの りゆうは ちがう ほうが いいね。これは どう？「2つめ、ともだちと わけられる！」 よく できたね！",
-            "subtitleEn": "It's B! Two reasons should be different. How about this? Second, we can share them with friends! Nice job!",
+            "say": "It's B! Not yet. The reasons are the same. Two reasons should be different. How about this? Second, we can share them with friends! Nice job!",
+            "subtitleJa": "こたえは B！「まだまだ。りゆうが おなじ。」 2つの りゆうは ちがう ほうが いいね。これは どう？「2つめ、ともだちと わけられる！」 よく できたね！",
+            "subtitleEn": "It's B! Not yet. The reasons are the same. Two reasons should be different. How about this? Second, we can share them with friends! Nice job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Birimo, your two reasons are the same!"
+                "Not yet. The reasons are the same.",
+                "Second, we can share them with friends!"
               ],
               "emoji": "🎉"
             }

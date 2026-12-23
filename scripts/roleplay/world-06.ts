@@ -497,7 +497,7 @@ export const WORLD_06: LessonRolePlay[] = [
   ], ["Thank you for reading! I love your book!", "よんで くれて ありがとう！ きみの えほん、だいすき！"]),
 
   L(176, "birimo", [
-    T("Let's practice your speech! Which place do you like?", "スピーチの れんしゅうを しよう！ どの ばしょが すき？", [
+    T("Let's practice your speech! Show me your favorite place.", "スピーチの れんしゅうを しよう！ きみの すきな ばしょを しょうかいして。", [
       ["This is the music room.", "ここは おんがくしつ。", "The music room! La, la, la!", "おんがくしつ！ ラララ！"],
       ["This is the art room.", "ここは ずこうしつ。", "The art room! So colorful!", "ずこうしつ！ カラフルだね！"],
       ["This is the 〇〇.", "ここは 〇〇。", "Oh, nice place!", "いい ばしょだね！"],

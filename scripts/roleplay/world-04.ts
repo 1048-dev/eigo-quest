@@ -91,7 +91,7 @@ export const WORLD_04: LessonRolePlay[] = [
       ["A, please.", "A を ください。", "Here you are! A!", "はい、どうぞ！ A！"],
     ]),
     T("Now I want a card. T, please!", "こんどは わたしが ほしいな。T を ください！", [
-      ["Here you are.", "はい、どうぞ。", "Thank you! C, A, T. Cat!", "ありがとう！ C、A、T で cat！"],
+      ["Here you are.", "はい、どうぞ。", "Thank you! Now we have C, A, T. Cat!", "ありがとう！ これで C、A、T が そろった。cat！"],
       ["OK! Here's T.", "いいよ！ T を どうぞ。", "Thanks! Look! Cat!", "ありがとう！ みて！ cat！"],
     ]),
     T("Meow! Here you are. A K card!", "ニャー！ はい、どうぞ。K の カード！", [

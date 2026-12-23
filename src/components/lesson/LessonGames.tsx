@@ -13,7 +13,7 @@ import type { LearningItemDef } from "@/lib/domain/types";
 import type { Question } from "@/lib/curriculum/questions";
 import { audioKeyOf } from "@/lib/curriculum/publicQuestion";
 import { canPicture } from "@/lib/curriculum/emoji";
-import { emmaSaysRounds, QUIZ_SHOW_TITLE, type QuizShow } from "@/lib/curriculum/variety";
+import { emmaSaysRounds, findOrder, QUIZ_SHOW_TITLE, type QuizShow } from "@/lib/curriculum/variety";
 import { playItemAudio, prefetchSpeech, stopSpeech } from "@/lib/speech/tts";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { Portrait } from "@/components/characters/CharacterArt";
@@ -67,11 +67,13 @@ export function MysteryCards({ items, onDone, initial }: { items: LearningItemDe
 // ---------------------------------------------------------------------------
 // カード: おとを きいて えを さがそう（findIds の ことば）→ のこりは いつもの カード
 // ---------------------------------------------------------------------------
+
 export function FindPictures({ items, findIds, onDone, initial }: { items: LearningItemDef[]; findIds: string[]; onDone: Done; initial?: { round?: number; cardsPhase?: boolean } }) {
   const finds = useMemo(() => findIds.flatMap((id) => items.filter((i) => i.id === id)), [findIds, items]);
   const rest = useMemo(() => items.filter((i) => !findIds.includes(i.id)), [findIds, items]);
-  // きく じゅんばん: えの ならびと ちがう じゅんばん（となりから ずらす）
-  const order = useMemo(() => [...finds.filter((_, n) => n % 2 === 1), ...finds.filter((_, n) => n % 2 === 0)], [finds]);
+  // きく じゅんばん: えの ならびと ちがう じゅんばん。
+  // 改善ループ 177: まえは いつも 2・4・6・1・3・5 ばんめで、きかなくても じゅんに おせば すすめた → ことばで きまる まぜかた（おなじ レッスンは いつも おなじ）
+  const order = useMemo(() => findOrder(finds), [finds]);
   const [round, setRound] = useState(initial?.round ?? 0);
   const [cardsPhase, setCardsPhase] = useState(initial?.cardsPhase ?? false);
   const [miss, setMiss] = useState<string | null>(null);
