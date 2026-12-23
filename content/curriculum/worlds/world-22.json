@@ -6908,9 +6908,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Good morning, story lovers! Shh... Today we open a brand new book. It's called The Shy Dragon! Ready?",
-            "subtitleJa": "おはよう、おはなしが だいすきな みんな！ しーっ… きょうは あたらしい ほんを ひらくよ。『はずかしがりの ドラゴン』って いうの！ じゅんび いい？",
-            "subtitleEn": "Good morning, story lovers! Shh... Today we open a brand new book. It's called The Shy Dragon! Ready?",
+            "say": "Good morning, story lovers! Shh... Today we start reading The Shy Dragon. The dragon is Ember! Ready?",
+            "subtitleJa": "おはよう、おはなしが だいすきな みんな！ しーっ… きょうは『はずかしがりの ドラゴン』を よみはじめるよ。ドラゴンの なまえは エンバー！ じゅんび いい？",
+            "subtitleEn": "Good morning, story lovers! Shh... Today we start reading The Shy Dragon. The dragon is Ember! Ready?",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -7215,7 +7215,8 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "Nobody knew ～."
+                "Yes, they did.",
+                "No, nobody knew his name."
               ],
               "emoji": "❓"
             },

@@ -9777,18 +9777,18 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A, a tie! Both teams had good points and were kind. That's the real win. Bravo!",
-            "subtitleJa": "こたえは A、ひきわけ！ どちらの チームも いい ポイントが あって、やさしかった。それが ほんとうの かち。ブラボー！",
+            "say": "It's A! Nobody, it's a tie. Both teams had good points and were kind. That's fair play. Bravo!",
+            "subtitleJa": "こたえは A！「だれでも ない、ひきわけ。」 どちらの チームも いい ポイントが あって、やさしかった。それが フェアプレー。ブラボー！",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "tie",
+                "Nobody, it's a tie.",
                 "fair play"
               ],
               "emoji": "🎉"
             },
-            "subtitleEn": "It's A, a tie! Both teams had good points and were kind. That's the real win. Bravo!"
+            "subtitleEn": "It's A! Nobody, it's a tie. Both teams had good points and were kind. That's fair play. Bravo!"
           },
           {
             "kind": "wrap",
@@ -15641,14 +15641,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Kind words first, then However. So polite!",
-            "subtitleJa": "こたえは A！ まず やさしい ことば、それから However。とても ていねいだね！",
-            "subtitleEn": "It's A! Kind words first, then However. So polite!",
+            "say": "It's A! That's a great point. Kind words first, then However. So polite!",
+            "subtitleJa": "こたえは A！「それは いい 点ですね。」 まず やさしい ことば、それから However。とても ていねいだね！",
+            "subtitleEn": "It's A! That's a great point. Kind words first, then However. So polite!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "That's a great point. However, someone needs to look after the shelf."
+                "That's a great point."
               ],
               "emoji": "🎉"
             }

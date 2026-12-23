@@ -1121,6 +1121,19 @@ function onlyFresh(list: readonly LearningItemDef[], used: Set<string>): Learnin
   });
 }
 
+/** 改善ループ 180: おなじ つづりの ことば（vocab の rabbit と phonics の rabbit）は うしろへ。数が たりない ときだけ つかう */
+function distinctTextFirst(list: readonly LearningItemDef[]): LearningItemDef[] {
+  const seen = new Set<string>();
+  const first: LearningItemDef[] = [];
+  const later: LearningItemDef[] = [];
+  for (const i of list) {
+    const t = i.text.trim().toLowerCase();
+    (seen.has(t) ? later : first).push(i);
+    seen.add(t);
+  }
+  return [...first, ...later];
+}
+
 /** アリーナの モードに あう 形式（ミックス・はつおんは きまりなし） */
 const MODE_TYPES: Partial<Record<ArenaMode, readonly QuestionType[]>> = {
   LISTENING: ["listen_choose", "tpr_reflex", "phonics_sound"],
@@ -1371,13 +1384,16 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo, opts:
   const quizItems = reviewPool.length
     ? (() => {
       const half = Math.ceil(quizSize(lesson.lessonNo) / 2);
-      const today = onlyFresh(shuffle(items, rng), new Set()).slice(0, half);
+      const today = onlyFresh(distinctTextFirst(shuffle(items, rng)), new Set()).slice(0, half);
       const asked = new Set<string>();
       onlyFresh(today, asked);
-      const review = onlyFresh(shuffle(reviewPool, rng), asked).slice(0, quizSize(lesson.lessonNo) - today.length);
+      const todayTexts = new Set(today.map((i) => i.text.trim().toLowerCase()));
+      const rv = distinctTextFirst(shuffle(reviewPool, rng));
+      const rvOrdered = [...rv.filter((i) => !todayTexts.has(i.text.trim().toLowerCase())), ...rv.filter((i) => todayTexts.has(i.text.trim().toLowerCase()))];
+      const review = onlyFresh(rvOrdered, asked).slice(0, quizSize(lesson.lessonNo) - today.length);
       return shuffle([...today, ...review], rng);
     })()
-    : onlyFresh(shuffle(items, rng), new Set()).slice(0, quizSize(lesson.lessonNo));
+    : onlyFresh(distinctTextFirst(shuffle(items, rng)), new Set()).slice(0, quizSize(lesson.lessonNo));
   // run19 P9: 5・6年は 絵を えらぶ 問題ばかりに しない（絵に できる ことばも 2問に 1問は「きいて いみを えらぶ」）
   const quizType = (it: LearningItemDef, i: number): QuestionType => {
     const types = typesFor(it, false);
