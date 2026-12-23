@@ -5886,3 +5886,36 @@ loop24-voice-audit: 86,678 こ・よめない 0（はじめ 6 こ「Failed to fe
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+
+## 改善ループ 201（2026-12-24）— クイズの こたえと こたえあわせ（まちがい 0・黒板 3・題 8）・「Your turn」の えらぶ こたえ（src）・くりかえしの 黒板 のこり 17 レッスン・ランダム 25 レッスン（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 82 MB**（4 GB の きまりに たりない）→ `git repack -d -q`（ばらばらの オブジェクト 533・46 MB）→ 約 97 MB。ビルド・ブラウザの QA・check:all・デプロイは しない。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa201-rules.md`）
+- A: ループ 200 の 差分 → きれい。くりかえしの 黒板 のこり 17 レッスン（23 セグメント）＋ Your turn の 黒板 L1063／L1067 → 25 ops（`.tmp/qa201a`）。Your turn で えらぶ こたえが 2つの 黒板 約 35（`yt.txt`）→ アプリで なおす ことに。
+- B: ランダム 25 レッスン（51,98,117,124,185,191,215,252,304,346,347,403,418,427,433,440,451,556,754,769,808,820,974,1032,1106・`.tmp/qa201b`）→ 19 ops ＋ ロールプレイ 1。
+- C: あたらしい みかた **クイズの こたえと こたえあわせ・かいせつが あうか**（`.tmp/qa201c`）: まちがい 0・黒板 3（L37／L970／L238）・題 8 → 11 ops。
+- 上位 10 と きめた ことは BACKLOG の ループ 201。
+
+### なおした こと
+- ないよう: `scripts/loop201-content.mjs`（`.tmp/build201.mjs` で つくる・2かい うごかしても おなじ）→ 55 かえた → `npm run roleplay:merge -- 14`・`npm run stickers:index`・`npm run phrasebook:doc`。`.tmp/dry170.mjs`（まえの ループ ぜんぶ）は 0 かえた。
+- **src**: 「Your turn」で 黒板に えらぶ 文が 2〜3 → どれか 1つ いえれば いえた。`src/lib/teacher/listenFirst.ts` speakAltsOf・`src/lib/teacher/timeline.ts` speakAlts・`src/lib/speech/speechMatch.ts` matchSpeechAny・`src/components/speech/SpeakCheck.tsx` alts・`VirtualClassroom.tsx`。お手本（speakTarget）・E2E の data-e2e-say・Repeat after me は いままでどおり。ぜんぶで 約 1,180 セグメント。
+- tests: `tests/loop201.test.ts`（10）。
+
+声: `node scripts/disk-guard.mjs --min 40 -- npm run tts:generate -- --reserve 20000` で **29 文**（character-cost 1,052・--quota-used は つかって いない・いちばん 少ない とき 57 MB）。のこり 約 **82,536**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 86,668 こ・よめない 0（約 750 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: 1かいめ shard 1 は 8 こ しっぱい（line-monthly・password-reset・loop194 → 声の けんさと いっしょに うごかした ための おそさ・ひとつずつ 85 こ PASS）・shard 3 は segfault（3221225477）→ shard 1 を やりなおして PASS・shard 3 を --pool=forks で PASS・shard 2・4 は 1かいめで PASS。**316 ファイル・5,623 こ ぜんぶ PASS**。
+- check:all: **して いない**（ディスク）。ブラウザでの マイクの たしかめも して いない（ビルド なし）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜201 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜201・とくに ループ 201 の Your turn の マイク L487 s17）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 201「のこした」（Your turn の ひらいた しつもん 約 290・黒板の "" 182 こ・🔊 しるし 57 こ・ワークブック PDF の かな版）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
