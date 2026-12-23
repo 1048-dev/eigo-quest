@@ -79,8 +79,8 @@ describe("ループ 181: ないよう", () => {
     expect(seg(176, 7).subtitleJa).not.toContain("きゅうしょくしつ");
     expect(seg(1078, 0).subtitleJa).not.toContain("作家");
     expect(seg(838, 9).subtitleJa).not.toContain("よわく");
-    expect(seg(241, 0).subtitleJa.match(/ようこそ/g)).toHaveLength(1);
-    expect(seg(353, 17).subtitleJa.match(/どんな りゆう/g)).toHaveLength(1);
-    expect(seg(257, 12).subtitleJa.match(/チョキ/g)).toHaveLength(2);
+    expect(seg(241, 0).subtitleJa!.match(/ようこそ/g)).toHaveLength(1);
+    expect(seg(353, 17).subtitleJa!.match(/どんな りゆう/g)).toHaveLength(1);
+    expect(seg(257, 12).subtitleJa!.match(/チョキ/g)).toHaveLength(2);
   });
 });
