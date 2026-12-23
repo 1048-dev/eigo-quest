@@ -187,7 +187,7 @@ export const WORLD_06: LessonRolePlay[] = [
 
   L(160, "birimo", [
     T("Welcome to the parfait shop! What do you want?", "パフェやさんへ ようこそ！ なにが ほしい？", [
-      ["I want a parfait, please.", "パフェを ください。", "OK! A big parfait!", "はい！ おおきな パフェ！"],
+      ["I want a parfait, please.", "パフェを ください。", "OK! A big strawberry parfait!", "はい！ おおきな いちごパフェ！"],
       ["I want a strawberry parfait.", "いちごパフェが ほしい。", "OK! Strawberries on top!", "はい！ いちごを のせるね！"],
     ]),
     T("How many strawberries?", "いちごは いくつ？", [

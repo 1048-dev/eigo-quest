@@ -395,7 +395,7 @@ export const WORLD_33: LessonRolePlay[] = [
   ], ["The shaking stopped. That was a great drill!", "ゆれが おさまった。すばらしい くんれん だったね！"]),
 
   L(977, "haru", [
-    T("Let's pretend I'm Ember. The shaking stopped! Let's run outside!", "ぼくは エンバーって ことに しよう。ゆれが おさまった！ そとへ はしろう！", [
+    T("The shaking stopped! Let's run outside!", "ゆれが おさまった！ そとへ はしろう！", [
       ["Wait! Stay calm. Follow your teacher.", "まって！ おちついて。せんせいに ついて いこう。", "Oops! You're right. I'll follow the teacher.", "おっと！ そうだね。せんせいに ついて いくよ。"],
       ["Stay calm. Follow your teacher.", "おちついて。せんせいに ついて いこう。", "OK. I'm calm now.", "わかった。もう おちついたよ。"],
     ]),
