@@ -5752,3 +5752,38 @@ loop24-voice-audit: 86,696 こ・よめない 0（395 びょう）。
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+
+## 改善ループ 197（2026-12-24）— アメリカ英語の ことばと いいかた（exclamation point・new term・packed lunch・“ ”）・のこり（L763／L765・L539）・ランダム 25 レッスン（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.20 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa197-rules.md`）
+- A: ループ 196 の 差分 → きれい（L125 字幕 1 だけ）。のこり L763／L765／L539 → 声で なおす。ぜんぶの レッスンの en say⇔subtitleEn（53 は わざと）・1・2年 漢字（school.grade だけ）→ なおす もの なし（`.tmp/qa197a`）。
+- B: ランダム 25 レッスン（76,111,130,152,154,199,227,282,346,398,536,544,610,676,724,770,869,882,887,993,1007,1014,1049,1058,1092・`.tmp/qa197b`）→ 20 ops ＋ ロールプレイ 1。
+- C: あたらしい みかた **アメリカ英語の ことばと いいかた**（`.tmp/qa197c`）→ ほとんど アメリカ英語（ループ 159 も みて いた）。ほんもの: exclamation mark → point（10 レッスン ＋ w26Phonics MARK_NAME）・L258 new term・ねんかん テスト packed lunch・' ' → “ ” → 41 ops ＋ FILE 1。
+- 上位 10 と きめた ことは BACKLOG の ループ 197。
+
+### なおした こと
+- ないよう: `scripts/loop197-content.mjs`（`.tmp/build197.mjs` で つくる・2かい うごかしても おなじ）→ 74 かえた → `npm run roleplay:merge -- 4`・`npm run stickers:index`・`npm run phrasebook:doc`。
+- src: `src/lib/curriculum/w26Phonics.ts` MARK_NAME「!」→ "exclamation point"。
+- vitest で tests/loop109「話し手が わかる」が おちた（L1007 の「Birimo says,」を けして いた）→「At the front desk, Birimo says, I'm sorry.」に して りょうりつ（スクリプトも なおした）。
+- `.tmp/dry170.mjs`（まえの ループ ぜんぶ）は ERROR 0。loop195〜197 の --dry は 0。
+- tests: `tests/loop197.test.ts`（6）。
+
+声: `node scripts/disk-guard.mjs --min 60 -- npm run tts:generate -- --reserve 20000` を 2かい で **27 文**（character-cost 1,579 ＋ 140・--quota-used は つかって いない・いちばん 少ない とき 212 MB）。のこり 約 **87,463**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 86,694 こ・よめない 0（396 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: **4 shard ぜんぶ PASS・312 ファイル・5,596 こ**（L1007 を なおした あと）。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜197 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜197）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 197「のこした」（L152 n〜z なのに j・l・L227 hero・L1058 だいめい・L61／L72／L80 字幕・jelly／pudding・🔊 しるし 57 こ・ワークブック PDF の かな版）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。

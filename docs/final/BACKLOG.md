@@ -2,6 +2,42 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 197（2026-12-24）— **アメリカ英語の ことばと いいかた（あたらしい みかた・exclamation point・new term・packed lunch・' ' → “ ”）・のこり（L763／L765 だれが いったか・L539 s18）・ランダム 25 レッスン**
+
+owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は なし。C: の あきが **約 0.20 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。QA は **コードと ないようを 読んで**（サブエージェント 3 つ・前景・きまりは `.tmp/qa197-rules.md`: ループ 196 の 差分 ＋ のこり ＋ en の say⇔subtitleEn・1・2年 漢字 スキャン（`.tmp/qa197a`）／ランダム 25 レッスン: 76,111,130,152,154,199,227,282,346,398,536,544,610,676,724,770,869,882,887,993,1007,1014,1049,1058,1092（`.tmp/qa197b`）／あたらしい みかた: **アメリカ英語の ことばと いいかた（つづりで なく ことば・ぜんぶの レッスン・ロールプレイ・図書館・ねんかん テスト）**（`.tmp/qa197c`））。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **4年 ワールド 26 で ならう「!」の なまえが「exclamation mark」（イギリス）→ アメリカの 学校は「exclamation point」。L753・L754・L762・L764・L765・L776・L779 ＋ L651／L652／L654 teacherScript ＋ フォーカスの ボタン（src/lib/curriculum/w26Phonics.ts MARK_NAME）** | world-22・26 | 中 | なおした（声 6 くらい・MARK_NAME も） |
+| 2 | **L398 クイズ「10,000 円の くま → That's too expensive.」が こたえ 1つに きまらない（もって いる お金が ない）** | world-14 | 中 | なおした（「You have only one thousand yen.」・声） |
+| 3 | **だれが いったか: L1092 s7「That's a kind wish!」（キコが じぶんを ほめる ように きこえる）・L1007 s7 ビリモが とつぜん あやまる（フロントの やくと いわない）・L887 s8「That's right.」（ビリモが じぶんに こたえる）** | world-30・34・37 | 低〜中 | なおした（Riko says,／At the front desk, Birimo says,（ループ 109 の テストと りょうりつ）／I say,・声 3） |
+| 4 | **L763／L765 フォニックス: 黒板の「asked the knight」「said the bird」を 先生が いわない（ループ 196 の のこり）・L763 s19 こたえの 黒板** | world-26 | 低〜中 | なおした（先生が いう・声 2・s19 は 黒板だけ） |
+| 5 | **L539 s18 こたえの あとの「I think so, too!」が へん** | world-18 | 低 | なおした（「You've got it!」・声） |
+| 6 | **L258「It's the first day of the new term.」（term は イギリス）** | world-9 | 低 | なおした（「It's our first day back at school.」・声） |
+| 7 | **ねんかん テスト ステージ 5 リスニング 17 の 選択肢「A packed lunch.」（イギリス）** | yearly | 低 | なおした（「A lunch from home.」・まちがいの 選択肢 なので こたえは おなじ） |
+| 8 | **L175／L642 の 引用が ' '（イギリス式）→ “ ”** | world-6・22 | 低 | なおした（声 2） |
+| 9 | **黒板: L1049 s14〜16 くりかえしの 黒板が 2つの 文（先生は 半分ずつ）・s10「saturday」・L993 s16・L770 s7・L130 字幕「nt, lk, ft」・L125 字幕** | world-5・26・34・35 | 低 | なおした（黒板・字幕だけ） |
+| 10 | **L1092 topic「ねがいの 泉」（レッスンは いど）・L111 ロールプレイ キコの えんぴつ（子どもに 見えない）** | world-4・37 | 低 | なおした（テキストだけ・roleplay:merge 4） |
+
+声: tts:generate --reserve 20000（disk-guard --min 60）で **27 文**（character-cost 1,719）。のこり 約 **87,463**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+
+きめた こと:
+- アメリカ英語の ことばは ループ 159 も ひろく みて いた → こんかいで のこりも とじた。jelly（ゼリー・L22／L157 ほか・tests/loop176 が まもる）・pudding（プリン）は 語彙の 絵・声・テストに ひびく ので のこした。L1147「Shops throw away food」（tests/curriculum.test.ts が まもる・声 約 45）も のこした。torch（とりでの たいまつ）・sweets・holiday・garden・lovely・Shall we・half past は アメリカでも ふつう なので そのまま。
+- en の say⇔subtitleEn ちがい 53 は ぜんぶ わざと（強勢の 大文字・音節・11:00 など）。1・2年の 漢字は school.grade（画面に でない）だけ。
+- L1007 は さいしょ「Birimo plays the front desk.」に したが ループ 109 の 話し手 テスト（Birimo says,）と ぶつかった → 「At the front desk, Birimo says,」で りょうりつ。
+
+のこした（つぎの こうほ）:
+- L152「Small Letters n to z」なのに クイズ・会話に j・l（a〜m）・L227「Who is your hero?」に だれも こたえない・L1058 本の だいめい しんかいの ひかり／光 の ゆれ・L76 s6 話し手 なし。
+- L61 s6・L72 s5・L80 s4 の 英語字幕に ナレーション（Haru comes in.）が ない（スラッシュ式・字幕だけで なおせる）。
+- jelly／pudding（語彙）・L1147 Shops。
+- 🔊 しるし 57 こ・ワークブック PDF の かな版。
+
+テスト: tests/loop197.test.ts（6: dry run 0（196・195 も）・黒板と 先生の じかん・1・2年の 漢字と en の say＝subtitleEn・のこり L763／L765／L539・ランダム だれが／クイズ／いど／L111・アメリカ英語 exclamation point／term／packed lunch／“ ”）。
+
+### つぎの ループの こうほ
+- **さいしょに**: C: の あきが 4 GB に なったら ビルド → QA（ループ 125〜197）→ check:all → deploy:lean → verify:prod。**ループ 125〜197 は まだ 本番に ない**。
+- 上の「のこした」。
+
 ## ループ 196（2026-12-24）— **フォニックスが アメリカ英語で ただしいか（あたらしい みかた・1,200 レッスン・was／want／auto-／A＝エイ・フォニックスの 黒板 13）・のこり（L78 いろの ロールプレイ・L171 ハム・L609／L4／L114 めあて）・ランダム 25 レッスン**
 
 owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は なし。C: の あきが **約 0.20 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。QA は **コードと ないようを 読んで**（サブエージェント 3 つ・前景・きまりは `.tmp/qa196-rules.md`: ループ 195 の 差分 ＋ のこり（`.tmp/qa196a`）／ランダム 25 レッスン: 28,132,166,255,349,414,455,481,496,511,542,591,601,611,709,831,854,860,878,1062,1074,1105,1111,1152,1177（`.tmp/qa196b`）／あたらしい みかた: **フォニックス（rule・focus・sounds・words・tipJa・フォニックスの セグメント）が アメリカ英語で ただしいか**（`.tmp/qa196c`））。
