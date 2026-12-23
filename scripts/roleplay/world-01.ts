@@ -310,8 +310,8 @@ export const WORLD_01: LessonRolePlay[] = [
       ["Let's go to the park!", "こうえんに いこう！", "Yes! Let's have a picnic there!", "うん！ そこで ピクニック しよう！"],
     ]),
     T("I have sandwiches and apples. Do you like apples?", "サンドイッチと りんごが あるよ。りんごは すき？", [
-      ["Yes, I do.", "うん、すき。", "Great! Have an apple!", "よかった！ りんごを どうぞ！"],
-      ["No, I don't.", "ううん、すきじゃない。", "OK! Have a sandwich!", "わかった！ サンドイッチを どうぞ！"],
+      ["Yes, I do. I like apples.", "うん、すき。りんごが すき。", "Great! Have an apple!", "よかった！ りんごを どうぞ！"],
+      ["No, I don't. I like sandwiches.", "ううん、すきじゃない。サンドイッチが すき。", "OK! Have a sandwich!", "わかった！ サンドイッチを どうぞ！"],
     ]),
     T("Now you ask me!", "こんどは ぼくに きいてみて！", [
       ["Do you like sandwiches?", "サンドイッチは すき？", "Yes, I do! Yummy!", "うん、すき！ おいしい！"],

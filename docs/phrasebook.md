@@ -552,7 +552,7 @@ id: `feelings`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| I'm excited. / I'm nervous. / I'm scared. | 1+ | L58 | 22 / 5 / 130 / 22 / 34 |  |  |
+| I'm excited. / I'm nervous. / I'm scared. | 1+ | L58 | 22 / 5 / 130 / 21 / 34 |  |  |
 
 **Avoid**
 

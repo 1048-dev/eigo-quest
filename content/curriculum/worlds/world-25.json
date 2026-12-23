@@ -12504,8 +12504,8 @@
                   "en": "Are you a watch?",
                   "ja": "きみは うでどけい？",
                   "reply": {
-                    "en": "Almost! I'm a big, tall clock! You get a point!",
-                    "ja": "おしい！ ぼくは おおきくて せの たかい とけい だよ！ きみに 1てん！"
+                    "en": "Almost! I'm a big, tall clock! Half a point for you!",
+                    "ja": "おしい！ ぼくは おおきくて せの たかい とけい だよ！ きみに 0.5てん！"
                   }
                 }
               ]
@@ -12869,7 +12869,8 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "I'm round. I have a face, but no eyes."
+                "I'm round.",
+                "I have a handle."
               ],
               "emoji": "🎤"
             },
@@ -18022,7 +18023,7 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "One night, the museum's painting disappeared."
+                "One night, my sock disappeared!"
               ],
               "emoji": "🎤"
             },

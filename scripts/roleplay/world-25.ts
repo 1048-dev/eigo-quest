@@ -481,7 +481,7 @@ export const WORLD_25: LessonRolePlay[] = [
     ]),
     T("Now it's my turn! I'm very tall. I have two hands, but I can't clap. I say tick-tock. Ask me a question!", "こんどは ぼくの ばん！ ぼくは とても せが たかいよ。てが 2つ あるけど、はくしゅは できない。チクタク って いうよ。しつもんして！", [
       ["Are you a clock?", "きみは とけい？", "Yes, I am! A big, tall clock! You get a point!", "そうだよ！ おおきくて せの たかい とけい！ きみに 1てん！"],
-      ["Are you a watch?", "きみは うでどけい？", "Almost! I'm a big, tall clock! You get a point!", "おしい！ ぼくは おおきくて せの たかい とけい だよ！ きみに 1てん！"],
+      ["Are you a watch?", "きみは うでどけい？", "Almost! I'm a big, tall clock! Half a point for you!", "おしい！ ぼくは おおきくて せの たかい とけい だよ！ きみに 0.5てん！"],
     ]),
     T("One more! I'm white. I'm cold. Children make me in winter. What am I?", "もう 1つ！ ぼくは しろいよ。つめたいよ。ふゆに こどもが つくるよ。なーんだ？", [
       ["Are you a snowman?", "きみは ゆきだるま？", "Yes, I am! Great guess!", "そうだよ！ よく わかったね！"],

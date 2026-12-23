@@ -316,7 +316,7 @@ export const WORLD_02: LessonRolePlay[] = [
     ]),
     T("Now where is my bag?", "こんどは わたしの かばんは どこ？", [
       ["It's on the table.", "テーブルの うえ。", "Oh, yes! Thanks!", "あ、ほんとだ！ ありがとう！"],
-      ["It's in the box, too!", "それも はこの なか！", "Ha ha! Thank you!", "あはは！ ありがとう！"],
+      ["It's in the box!", "はこの なか！", "Ha ha! Thank you!", "あはは！ ありがとう！"],
     ]),
     T("Thank you! Let's go to school!", "ありがとう！ がっこうに いこう！", [
       ["OK! Let's go!", "うん！ いこう！", "Hurry, hurry!", "いそいで、いそいで！"],

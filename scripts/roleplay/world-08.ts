@@ -409,7 +409,7 @@ export const WORLD_08: LessonRolePlay[] = [
       ["My hero is my brother. He is strong.", "ヒーローは おにいちゃん。つよいよ。", "Strong! Cool!", "つよい！ かっこいい！"],
       ["My hero is 〇〇.", "ヒーローは 〇〇。", "Oh, nice!", "いいね！"],
     ]),
-    T("What is your hero like?", "きみの ヒーローは どんな ひと？", [
+    T("What is your hero like? Use he or she!", "きみの ヒーローは どんな ひと？ he か she で いってね！", [
       ["He is brave.", "ゆうかんだよ。", "Brave! Like a lion!", "ゆうかん！ ライオンみたい！"],
       ["She is funny.", "おもしろいよ。", "Ha ha! I like funny people!", "あはは！ おもしろい ひと、すき！"],
       ["He is kind and cool.", "やさしくて かっこいいよ。", "Kind and cool! Great!", "やさしくて かっこいい！ いいね！"],
