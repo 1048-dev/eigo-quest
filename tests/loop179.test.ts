@@ -68,7 +68,7 @@ describe("ループ 179: ないよう", () => {
     expect(seg(307, 11).subtitleJa).not.toMatch(/くるっと まわって.*くるっと まわって/);
     expect(seg(233, 12).subtitleJa).not.toMatch(/めを とじて.*めを とじて/);
     expect(seg(281, 8).subtitleJa).not.toContain("ぜんいん じゃ ないけど");
-    expect(seg(281, 18).subtitleJa.match(/はかせ/g)).toHaveLength(1);
+    expect((seg(281, 18).subtitleJa ?? "").match(/はかせ/g)).toHaveLength(1);
   });
 });
 

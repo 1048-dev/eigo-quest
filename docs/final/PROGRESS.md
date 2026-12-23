@@ -5170,3 +5170,35 @@ BACKLOG の ループ 175 の 表の とおり。どうぐ: scripts/loop175-cont
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
+
+## 改善ループ 179（2026-12-23）— 5年・6年の こたえ 20・L693 の 黒板（ループ 178 の まちがい）・ロールプレイ 4・クイズの はなす ひと 2・字幕の かさなり・えさがしの 複数形（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: **約 2.5 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- A: ループ 178 の 差分 → **L693 の 黒板が 3ぎょう → 1ぎょう**（B(693,6) が まるごと かえた）の バグ 1。ほかは きれい。＋ 5年の こたえ 10。
+- B: ランダム 25 レッスン（12,51,88,117,158,199,233,281,307,349,391,444,479,527,573,619,667,711,778,815,859,903,951,1047,1121）→ 10（15 レッスンは きれい）。
+- C: 6年の こたえ（いまの スキャン: 102 こうほ・こたえを いわない 58）→ 10。
+- 上位 10 と なおし かたは BACKLOG の ループ 179。
+
+### なおした こと
+- ないよう: `scripts/loop179-content.mjs`（RP_OPS・OPS。2かい うごかしても おなじ）→ `npx tsx scripts/roleplay-merge.ts <ワールド>`（12・14・24・28）・`npm run stickers:index`・`npm run phrasebook:doc`。`scripts/loop178-content.mjs` の L693 の 黒板を 3ぎょうに もどした。
+- src: `src/lib/curriculum/questions.ts` wordInside（s・es・ies の 複数形も おなじ ことば → えさがしで apple と Eat the apples. を いっしょに ださない）。
+- tests: `tests/loop179.test.ts`（8）。`tests/loop140.test.tsx` の おもい 1つ（ひとりで 17 びょう）に 120 びょうの じかんを つけた（PC が おもい ときの shard 4 で 30 びょうを こえて 2かい おちた）。
+- 字幕の「さいごの 日本語の くりかえし」の スキャン（`.tmp/dup179.mjs`）: 355 か所 だが ほとんど わざとの まとめ → ほぼ おなじ 文の 4 か所 だけ なおした。
+
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **25 文**（character-cost 1,057・--quota-used は つかって いない）。のこり 約 **124,300**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,694 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（tests こみ・1かいめ tests/loop179 の 型 1 → なおした）。vitest: shard 1〜3 PASS（74＋74＋74 ファイル・1,070＋2,871＋727 こ）。shard 4 は loop140 の おもい テストが 30 びょうを こえて 2かい おちた（ひとりでは 17 びょうで PASS）→ じかんを のばして もう いちど → **72 ファイル・813 こ PASS**。ぜんぶで **294 ファイル・5,481 こ PASS**。scripts/loop*-content.mjs ぜんぶの --dry が 0（`.tmp/dry170.mjs`）。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜179 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜179）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 179「のこした」（6年の こたえ のこり 約 48・ボス クイズショー・フォニックスの おなじ 選択肢・ワークブック PDF の かな版）。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
