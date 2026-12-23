@@ -410,7 +410,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["The second one, because it makes me want to read more.", "2まいめ。もっと よみたく なるから。", "Me too! The first one is a little boring.", "ぼくも！ 1まいめは ちょっと たいくつ だね。"],
       ["The second one, because something happens right away.", "2まいめ。すぐに なにかが おきるから。", "Yes! In the first one, nothing happens.", "そう！ 1まいめは なにも おきないね。"],
     ]),
-    T("Why does it grab the reader?", "どうして よむ ひとを ひきこむの？", [
+    T("So why does the second card grab the reader?", "じゃあ、どうして 2まいめの カードは よむ ひとを ひきこむの？", [
       ["Because we want to know who's knocking!", "だれが ノック して いるか しりたく なるから！", "Yes! I want to know, too!", "そう！ ぼくも しりたい！"],
       ["Because it's cold and spooky, and something is happening!", "さむくて ちょっと こわくて、なにかが おきて いるから！", "Right! I can feel the cold night.", "そうだね！ さむい よるが かんじられるよ。"],
     ]),
@@ -523,7 +523,7 @@ export const WORLD_37: LessonRolePlay[] = [
   L(1102, "riko", [
     T("Let's pretend I'm Granny Willa. Once, there was a cat who lived in a lighthouse. One stormy night, the big light went out. Can you guess what happened next?", "わたしは ウィラおばあさんって ことに しよう。むかし、とうだいに すむ ねこが いたんだよ。あらしの よる、おおきな あかりが きえて しまった。それから どう なったか、わかるかい？", [
       ["Yes! I think she climbed the stairs and fixed the light.", "うん！ かいだんを のぼって、あかりを なおしたと おもう。", "Good guess, dear! She was very brave.", "いい よそう だね！ ねこは とても ゆうかん だったのさ。"],
-      ["Sure! The cat ate a sandwich and went to bed!", "うん！ ねこは サンドイッチを たべて ねちゃった！", "Ha ha! Not this cat. She's the hero!", "あはは！ この ねこは ちがうよ。ヒーロー なんだから！"],
+      ["Sure! The cat ate a sandwich and went to bed!", "うん！ ねこは サンドイッチを たべて ねちゃった！", "Ha ha! Not this cat. She climbed up and fixed the light!", "あはは！ この ねこは ちがうよ。のぼって いって あかりを なおしたのさ！"],
     ]),
     T("Why do you think she was brave enough to go up?", "どうして ねこは のぼって いく ゆうきが あったと おもう？", [
       ["Because a little boat was out at sea.", "ちいさな ボートが うみに でて いたから。", "Yes! The boat needed the light to get home.", "そう！ ボートが かえるには あかりが ひつよう だったのさ。"],

@@ -482,7 +482,7 @@ export const WORLD_14: LessonRolePlay[] = [
       ["Here's some water.", "おみずを どうぞ。", "Thank you! That's better!", "ありがとう！ らくに なった！"],
     ]),
     T("It's so good! I ate it all!", "とても おいしい！ ぜんぶ たべちゃった！", [
-      ["Would you like some more?", "おかわりは いかが？", "Yes, please! Just a little.", "うん、おねがい！ すこしだけ。"],
+      ["Would you like some more?", "おかわりは いかが？", "Yes, please! Just a little. And some dessert, too!", "うん、おねがい！ すこしだけ。それと デザートも！"],
       ["Yay! Would you like some dessert?", "やった！ デザートは いかが？", "Yes, please! I love dessert!", "うん、おねがい！ デザート だいすき！"],
     ]),
     T("What dessert do you have?", "どんな デザートが あるの？", [
@@ -572,7 +572,7 @@ export const WORLD_14: LessonRolePlay[] = [
       ["Let's put in some rice balls.", "おにぎりを いれよう。", "Yes! I love rice balls!", "うん！ おにぎり だいすき！"],
       ["Let's put in some 〇〇.", "〇〇 を いれよう。", "OK! Let's think about it!", "いいね！ かんがえて みよう！"],
     ]),
-    T("Why are vegetables important?", "どうして やさいは だいじなの？", [
+    T("Vegetables are important. Do you know why?", "やさいは だいじ なんだよ。どうしてか わかる？", [
       ["Because vegetables are good for you.", "やさいは からだに いいから。", "That's right!", "そのとおり！"],
       ["I think vegetables are good for you.", "やさいは からだに いいと おもう。", "Me too!", "わたしも！"],
     ]),
@@ -604,7 +604,7 @@ export const WORLD_14: LessonRolePlay[] = [
       ["It's colorful and healthy.", "カラフルで からだに いいよ。", "Yes! It looks so pretty!", "うん！ とても きれい！"],
       ["It's red, green and yellow!", "あか、みどり、きいろ！", "So colorful!", "とても カラフル！"],
     ]),
-    T("Why is it healthy?", "どうして からだに いいの？", [
+    T("Why is a colorful lunch box healthy?", "どうして カラフルな おべんとうは からだに いいの？", [
       ["Because vegetables are good for you.", "やさいは からだに いいから。", "That's right!", "そのとおり！"],
       ["Because it has fish and vegetables.", "さかなと やさいが はいってるから。", "Good reason!", "いい りゆう！"],
     ]),

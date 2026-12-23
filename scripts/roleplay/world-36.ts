@@ -627,7 +627,7 @@ export const WORLD_36: LessonRolePlay[] = [
       ["Me, please! I'd like to ask something.", "はい、わたし！ ききたい ことが あります。", "OK! I see your hand!", "わかった！ てが みえたわ！"],
     ]),
     T("Yes, you in the front! Go ahead.", "はい、まえの きみ！ どうぞ。", [
-      ["Thank you. I have a question about the eyes.", "ありがとう。めに ついて しつもんが あります。", "Good question! Let's hear the answer.", "いい しつもん！ こたえを きいて みよう。"],
+      ["Thank you. I have a question about the eyes.", "ありがとう。めに ついて しつもんが あります。", "The eyes! Let's ask the speaker.", "め ね！ はっぴょうした ひとに きいて みよう。"],
       ["Thank you. I have a question about the eyes. Why are they so big?", "ありがとう。めに ついて しつもんが あります。どうして あんなに おおきいの？", "Great question! Let's ask the speaker.", "いい しつもん！ はっぴょうした ひとに きいて みよう。"],
     ]),
   ], ["Wonderful hosting! Look, Lumi's lamp is glowing. A fifth pearl! Only one more to go!", "すばらしい しかい！ みて、ルミの ランプが ひかってる。5つめの しんじゅ！ あと 1つ だけ！"]),

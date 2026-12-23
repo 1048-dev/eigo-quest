@@ -46,7 +46,7 @@ export const WORLD_39: LessonRolePlay[] = [
     ]),
     T("Let's try to waste less today. I'm the lunch helper. Here are your noodles. This plate is really full. Is this OK for you?", "きょうは むだを へらして みよう。わたしは きゅうしょくの かかり。はい、めんよ。この おさら、すごく もりもり なの。これで いい？", [
       ["No. Can I have a smaller serving, please?", "ううん。もっと すくなめに して もらえますか？", "Of course! Here's a smaller plate.", "もちろん！ はい、すくなめの おさらよ。"],
-      ["Yes, thank you! I'm really hungry today.", "うん、ありがとう！ きょうは すごく おなかが すいて いるの。", "Great! Just try to finish it all.", "よかった！ ぜんぶ たべきって ね。"],
+      ["Yes, thank you! I'm really hungry today.", "うん、ありがとう！ きょうは すごく おなかが すいて いるの。", "OK! But next time, try a smaller serving.", "わかった！ でも つぎは すくなめも ためして みてね。"],
     ]),
     T("Why is a smaller serving a good idea?", "どうして すくなめに するのは いい かんがえ なの？", [
       ["Because I can finish it all.", "ぜんぶ たべきれる から。", "Right! Then nothing goes to waste.", "そうね！ そう すれば なにも むだに ならないわ。"],
@@ -540,7 +540,7 @@ export const WORLD_39: LessonRolePlay[] = [
     ]),
     T("OK, the conference starts now. Say your opening words!", "では、かいぎを はじめます。かいかいの ことばを いって！", [
       ["Welcome, everyone. Today, we'll talk about food waste.", "みなさん、ようこそ。きょうは たべものの むだに ついて はなします。", "Wonderful! Everyone is listening.", "すばらしい！ みんな きいて いるわ。"],
-      ["Hello, everyone! Thank you for coming from every corner of the world.", "みなさん、こんにちは！ せかいの すみずみから きて くれて ありがとう。", "What a warm welcome!", "なんて あたたかい あいさつ！"],
+      ["Hello, everyone! Thank you for coming from every corner of the world.", "みなさん、こんにちは！ せかいの すみずみから きて くれて ありがとう。", "What a warm welcome! Today's topic is food waste.", "なんて あたたかい あいさつ！ きょうの テーマは たべものの むだ ね。"],
     ]),
     T("Why is food waste an important topic?", "どうして たべものの むだは たいせつな テーマ なの？", [
       ["Because about one third of food is wasted.", "たべものの およそ 3ぶんの 1が むだに なって いる から。", "That's a big number. People will remember it.", "おおきな かずね。みんな おぼえて くれるわ。"],

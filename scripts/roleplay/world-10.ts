@@ -569,7 +569,7 @@ export const WORLD_10: LessonRolePlay[] = [
   L(294, "riko", [
     T("Nobody is in this room. But the lights are on!", "この へやには だれも いない。でも でんきが ついてる！", [
       ["Let's turn off the lights!", "でんきを けそう！", "Yes! Click!", "そう！ パチッ！"],
-      ["We can turn off the TV, too.", "テレビも けせるよ。", "Good eyes! Let's turn it off!", "よく みてるね！ けそう！"],
+      ["We can turn off the TV, too.", "テレビも けせるよ。", "Good catch! Let's turn it off!", "よく きづいたね！ けそう！"],
     ]),
     T("Cars use a lot of energy. How can we go to the park?", "くるまは エネルギーを たくさん つかうの。どうやって こうえんに いく？", [
       ["We can walk.", "あるいて いけるよ。", "Yes! Walking is good for us!", "そう！ あるくのは からだに いいね！"],

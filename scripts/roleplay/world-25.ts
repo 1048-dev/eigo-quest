@@ -162,7 +162,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["Why do you think so?", "どうして そう おもうの？", "Good question! Let's look at it closely first.", "いい しつもん！ まず よく みて みよう。"],
       ["Me too! It looks like a key.", "わたしも！ かぎみたいに みえる。", "Let's look at it closely.", "よく みて みよう。"],
     ]),
-    T("Why do you think it's a key?", "どうして かぎ だと おもう？", [
+    T("Why does it look like a key? Tell me!", "どうして かぎ みたいに みえる？ おしえて！", [
       ["Because it has a round top and little teeth.", "あたまが まるくて、ちいさな ぎざぎざが あるから。", "Yes, those little teeth! Keys have teeth like that.", "うん、その ちいさな ぎざぎざ！ かぎには そういう ぎざぎざが あるよね。"],
       ["Because it looks like my house key!", "うちの かぎに にてるから！", "Your house key? It does look like one!", "きみの いえの かぎ？ ほんとに にてるね！"],
     ]),
