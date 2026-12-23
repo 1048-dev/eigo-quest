@@ -7913,14 +7913,14 @@
           "abstract": true
         },
         {
-          "en": "foot spring",
+          "en": "foot bath",
           "ja": "あしゆ",
           "emoji": "♨️"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, I've played the piano since I was five. Today, we sit by the foot spring in the village square. We put our feet in the warm water. Ahh, so nice! Toto, the young snow monkey, sits next to us. He watches Haru and Riko. They laugh and joke all the time. Toto asks Haru, How long have you known Riko? Say it with me. How long have you known Riko? Great! Haru says, I've known her since kindergarten. We've been friends for five years. Then Toto shows us a page in the Spring News. Let's read it together. \"Old Friends. Granny Capy and Dr. Fern have been friends for ten years. They met on Granny Capy's first day in the village. Dr. Fern helped her with her heavy bags. Now they drink herbal tea together every Sunday. Granny Capy says, A good friend is like a warm spring. You feel better with them.\" How long have they been friends? For ten years. When do they drink tea together? Every Sunday. Now, phonics. For three days. For is how long. Since last week. Since is when it started. For two hours. Two hours is strong. Since this morning. Morning is strong. Who is your good friend? Give them a big smile today!",
+      "teacherScript": "Hello, everyone! Last time, we said, I've played the piano since I was five. Today, we sit by the foot bath in the village square. We put our feet in the warm water. Ahh, so nice! Toto, the young snow monkey, sits next to us. He watches Haru and Riko. They laugh and joke all the time. Toto asks Haru, How long have you known Riko? Say it with me. How long have you known Riko? Great! Haru says, I've known her since kindergarten. We've been friends for five years. Then Toto shows us a page in the Spring News. Let's read it together. \"Old Friends. Granny Capy and Dr. Fern have been friends for ten years. They met on Granny Capy's first day in the village. Dr. Fern helped her with her heavy bags. Now they drink herbal tea together every Sunday. Granny Capy says, A good friend is like a warm spring. You feel better with them.\" How long have they been friends? For ten years. When do they drink tea together? Every Sunday. Now, phonics. For three days. For is how long. Since last week. Since is when it started. For two hours. Two hours is strong. Since this morning. Morning is strong. Who is your good friend? Give them a big smile today!",
       "conversation": {
-        "scene": "The friends talk by the foot spring in the village square",
+        "scene": "The friends talk by the foot bath in the village square",
         "sceneJa": "ひろばの あしゆで、いつから ともだちかを はなす",
         "lines": [
           {
@@ -7956,7 +7956,7 @@
         ],
         "aiTask": {
           "goalJa": "ハルが トトの やくを するよ。トトと、ともだちの はなしを しよう。How long have you known ～? と きいたり、since や for で こたえたり しよう",
-          "starterEn": "Let's pretend I'm Toto. Look, Riko is over there by the foot spring! Ask me about her!",
+          "starterEn": "Let's pretend I'm Toto. Look, Riko is over there by the foot bath! Ask me about her!",
           "targetExpressions": [
             "How long have you known Riko?",
             "I've known her since kindergarten.",
@@ -7968,7 +7968,7 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm Toto. Look, Riko is over there by the foot spring! Ask me about her!",
+                "en": "Let's pretend I'm Toto. Look, Riko is over there by the foot bath! Ask me about her!",
                 "ja": "ぼくが トトって ことに しよう。みて、あしゆの そばに リコが いるよ！ リコの こと、きいて みて！"
               },
               "answers": [
@@ -8114,9 +8114,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hello, friends! Ahh, this feels so good. We're at the foot spring in the village square. Haru and Riko are laughing again!",
+            "say": "Hello, friends! Ahh, this feels so good. We're at the foot bath in the village square. Haru and Riko are laughing again!",
             "subtitleJa": "こんにちは、みんな！ ああ、きもちいい。むらの ひろばの あしゆに きて いるよ。ハルくんと リコちゃんが また わらって いるね！",
-            "subtitleEn": "Hello, friends! Ahh, this feels so good. We're at the foot spring in the village square. Haru and Riko are laughing again!",
+            "subtitleEn": "Hello, friends! Ahh, this feels so good. We're at the foot bath in the village square. Haru and Riko are laughing again!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -8194,14 +8194,14 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Foot spring. A little hot spring just for your feet. Ahh! Foot spring!",
-            "subtitleJa": "foot spring。あしだけ いれる ちいさな おんせん。ああ！ foot spring！",
-            "subtitleEn": "Foot spring. A little hot spring just for your feet. Ahh! Foot spring!",
+            "say": "Foot bath. A little hot spring just for your feet. Ahh! Foot bath!",
+            "subtitleJa": "foot bath。あしだけ いれる ちいさな おんせん。ああ！ foot bath！",
+            "subtitleEn": "Foot bath. A little hot spring just for your feet. Ahh! Foot bath!",
             "gesture": "mime",
             "slide": {
               "title": "Words",
               "items": [
-                "foot spring"
+                "foot bath"
               ],
               "emoji": "♨️"
             },
@@ -11330,7 +11330,7 @@
               },
               "answers": [
                 {
-                  "en": "Let's walk to the foot spring!",
+                  "en": "Let's walk to the foot bath!",
                   "ja": "あしゆまで あるこう！",
                   "reply": {
                     "en": "Yes! Warm feet, happy heart.",

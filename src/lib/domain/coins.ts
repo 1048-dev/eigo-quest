@@ -112,7 +112,7 @@ export function rewardForTest(t: TestResultInput): Reward {
       if (t.score < CURRICULUM_RULES.arenaCoinMinScore) return finalize([]);
       const plays = t.arenaPlaysToday ?? 0;
       const base = plays < C.arenaFullRewardPlaysPerDay ? C.arenaPlay : C.arenaPlayAfterCap;
-      const coins = [award(base, "ARENA_PLAY", plays < C.arenaFullRewardPlaysPerDay ? ["アリーナ周回ボーナス", "アリーナ ボーナス"] : ["アリーナ（本日の満額回数おわり）", "アリーナ（きょうの ボーナスは おわり）"])];
+      const coins = [award(base, "ARENA_PLAY", plays < C.arenaFullRewardPlaysPerDay ? ["アリーナ ボーナス", "アリーナ ボーナス"] : ["アリーナ（今日の ボーナスは おわり）", "アリーナ（きょうの ボーナスは おわり）"])];
       if (t.score === 1) coins.push(award(C.arenaPerfectBonus, "ARENA_PLAY", "パーフェクト！"));
       if (t.viaTreasureAlert) return finalize(coins.map((c) => award(c.amount, c.reason, [c.labelJa, c.labelKana], C.treasureMultiplier)));
       return finalize(coins);

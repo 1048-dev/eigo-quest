@@ -136,7 +136,7 @@ export const WORLD_15: LessonRolePlay[] = [
     ]),
     T("Look! There's a baby horse in the sun!", "みて！ ひなたに こうまが いるよ！", [
       ["Aww, so cute!", "わあ、かわいい！", "I know! It's so small!", "ほんとに！ すごく ちいさいね！"],
-      ["It's sleeping!", "ねてる！", "Yes! It's taking a nap!", "うん！ おひるね してる！"],
+      ["It's sitting in the sun!", "ひなたで すわってる！", "Yes! It looks so warm!", "うん！ あったかそう！"],
     ]),
     T("And look under the tree. What are the sheep doing?", "それに きの したを みて。ひつじたちは なにを してる？", [
       ["They're napping.", "ひるね してる。", "Yes! They look sleepy!", "うん！ ねむそう！"],

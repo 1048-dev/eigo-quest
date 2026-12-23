@@ -3265,13 +3265,13 @@
           "emoji": "🍎"
         },
         {
-          "en": "Show me float.",
+          "en": "Show me how you float.",
           "ja": "「うく」を からだで やって。",
           "action": "りょうてを ひろげて ふわっと うく",
           "emoji": "🎈"
         },
         {
-          "en": "Show me sink.",
+          "en": "Show me how you sink.",
           "ja": "「しずむ」を からだで やって。",
           "action": "ゆっくり しゃがむ",
           "emoji": "⬇️"
@@ -3704,15 +3704,15 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Show me float. Arms out, light as a balloon. Now, show me sink. Down, down, slowly!",
+            "say": "Show me how you float. Arms out, light as a balloon. Now, show me how you sink. Down, down, slowly!",
             "subtitleJa": "「うく」を からだで やって。うでを ひろげて、ふうせんみたいに かるく。つぎは「しずむ」。したへ、したへ、ゆっくり！",
-            "subtitleEn": "Show me float. Arms out, light as a balloon. Now, show me sink. Down, down, slowly!",
+            "subtitleEn": "Show me how you float. Arms out, light as a balloon. Now, show me how you sink. Down, down, slowly!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
               "items": [
-                "Show me float.",
-                "Show me sink."
+                "Show me how you float.",
+                "Show me how you sink."
               ],
               "emoji": "🎈"
             },
@@ -3721,16 +3721,16 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Speed challenge! Show me sink! Hold up the apple! Show me float! Fill the tank with water!",
+            "say": "Speed challenge! Show me how you sink! Hold up the apple! Show me how you float! Fill the tank with water!",
             "subtitleJa": "スピード チャレンジ！「しずむ」！ りんごを たかく！「うく」！ すいそうに みずを いれて！",
-            "subtitleEn": "Speed challenge! Show me sink! Hold up the apple! Show me float! Fill the tank with water!",
+            "subtitleEn": "Speed challenge! Show me how you sink! Hold up the apple! Show me how you float! Fill the tank with water!",
             "gesture": "mime",
             "slide": {
               "title": "Speed challenge",
               "items": [
-                "Show me sink.",
+                "Show me how you sink.",
                 "Hold up the apple.",
-                "Show me float.",
+                "Show me how you float.",
                 "Fill the tank with water."
               ],
               "emoji": "⚡"

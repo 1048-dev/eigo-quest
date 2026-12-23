@@ -101,20 +101,22 @@ export const RARITY_STYLE: Record<Rarity, { frame: "bronze" | "gold" | "platinum
 export const RARITY_COUNTS: Record<Rarity, number> = { LEGENDARY: 6, EPIC: 14, RARE: 30, COMMON: 50 };
 
 function titleFor(rarity: Rarity, el: ElementDef, ar: ArchetypeDef): string {
+  // 改善ループ 175: 「地の～」は「血の～」と きこえる → 二つ名だけ「大地」（カードの 1文字 バッジは「地」の まま）
+  const kj = el.id === "terra" ? el.wordJa : el.kanji;
   switch (rarity) {
-    case "LEGENDARY": return `${el.kanji}を統べる神話の${ar.kind}`;
-    case "EPIC": return `${el.kanji}の守護${ar.kind}`;
-    case "RARE": return `${el.kanji}をまとう${ar.kind}`;
-    case "COMMON": return `${el.kanji}の${ar.kind}`;
+    case "LEGENDARY": return `${kj}を統べる神話の${ar.kind}`;
+    case "EPIC": return `${kj}の守護${ar.kind}`;
+    case "RARE": return `${kj}をまとう${ar.kind}`;
+    case "COMMON": return `${kj}の${ar.kind}`;
   }
 }
 
 /** run20 D: 二つ名の かな（小1・小2） */
 function titleKanaFor(rarity: Rarity, el: ElementDef, ar: ArchetypeDef): string {
   switch (rarity) {
-    case "LEGENDARY": return `${el.kana}を すべる しんわの ${ar.kindKana}`;
+    case "LEGENDARY": return `${el.kana}を あやつる しんわの ${ar.kindKana}`;
     case "EPIC": return `${el.kana}を まもる ${ar.kindKana}`;
-    case "RARE": return `${el.kana}を まとう ${ar.kindKana}`;
+    case "RARE": return `${el.kana}に つつまれた ${ar.kindKana}`;
     case "COMMON": return `${el.kana}の ${ar.kindKana}`;
   }
 }

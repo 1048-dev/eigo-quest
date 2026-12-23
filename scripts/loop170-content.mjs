@@ -55,7 +55,7 @@ export const OPS = [
   B(386, 18, ["Does she work?"]),
   B(990, 19, ["Know it, prepare for it, and help each other."]), // ループ 171: 先生の いう 文に
   B(864, 19, ["We can count the colors, so it's a fact."]),
-  B(1078, 20, ["It's a fact, and we know where we found it."]),
+  B(1078, 20, ["Many lanternfish swim up toward the surface at night to eat.", "It's a fact, and we know where we found it."]), // ループ 175: こたえの 文も
   B(1070, 19, ["Breathe and keep going."]),
   B(935, 19, ["Cold, dry, and icy."]),
   B(940, 19, ["Wide feet don't sink."]),

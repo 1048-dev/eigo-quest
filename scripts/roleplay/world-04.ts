@@ -462,7 +462,7 @@ export const WORLD_04: LessonRolePlay[] = [
     ]),
     T("What's this? It's black and white.", "これ なあに？ くろと しろだよ。", [
       ["It's a skunk!", "スカンク！", "Oh no! Don't touch!", "わあ！ さわらないで！"],
-      ["This is a panda!", "これは パンダ！", "Yes! A panda! So cute!", "そう！ パンダ！ かわいい！"],
+      ["It's a panda!", "パンダ！", "No, no! It's a skunk! Don't touch!", "ちがう ちがう！ スカンクだよ！ さわらないで！"],
     ]),
     T("Look! This is a monkey! What can it do?", "みて！ おさるさんだよ！ なにが できる？", [
       ["It can climb.", "のぼれるよ。", "Yes! Up, up, up!", "そう！ うえへ うえへ！"],

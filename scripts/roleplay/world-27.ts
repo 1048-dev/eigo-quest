@@ -309,7 +309,7 @@ export const WORLD_27: LessonRolePlay[] = [
   ], ["Wonderful! See you at the show tonight.", "すばらしい！ こんやの ショーで あいましょう。"]),
 
   L(793, "haru", [
-    T("Let's pretend I'm Toto. Look, Riko is over there by the foot spring! Ask me about her!", "ぼくが トトって ことに しよう。みて、あしゆの そばに リコが いるよ！ リコの こと、きいて みて！", [
+    T("Let's pretend I'm Toto. Look, Riko is over there by the foot bath! Ask me about her!", "ぼくが トトって ことに しよう。みて、あしゆの そばに リコが いるよ！ リコの こと、きいて みて！", [
       ["How long have you known Riko?", "リコと いつから しりあいなの？", "Since Wednesday! She came to my morning exercises.", "すいようび から！ ぼくの あさの たいそうに きて くれたんだ。"],
       ["Is Riko your friend?", "リコは ともだち？", "Yes! I met her on Wednesday at my morning exercises.", "うん！ すいようびに あさの たいそうで あったんだ。"],
     ]),
@@ -451,7 +451,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["Yes! Your herbal tea is the best!", "うん！ おばあちゃんの ハーブティーは さいこう！", "Thank you, dear. Let's go!", "ありがとう。いきましょう！"],
     ]),
     T("The fresh air feels great! What do you want to do next?", "そとの くうきが きもちいいわ！ つぎは なにが したい？", [
-      ["Let's walk to the foot spring!", "あしゆまで あるこう！", "Yes! Warm feet, happy heart.", "ええ！ あしが あたたまると こころも ぽかぽか。"],
+      ["Let's walk to the foot bath!", "あしゆまで あるこう！", "Yes! Warm feet, happy heart.", "ええ！ あしが あたたまると こころも ぽかぽか。"],
       ["Let's look at the flowers!", "はなを みよう！", "They're so pretty this time of year.", "いまの きせつは とても きれいなのよ。"],
       ["Let's 〇〇!", "〇〇 しよう！", "Sounds fun!", "たのしそう！"],
     ]),

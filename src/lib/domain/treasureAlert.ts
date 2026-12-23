@@ -88,6 +88,6 @@ export function decideTreasureAlert(args: {
     show: true,
     candidate: chosen,
     // run20 D: 子どもに 出す 文なので どの 学年も かなで
-    messageJa: `きみ、すこし まえに やった Lesson ${chosen.lessonNo} の たんごを わすれかけてるみたいだぞ！いま クリアすると コイン2ばい！`,
+    messageJa: `きみ、すこし まえに やった Lesson ${chosen.lessonNo} の たんごを わすれかけてるみたいビリ！いま クリアすると コイン2ばいビリ！`,
   };
 }

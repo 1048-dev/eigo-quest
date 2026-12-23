@@ -7415,15 +7415,15 @@
             },
             {
               "partner": {
-                "en": "Oops! Riko is running in the workshop! What do we tell her?",
-                "ja": "あっ！ リコが こうぼうで はしってる！ なんて いおう？"
+                "en": "Oops! Haru is running in the workshop! What do we tell him?",
+                "ja": "あっ！ ハルが こうぼうで はしってる！ なんて いおう？"
               },
               "answers": [
                 {
                   "en": "You must not run!",
                   "ja": "はしっては いけないよ！",
                   "reply": {
-                    "en": "Good! She stopped running.",
+                    "en": "Good! He stopped running.",
                     "ja": "よかった！ はしるのを やめたよ。"
                   }
                 },
@@ -7431,7 +7431,7 @@
                   "en": "You must walk!",
                   "ja": "あるかなくちゃ だめだよ！",
                   "reply": {
-                    "en": "Good! She's walking now.",
+                    "en": "Good! He's walking now.",
                     "ja": "よかった！ いまは あるいてるよ。"
                   }
                 }

@@ -59,7 +59,7 @@ export const OPS = [
   ja(1181, 20, "こたえは B！ りゆうが", "こたえは B！ おんがくが 大すき、たのしい 気もちに なるから。りゆうが"),
   B(1181, 20, ["I love music, because it makes me happy."]),
   ...sayEn(1183, 20, "It's B! An opinion", "It's B! I think so, because bikes keep the air fresh. An opinion"),
-  ja(1183, 20, "こたえは B！ いけんと", "こたえは B！ そう おもう、じてんしゃは 空気を きれいに するから。いけんと"),
+  ja(1183, 20, "こたえは B！ いけんと", "こたえは B！「そう 思います。じてんしゃは 空気を きれいに たもつから。」 いけんと"),
   B(1183, 20, ["I think so, because bikes keep the air fresh."]),
   ...sayEn(1080, 19, "It's A! Honest answers", "It's A! I'm not sure. Scientists are still finding out. Honest answers"),
   ja(1080, 19, "こたえは A！ しょうじきな", "こたえは A！ わからない。かがくしゃも まだ しらべて いるところ。しょうじきな"),

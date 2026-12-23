@@ -1886,9 +1886,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Sorry, Birimo, there's no switch. Well done!",
-            "subtitleJa": "こたえは B！ ごめんね ビリモ、スイッチは ないよ。よく できました！",
-            "subtitleEn": "It's B! Sorry, Birimo, there's no switch. Well done!",
+            "say": "It's B! The reason why it's dark is that sunlight can't reach this deep. Sorry, Birimo, there's no switch. Well done!",
+            "subtitleJa": "こたえは B！ くらいのは、日の ひかりが ここまで とどかない から。ごめんね ビリモ、スイッチは ないよ。よく できました！",
+            "subtitleEn": "It's B! The reason why it's dark is that sunlight can't reach this deep. Sorry, Birimo, there's no switch. Well done!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -7704,7 +7704,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A! The deep sea needs our help. That's the main point. The ear fins are a fun detail. Birimo says, But it's my favorite detail!",
-            "subtitleJa": "こたえは A！ しんかいは わたしたちの たすけが ひつよう。それが いちばん いいたい こと。 耳みたいな ひれは おもしろい こまかい ことだね。ビリモ「でも、それが いちばん すきな こまかい ことなんだ！」",
+            "subtitleJa": "こたえは A！ しんかいは わたしたちの たすけが ひつよう。それが いちばん いいたい こと。耳みたいな ひれは おもしろい こまかい ことだね。ビリモ「でも、それが いちばん すきな こまかい ことなんだ！」",
             "subtitleEn": "It's A! The deep sea needs our help. That's the main point. The ear fins are a fun detail. Birimo says, But it's my favorite detail!",
             "gesture": "clap",
             "slide": {
@@ -11614,7 +11614,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! Stand to the side of the screen. Then everyone can see your slide. Big and clear. Great job!",
-            "subtitleJa": "こたえは B！ スクリーンの よこに 立とう。 そう すれば みんなが スライドを 見られるね。大きくて はっきり。よく できました！",
+            "subtitleJa": "こたえは B！ スクリーンの よこに 立とう。そう すれば みんなが スライドを 見られるね。大きくて はっきり。よく できました！",
             "subtitleEn": "It's B! Stand to the side of the screen. Then everyone can see your slide. Big and clear. Great job!",
             "gesture": "clap",
             "slide": {
@@ -14305,7 +14305,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! I'm not sure, but I think, then check. Honest, smart, and checked. You think like a real scientist!",
-            "subtitleJa": "こたえは B！ 「よく わからないけど、～だと おもう」と いって、たしかめる。 正直で、かしこくて、ちゃんと たしかめる。ほんものの かがくしゃみたいだね！",
+            "subtitleJa": "こたえは B！ 「よく わからないけど、～だと おもう」と いって、たしかめる。正直で、かしこくて、ちゃんと たしかめる。ほんものの かがくしゃみたいだね！",
             "subtitleEn": "It's B! I'm not sure, but I think, then check. Honest, smart, and checked. You think like a real scientist!",
             "gesture": "clap",
             "slide": {
@@ -15669,14 +15669,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! A promise is a promise. Keep it, just like Birimo. Wonderful!",
-            "subtitleJa": "こたえは B！ やくそくは やくそく。ビリモみたいに ちゃんと まもろうね。すばらしい！",
-            "subtitleEn": "It's B! A promise is a promise. Keep it, just like Birimo. Wonderful!",
+            "say": "It's B! Look it up and tell your friend. A promise is a promise. Keep it, just like Birimo. Wonderful!",
+            "subtitleJa": "こたえは B！ しらべて、友だちに おしえる。やくそくは やくそく。ビリモみたいに ちゃんと まもろうね。すばらしい！",
+            "subtitleEn": "It's B! Look it up and tell your friend. A promise is a promise. Keep it, just like Birimo. Wonderful!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "I looked it up! ― Really? What did you find out?"
+                "look it up and tell your friend"
               ],
               "emoji": "🎉"
             }
@@ -18407,13 +18407,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! It's a fact, and we know where we found it. Great editing!",
-            "subtitleJa": "こたえは B！ じじつ だし、どこで 見つけたかも わかるね。じょうずな 書きなおし！",
-            "subtitleEn": "It's B! It's a fact, and we know where we found it. Great editing!",
+            "say": "It's B! Many lanternfish swim up toward the surface at night to eat. It's a fact, and we know where we found it. Great editing!",
+            "subtitleJa": "こたえは B！「おおくの ハダカイワシは よる、食べものを 食べに 海の 上の ほうへ およぐ。」 じじつ だし、どこで 見つけたかも わかるね。じょうずな 書きなおし！",
+            "subtitleEn": "It's B! Many lanternfish swim up toward the surface at night to eat. It's a fact, and we know where we found it. Great editing!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "Many lanternfish swim up toward the surface at night to eat.",
                 "It's a fact, and we know where we found it."
               ],
               "emoji": "🎉"

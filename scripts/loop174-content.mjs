@@ -28,7 +28,8 @@ const ja = (n, i, from, to) => [n, `teacher.segments.${i}.subtitleJa`, from, to]
 /** こたえの セグメント: 先生が こたえの 文を いう ＋ 黒板を こたえに */
 const ans = (n, i, letter, en, jaText, items, after = "") => [
   ...sayEn(n, i, `It's ${letter}! ${after}`, `It's ${letter}! ${en} ${after}`),
-  ja(n, i, `こたえは ${letter}！ `, `こたえは ${letter}！ ${jaText} `),
+  // ループ 175: 「。」の あとの くうはくは いれない（「」の あとは いれる）
+  ja(n, i, `こたえは ${letter}！ `, `こたえは ${letter}！ ${jaText}${jaText.endsWith("。") ? "" : " "}`),
   B(n, i, items),
 ];
 const tpr = (n, i, key, from, to) => [n, `tpr.${i}.${key}`, from, to];

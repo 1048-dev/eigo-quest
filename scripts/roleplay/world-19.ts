@@ -290,9 +290,9 @@ export const WORLD_19: LessonRolePlay[] = [
       ["We must not touch it.", "さわっては いけないね。", "Right! Hands away!", "そうだね！ てを はなして！"],
       ["We must be careful.", "きを つけなきゃ いけないね。", "Right! Very careful!", "そうだね！ よく きを つけよう！"],
     ]),
-    T("Oops! Riko is running in the workshop! What do we tell her?", "あっ！ リコが こうぼうで はしってる！ なんて いおう？", [
-      ["You must not run!", "はしっては いけないよ！", "Good! She stopped running.", "よかった！ はしるのを やめたよ。"],
-      ["You must walk!", "あるかなくちゃ だめだよ！", "Good! She's walking now.", "よかった！ いまは あるいてるよ。"],
+    T("Oops! Haru is running in the workshop! What do we tell him?", "あっ！ ハルが こうぼうで はしってる！ なんて いおう？", [
+      ["You must not run!", "はしっては いけないよ！", "Good! He stopped running.", "よかった！ はしるのを やめたよ。"],
+      ["You must walk!", "あるかなくちゃ だめだよ！", "Good! He's walking now.", "よかった！ いまは あるいてるよ。"],
     ]),
   ], ["Safety first! Thanks for helping me!", "あんぜん だいいち！ てつだって くれて ありがとう！"]),
 

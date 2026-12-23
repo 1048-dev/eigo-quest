@@ -215,7 +215,7 @@ export const WORLD_07: LessonRolePlay[] = [
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
       ["What subject do you like?", "どの きょうかが すき？", "I like math and English!", "さんすうと えいごが すき！"],
-      ["What subject do you like, Kiko?", "キコ、どの きょうかが すき？", "I like art! I like drawing!", "ずこうが すき！ えを かくのが すき！"],
+      ["What subject do you like, Kiko?", "キコ、どの きょうかが すき？", "I like math and English! Two subjects!", "さんすうと えいごが すき！ ふたつ！"],
     ]),
     T("Do you like music?", "おんがくは すき？", [
       ["Yes, I do! I like singing.", "うん、すき！ うたうのが すき。", "Me too! La, la, la!", "わたしも！ ラ ラ ラ！"],

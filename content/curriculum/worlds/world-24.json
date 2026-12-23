@@ -53,8 +53,8 @@
           "emoji": "⚠️"
         },
         {
-          "en": "All aboard! Jump on the train!",
-          "ja": "ごじょうしゃ！れっしゃに とびのって！",
+          "en": "All aboard! Step onto the train!",
+          "ja": "ごじょうしゃ！れっしゃに のって！",
           "action": "あしもとを 見て 1ぽ ふみだす まね",
           "emoji": "🚆"
         }
@@ -505,15 +505,15 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Careful! Step back behind the yellow line. Good! Now, all aboard! Jump on the train!",
-            "subtitleJa": "きをつけて！ きいろい せんの うしろに さがって。いいね！ さあ、ごじょうしゃ！ れっしゃに とびのって！",
-            "subtitleEn": "Careful! Step back behind the yellow line. Good! Now, all aboard! Jump on the train!",
+            "say": "Careful! Step back behind the yellow line. Good! Now, all aboard! Step onto the train!",
+            "subtitleJa": "きをつけて！ きいろい せんの うしろに さがって。いいね！ さあ、ごじょうしゃ！ れっしゃに のって！",
+            "subtitleEn": "Careful! Step back behind the yellow line. Good! Now, all aboard! Step onto the train!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
               "items": [
                 "Step back behind the yellow line.",
-                "All aboard! Jump on the train!"
+                "All aboard! Step onto the train!"
               ],
               "emoji": "⚠️"
             },
@@ -522,15 +522,15 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Speed challenge! Show your ticket! Jump on the train! Climb the stairs! Step back behind the line!",
-            "subtitleJa": "スピード チャレンジ！ きっぷを みせて！ れっしゃに とびのって！ かいだんを のぼって！ せんの うしろへ！",
-            "subtitleEn": "Speed challenge! Show your ticket! Jump on the train! Climb the stairs! Step back behind the line!",
+            "say": "Speed challenge! Show your ticket! Step onto the train! Climb the stairs! Step back behind the line!",
+            "subtitleJa": "スピード チャレンジ！ きっぷを みせて！ れっしゃに のって！ かいだんを のぼって！ せんの うしろへ！",
+            "subtitleEn": "Speed challenge! Show your ticket! Step onto the train! Climb the stairs! Step back behind the line!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
               "items": [
                 "Show your ticket.",
-                "All aboard! Jump on the train!",
+                "All aboard! Step onto the train!",
                 "Climb the stairs to the roof.",
                 "Step back behind the yellow line."
               ],
