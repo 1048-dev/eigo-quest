@@ -4928,3 +4928,34 @@ BACKLOG の ループ 170 の 表の とおり（こたえの 黒板 31・クイ
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
+
+## 改善ループ 171（2026-12-23）— クイズの 黒板 5・こたえの 黒板 19・Your turn／くりかえしの 黒板 10・L420・ロールプレイ L753／L596（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md・PROGRESS.md・BACKLOG.md を よんだ。owner-notes（`git show origin/owner-notes:NOTES.md`）は「(no new notes yet)」→ やる ことは なし。
+- C: の あき **約 0.48〜0.50 GB**（ループ 170 より すくない。4 GB の きまりに たりない）→ ビルド・check:all・デプロイ・ブラウザの QA は しない。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+1. ループ 170 の 差分 → 170 の なおしは ぜんぶ きれい。おなじ まちがいの のこり 17（クイズの 黒板が こたえを みせる L582・L567・L573 ほか）。
+2. ランダム 25 レッスン → 12（L159 の クイズの 黒板・L1192 の くりかえし・L753 ロールプレイ・L946／L1176 の こたえ ほか）。
+3. ループ 170 の「のこした」→ 17（ごほうびの 文 だけの こたえの 黒板 6・くりかえしの 黒板 7・L345 ほか）。
+ぜんぶ `.tmp/seg169.mjs` で 先生の say と くらべて から なおした。
+
+### なおした こと（10）
+BACKLOG の ループ 171 の 表の とおり（クイズの 黒板 5・ごほうびの こたえ 7（先生が こたえを いう）・my／he 3・こたえの くいちがい 9・Your turn 4・くりかえし 3・L420 めあて・L753／L596 ロールプレイ・L159）。
+どうぐ: scripts/loop171-content.mjs（2かい うごかしても おなじ）。roleplay:merge（20・26）・stickers:index・phrasebook:doc。
+とちゅうで: めあて・あいさつの 黒板は レッスンの 文型 しか とおらない → L126・L698 は もとに もどし、L420 は 先生の say を 黒板に あわせた。L753 は さいしょ こどもの 文を かえたが レッスンの 目標「Me too! Let's have an audition.」が つかえなく なった（run19／run20 の テスト）→ こどもの 文は もどして フートさんの しつもんを「How about you?」に。L990 は ループ 170 の スクリプトの to も かえた。
+
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **32 文**（character-cost 1,218・--quota-used は つかって いない。2かいめは 0 文: How about you? は もう ある）。のこり 約 **133,200**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,697 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS。vitest **286 ファイル・5,426 こ** ぜんぶ PASS（4 つに わけて。1かいめは run19／run20／data-check（L753）と phrasebook が おちた → なおして ぜんぶ PASS）。scripts/loop*-content.mjs ぜんぶの --dry が 0。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜171 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜171）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 171「のこした」。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
