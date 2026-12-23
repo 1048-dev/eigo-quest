@@ -299,7 +299,7 @@ export const WORLD_04: LessonRolePlay[] = [
       ["Hello! Who are you?", "こんにちは！ だれ？", "I'm an owl. Hoo, hoo!", "フクロウだよ。ホー ホー！"],
     ]),
     T("Turn the page. Look! A big tree. Who lives here?", "ページを めくって。みて！ おおきな き。だれが すんでる？", [
-      ["A rabbit!", "うさぎ！", "Oh! Hello, Rabbit!", "あっ！ こんにちは、うさぎさん！"],
+      ["A bird!", "とり！", "Oh! Hello, Bird!", "あっ！ こんにちは、ことりさん！"],
       ["A monkey!", "おさる！", "Oh! Hello, Monkey!", "あっ！ こんにちは、おさるさん！"],
     ]),
   ], ["I love picture books!", "えほんって だいすき！"]),

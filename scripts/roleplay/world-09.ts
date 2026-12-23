@@ -712,7 +712,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["I went to 〇〇.", "〇〇 に いきました。", "Sounds fun!", "たのしそう！"],
     ]),
     T("Look at your friends when you speak! What did you do there?", "はなす ときは ともだちを みてね！ そこで なにを した？", [
-      ["I went to the sea. It was fun!", "うみに いきました。たのしかった！", "Great! Your eyes are on me!", "いいね！ ちゃんと ぼくを みてる！"],
+      ["I went swimming. It was fun!", "およぎに いきました。たのしかった！", "Great! Your eyes are on me!", "いいね！ ちゃんと ぼくを みてる！"],
       ["I ate watermelon with my grandma.", "おばあちゃんと すいかを たべました。", "Yum! Nice and slow!", "おいしそう！ ゆっくりで いいね！"],
     ]),
     T("My turn! Let me tell you about my summer. I went to a summer fair!", "ぼくの ばん！ ぼくの なつやすみの ことを はなします。なつまつりに いきました！", [

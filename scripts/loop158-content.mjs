@@ -34,7 +34,7 @@ export const OPS = [
   // 6. L696: ループ 157 の「ゴン と みじかく」は まちがい（米語の gone は のばす。声も「まるい くち」）
   [696, "phonics.tipJa", "gone は「ゴン」と みじかく よむよ。", "gone は くちを まるく して「ゴーン」と よむよ。"],
   // 7. こたえの 黒板（その セグメントで 先生が いう ことば）
-  [1118, "teacher.segments.20.slide.items", null, ["It's B!", "Talk to a grown-up you trust."]],
+  [1118, "teacher.segments.20.slide.items", null, ["Nod and let them finish.", "Talk to a grown-up you trust."]], // ループ 174
   [953, "teacher.segments.19.slide.items", null, ["The village became green.", "The birds came back, too."]],
   [816, "teacher.segments.18.slide.items", null, ["Onigiri is a kind of rice ball.", "Onigiri is a kind of fish."]],
   // 8. 絵文字（スライドと おなじ 絵）

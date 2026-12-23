@@ -171,8 +171,8 @@ export const WORLD_20: LessonRolePlay[] = [
       ["Yes! It looks so fun!", "うん！ すごく たのしそう！", "Me too! But my clothes will get messy!", "ぼくも！ でも ふくが よごれちゃうね！"],
       ["Yes! I want to throw it at my friends!", "うん！ ともだちに なげたい！", "Ha ha! Everyone will be colorful!", "あはは！ みんな カラフルに なるね！"],
     ]),
-    T("Let's tell Ms. Emma about it! What can we say?", "エマせんせいに おしえよう！ なんて いう？", [
-      ["People throw powder and laugh. It's a spring festival!", "こなを なげて わらうの。はるの おまつり だよ！", "Great! She'll love that!", "いいね！ きっと よろこぶよ！"],
+    T("Let's tell our families about it! What can we say?", "おうちの ひとに おしえよう！ なんて いう？", [
+      ["People throw powder and laugh. It's a spring festival!", "こなを なげて わらうの。はるの おまつり だよ！", "Great! They'll love that!", "いいね！ きっと よろこぶよ！"],
       ["People dance and sing in the street!", "みちで おどって うたうの！", "Nice! You explained it well!", "いいね！ じょうずに せつめい できたね！"],
     ]),
   ], ["Colors make everyone happy!", "いろって みんなを しあわせに するね！"]),

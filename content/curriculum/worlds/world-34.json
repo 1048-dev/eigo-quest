@@ -4520,7 +4520,7 @@
         {
           "en": "Stay right next to Ms. Emma!",
           "ja": "エマ先生の すぐ そばに いてね！",
-          "action": "となりの 人に ぴったり よりそう",
+          "action": "がめんの エマ先生の そばに すっと よる",
           "emoji": "🤝"
         }
       ],
@@ -5673,9 +5673,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Look again and make it better. Revise your homework. Look again, fix it, and it's better. Super thinking!",
+            "say": "It's A! Look again and make it better. Revise your homework. Fix it, and it gets better. Super thinking!",
             "subtitleJa": "こたえは A！ もう いちど 見て、よく する。しゅくだいを 見なおして、なおすと もっと よく なるね。よく かんがえたね！",
-            "subtitleEn": "It's A! Look again and make it better. Revise your homework. Look again, fix it, and it's better. Super thinking!",
+            "subtitleEn": "It's A! Look again and make it better. Revise your homework. Fix it, and it gets better. Super thinking!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -8212,14 +8212,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! The word is goes to the end. You've got it!",
-            "subtitleJa": "こたえは B！ is が さいごに いくんだね。ばっちり！",
-            "subtitleEn": "It's B! The word is goes to the end. You've got it!",
+            "say": "It's B! Do you know where the station is? The word is goes to the end. You've got it!",
+            "subtitleJa": "こたえは B！ 「Do you know where the station is?」 is が さいごに いくんだね。ばっちり！",
+            "subtitleEn": "It's B! Do you know where the station is? The word is goes to the end. You've got it!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Do you know where the nearest station is?"
+                "Do you know where the station is?"
               ],
               "emoji": "🎉"
             }
@@ -9495,13 +9495,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! The hotel lends, and you borrow. Great job!",
-            "subtitleJa": "こたえは B！ ホテルが かして、あなたが かりる。ばっちり！",
-            "subtitleEn": "It's B! The hotel lends, and you borrow. Great job!",
+            "say": "It's B! Could you lend me a raincoat? The hotel lends, and you borrow. Great job!",
+            "subtitleJa": "こたえは B！ 「Could you lend me a raincoat?」 ホテルが かして、あなたが かりる。ばっちり！",
+            "subtitleEn": "It's B! Could you lend me a raincoat? The hotel lends, and you borrow. Great job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "Could you lend me a raincoat?",
                 "The hotel lends, and you borrow."
               ],
               "emoji": "🎉"
@@ -17814,7 +17815,8 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "7:15"
+                "7:15",
+                "the end"
               ],
               "emoji": "🎉"
             }

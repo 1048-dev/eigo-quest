@@ -44,7 +44,7 @@ describe("ループ 160", () => {
   });
 
   it("こたえ・Your turn の 黒板 ＝ 先生が その セグメントで いう 文", () => {
-    expect(seg(1062, 19).slide!.items).toEqual(["The ear fins are a fun detail."]); // まえは「It's a detail.」（こたえは A ＝ main point と ぎゃく に みえた）
+    expect(seg(1062, 19).slide!.items).toEqual(["The deep sea needs our help."]); // ループ 174 // まえは「It's a detail.」（こたえは A ＝ main point と ぎゃく に みえた）
     expect(seg(1117, 20).slide!.items).toEqual(["One mistake doesn't stop the music.", "Being nervous is normal."]); // ループ 163: こたえ A も
     expect(seg(687, 18).slide!.items).toEqual(["I played the piano every day!"]);
     for (const n of [687, 721, 1062, 1117, 1196, 1199, 584, 718, 586, 300, 841, 1185]) expect(unknownSlideItems(lesson(n)), `L${n}`).toEqual([]);

@@ -112,7 +112,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["I hope you feel better soon.", "はやく げんきに なると いいね。", "So kind! Let's write that.", "やさしい！ それを かこう。"],
     ]),
     T("Now let's draw a picture. What should we draw?", "つぎは えを かこう。なにを かこうか？", [
-      ["Let's draw a big rice ball!", "おおきな おにぎりを かこう！", "Ha ha! He loves rice balls.", "あはは！ ハルは おにぎりが だいすきだもんね。"],
+      ["Let's draw a big rice ball!", "おおきな おにぎりを かこう！", "Ha ha! Food makes everyone happy!", "あはは！ たべものは みんなを しあわせに するもんね。"],
       ["Let's draw a sunny sky!", "はれた そらを かこう！", "A sunny sky! That looks happy.", "はれた そら！ げんきが でそう。"],
       ["Let's draw 〇〇!", "〇〇 を かこう！", "Nice idea! Let's draw it.", "いい アイデア！ かこう。"],
     ]),

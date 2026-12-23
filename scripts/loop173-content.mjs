@@ -13,14 +13,14 @@ export const RP_OPS = [
   // 7. 1・2年で まだ ならって いない ことば（swam・either・November・December・squirrel）→ ならった ことば
   [9, 256, `["I swam a lot.", "いっぱい およいだよ。"`, `["I went swimming.", "およぎに いったよ。"`],
   [9, 260, `["I swam with my brother.", "おにいちゃんと およいだよ。"`, `["I went swimming with my brother.", "おにいちゃんと およぎに いったよ。"`],
-  [9, 268, `["I swam in the sea. It was fun!", "うみで およぎました。たのしかった！"`, `["I went to the sea. It was fun!", "うみに いきました。たのしかった！"`],
+  [9, 268, `["I swam in the sea. It was fun!", "うみで およぎました。たのしかった！"`, `["I went swimming. It was fun!", "およぎに いきました。たのしかった！"`], // ループ 174
   [3, 83, `["I don't like onions, either.", "おなじ。たまねぎ、すきじゃない。"`, `["I don't like onions!", "たまねぎ、すきじゃない！"`],
   [3, 86, `["I don't like spiders, either!", "おなじ！ クモ、すきじゃない！"`, `["No, I don't like spiders!", "ううん、クモ、すきじゃない！"`],
   [7, 210, `["My birthday is November 3rd.", "たんじょうびは 11がつ みっか。", "A fall birthday! Nice!", "あきの たんじょうび！ いいね！"]`,
     `["My birthday is July 3rd.", "たんじょうびは 7がつ みっか。", "A summer birthday! Nice!", "なつの たんじょうび！ いいね！"]`],
   [7, 186, `["I like December. I like snow!", "12がつが すき。ゆきが すき！"`, `["I like January. I like snow!", "1がつが すき。ゆきが すき！"`],
   [4, 106, `["A squirrel!", "リス！", "Oh! Hello, Squirrel!", "あっ！ こんにちは、リスさん！"]`,
-    `["A rabbit!", "うさぎ！", "Oh! Hello, Rabbit!", "あっ！ こんにちは、うさぎさん！"]`],
+    `["A bird!", "とり！", "Oh! Hello, Bird!", "あっ！ こんにちは、ことりさん！"]`], // ループ 174: き に すむ のは とり
   // 9. L189: 「キコに なんて いう？」に「うたを うたおう！」は キコへの ことば では ない
   [7, 189, `["Let's sing a song!", "うたを うたおう！", "Happy birthday to you!", "ハッピーバースデー トゥー ユー！"]`,
     `["This is for you. Happy birthday!", "これ、どうぞ。おたんじょうび おめでとう！", "Yes! Look, she's smiling!", "うん！ みて、にこにこ してる！"]`],
@@ -46,7 +46,7 @@ export const OPS = [
   B(1186, 20, ["I hope to visit many countries someday."]),
   B(1184, 20, ["Could you say that again, please?"]),
   B(1097, 18, ["The ground began to shake, and the mountain opened one sleepy eye."]),
-  B(1160, 18, ["What if nobody uses it? ― We'll ask people why and change our plan."]),
+  B(1160, 18, ["Ask people why, and change our plan."]), // ループ 174: こたえ B の 文
   B(1065, 19, ["short, clear, and true"]),
   B(325, 19, ["said", "like red"]),
   B(285, 18, ["The sun is strong."]),

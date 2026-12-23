@@ -630,13 +630,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! E means out, and rupt means break. Erupt! Amazing!",
-            "subtitleJa": "こたえは B！ e は「そとへ」、rupt は「やぶれる」。erupt！ すごい！",
-            "subtitleEn": "It's B! E means out, and rupt means break. Erupt! Amazing!",
+            "say": "It's B, to break out! E means out, and rupt means break. Erupt! Amazing!",
+            "subtitleJa": "こたえは B、やぶって そとへ でる！ e は「そとへ」、rupt は「やぶれる」。erupt！ すごい！",
+            "subtitleEn": "It's B, to break out! E means out, and rupt means break. Erupt! Amazing!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "to break out",
                 "erupt"
               ],
               "emoji": "🎉"

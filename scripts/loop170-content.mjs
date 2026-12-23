@@ -36,7 +36,7 @@ export const OPS = [
   B(1086, 19, ["the problem", "Something goes wrong."]),
   B(924, 19, ["Why asks for a reason."]),
   B(1008, 18, ["A different one, please."]),
-  B(1005, 18, ["The hotel lends, and you borrow."]),
+  B(1005, 18, ["Could you lend me a raincoat?", "The hotel lends, and you borrow."]), // ループ 174: こたえの 文も
   B(1136, 19, ["Over the moon!"]),
   B(534, 18, ["Riko's bag"]),
   B(518, 18, ["Good, better, best."]),
