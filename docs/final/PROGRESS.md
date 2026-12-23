@@ -5820,3 +5820,36 @@ loop24-voice-audit: 86,695 こ・よめない 0（386 びょう）。
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+
+## 改善ループ 199（2026-12-24）— まえの レッスンの ふりかえりが ほんとうか（約 1,250 か所・まちがい 2）・のこり（L365 gangway・字幕 "" → “ ”・L80）・ランダム 25 レッスン（黒板と 声の ずれ）（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.20 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa199-rules.md`）
+- A: ループ 198 の 差分 → きれい。のこり L365 gangway・字幕の "" 6・ビックリマーク・L765 すきま ＋ あたらしく L80（だれの おみせ）→ 22 ops（`.tmp/qa199a`）。L434・L1147 は のこした。
+- B: ランダム 25 レッスン（44,46,85,152,159,168,213,276,281,322,342,361,439,507,597,607,645,649,652,782,976,1011,1041,1042,1130・`.tmp/qa199b`）→ 11 ops ＋ ロールプレイ 1（くりかえしの 黒板＝マイクの めあてが 先生の 文と ちがう L1041／L1042／L782・L652 ↘・L1130・L782 はいた・L322）。
+- C: あたらしい みかた **まえの レッスンの ふりかえりが ほんとうか**（`.tmp/qa199c`）: ことばの ヒット 4,381 → ほんとうの ふりかえり 約 1,250 を まえの レッスンと くらべた → まちがい 2（L1176／L1177 The Moon Fox → The Lighthouse Cat・L1042 draw → visit foxes）→ 14 ops。
+- 上位 10 と きめた ことは BACKLOG の ループ 199。
+
+### なおした こと
+- ないよう: `scripts/loop199-content.mjs`（`.tmp/build199.mjs` で つくる・2かい うごかしても おなじ）→ 48 かえた → `npm run roleplay:merge -- 11`・`npm run stickers:index`・`npm run phrasebook:doc`。
+- まえの ループの スクリプトも あたらしい 文に: `scripts/loop197-content.mjs` L765 s9（すきま）・`scripts/loop198-content.mjs` L80 s4 subtitleEn。`.tmp/dry170.mjs`（まえの ループ ぜんぶ）は ERROR 0・0 かえた。src の かえは なし。
+- tests: `tests/loop199.test.ts`（6）。
+
+声: `node scripts/disk-guard.mjs --min 60 -- npm run tts:generate -- --reserve 20000` で **13 文**（character-cost 685・--quota-used は つかって いない・いちばん 少ない とき 195 MB）。のこり 約 **84,691**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 86,693 こ・よめない 0（407 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: shard 1・2・3 PASS、shard 4 は segfault（3221225477・まえにも ある）→ `--pool=forks` で やりなおして PASS。**314 ファイル・5,608 こ ぜんぶ PASS**。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜199 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜199）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 199「のこした」（黒板の "" 182 こ・L85 s9・L1130 s11・🔊 しるし 57 こ・ワークブック PDF の かな版）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
