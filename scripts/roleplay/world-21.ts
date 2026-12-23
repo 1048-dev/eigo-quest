@@ -286,7 +286,7 @@ export const WORLD_21: LessonRolePlay[] = [
     ]),
     T("Anything else?", "ほかには ありますか？", [
       ["Could you tell her the party is at six?", "パーティーは 6じだと つたえて もらえますか？", "Party at six! I'll write it down.", "パーティーは 6じ！ メモ しますね。"],
-      ["No, that's all. Thank you.", "いいえ、それで ぜんぶ です。ありがとう。", "You're welcome!", "どういたしまして！"],
+      ["Could you tell her the game starts at three?", "ゲームは 3じから だと つたえて もらえますか？", "The game starts at three. Got it!", "ゲームは 3じから。わかりました！"],
     ]),
     T("I wrote it all down. Is that everything?", "ぜんぶ かいたよ。これで ぜんぶ？", [
       ["Yes, that's everything. Thank you.", "うん、それで ぜんぶ。ありがとう。", "Any time!", "いつでも どうぞ！"],
