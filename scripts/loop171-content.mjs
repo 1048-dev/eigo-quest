@@ -10,10 +10,10 @@ const RP = (n) => `scripts/roleplay/world-${String(n).padStart(2, "0")}.ts`;
 
 /** ロールプレイ: [world, lesson, from, to]  ts の L(lesson, … ) の なかで ぜんぶ おきかえる */
 export const RP_OPS = [
-  // 9. L753 t3: 「こうへいに えらびたい。どう おもう？」に「Me too!」は こたえに ならない
-  [26, 753,
-    `["Me too! Let's have an audition.", "わたしも！ オーディションを しよう。", "Good idea! An audition is fair.", "いい かんがえ！ オーディションなら こうへい だね。"]`,
-    `["Let's have an audition. It's fair!", "オーディションを しよう。こうへい だよ！", "Good idea! Let's do that.", "いい かんがえ！ そう しよう。"]`],
+  // 9. L753 t3: 「どう おもう？」に「Me too!」は こたえに ならない。「Me too! Let's have an audition.」は レッスンの 目標 なので
+  //    フートさんの しつもんを「きみは どう？」に する（はい／いいえ の しつもんに すると t3 の もう 1つの こたえが あわない）
+  [26, 753, `I want to choose fairly. What do you think?", "やくを もどそう！ ぼくは また フートさん。たいへん！ ドラゴンを やりたい こが たくさん いる！ こうへいに えらびたいな。どう おもう？"`,
+    `I want to choose fairly. How about you?", "やくを もどそう！ ぼくは また フートさん。たいへん！ ドラゴンを やりたい こが たくさん いる！ こうへいに えらびたいな。きみは どう？"`],
   // 10. L596 さいご: この レッスンの ビリモの おもいでは バナナ（パンケーキ では ない）
   [20, 596, `"I was! I had five pancakes!", "たのしかったよ！ パンケーキを 5まい たべたんだ！"`,
     `"I was! I ate so many bananas!", "たのしかったよ！ バナナを いっぱい たべたんだ！"`],

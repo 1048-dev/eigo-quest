@@ -84,7 +84,10 @@ describe("ループ 171", () => {
   });
 
   it("ロールプレイ: L753・L596", () => {
-    expect(JSON.stringify(turns(753))).not.toContain("Me too! Let's have an audition.");
+    const t753 = JSON.stringify(turns(753));
+    expect(t753).toContain("I want to choose fairly. How about you?");
+    expect(t753).not.toContain("I want to choose fairly. What do you think?");
+    expect(t753).toContain("Me too! Let's have an audition.");
     const t596 = JSON.stringify(turns(596));
     expect(t596).not.toContain("five pancakes");
     expect(t596).toContain("I ate so many bananas!");

@@ -70,8 +70,8 @@ export const WORLD_26: LessonRolePlay[] = [
       ["Which role do you want?", "どの やくが いい？", "I want to be the knight! He's so brave.", "きしの やくが いい！ とても ゆうかん だから。"],
       ["Hello, actor! Which role do you want?", "こんにちは、やくしゃさん！ どの やくが いい？", "Hello! I want to be the knight!", "こんにちは！ きしの やくが いい！"],
     ]),
-    T("Let's switch back! I'm Mr. Hoot again. Oh no! Lots of kids want to be the dragon! I want to choose fairly. What do you think?", "やくを もどそう！ ぼくは また フートさん。たいへん！ ドラゴンを やりたい こが たくさん いる！ こうへいに えらびたいな。どう おもう？", [
-      ["Let's have an audition. It's fair!", "オーディションを しよう。こうへい だよ！", "Good idea! Let's do that.", "いい かんがえ！ そう しよう。"],
+    T("Let's switch back! I'm Mr. Hoot again. Oh no! Lots of kids want to be the dragon! I want to choose fairly. How about you?", "やくを もどそう！ ぼくは また フートさん。たいへん！ ドラゴンを やりたい こが たくさん いる！ こうへいに えらびたいな。きみは どう？", [
+      ["Me too! Let's have an audition.", "わたしも！ オーディションを しよう。", "Good idea! An audition is fair.", "いい かんがえ！ オーディションなら こうへい だね。"],
       ["Wow, so many! Let's have an audition for it.", "わあ、そんなに！ オーディションを しよう。", "Yes! That's the fair way.", "うん！ それが こうへいな やりかた だね。"],
     ]),
     T("The audition is tomorrow. What will you practice?", "オーディションは あした だよ。なにを れんしゅう する？", [
