@@ -333,7 +333,7 @@ export const WORLD_11: LessonRolePlay[] = [
   ], ["Practice makes you strong! Let's practice together!", "れんしゅうすると つよく なるね！ いっしょに れんしゅう しよう！"]),
 
   L(314, "riko", [
-    T("Let's write letters to our future selves! What do you want to do better?", "みらいの じぶんへ てがみを かこう！ なにが もっと じょうずに なりたい？", [
+    T("Let's write letters to open when we're older! What do you want to do better?", "おとなに なったら あける てがみを かこう！ なにが もっと じょうずに なりたい？", [
       ["I want to run faster.", "もっと はやく はしりたい。", "Me too! Let's practice!", "わたしも！ れんしゅう しよう！"],
       ["I want to swim faster.", "もっと はやく およぎたい。", "Great! You can do it!", "いいね！ きみなら できる！"],
       ["I want to be taller!", "もっと せが たかく なりたい！", "Ha ha! Me too!", "あはは！ わたしも！"],

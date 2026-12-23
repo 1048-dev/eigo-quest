@@ -63,8 +63,8 @@ export const OPS = [
   // 3. クイズの 黒板が ヒント・ひながた・キャラクターの セリフ → 先生が いう A・B（1・2年）
   B(483, 17, ["This is for my brother.", "This is for my grandma."]),
   B(166, 18, ["I wake up at six.", "I wake up at seven."]),
-  B(152, 18, ["j", "l"]),
-  B(152, 19, ["It's a small j!"]),
+  B(152, 18, ["y", "v"]),
+  B(152, 19, ["It's a small y!"]),
   B(151, 18, ["b", "d"]),
   B(151, 19, ["It's a small d!"]),
   B(158, 18, ["How many cherries?", "What do you want?"]),

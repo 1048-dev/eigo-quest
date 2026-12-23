@@ -8384,8 +8384,8 @@
         "lines": [
           {
             "speaker": "Ms. Emma",
-            "en": "Let's write letters to our future selves.",
-            "ja": "みらいの じぶんに てがみを かきましょう。"
+            "en": "Let's write letters to open when we're older.",
+            "ja": "おとなに なったら あける てがみを かきましょう。"
           },
           {
             "speaker": "Haru",
@@ -8405,7 +8405,7 @@
         ],
         "aiTask": {
           "goalJa": "リコと、taller・faster などの -er（もっと）や When I'm older, ～. で みらいの じぶんの ことを つたえよう",
-          "starterEn": "Let's write letters to our future selves! What do you want to do better?",
+          "starterEn": "Let's write letters to open when we're older! What do you want to do better?",
           "targetExpressions": [
             "I want to run faster.",
             "When I'm older, I want to be ～."
@@ -8416,8 +8416,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's write letters to our future selves! What do you want to do better?",
-                "ja": "みらいの じぶんへ てがみを かこう！ なにが もっと じょうずに なりたい？"
+                "en": "Let's write letters to open when we're older! What do you want to do better?",
+                "ja": "おとなに なったら あける てがみを かこう！ なにが もっと じょうずに なりたい？"
               },
               "answers": [
                 {
@@ -8570,9 +8570,9 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hello, everyone! Get your pencils and some pretty paper. Today, we write letters to our future selves! Dear future me... みらいの じぶんへ てがみを かこう。",
-            "subtitleJa": "こんにちは、みんな！ えんぴつと すてきな かみを よういして。きょうは みらいの じぶんに てがみを かくよ！「みらいの わたしへ…」 みらいの じぶんへ てがみを かこう。",
-            "subtitleEn": "Hello, everyone! Get your pencils and some pretty paper. Today, we write letters to our future selves! Dear future me...",
+            "say": "Hello, everyone! Get your pencils and some pretty paper. Today, we write letters to open when we're older! Dear future me... みらいの じぶんへ てがみを かこう。",
+            "subtitleJa": "こんにちは、みんな！ えんぴつと すてきな かみを よういして。きょうは おとなに なったら あける てがみを かくよ！「みらいの わたしへ…」 みらいの じぶんへ てがみを かこう。",
+            "subtitleEn": "Hello, everyone! Get your pencils and some pretty paper. Today, we write letters to open when we're older! Dear future me...",
             "gesture": "wave",
             "slide": {
               "title": "おとなに なったら",
@@ -8664,14 +8664,14 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "I say, Let's write letters to our future selves. Haru writes, I want to run faster. I want to be taller, too! Riko writes, When I'm older, I want to be a teacher.",
-            "subtitleJa": "わたし「みらいの じぶんに てがみを かきましょう。」 ハルくんは「もっと はやく はしりたい。せも もっと たかく なりたい！」 リコちゃんは「おとなに なったら せんせいに なりたいな。」",
-            "subtitleEn": "I say, Let's write letters to our future selves. Haru writes, I want to run faster. I want to be taller, too! Riko writes, When I'm older, I want to be a teacher.",
+            "say": "I say, Let's write letters to open when we're older. Haru writes, I want to run faster. I want to be taller, too! Riko writes, When I'm older, I want to be a teacher.",
+            "subtitleJa": "わたし「おとなに なったら あける てがみを かきましょう。」 ハルくんは「もっと はやく はしりたい。せも もっと たかく なりたい！」 リコちゃんは「おとなに なったら せんせいに なりたいな。」",
+            "subtitleEn": "I say, Let's write letters to open when we're older. Haru writes, I want to run faster. I want to be taller, too! Riko writes, When I'm older, I want to be a teacher.",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "Let's write letters to our future selves.",
+                "Let's write letters to open when we're older.",
                 "I want to run faster. I want to be taller, too!",
                 "When I'm older, I want to be a teacher."
               ],

@@ -723,13 +723,13 @@
           },
           {
             "speaker": "Kiko",
-            "en": "What's this letter? Look, a dot!",
-            "ja": "これは なんの もじ？ みて、てんが ある！"
+            "en": "What's this letter? Look, a circle!",
+            "ja": "これは なんの もじ？ みて、まるい！"
           },
           {
             "speaker": "Birimo",
-            "en": "It's a small j! I like j.",
-            "ja": "こもじの j！ ぼく j が すき。"
+            "en": "It's a small o! I like o.",
+            "ja": "こもじの o！ ぼく o が すき。"
           },
           {
             "speaker": "Ms. Emma",
@@ -974,15 +974,15 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "What's this letter? Look, a dot! It's a small j! I like j. てんが ある こもじ。ビリモは j が だいすき みたい。",
-            "subtitleJa": "キコちゃん「これは なんの もじ？ みて、てんが ある！」 ビリモ「こもじの j！ ぼく j が すき。」",
-            "subtitleEn": "What's this letter? Look, a dot! / It's a small j! I like j.",
+            "say": "What's this letter? Look, a circle! It's a small o! I like o. まんまるの こもじ。ビリモは o が だいすき みたい。",
+            "subtitleJa": "キコちゃん「これは なんの もじ？ みて、まるい！」 ビリモ「こもじの o！ ぼく o が すき。」",
+            "subtitleEn": "What's this letter? Look, a circle! / It's a small o! I like o.",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "What's this letter? Look, a dot!",
-                "It's a small j! I like j."
+                "What's this letter? Look, a circle!",
+                "It's a small o! I like o."
               ],
               "emoji": "🤖"
             }
@@ -1159,15 +1159,15 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz time! うえに てん、したに しっぽが ある こもじ。Is it j or l?",
-            "subtitleJa": "クイズ！ うえに てん、したに しっぽが ある こもじ。j？ それとも l？",
-            "subtitleEn": "Quiz time! Is it j or l?",
+            "say": "Quiz time! したに しっぽが ある こもじ。Is it y or v?",
+            "subtitleJa": "クイズ！ したに しっぽが ある こもじ。y？ それとも v？",
+            "subtitleEn": "Quiz time! Is it y or v?",
             "gesture": "think",
             "slide": {
               "title": "クイズ",
               "items": [
-                "j",
-                "l"
+                "y",
+                "v"
               ],
               "emoji": "❓"
             },
@@ -1176,14 +1176,14 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "It's a small j! Birimo's favorite! l は まっすぐな ぼう だけ だね。Excellent!",
-            "subtitleJa": "こたえは こもじの j！ ビリモの おきにいり！ l は まっすぐな ぼう だけ。すばらしい！",
-            "subtitleEn": "It's a small j! Birimo's favorite! Excellent!",
+            "say": "It's a small y! Look at the tail! v には しっぽが ないね。Excellent!",
+            "subtitleJa": "こたえは こもじの y！ しっぽを みてね！ v には しっぽが ない。すばらしい！",
+            "subtitleEn": "It's a small y! Look at the tail! Excellent!",
             "gesture": "clap",
             "slide": {
               "title": "こたえ",
               "items": [
-                "It's a small j!"
+                "It's a small y!"
               ],
               "emoji": "⭕"
             }

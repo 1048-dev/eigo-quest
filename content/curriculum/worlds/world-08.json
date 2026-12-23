@@ -8849,9 +8849,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz time! Mochi stretches and stretches. Which word fits? A, Mochi is chewy. Or B, Mochi is a hot spring. どっちかな？",
-            "subtitleJa": "クイズ！ もちは のびて のびる。あう ことばは どっち？ A「Mochi is chewy.」 B「Mochi is a hot spring.」 どっちかな？",
-            "subtitleEn": "Quiz time! Mochi stretches and stretches. Which word fits? A, Mochi is chewy. Or B, Mochi is a hot spring.",
+            "say": "Quiz time! Mochi stretches and stretches. Which one is right? A, Mochi is chewy. Or B, Mochi is a hot spring. どっちかな？",
+            "subtitleJa": "クイズ！ もちは のびて のびる。ただしいのは どっち？ A「Mochi is chewy.」 B「Mochi is a hot spring.」 どっちかな？",
+            "subtitleEn": "Quiz time! Mochi stretches and stretches. Which one is right? A, Mochi is chewy. Or B, Mochi is a hot spring.",
             "gesture": "think",
             "slide": {
               "title": "クイズ",
@@ -10300,6 +10300,11 @@
             "speaker": "Ms. Emma",
             "en": "Join us, Birimo! Who is your hero?",
             "ja": "ビリモも おいで！あなたの ヒーローは？"
+          },
+          {
+            "speaker": "Birimo",
+            "en": "My hero is Ms. Emma! She is kind and cool.",
+            "ja": "ぼくの ヒーローは エマせんせい！ やさしくて かっこいい。"
           }
         ],
         "aiTask": {
@@ -10596,14 +10601,15 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Birimo is drawing in the corner. I say, Join us, Birimo! Who is your hero? ビリモは なにを かいて いるのかな？",
-            "subtitleJa": "ビリモは すみっこで かいて いるよ。わたし「ビリモも おいで！ あなたの ヒーローは？」 ビリモは なにを かいて いるのかな？",
-            "subtitleEn": "Birimo is drawing in the corner. I say, Join us, Birimo! Who is your hero?",
+            "say": "Birimo is drawing in the corner. I say, Join us, Birimo! Who is your hero? Birimo says, My hero is Ms. Emma! She is kind and cool. わあ、ありがとう、ビリモ！",
+            "subtitleJa": "ビリモは すみっこで かいて いるよ。わたし「ビリモも おいで！ あなたの ヒーローは？」 ビリモ「ぼくの ヒーローは エマせんせい！ やさしくて かっこいい。」 わあ、ありがとう、ビリモ！",
+            "subtitleEn": "Birimo is drawing in the corner. I say, Join us, Birimo! Who is your hero? Birimo says, My hero is Ms. Emma! She is kind and cool.",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "Join us, Birimo! Who is your hero?"
+                "Join us, Birimo! Who is your hero?",
+                "My hero is Ms. Emma! She is kind and cool."
               ],
               "emoji": "🖍️"
             }
