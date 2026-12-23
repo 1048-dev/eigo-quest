@@ -5210,14 +5210,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Ten whole years. Remember the s! Well done!",
-            "subtitleJa": "こたえは A！ まるごと 10ねんかん。s を わすれずに！ よく できました！",
-            "subtitleEn": "It's A! Ten whole years. Remember the s! Well done!",
+            "say": "It's A! Nineteen ninety to nineteen ninety-nine. Ten whole years. Remember the s! Well done!",
+            "subtitleJa": "こたえは A！「1990ねんから 1999ねん まで。」 まるごと 10ねんかん。s を わすれずに！ よく できました！",
+            "subtitleEn": "It's A! Nineteen ninety to nineteen ninety-nine. Ten whole years. Remember the s! Well done!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "the 1990s"
+                "the 1990s",
+                "Nineteen ninety to nineteen ninety-nine."
               ],
               "emoji": "🎉"
             }
@@ -14233,14 +14234,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Zero yen, so any child could learn about the sky. Wonderful!",
-            "subtitleJa": "こたえは A！ 0えん だから、どんな こどもでも そらの ことを まなべたんだね。すばらしい！",
-            "subtitleEn": "It's A! Zero yen, so any child could learn about the sky. Wonderful!",
+            "say": "It's A! Free means it costs nothing. Zero yen, so any child could learn about the sky. Wonderful!",
+            "subtitleJa": "こたえは A！ free は「おかねが いらない」と いう いみ。0えん だから、どんな こどもでも そらの ことを まなべたんだね。すばらしい！",
+            "subtitleEn": "It's A! Free means it costs nothing. Zero yen, so any child could learn about the sky. Wonderful!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "free"
+                "Free means it costs nothing."
               ],
               "emoji": "🎉"
             }
@@ -19517,7 +19518,8 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "the 21st century"
+                "the 21st century",
+                "the two thousands"
               ],
               "emoji": "🎉"
             }

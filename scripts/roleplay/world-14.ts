@@ -29,7 +29,7 @@ export const WORLD_14: LessonRolePlay[] = [
     ]),
     T("It's very crowded! What can we do?", "とても こんでるね！ どう しようか？", [
       ["Let's stay together!", "いっしょに いよう！", "Good idea! Hold my hand!", "いい かんがえ！ てを つなごう！"],
-      ["Let's take a basket!", "かごを もとう！", "OK! Here's a basket for you.", "うん！ はい、きみの かご。"],
+      ["Let's walk slowly!", "ゆっくり あるこう！", "OK! Slowly, slowly. Excuse me!", "うん！ ゆっくり、ゆっくり。すみません！"],
     ]),
   ], ["Let's find the golden apple together!", "いっしょに きんの りんごを さがそう！"]),
 

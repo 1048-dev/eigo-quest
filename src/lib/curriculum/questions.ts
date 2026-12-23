@@ -1304,7 +1304,12 @@ function flashcardStep(allIds: string[], items: readonly LearningItemDef[], game
 export function wordInside(short: string, long: string): boolean {
   const norm = (s: string) => ` ${s.toLowerCase().replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim()} `;
   const a = norm(short), b = norm(long);
-  return a.trim() !== "" && a !== b && b.includes(a);
+  if (a.trim() === "" || a === b) return false;
+  // 改善ループ 179: 複数形（apple と Eat the apples.・box と boxes・baby と babies）も おなじ ことば
+  const stem = a.trimEnd();
+  const forms = [a, `${stem}s `, `${stem}es `];
+  if (/[^aeiou]y$/.test(stem)) forms.push(`${stem.slice(0, -1)}ies `);
+  return forms.some((f) => b.includes(f));
 }
 
 export const SPEED_ROUNDS = [0.8, 1.0, 1.2] as const;

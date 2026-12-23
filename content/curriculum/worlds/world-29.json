@@ -9754,17 +9754,17 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! A spectator looks and watches. Great thinking!",
-            "subtitleJa": "こたえは A！ spectator は 見る ひと。よく かんがえたね！",
+            "say": "It's A! A spectator watches a game. Spect means look. Great thinking!",
+            "subtitleJa": "こたえは A！ spectator は しあいを 見る ひと。spect は「見る」。よく かんがえたね！",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "spectator"
+                "A spectator watches a game."
               ],
               "emoji": "🎉"
             },
-            "subtitleEn": "It's A! A spectator looks and watches. Great thinking!"
+            "subtitleEn": "It's A! A spectator watches a game. Spect means look. Great thinking!"
           },
           {
             "kind": "wrap",

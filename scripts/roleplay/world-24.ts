@@ -503,7 +503,7 @@ export const WORLD_24: LessonRolePlay[] = [
 
   L(711, "kiko", [
     T("Let's look at the route map. We're at Mist Mountain now. Our next stop is Moon Lake! Ask me something!", "ろせんずを みよう。いまは ミスト・マウンテン。つぎの えきは ムーン・レイク！ なにか きいて！", [
-      ["How long does it take?", "どのくらい かかるの？", "Good question! I'm not sure.", "いい しつもん！ わからないな。"],
+      ["How long does it take?", "どのくらい かかるの？", "Good question! Let's look at the map together.", "いい しつもん！ いっしょに ちずを みよう。"],
       ["What time is it now?", "いま なんじ？", "It's four o'clock now.", "いまは 4じ だよ。"],
     ]),
     T("Look at the map. How long does it take to Moon Lake?", "ちずを みて。ムーン・レイクまで どのくらい かかる？", [

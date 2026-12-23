@@ -612,14 +612,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Hardly ever means almost never. Only two or three times a year. Fantastic!",
-            "subtitleJa": "こたえは B！ hardly ever は「ほとんど ～ない」。1ねんに たった 2、3かい。すばらしい！",
-            "subtitleEn": "It's B! Hardly ever means almost never. Only two or three times a year. Fantastic!",
+            "say": "It's B! No, almost never. Hardly ever means almost never. Only two or three times a year. Fantastic!",
+            "subtitleJa": "こたえは B！「ううん、ほとんど ふらない。」 hardly ever は「ほとんど ～ない」。1ねんに たった 2、3かい。すばらしい！",
+            "subtitleEn": "It's B! No, almost never. Hardly ever means almost never. Only two or three times a year. Fantastic!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "It hardly ever rains here."
+                "It hardly ever rains here.",
+                "No, almost never."
               ],
               "emoji": "🎉"
             }

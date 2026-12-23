@@ -452,7 +452,7 @@ export const WORLD_12: LessonRolePlay[] = [
       ["It was fun! We had a relay.", "たのしかった！ リレーが あったよ。", "Yes! Our team was fast!", "そう！ ぼくたちの チーム、はやかったね！"],
     ]),
     T("We had tug-of-war, too! Did you pull hard?", "つなひきも あったね！ つよく ひっぱった？", [
-      ["Yes! We pulled very hard.", "うん！ すごく つよく ひっぱった。", "Me too! My hands hurt!", "ぼくも！ てが いたかった！"],
+      ["Yes! We pulled very hard.", "うん！ すごく つよく ひっぱった。", "Yeah! My hands hurt!", "うん！ てが いたかった！"],
       ["Yes! And our team won!", "うん！ それに わたしたちの チームが かったよ！", "Yay! Great job, team!", "やった！ チーム、すごい！"],
     ]),
     T("How was the school festival?", "がくえんさいは どうだった？", [

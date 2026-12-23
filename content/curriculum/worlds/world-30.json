@@ -6518,13 +6518,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Trans means across. Auto means self. Super smart!",
-            "subtitleJa": "こたえは A！ trans は「むこうへ」。auto は「じぶんで」。すごく かしこい！",
-            "subtitleEn": "It's A! Trans means across. Auto means self. Super smart!",
+            "say": "It's A! Transport means carry things across. Trans means across. Auto means self. Super smart!",
+            "subtitleJa": "こたえは A！ transport は「むこうへ はこぶ」。trans は「むこうへ」。auto は「じぶんで」。すごく かしこい！",
+            "subtitleEn": "It's A! Transport means carry things across. Trans means across. Auto means self. Super smart!",
             "gesture": "clap",
             "slide": {
               "title": "Quiz",
               "items": [
+                "Transport means carry things across.",
                 "trans-",
                 "auto-"
               ],

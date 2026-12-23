@@ -3851,13 +3851,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Get under the table and protect your head. Super smart!",
-            "subtitleJa": "こたえは B！ つくえの したに 入って あたまを まもろう。とっても かしこい！",
-            "subtitleEn": "It's B! Get under the table and protect your head. Super smart!",
+            "say": "It's B! Under a strong table. Get under the table and protect your head. Super smart!",
+            "subtitleJa": "こたえは B！「じょうぶな つくえの した。」 つくえの したに 入って あたまを まもろう。とっても かしこい！",
+            "subtitleEn": "It's B! Under a strong table. Get under the table and protect your head. Super smart!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "Under a strong table.",
                 "Get under the table and protect your head."
               ],
               "emoji": "🎉"

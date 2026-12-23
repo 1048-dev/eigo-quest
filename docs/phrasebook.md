@@ -228,7 +228,7 @@ id: `apology`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Excuse me. | 1+ | L211 | 42 / 28 / 102 / 117 / 8 |  | Bumping into someone / getting attention. |
+| Excuse me. | 1+ | L211 | 42 / 29 / 102 / 117 / 8 |  | Bumping into someone / getting attention. |
 | Don't worry about it. | 2+ | - | 0 / 0 / 0 / 0 / 0 |  |  |
 | No problem. / No worries. | 2+ | L484 | 0 / 7 / 25 / 3 / 26 |  | See Thanking. |
 
@@ -436,7 +436,7 @@ id: `asking`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | I'd like ～. | 1+ | L216 | 134 / 22 / 10 / 218 / 181 |  | Ordering (school textbook: What would you like? ― I'd like ～.). |
-| Could you ～? | 1+ | L321 | 13 / 1 / 136 / 265 / 26 |  | Polite request (L328 Could you speak more slowly?). |
+| Could you ～? | 1+ | L321 | 13 / 1 / 136 / 267 / 28 |  | Polite request (L328 Could you speak more slowly?). |
 | May I ～? | 2+ | L554 | 0 / 46 / 74 / 24 / 0 | ✓ | Asking permission (school textbook). |
 | Could I have ～? | 4+ | L996 | 0 / 0 / 0 / 81 / 8 | ✓ |  |
 | Would you mind ～ing? ― Not at all. | 4+ | L1002 | 0 / 0 / 0 / 111 / 0 | ✓ | L1002. |

@@ -109,7 +109,7 @@ export const WORLD_28: LessonRolePlay[] = [
   L(815, "kiko", [
     T("Let's pretend I'm Aino. Moi! Let's make a culture chart about New Year. What do you do in Japan?", "わたしが アイノって ことに しよう。モイ！ おしょうがつの ぶんか くらべ ひょうを つくろう。にほんでは なにを するの？", [
       ["In Japan, we eat soba on New Year's Eve.", "にほんでは、おおみそかに そばを たべるよ。", "Soba noodles! I want to try them!", "そば！ たべて みたい！"],
-      ["We eat soba on New Year's Eve. It's long and tasty!", "おおみそかに そばを たべるの。ながくて おいしいよ！", "Yum! I want to try them!", "おいしそう！ たべて みたい！"],
+      ["We eat soba on New Year's Eve. The noodles are long and tasty!", "おおみそかに そばを たべるの。ながくて おいしいよ！", "Yum! I want to try them!", "おいしそう！ たべて みたい！"],
     ]),
     T("In Finland, people watch fireworks. Can you write it all on our chart?", "フィンランドでは、みんな はなびを みるの。ぜんぶ ひょうに かいて くれる？", [
       ["Sure! In Japan, we eat soba on New Year's Eve. In Finland, people watch fireworks.", "いいよ！ にほんでは、おおみそかに そばを たべる。フィンランドでは、みんな はなびを みる。", "Perfect! Our chart looks great.", "かんぺき！ すてきな ひょうに なったね。"],

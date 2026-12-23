@@ -124,7 +124,7 @@ export const OPS = [
   [693, "teacher.segments.6.say", "Kiko says, Moon Lake, please.", "Kiko says, Star Station, please."],
   [693, "teacher.segments.6.subtitleEn", "Kiko says, Moon Lake, please.", "Kiko says, Star Station, please."],
   [693, "teacher.segments.6.subtitleJa", "「ムーン・レイクまで おねがいします。」", "「スター・ステーションまで おねがいします。」"],
-  B(693, 6, ["Star Station, please."]),
+  B(693, 6, ["Star Station, please.", "One way or round trip?", "Hmm. What's the difference?"]), // ループ 179: のこりの 2ぎょうを もどした
   // 4. L732: クリスタルの おうかん・ガラスの はこ
   [732, "conversation.sceneJa", "たからばこから", "ガラスの はこから"],
   // 7. L1069: Bow down（ひれふす）→ Take a bow

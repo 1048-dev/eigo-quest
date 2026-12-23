@@ -621,14 +621,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Two oh five. The zero is oh. You read it like a pilot!",
-            "subtitleJa": "こたえは B！ two oh five。0 は oh。パイロット みたいに よめたね！",
-            "subtitleEn": "It's B! Two oh five. The zero is oh. You read it like a pilot!",
+            "say": "It's B! Flight two oh five. The zero is oh. You read it like a pilot!",
+            "subtitleJa": "こたえは B！ flight two oh five。0 は oh。パイロット みたいに よめたね！",
+            "subtitleEn": "It's B! Flight two oh five. The zero is oh. You read it like a pilot!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Flight 205"
+                "Flight 205",
+                "Flight two oh five."
               ],
               "emoji": "🎉"
             }
@@ -5057,14 +5058,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Invisible. Poof! Gone! Great word detective work!",
-            "subtitleJa": "こたえは B！ 見えない。ポン！ きえた！ ことばの たんてい、すごいね！",
-            "subtitleEn": "It's B! Invisible. Poof! Gone! Great word detective work!",
+            "say": "It's B! Invisible means you can't see it. Poof! Gone! Great word detective work!",
+            "subtitleJa": "こたえは B！ invisible は「見えない」。ポン！ きえた！ ことばの たんてい、すごいね！",
+            "subtitleEn": "It's B! Invisible means you can't see it. Poof! Gone! Great word detective work!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "invisible"
+                "Invisible means you can't see it."
               ],
               "emoji": "🎉"
             }
@@ -6335,14 +6336,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Vis means see. We came to visit Brightwater! Hooray!",
-            "subtitleJa": "こたえは A！ vis は「見る」。わたしたちは ブライトウォーターを おとずれに きたんだね！ やったー！",
-            "subtitleEn": "It's A! Vis means see. We came to visit Brightwater! Hooray!",
+            "say": "It's A! Visit means go to see a place. Vis means see. We came to visit Brightwater! Hooray!",
+            "subtitleJa": "こたえは A！ visit は「ばしょを 見に いく」。vis は「見る」。わたしたちは ブライトウォーターを おとずれに きたんだね！ やったー！",
+            "subtitleEn": "It's A! Visit means go to see a place. Vis means see. We came to visit Brightwater! Hooray!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "visit"
+                "Visit means go to see a place."
               ],
               "emoji": "🎉"
             }
@@ -8841,9 +8842,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Opening a restaurant is a very big job! Excellent!",
-            "subtitleJa": "こたえは A！ レストランを ひらくのは とっても 大きな しごとだね！ さいこう！",
-            "subtitleEn": "It's A! Opening a restaurant is a very big job! Excellent!",
+            "say": "It's A! Could you recommend a good restaurant? Opening a restaurant is a very big job! Excellent!",
+            "subtitleJa": "こたえは A！「いい レストランを おしえて もらえますか？」 レストランを ひらくのは とっても 大きな しごとだね！ さいこう！",
+            "subtitleEn": "It's A! Could you recommend a good restaurant? Opening a restaurant is a very big job! Excellent!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -13913,9 +13914,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! The check comes at the end of the meal. Super job!",
-            "subtitleJa": "こたえは A！ おかんじょうは しょくじの さいごに たのむよ。よく できました！",
-            "subtitleEn": "It's A! The check comes at the end of the meal. Super job!",
+            "say": "It's A! Could we have the check, please? The check comes at the end of the meal. Super job!",
+            "subtitleJa": "こたえは A！「おかんじょうを おねがい できますか？」 おかんじょうは しょくじの さいごに たのむよ。よく できました！",
+            "subtitleEn": "It's A! Could we have the check, please? The check comes at the end of the meal. Super job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
