@@ -24,7 +24,7 @@ export const RP_OPS = [
       ["May 5th. It's Children's Day!", "5がつ いつか。こどもの ひ だね！", "Yes! Haru is lucky!", "うん！ ハル、いいなあ！"],`],
   // 3. L164: ほけんしつは まっすぐ いって ひだり（みぎ では ない）・「こもじの n」は いみが とおらない
   [6, 164, `["Go straight and turn right. It's there.", "まっすぐ いって みぎに まがって。そこだよ。", "Straight and right. OK!", "まっすぐ いって みぎ。わかった！"]`,
-    `["Walk slowly. Go straight and turn left.", "ゆっくり あるいてね。まっすぐ いって ひだりに まがって。", "Slowly, straight and left. OK!", "ゆっくり、まっすぐ、ひだり。わかった！"]`],
+    `["It's near here. Go straight and turn left.", "この ちかくだよ。まっすぐ いって ひだりに まがって。", "Near here. Straight and left. OK!", "ちかくね。まっすぐ いって ひだり。わかった！"]`],
   [6, 164, `"Oh! I see a small n! Nurse!", "あ！ こもじの n が みえる！ nurse の n！"`,
     `"Oh! It says Nurse's Office! Thank you!", "あ！ ほけんしつって かいてある！ ありがとう！"`],
   // 4. L973: レッスンの ポイントは「あんぜんで みつけやすい ばしょ」（ひろい ばしょは あいにくい）

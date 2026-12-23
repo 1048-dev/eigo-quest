@@ -4959,3 +4959,33 @@ BACKLOG の ループ 171 の 表の とおり（クイズの 黒板 5・ごほ�
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
+
+## 改善ループ 172（2026-12-23）— こどもが きいて いない こたえ・クイズ／こたえの 黒板 21・1・2年の むずかしい ことば・ロールプレイ 5（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md・PROGRESS.md・BACKLOG.md を よんだ。owner-notes（`git show origin/owner-notes:NOTES.md`）は「(no new notes yet)」→ やる ことは なし。
+- C: の あき **約 0.49 GB → 0.33 GB**（4 GB の きまりに たりない）→ ビルド・check:all・デプロイ・ブラウザの QA は しない。git の ごみは 0。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+1. ループ 171 の 差分 → ほぼ きれい。L990 の こたえの 文が B と ちがう・L1040／L1055 の 字幕・おなじ まちがいの のこり 15（1年の クイズの 黒板に ビリモの セリフ など）。
+2. ランダム 25 レッスン → 25（L657 ロールプレイ・L190 こたえられない しつもん・L164・L1117 ほか）。
+3. **あたらしい 見かた: 1・2年の 日本語の むずかしさ**（L1〜400 の 44,452 文）→ 漢字 0・ながすぎる 文 0。せつめいの ない ことば（ぼいん 78・サイトワード 78・ふくすうけい・3にんしょう・ひんど・ごとうブレンド・2おんせつ ほか）が フォニックスの tip と testPoints（こどもの 画面にも でる）に あった。
+
+### なおした こと（10）
+BACKLOG の ループ 172 の 表の とおり（L657／L1117 の こたえを 先生が いう・ロールプレイ L657／L190／L164／L973／L343・L990／L1192 の こたえ・クイズの 黒板 13・こたえの 黒板 8・tip と testPoints の むずかしい ことば 約 40 か所・字幕 5）。
+どうぐ: scripts/loop172-content.mjs（2かい うごかしても おなじ）。roleplay:merge（6・7・12・22・33）・stickers:index・phrasebook:doc。
+とちゅうで: L1126[7] の はなしの 黒板は レッスンの 文 しか とおらない → もとに もどした。L164 の こどもの こたえ「Walk slowly. …」が roleplay-implausible-answer → 「It's near here. …」。L349 は 先生が「It was exciting!」と いう ように した。L990 は ループ 170・171 の スクリプトの to も、L1040／L1055 の 字幕は ループ 171 の スクリプトの to も かえた。
+
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **38 文**（character-cost 1,195・--quota-used は つかって いない）。のこり 約 **132,000**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,699 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS。vitest **287 ファイル・5,433 こ** ぜんぶ PASS（4 つに わけて。1かいめは run19／run20／data-check（L164）が おちた → なおして shard 1・2 を もう いちど → PASS）。scripts/loop*-content.mjs ぜんぶの --dry が 0。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜172 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜172）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 172「のこした」。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。

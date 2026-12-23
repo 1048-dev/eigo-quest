@@ -265,7 +265,7 @@ export const WORLD_06: LessonRolePlay[] = [
   L(164, "birimo", [
     T("Ouch! My knee! Where is the nurse's office?", "いたた！ ひざが！ ほけんしつは どこ？", [
       ["It's close! Go straight and turn left.", "ちかいよ！ まっすぐ いって ひだりに まがって。", "Straight and left. OK!", "まっすぐ いって ひだり。わかった！"],
-      ["Walk slowly. Go straight and turn left.", "ゆっくり あるいてね。まっすぐ いって ひだりに まがって。", "Slowly, straight and left. OK!", "ゆっくり、まっすぐ、ひだり。わかった！"],
+      ["It's near here. Go straight and turn left.", "この ちかくだよ。まっすぐ いって ひだりに まがって。", "Near here. Straight and left. OK!", "ちかくね。まっすぐ いって ひだり。わかった！"],
     ]),
     T("Can you walk with me? I'm slow.", "いっしょに あるいて くれる？ ぼく、ゆっくりなんだ。", [
       ["Sure! Let's go together.", "いいよ！ いっしょに いこう。", "Thank you! You're so kind.", "ありがとう！ やさしいね。"],
