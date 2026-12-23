@@ -5553,3 +5553,37 @@ loop24-voice-audit: 86,695 こ・よめない 0（383 びょう）。
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+## 改善ループ 191（2026-12-24）— ロールプレイの ながれ（L415・L1142・L1162 ほか 10）・「あなたの ばん」の 黒板と 先生の かず／なまえ（22 レッスン）・ランダム 25 レッスン（L107・L958／L959・L357・L294）（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.27 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa191-rules.md`）
+- A: ループ 190 の 差分 ＋「あなたの ばん」の 黒板（`.tmp/qa191a`）→ 190 の 差分は きれい（L215 の すきま だけ）・黒板と 先生の かず／なまえが ちがう 175 → ほんとうに ぶつかる 15 → 16 ops（黒板・字幕だけ）。
+- B: ランダム 25 レッスン（69,84,91,107,185,294,345,357,577,612,667,682,688,689,696,805,816,844,944,953,958,959,961,974,1098・`.tmp/qa191b`）→ 15 ops（黒板・字幕だけ）＋ ロールプレイ 1（L294）。
+- C: あたらしい みかた **ロールプレイの ながれ**（`.tmp/qa191c/scan*.mjs`・えらび → つぎの セリフ 12,912 くみ）: つぎの セリフは えらびに よらず おなじ → 1つの えらびに しか あわない もの 10 → RP_OPS 10。くりかえさない。
+- 上位 10 と なおし かたは BACKLOG の ループ 191。
+
+### なおした こと
+- ないよう: `scripts/loop191-content.mjs`（OPS_LEFTOVER・OPS_RANDOM・RP_OPS・2かい うごかしても おなじ・`.tmp/build191.mjs` で つくる）→ 42 かえた → `npm run roleplay:merge -- 10`・`14`・`25`・`28`・`36`・`37`・`39`・`npm run stickers:index`・`npm run phrasebook:doc`。
+- build191 の はじめの 版は からの OPS で「[ , ]」（穴）を つくって いた → なおした。
+- L415 の ja は ループ 189 が かえた もの → `scripts/loop189-content.mjs` の to を あわせた。`.tmp/dry170.mjs`（まえの ループ ぜんぶ）は ERROR 0。
+- tests: `tests/loop191.test.ts`（6）。src の かえは なし。
+
+声: `node scripts/disk-guard.mjs --min 60 -- npm run tts:generate -- --reserve 20000` で **37 文**（ロールプレイ 11 ＋ 黒板を かえた セグメント・character-cost 1,262・--quota-used は つかって いない）。のこり 約 **98,086**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+- 1かいめ（vitest の すぐ あと）は あき 258 MB → 14 MB で disk-guard が とめた（0 文）。けさずに もう いちど → いちばん 少ない とき 255 MB。
+loop24-voice-audit: 86,697 こ・よめない 0（391 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: **4 shard ぜんぶ PASS・306 ファイル・5,557 こ**。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜191 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜191）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 191「のこした」（「あなたの ばん」で 黒板の 文が say に ない 約 183・🔊 しるし 57 こ・場面の 黒板が 声より ながい 約 1,659・ワークブック PDF の かな版・L612／L345）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
