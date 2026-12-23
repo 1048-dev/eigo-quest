@@ -5264,3 +5264,34 @@ BACKLOG の ループ 175 の 表の とおり。どうぐ: scripts/loop175-cont
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
+
+## 改善ループ 182（2026-12-23）— 3年の こたえ 31（先生が こたえの 文を いう・L474 の say の 日本語）・ループ 181 の のこり 7・黒板に あるのに 先生が いわない（L1153・L593・L433・L745 ほか）・2年の 字幕の かさなり（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: **約 0.25 GB → 0.45〜0.5 GB**（ほかの アプリ・4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ごみは 0。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- A: ループ 181 の 差分 → バグ なし。＋ ループ 181 の のこり 7（L1185・L1025・L989・L929・L1137・L214・L1089）の 案（`.tmp/qa182a/sim.mjs` で メモリの なかで ためした）。
+- B: ランダム 25 レッスン（17,33,97,152,161,219,305,337,362,428,433,513,593,617,689,745,785,801,842,896,977,1057,1073,1121,1153）→ 15（10 レッスンは きれい）。
+- C（あたらしい 見かた）: 3年の こたえ（`.tmp/qa176a/scan.mjs 401 600`）→ L401〜507 で ほんとうの もんだい 31・こたえの 文字の まちがい 0。`.tmp/qa182c/check.mjs` で 黒板の 文を いう・文字・ながさ・漢字を たしかめた。
+- 上位 10 と なおし かたは BACKLOG の ループ 182。
+
+### なおした こと
+- ないよう: `scripts/loop182-content.mjs`（OPS・2かい うごかしても おなじ・`.tmp/build182.mjs` で つくる）→ `npm run stickers:index`・`npm run phrasebook:doc`。ロールプレイの なおしは なし。L474 s19 は lang を mix → en（tests/teacher.test.ts）。
+- B の「黒板を 会話の 文の 一部に みじかく する」案は unknownSlideItems に とおらなかった（expressions は レッスンの 文 まるごと だけ）→ L1153・L593・L433 は 先生が ぜんぶ いう ほうに かえ、L1121・L1057・L689 s8・L896 s17 は のこした。L337 s19 は ループ 172 の 文を のこして かさなりを けした（loop172 の dry 0）。L337 の アクセントの 黒板案は run19 P7 で やめた。
+- src の かえは なし。tests: `tests/loop182.test.ts`（7）。
+
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **53 文**（character-cost 3,149・--quota-used は つかって いない・ディスク いちばん 少ない とき 501 MB）。のこり 約 **118,600**。loop24-voice-audit: 86,696 こ・よめない 0。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（tests こみ）。vitest（`.tmp/vt105.mjs`）: shard 1・4 PASS（75＋72 ファイル・1,075＋813 こ）。shard 2 は tests/teacher.test.ts 1 つ（L474 の lang が mix の まま）→ なおして PASS（75 ファイル・2,890 こ）。shard 3 は いつもの 0xC0000005 → `--pool=forks --maxWorkers=1` で 75 ファイル・726 こ PASS。ぜんぶで **297 ファイル・5,504 こ PASS**。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜182 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜182）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 182「のこした」（3年の こたえ L511〜599 の 約 18 → 4年・黒板 4 レッスン・ワークブック PDF の かな版）。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。
