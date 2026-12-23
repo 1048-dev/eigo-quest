@@ -16,7 +16,7 @@ export const RP_OPS = [
   [13,367,"T(\"Tell me about your grandma! What does she like to do?\", \"きみの おばあちゃんの ことを おしえて！","T(\"Tell me about a grandma you know! What does she like to do?\", \"しって いる おばあちゃんの ことを おしえて！"],
   [13,367,"T(\"And your grandpa? What does he like?\"","T(\"And a grandpa you know? What does he like?\""],
   [13,367,"\"Oh no! That seagull wants my sandwich! What do I do?\", \"たいへん！ あの カモメが わたしの サンドイッチを","\"Oh no! That seagull wants Birimo's sandwich! What do we do?\", \"たいへん！ あの カモメが ビリモの サンドイッチを"],
-  [13,367,"\"OK! Go away, seagull!\", \"わかった！ あっちへ","\"Birimo, hold it up! Go away, seagull!\", \"ビリモ、もちあげて！ あっちへ"],
+  [13,367,"\"OK! Go away, seagull!\", \"わかった！ あっちへ","\"Yes! Birimo holds it up! Go away, seagull!\", \"うん！ ビリモが もちあげたよ！ あっちへ"],
   [13,367,"\"Phew! My sandwich is safe!","\"Phew! Birimo's sandwich is safe!"],
 ];
 

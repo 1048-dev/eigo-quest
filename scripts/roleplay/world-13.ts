@@ -170,7 +170,7 @@ export const WORLD_13: LessonRolePlay[] = [
       ["My grandpa likes 〇〇.", "おじいちゃんは 〇〇 が すき。", "That's cool!", "すてきだね！"],
     ]),
     T("Oh no! That seagull wants Birimo's sandwich! What do we do?", "たいへん！ あの カモメが ビリモの サンドイッチを ねらってる！ どう しよう？", [
-      ["Hold it up high!", "たかく もちあげて！", "Birimo, hold it up! Go away, seagull!", "ビリモ、もちあげて！ あっちへ いって、カモメさん！"],
+      ["Hold it up high!", "たかく もちあげて！", "Yes! Birimo holds it up! Go away, seagull!", "うん！ ビリモが もちあげたよ！ あっちへ いって、カモメさん！"],
       ["Let's run!", "にげよう！", "Ha ha! Run, run!", "あはは！ はしれ、はしれ！"],
     ]),
   ], ["Phew! Birimo's sandwich is safe! Birds are fun to watch!", "ふう！ サンドイッチは ぶじ！ とりを みるのって たのしいね！"]),
