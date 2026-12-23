@@ -341,7 +341,7 @@ export function w26Say(focus: string, words: readonly string[]): string | null {
 }
 
 /** くとうてんの ボタンで よむ しるしの なまえ */
-const MARK_NAME: Record<MarkPoint, string> = { '"': "quotation marks", ",": "comma", "!": "exclamation mark", "…": "three dots" };
+const MARK_NAME: Record<MarkPoint, string> = { '"': "quotation marks", ",": "comma", "!": "exclamation point", "…": "three dots" };
 
 /**
  * フォーカスの ボタンで よむ おてほん（ワールド26。英字と スペース だけに する）。

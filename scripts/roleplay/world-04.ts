@@ -388,7 +388,7 @@ export const WORLD_04: LessonRolePlay[] = [
       ["It's long!", "ながい！", "Yes! So long!", "そう！ すごく ながい！"],
       ["It's very, very long!", "とっても とっても ながい！", "Ha ha! Yes!", "あはは！ そうだね！"],
     ]),
-    T("Look at my pencil! Long or short?", "わたしの えんぴつを みて！ ながい？ みじかい？", [
+    T("Look at my tiny pencil! Long or short?", "わたしの ちいさな えんぴつを みて！ ながい？ みじかい？", [
       ["It's short.", "みじかい。", "Yes! It's a tiny pencil!", "そう！ ちいさな えんぴつ！"],
       ["It's long.", "ながい。", "Hmm, look again! It's short!", "うーん、よく みて！ みじかいよ！"],
     ]),
