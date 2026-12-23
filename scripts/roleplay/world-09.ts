@@ -393,7 +393,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["I went to 〇〇.", "〇〇 に いったよ。", "Sounds fun!", "たのしそう！"],
     ]),
     T("What did you do there?", "そこで なにを したの？", [
-      ["I swam a lot.", "いっぱい およいだよ。", "Splash, splash!", "ザブーン、ザブーン！"],
+      ["I went swimming.", "およぎに いったよ。", "Splash, splash!", "ザブーン、ザブーン！"],
       ["I ate watermelon.", "すいかを たべたよ。", "Yum! Summer fruit!", "おいしそう！ なつの くだもの！"],
       ["I played with my cousins.", "いとこと あそんだよ。", "How fun!", "たのしそう！"],
     ]),
@@ -498,7 +498,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["I went to 〇〇. It was fun!", "〇〇 に いったよ。たのしかった！", "Sounds fun!", "たのしそう！"],
     ]),
     T("Wow! What did you do there?", "わあ！ そこで なにを したの？", [
-      ["I swam with my brother.", "おにいちゃんと およいだよ。", "Swimming! Splash!", "すいえい！ ザブーン！"],
+      ["I went swimming with my brother.", "おにいちゃんと およぎに いったよ。", "Swimming! Splash!", "すいえい！ ザブーン！"],
       ["I ate shaved ice. It was cold!", "かきごおりを たべたよ。つめたかった！", "Cold and sweet!", "つめたくて あまいね！"],
       ["I watched fireworks. They were beautiful!", "はなびを みたよ。きれいだった！", "Boom! So pretty!", "ドーン！ きれい！"],
     ]),
@@ -712,7 +712,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["I went to 〇〇.", "〇〇 に いきました。", "Sounds fun!", "たのしそう！"],
     ]),
     T("Look at your friends when you speak! What did you do there?", "はなす ときは ともだちを みてね！ そこで なにを した？", [
-      ["I swam in the sea. It was fun!", "うみで およぎました。たのしかった！", "Great! Your eyes are on me!", "いいね！ ちゃんと ぼくを みてる！"],
+      ["I went to the sea. It was fun!", "うみに いきました。たのしかった！", "Great! Your eyes are on me!", "いいね！ ちゃんと ぼくを みてる！"],
       ["I ate watermelon with my grandma.", "おばあちゃんと すいかを たべました。", "Yum! Nice and slow!", "おいしそう！ ゆっくりで いいね！"],
     ]),
     T("My turn! Let me tell you about my summer. I went to a summer fair!", "ぼくの ばん！ ぼくの なつやすみの ことを はなします。なつまつりに いきました！", [

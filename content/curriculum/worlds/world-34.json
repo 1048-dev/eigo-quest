@@ -5455,9 +5455,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Birimo jumps behind the counter. I'm playing the exchange clerk! Hello! How can I help you? I say, Hello. I'd like to change some yen, please. Birimo hands over bills and coins.",
-            "subtitleJa": "ビリモが カウンターの うしろへ。「ぼくが りょうがえじょの 人の やく！ こんにちは！ どう なさいましたか？」 わたし「こんにちは。円を りょうがえ したいのですが。」 ビリモが おさつと コインを わたして くれるよ。",
-            "subtitleEn": "Birimo jumps behind the counter. I'm playing the exchange clerk! Hello! How can I help you? I say, Hello. I'd like to change some yen, please. Birimo hands over bills and coins.",
+            "say": "Birimo jumps behind the counter. I'm playing the exchange clerk! Hello! How can I help you? I say, Hello. I'd like to change some yen, please. Birimo hands over some bills.",
+            "subtitleJa": "ビリモが カウンターの うしろへ。「ぼくが りょうがえじょの 人の やく！ こんにちは！ どう なさいましたか？」 わたし「こんにちは。円を りょうがえ したいのですが。」 ビリモが おさつを わたして くれるよ。",
+            "subtitleEn": "Birimo jumps behind the counter. I'm playing the exchange clerk! Hello! How can I help you? I say, Hello. I'd like to change some yen, please. Birimo hands over some bills.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -5673,14 +5673,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Revise your homework. Look again, fix it, and it's better. Super thinking!",
-            "subtitleJa": "こたえは A！ しゅくだいを 見なおして、なおすと もっと よく なるね。よく かんがえたね！",
-            "subtitleEn": "It's A! Revise your homework. Look again, fix it, and it's better. Super thinking!",
+            "say": "It's A! Look again and make it better. Revise your homework. Look again, fix it, and it's better. Super thinking!",
+            "subtitleJa": "こたえは A！ もう いちど 見て、よく する。しゅくだいを 見なおして、なおすと もっと よく なるね。よく かんがえたね！",
+            "subtitleEn": "It's A! Look again and make it better. Revise your homework. Look again, fix it, and it's better. Super thinking!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "revise"
+                "look again and make it better"
               ],
               "emoji": "🎉"
             }

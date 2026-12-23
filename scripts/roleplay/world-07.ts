@@ -117,7 +117,7 @@ export const WORLD_07: LessonRolePlay[] = [
       ["Yes! Let's sing!", "うん！ うたおう！", "January, February, March, April!", "1がつ、2がつ、3がつ、4がつ！"],
     ]),
     T("I like July. I like summer! Your turn!", "わたしは 7がつが すき。なつが すき！ きみの ばん！", [
-      ["I like December. I like snow!", "12がつが すき。ゆきが すき！", "Snow is so fun!", "ゆき、たのしいよね！"],
+      ["I like January. I like snow!", "1がつが すき。ゆきが すき！", "Snow is so fun!", "ゆき、たのしいよね！"],
       ["I like April. I like flowers.", "4がつが すき。おはなが すき。", "Flowers are pretty!", "おはな、きれいだよね！"],
       ["I like 〇〇.", "〇〇 が すき。", "Oh, nice!", "いいね！"],
     ]),
@@ -184,7 +184,7 @@ export const WORLD_07: LessonRolePlay[] = [
     ]),
     T("The cake is ready! What do we say to Kiko?", "ケーキが できた！ キコに なんて いう？", [
       ["Happy birthday!", "おたんじょうび おめでとう！", "Yes! Look, she's so happy!", "そう！ みて、すごく うれしそう！"],
-      ["Let's sing a song!", "うたを うたおう！", "Happy birthday to you!", "ハッピーバースデー トゥー ユー！"],
+      ["This is for you. Happy birthday!", "これ、どうぞ。おたんじょうび おめでとう！", "Yes! Look, she's smiling!", "うん！ みて、にこにこ してる！"],
     ]),
   ], ["What a fun birthday party!", "たのしい たんじょうびパーティーだね！"]),
 
@@ -638,7 +638,7 @@ export const WORLD_07: LessonRolePlay[] = [
       ["OK! 〇〇.", "うん！ 〇〇（1もじずつ）。", "Got it!", "わかった！"],
     ]),
     T("When is your birthday?", "たんじょうびは いつ？", [
-      ["My birthday is November 3rd.", "たんじょうびは 11がつ みっか。", "A fall birthday! Nice!", "あきの たんじょうび！ いいね！"],
+      ["My birthday is July 3rd.", "たんじょうびは 7がつ みっか。", "A summer birthday! Nice!", "なつの たんじょうび！ いいね！"],
       ["My birthday is 〇〇.", "たんじょうびは 〇〇。", "Thank you!", "ありがとう！"],
     ]),
     T("What's your favorite subject?", "いちばん すきな きょうかは？", [

@@ -406,7 +406,7 @@ export const WORLD_03: LessonRolePlay[] = [
       ["I like 〇〇.", "〇〇が すき。", "Oh, nice!", "いいね！"],
     ]),
     T("I don't like onions. How about you?", "わたしは たまねぎが すきじゃない。きみは？", [
-      ["I don't like onions, either.", "おなじ。たまねぎ、すきじゃない。", "Ha ha! Same!", "あはは！ おなじ！"],
+      ["I don't like onions!", "わたしも たまねぎ、すきじゃない！", "Ha ha! Same!", "あはは！ おなじ！"],
       ["Really? I like onions!", "ほんとう？ たまねぎ、すきだよ！", "Wow! You can have my onions!", "わあ！ わたしの たまねぎ あげる！"],
       ["I don't like carrots.", "にんじんが すきじゃない。", "Oh! Then I can eat your carrots!", "えっ！ じゃあ きみの にんじん たべちゃう！"],
     ]),
@@ -474,7 +474,7 @@ export const WORLD_03: LessonRolePlay[] = [
       ["I like 〇〇.", "〇〇が すき。", "Yum! Draw it on your card!", "おいしそう！ カードに かこう！"],
     ]),
     T("I don't like spiders! How about you?", "ぼくは クモが すきじゃない！ きみは？", [
-      ["I don't like spiders, either!", "おなじ！ クモ、すきじゃない！", "Ha ha! Same here!", "あはは！ おなじだね！"],
+      ["No, I don't like spiders!", "ううん、ぼくも クモ、すきじゃない！", "Ha ha! Same here!", "あはは！ おなじだね！"],
       ["I like spiders!", "クモ、すきだよ！", "Really? Wow, you're brave!", "ほんとう？ わあ、ゆうきが あるね！"],
     ]),
     T("Our cards are done! Let's show the class! Ready?", "カードが できた！ クラスに みせよう！ いい？", [

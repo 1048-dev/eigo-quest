@@ -606,7 +606,7 @@ export const WORLD_16: LessonRolePlay[] = [
     ]),
     T("Now you're the interviewer! Ask me!", "こんどは きみが インタビュアー！ きいてみて！", [
       ["When did you learn to swim?", "いつ およげるように なったの？", "Last summer! My dad helped me.", "きょねんの なつ！ パパが てつだって くれたの。"],
-      ["When did you learn to ride a bike?", "いつ じてんしゃに のれるように なったの？", "Last year! My mom helped me.", "きょねん！ ママが てつだって くれたの。"],
+      ["When did you learn to ride a bike?", "いつ じてんしゃに のれるように なったの？", "When I was six! My family helped me.", "6さいの とき！ かぞくが てつだって くれたの。"],
     ]),
     T("Ask me one more!", "もう 1つ きいて！", [
       ["How was it?", "どうだった？", "It was hard at first. But now I love it!", "さいしょは むずかしかった。でも いまは だいすき！"],
