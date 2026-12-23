@@ -5684,3 +5684,36 @@ loop24-voice-audit: 86,702 こ・よめない 0（395 びょう）。
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+## 改善ループ 195（2026-12-24）— レッスンの めあてと ほんとうに ならう こと（testPoints・grammar・recap・goalJa 34）・字幕の くりかえし 9・こたえの 文を 先生が いう 5・ランダム 25 レッスン（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.22 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ごみ 0（count-objects）。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa195-rules.md`）
+- A: ループ 194 の 差分（79 レッスン ＋ world-36 ロールプレイ）→ きれい。のこり: 字幕の くりかえし スキャン（ぜんぶの レッスン）→ ほんもの 9（L379 は 声も 2かい なので OK）・こたえの 黒板を 先生が よまない L455／L501／L539／L88／L1077 → こたえの 文を say に（`.tmp/qa195a`）。
+- B: ランダム 25 レッスン（78,103,156,171,191,228,265,300,302,314,425,478,515,565,590,601,627,640,812,813,904,1027,1054,1124,1193・`.tmp/qa195b`）→ 黒板 9（声 なし）。
+- C: あたらしい みかた **めあて ⇔ ほんとうに ならう こと**（`.tmp/qa195c`）: testPoints 94・grammar 78・recap 43 → 22／goalJa 223 → 13／「N この ことば」21 → 0／題 13 → 0 → 34 ops（テキストだけ・声 なし）。
+- 上位 10 と きめた ことは BACKLOG の ループ 195。
+
+### なおした こと
+- ないよう: `scripts/loop195-content.mjs`（`.tmp/build195.mjs` で つくる・2かい うごかしても おなじ）→ 67 かえた → `npm run stickers:index`・`npm run phrasebook:doc`。
+- L1077 s7 は こたえの 文を たすと 先生の じかんが 240.5 びょう → 「Haru looks at the glowing fish outside.」を「Haru says,」に して 240 びょう いない。
+- `.tmp/dry170.mjs`（まえの ループ ぜんぶ）は ERROR 0。src の かえは なし。
+- tests: `tests/loop195.test.ts`（7）。
+
+声: `node scripts/disk-guard.mjs --min 60 -- npm run tts:generate -- --reserve 20000` で **11 文**（character-cost 509・--quota-used は つかって いない・いちばん 少ない とき 212 MB）。のこり 約 **90,515**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 86,699 こ・よめない 0（389 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: **4 shard ぜんぶ PASS（1かいめで）・310 ファイル・5,583 こ**。テストの あと `git status` も きれい。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜195 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜195）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 195「のこした」（L609 grammar・L78／L171 ロールプレイ・goalJa の「Why? と きかれたら」・🔊 しるし 57 こ・ワークブック PDF の かな版）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
