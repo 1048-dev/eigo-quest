@@ -4866,3 +4866,34 @@ owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あ�
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモ（約 2 MB）を ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
+
+
+## 改善ループ 169（2026-12-23）— クイズの 黒板 43・こたえの 黒板 7・Your turn／くりかえしの 黒板 36・L1074・L85・L554（ビルド・デプロイ なし）
+
+owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あたらしい Update も なし。C: の あきが **約 0.83 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。git の ごみは 0。
+
+### QA
+サブエージェント 3 つ（前景・ならべて）で コードと ないようを 読んだ:
+1. ループ 168 の 差分 → 先生の セグメントの なおしは ぜんぶ きれい。L1077 の ロールプレイ 1 こ だけ（Let's really do it!）。おなじ まちがいの のこり（クイズ／こたえの 黒板）。
+2. ランダム 25 レッスン（2,52,65,71,85,218,310,350,388,628,660,725,729,841,948,1031,1040,1046,1058,1074,1075,1117,1182,1190,1198）→ Your turn／くりかえしの 黒板・L1074・L85 など 18。
+3. ループ 168 の「のこした」: Your turn の のこり・1・2年の クイズの 黒板・L554／L609／L490／L360／L350／L280 → 40。
+ぜんぶ `.tmp/seg169.mjs <n:i>…` で 先生の say と くらべて から なおした。
+
+### なおした こと（10）
+BACKLOG の ループ 169 の 表の とおり（クイズの 黒板 43・こたえの 黒板 7・Your turn 31・くりかえし 4・音の 黒板／字幕／絵・ロールプレイ 2・L1074）。
+どうぐ: scripts/loop169-content.mjs（2かい うごかしても おなじ）。roleplay:merge（3・36）・stickers:index（かわらず）・phrasebook:doc。
+とちゅうで: L554 の 🔩 は ループ 160 の スクリプトと tests/loop160 の 🔨 も かえた。L1077 は ループ 168 の RP_OPS の to も かえた（dry run が とおる ように）。L360 の wrap の 黒板は「レッスンの 文」しか とおらない → もとに もどした。L1075[18] の「Yes, ～. Go ahead.」は とおらない →「Yes, Kiko. Go ahead.」。L85 の RP の to が A1 に もう あって スキップ された → しつもんの 日本語を まえに つけて なおした。
+
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **62 文**（character-cost 2,940・--quota-used は つかって いない）。のこり 約 **135,800**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,701 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS。vitest **284 ファイル・5,410 こ** ぜんぶ PASS（4 つに わけて。shard 4 は segfault → `--pool=forks --maxWorkers=1 --shard=4/4` で PASS）。loop160・168・169 の スクリプトの --dry は 0。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜169 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜169）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 169「のこした」。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
