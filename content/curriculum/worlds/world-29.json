@@ -1919,9 +1919,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! For example shows what you mean. Excellent!",
-            "subtitleJa": "こたえは A！ For example は いいたい ことを わかりやすく して くれるよ。すばらしい！",
-            "subtitleEn": "It's A! For example shows what you mean. Excellent!",
+            "say": "It's A! For example, they wash their faces every day. For example shows what you mean. Excellent!",
+            "subtitleJa": "こたえは A！「たとえば、まいにち かおを あらうの。」 For example は いいたい ことを わかりやすく して くれるよ。すばらしい！",
+            "subtitleEn": "It's A! For example, they wash their faces every day. For example shows what you mean. Excellent!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -3026,7 +3026,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko says, I think drawing is fun. One reason is that I can draw my dreams. Kiko says, Wow! The first lens is shining! Opinion, reason, example!",
-            "subtitleJa": "リコちゃん「えを かくのが たのしいと おもう。りゆうの 1つは、ゆめを えに かけるから。」 わあ！ 1つめの レンズが ひかってる！ いけん、りゆう、れい！",
+            "subtitleJa": "リコちゃん「えを かくのが たのしいと おもう。りゆうの 1つは、ゆめを えに かけるから。」 キコちゃん「わあ！ 1つめの レンズが ひかってる！」 いけん、りゆう、れい！",
             "subtitleEn": "Riko says, I think drawing is fun. One reason is that I can draw my dreams. Kiko says, Wow! The first lens is shining! Opinion, reason, example!",
             "gesture": "nod",
             "slide": {
@@ -17545,9 +17545,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Asking what someone means is smart and kind. Perfect!",
-            "subtitleJa": "こたえは A！ いみを きくのは かしこくて やさしいね。かんぺき！",
-            "subtitleEn": "It's A! Asking what someone means is smart and kind. Perfect!",
+            "say": "It's A! What do you mean by hard? Asking what someone means is smart and kind. Perfect!",
+            "subtitleJa": "こたえは A！「たいへんって どういう いみ？」 いみを きくのは かしこくて やさしいね。かんぺき！",
+            "subtitleEn": "It's A! What do you mean by hard? Asking what someone means is smart and kind. Perfect!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -19574,7 +19574,7 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "Let's vote. Most people chose the painting! Thank you, everyone."
+                "Most people chose the painting."
               ],
               "emoji": "🎉"
             }

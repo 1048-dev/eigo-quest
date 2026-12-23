@@ -344,7 +344,7 @@ export const WORLD_11: LessonRolePlay[] = [
       ["When I'm older, I want to be 〇〇.", "おとなに なったら、〇〇 に なりたい。", "What a nice dream!", "なんて すてきな ゆめ！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
-      ["What do you want to be?", "なにに なりたい？", "I want to be a teacher! Like our teacher!", "わたしは せんせいに なりたい！ わたしたちの せんせい みたいに！"],
+      ["What do you want to be?", "なにに なりたい？", "I want to be a teacher! Like Ms. Emma!", "わたしは せんせいに なりたい！ エマせんせい みたいに！"],
       ["What do you want to do better?", "なにが もっと じょうずに なりたい？", "I want to read faster!", "もっと はやく よめるように なりたい！"],
     ]),
     T("Let's draw a picture for the letter! Which picture do you like?", "てがみに えを かこう！ どの えが すき？", [

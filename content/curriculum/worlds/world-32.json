@@ -2533,9 +2533,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Freezing all year is the white polar part. You read the map like a pro!",
-            "subtitleJa": "こたえは A！ 1ねんじゅう さむいのは しろい きょくちの ところ。プロみたいに ちずが よめたね！",
-            "subtitleEn": "It's A! Freezing all year is the white polar part. You read the map like a pro!",
+            "say": "It's A! It's hot and rainy all year. Freezing all year is the white polar part. You read the map like a pro!",
+            "subtitleJa": "こたえは A！ 1ねんじゅう あつくて あめが おおい。1ねんじゅう さむいのは しろい きょくちの ところ。プロみたいに ちずが よめたね！",
+            "subtitleEn": "It's A! It's hot and rainy all year. Freezing all year is the white polar part. You read the map like a pro!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -7484,8 +7484,7 @@
               "title": "Talk",
               "items": [
                 "Where is the river?",
-                "I'm playing Fen! It's located in the eastern part of the country.",
-                "Yes! The biggest sand dunes are in the southwest."
+                "I'm playing Fen! It's located in the eastern part of the country."
               ],
               "emoji": "🏞️"
             }
@@ -7493,9 +7492,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Here's the point. Located in the north. For a big area, say, in the eastern part of the country. Both tell us where.",
-            "subtitleJa": "ポイント。「きたに ある」。ひろい ところなら「～の ひがしの ほうに」と いうよ。どちらも「どこ」を つたえるんだね。",
-            "subtitleEn": "Here's the point. Located in the north. For a big area, say, in the eastern part of the country. Both tell us where.",
+            "say": "Here's the point. The mountains are located in the north. For a big area, say, It's located in the eastern part of the country. Both tell us where.",
+            "subtitleJa": "ポイント。「山なみは きたに ある」。ひろい ところなら「くにの ひがしの ほうに ある」と いうよ。どちらも「どこ」を つたえるんだね。",
+            "subtitleEn": "Here's the point. The mountains are located in the north. For a big area, say, It's located in the eastern part of the country. Both tell us where.",
             "gesture": "nod",
             "slide": {
               "title": "Point",
@@ -11630,17 +11629,17 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Forty is twice twenty, so camels come first. Great job!",
-            "subtitleJa": "こたえは B！ 40は 20の 2ばい。だから ラクダを さきに いうんだ。すばらしい！",
+            "say": "It's B! There are twice as many camels as horses. Forty is twice twenty, so camels come first. Great job!",
+            "subtitleJa": "こたえは B！「ラクダは 馬の 2ばい いる。」 40は 20の 2ばい。だから ラクダを さきに いうんだ。すばらしい！",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Forty is two times twenty. There are twice as many camels as horses."
+                "There are twice as many camels as horses."
               ],
               "emoji": "🎉"
             },
-            "subtitleEn": "It's B! Forty is twice twenty, so camels come first. Great job!"
+            "subtitleEn": "It's B! There are twice as many camels as horses. Forty is twice twenty, so camels come first. Great job!"
           },
           {
             "kind": "wrap",
@@ -12296,8 +12295,8 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Our planet is mostly blue. Great job!",
-            "subtitleJa": "こたえは A！ わたしたちの ほしは ほとんど あおいんだ。よく できたね！",
+            "say": "It's A! Water. About seventy percent of Earth's surface is water. Our planet is mostly blue. Great job!",
+            "subtitleJa": "こたえは A！ 水。ちきゅうの ひょうめんの やく 70パーセントは 水だよ。わたしたちの ほしは ほとんど あおいんだ。よく できたね！",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -12306,7 +12305,7 @@
               ],
               "emoji": "🌍"
             },
-            "subtitleEn": "It's A! Our planet is mostly blue. Great job!"
+            "subtitleEn": "It's A! Water. About seventy percent of Earth's surface is water. Our planet is mostly blue. Great job!"
           },
           {
             "kind": "wrap",
@@ -16869,9 +16868,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Plants need water. You have sharp eyes, just like Lina!",
-            "subtitleJa": "こたえは B！ しょくぶつには 水が ひつよう。リナみたいに よく 見て いるね！",
-            "subtitleEn": "It's B! Plants need water. You have sharp eyes, just like Lina!",
+            "say": "It's B! She saw green plants and birds. Plants need water. You have sharp eyes, just like Lina!",
+            "subtitleJa": "こたえは B！ みどりの しょくぶつと 鳥を 見たから。しょくぶつには 水が ひつよう。リナみたいに よく 見て いるね！",
+            "subtitleEn": "It's B! She saw green plants and birds. Plants need water. You have sharp eyes, just like Lina!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -17963,7 +17962,7 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "Let's write graph reports. What does the graph show, Kiko?",
+                "What does the graph show, Kiko?",
                 "It shows the number of trees in Green Valley."
               ],
               "emoji": "🌳"
@@ -17979,7 +17978,7 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "I'll read the first part. The graph shows the number of trees in the village. It increased from 100 to 900.",
+                "The graph shows the number of trees in the village. It increased from 100 to 900.",
                 "Because of the trees, the wind is weaker. As a result, more birds live there."
               ],
               "emoji": "🐦"
@@ -18041,8 +18040,8 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Seventy-five percent. The same as three quarters. Decrease. E, A, S, E, like the end of geese. It goes down. Your turn! Environmental. Forward. Decrease.",
-            "subtitleJa": "75パーセント。4ぶんの 3 と おなじ。decrease。この ことばの e a s e は「イース」。へる と いう いみ。あなたの ばん！ environmental。forward。decrease。",
+            "say": "Seventy-five percent. The same as three quarters. Decrease. E, A, S, E sounds like the end of geese. It goes down. Your turn! Geoscientist. Environmental. Forward. Decrease.",
+            "subtitleJa": "75パーセント。4ぶんの 3 と おなじ。decrease。この ことばの e a s e は「イース」。へる と いう いみ。あなたの ばん！ geoscientist。environmental。forward。decrease。",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -18057,7 +18056,7 @@
               "emoji": "🔢"
             },
             "pauseMs": 4000,
-            "subtitleEn": "Seventy-five percent. The same as three quarters. Decrease. E, A, S, E, like the end of geese. It goes down. Your turn! Environmental. Forward. Decrease."
+            "subtitleEn": "Seventy-five percent. The same as three quarters. Decrease. E, A, S, E sounds like the end of geese. It goes down. Your turn! Geoscientist. Environmental. Forward. Decrease."
           },
           {
             "kind": "tpr",
@@ -18196,8 +18195,8 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! The words I think tell us it's an opinion. Super scientists!",
-            "subtitleJa": "こたえは B！ I think が あるから いけんだと わかるね。すばらしい かがくしゃたち！",
+            "say": "It's B! I think planting trees is a great idea. The words I think tell us it's an opinion. Super scientists!",
+            "subtitleJa": "こたえは B！「木を うえるのは いい かんがえだと おもう。」 I think が あるから いけんだと わかるね。すばらしい かがくしゃたち！",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -18206,7 +18205,7 @@
               ],
               "emoji": "🎉"
             },
-            "subtitleEn": "It's B! The words I think tell us it's an opinion. Super scientists!"
+            "subtitleEn": "It's B! I think planting trees is a great idea. The words I think tell us it's an opinion. Super scientists!"
           },
           {
             "kind": "wrap",

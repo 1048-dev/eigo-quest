@@ -725,7 +725,7 @@ export const WORLD_10: LessonRolePlay[] = [
     ]),
     T("First, animals! Tell me about sea turtles.", "まずは いきもの！ ウミガメの ことを おしえて。", [
       ["Sea turtles live in the sea.", "ウミガメは うみに すんでいるよ。", "Yes! They swim so far!", "そう！ とても とおくまで およぐね！"],
-      ["Sea turtles are in danger.", "ウミガメは あぶないんだ。", "Yes. We need to help them.", "そうだね。たすけなきゃ。"],
+      ["Sea turtles are in danger.", "ウミガメが あぶない めに あっているよ。", "Yes. We need to help them.", "そうだね。たすけなきゃ。"],
     ]),
     T("Next, the world! What do people do in other countries?", "つぎは せかい！ ほかの くにでは ひとは なにを する？", [
       ["In India, people eat curry.", "インドでは カレーを たべるよ。", "Yum! I love curry!", "おいしそう！ カレー だいすき！"],
@@ -739,7 +739,7 @@ export const WORLD_10: LessonRolePlay[] = [
     ]),
     T("Last, your proposal! What can we do for the sea?", "さいごに きみの ていあん！ うみの ために なにが できる？", [
       ["We can pick up trash. Let's start today!", "ゴミを ひろえる。きょうから はじめよう！", "Great idea! Today!", "いい かんがえ！ きょうから！"],
-      ["We can use our own bags. Let's save the sea!", "じぶんの ふくろを つかえる。うみを まもろう！", "Yes! Strong words!", "そう！ つよい ことば！"],
+      ["We can use our own bags. Let's save the sea!", "じぶんの ふくろを つかえる。うみを まもろう！", "Yes! Good thinking!", "そう！ よく かんがえたね！"],
     ]),
     T("Wow! Now say it to everyone with me! Ready?", "わあ！ さあ、ぼくと いっしょに みんなに いおう！ いい？", [
       ["Let's save the sea together!", "いっしょに うみを まもろう！", "Yay! Everyone is clapping!", "やった！ みんな はくしゅ してる！"],

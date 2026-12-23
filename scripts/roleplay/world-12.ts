@@ -301,7 +301,7 @@ export const WORLD_12: LessonRolePlay[] = [
 
   L(343, "kiko", [
     T("Junior high kids have six classes a day! How many classes do you have?", "ちゅうがくせいは 1にち 6じかん じゅぎょうが あるの！ きみは なんじかん ある？", [
-      ["I have five classes a day.", "1にち 5じかん あるよ。", "Oh! One less!", "そう！ 1つ すくないね！"],
+      ["I have five classes a day.", "1にち 5じかん あるよ。", "Oh! One less!", "へえ！ 1つ すくないね！"],
       ["I have six classes on Monday.", "げつようびは 6じかん あるよ。", "Wow! Like junior high!", "わあ！ ちゅうがくせい みたい！"],
     ]),
     T("What's your favorite class?", "いちばん すきな じゅぎょうは？", [
