@@ -116,7 +116,7 @@ export const OPS_GRADE4 = [
   [602,"teacher.segments.19.slide.items",null,["Hello, this is Haru."]],
   [604,"teacher.segments.19.say",null,"It's B! I'm sorry. I think you have the wrong number. I'm sorry and I think make it soft. So polite, like Birimo!"],
   [604,"teacher.segments.19.subtitleEn",null,"It's B! I'm sorry. I think you have the wrong number. I'm sorry and I think make it soft. So polite, like Birimo!"],
-  [604,"teacher.segments.19.subtitleJa",null,"こたえは B！「ごめんなさい。番号が ちがうと 思います。」 I'm sorry と I think で やわらかく なるね。ビリモみたいに とても ていねい！"],
+  [604,"teacher.segments.19.subtitleJa",null,"こたえは B！「ごめんなさい。ばんごうが ちがうと 思います。」 I'm sorry と I think で やわらかく なるね。ビリモみたいに とても ていねい！"],
   [604,"teacher.segments.19.slide.items",null,["I'm sorry. I think you have the wrong number."]],
   [612,"teacher.segments.19.say",null,"It's A! Could you tell her to call me back? You ask with Could you. B is the helper's answer. You're a star!"],
   [612,"teacher.segments.19.subtitleEn",null,"It's A! Could you tell her to call me back? You ask with Could you. B is the helper's answer. You're a star!"],
@@ -156,7 +156,7 @@ export const OPS_GRADE4 = [
   [668,"teacher.segments.19.slide.items",null,["At first, the egg sank to the bottom."]],
   [697,"teacher.segments.19.say",null,"It's B! It was really cold, but fun. And she made a big snowman! Super listening!"],
   [697,"teacher.segments.19.subtitleEn",null,"It's B! It was really cold, but fun. And she made a big snowman! Super listening!"],
-  [697,"teacher.segments.19.subtitleJa",null,"こたえは B！「すごく 寒かったけど、楽しかった。」 大きな ゆきだるまも つくったね！ よく きけたね！"],
+  [697,"teacher.segments.19.subtitleJa",null,"こたえは B！「すごく さむかったけど、楽しかった。」 大きな ゆきだるまも つくったね！ よく きけたね！"],
   [697,"teacher.segments.19.slide.items",null,["It was really cold, but fun."]],
   [716,"teacher.segments.19.say",null,"It's A! A photo of the stars. Stars are safe. No faces, and ask your family first. Smart and safe!"],
   [716,"teacher.segments.19.subtitleEn",null,"It's A! A photo of the stars. Stars are safe. No faces, and ask your family first. Smart and safe!"],
@@ -216,7 +216,7 @@ export const OPS_GRADE4 = [
   [793,"teacher.segments.19.slide.items",null,["We've been friends for five years."]],
   [796,"teacher.segments.19.say",null,"It's A! You should drink more water. Small sips are best. You're a great helper!"],
   [796,"teacher.segments.19.subtitleEn",null,"It's A! You should drink more water. Small sips are best. You're a great helper!"],
-  [796,"teacher.segments.19.subtitleJa",null,"こたえは A！「もっと 水を 飲んだ ほうが いいよ。」 すこしずつ 飲むのが いちばん。すてきな おてつだいさんだね！"],
+  [796,"teacher.segments.19.subtitleJa",null,"こたえは A！「もっと 水を のんだ ほうが いいよ。」 すこしずつ のむのが いちばん。すてきな おてつだいさんだね！"],
   [796,"teacher.segments.19.slide.items",null,["You should drink more water."]],
   [798,"teacher.segments.19.say",null,"It's B! Why don't we go for a walk? Why don't we means together. Fantastic!"],
   [798,"teacher.segments.19.subtitleEn",null,"It's B! Why don't we go for a walk? Why don't we means together. Fantastic!"],
@@ -228,7 +228,7 @@ export const OPS_GRADE4 = [
   [799,"teacher.segments.19.slide.items",null,["You should read a book before bed."]],
   [800,"teacher.segments.19.say",null,"It's A! Rest and tell Dr. Fern. Drink some water, too. That's good advice. Thank you!"],
   [800,"teacher.segments.19.subtitleEn",null,"It's A! Rest and tell Dr. Fern. Drink some water, too. That's good advice. Thank you!"],
-  [800,"teacher.segments.19.subtitleJa",null,"こたえは A！「休んで、ファーン先生に つたえる。」 お水も 飲もうね。いい アドバイスだね。ありがとう！"],
+  [800,"teacher.segments.19.subtitleJa",null,"こたえは A！「休んで、ファーン先生に つたえる。」 お水も のもうね。いい アドバイスだね。ありがとう！"],
   [800,"teacher.segments.19.slide.items",null,["Rest and tell Dr. Fern."]],
 ];
 
@@ -300,6 +300,9 @@ export const OPS_RANDOM = [
   [1105,"teacher.segments.7.say","Riko sighs. I love","Riko sighs. Ooh, I love"],
   [1105,"teacher.segments.7.subtitleEn","Riko sighs. I love","Riko sighs. Ooh, I love"],
   [1105,"teacher.segments.7.subtitleJa","リコちゃんは うっとり。「その","リコちゃんは うっとり。「わあ、その"],
+  [97,"conversation.aiTask.goalJa","ハルと、","ビリモと、"],
+  [97,"teacher.segments.20.say","ハルくんと おはなし","ビリモと おはなし"],
+  [97,"teacher.segments.20.subtitleJa","ハルくんと おはなし","ビリモと おはなし"],
 ];
 
 /** [lesson, path, from, to]  from が null なら まるごと かえる */

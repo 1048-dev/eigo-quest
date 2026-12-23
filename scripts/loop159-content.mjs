@@ -75,7 +75,7 @@ export const RAW = [
 export const OPS = [
   // loop160: ハルの せりふは「いつか イタリアに」（先生の ことばも Italy に なおした）
   [718, "teacher.segments.17.slide.items", null, ["I haven't been abroad yet. I want to visit Italy someday!"]],
-  [718, "teacher.segments.19.slide.items", null, ["I have.", "No, I haven't."]],
+  [718, "teacher.segments.19.slide.items", null, ["Yes, I have. I've been to Canada."]], // ループ 183: 先生が いう こたえの 文
   [199, "teacher.segments.18.slide.items", null, ["She is good at drawing.", "She is good at soccer."]],
   [199, "teacher.segments.19.slide.items", null, ["She is good at drawing."]],
   [730, "teacher.segments.17.slide.items", null, ["It must be a pencil because you can write with it!"]],

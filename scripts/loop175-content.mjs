@@ -66,9 +66,10 @@ export const OPS = [
   ...sayEn(1043, 19, "It's B! We can disagree", "It's B! I see your point, but I think differently. We can disagree"),
   ja(1043, 19, "こたえは B！ いけんが", "こたえは B！「いいたい ことは わかるけど、わたしは こう おもう。」 いけんが"),
   B(1043, 19, ["I see your point, but I think differently."]),
-  ...sayEn(1153, 18, "It's B! A real example", "It's B! At Tiago's school, children grow beans and try new vegetables. A real example"),
-  ja(1153, 18, "こたえは B！ ほんとうの", "こたえは B！「ティアゴの 学校では 子どもが 豆を そだてて、あたらしい 野菜を たべて みる。」 ほんとうの"),
-  B(1153, 18, ["At Tiago's school, children grow beans and try new vegetables."]),
+  // ループ 183: クイズの 文を レッスンの 文「children grow beans.」に あわせた
+  ...sayEn(1153, 18, "It's B! A real example", "It's B! At Tiago's school, children grow beans. A real example"),
+  ja(1153, 18, "こたえは B！ ほんとうの", "こたえは B！「ティアゴの 学校では 子どもが 豆を そだてて いる。」 ほんとうの"),
+  B(1153, 18, ["At Tiago's school, children grow beans."]),
   ...sayEn(1074, 19, "It's B! A promise", "It's B! Look it up and tell your friend. A promise"),
   ja(1074, 19, "こたえは B！ やくそくは", "こたえは B！ しらべて、友だちに おしえる。やくそくは"),
   B(1074, 19, ["look it up and tell your friend"]),
