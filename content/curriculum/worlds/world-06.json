@@ -8015,7 +8015,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモと、Where is the ～? と きかれたら、Go straight. / Turn right. / Turn left. を つなげて あんないしよう",
+          "goalJa": "ビリモと、Where is the ～? と きかれたら、Go straight and turn left. の ように つなげて あんないしよう",
           "starterEn": "Ouch! My knee! Where is the nurse's office?",
           "targetExpressions": [
             "Where is the ～?",
@@ -11653,7 +11653,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコと、I wake up. / I eat breakfast. / I go to school. / I go to bed. を じゅんばんに つなげて わたしの 1にちを しょうかいしよう",
+          "goalJa": "リコと、I wake up. / I eat breakfast. / I go to school. / I go home. を じゅんばんに つなげて わたしの 1にちを しょうかいしよう",
           "starterEn": "Let's talk about our day! What time do you wake up?",
           "targetExpressions": [
             "I wake up at ～.",

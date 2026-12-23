@@ -6548,8 +6548,8 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "This is ～. She's a ～.",
-                "She likes ～."
+                "This is ～. He's a ～.",
+                "He likes ～."
               ],
               "emoji": "🎤"
             },
@@ -17789,7 +17789,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコに すきな ほんを しょうかいしよう。Title: ～. / It's about ～. / The main character is ～. / You should read it because ～. の じゅんばんで はなしてね。リコの しつもん（すきな ところ など）にも こたえよう",
+          "goalJa": "リコに すきな ほんを しょうかいしよう。Title: ～. / It's about ～. / You should read it because ～. の じゅんばんで はなしてね。リコの しつもん（すきな ところ など）にも こたえよう",
           "starterEn": "Let's make a book card! What's the title of your book?",
           "targetExpressions": [
             "Title: ～.",

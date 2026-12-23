@@ -9169,7 +9169,7 @@
         ],
         "testPoints": [
           "Here's a message for you. で メモを わたして、～ said ～. で つたえられる",
-          "でんわの いいかたの まとめ（Hold on, please. / Can I take a message? / Could you tell her ～?）",
+          "でんわの いいかたの まとめ（Can I take a message? / Could you tell her ～?）",
           "tele・phone・graph・photo の まとめ（telephone・microphone・autograph・photographer）"
         ]
       },
@@ -12422,7 +12422,7 @@
         ],
         "testPoints": [
           "～ was ～ing. で その とき みんなが していた ことを はっぴょうできる",
-          "てがかりを じゅんばんに ならべて はなせる（First / Then / So）",
+          "てがかりを つなげて、So ～ didn't ～. で けつろんを いえる",
           "-ment・-ness の まとめ（agreement・excitement・kindness・happiness）"
         ]
       },
@@ -15778,7 +15778,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが とおい くにの ペンパル（レオ）の やくを するよ。I'm writing to tell you about ～. と First, / Then, / Also, で たびや さいきんの ことを つたえて、レオにも しつもんしよう（ほんとうの なまえ・じゅうしょ・がっこうは いわなくて OK）",
+          "goalJa": "ハルが とおい くにの ペンパル（レオ）の やくを するよ。I'm writing to tell you about ～. と First, / Then, で たびや さいきんの ことを つたえて、レオにも しつもんしよう（ほんとうの なまえ・じゅうしょ・がっこうは いわなくて OK）",
           "starterEn": "Hi! You're writing me an email! What's it about?",
           "targetExpressions": [
             "I'm writing to tell you about ～.",
@@ -17557,7 +17557,7 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "I think ～ is better for ～.",
+                "I like ～.",
                 "because ～"
               ],
               "emoji": "🎤"
