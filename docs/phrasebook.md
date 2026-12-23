@@ -528,7 +528,7 @@ id: `opinion`
 | ～ because ～. | 1+ | L312 | 187 / 293 / 454 / 797 / 738 |  | Simple reasons (I like dogs because they're cute.). |
 | I think ～. | 2+ | L386 | 0 / 388 / 386 / 827 / 265 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 40 / 5 / 0 | ✓ |  |
-| What do you think? | 1+ | L16 | 7 / 34 / 44 / 143 / 26 |  | Ms. Emma asks it from Stage 1. |
+| What do you think? | 1+ | L16 | 7 / 34 / 43 / 143 / 26 |  | Ms. Emma asks it from Stage 1. |
 | What's your opinion? | 3+ | L822 | 0 / 0 / 17 / 4 / 9 |  | L822. |
 
 **Avoid**
