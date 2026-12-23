@@ -5522,3 +5522,34 @@ BACKLOG の ループ 175 の 表の とおり。どうぐ: scripts/loop175-cont
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+## 改善ループ 190（2026-12-24）— 字幕と 声の ずれ（L450・L1116・L1118・L830）・クイズの 黒板が「～」の かた だけ（13 レッスン）・ランダム 25 レッスン（L998 黒板・L298／L215 字幕・ロールプレイ L977 エンバー・L160 いちご）（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.28 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ばらばらの ファイルは 77 こ（4 MB）だけ → repack は いらない。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa190-rules.md`）
+- A: ループ 189 の 差分（`.tmp/qa190a`）→ 189 の 差分は きれい。おなじ もれ（クイズの 黒板が「When did you ～?」の かた だけ）を 32 こ しらべて 13 レッスン → 13 ops（黒板だけ）。
+- B: ランダム 25 レッスン（50,59,158,160,165,215,257,272,298,313,444,513,523,527,682,717,722,789,810,881,977,998,1003,1007,1035・`.tmp/qa190b`）→ 4 ops ＋ ロールプレイ 2。じぶんで L977 の goalJa も たした。
+- C: あたらしい みかた **字幕と 声の ずれ**（`.tmp/qa190c/scan*.mjs`）: 字幕に 声より おおく ある 文 0・声に ない 英語 377（61 を 目で）→ ほんもの 3 ＋ 1・日本語字幕の くりかえし 2,980（53 を 目で）→ 0 → 5 ops（字幕だけ）。先生の セグメントでは くりかえさない。
+- 上位 10 と なおし かたは BACKLOG の ループ 190。
+
+### なおした こと
+- ないよう: `scripts/loop190-content.mjs`（OPS_LEFTOVER・OPS_RANDOM・OPS_SUB・RP_OPS・2かい うごかしても おなじ・`.tmp/build190.mjs` で つくる）→ 25 かえた → `npm run roleplay:merge -- 6`・`-- 33`・`npm run stickers:index`・`npm run phrasebook:doc`。`.tmp/dry170.mjs`（まえの ループの スクリプト ぜんぶ）も 0。
+- tests: `tests/loop190.test.ts`（6）。src の かえは なし。
+
+声: `node scripts/disk-guard.mjs --min 60 -- npm run tts:generate -- --reserve 20000` で **4 文**（黒板を かえた セグメント L193・L952・L998 ほか・character-cost 166・--quota-used は つかって いない・ディスク 268 MB の まま）。のこり 約 **99,348**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 86,695 こ・よめない 0（383 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: **4 shard ぜんぶ PASS・305 ファイル・5,551 こ**（1かいめで）。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜190 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜190）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 190「のこした」（「あなたの ばん」の 黒板 424 か所・🔊 しるし 57 こ・場面の 黒板が 声より ながい 約 1,659・ワークブック PDF の かな版・L415 ロールプレイの つぎの しつもん）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
