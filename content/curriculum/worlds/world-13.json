@@ -4041,8 +4041,8 @@
             },
             {
               "partner": {
-                "en": "Tell me about your grandma! What does she like to do?",
-                "ja": "きみの おばあちゃんの ことを おしえて！ なにを するのが すき？"
+                "en": "Tell me about a grandma you know! What does she like to do?",
+                "ja": "しって いる おばあちゃんの ことを おしえて！ なにを するのが すき？"
               },
               "answers": [
                 {
@@ -4073,7 +4073,7 @@
             },
             {
               "partner": {
-                "en": "And your grandpa? What does he like?",
+                "en": "And a grandpa you know? What does he like?",
                 "ja": "じゃあ、おじいちゃんは？ なにが すき？"
               },
               "answers": [
@@ -4105,16 +4105,16 @@
             },
             {
               "partner": {
-                "en": "Oh no! That seagull wants my sandwich! What do I do?",
-                "ja": "たいへん！ あの カモメが わたしの サンドイッチを ねらってる！ どう しよう？"
+                "en": "Oh no! That seagull wants Birimo's sandwich! What do we do?",
+                "ja": "たいへん！ あの カモメが ビリモの サンドイッチを ねらってる！ どう しよう？"
               },
               "answers": [
                 {
                   "en": "Hold it up high!",
                   "ja": "たかく もちあげて！",
                   "reply": {
-                    "en": "OK! Go away, seagull!",
-                    "ja": "わかった！ あっちへ いって、カモメさん！"
+                    "en": "Birimo, hold it up! Go away, seagull!",
+                    "ja": "ビリモ、もちあげて！ あっちへ いって、カモメさん！"
                   }
                 },
                 {
@@ -4129,7 +4129,7 @@
             }
           ],
           "closing": {
-            "en": "Phew! My sandwich is safe! Birds are fun to watch!",
+            "en": "Phew! Birimo's sandwich is safe! Birds are fun to watch!",
             "ja": "ふう！ サンドイッチは ぶじ！ とりを みるのって たのしいね！"
           }
         }
@@ -5156,8 +5156,8 @@
             "core": true
           },
           {
-            "en": "Yes, she does. She has five cats!",
-            "ja": "はい、すきです。ねこを 5ひき かっています！"
+            "en": "Yes, she does. She has twelve cats!",
+            "ja": "はい、すきです。ねこを 12ひき かっています！"
           },
           {
             "en": "Does he drink milk? ― No, he doesn't.",
@@ -5570,7 +5570,7 @@
               "title": "Point",
               "items": [
                 "Does she like cats?",
-                "Yes, she does. She has five cats!",
+                "Yes, she does. She has twelve cats!",
                 "Does he drink milk? ― No, he doesn't."
               ],
               "emoji": "💡"
@@ -5688,14 +5688,14 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Yes, she does. She has five cats!",
-            "subtitleJa": "「はい、すきです。ねこを 5ひき かっています！」",
-            "subtitleEn": "Yes, she does. She has five cats!",
+            "say": "Yes, she does. She has twelve cats!",
+            "subtitleJa": "「はい、すきです。ねこを 12ひき かっています！」",
+            "subtitleEn": "Yes, she does. She has twelve cats!",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
               "items": [
-                "Yes, she does. She has five cats!"
+                "Yes, she does. She has twelve cats!"
               ],
               "emoji": "🎤"
             },

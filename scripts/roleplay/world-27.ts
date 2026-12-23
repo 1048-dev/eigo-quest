@@ -411,7 +411,7 @@ export const WORLD_27: LessonRolePlay[] = [
   ], ["Water, a hat, and some shade. Now we're ready to walk!", "みず、ぼうし、それに ひかげ。これで あるく じゅんびは ばっちり！"]),
 
   L(797, "haru", [
-    T("Let's pretend I'm Toto. Good morning! Time for morning exercises! Oh, you look tired. How do you feel?", "ぼくが トトって ことに しよう。おはよう！ あさの たいそうの じかん だよ！ あれ、つかれた かおだね。きぶんは どう？", [
+    T("Good morning! Time for morning exercises with Toto! Oh, you look tired. How do you feel?", "おはよう！ トトと あさの たいそうの じかん だよ！ あれ、つかれた かおだね。きぶんは どう？", [
       ["I'm hungry and sleepy.", "おなかが すいて ねむい。", "Oh, me too! My legs feel heavy.", "あっ、ぼくも！ あしが おもいんだ。"],
       ["I'm OK. Just a little sleepy.", "だいじょうぶ。ちょっと ねむい だけ。", "Me too! My legs feel so heavy today.", "ぼくも！ きょうは あしが すごく おもいんだ。"],
     ]),
@@ -423,7 +423,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["No! You shouldn't skip breakfast.", "だめ！ あさごはんを ぬいちゃ だめだよ。", "OK. I won't skip it again.", "わかった。もう ぬかないよ。"],
       ["No. Your brain needs energy, too!", "だめ。のうにも エネルギーが いるんだよ！", "I didn't know that!", "しらなかった！"],
     ]),
-    T("Last night, I played games until midnight. Was that OK?", "きのうの よる、まよなかまで ゲームを して いたんだ。それって よかった？", [
+    T("Last night, I read my comic book until midnight. Was that OK?", "きのうの よる、まよなかまで まんがを よんで いたんだ。それって よかった？", [
       ["No. You shouldn't stay up late.", "ううん。よふかし しちゃ だめだよ。", "You're right. That's why I got up late.", "そうだね。だから ねぼうしたんだ。"],
       ["No! You need lots of sleep.", "だめ！ たくさん ねなきゃ。", "You're right. I didn't get enough sleep.", "そうだね。ねむりが たりなかったんだ。"],
     ]),

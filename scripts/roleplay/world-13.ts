@@ -159,21 +159,21 @@ export const WORLD_13: LessonRolePlay[] = [
       ["Yes! I know crows.", "うん！ カラスを しってるよ。", "Crows are smart!", "カラスって かしこいよね！"],
       ["No. Teach me, please!", "ううん。おしえて！", "OK! That small brown one is a sparrow!", "いいよ！ あの ちいさい ちゃいろの とりは スズメ！"],
     ]),
-    T("Tell me about your grandma! What does she like to do?", "きみの おばあちゃんの ことを おしえて！ なにを するのが すき？", [
+    T("Tell me about a grandma you know! What does she like to do?", "しって いる おばあちゃんの ことを おしえて！ なにを するのが すき？", [
       ["My grandma watches birds, too!", "わたしの おばあちゃんも とりを みるよ！", "Really? Just like my grandma!", "ほんとう？ わたしの おばあちゃんと おなじ！"],
       ["My grandma watches TV.", "わたしの おばあちゃんは テレビを みるよ。", "Ha ha! Mine watches TV, too!", "あはは！ わたしの おばあちゃんも テレビを みるよ！"],
       ["My grandma likes gardening.", "わたしの おばあちゃんは にわしごとが すき。", "Oh, nice! Flowers are pretty!", "いいね！ おはなって きれい！"],
     ]),
-    T("And your grandpa? What does he like?", "じゃあ、おじいちゃんは？ なにが すき？", [
+    T("And a grandpa you know? What does he like?", "じゃあ、おじいちゃんは？ なにが すき？", [
       ["My grandpa likes fishing.", "おじいちゃんは つりが すき。", "My grandpa goes fishing, too!", "わたしの おじいちゃんも つりに いくよ！"],
       ["My grandpa likes music.", "おじいちゃんは おんがくが すき。", "Fun! Music makes us happy!", "いいね！ おんがくって たのしく なるよね！"],
       ["My grandpa likes 〇〇.", "おじいちゃんは 〇〇 が すき。", "That's cool!", "すてきだね！"],
     ]),
-    T("Oh no! That seagull wants my sandwich! What do I do?", "たいへん！ あの カモメが わたしの サンドイッチを ねらってる！ どう しよう？", [
-      ["Hold it up high!", "たかく もちあげて！", "OK! Go away, seagull!", "わかった！ あっちへ いって、カモメさん！"],
+    T("Oh no! That seagull wants Birimo's sandwich! What do we do?", "たいへん！ あの カモメが ビリモの サンドイッチを ねらってる！ どう しよう？", [
+      ["Hold it up high!", "たかく もちあげて！", "Birimo, hold it up! Go away, seagull!", "ビリモ、もちあげて！ あっちへ いって、カモメさん！"],
       ["Let's run!", "にげよう！", "Ha ha! Run, run!", "あはは！ はしれ、はしれ！"],
     ]),
-  ], ["Phew! My sandwich is safe! Birds are fun to watch!", "ふう！ サンドイッチは ぶじ！ とりを みるのって たのしいね！"]),
+  ], ["Phew! Birimo's sandwich is safe! Birds are fun to watch!", "ふう！ サンドイッチは ぶじ！ とりを みるのって たのしいね！"]),
 
   L(368, "birimo", [
     T("Help! There's a spider on the wall!", "たすけて！ かべに クモが いる！", [

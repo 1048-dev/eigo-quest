@@ -10577,8 +10577,8 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが トトの やくを するよ。トトが あさごはんを ぬいて ねむそうだよ。You shouldn't ～. / You should ～. で やさしく アドバイス しよう",
-          "starterEn": "Let's pretend I'm Toto. Good morning! Time for morning exercises! Oh, you look tired. How do you feel?",
+          "goalJa": "ハルが あさごはんを ぬいて ねむそうだよ。You shouldn't ～. / You should ～. で やさしく アドバイス しよう",
+          "starterEn": "Good morning! Time for morning exercises with Toto! Oh, you look tired. How do you feel?",
           "targetExpressions": [
             "You shouldn't skip breakfast.",
             "I'm hungry and sleepy. ― Did you eat breakfast?",
@@ -10590,8 +10590,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm Toto. Good morning! Time for morning exercises! Oh, you look tired. How do you feel?",
-                "ja": "ぼくが トトって ことに しよう。おはよう！ あさの たいそうの じかん だよ！ あれ、つかれた かおだね。きぶんは どう？"
+                "en": "Good morning! Time for morning exercises with Toto! Oh, you look tired. How do you feel?",
+                "ja": "おはよう！ トトと あさの たいそうの じかん だよ！ あれ、つかれた かおだね。きぶんは どう？"
               },
               "answers": [
                 {
@@ -10662,8 +10662,8 @@
             },
             {
               "partner": {
-                "en": "Last night, I played games until midnight. Was that OK?",
-                "ja": "きのうの よる、まよなかまで ゲームを して いたんだ。それって よかった？"
+                "en": "Last night, I read my comic book until midnight. Was that OK?",
+                "ja": "きのうの よる、まよなかまで まんがを よんで いたんだ。それって よかった？"
               },
               "answers": [
                 {
@@ -18044,9 +18044,10 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "Good idea. Dear friend, you should try a morning walk.",
-                "It's good for your body and your mind. Write that, too!",
-                "OK! Your friend, Kiko. Done!"
+                "Dear friend, you should try a morning walk.",
+                "It's good for your body and your mind.",
+                "And eat a big breakfast!",
+                "Your friend, Kiko. Done!"
               ],
               "emoji": "✍️"
             }
