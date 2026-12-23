@@ -5138,3 +5138,35 @@ BACKLOG の ループ 175 の 表の とおり。どうぐ: scripts/loop175-cont
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
+
+## 改善ループ 178（2026-12-23）— 5年の こたえ 10・ロールプレイの へんじ（Me too の さかさま・こたえる ばんの ない しつもん）・L365 has・L693 いきさき・L221 おんせん・L732・tpr_reflex の 解説（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: **約 0.9〜2.5 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ごみ 0。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- A: ループ 177 の 差分（バグ なし・こまかい 4）＋ 5年の こたえ（`.tmp/qa178a`）→ 先生が「It's B!」だけ の 10。
+- B: ランダム 25 レッスン（23,64,144,163,221,269,319,365,421,436,518,564,598,656,693,732,800,834,866,935,964,1026,1069,1147,1190）→ L365・L693・L221・L732・L834 ほか。
+- C: **あたらしい 見かた: ロールプレイ 1,200 レッスン ぜんぶ**（6,013 ターン・こどもの こたえ 12,912 を スクリプトで しらべ、あやしい ものを 先生の 目で）→ アプリの マッチングは ぜんぶ ただしい・1・2年の 漢字 0。ことばの ながれの もんだい 11（Me too の さかさま・へんじの しつもんに こたえる ばんが ない ほか）。
+- 上位 10 と なおし かたは BACKLOG の ループ 178。
+
+### なおした こと
+- ないよう: `scripts/loop178-content.mjs`（RP_OPS・LINE_INSERTS・OPS。2かい うごかしても おなじ）→ `npx tsx scripts/roleplay-merge.ts <ワールド>`（1・2・5・9・11・15・20・22・23・24・25・28・33・35・37・38・40）・`npm run stickers:index`・`npm run phrasebook:doc`。
+- src: `src/lib/curriculum/questions.ts` kanaSafeQuestion（tpr_reflex: 漢字が 解説 だけなら 選択肢は そのまま・解説だけ かなに）。
+- まえの ループの スクリプト（157・167・169・170・177）の 値を あたらしい 文に あわせた（dry run 0）。tests/loop157・loop109 の 期待値も。
+- もどした もの: L1136 の こたえ（レッスンの 目標の 文 → run20 の シミュレーションが「目標を つかう 候補が ない」）・L163 の うごきの ⬆️（Go straight. と おなじ 絵）。L845 は 4分を 0.08 びょう こえた ので れいの 文を みじかく した。
+
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` を 2かいで **30 文**（character-cost 1,069 ＋ 62・--quota-used は つかって いない）。のこり 約 **125,357**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,694 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（tests こみ）。vitest **293 ファイル・5,474 こ** ぜんぶ PASS（4 つに わけて。1かいめは 9 ファイル おちた → L1136・L964 の ts・L163 の 絵・L845 の ながさ・loop157／loop109 の 期待値を なおして 2かいめ。shard 3 は 0xC0000005 → `--pool=forks --maxWorkers=1 --shard=3/4` で PASS）。scripts/loop*-content.mjs ぜんぶの --dry が 0（`.tmp/dry170.mjs`）。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜178 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜178）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 178「のこした」（こたえの 文を いわない 5年 L908・L922・L1000 ほか・6年 57・ボス クイズショー・フォニックスの おなじ 選択肢・えさがしの 複数形）。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
