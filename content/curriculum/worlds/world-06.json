@@ -567,8 +567,8 @@
             "slide": {
               "title": "クイズ",
               "items": [
-                "It's a small b.",
-                "And this is a small d. b and d look like twins!"
+                "b",
+                "d"
               ],
               "emoji": "❓"
             },
@@ -584,7 +584,7 @@
             "slide": {
               "title": "こたえ",
               "items": [
-                "And this is a small d. b and d look like twins!"
+                "It's a small d!"
               ],
               "emoji": "⭕"
             }
@@ -1166,7 +1166,8 @@
             "slide": {
               "title": "クイズ",
               "items": [
-                "Is this ～ or ～?"
+                "j",
+                "l"
               ],
               "emoji": "❓"
             },
@@ -1182,7 +1183,7 @@
             "slide": {
               "title": "こたえ",
               "items": [
-                "It's a small j! I like j."
+                "It's a small j!"
               ],
               "emoji": "⭕"
             }
@@ -4817,7 +4818,7 @@
               "title": "クイズ",
               "items": [
                 "How many cherries?",
-                "I'm the parfait chef today! What do you want?"
+                "What do you want?"
               ],
               "emoji": "❓"
             },
@@ -6034,8 +6035,8 @@
             "slide": {
               "title": "クイズ",
               "items": [
-                "How many? ― Two, please.",
-                "Here you are!"
+                "Two, please.",
+                "Here you are."
               ],
               "emoji": "❓"
             },
@@ -6051,7 +6052,7 @@
             "slide": {
               "title": "こたえ",
               "items": [
-                "How many? ― Two, please."
+                "Two, please."
               ],
               "emoji": "⭕"
             }
@@ -8040,11 +8041,11 @@
                   }
                 },
                 {
-                  "en": "Go straight and turn right. It's there.",
-                  "ja": "まっすぐ いって みぎに まがって。そこだよ。",
+                  "en": "Walk slowly. Go straight and turn left.",
+                  "ja": "ゆっくり あるいてね。まっすぐ いって ひだりに まがって。",
                   "reply": {
-                    "en": "Straight and right. OK!",
-                    "ja": "まっすぐ いって みぎ。わかった！"
+                    "en": "Slowly, straight and left. OK!",
+                    "ja": "ゆっくり、まっすぐ、ひだり。わかった！"
                   }
                 }
               ]
@@ -8091,8 +8092,8 @@
                   "en": "Yes, it is! Look at the sign.",
                   "ja": "うん、そうだよ！ かんばんを みて。",
                   "reply": {
-                    "en": "Oh! I see a small n! Nurse!",
-                    "ja": "あ！ こもじの n が みえる！ nurse の n！"
+                    "en": "Oh! It says Nurse's Office! Thank you!",
+                    "ja": "あ！ ほけんしつって かいてある！ ありがとう！"
                   }
                 }
               ]
@@ -9660,7 +9661,7 @@
               "title": "クイズ",
               "items": [
                 "I wake up at six.",
-                "I wake up at seven. Sleepy..."
+                "I wake up at seven."
               ],
               "emoji": "❓"
             },
@@ -10875,7 +10876,7 @@
               "title": "クイズ",
               "items": [
                 "I walk to school.",
-                "Me? I fly to school! Bye!"
+                "I fly to school!"
               ],
               "emoji": "❓"
             },
@@ -12703,7 +12704,7 @@
               "title": "クイズ",
               "items": [
                 "First, wash your hands.",
-                "First, I eat the ham. Then, I eat the cheese!"
+                "First, eat the ham."
               ],
               "emoji": "❓"
             },
@@ -17731,7 +17732,7 @@
           "cute",
           "these"
         ],
-        "tipJa": "ワールド6の そうまとめ。cake、kite、rope、cute、these！ おわりの e が まえの ぼいんを なまえの おとに する、マジック e。ぜんぶ よめるね。"
+        "tipJa": "ワールド6の ぜんぶ まとめ。cake、kite、rope、cute、these！ おわりの e が まえの a・i・o・u を ABCの うたの よみかた（エイ・アイ・オウ・ユー）に する、マジック e。ぜんぶ よめるね。"
       },
       "vocab": [
         {
@@ -18233,7 +18234,7 @@
               "title": "クイズ",
               "items": [
                 "Go straight. Then, turn left.",
-                "What do you want? ― I want a parfait."
+                "I want a parfait."
               ],
               "emoji": "❓"
             },

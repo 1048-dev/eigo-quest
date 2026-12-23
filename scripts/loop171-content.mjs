@@ -42,7 +42,7 @@ export const OPS = [
   B(795, 19, ["For three days.", "But she loves it!"]),
   // 3. こたえの 黒板が 先生の いう こたえと ちがう
   B(312, 19, ["Because I like buses."]),
-  B(990, 19, ["We know, we prepare, and we help each other."]),
+  B(990, 19, ["Know it, prepare for it, and help each other."]),
   B(283, 19, ["sky"]),
   B(762, 19, ["What happened next?"]),
   B(946, 19, ["4,000", "four thousand"]),
@@ -52,10 +52,10 @@ export const OPS = [
   B(1060, 19, ["First at the start, finally at the end."]),
   // 4. こたえの 黒板が ごほうびの 文 だけ → 先生が こたえの 文を いって、黒板にも（声 あり）
   ...sayEn(1055, 18, "It's A! Good researchers", "It's A! Where did you find that? Good researchers"),
-  ja(1055, 18, "こたえは A！ いい", "こたえは A！「どこで しったの？」 いい"),
+  ja(1055, 18, "こたえは A！ いい", "こたえは A！「それ、どこで 見つけたの？」 いい"),
   B(1055, 18, ["Where did you find that?", "Our first pearl!"]),
   ...sayEn(1040, 19, "It's B! Kind and clear.", "It's B! I see your point, but not everyone has a phone. Kind and clear."),
-  ja(1040, 19, "こたえは B！ やさしくて", "こたえは B！「なるほど。でも みんなが スマホを もって いる わけじゃ ないよ。」 やさしくて"),
+  ja(1040, 19, "こたえは B！ やさしくて", "こたえは B！「言いたい ことは わかりますが、みんなが スマホを もって いる わけでは ありません。」 やさしくて"),
   B(1040, 19, ["I see your point, but not everyone has a phone.", "Kind and clear."]),
   ...sayEn(1115, 19, "It's A! A mix", "It's A! Cloudy with some sunshine. A mix"),
   ja(1115, 19, "こたえは A！ いろんな", "こたえは A！ くもり ときどき はれ。いろんな"),

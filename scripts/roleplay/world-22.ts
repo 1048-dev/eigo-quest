@@ -659,8 +659,8 @@ export const WORLD_22: LessonRolePlay[] = [
       ["Maybe his friends are waiting!", "たぶん ともだちが まって いるよ！", "I hope so!", "そうだと いいな！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいて！", [
-      ["What's your ending?", "きみの おわりかたは？", "In my ending, Sparky makes new friends in the forest!", "ぼくの おわりかたでは、スパーキーは もりで あたらしい ともだちを つくるんだ！"],
-      ["Haru, what's your ending?", "ハル、きみの おわりかたは？", "In my ending, Ember comes and helps him!", "ぼくの おわりかたでは、エンバーが たすけに きて くれるんだ！"],
+      ["What's your ending?", "きみの おわりかたは？", "In my ending, the dragon flies home. The stars show him the way!", "ぼくの おわりかたでは、ドラゴンは いえに とんで かえるんだ。ほしが みちを おしえて くれるの！"],
+      ["Haru, what's your ending?", "ハル、きみの おわりかたは？", "The dragon flies home! The stars show him the way.", "ドラゴンは いえに とんで かえるんだ！ ほしが みちを おしえて くれるの。"],
     ]),
     T("Do you think Sparky will be happy?", "スパーキーは しあわせに なると おもう？", [
       ["Yes! Maybe he will have a party!", "うん！ たぶん パーティーを するよ！", "A party! Yay!", "パーティー！ やったー！"],

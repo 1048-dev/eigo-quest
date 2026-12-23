@@ -53,7 +53,7 @@ export const OPS = [
   // 4. こたえの 黒板に こたえが ない（ごほうびの 文・話の 文）
   B(341, 19, ["Seven is a time."]),
   B(386, 18, ["Does she work?"]),
-  B(990, 19, ["We know, we prepare, and we help each other."]), // ループ 171: 先生の いう 文に
+  B(990, 19, ["Know it, prepare for it, and help each other."]), // ループ 171: 先生の いう 文に
   B(864, 19, ["We can count the colors, so it's a fact."]),
   B(1078, 20, ["It's a fact, and we know where we found it."]),
   B(1070, 19, ["Breathe and keep going."]),

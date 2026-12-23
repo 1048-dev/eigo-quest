@@ -265,7 +265,7 @@ export const WORLD_06: LessonRolePlay[] = [
   L(164, "birimo", [
     T("Ouch! My knee! Where is the nurse's office?", "いたた！ ひざが！ ほけんしつは どこ？", [
       ["It's close! Go straight and turn left.", "ちかいよ！ まっすぐ いって ひだりに まがって。", "Straight and left. OK!", "まっすぐ いって ひだり。わかった！"],
-      ["Go straight and turn right. It's there.", "まっすぐ いって みぎに まがって。そこだよ。", "Straight and right. OK!", "まっすぐ いって みぎ。わかった！"],
+      ["Walk slowly. Go straight and turn left.", "ゆっくり あるいてね。まっすぐ いって ひだりに まがって。", "Slowly, straight and left. OK!", "ゆっくり、まっすぐ、ひだり。わかった！"],
     ]),
     T("Can you walk with me? I'm slow.", "いっしょに あるいて くれる？ ぼく、ゆっくりなんだ。", [
       ["Sure! Let's go together.", "いいよ！ いっしょに いこう。", "Thank you! You're so kind.", "ありがとう！ やさしいね。"],
@@ -273,7 +273,7 @@ export const WORLD_06: LessonRolePlay[] = [
     ]),
     T("Is this the nurse's office?", "ここが ほけんしつ？", [
       ["Yes! Here it is!", "うん！ ここだよ！", "Yay! Thank you!", "やった！ ありがとう！"],
-      ["Yes, it is! Look at the sign.", "うん、そうだよ！ かんばんを みて。", "Oh! I see a small n! Nurse!", "あ！ こもじの n が みえる！ nurse の n！"],
+      ["Yes, it is! Look at the sign.", "うん、そうだよ！ かんばんを みて。", "Oh! It says Nurse's Office! Thank you!", "あ！ ほけんしつって かいてある！ ありがとう！"],
     ]),
     T("I feel better now. Thank you! Now you ask me!", "もう だいじょうぶ。ありがとう！ こんどは きみが きいて！", [
       ["Where is the gym?", "たいいくかんは どこ？", "Go straight and turn right!", "まっすぐ いって みぎに まがってね！"],

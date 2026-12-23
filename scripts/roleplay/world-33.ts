@@ -299,7 +299,7 @@ export const WORLD_33: LessonRolePlay[] = [
   L(973, "haru", [
     T("Let's pretend I'm Ember. We made it to Hilltop Park! Every family needs a meeting place. What kind of place is good?", "ぼくは エンバーって ことに しよう。ヒルトップ・パークに ついたね！ どの かぞくにも あつまる ばしょが ひつよう だよ。どんな ばしょが いいかな？", [
       ["Let's choose a place that is easy to find.", "みつけやすい ばしょを えらぼう。", "Good idea! Everyone must know it.", "いい かんがえ！ みんなが しって いないとね。"],
-      ["A big place! Let's choose a place that is easy to find.", "ひろい ばしょ！ みつけやすい ばしょを えらぼう。", "Yes! Big and easy to find.", "うん！ ひろくて みつけやすい ところ。"],
+      ["A safe place! Let's choose a place that is easy to find.", "あんぜんな ばしょ！ みつけやすい ばしょを えらぼう。", "Yes! Safe and easy to find.", "うん！ あんぜんで みつけやすい ところ。"],
     ]),
     T("Let's make a plan for a pretend family. What's your family meeting place?", "おはなしの かぞくの けいかくを つくろう。きみの かぞくの あつまる ばしょは どこ？", [
       ["Our family meeting place is the park.", "わたしたちの かぞくの あつまる ばしょは こうえん だよ。", "The park! Good choice.", "こうえん！ いい えらびかた。"],

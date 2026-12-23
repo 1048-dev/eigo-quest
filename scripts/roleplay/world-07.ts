@@ -197,9 +197,9 @@ export const WORLD_07: LessonRolePlay[] = [
       ["When is your birthday?", "たんじょうびは いつ？", "My birthday is June 2nd!", "たんじょうびは 6がつ ふつか！"],
       ["When is your birthday, Riko?", "リコ、たんじょうびは いつ？", "June 2nd! I'll put a heart on it!", "6がつ ふつか！ ハートを はるね！"],
     ]),
-    T("Look at the calendar! How many birthdays are in May?", "カレンダーを みて！ 5がつの たんじょうびは いくつ？", [
-      ["Three!", "3つ！", "That's right! Three!", "そのとおり！ 3つ！"],
-      ["Four!", "4つ！", "Count with me. One, two, three. Three!", "いっしょに かぞえて。1、2、3。3つ！"],
+    T("Look at the calendar! When is Haru's birthday?", "カレンダーを みて！ ハルの たんじょうびは いつ？", [
+      ["It's May 5th!", "5がつ いつか！", "That's right! Children's Day!", "そのとおり！ こどもの ひ！"],
+      ["May 5th. It's Children's Day!", "5がつ いつか。こどもの ひ だね！", "Yes! Haru is lucky!", "うん！ ハル、いいなあ！"],
     ]),
     T("Our calendar is done! Do you like it?", "カレンダーが できた！ すき？", [
       ["Yes, I do! It's so colorful!", "うん、すき！ とっても カラフル！", "Thank you! You helped a lot!", "ありがとう！ たくさん てつだって くれたね！"],

@@ -311,7 +311,7 @@ export const WORLD_12: LessonRolePlay[] = [
     ]),
     T("Where do you eat lunch?", "どこで きゅうしょくを たべる？", [
       ["We eat lunch in the classroom.", "きょうしつで たべるよ。", "Junior high kids do, too!", "ちゅうがくせいも そうなの！"],
-      ["I eat lunch at my desk.", "じぶんの つくえで たべるよ。", "Nice! With your friends!", "いいね！ ともだちと いっしょね！"],
+      ["I eat lunch at my desk.", "じぶんの つくえで たべるよ。", "Nice! Junior high kids do, too!", "いいね！ ちゅうがくせいも そうなの！"],
     ]),
     T("After school, I sing at home. Your turn!", "ほうかごは いえで うたうの。きみの ばん！", [
       ["After school, I play soccer.", "ほうかごは サッカーを するよ。", "Fun! You're so active!", "たのしそう！ げんきだね！"],

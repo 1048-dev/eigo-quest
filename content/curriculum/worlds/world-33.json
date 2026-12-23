@@ -7956,11 +7956,11 @@
                   }
                 },
                 {
-                  "en": "A big place! Let's choose a place that is easy to find.",
-                  "ja": "ひろい ばしょ！ みつけやすい ばしょを えらぼう。",
+                  "en": "A safe place! Let's choose a place that is easy to find.",
+                  "ja": "あんぜんな ばしょ！ みつけやすい ばしょを えらぼう。",
                   "reply": {
-                    "en": "Yes! Big and easy to find.",
-                    "ja": "うん！ ひろくて みつけやすい ところ。"
+                    "en": "Yes! Safe and easy to find.",
+                    "ja": "うん！ あんぜんで みつけやすい ところ。"
                   }
                 }
               ]
@@ -19475,14 +19475,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! We know, we prepare, and we help each other. You're island heroes!",
+            "say": "It's B! Know it, prepare for it, and help each other. You're island heroes!",
             "subtitleJa": "こたえは B！ しって、そなえて、たすけあう。あなたたちは 島の ヒーローだね！",
-            "subtitleEn": "It's B! We know, we prepare, and we help each other. You're island heroes!",
+            "subtitleEn": "It's B! Know it, prepare for it, and help each other. You're island heroes!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "We know, we prepare, and we help each other."
+                "Know it, prepare for it, and help each other."
               ],
               "emoji": "🎉"
             }

@@ -12188,7 +12188,7 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "How do you want to use English? ― I want to use English to read books from other countries."
+                "I want to use English to read stories."
               ],
               "emoji": "🎉"
             }
@@ -14881,15 +14881,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! Why does Birimo ask me about pancakes? A, to keep me busy for the surprise. B, Birimo wants to sell pancakes. Think!",
+            "say": "Quiz time! Why did Birimo ask me about pancakes? A, To keep me busy for the surprise. B, To sell pancakes. Think!",
             "subtitleJa": "クイズ！ ビリモは どうして わたしに パンケーキの ことを きいたの？ A、サプライズの ために 先生の あいてを する ため。B、パンケーキを うりたいから。かんがえて！",
-            "subtitleEn": "Quiz time! Why does Birimo ask me about pancakes? A, to keep me busy for the surprise. B, Birimo wants to sell pancakes. Think!",
+            "subtitleEn": "Quiz time! Why did Birimo ask me about pancakes? A, To keep me busy for the surprise. B, To sell pancakes. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
               "items": [
-                "to keep me busy for the surprise",
-                "Birimo wants to sell pancakes."
+                "To keep me busy for the surprise.",
+                "To sell pancakes."
               ],
               "emoji": "❓"
             },
@@ -14898,14 +14898,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Birimo kept me busy, and I didn't see a thing. What a team!",
-            "subtitleJa": "こたえは A！ ビリモが あいてを して くれて、わたしは なにも 気づかなかったよ。すごい チーム！",
-            "subtitleEn": "It's A! Birimo kept me busy, and I didn't see a thing. What a team!",
+            "say": "It's A! To keep me busy for the surprise. Birimo kept me busy, and I didn't see a thing. What a team!",
+            "subtitleJa": "こたえは A！ サプライズの ために 先生の あいてを する ため。ビリモが あいてを して くれて、わたしは なにも 気づかなかったよ。すごい チーム！",
+            "subtitleEn": "It's A! To keep me busy for the surprise. Birimo kept me busy, and I didn't see a thing. What a team!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Can you keep her busy? ― Leave it to me! I'll ask her about pancakes."
+                "To keep me busy for the surprise.",
+                "What a team!"
               ],
               "emoji": "🎉"
             }
