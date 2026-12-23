@@ -5454,3 +5454,37 @@ BACKLOG の ループ 175 の 表の とおり。どうぐ: scripts/loop175-cont
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+## 改善ループ 188（2026-12-23〜24）— 数の つじつま（L369 ねこ 12ひき）・ループ 187 の のこり（L797・L367・L294・L702・L65／L70）・ランダム 25 レッスン（L1038・L448・せつめいの 黒板 13 レッスン）（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.43 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa188-rules.md`）
+- A: ループ 187 の 差分 ＋ のこり（`.tmp/qa188a`）→ 187 の 差分は きれい（L1110 の 」の あとの すきま だけ）・のこり L797／L367／L294・en の セグメント 18,245 の しらべ（say に 日本語 0・subtitleEn の ちがい 76 は ほぼ わざと）→ 8 ops ＋ ロールプレイ 8。
+- B: ランダム 25 レッスン（28,43,72,194,208,296,323,448,590,612,709,724,732,760,808,841,868,911,916,957,1014,1038,1133,1170,1176・`.tmp/qa188b`）→ 28 ops（声が かわるのは L1038 だけ・ほかは 黒板）。
+- C: あたらしい みかた **数の つじつま**（`.tmp/qa188c/scan*.mjs`・11 しゅるい・ヒット 約 3,300）→ ほんもの は L369 だけ（まえの レビューで のこして いた）→ じぶんで 7 ops。くりかえさない。
+- 上位 10 と なおし かたは BACKLOG の ループ 188。
+
+### なおした こと
+- ないよう: `scripts/loop188-content.mjs`（OPS_LEFTOVER・OPS_RANDOM・OPS_NUM・RP_OPS・2かい うごかしても おなじ・`.tmp/build188.mjs` で つくる）→ 52 かえた → `npm run roleplay:merge -- 13`・`-- 27`・`npm run stickers:index`・`npm run phrasebook:doc`。`.tmp/dry170.mjs` で ほかの ループも ぜんぶ dry 0。
+- L367 の A の 案「Birimo, hold it up!」は run19／run20 の よびかけ チェックに ひっかかった（子どもを Birimo と よぶ）→「Yes! Birimo holds it up!」。L612 s6 の もとからの「answers.／answers,」も そろえた。
+- tests: `tests/loop188.test.ts`（6）・`tests/loop99.test.ts` の L369 を 12ひき に。src の かえは なし。
+
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **30 文**（character-cost 1,587・--quota-used は つかって いない・ディスク いちばん 少ない とき 209 MB）。のこり 約 **99,909**。loop24-voice-audit: 86,695 こ・よめない 0。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+
+### ディスク
+- 1かいめの vitest の あと C: が **0 MB** に（ENOSPC で テストが うごかない）。けした もの: `.tmp` の ふるい スクリーンショット（loop8・loop40・loop86・loop88〜92・loop94-months・xb121・run9・qa172c・qa174c、約 40 MB）。`git repack -d -q` で ばらばらの オブジェクト 3,230 こ（178 MB）を パックに → あき 約 **215 MB** に もどった。.data/tts・public/tts は さわって いない。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt105.mjs`）: **4 shard ぜんぶ PASS・303 ファイル・5,539 こ**（ディスクを もどした あと もう いちど ぜんぶ）。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜188 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜188）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 188「のこした」（🔊 しるし 57 こ・1年の subtitleEn に いわない 英語・場面の 黒板が 声より ながい 約 1,659・ワークブック PDF の かな版）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
