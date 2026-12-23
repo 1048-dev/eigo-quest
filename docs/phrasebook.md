@@ -70,8 +70,8 @@ id: `greeting`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good morning! / Good afternoon! / Good evening! | 1+ | L3 | 368 / 163 / 69 / 59 / 58 |  | Time-of-day greetings (school textbook unit). |
-| Hi, everyone! / Good morning, everyone! | 1+ | L4 | 142 / 160 / 98 / 140 / 114 |  | Teacher opening. |
+| Good morning! / Good afternoon! / Good evening! | 1+ | L3 | 368 / 163 / 69 / 58 / 58 |  | Time-of-day greetings (school textbook unit). |
+| Hi, everyone! / Good morning, everyone! | 1+ | L4 | 142 / 160 / 98 / 139 / 114 |  | Teacher opening. |
 | Welcome back! | 1+ | L71 | 28 / 13 / 14 / 12 / 6 |  | Teacher opening for a lesson that continues a story. |
 | Hi there! / Hey! | 1+ | L84 | 24 / 49 / 17 / 19 / 22 |  | Casual, between friends. |
 
@@ -202,7 +202,7 @@ id: `thanks`
 |---|---|---|---|---|---|
 | Thank you very much! | 1+ | L29 | 5 / 2 / 1 / 3 / 2 |  |  |
 | Thank you for ～. | 1+ | L5 | 362 / 224 / 238 / 289 / 178 |  | Thank you for listening. (speeches) |
-| No problem! | 2+ | L484 | 0 / 7 / 25 / 3 / 26 | ✓ | Casual reply to thanks or to a request. |
+| No problem! | 2+ | L484 | 0 / 7 / 25 / 3 / 27 | ✓ | Casual reply to thanks or to a request. |
 | No worries! | 3+ | - | 0 / 0 / 0 / 0 / 0 | ✓ auto-fix | Casual; Stage 1–2 use No problem! (one casual reply). |
 | My pleasure. | 4+ | L998 | 0 / 0 / 0 / 4 / 0 | ✓ | Polite (hotel, guide). |
 
@@ -230,7 +230,7 @@ id: `apology`
 |---|---|---|---|---|---|
 | Excuse me. | 1+ | L211 | 42 / 29 / 101 / 117 / 8 |  | Bumping into someone / getting attention. |
 | Don't worry about it. | 2+ | - | 0 / 0 / 0 / 0 / 0 |  |  |
-| No problem. / No worries. | 2+ | L484 | 0 / 7 / 25 / 3 / 26 |  | See Thanking. |
+| No problem. / No worries. | 2+ | L484 | 0 / 7 / 25 / 3 / 27 |  | See Thanking. |
 
 **Avoid**
 
@@ -280,7 +280,7 @@ id: `encouragement`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Don't give up! / Keep going! / Keep trying! / Almost! / So close! / Take your time. | 1+ | L9 | 17 / 131 / 85 / 23 / 57 |  |  |
+| Don't give up! / Keep going! / Keep trying! / Almost! / So close! / Take your time. | 1+ | L9 | 17 / 131 / 84 / 23 / 57 |  |  |
 | Break a leg! | 3+ | L773 | 0 / 0 / 37 / 0 / 0 | ✓ | Idiom before a show (L773). |
 
 **Avoid**
@@ -305,7 +305,7 @@ id: `classroom`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 122 / 125 / 90 / 91 / 57 |  |  |
+| Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 122 / 127 / 90 / 91 / 57 |  |  |
 | Can you ～? | 1+ | L9 | 158 / 209 / 344 / 165 / 142 |  | Softer than Please + verb (style guide §4). |
 
 **Avoid**
@@ -408,7 +408,7 @@ id: `agree`
 | You're right. / Good idea! / That's a good idea. | 1+ | L22 | 59 / 112 / 129 / 146 / 48 |  |  |
 | Me neither. | 2+ | L368 | 0 / 40 / 7 / 2 / 3 | ✓ | After a negative sentence. |
 | I think so, too. / I don't think so. | 2+ | L400 | 0 / 62 / 8 / 23 / 3 | ✓ | L528. |
-| I agree. / I disagree. / I don't agree. | 3+ | L729 | 0 / 0 / 34 / 169 / 49 | ✓ |  |
+| I agree. / I disagree. / I don't agree. | 3+ | L729 | 0 / 0 / 34 / 169 / 48 | ✓ |  |
 | I see your point, but ～. | 3+ | L823 | 0 / 0 / 34 / 290 / 32 | ✓ |  |
 
 **Avoid**

@@ -40,7 +40,7 @@ export const OPS = [
   B(1136, 19, ["Over the moon!"]),
   B(534, 18, ["Riko's bag"]),
   B(518, 18, ["Good, better, best."]),
-  B(878, 19, ["Mistakes help us learn."]),
+  B(878, 19, ["Mistakes help me learn."]),
   // 3. こたえの 黒板が キャラクターの ことば（my・here・I）で、先生は he・she・there と いう
   B(609, 19, ["On the left, there's a big bookshelf.", "On the right, there's his bed."]),
   B(610, 19, ["It's nine at night.", "It's dark there."]),
