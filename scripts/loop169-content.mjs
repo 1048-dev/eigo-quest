@@ -96,7 +96,7 @@ export const OPS = [
   B(1075, 18, ["Yes, Kiko. Go ahead."]),
   B(611, 17, ["He's out right now. Can I take a message?"]),
   B(516, 16, ["Which is more beautiful?", "I think this one is."]),
-  B(1132, 17, ["I was nervous before my first lesson.", "How did you feel at that moment?"]),
+  B(1132, 17, ["I was nervous before my first lesson."]), // ループ 170: 2つめは つぎの クイズの こたえ だった
   B(1000, 16, ["We've arrived!", "The best part was the window seat!"]),
   B(1020, 16, ["The best part was the boat ride."]),
   B(1097, 16, ["Boom! The sky lit up over my town."]),

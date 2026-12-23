@@ -640,7 +640,7 @@ export const WORLD_09: LessonRolePlay[] = [
     ]),
     T("How was it?", "どうだった？", [
       ["It was delicious!", "とても おいしかった！", "Great!", "よかったね！"],
-      ["It was cold and sweet!", "つめたくて あまかった！", "Perfect!", "ばっちり！"],
+      ["It was so yummy!", "すごく おいしかった！", "Perfect!", "ばっちり！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
       ["What did you see?", "なにを みたの？", "I saw a big dog at the park!", "こうえんで おおきな いぬを みたよ！"],

@@ -294,11 +294,11 @@ export const WORLD_26: LessonRolePlay[] = [
       ["They saw a little light.", "ちいさな ひかりが みえた。", "A little light! I wonder what it is.", "ちいさな ひかり！ なんだろう。"],
     ]),
     T("Let's keep going. Now you ask me!", "つづけよう。こんどは あなたが きいて！", [
-      ["What happened next?", "つぎに なにが おきたの？", "A big dragon came out of the dark!", "くらやみから おおきな ドラゴンが でて きたの！"],
-      ["Then what happened?", "それから どう なったの？", "A big dragon came out of the dark!", "くらやみから おおきな ドラゴンが でて きたの！"],
+      ["What happened next?", "つぎに なにが おきたの？", "A big dragon came out from behind the door!", "ドアの うしろから おおきな ドラゴンが でて きたの！"],
+      ["Then what happened?", "それから どう なったの？", "A big dragon came out from behind the door!", "ドアの うしろから おおきな ドラゴンが でて きたの！"],
     ]),
     T("This is a fun story! What part do you like?", "たのしい おはなし だね！ どこが すき？", [
-      ["I like the dark part!", "まっくらに なる ところが すき！", "Me too! It's so exciting.", "わたしも！ すごく わくわく する。"],
+      ["I like the surprise part!", "びっくりする ところが すき！", "Me too! It's so exciting.", "わたしも！ すごく わくわく する。"],
       ["I like the dragon part!", "ドラゴンが でて くる ところが すき！", "Me too! He's a little scary.", "わたしも！ ちょっと こわいよね。"],
       ["I like 〇〇.", "〇〇 が すき。", "Nice! Thanks for telling me.", "いいね！ おしえて くれて ありがとう。"],
     ]),

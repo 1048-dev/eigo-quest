@@ -635,7 +635,7 @@ export const WORLD_20: LessonRolePlay[] = [
       ["Because it was so beautiful.", "すごく きれい だったから。", "Yes! I loved it, too!", "うん！ ぼくも だいすき だった！"],
       ["Because I had fun with my friends.", "ともだちと たのしかった から。", "Friends make everything better!", "ともだちと いっしょだと なんでも たのしいね！"],
     ]),
-    T("I'll never forget the stars at the observatory! What will you never forget?", "ぼくは てんもんだいの ほしを ぜったい わすれない！ きみは なにを ぜったい わすれない？", [
+    T("I'll never forget the bananas at the market! What will you never forget?", "ぼくは いちばの バナナを ぜったい わすれない！ きみは なにを ぜったい わすれない？", [
       ["I'll never forget the shooting star.", "ながれぼしを ぜったい わすれない。", "Me neither! We made a wish!", "ぼくも！ ねがいごとを したよね！"],
       ["I'll never forget the secret door.", "ひみつの ドアを ぜったい わすれない。", "So exciting!", "わくわく したね！"],
       ["I'll never forget 〇〇.", "〇〇 を ぜったい わすれない。", "What a nice memory!", "すてきな おもいで！"],

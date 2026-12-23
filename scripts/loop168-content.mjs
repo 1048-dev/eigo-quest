@@ -44,11 +44,11 @@ export const OPS = [
   // 2. クイズの 黒板の じゅんばんが 先生の A・B と はんたい（こたえの B が さきに みえる）
   B(467, 18, ["After that, ～.", "First, ～."]),
   B(473, 18, ["Oh no! What happened?", "Sounds fun!"]),
-  B(513, 17, ["rock", "bridge"]),
+  B(513, 17, ["jump on the biggest rock", "walk on the bridge"]), // ループ 170: ことば だけ → A・B の 文
   B(756, 18, ["tiring", "tired"]),
   B(757, 18, ["exciting", "excited"]),
   B(759, 18, ["surprising", "surprised"]),
-  B(806, 18, ["outside", "vegetables"]),
+  B(806, 18, ["I'm going to play outside.", "I'm going to eat more vegetables."]), // ループ 170
   B(994, 17, ["Gate 41C", "Gate 23B"]),
   // 3. クイズの 黒板に A・B が ない（しつもん だけ・ちがう 文・かたち だけ）
   B(333, 18, ["Yes, he is.", "Yes, I am."]),
