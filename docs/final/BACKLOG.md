@@ -2,6 +2,42 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 198（2026-12-24）— **先生の 英語が 学年に むずかしすぎないか（あたらしい みかた・1〜3年・14）・のこり（L152 n〜z・L227 hero・L1058 ひかり・L76・L61／L72／L80 字幕）・ランダム 25 レッスン**
+
+owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は なし。C: の あきが **約 0.21 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。QA は **コードと ないようを 読んで**（サブエージェント 3 つ・前景・きまりは `.tmp/qa198-rules.md`: ループ 197 の 差分 ＋ のこり（`.tmp/qa198a`）／ランダム 25 レッスン: 86,98,205,273,340,344,408,444,559,637,655,658,701,728,738,739,874,955,972,977,981,1089,1121,1185,1187（`.tmp/qa198b`）／あたらしい みかた: **先生と キャラクターの 英語が 学年に むずかしすぎないか**（1〜2年 718 ぎょう・3年 476 ぎょうの「めずらしい ことば」ヒットを よんだ → ほとんど 音・なまえ・場面で 字幕が ある・むずかしい ことばリスト（magnificent など）は 0・14 語 こえの 文は まとめの 文が ほとんど）（`.tmp/qa198c`））。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | **L152「Small Letters n to z」なのに 会話・s7・クイズ・こたえが j と l（a〜m）** | world-6 | 中 | なおした（circle → o・クイズ y／v・声・ループ 172 の B(152) も なおした） |
+| 2 | **からだを うごかす 指示が 2〜3年に むずかしい: L367 Hand on your forehead・L459 Lean in and squint・L513 Flick your wrist・L435 Underhand** | world-13・15・16・18 | 中 | なおした（Hand over your eyes／Come close and look hard／Throw it low and fast／From below・声） |
+| 3 | **L314「letters to our future selves」（2年）** | world-11 | 中 | なおした（letters to open when we're older・会話・ロールプレイ・roleplay:merge 11・声） |
+| 4 | **L1187「Riko, what do you see when you're twenty?」（へんな 英語）** | world-40 | 中 | なおした（what would you like to do by the time you're twenty?・黒板も・声） |
+| 5 | **クイズ・Your turn の しつもんが むずかしい: L224 Which word fits?・L284 get around・L398 Imagine … costs a lot・L566 You're stuck** | world-8・10・14・19 | 低〜中 | なおした（声） |
+| 6 | **だれが いったか: L637 s7・L981 s7（キコが じぶんに こたえる）・L86 s6・L76 s6** | world-3・22・33 | 低〜中 | なおした（Kiko says,／Grandma Tomo says,／Riko says, Haru says,・声） |
+| 7 | **L227「Who is your hero?」に だれも こたえない** | world-8 | 低〜中 | なおした（ビリモ「My hero is Ms. Emma!」・会話に 1ぎょう・黒板・声） |
+| 8 | **むずかしい ことば: L381 keep a chat alive・L300 cultures, recommendations・L368 spider trap（ループ 184 も なおした）・L254 Describe・L337 native speaker** | 2〜3年 | 低 | なおした（声） |
+| 9 | **字幕: L205 s6 の 英語字幕が こわれた 文・L61 s6／L72 s5／L80 s4 の 英語字幕に ナレーション なし** | world-3・7 | 低 | なおした（字幕だけ） |
+| 10 | **L1058 本の だいめい しんかいの 光／ひかり・黒板 L1089 s17／L739 s17 が 先生の 例と ちがう** | world-25・37 | 低 | なおした（テキスト・黒板だけ） |
+
+声: tts:generate --reserve 20000（disk-guard --min 60）で **35 文**（character-cost 2,087）。のこり 約 **85,376**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+
+きめた こと:
+- 先生の 英語の むずかしさは ひととおり みた → くりかえさない。sentence・imagine・compare・vowel などは わざと おしえる ことばで 日本語が いつも つく → のこした。react／suggest／proposal は その ユニットで ならう。
+- L365「Walk down the gangway.」・L434「Dig in your heels.」は TPR の ことばで 黒板・スピード チャレンジにも ある → レッスン まるごとの かえに なる ので のこした。L320「largest」は biggest に すると こたえが わかる ので のこした。
+- L314 の scene（英語・子どもに 見えない）「Writing letters to our future selves」は のこした。
+- L776 s9／L779 s8 の subtitleJa の まっすぐな ""・L762 ビックリマーク／びっくりマーク・L765 s9 の 。の あとの すきまは ちいさい ので のこした。
+
+のこした（つぎの こうほ）:
+- L365 gangway・L434 Dig in your heels（TPR）。
+- 上の ちいさな 字幕 3つ。jelly／pudding（語彙）・L1147 Shops。
+- 🔊 しるし 57 こ・ワークブック PDF の かな版。
+
+テスト: tests/loop198.test.ts（6: dry run 0（197・184・172 も）・黒板と 先生の じかん・1・2年の 漢字と en の say＝subtitleEn・のこり L152／L227／L1058／字幕・ランダム L1187／だれが／L205・むずかしい ことば 11）。
+
+### つぎの ループの こうほ
+- **さいしょに**: C: の あきが 4 GB に なったら ビルド → QA（ループ 125〜198）→ check:all → deploy:lean → verify:prod。**ループ 125〜198 は まだ 本番に ない**。
+- 上の「のこした」。
+
 ## ループ 197（2026-12-24）— **アメリカ英語の ことばと いいかた（あたらしい みかた・exclamation point・new term・packed lunch・' ' → “ ”）・のこり（L763／L765 だれが いったか・L539 s18）・ランダム 25 レッスン**
 
 owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は なし。C: の あきが **約 0.20 GB**（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは して いない。QA は **コードと ないようを 読んで**（サブエージェント 3 つ・前景・きまりは `.tmp/qa197-rules.md`: ループ 196 の 差分 ＋ のこり ＋ en の say⇔subtitleEn・1・2年 漢字 スキャン（`.tmp/qa197a`）／ランダム 25 レッスン: 76,111,130,152,154,199,227,282,346,398,536,544,610,676,724,770,869,882,887,993,1007,1014,1049,1058,1092（`.tmp/qa197b`）／あたらしい みかた: **アメリカ英語の ことばと いいかた（つづりで なく ことば・ぜんぶの レッスン・ロールプレイ・図書館・ねんかん テスト）**（`.tmp/qa197c`））。

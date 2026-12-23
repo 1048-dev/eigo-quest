@@ -1,7 +1,13 @@
-# おはようございます（12/24・改善ループ 197 の あと）
+# おはようございます（12/24・改善ループ 198 の あと）
 
 **本番:** https://eigo-quest-iota.vercel.app（合い言葉は デスクトップの ひみつファイルの `SITE_ACCESS_PASSWORD`）
 **いま 本番に ある もの:** 改善ループ 124（12/22 05:56 ごろ デプロイ・deploy:lean 32 こ・7.4 分）
+
+> **ループ 198:** ※ これも **まだ 本番には 入って いません**（C: の あきが 約 0.21 GB。ループ 125〜198 は あきが 4 GB に なりしだい まとめて 確認 → デプロイ）。
+> - **先生の 英語が 学年に むずかしすぎないか**（あたらしい 見かた・1〜3年の 先生と かいわの 英語を ぜんぶ スキャン）: ほとんど だいじょうぶ（めずらしい ことばは 音・なまえ・場面の ことばで、日本語字幕が ある）。ほんもの 14 → やさしい ことばに: L314「future selves」→「letters to open when we're older」・L381「keep a chat alive」・L398 Your turn・L224／L284 クイズの しつもん・L300「cultures, recommendations」・L368「spider trap」・L254「Describe」・L337「native speaker」・からだを うごかす 指示（L367 forehead・L459 squint・L513 Flick your wrist・L435 Underhand）・L566「You're stuck」。
+> - **のこり**: L152「こもじ n〜z」なのに j・l → o と y／v・L227「Who is your hero?」に ビリモが こたえる・L1058 本の だいめいを「しんかいの ひかり」に そろえた・L76 だれが いったか・L61／L72／L80 英語字幕に ナレーション。
+> - **ランダム 25 レッスン**: L1187「what do you see when you're twenty?」→ ふつうの 英語に・だれが いったか（L637・L981・L86）・L205 字幕・L1089／L739 黒板。ループ 197 の 差分は きれい。
+> - 声 35 文（2,087 クレジット・のこり 約 **8.54 万**）。テスト 313 ファイル・5,602 こ ぜんぶ PASS・声の けんさ 86,695 こ・よめない 0・tsc PASS。
 
 > **ループ 197:** ※ これも **まだ 本番には 入って いません**（C: の あきが 約 0.20 GB。ループ 125〜197 は あきが 4 GB に なりしだい まとめて 確認 → デプロイ）。
 > - **アメリカ英語の ことばと いいかた**（あたらしい 見かた・つづりだけで なく ことば）: ほとんど アメリカ英語（colour・mum・maths・Have you got・at the weekend は 0）。ほんもの → 4年 ワールド 26 で ならう「!」の なまえ「exclamation mark」（イギリス）→ アメリカの 学校の「exclamation point」（10 レッスン ＋ フォーカスの ボタン）・L258「new term」→「first day back at school」・ねんかん テスト「packed lunch」→「lunch from home」・L175／L642 の ' ' → “ ”。

@@ -5787,3 +5787,36 @@ loop24-voice-audit: 86,694 こ・よめない 0（396 びょう）。
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+
+## 改善ループ 198（2026-12-24）— 先生の 英語が 学年に むずかしすぎないか（1〜3年・14）・のこり（L152 n〜z・L227 hero・L1058・L76・字幕）・ランダム 25 レッスン（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.21 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ごみ 0。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa198-rules.md`）
+- A: ループ 197 の 差分 → きれい。のこり L152（n〜z なのに j・l）・L227 hero・L1058・L76・L61／L72／L80 字幕 → 28 ops（`.tmp/qa198a`）。
+- B: ランダム 25 レッスン（86,98,205,273,340,344,408,444,559,637,655,658,701,728,738,739,874,955,972,977,981,1089,1121,1185,1187・`.tmp/qa198b`）→ 17 ops（L1187 英語・だれが 3・字幕・黒板 2）。
+- C: あたらしい みかた **先生の 英語が 学年に むずかしすぎないか**（`.tmp/qa198c`）: 1〜2年 718 ぎょう・3年 476 ぎょうの めずらしい ことばを よんだ → ほとんど 字幕つきの 場面の ことば。ほんもの 14 → 46 ops ＋ ロールプレイ 1。
+- 上位 10 と きめた ことは BACKLOG の ループ 198。
+
+### なおした こと
+- ないよう: `scripts/loop198-content.mjs`（`.tmp/build198.mjs` で つくる・2かい うごかしても おなじ）→ 93 かえた（L1058 の のこりの「しんかいの 光」は DEEP_OPS）→ `npm run roleplay:merge -- 11`・`npm run stickers:index`・`npm run phrasebook:doc`。
+- まえの ループの スクリプトも あたらしい 文に: `scripts/loop172-content.mjs` B(152, 18／19)・`scripts/loop184-content.mjs` L368 s19（spider trap）。`.tmp/dry170.mjs`（まえの ループ ぜんぶ）は ERROR 0・0 かえた。src の かえは なし。
+- tests: `tests/loop198.test.ts`（6）。
+
+声: `node scripts/disk-guard.mjs --min 60 -- npm run tts:generate -- --reserve 20000` で **35 文**（character-cost 2,087・--quota-used は つかって いない・いちばん 少ない とき 207 MB）。のこり 約 **85,376**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 86,695 こ・よめない 0（386 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: shard 1・2・4 PASS、shard 3 は segfault（3221225477・まえにも ある）→ `--pool=forks` で やりなおして PASS。**313 ファイル・5,602 こ ぜんぶ PASS**。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜198 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜198）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 198「のこした」（L365 gangway・L434 Dig in your heels・ちいさな 字幕 3・🔊 しるし 57 こ・ワークブック PDF の かな版）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
