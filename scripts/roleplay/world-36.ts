@@ -551,7 +551,7 @@ export const WORLD_36: LessonRolePlay[] = [
   ], ["You were honest, and you checked your facts. Wonderful!", "しょうじきに いえて、じじつも たしかめられたね。すばらしい！"]),
 
   L(1073, "haru", [
-    T("Let's pretend I'm Lumi. That's the end of my talk about giant squid. Does anyone want to ask something?", "ぼくは ルミって ことに しよう。ダイオウイカの はっぴょうは これで おしまい。だれか しつもん したい ひと いる？", [
+    T("That's the end of my talk about giant squid. Does anyone want to ask something?", "ダイオウイカの はっぴょうは これで おしまい。だれか しつもん したい ひと いる？", [
       ["Yes! I have a question about the giant squid.", "はい！ ダイオウイカに ついて しつもんが あります。", "Sure! I'm listening.", "どうぞ！ きいてるよ。"],
       ["Yes! I have a question about the giant squid. It's about its eyes.", "はい！ ダイオウイカに ついて しつもんが あります。めの ことです。", "The eyes! OK.", "め だね！ いいよ。"],
     ]),
@@ -567,7 +567,7 @@ export const WORLD_36: LessonRolePlay[] = [
       ["I think big eyes help it catch tiny bits of light in the dark.", "おおきな めだと、くらやみの なかの ちいさな ひかりを とらえやすいと おもう。", "Great idea! Light is very important down here.", "いい かんがえ！ ここでは ひかりが とても たいせつ だもんね。"],
       ["Because it's very dark, and big eyes can catch more light.", "とても くらいから、おおきな めの ほうが ひかりを たくさん とらえられる から。", "That makes sense!", "なるほど！"],
     ]),
-    T("Now let's switch! You're Lumi, and I'll ask. How big are its eyes?", "こんどは こうたい！ きみが ルミで、ぼくが しつもん するね。めは どのくらい おおきいの？", [
+    T("Now let's switch! You give the talk, and I'll ask. How big are its eyes?", "こんどは こうたい！ きみが はっぴょうして、ぼくが しつもん するね。めは どのくらい おおきいの？", [
       ["They're as big as dinner plates, about 27 centimeters.", "おおきな おさらくらい。やく 27センチ だよ。", "Wow! Bigger than my face!", "わあ！ ぼくの かおより おおきい！"],
       ["They're as big as dinner plates, about 27 centimeters. That's huge!", "おおきな おさらくらい。やく 27センチ だよ。すごく おおきいよね！", "Huge! I can't believe it!", "すごく おおきい！ しんじられない！"],
     ]),

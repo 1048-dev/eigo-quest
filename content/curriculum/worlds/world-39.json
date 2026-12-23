@@ -8457,34 +8457,34 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! Which one is evidence? A, Gardens are cool, trust me! B, At Tiago's school, children grow beans and try new vegetables. Think!",
-            "subtitleJa": "クイズ！ しょうこは どっち？ A、「畑は かっこいい、しんじて！」 B、「ティアゴの 学校では 子どもが 豆を そだてて、あたらしい 野菜を たべて みる。」 かんがえて！",
+            "say": "Quiz time! Which one is evidence? A, Gardens are cool, trust me! B, At Tiago's school, children grow beans. Think!",
+            "subtitleJa": "クイズ！ しょうこは どっち？ A、「畑は かっこいい、しんじて！」 B、「ティアゴの 学校では 子どもが 豆を そだてて いる。」 かんがえて！",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
               "items": [
                 "Gardens are cool, trust me!",
-                "At Tiago's school, children grow beans and try new vegetables."
+                "At Tiago's school, children grow beans."
               ],
               "emoji": "❓"
             },
             "pauseMs": 3000,
-            "subtitleEn": "Quiz time! Which one is evidence? A, Gardens are cool, trust me! B, At Tiago's school, children grow beans and try new vegetables. Think!"
+            "subtitleEn": "Quiz time! Which one is evidence? A, Gardens are cool, trust me! B, At Tiago's school, children grow beans. Think!"
           },
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! At Tiago's school, children grow beans and try new vegetables. A real example is strong evidence. You've got it!",
-            "subtitleJa": "こたえは B！「ティアゴの 学校では 子どもが 豆を そだてて、あたらしい 野菜を たべて みる。」 ほんとうの れいは つよい しょうこ だよ。わかったね！",
+            "say": "It's B! At Tiago's school, children grow beans. A real example is strong evidence. You've got it!",
+            "subtitleJa": "こたえは B！「ティアゴの 学校では 子どもが 豆を そだてて いる。」 ほんとうの れいは つよい しょうこ だよ。わかったね！",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "At Tiago's school, children grow beans and try new vegetables."
+                "At Tiago's school, children grow beans."
               ],
               "emoji": "🎉"
             },
-            "subtitleEn": "It's B! At Tiago's school, children grow beans and try new vegetables. A real example is strong evidence. You've got it!"
+            "subtitleEn": "It's B! At Tiago's school, children grow beans. A real example is strong evidence. You've got it!"
           },
           {
             "kind": "wrap",
@@ -18745,9 +18745,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Riko remembers the garden debate. Kiko smiles and says, Your reasons were strong, too. Birimo shouts, Ding! Time's up for debating. Time for hugs!",
-            "subtitleJa": "リコちゃんは 畑の ディベートを 思い出すよ。キコちゃんが にっこり。「リコたちの りゆうも つよかったよ。」 ビリモ「チリン！ ディベートは おしまい。ハグの じかん！」",
-            "subtitleEn": "Riko remembers the garden debate. Kiko smiles and says, Your reasons were strong, too. Birimo shouts, Ding! Time's up for debating. Time for hugs!",
+            "say": "Riko remembers the garden debate. Kiko, you really made me think. Kiko smiles and says, Thanks! I still think it's a good point, but your reasons were strong, too. Birimo shouts, I'm playing the timer again! Ding! Time's up for debating. Time for hugs!",
+            "subtitleJa": "リコちゃんは 畑の ディベートを 思い出すよ。「キコ、ほんとうに 考えさせられたよ。」 キコちゃんが にっこり。「ありがとう！ いまでも いい 点だと 思う けど、リコたちの りゆうも つよかったよ。」 ビリモ「また ぼくが タイマーの やく！ チリン！ ディベートは おしまい。ハグの じかん！」",
+            "subtitleEn": "Riko remembers the garden debate. Kiko, you really made me think. Kiko smiles and says, Thanks! I still think it's a good point, but your reasons were strong, too. Birimo shouts, I'm playing the timer again! Ding! Time's up for debating. Time for hugs!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -18778,7 +18778,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Review time! Endangered. En, plus danger, plus E, D. In danger. A quarter is one out of four. The other team said. Make other strong!",
-            "subtitleJa": "ふくしゅうの じかん！ endangered は en たす danger たす ed。きけんな じょうたいの こと。a quarter は 4 つの うちの 1 つ。the other（「oth」・er） team said は other（「oth」・er） を つよく！",
+            "subtitleJa": "ふくしゅうの じかん！ endangered は en たす danger たす ed。きけんな じょうたいの こと。a quarter は 4 つの うちの 1 つ。the other team said は other（「oth」・er）を つよく！",
             "subtitleEn": "Review time! Endangered. En, plus danger, plus E, D. In danger. A quarter is one out of four. The other team said. Make other strong!",
             "gesture": "point",
             "slide": {

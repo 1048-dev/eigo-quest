@@ -124,7 +124,7 @@ export const WORLD_04: LessonRolePlay[] = [
     ]),
   ], ["Stickers for everyone!", "みんなに シールを どうぞ！"]),
 
-  L(97, "haru", [
+  L(97, "birimo", [
     T("Welcome! I have hearts, stars and squares. What do you want?", "いらっしゃい！ ハートと ほしと しかくが あるよ。なにが ほしい？", [
       ["Two red hearts, please.", "あかい ハートを 2つ ください。", "OK! Two red hearts!", "はい！ あかい ハート 2つ！"],
       ["Blue squares, please.", "あおい しかくを ください。", "OK! Blue squares!", "はい！ あおい しかく！"],
@@ -140,7 +140,7 @@ export const WORLD_04: LessonRolePlay[] = [
     ]),
     T("Here you are. Your stickers!", "はい、どうぞ。きみの シールだよ！", [
       ["Thank you!", "ありがとう！", "You're welcome! Come again!", "どういたしまして！ また きてね！"],
-      ["Thanks, Haru!", "ありがとう、ハル！", "You're welcome!", "どういたしまして！"],
+      ["Thanks, Birimo!", "ありがとう、ビリモ！", "You're welcome!", "どういたしまして！"],
     ]),
   ], ["Have fun with your stickers!", "シールで たのしんでね！"]),
 

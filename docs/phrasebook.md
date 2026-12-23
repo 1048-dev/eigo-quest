@@ -201,7 +201,7 @@ id: `thanks`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Thank you very much! | 1+ | L29 | 5 / 2 / 1 / 3 / 2 |  |  |
-| Thank you for ～. | 1+ | L5 | 362 / 225 / 236 / 289 / 178 |  | Thank you for listening. (speeches) |
+| Thank you for ～. | 1+ | L5 | 362 / 225 / 238 / 289 / 178 |  | Thank you for listening. (speeches) |
 | No problem! | 2+ | L484 | 0 / 7 / 25 / 3 / 26 | ✓ | Casual reply to thanks or to a request. |
 | No worries! | 3+ | - | 0 / 0 / 0 / 0 / 0 | ✓ auto-fix | Casual; Stage 1–2 use No problem! (one casual reply). |
 | My pleasure. | 4+ | L998 | 0 / 0 / 0 / 4 / 0 | ✓ | Polite (hotel, guide). |
@@ -228,7 +228,7 @@ id: `apology`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Excuse me. | 1+ | L211 | 42 / 29 / 102 / 117 / 8 |  | Bumping into someone / getting attention. |
+| Excuse me. | 1+ | L211 | 42 / 29 / 101 / 117 / 8 |  | Bumping into someone / getting attention. |
 | Don't worry about it. | 2+ | - | 0 / 0 / 0 / 0 / 0 |  |  |
 | No problem. / No worries. | 2+ | L484 | 0 / 7 / 25 / 3 / 26 |  | See Thanking. |
 
@@ -483,7 +483,7 @@ id: `inviting`
 | Do you want to ～? | 2+ | L361 | 0 / 45 / 33 / 30 / 41 | ✓ |  |
 | Why don't we ～? | 2+ | L507 | 0 / 89 / 31 / 67 / 0 | ✓ |  |
 | Shall we ～? | 2+ | L466 | 0 / 51 / 1 / 0 / 0 | ✓ | School textbook form (L574). Sounds a little formal; prefer Let's ～ in casual talk. |
-| Would you like to ～? | 2+ | L426 | 0 / 71 / 1 / 1 / 15 |  | See Offering. |
+| Would you like to ～? | 2+ | L426 | 0 / 73 / 1 / 1 / 15 |  | See Offering. |
 
 **Avoid**
 
@@ -506,7 +506,7 @@ id: `offering`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Would you like ～? | 2+ | L407 | 0 / 171 / 25 / 50 / 18 | ✓ |  |
+| Would you like ～? | 2+ | L407 | 0 / 173 / 25 / 50 / 18 | ✓ |  |
 | No, thanks. | 1+ | L36 | 1 / 0 / 1 / 0 / 1 |  |  |
 
 ## Giving opinions and reasons（いけん・りゆう）
@@ -525,8 +525,8 @@ id: `opinion`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| ～ because ～. | 1+ | L312 | 187 / 293 / 454 / 797 / 741 |  | Simple reasons (I like dogs because they're cute.). |
-| I think ～. | 2+ | L386 | 0 / 390 / 386 / 838 / 274 | ✓ |  |
+| ～ because ～. | 1+ | L312 | 187 / 295 / 458 / 797 / 741 |  | Simple reasons (I like dogs because they're cute.). |
+| I think ～. | 2+ | L386 | 0 / 390 / 385 / 840 / 274 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 42 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 43 / 143 / 26 |  | Ms. Emma asks it from Stage 1. |
 | What's your opinion? | 3+ | L822 | 0 / 0 / 17 / 4 / 9 |  | L822. |
