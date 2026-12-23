@@ -5421,3 +5421,36 @@ BACKLOG の ループ 175 の 表の とおり。どうぐ: scripts/loop175-cont
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+## 改善ループ 187（2026-12-23）— 子どもに ふさわしい か（L370 パパ・ママ・L281 tacos）・ループ 186 の のこり（L747・L436／L533・L1087・L646・L648）・ランダム 25 レッスン（L1051・L865・L520・L1110・L110・L634 ほか）（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: **約 0.42〜0.43 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ごみ（count-objects garbage）は 0。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- きまりを 1 まいに まとめた: `.tmp/qa187-rules.md`（黒板・mix・漢字・まえの ループ・キャラクターの きまり）→ 3 つ とも これを 読んでから。
+- A: ループ 186 の 差分 ＋ のこり（`.tmp/qa187a`）→ 186 の 差分の もれ 3（L533 s4 りんご・L125 字幕・L757 黒板の かぎかっこ）＋ のこり 6・26 ops ＋ ロールプレイ 2。L564／L1148 の 🔊 は 57 こ 共通の しるし なので いれない。
+- B: ランダム 25 レッスン（14,95,101,102,110,164,272,294,391,396,520,578,634,643,688,699,737,797,802,832,865,1051,1110,1156,1161・`.tmp/qa187b`）→ 25 ops。
+- C: あたらしい みかた **子どもに ふさわしい か**（`.tmp/qa187c/scan*.mjs`・ヒット 約 4,300）→ ほんもの 2（L370・L281）・9 ops ＋ ロールプレイ 2。くりかえさない。
+- 上位 10 と なおし かたは BACKLOG の ループ 187。
+
+### なおした こと
+- ないよう: `scripts/loop187-content.mjs`（OPS_LEFTOVER・OPS_RANDOM・OPS_KIND・RP_OPS・2かい うごかしても おなじ・`.tmp/build187.mjs` で つくる）→ 63 かえた → `npm run roleplay:merge -- 13`・`-- 22`・`npm run stickers:index`・`npm run phrasebook:doc`。
+- L1087 s2（6年）は サブエージェントの「Show me your hands! Wave, wave.」が おさない → 「Show me your hands! Now I can see them.」（手を 見せて！ ほら、見えたよ。）に した。
+- L757 s7 の 黒板は loop186 が まるごと きめて いた → `scripts/loop186-content.mjs` の `to` を “I'm excited.” つきに（loop187 には いれない）。`.tmp/dry170.mjs` で ほかの ループも ぜんぶ dry 0。
+- tests: `tests/loop187.test.ts`（6）。src の かえは なし。
+
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **27 文**（character-cost 1,559・--quota-used は つかって いない・ディスク いちばん 少ない とき 424 MB）。のこり 約 **101,496**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（tests こみ・`--incremental false`）。vitest（`.tmp/vt105.mjs`）: **4 shard ぜんぶ PASS・302 ファイル・5,533 こ**（segfault なし）。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜187 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜187）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 187「のこした」（🔊 しるし 57 こ・L1156 字幕・L797 ロールプレイ・場面の 黒板が 声より ながい 約 1,659・ワークブック PDF の かな版）。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
