@@ -7969,8 +7969,8 @@
               },
               "answers": [
                 {
-                  "en": "Not yet! Mix it well!",
-                  "ja": "まだ！ よく まぜて！",
+                  "en": "Don't stop! Keep mixing!",
+                  "ja": "とめないで！ まぜつづけて！",
                   "reply": {
                     "en": "OK, OK! I'll keep mixing!",
                     "ja": "わかった、わかった！ まぜつづけるよ！"
@@ -18129,15 +18129,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! Which one is a recipe step? A, Wash the strawberries. Or B, I washes the strawberries. Think!",
-            "subtitleJa": "クイズ！ レシピの てじゅんは どっち？ A「Wash the strawberries.」 B「I washes the strawberries.」 かんがえて！",
-            "subtitleEn": "Quiz time! Which one is a recipe step? A, Wash the strawberries. Or B, I washes the strawberries. Think!",
+            "say": "Quiz time! Which one is a recipe step? A, Wash the strawberries. Or B, I washed the strawberries. Think!",
+            "subtitleJa": "クイズ！ レシピの てじゅんは どっち？ A「Wash the strawberries.」 B「I washed the strawberries.」 かんがえて！",
+            "subtitleEn": "Quiz time! Which one is a recipe step? A, Wash the strawberries. Or B, I washed the strawberries. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
               "items": [
                 "Wash the strawberries.",
-                "I washes the strawberries."
+                "I washed the strawberries."
               ],
               "emoji": "❓"
             },

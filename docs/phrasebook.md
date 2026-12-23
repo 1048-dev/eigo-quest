@@ -305,7 +305,7 @@ id: `classroom`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 122 / 127 / 88 / 90 / 57 |  |  |
+| Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 122 / 126 / 88 / 90 / 57 |  |  |
 | Can you ～? | 1+ | L9 | 158 / 209 / 344 / 165 / 142 |  | Softer than Please + verb (style guide §4). |
 
 **Avoid**
@@ -435,7 +435,7 @@ id: `asking`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| I'd like ～. | 1+ | L216 | 134 / 22 / 10 / 218 / 181 |  | Ordering (school textbook: What would you like? ― I'd like ～.). |
+| I'd like ～. | 1+ | L216 | 134 / 22 / 10 / 218 / 180 |  | Ordering (school textbook: What would you like? ― I'd like ～.). |
 | Could you ～? | 1+ | L321 | 13 / 1 / 137 / 265 / 28 |  | Polite request (L328 Could you speak more slowly?). |
 | May I ～? | 2+ | L554 | 0 / 46 / 74 / 24 / 0 | ✓ | Asking permission (school textbook). |
 | Could I have ～? | 4+ | L996 | 0 / 0 / 0 / 85 / 8 | ✓ |  |
@@ -525,8 +525,8 @@ id: `opinion`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| ～ because ～. | 1+ | L312 | 186 / 295 / 457 / 795 / 740 |  | Simple reasons (I like dogs because they're cute.). |
-| I think ～. | 2+ | L386 | 0 / 388 / 383 / 836 / 274 | ✓ |  |
+| ～ because ～. | 1+ | L312 | 186 / 295 / 457 / 793 / 740 |  | Simple reasons (I like dogs because they're cute.). |
+| I think ～. | 2+ | L386 | 0 / 388 / 383 / 835 / 273 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 42 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 43 / 142 / 26 |  | Ms. Emma asks it from Stage 1. |
 | What's your opinion? | 3+ | L822 | 0 / 0 / 17 / 4 / 9 |  | L822. |

@@ -310,7 +310,7 @@ export const WORLD_14: LessonRolePlay[] = [
       ["Then add some sugar.", "それから、さとうを くわえて。", "Yum! Sweet pancakes!", "おいしそう！ あまい パンケーキ！"],
     ]),
     T("My arm is tired! Can I stop?", "うでが つかれた！ やめても いい？", [
-      ["Not yet! Mix it well!", "まだ！ よく まぜて！", "OK, OK! I'll keep mixing!", "わかった、わかった！ まぜつづけるよ！"],
+      ["Don't stop! Keep mixing!", "とめないで！ まぜつづけて！", "OK, OK! I'll keep mixing!", "わかった、わかった！ まぜつづけるよ！"],
       ["Let's take turns. I'll mix!", "こうたいしよう。わたしが まぜる！", "Thanks! You're a good friend!", "ありがとう！ やさしいね！"],
     ]),
     T("It's all mixed! What else can we add?", "まぜおわった！ ほかに なにを いれようか？", [
