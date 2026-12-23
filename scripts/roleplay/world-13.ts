@@ -229,12 +229,12 @@ export const WORLD_13: LessonRolePlay[] = [
       ["This is my mom.", "これは わたしの ママ。", "She has a nice smile!", "すてきな えがお！"],
       ["This is my 〇〇.", "これは わたしの 〇〇。", "Oh, nice!", "いいね！"],
     ]),
-    T("Tell me about your dad! What does he do at home?", "パパの ことを おしえて！ いえで なにを する？", [
+    T("Tell me about a dad! Real or pretend is OK. What does he do at home?", "パパの ことを おしえて！ ほんとうでも ごっこでも いいよ。いえで なにを する？", [
       ["He cooks dinner.", "ばんごはんを つくるよ。", "Yum! I love dinner time!", "おいしそう！ ばんごはんの じかん だいすき！"],
       ["He cooks curry on Sundays.", "にちようびに カレーを つくるよ。", "Curry! My favorite!", "カレー！ だいすき！"],
       ["He washes the dishes.", "おさらを あらうよ。", "What a nice dad!", "すてきな パパ！"],
     ]),
-    T("Now tell me about your mom! What doesn't she like?", "こんどは ママの ことを おしえて！ ママの にがてな ものは？", [
+    T("Now tell me about a mom! What doesn't she like?", "こんどは ママの ことを おしえて！ ママの にがてな ものは？", [
       ["She doesn't like tomatoes.", "トマトが すきじゃないの。", "Ha ha! Lots of kids don't!", "あはは！ こどもにも おおいよね！"],
       ["She doesn't like spiders.", "クモが すきじゃないの。", "Me neither! Spiders are scary!", "わたしも！ クモって こわい！"],
       ["She doesn't like rainy days.", "あめの ひが すきじゃないの。", "Oh, I see!", "そうなんだ！"],

@@ -385,7 +385,7 @@ export const WORLD_22: LessonRolePlay[] = [
   ], ["Retelling stories is so much fun!", "あらすじを はなすのって すごく たのしいね！"]),
 
   L(646, "riko", [
-    T("Look at this picture. Kai is crying. Ask me about it!", "この えを みて。カイが ないてるの。きいてみて！", [
+    T("Remember The Magic Stone? Kai is crying. Ask me about it!", "『まほうの いし』、おぼえてる？ カイが ないてるの。きいてみて！", [
       ["Why was Kai sad?", "カイは どうして かなしかったの？", "She lost her friend, Rusty the fox.", "ともだちの キツネの ラスティが いなく なったの。"],
       ["Why was she sad?", "どうして かなしかったの？", "Rusty the fox was gone!", "キツネの ラスティが いなく なったの！"],
     ]),

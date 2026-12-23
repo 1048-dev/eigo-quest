@@ -57,7 +57,7 @@ export const OPS_RANDOM = [
   [639,"teacher.segments.7.slide.items.1",null,"I like Lord Grim a little, because he's a great villain!"],
   [639,"teacher.segments.19.slide.items.0",null,"Me too!"],
   [734,"teacher.segments.6.slide.items.1",null,"Sorry, I don't know. But I saw something strange."],
-  [757,"teacher.segments.7.slide.items.0",null,"Birimo, you mean, I'm excited. Exciting is for the play."],
+  [757,"teacher.segments.7.slide.items.0",null,"Birimo, you mean, “I'm excited.” Exciting is for the play."],
   [757,"teacher.segments.8.slide.items.1",null,"Good question! Let's read and find out."],
   [829,"teacher.segments.7.slide.items.0",null,"I've never seen snow."],
   [829,"teacher.segments.7.slide.items.1",null,"You should come to Finland! There's snow all over in winter."],

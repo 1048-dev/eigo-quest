@@ -2388,9 +2388,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Yuck, salty cake! Haru laughs. Ha ha! Thanks. I'll borrow it today. Then Kiko says, Riko, you should read The Little Lighthouse. The pictures are beautiful, too.",
-            "subtitleJa": "うえー、しょっぱい ケーキ！ ハルくんが わらう。「あはは！ ありがとう。きょう かりるね。」 つぎに キコちゃん「リコ、『ちいさな とうだい』を よんで みて。えも きれいなの。」",
-            "subtitleEn": "Yuck, salty cake! Haru laughs. Ha ha! Thanks. I'll borrow it today. Then Kiko says, Riko, you should read The Little Lighthouse. The pictures are beautiful, too.",
+            "say": "Yuck, salty cake! Haru laughs. Ha ha! Thanks. I'll borrow it today. Then Kiko says, Riko, you should read The Little Lighthouse. It's really exciting. The pictures are beautiful, too.",
+            "subtitleJa": "うえー、しょっぱい ケーキ！ ハルくんが わらう。「あはは！ ありがとう。きょう かりるね。」 つぎに キコちゃん「リコ、『ちいさな とうだい』を よんで みて。すごく わくわくするよ。えも きれいなの。」",
+            "subtitleEn": "Yuck, salty cake! Haru laughs. Ha ha! Thanks. I'll borrow it today. Then Kiko says, Riko, you should read The Little Lighthouse. It's really exciting. The pictures are beautiful, too.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -10021,7 +10021,7 @@
         ],
         "aiTask": {
           "goalJa": "リコと おはなしの とうじょうじんぶつの きもちに ついて はなそう。Why was ～ sad? と きいたり、She was ～ because ～. / I think she felt ～ because ～. で こたえたり しよう",
-          "starterEn": "Look at this picture. Kai is crying. Ask me about it!",
+          "starterEn": "Remember The Magic Stone? Kai is crying. Ask me about it!",
           "targetExpressions": [
             "She was sad because ～.",
             "Why was ～ sad?",
@@ -10033,8 +10033,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Look at this picture. Kai is crying. Ask me about it!",
-                "ja": "この えを みて。カイが ないてるの。きいてみて！"
+                "en": "Remember The Magic Stone? Kai is crying. Ask me about it!",
+                "ja": "『まほうの いし』、おぼえてる？ カイが ないてるの。きいてみて！"
               },
               "answers": [
                 {
@@ -11506,9 +11506,9 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Clock. It tells the time. Tick, tock. Look, it's twelve o'clock! Clock!",
-            "subtitleJa": "clock。じかんを おしえて くれる。チク、タク。みて、12じ！ clock！",
-            "subtitleEn": "Clock. It tells the time. Tick, tock. Look, it's twelve o'clock! Clock!",
+            "say": "Clock. It tells the time. Tick, tock. At twelve o'clock, it goes dong, dong! Clock!",
+            "subtitleJa": "clock。じかんを おしえて くれる。チク、タク。12じに なると ボーン、ボーン！ clock！",
+            "subtitleEn": "Clock. It tells the time. Tick, tock. At twelve o'clock, it goes dong, dong! Clock!",
             "gesture": "point",
             "slide": {
               "title": "Words",
