@@ -261,7 +261,7 @@ export const WORLD_12: LessonRolePlay[] = [
       ["At seven fifteen.", "7じ15ふん。", "OK! Not too late!", "そっか！ おそくないね！"],
     ]),
     T("My mornings are busy, too! Now you ask me!", "ぼくの あさも いそがしいよ！ こんどは きみが きいてみて！", [
-      ["What time do you get up?", "なんじに おきる？", "I get up at six! I walk my dog.", "6じに おきるよ！ イヌの さんぽを するんだ。"],
+      ["What time do you get up?", "なんじに おきる？", "I get up at six thirty! I walk my dog.", "6じはんに おきるよ！ イヌの さんぽを するんだ。"],
       ["What time do you go to school?", "なんじに がっこうへ いく？", "I go to school at seven thirty.", "7じはんに がっこうへ いくよ。"],
     ]),
     T("What time do you go to school?", "きみは なんじに がっこうへ いく？", [

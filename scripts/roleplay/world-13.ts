@@ -413,7 +413,7 @@ export const WORLD_13: LessonRolePlay[] = [
       ["You're welcome! Have a nice day!", "どういたしまして！ よい 1にちを！", "You too!", "あなたもね！"],
       ["You're welcome! See you next time!", "どういたしまして！ また きてね！", "I will! Yum!", "うん、くるね！ おいしそう！"],
     ]),
-    T("That was fun! Look at the baker's apron. Now you ask me!", "たのしかった！ パンやさんの エプロンを みて。こんどは きみが きいてみて！", [
+    T("That was fun! Look at that lady in the apron. Now you ask me!", "たのしかった！ あの エプロンの おんなの ひとを みて。こんどは きみが きいてみて！", [
       ["Where does she work?", "あの ひとは どこで はたらいてるの？", "She works at the bakery!", "パンやさんで はたらいてるよ！"],
       ["What does she do?", "あの ひとの しごとは なに？", "She makes bread every morning!", "まいあさ パンを つくるの！"],
     ]),

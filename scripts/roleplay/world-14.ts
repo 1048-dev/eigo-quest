@@ -591,20 +591,20 @@ export const WORLD_14: LessonRolePlay[] = [
   ], ["Our lunch box is healthy and yummy!", "わたしたちの おべんとう、けんこうで おいしい！"]),
 
   L(415, "birimo", [
-    T("Let's play contest! I'm the judge today. Please tell me about your lunch box.", "コンテストごっこを しよう！ きょうは ぼくが しんさいん。きみの おべんとうの ことを おしえて。", [
+    T("Let's have our own contest! I'm the judge today. Please tell me about your lunch box.", "コンテストごっこを しよう！ きょうは ぼくが しんさいん。きみの おべんとうの ことを おしえて。", [
       ["My lunch box has rice, eggs and broccoli.", "わたしの おべんとうには ごはん、たまご、ブロッコリーが はいってるよ。", "Wow! That sounds great!", "わあ！ すてきだね！"],
       ["My lunch box has rice balls and tomatoes.", "わたしの おべんとうには おにぎりと トマトが はいってるよ。", "Yum! I love rice balls!", "おいしそう！ おにぎり だいすき！"],
       ["My lunch box has 〇〇.", "わたしの おべんとうには 〇〇 が はいってるよ。", "Oh, nice!", "いいね！"],
     ]),
     T("What else does it have?", "ほかには なにが はいってる？", [
-      ["It has fish and cucumbers, too.", "さかなと きゅうりも はいってる。", "Fish! Very healthy!", "さかな！ とても けんこう！"],
+      ["It has fish and cucumbers, too.", "さかなと きゅうりも はいってる。", "Fish! Very healthy!", "さかな！ からだに とても いいね！"],
       ["My lunch box has strawberries, too!", "わたしの おべんとうには いちごも はいってる！", "Sweet! I love strawberries!", "あまいね！ いちご だいすき！"],
     ]),
-    T("What does it look like?", "どんな みため？", [
-      ["It's colorful and healthy.", "カラフルで けんこうだよ。", "Yes! It looks so pretty!", "うん！ とても きれい！"],
+    T("What's it like?", "どんな おべんとう？", [
+      ["It's colorful and healthy.", "カラフルで からだに いいよ。", "Yes! It looks so pretty!", "うん！ とても きれい！"],
       ["It's red, green and yellow!", "あか、みどり、きいろ！", "So colorful!", "とても カラフル！"],
     ]),
-    T("Why is it healthy?", "どうして けんこうなの？", [
+    T("Why is it healthy?", "どうして からだに いいの？", [
       ["Because vegetables are good for you.", "やさいは からだに いいから。", "That's right!", "そのとおり！"],
       ["Because it has fish and vegetables.", "さかなと やさいが はいってるから。", "Good reason!", "いい りゆう！"],
     ]),

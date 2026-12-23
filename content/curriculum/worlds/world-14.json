@@ -15683,7 +15683,7 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、じぶんの おべんとう（ゆめの おべんとうでも OK）を My lunch box has ～. で 3文 いじょう せつめいしよう",
-          "starterEn": "Let's play contest! I'm the judge today. Please tell me about your lunch box.",
+          "starterEn": "Let's have our own contest! I'm the judge today. Please tell me about your lunch box.",
           "targetExpressions": [
             "My lunch box has ～.",
             "It's colorful and healthy.",
@@ -15695,7 +15695,7 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's play contest! I'm the judge today. Please tell me about your lunch box.",
+                "en": "Let's have our own contest! I'm the judge today. Please tell me about your lunch box.",
                 "ja": "コンテストごっこを しよう！ きょうは ぼくが しんさいん。きみの おべんとうの ことを おしえて。"
               },
               "answers": [
@@ -15736,7 +15736,7 @@
                   "ja": "さかなと きゅうりも はいってる。",
                   "reply": {
                     "en": "Fish! Very healthy!",
-                    "ja": "さかな！ とても けんこう！"
+                    "ja": "さかな！ からだに とても いいね！"
                   }
                 },
                 {
@@ -15751,13 +15751,13 @@
             },
             {
               "partner": {
-                "en": "What does it look like?",
-                "ja": "どんな みため？"
+                "en": "What's it like?",
+                "ja": "どんな おべんとう？"
               },
               "answers": [
                 {
                   "en": "It's colorful and healthy.",
-                  "ja": "カラフルで けんこうだよ。",
+                  "ja": "カラフルで からだに いいよ。",
                   "reply": {
                     "en": "Yes! It looks so pretty!",
                     "ja": "うん！ とても きれい！"
@@ -15776,7 +15776,7 @@
             {
               "partner": {
                 "en": "Why is it healthy?",
-                "ja": "どうして けんこうなの？"
+                "ja": "どうして からだに いいの？"
               },
               "answers": [
                 {
