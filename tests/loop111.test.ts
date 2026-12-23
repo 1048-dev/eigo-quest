@@ -38,7 +38,7 @@ describe("ループ 111: ロールプレイの 英語", () => {
   });
 
   it("英語と 日本語が あう", () => {
-    expect(rp(106)).toContain("あっ！ こんにちは、リスさん！");
+    expect(rp(106)).toContain("あっ！ こんにちは、うさぎさん！"); // ループ 173: squirrel は まだ ならって いない → rabbit
     expect(rp(346)).toContain("わたしも！ いっしょに やろうね！");
     expect(rp(780)).toContain("こちらこそ ありがとう！");
     expect(rp(1091)).toContain("おはなしで いっぱい");
