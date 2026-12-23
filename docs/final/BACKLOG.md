@@ -19,7 +19,7 @@ owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は な�
 | 9 | **L1087 s2「I'm holding up my book」（本は 画面に ない）・L648 s3「Look, it's twelve o'clock!」（🕰️ は 12じで ない）・L646 ロールプレイ「Look at this picture」（え は ない）** | world-37・22 | 低 | なおした（L1087 は 6年 → サブエージェントの「Wave, wave」は つかわず「Show me your hands! Now I can see them.」） |
 | 10 | **黒板だけ（声 なし）: L102・L578・L699・L1156・L1161・L802／字幕: L125 s18（186 で say だけ かわった）／L757 s7 の 黒板の “I'm excited.”（186 で かぎかっこが きえた → loop186 の `to` を なおした）** | いろいろ | 低 | なおした |
 
-声: tts:generate --reserve 20000（disk-guard --min 150）で **27 文**（character-cost 1,559）。のこり 約 **101,496**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+声: tts:generate --reserve 20000（disk-guard --min 150）で **27 文**（character-cost 1,559）。のこり 約 **101,496**。loop24-voice-audit: 86,698 こ・よめない 0。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
 
 きめた こと:
 - 「子どもに ふさわしい か」の ヒットは ぜんぶで 約 4,300（あぶない こと 2,016・こわい こと 655 ほか）・ほんもの 2。からかい（L1028）・なかまはずれ（L1029）・「女の子は 科学者に なれない は ずるい」（L914）・ナイフは おとなと（L402）・しらない ひと（L604 ほか）・アレルギー（L408）・おばけは いない（L728）は もう よく できて いる → **くりかえさない**。

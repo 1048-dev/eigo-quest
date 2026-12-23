@@ -5441,7 +5441,7 @@ BACKLOG の ループ 175 の 表の とおり。どうぐ: scripts/loop175-cont
 - L757 s7 の 黒板は loop186 が まるごと きめて いた → `scripts/loop186-content.mjs` の `to` を “I'm excited.” つきに（loop187 には いれない）。`.tmp/dry170.mjs` で ほかの ループも ぜんぶ dry 0。
 - tests: `tests/loop187.test.ts`（6）。src の かえは なし。
 
-声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **27 文**（character-cost 1,559・--quota-used は つかって いない・ディスク いちばん 少ない とき 424 MB）。のこり 約 **101,496**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **27 文**（character-cost 1,559・--quota-used は つかって いない・ディスク いちばん 少ない とき 424 MB）。のこり 約 **101,496**。loop24-voice-audit: 86,698 こ・よめない 0。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
 
 ### たしかめた こと
 - tsc PASS（tests こみ・`--incremental false`）。vitest（`.tmp/vt105.mjs`）: **4 shard ぜんぶ PASS・302 ファイル・5,533 こ**（segfault なし）。
