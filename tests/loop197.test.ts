@@ -61,7 +61,7 @@ describe("ループ 197: ないよう", () => {
 
   it("ランダム: だれが いったか・クイズの こたえ・いど・L111 ロールプレイ", () => {
     expect(seg(1092, 7).say).toContain("Riko says, That's a kind wish!");
-    expect(seg(1007, 7).say).toContain("Birimo plays the front desk.");
+    expect(seg(1007, 7).say).toContain("At the front desk, Birimo says, I'm sorry.");
     expect(seg(887, 8).say).toContain("I say, That's right.");
     expect(seg(398, 18).say).toContain("You have only one thousand yen.");
     expect(lesson(1092).school!.topic).not.toContain("泉");
