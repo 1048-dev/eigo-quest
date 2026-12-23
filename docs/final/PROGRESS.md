@@ -5358,3 +5358,34 @@ BACKLOG の ループ 175 の 表の とおり。どうぐ: scripts/loop175-cont
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまった）。vitest・tts・voice-audit は ぜんぶ おわって いる。
+
+## 改善ループ 185（2026-12-23）— だれが いったか（1年の 場面 9・L591 クイズの こたえ）・5・6年の こたえ 約 50・ループ 184 の のこり（L450・L942・2〜3年の せつめいの 黒板・L777／L778・L724）・ランダム 25 レッスン（L1091 なぞなぞ ほか）・会話と まとめの 黒板の きまり（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: **約 0.45〜0.47 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- A: ループ 184 の 差分 ＋ のこり ＋ 5・6年の こたえ（`node .tmp/qa176a/scan.mjs 801 1200`・`.tmp/qa185a`）→ 184 の バグは L724 s8 の「Q ― A」黒板 だけ・125 ops。
+- B: ランダム 25 レッスン（98,103,261,295,300,314,343,404,406,476,509,550,565,574,635,667,690,888,958,998,1055,1060,1082,1091,1163・`.tmp/qa185b`）→ 14 しゅるい・49 ops ＋ ロールプレイ 4。
+- C: あたらしい みかた **だれが いったか**（`node .tmp/qa185c/names.mjs` → 301 ヒット・`.tmp/qa185c`）→ 声と 字幕の くいちがいは 0・クイズ／せつめいが たよる のに 声で わからない 12・22 ops。
+- 上位 10 と なおし かたは BACKLOG の ループ 185。
+
+### なおした こと
+- ないよう: `scripts/loop185-content.mjs`（OPS_LEFTOVER・OPS_RANDOM・OPS_SPEAKER・RP_OPS・2かい うごかしても おなじ・`.tmp/build185.mjs` で つくる）→ 200 かえた → `npm run roleplay:merge -- 10`・`-- 11`・`-- 12`・`npm run stickers:index`・`npm run phrasebook:doc`。`.tmp/dry170.mjs` で ほかの ループの スクリプトも ぜんぶ dry 0。
+- テストで みつけて なおした: B の 場面の 黒板（いう 文に した）が dataCheck の きまり（場面は レッスンの ことば だけ）で おちた → **src/lib/teacher/timing.ts の `spokenInSegment` で expressions と wrap も「その セグメントで いう 文なら よい」に**（words・goal は いままで どおり）。L942 s7／s8 の 黒板は めあての 文に もどした。L450 s8 は lang "mix" なのに 英語だけに なった → かなの しっぽ「ひとりは is、ふたりは are。」を のこした。L1091 s7 の 黒板の「Q ― A」を 3 行に。
+- tests: `tests/loop185.test.ts`（5）。
+
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **90 文**（character-cost 5,554・おなじ よみの 70 文は つかいまわし・--quota-used は つかって いない・ディスク いちばん 少ない とき 451 MB）。のこり 約 **105,360**。loop24-voice-audit: 86,696 こ・よめない 0。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（tests こみ）。vitest（`.tmp/vt105.mjs`）: **4 shard ぜんぶ PASS・300 ファイル・5,522 こ**（こんかいは 0xC0000005 なし）。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜185 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜185）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 185「のこした」（場面の 黒板が 声より ながい 約 1,659・4〜6年の まとめの「Q ― A」・L878・L635・L103・L998・ワークブック PDF の かな版）。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまった）。vitest・tts・voice-audit は ぜんぶ おわって いる。
