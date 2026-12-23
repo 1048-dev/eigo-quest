@@ -5019,3 +5019,32 @@ BACKLOG の ループ 173 の 表の とおり（L166・こたえの 黒板 12�
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
+
+## 改善ループ 174（2026-12-23）— こたえの 黒板 24・TPR の あぶない うごき 15・ループ 173 の まちがい 2・L483 おにいちゃん・おはなし 3・L345 ふりかえり（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md・PROGRESS.md・BACKLOG.md を よんだ。owner-notes（`git show origin/owner-notes:NOTES.md`）は「(no new notes yet)」→ やる ことは なし。
+- C: の あき **約 0.26 GB → 0.23 GB**（4 GB の きまりに たりない）→ ビルド・check:all・デプロイ・ブラウザの QA は しない。git の ごみは 0。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+1. ループ 173 の 差分 ＋ のこり ＋ 6年の クイズ → こたえ → 173 の まちがい 2（L268 まえの ターンと おなじ ばしょ・L106 き に うさぎ）・のこり 4（L1028・L1068・L1151・L1104）・6年で 87 こ ひっかかり → わるい 12。
+2. ランダム 25 レッスン → 15（L865／L881／L945 こたえの 黒板・L483 ハルの おとうと・L577 エマ先生・L785 ハルの おにぎり・L881 まえの かい ほか）。
+3. **あたらしい 見かた: TPR（4,762 こ）と ふりかえりの ひとこと（3,600 こ）** → 漢字・ダブり・左右・かずの くいちがい 0。へやで ほんとうに はしる・なげる 7・火／はさみ 6・ひとりでは できない 90・ふりかえりの うそ 1（L345）。
+
+### なおした こと（10）
+BACKLOG の ループ 174 の 表の とおり。どうぐ: scripts/loop174-content.mjs（2かい うごかしても おなじ）。roleplay:merge（4・9・20・27）・stickers:index・phrasebook:doc。
+とちゅうで: 前の ループの スクリプトが おなじ 黒板を from:null で きめて いた → loop158（L1118）・loop160（L1062）・loop170（L1005）・loop173（L1160・L268・L106）の to と tests/loop160・loop111 を あたらしい 値に。TPR の action は ふりかえり（recap）で ハルの 声に なる（src/lib/recap/script.ts）ので 90 こ まとめて「（ひとりなら エアーで）」は しなかった。
+
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **30 文**（character-cost 1,235・--quota-used は つかって いない）。のこり 約 **129,500**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,694 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS。vitest **289 ファイル・5,444 こ** ぜんぶ PASS（4 つに わけて・1かいめで）。scripts/loop*-content.mjs ぜんぶの --dry が 0。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜174 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜174）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 174「のこした」。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
