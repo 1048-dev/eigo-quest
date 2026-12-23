@@ -245,7 +245,7 @@ export const WORLD_01: LessonRolePlay[] = [
   L(16, "kiko", [
     T("I like dogs. Woof woof! What animal do you like?", "わたしは いぬが すき。ワンワン！ きみは どんな どうぶつが すき？", [
       ["I like cats.", "ねこが すき。", "Meow! Cats are cute!", "ニャー！ ねこ かわいいね！"],
-      ["I like dogs.", "いぬが すき。", "Me too! Woof!", "わたしも！ ワン！"],
+      ["I like dogs.", "いぬが すき。", "You too? Yay! Woof!", "きみも？ やった！ ワン！"],
       ["I like 〇〇.", "〇〇が すき。", "Oh, nice!", "いいね！"],
     ]),
     T("Look! A baby rabbit! What do you think?", "みて！ うさぎの あかちゃん！ どう おもう？", [

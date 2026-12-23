@@ -617,7 +617,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("Thank you for your presentation! How do you finish?", "はっぴょう ありがとう！ さいごは どう しめくくる？", [
       ["Thank you for listening!", "きいて くれて ありがとう ございました！", "Wow! Everyone is clapping!", "わあ！ みんな はくしゅ してるよ！"],
-      ["Thank you! Any questions?", "ありがとう ございました！ しつもんは ありますか？", "Me! Can I come on your trip, too?", "はい！ その たびに わたしも いって いい？"],
+      ["Thank you! Any questions?", "ありがとう ございました！ しつもんは ありますか？", "Me! I want to go on your trip, too!", "はい！ わたしも その たびに いきたい！"],
     ]),
   ], ["What a great travel plan!", "すてきな たびの けいかく だね！"]),
 

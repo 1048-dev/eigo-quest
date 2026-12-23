@@ -414,7 +414,7 @@ export const WORLD_28: LessonRolePlay[] = [
       ["It's made of paper. There's no glue.", "かみで できてるよ。のりは つかって ないの。", "No glue? Amazing!", "のりなし？ すごい！"],
     ]),
     T("Can you show me how to fold one?", "おりかたを おしえて くれる？", [
-      ["Sure! First, fold the paper in half.", "いいよ！ まず、かみを はんぶんに おって。", "In half. OK, like this?", "はんぶん。わかった、こう？"],
+      ["Sure! First, fold the paper in half.", "いいよ！ まず、かみを はんぶんに おって。", "In half. OK, I did it!", "はんぶん。できた！"],
       ["Of course! Let's fold one together.", "もちろん！ いっしょに おろう。", "Yay! Let's start.", "やったー！ はじめよう。"],
     ]),
     T("I have something for you, too. I made this bracelet. This is for you!", "わたしも あなたに あげたい ものが あるの。この ブレスレットを つくったよ。これ、どうぞ！", [
@@ -597,7 +597,7 @@ export const WORLD_28: LessonRolePlay[] = [
       ["Don't hurry. Take your time.", "あわてないで。ゆっくりで いいよ。", "OK, I'll slow down.", "わかった、ゆっくり いうね。"],
       ["Take a deep breath first.", "まず しんこきゅう してね。", "OK. In and out. I feel better.", "うん。すって、はいて。おちついた。"],
     ]),
-    T("And my voice is very small. What should I do?", "それに こえが とても ちいさいの。どう したら いい？", [
+    T("And my voice is small, and my face gets stiff. What should I do?", "それに こえが ちいさいし、かおも こわばっちゃう。どう したら いい？", [
       ["Speak clearly. Smile at the audience.", "はっきり はなして。おきゃくさんに ほほえんでね。", "Clearly and with a smile. Got it!", "はっきり、えがおで。わかった！"],
       ["Speak a little louder.", "もう すこし おおきな こえで はなして。", "A little louder. Got it!", "もう すこし おおきく。わかった！"],
     ]),

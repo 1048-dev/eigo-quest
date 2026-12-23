@@ -3194,9 +3194,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Excuse me, plus Do you know. So kind and so polite. Perfect!",
-            "subtitleJa": "こたえは B！ Excuse me と Do you know を つかうと、とても やさしくて ていねい。かんぺき！",
-            "subtitleEn": "It's B! Excuse me, plus Do you know. So kind and so polite. Perfect!",
+            "say": "It's B! Excuse me. Do you know where gate twenty-three B is? Excuse me, plus Do you know. So polite. Perfect!",
+            "subtitleJa": "こたえは B！「すみません。23B ばんゲートが どこか ごぞんじですか？」 Excuse me と Do you know で、とても ていねい。かんぺき！",
+            "subtitleEn": "It's B! Excuse me. Do you know where gate twenty-three B is? Excuse me, plus Do you know. So polite. Perfect!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -3806,7 +3806,7 @@
             "slide": {
               "title": "Quiz",
               "items": [
-                "Could I have a blanket, please? ― Of course. Here you are.",
+                "Could I have a blanket, please?",
                 "Could I have some water, please?"
               ],
               "emoji": "❓"
@@ -3816,14 +3816,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! A blanket keeps you warm. Nice and polite!",
-            "subtitleJa": "こたえは A！ もうふで あたたかく なるね。ていねいで ばっちり！",
-            "subtitleEn": "It's A! A blanket keeps you warm. Nice and polite!",
+            "say": "It's A! Could I have a blanket, please? A blanket keeps you warm. Nice and polite!",
+            "subtitleJa": "こたえは A！「もうふを いただけますか？」 もうふで あたたかく なるね。ていねいで ばっちり！",
+            "subtitleEn": "It's A! Could I have a blanket, please? A blanket keeps you warm. Nice and polite!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "blanket"
+                "Could I have a blanket, please?"
               ],
               "emoji": "🎉"
             }

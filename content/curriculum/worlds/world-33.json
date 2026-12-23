@@ -2215,7 +2215,7 @@
           ],
           "closing": {
             "en": "Ahh, the hot spring is the best! Volcanoes help us in many ways.",
-            "ja": "ああ、おんせんは さいこう！ かざんは いろいろな ところで たすけて くれるね。"
+            "ja": "ああ、おんせんは さいこう！ かざんは いろいろな かたちで たすけて くれるね。"
           }
         }
       },
@@ -16167,9 +16167,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B, on the last thing! Pack socks, gloves, and a warm hat. Down means the list is finished. Excellent!",
-            "subtitleJa": "こたえは B、さいごの もの！ Pack socks, gloves, and a warm hat。こえが さがると「これで おしまい」の あいず だよ。すばらしい！",
-            "subtitleEn": "It's B, on the last thing! Pack socks, gloves, and a warm hat. Down means the list is finished. Excellent!",
+            "say": "It's B! My voice goes down on the last thing. Pack socks, gloves, and a warm hat. Down means the list is finished. Excellent!",
+            "subtitleJa": "こたえは B！ さいごの もので こえが さがる。Pack socks, gloves, and a warm hat。こえが さがると「これで おしまい」の あいず だよ。すばらしい！",
+            "subtitleEn": "It's B! My voice goes down on the last thing. Pack socks, gloves, and a warm hat. Down means the list is finished. Excellent!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -18131,14 +18131,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! I promise to, plus check. Don't forget the to! Wonderful!",
-            "subtitleJa": "こたえは A！ I promise to の あとに check。to を わすれないでね！ すばらしい！",
-            "subtitleEn": "It's A! I promise to, plus check. Don't forget the to! Wonderful!",
+            "say": "It's A! I promise to check my flashlight. I promise to, plus check. Don't forget the to! Wonderful!",
+            "subtitleJa": "こたえは A！「かいちゅうでんとうを たしかめると やくそくします。」 I promise to の あとに check。to を わすれないでね！ すばらしい！",
+            "subtitleEn": "It's A! I promise to check my flashlight. I promise to, plus check. Don't forget the to! Wonderful!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "I promise to"
+                "I promise to check my flashlight."
               ],
               "emoji": "🎉"
             }

@@ -64,8 +64,8 @@ export const WORLD_23: LessonRolePlay[] = [
       ["It looks like 〇〇.", "〇〇 みたい。", "Oh, I can see that, too!", "あっ、わたしにも そう みえる！"],
     ]),
     T("Now it's my turn to look. Ask me a question!", "こんどは わたしが のぞく ばん。しつもん して！", [
-      ["What can you see?", "なにが みえる？", "I can see a big black line! What is it?", "おおきな くろい せんが みえる！ なにかな？"],
-      ["What does it look like?", "なにに みえる？", "It looks like a big black line! What is it?", "おおきな くろい せんに みえる！ なにかな？"],
+      ["What can you see?", "なにが みえる？", "I can see a big black line!", "おおきな くろい せんが みえる！"],
+      ["What does it look like?", "なにに みえる？", "It looks like a big black line!", "おおきな くろい せんに みえる！"],
     ]),
     T("Oh wait, it moves when I blink! What do you think it is?", "まって、まばたき すると うごくの！ なんだと おもう？", [
       ["It's your eyelash!", "それ、きみの まつげだよ！", "Ha ha! You're right! Silly me!", "あはは！ ほんとだ！ わたしったら！"],

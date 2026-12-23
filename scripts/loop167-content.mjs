@@ -49,8 +49,9 @@ export const RP_OPS = [
   [34, 1017, `"Let me see. I'd choose the Market Food Tour because I love food!", "えーと。たべものが だいすき だから、いちばの たべもの ツアーに する！"`,
     `"Let me see. I'd choose the Castle Walk because I love great views!", "えーと。ながめが だいすき だから、おしろ ウォークに する！"`],
   // L31: 「ゲームは すき？」「ううん、ほんが すき」→ すぐ「ゲームを しよう！」
-  [2, 31, `"Me too! Books are the best!", "わたしも！ ほん さいこう！"`,
-    `"Me too! Books are the best! But let's try a game, too!", "わたしも！ ほん さいこう！ でも ゲームも して みよう！"`],
+  // （ループ 178: 「わたしも！」を とった ので from も いまの 文に）
+  [2, 31, `"Books are the best! But let's try a game, too!", "ほん さいこう！ でも ゲームも して みよう！"`,
+    `"Books are the best! But let's try a game, too!", "ほん さいこう！ でも ゲームも して みよう！"`],
 ];
 
 const sayEn = (n, i, from, to) => ["say", "subtitleEn"].map((k) => [n, `teacher.segments.${i}.${k}`, from, to]);

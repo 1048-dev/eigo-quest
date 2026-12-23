@@ -534,7 +534,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["The bear! Bears are good climbers.", "くま！ くまは のぼるのが じょうず だから。", "Clever guess! The bear got to the top.", "かしこい よそうだね！ くまが てっぺんに ついたのさ。"],
     ]),
     T("Now let's switch! You're Granny Willa, and I'm the listener. Tell me a story with a question!", "こんどは こうたい！ きみが ウィラおばあさんで、わたしが きく ひと。しつもんの ある おはなしを して ごらん！", [
-      ["A dog found a map under a rock. Can you guess what happened next?", "いぬが いわの したで ちずを みつけたの。それから どう なったか、わかる？", "Ooh! Did he find a treasure?", "わあ！ たからものを みつけたの？"],
+      ["A dog found a map under a rock. Can you guess what happened next?", "いぬが いわの したで ちずを みつけたの。それから どう なったか、わかる？", "Ooh! I think he found a treasure! What a fun story!", "わあ！ たからものを みつけたと おもう！ たのしい おはなし！"],
       ["Three friends saw a big mountain. Who do you think climbed up the mountain?", "3にんの ともだちが おおきな やまを みたの。だれが やまを のぼりきったと おもう？", "I think the smallest friend did!", "いちばん ちいさな ともだちだと おもう！"],
     ]),
     T("Let's switch back! I'm Granny Willa again. You told it well, dear. What's your best tip for a storyteller?", "また こうたい！ わたしは また ウィラおばあさん。じょうずに かたれたね。かたりての ための いちばんの コツは なんだい？", [

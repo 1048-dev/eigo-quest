@@ -13,11 +13,11 @@ export const WORLD_15: LessonRolePlay[] = [
       ["It's so windy today!", "きょうは すごい かぜ！", "I know! Hold on tight!", "ほんとに！ しっかり つかまって！"],
     ]),
     T("Look at the grass! What is it doing?", "くさを みて！ なにを してる？", [
-      ["The grass is moving!", "くさが ゆれてる！", "Yes! It moves like the sea!", "うん！ うみみたいに ゆれてる！"],
+      ["The grass is moving!", "くさが ゆれてる！", "Yes! It's moving like the sea!", "うん！ うみみたいに ゆれてる！"],
       ["It's dancing in the wind!", "かぜの なかで おどってる！", "Ha ha! Yes, it's dancing!", "あはは！ ほんとだ、おどってる！"],
     ]),
     T("Oh no! Your hat! What's happening to it?", "あっ！ きみの ぼうし！ どう なってる？", [
-      ["My hat is flying away!", "ぼうしが とんでいく！", "Don't worry! I caught it!", "だいじょうぶ！ つかまえたよ！"],
+      ["My hat is flying away!", "ぼうしが とんでいく！", "Don't worry! I've got it!", "だいじょうぶ！ つかまえたよ！"],
       ["Oh no! Catch it, please!", "わあ！ つかまえて！", "Got it! Here's your hat!", "とった！ はい、きみの ぼうし！"],
     ]),
     T("Hold your hat tight! Now look up. What's moving in the sky?", "ぼうしを しっかり もってね！ こんどは うえを みて。そらで なにが うごいてる？", [

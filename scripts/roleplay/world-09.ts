@@ -738,7 +738,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["I want to go to 〇〇.", "〇〇 に いきたい。", "Sounds fun!", "たのしそう！"],
     ]),
     T("Why do you want to go there?", "どうして そこに いきたいの？", [
-      ["Because you can see famous paintings.", "ゆうめいな えが みられるから。", "Paintings! You're an artist!", "え！ さすが がかさん！"],
+      ["Because you can see famous paintings.", "ゆうめいな えが みられるから。", "Paintings! How nice!", "え！ すてき！"],
       ["I want to see the pyramids.", "ピラミッドが みたいから。", "Me too! They're so big!", "ぼくも！ すごく おおきいよね！"],
       ["I want to eat yummy food there.", "そこで おいしい ものが たべたいから。", "Yum! Good reason!", "おいしそう！ いい りゆう！"],
     ]),

@@ -276,7 +276,7 @@ export const WORLD_25: LessonRolePlay[] = [
   L(732, "birimo", [
     T("Look! The glass box is empty! What was in it?", "みて！ ガラスの はこが からっぽ だよ！ なにが はいってたっけ？", [
       ["The crown was here yesterday. Now it's gone.", "きのうは ここに おうかんが あったのに。いまは なくなってる。", "Oh no! Luma loves that crown!", "たいへん！ ルーマは あの おうかんが だいすき なのに！"],
-      ["A gold crown! Oh no!", "きんの おうかん！ たいへん！", "Oh no! Luma loves that crown!", "たいへん！ ルーマは あの おうかんが だいすき なのに！"],
+      ["A crystal crown! Oh no!", "クリスタルの おうかん！ たいへん！", "Oh no! Luma loves that crown!", "たいへん！ ルーマは あの おうかんが だいすき なのに！"],
     ]),
     T("Luma is coming. She looks sad. What can we ask her?", "ルーマが くるよ。かなしそう。なにを きいたら いいかな？", [
       ["What happened to the crown?", "おうかんは どう なったの？", "Good question! She says she doesn't know.", "いい しつもん！ わからないって。"],

@@ -54,11 +54,11 @@ export const OPS = [
   B(341, 19, ["Seven is a time."]),
   B(386, 18, ["Does she work?"]),
   B(990, 19, ["Know it, prepare for it, and help each other."]), // ループ 171: 先生の いう 文に
-  B(864, 19, ["We can count the colors, so it's a fact."]),
+  B(864, 19, ["It comes in five colors.", "We can count the colors, so it's a fact."]), // ループ 178
   B(1078, 20, ["Many lanternfish swim up toward the surface at night to eat.", "It's a fact, and we know where we found it."]), // ループ 175: こたえの 文も
   B(1070, 19, ["Breathe and keep going."]),
   B(935, 19, ["Cold, dry, and icy."]),
-  B(940, 19, ["Wide feet don't sink."]),
+  B(940, 19, ["A camel has wide feet so that it can walk on sand.", "Wide feet don't sink."]), // ループ 178
   B(1103, 19, ["Kind words first, and be specific."]),
   // 5. クイズの 黒板: こたえが わかる／ことば 1つ（A・B を 先生の いう じゅんばんで）
   B(632, 18, ["It's an adventure story.", "It's about a brave cat."]),

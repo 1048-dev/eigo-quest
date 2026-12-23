@@ -95,7 +95,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["Hi! I'm 〇〇.", "やあ！ 〇〇 です。", "Hi! Welcome to the party!", "やあ！ パーティーへ ようこそ！"],
     ]),
     T("I like toast and jam. What do you like?", "わたしは トーストと ジャムが すき。あなたは なにが すき？", [
-      ["I like toast.", "トーストが すき。", "Me too! Here's some jam!", "わたしも！ ジャムを どうぞ！"],
+      ["I like toast.", "トーストが すき。", "You too? Here's some jam!", "あなたも？ ジャムを どうぞ！"],
       ["I like eggs.", "たまごが すき。", "Here you are! A yummy egg!", "はい、どうぞ！ おいしい たまご！"],
       ["I like 〇〇.", "〇〇 が すき。", "Yum! Let's eat!", "おいしそう！ たべよう！"],
     ]),

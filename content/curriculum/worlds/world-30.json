@@ -14461,13 +14461,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Might is a small maybe. You're kinda amazing. Actually, really amazing!",
-            "subtitleJa": "こたえは B！ might は ちいさな「かも」。みんな なんか すごい。ううん、ほんとうに すごい！",
-            "subtitleEn": "It's B! Might is a small maybe. You're kinda amazing. Actually, really amazing!",
+            "say": "It's B! Maybe it will happen. Students might learn at home with robots. Might is a small maybe. You're kinda amazing!",
+            "subtitleJa": "こたえは B！「そう なるかも しれない。」 Students might learn at home with robots。might は ちいさな「かも」。みんな なんか すごい！",
+            "subtitleEn": "It's B! Maybe it will happen. Students might learn at home with robots. Might is a small maybe. You're kinda amazing!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "Maybe it will happen.",
                 "Students might learn at home with robots."
               ],
               "emoji": "🎉"

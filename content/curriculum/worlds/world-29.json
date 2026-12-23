@@ -3213,14 +3213,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Opinion, reason, then example. Five more lenses to go. You're shining!",
-            "subtitleJa": "こたえは A！ いけん、りゆう、それから れい。レンズは あと 5つ。みんな かがやいてるよ！",
-            "subtitleEn": "It's A! Opinion, reason, then example. Five more lenses to go. You're shining!",
+            "say": "It's A! Opinion, reason, example. I think reading is fun. One reason is that books take us to new places. For example, I visited a dragon island in a story. Five more lenses to go!",
+            "subtitleJa": "こたえは A！ いけん、りゆう、れい。「よむ ことは たのしい。りゆうは、本が あたらしい ばしょへ つれて いって くれる から。たとえば、おはなしで ドラゴンの しまに いったよ。」 レンズは あと 5こ！",
+            "subtitleEn": "It's A! Opinion, reason, example. I think reading is fun. One reason is that books take us to new places. For example, I visited a dragon island in a story. Five more lenses to go!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Great job! An opinion, a reason, and an example. Five more lenses to go!"
+                "Opinion, reason, example.",
+                "I think reading is fun. One reason is that books take us to new places. For example, I visited a dragon island in a story."
               ],
               "emoji": "🎉"
             }
@@ -8425,7 +8426,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! Wait for a pause and say, Can I say something? Now the lamp shines brighter. Excellent!",
-            "subtitleJa": "こたえは B！ ちょっと とまるのを まって Can I say something? と いう。ほら、ランプが もっと あかるく なったよ。すばらしい！",
+            "subtitleJa": "こたえは B！ はなしが ちょっと とぎれるのを まって Can I say something? と いう。ほら、ランプが もっと あかるく なったよ。すばらしい！",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -15587,13 +15588,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! We can count the colors, so it's a fact. B is an opinion. Great job!",
-            "subtitleJa": "こたえは A！ いろは かぞえられるから 事実だね。B は 意見。すばらしい！",
-            "subtitleEn": "It's A! We can count the colors, so it's a fact. B is an opinion. Great job!",
+            "say": "It's A! It comes in five colors. We can count the colors, so it's a fact. B is an opinion. Great job!",
+            "subtitleJa": "こたえは A！「いろが 5しょく ある。」 いろは かぞえられるから 事実だね。B は 意見。すばらしい！",
+            "subtitleEn": "It's A! It comes in five colors. We can count the colors, so it's a fact. B is an opinion. Great job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "It comes in five colors.",
                 "We can count the colors, so it's a fact."
               ],
               "emoji": "🎉"

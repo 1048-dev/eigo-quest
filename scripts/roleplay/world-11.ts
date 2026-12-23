@@ -465,7 +465,7 @@ export const WORLD_11: LessonRolePlay[] = [
       ["It was hard, but fun!", "むずかしかったけど、たのしかった！", "You'll get better!", "もっと じょうずに なるよ！"],
     ]),
     T("Next is the drama club! Look at this funny hat!", "つぎは えんげきぶ！ この おもしろい ぼうしを みて！", [
-      ["Wow! Can I try it?", "わあ！ かぶって みても いい？", "Sure! Put it on!", "もちろん！ かぶって みて！"],
+      ["Wow! Can I try it on?", "わあ！ かぶって みても いい？", "Sure! Put it on!", "もちろん！ かぶって みて！"],
       ["Ha ha! It's so funny!", "あはは！ おもしろいね！", "Yes! The drama club is the funniest!", "そう！ えんげきぶが いちばん おもしろい！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [

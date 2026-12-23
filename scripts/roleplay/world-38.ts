@@ -669,7 +669,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["No, I feel calm. I studied a lot.", "ううん、おちついてる。たくさん べんきょう したから。", "Ho ho! You're well prepared.", "ほっほっ！ じゅんび ばんたん だね。"],
     ]),
     T("Here's a tricky one. Is learning English a piece of cake now?", "むずかしい もんだい だよ。えいごの べんきょうは もう かんたん かい？", [
-      ["Learning English is a piece of cake now? Not yet!", "えいごは もう かんたん？ まだまだ！", "Ha ha! But you're getting better every day.", "あはは！ でも まいにち じょうずに なって いるよ。"],
+      ["A piece of cake? Not yet!", "かんたん？ まだまだ！", "Ha ha! But you're getting better every day.", "あはは！ でも まいにち じょうずに なって いるよ。"],
       ["Not yet, but it's getting easier.", "まだ だけど、だんだん かんたんに なって きた。", "That's the spirit!", "その ちょうし！"],
     ]),
     T("Now let's switch! You're Grandma Rowan, and I'm the player. Quiz me!", "こんどは こうたい！ きみが ローワンおばあさんで、ぼくが かいとうしゃ。クイズを だして！", [

@@ -6405,17 +6405,18 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Wide feet don't sink. And look! Click! The second crystal is shining!",
-            "subtitleJa": "こたえは B！ ひろい あしは しずまないんだ。それに 見て！ カチッ！ 2つめの クリスタルが ひかって いる！",
+            "say": "It's B! A camel has wide feet so that it can walk on sand. Wide feet don't sink. And look! Click! The second crystal is shining!",
+            "subtitleJa": "こたえは B！「ラクダは すなの うえを あるける ように、はばの ひろい あしを もって いる。」 ひろい あしは しずまないんだ。それに 見て！ カチッ！ 2つめの クリスタルが ひかって いる！",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "A camel has wide feet so that it can walk on sand.",
                 "Wide feet don't sink."
               ],
               "emoji": "💎"
             },
-            "subtitleEn": "It's B! Wide feet don't sink. And look! Click! The second crystal is shining!"
+            "subtitleEn": "It's B! A camel has wide feet so that it can walk on sand. Wide feet don't sink. And look! Click! The second crystal is shining!"
           },
           {
             "kind": "wrap",
@@ -17520,14 +17521,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Rock and gravel. Crunch, crunch! Here's your stamp. Bang! Rally champion!",
-            "subtitleJa": "こたえは B！ いわと じゃり。ジャリ、ジャリ！ はい、スタンプ。ポン！ ラリーの チャンピオン！",
-            "subtitleEn": "It's B! Rock and gravel. Crunch, crunch! Here's your stamp. Bang! Rally champion!",
+            "say": "It's B! No, it's mostly rock and gravel. Most of the Sahara is rock and gravel, not sand. Crunch, crunch! Here's your stamp. Bang!",
+            "subtitleJa": "こたえは B！「ううん、ほとんど いわと じゃり。」 サハラさばくの ほとんどは すなでは なくて、いわと じゃり。ジャリ、ジャリ！ はい、スタンプ。ポン！",
+            "subtitleEn": "It's B! No, it's mostly rock and gravel. Most of the Sahara is rock and gravel, not sand. Crunch, crunch! Here's your stamp. Bang!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Correct! And most of the Sahara is rock and gravel, not sand."
+                "No, it's mostly rock and gravel.",
+                "Most of the Sahara is rock and gravel, not sand."
               ],
               "emoji": "🎉"
             }

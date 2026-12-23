@@ -421,7 +421,7 @@ export const WORLD_35: LessonRolePlay[] = [
     ]),
     T("I want a playground, because kids love to play soccer. Amara wants a flower garden, because flowers make people happy. What should we do?", "ぼくは あそびばが いい。こどもは サッカーが だいすき だから。アマラは はなだんが いいって。はなは みんなを しあわせに する から。どう すれば いい？", [
       ["You both have good reasons. Let's find a compromise.", "ふたりとも いい りゆうが あるね。だきょうあんを みつけよう。", "A compromise? I'm listening.", "だきょうあん？ きかせて。"],
-      ["Both ideas are good. Let's find a compromise.", "どちらの アイデアも いいね。だきょうあんを みつけよう。", "OK! What's your idea?", "わかった！ どんな アイデア？"],
+      ["Both ideas are good. Let's find a compromise.", "どちらの アイデアも いいね。だきょうあんを みつけよう。", "OK! I'm listening.", "わかった！ きかせて。"],
     ]),
     T("So, what's your compromise?", "それで、どんな だきょうあん？", [
       ["What if we make a flower garden with a small playground?", "はなだんと ちいさな あそびばを いっしょに つくるのは どう？", "Both in one place! Interesting!", "1つの ばしょに りょうほう！ おもしろい！"],

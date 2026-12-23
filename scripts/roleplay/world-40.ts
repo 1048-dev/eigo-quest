@@ -618,8 +618,8 @@ export const WORLD_40: LessonRolePlay[] = [
       ["I'm excited, but my hands are shaking.", "わくわく してるけど、てが ふるえてる。", "That's normal. Take a deep breath.", "それは ふつうよ。しんこきゅう してね。"],
     ]),
     T("Let's hear the first line of your speech. Go ahead!", "スピーチの さいしょの 1ぶんを きかせて。どうぞ！", [
-      ["Six years ago, I didn't know any English.", "6ねんまえ、わたしは えいごを ぜんぜん しらなかった。", "Good start! But you went a little fast.", "いい はじまり！ でも ちょっと はやかったわね。"],
-      ["Hello, everyone. Today, I want to talk about our journey.", "みなさん、こんにちは。きょうは わたしたちの たびの ことを はなします。", "Good start! But you went a little fast.", "いい はじまり！ でも ちょっと はやかったわね。"],
+      ["Six years ago, I didn't know any English.", "6ねんまえ、わたしは えいごを ぜんぜん しらなかった。", "Good start! Now let's make it even better.", "いい はじまり！ もっと よく して みよう。"],
+      ["Hello, everyone. Today, I want to talk about our journey.", "みなさん、こんにちは。きょうは わたしたちの たびの ことを はなします。", "Good start! Now let's make it even better.", "いい はじまり！ もっと よく して みよう。"],
     ]),
     T("Here's a tip. Pause here. Smile. Look at the audience. Now try again!", "アドバイスよ。ここで ひと いき おいて。にっこり して。きいて いる ひとを みて。もう いちど やって みて！", [
       ["Six years ago, I didn't know any English. Now I love it! How was that?", "6ねんまえ、わたしは えいごを ぜんぜん しらなかった。いまは だいすき です！ いまの、どう だった？", "Much better! I heard every word.", "ずっと よく なった！ ひとことも のこさず きこえたわ。"],

@@ -131,7 +131,7 @@ export const WORLD_22: LessonRolePlay[] = [
     ]),
     T("Thank you for your book talk! How do you finish?", "ブックトーク ありがとう！ さいごは どう しめくくる？", [
       ["Thank you for listening!", "きいて くれて ありがとう！", "Wow! Everyone is clapping!", "わあ！ みんな はくしゅ してるよ！"],
-      ["Thank you for listening! Any questions?", "きいて くれて ありがとう！ しつもんは ありますか？", "Me! Can I borrow your book?", "はい！ その ほん、かして くれる？"],
+      ["Thank you for listening! Any questions?", "きいて くれて ありがとう！ しつもんは ありますか？", "Me! I want to read your book, too!", "はい！ わたしも その ほん よみたい！"],
     ]),
   ], ["What a great book talk!", "すてきな ブックトーク だったね！"]),
 

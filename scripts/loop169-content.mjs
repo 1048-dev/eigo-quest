@@ -72,7 +72,7 @@ export const OPS = [
   // 5. こたえの 黒板が こたえ では ない／先生が いわない 文
   B(380, 19, ["She checks the lamp."]),
   B(333, 19, ["Yes, he is."]),
-  B(806, 19, ["Vegetables are food."]),
+  B(806, 19, ["I'm going to eat more vegetables."]), // ループ 178 で こたえの 文に
   B(513, 18, ["The bridge is the safest way."]),
   B(1046, 19, ["a fact"]),
   ...sayEn(450, 18, "It's B! Two people", "It's B! Riko and Kiko are dancing. Two people"),

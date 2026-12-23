@@ -10,7 +10,7 @@ export const OPS = [
   [58, "phonics.tipJa", "ヘビの「シュー」", "ヘビの「スー」"],
   [168, "phonics.tipJa", "th-e-s-e「ジーズ」", "th-e-s-e「ズィーズ」"],
   // 2. クイズの こたえの 黒板が クイズと ちがう
-  [988, "teacher.segments.19.slide.items", null, ["I promise to"]],
+  [988, "teacher.segments.19.slide.items", null, ["I promise to check my flashlight."]], // ループ 178 で こたえの 文に
   [457, "teacher.segments.19.slide.items", null, ["wrote"]],
   [1122, "teacher.segments.18.slide.items", null, ["I didn't mean to."]],
   // 4. クイズの 黒板で こたえが わかる

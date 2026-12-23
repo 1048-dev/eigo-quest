@@ -314,7 +314,7 @@ export const WORLD_20: LessonRolePlay[] = [
     ]),
     T("The family says, please come again! What do you say?", "おうちの ひとが「また きてね！」って。なんて いう？", [
       ["Thank you! I'd love to!", "ありがとう！ ぜひ！", "They'll see us at the festival!", "おまつりで また あえるね！"],
-      ["Yes! I had a great time here.", "うん！ ここで すごく たのしかった。", "Look! They're waving to us!", "みて！ てを ふって くれてる！"],
+      ["Sure! I had a great time here.", "もちろん！ ここで すごく たのしかった。", "Look! They're waving to us!", "みて！ てを ふって くれてる！"],
     ]),
     T("It's dark now. Let's walk back to the inn together. Ready?", "もう くらいね。いっしょに やどまで あるいて かえろう。いい？", [
       ["Yes! Let's go!", "うん！ いこう！", "Look at the stars!", "ほしを みて！"],

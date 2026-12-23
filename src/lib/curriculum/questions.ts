@@ -844,13 +844,17 @@ function kanaSafeQuestion(item: LearningItemDef, type: QuestionType, pool: reado
   if (q.type === "listen_choose") return hasKanjiText(q.explanationJa) ? { ...q, explanationJa: `「${item.text}」は ${item.emoji ?? ""} だよ。もういちど きいてみよう！` } : q;
   // 改善ループ 177: うごきの 選択肢（「🥪 大きく ひとくち たべて。」）に 漢字が あれば、絵 だけに する（絵は いつも ぜんぶ ちがう・distinctKey）。
   // 絵が ない 選択肢が あれば 下の「きこえた えいごは どれ？」へ
-  if (q.type === "tpr_reflex" && (q.choices ?? []).some((c) => hasKanjiText(c.label) || hasKanjiText(q.explanationJa))) {
+  // 改善ループ 178: 漢字が 解説 だけなら 選択肢は そのまま（解説だけ かなに。まえは 選択肢まで 絵 だけに なった）
+  if (q.type === "tpr_reflex" && !(q.choices ?? []).some((c) => hasKanjiText(c.label)) && hasKanjiText(q.explanationJa) && !hasKanjiText(q.promptJa)) {
+    return { ...q, explanationJa: `「${item.text}」は ${item.emoji ?? ""} だよ。もういちど きいてみよう！` };
+  }
+  if (q.type === "tpr_reflex" && (q.choices ?? []).some((c) => hasKanjiText(c.label))) {
     const pics = (q.choices ?? []).map((c) => c.label.trim().split(/\s+/)[0] ?? "");
     if (pics.every((p) => p && isPictureEmoji(p)) && new Set(pics.map((p) => emojiKey(p))).size === pics.length) {
       return { ...q, choices: q.choices!.map((c, i) => ({ ...c, label: pics[i] })), explanationJa: `「${item.text}」は ${item.emoji ?? ""} だよ。もういちど きいてみよう！` };
     }
   }
-  const kanji =hasKanjiText(q.promptJa) || (q.choices ?? []).some((c) => hasKanjiText(c.label));
+  const kanji = hasKanjiText(q.promptJa) || (q.choices ?? []).some((c) => hasKanjiText(c.label));
   // タイプ（spell）は 1・2年に 出さない（run19）。ほかは 漢字が なければ そのまま
   // loop143: 漢字が なくても 🔊 の ない 英語の 文を よんで えらぶ 問題（L801〜「「…」を えいごに すると？」396 問）も かえる
   const choose = q.type === "meaning_choose" || q.type === "expression_choose";
