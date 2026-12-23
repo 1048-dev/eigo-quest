@@ -70,7 +70,7 @@ id: `greeting`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good morning! / Good afternoon! / Good evening! | 1+ | L3 | 368 / 163 / 69 / 58 / 58 |  | Time-of-day greetings (school textbook unit). |
+| Good morning! / Good afternoon! / Good evening! | 1+ | L3 | 368 / 165 / 69 / 58 / 58 |  | Time-of-day greetings (school textbook unit). |
 | Hi, everyone! / Good morning, everyone! | 1+ | L4 | 142 / 160 / 98 / 139 / 114 |  | Teacher opening. |
 | Welcome back! | 1+ | L71 | 28 / 13 / 14 / 12 / 6 |  | Teacher opening for a lesson that continues a story. |
 | Hi there! / Hey! | 1+ | L84 | 24 / 49 / 17 / 19 / 22 |  | Casual, between friends. |
@@ -525,8 +525,8 @@ id: `opinion`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| ～ because ～. | 1+ | L312 | 186 / 295 / 458 / 796 / 740 |  | Simple reasons (I like dogs because they're cute.). |
-| I think ～. | 2+ | L386 | 0 / 388 / 384 / 837 / 274 | ✓ |  |
+| ～ because ～. | 1+ | L312 | 186 / 295 / 457 / 795 / 740 |  | Simple reasons (I like dogs because they're cute.). |
+| I think ～. | 2+ | L386 | 0 / 388 / 383 / 836 / 274 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 42 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 43 / 142 / 26 |  | Ms. Emma asks it from Stage 1. |
 | What's your opinion? | 3+ | L822 | 0 / 0 / 17 / 4 / 9 |  | L822. |
