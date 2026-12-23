@@ -5717,3 +5717,38 @@ loop24-voice-audit: 86,699 こ・よめない 0（389 びょう）。
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+
+## 改善ループ 196（2026-12-24）— フォニックスが アメリカ英語で ただしいか（was／want／auto-／A・黒板 13）・L78／L171 ロールプレイ・ランダム 25 レッスン（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.21 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa196-rules.md`）
+- A: ループ 195 の 差分（72 フィールド）→ きれい。のこり: L609 grammar・L4／L114 goalJa・L78／L171 ロールプレイ・L959「砂漠」。1・2年の 漢字／mix スキャンも きれい（`.tmp/qa196a`）。
+- B: ランダム 25 レッスン（28,132,166,255,349,414,455,481,496,511,542,591,601,611,709,831,854,860,878,1062,1074,1105,1111,1152,1177・`.tmp/qa196b`）→ 20 ops。
+- C: あたらしい みかた **フォニックスが アメリカ英語で ただしいか**（1,200 レッスンの phonics と フォニックスの セグメント・`.tmp/qa196c`）→ ほとんど ただしい・ほんもの: L306 was（イギリスの おと）・want「ウォント」・auto-・A＝エイ・黒板 13 → 23 ops。
+- 上位 10 と きめた ことは BACKLOG の ループ 196。
+
+### なおした こと
+- ないよう: `scripts/loop196-content.mjs`（`.tmp/build196.mjs` で つくる・2かい うごかしても おなじ）→ 55 かえた → `npm run roleplay:merge -- 3`・`6`・`30`・`npm run stickers:index`・`npm run phrasebook:doc`。
+- src: `src/lib/curriculum/w11Phonics.ts` の SIGHT_TIP（was・what・want）を アメリカ英語の おとに。
+- L896 ロールプレイの 字幕「ウォント トゥ」→「ワント トゥ」（RP_OPS に たした）。
+- `.tmp/dry170.mjs`（まえの ループ ぜんぶ）は ERROR 0。
+- tests: `tests/loop196.test.ts`（7）。
+
+声: `node scripts/disk-guard.mjs --min 60 -- npm run tts:generate -- --reserve 20000` で **29 文**（character-cost 1,333・--quota-used は つかって いない・いちばん 少ない とき 199 MB）。のこり 約 **89,182**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 86,696 こ・よめない 0（395 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: **4 shard ぜんぶ PASS（1かいめで）・311 ファイル・5,590 こ**。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜196 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜196）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 196「のこした」（L763／L765 フォニックスの 黒板・L539 s18・🔊 しるし 57 こ・ワークブック PDF の かな版）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
