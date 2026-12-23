@@ -23,7 +23,7 @@ export function withoutStressMarkup(s: TeacherSegment): TeacherSegment {
   if (s.slide) out.slide = { ...s.slide, title: stripStressMarkup(s.slide.title), items: s.slide.items.map(stripStressMarkup) };
   return out;
 }
-import { applyListenFirst, itemEmoji, lessonItemMap, speakTargetOf, type ListenFocus, type ListenItem, type ListenSegment } from "./listenFirst";
+import { applyListenFirst, itemEmoji, lessonItemMap, speakAltsOf, speakTargetOf, type ListenFocus, type ListenItem, type ListenSegment } from "./listenFirst";
 
 /** タイムラインに 必要な レッスンの 項目だけ（API の 応答の 型でも LessonDef でも わたせる） */
 export interface TimelineLesson {
@@ -75,6 +75,8 @@ export interface TimelineSegment {
    * いえる（または「いえたよ！」「つぎへ」を おす）まで つぎへ すすまない。
    */
   speakTarget?: string;
+  /** ループ 201: 「Your turn」で 黒板の えらぶ 文の どれか 1つ でも いえた に する（speakAltsOf） */
+  speakAlts?: string[];
   /** run15: 黒板の ことばごとの 絵（レッスンの ことば・TPR に ある とき） */
   itemEmoji: (string | undefined)[];
   /** タイムライン上の はじまり / おわり（1.0 倍。おわり = 話す ＋ まち時間 ＋ きりかえ） */
@@ -198,6 +200,7 @@ function toTimeline(source: TeacherTimeline["source"], segs: ListenSegment[], it
     const pauseMs = Math.max(0, Math.round(s.pauseMs ?? 0));
     const slide = s.slide ?? { title: KIND_LABEL_JA[s.kind], items: [] };
     const speakTarget = speakCheck ? speakTargetOf({ ...s, pauseMs }) : undefined;
+    const speakAlts = speakTarget ? speakAltsOf({ ...s, pauseMs }) : undefined;
     const seg: TimelineSegment = {
       index,
       kind: s.kind,
@@ -212,6 +215,7 @@ function toTimeline(source: TeacherTimeline["source"], segs: ListenSegment[], it
       speakMs,
       ...(s.focus ? { focus: s.focus } : {}),
       ...(speakTarget ? { speakTarget } : {}),
+      ...(speakAlts ? { speakAlts } : {}),
       itemEmoji: slide.items.map((it) => itemEmoji(items, it)),
       startMs: t,
       endMs: t + speakMs + pauseMs + MS_SEGMENT_GAP,

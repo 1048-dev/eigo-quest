@@ -150,6 +150,19 @@ export function speakTargetOf(seg: ListenSegment): string | undefined {
   return undefined;
 }
 
+/**
+ * ループ 201: 「Your turn」で 黒板に えらぶ 文が 2〜3 ある とき（It will be sunny. ／ It will rain.・Yes, I do. ／ No, I don't.）、
+ * 子どもは どれか 1つを いう。マイクの めあて（speakTargetOf）は 黒板 まるごと なので、ほんとうの こたえ 1つでは 半分しか
+ * あわず「もういちど」に なって いた（約 35 か所）。→ どれか 1つ いえれば いえた に する ための ひとつずつの 文。
+ * 「Your turn」で ない セグメント・黒板が 1つ・～ の ある ものだけ → undefined（いままでどおり）。
+ */
+export function speakAltsOf(seg: ListenSegment): string[] | undefined {
+  if (seg.focus || !/\byour turn\b/i.test(`${seg.say} ${seg.subtitleEn ?? ""}`)) return undefined;
+  if (!speakTargetOf(seg)) return undefined;
+  const items = (seg.slide?.items ?? []).filter(isSpeakableItem).slice(0, 3).map(itemSpeech).filter((s) => LATIN.test(s));
+  return items.length >= 2 ? items.map(withStop) : undefined;
+}
+
 const INTRO_KINDS =new Set<TeacherSegment["kind"]>(["words", "tpr", "expressions"]);
 /** 1 つの セグメントの 前に つける listen-first の 数の 上限（授業が ながく なりすぎない ように） */
 const MAX_INTRO_PER_SEGMENT = 3;

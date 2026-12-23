@@ -74,7 +74,7 @@ function ListenPanel({ seg, state, speak, compact }: { seg: TimelineSegment; sta
     <div className={box} data-testid="teacher-listen">
       {state.paused
         ? <p className="font-chalk text-center text-lg font-black text-[#ffe066]">⏸ ていし ちゅう（▶ で つづき）</p>
-        : <SpeakCheck key={seg.index} target={seg.speakTarget} autoStart tone="dark" muted={state.muted} hear={speak.hear} model={() => speak.model(seg.speakTarget!)} onFinish={(r) => speak.finish(seg, r)} />}
+        : <SpeakCheck key={seg.index} target={seg.speakTarget} alts={seg.speakAlts} autoStart tone="dark" muted={state.muted} hear={speak.hear} model={() => speak.model(seg.speakTarget!)} onFinish={(r) => speak.finish(seg, r)} />}
     </div>
   );
 }

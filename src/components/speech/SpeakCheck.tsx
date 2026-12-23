@@ -9,7 +9,7 @@
  */
 import { useCallback, useEffect, useReducer, useRef, useState } from "react";
 import { initialSpeakState, PRAISE_EN, speakReducer, type SpeakState } from "@/lib/speech/speakCheck";
-import { matchSpeech, speechWords } from "@/lib/speech/speechMatch";
+import { matchSpeechAny, speechWords } from "@/lib/speech/speechMatch";
 import { SIRI_OFF, SIRI_OFF_JA, isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { speak, stopSpeech } from "@/lib/speech/tts";
 import { isAway, whenBack } from "@/lib/device/away";
@@ -47,6 +47,8 @@ const stars = (tries: number) => (tries <= 1 ? 3 : tries === 2 ? 2 : 1);
 export interface SpeakCheckProps {
   /** お手本の 英語 */
   target: string;
+  /** ループ 201: どれか 1つ いえても いえた に する 文（「Your turn」の えらぶ こたえ） */
+  alts?: string[];
   /** エマ先生（または 声）が お手本を もういちど いう */
   model: () => Promise<void>;
   /** おわった（いえた / いえたよ！ / 3 回 だめで つぎへ） */
@@ -63,7 +65,7 @@ export interface SpeakCheckProps {
   initial?: Partial<SpeakState>;
 }
 
-export function SpeakCheck({ target, model, onFinish, autoStart = false, muted = false, tone = "light", hear, initial }: SpeakCheckProps) {
+export function SpeakCheck({ target, alts, model, onFinish, autoStart = false, muted = false, tone = "light", hear, initial }: SpeakCheckProps) {
   const [s, dispatch] = useReducer(speakReducer, undefined, () => ({ ...initialSpeakState(true), ...initial }));
   const [interim, setInterim] = useState("");
   const [help, setHelp] = useState(false);
@@ -74,6 +76,8 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
   const listenRef = useRef<{ stop: () => void } | null>(null);
   const finished = useRef(false);
   const started = useRef(false);
+  const altsRef = useRef(alts);
+  altsRef.current = alts;
   const modelRef = useRef(model);
   modelRef.current = model;
   const onFinishRef = useRef(onFinish);
@@ -105,7 +109,7 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
     setInterim("");
     // 改善ループ 7: お手本が ながれて いる ときに 🎤 を おすと、アプリの 声を きいて「じょうずに いえたね！」に なって いた
     stopSpeech();
-    const l = listenForTarget(target, (t, ts) => matchSpeech(t, ts), { timeoutMs: listenWindowMs(target), onInterim: (x) => { if (alive.current) setInterim(x); } });
+    const l = listenForTarget(target, (t, ts) => matchSpeechAny(t, altsRef.current, ts), { timeoutMs: listenWindowMs(target), onInterim: (x) => { if (alive.current) setInterim(x); } });
     listenRef.current = l;
     const o = await l.result;
     if (listenRef.current !== l) return; // 黒板の ことばを きく ために とめた

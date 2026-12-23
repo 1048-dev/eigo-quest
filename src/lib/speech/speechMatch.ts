@@ -237,6 +237,21 @@ export function matchOne(target: string, transcript: string): SpeechMatch {
   return { ok: pass, score, heard: transcript, words: t.map((word, i) => ({ word, ok: ok[i] || joinedOk })), complete: pass && said.every(Boolean), said };
 }
 
+/**
+ * ループ 201: お手本（target）か、えらぶ 文（alts）の どれか 1つと あえば いえた。
+ * 「Your turn」で 黒板に こたえが 2つ（It will be sunny. ／ It will rain.）→ どちらか 1つ いえば よい。
+ * alts が ない ときは matchSpeech と おなじ。
+ */
+export function matchSpeechAny(target: string, alts: readonly string[] | undefined, transcripts: readonly string[]): SpeechMatch {
+  let best = matchSpeech(target, transcripts);
+  for (const alt of alts ?? []) {
+    if (best.ok) break;
+    const m = matchSpeech(alt, transcripts);
+    if (m.ok) best = m;
+  }
+  return best;
+}
+
 /** いくつかの 認識の 候補（ほかの 候補・とちゅうの 結果）の うち いちばん よい もの */
 export function matchSpeech(target: string, transcripts: readonly string[]): SpeechMatch {
   let best: SpeechMatch | null = null;
