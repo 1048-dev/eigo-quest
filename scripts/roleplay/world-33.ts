@@ -99,7 +99,7 @@ export const WORLD_33: LessonRolePlay[] = [
       ["I like the big vegetables best. They look yummy!", "おおきな やさいが いちばん すき。おいしそう だから！", "Ha ha! Let's eat some for dinner!", "あはは！ ばんごはんに たべよう！"],
       ["I like 〇〇 best.", "〇〇 が いちばん すき。", "Good choice! Thank you, volcano!", "いいね！ かざんさん、ありがとう！"],
     ]),
-  ], ["Ahh, the hot spring is the best! Volcanoes help us in many ways.", "ああ、おんせんは さいこう！ かざんは いろいろな ところで たすけて くれるね。"]),
+  ], ["Ahh, the hot spring is the best! Volcanoes help us in many ways.", "ああ、おんせんは さいこう！ かざんは いろいろな かたちで たすけて くれるね。"]),
 
   L(965, "haru", [
     T("Let's pretend I'm Dr. Mori. Welcome to the Earth Science Show! Are you ready to start?", "ぼくは モリ はかせって ことに しよう。ちきゅうの しくみ はっぴょうかいへ ようこそ！ はじめる じゅんびは いい？", [

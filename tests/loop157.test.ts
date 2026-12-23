@@ -40,7 +40,7 @@ describe("1・2. 黒板と 字幕", () => {
   });
   it("こたえの 黒板が クイズの 文", () => {
     expect(seg(988, 18).say).toContain("I promise to check my flashlight.");
-    expect(seg(988, 19).slide!.items).toEqual(["I promise to"]);
+    expect(seg(988, 19).slide!.items).toEqual(["I promise to check my flashlight."]); // ループ 178: こたえの 文 まるごと
     expect(seg(457, 19).slide!.items).toEqual(["wrote"]);
     expect(seg(1122, 18).slide!.items).toEqual(["I didn't mean to."]);
   });

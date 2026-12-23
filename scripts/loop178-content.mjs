@@ -20,9 +20,6 @@ export const RP_OPS = [
   // 5. L1194: どちらを えらんでも「ちょっと はやかった」
   [40, 1194, `"Good start! But you went a little fast.", "いい はじまり！ でも ちょっと はやかったわね。"`,
     `"Good start! Now let's make it even better.", "いい はじまり！ もっと よく して みよう。"`],
-  // 5. L1136: しつもんを まるごと くりかえす こたえ
-  [38, 1136, `"Learning English is a piece of cake now? Not yet!", "えいごは もう かんたん？ まだまだ！"`,
-    `"A piece of cake? Not yet!", "かんたん？ まだまだ！"`],
   // 6. へんじの しつもんが こたえられない（つぎの 文が すぐ くる・おなじ しつもんが 2かい）
   [35, 1038, `"OK! What's your idea?", "わかった！ どんな アイデア？"`, `"OK! I'm listening.", "わかった！ きかせて。"`],
   [23, 663, `"I can see a big black line! What is it?", "おおきな くろい せんが みえる！ なにかな？"`,
@@ -39,6 +36,7 @@ export const RP_OPS = [
   [20, 583, `["Yes! I had a great time here.", "うん！ ここで すごく たのしかった。"`,
     `["Sure! I had a great time here.", "もちろん！ ここで すごく たのしかった。"`],
   // 4. レッスンの QA（ロールプレイ）
+  [33, 964, `かざんは いろいろな ところで たすけて くれるね。`, `かざんは いろいろな かたちで たすけて くれるね。`],
   [25, 732, `"A gold crown! Oh no!", "きんの おうかん！ たいへん！"`, `"A crystal crown! Oh no!", "クリスタルの おうかん！ たいへん！"`],
   [28, 834, `"And my voice is very small. What should I do?", "それに こえが とても ちいさいの。どう したら いい？"`,
     `"And my voice is small, and my face gets stiff. What should I do?", "それに こえが ちいさいし、かおも こわばっちゃう。どう したら いい？"`],
@@ -137,7 +135,6 @@ export const OPS = [
   [64, "teacher.segments.9.subtitleJa", "しずかに「シュー」", "しずかに「シーッ」"],
   [1026, "teacherScript", "Kiko frowns and says, It's not fair", "Riko frowns and says, It's not fair"],
   [598, "conversation.lines.6.speaker", null, "Riko"],
-  [964, "conversation.rolePlay.closing.ja", "いろいろな ところで", "いろいろな かたちで"],
 ];
 
 function main() {
