@@ -10074,42 +10074,34 @@
                   "en": "Let's mix blue and yellow.",
                   "ja": "あおと きいろを まぜよう。",
                   "reply": {
-                    "en": "OK! Mix, mix... wow!",
-                    "ja": "いいよ！ まぜ まぜ… わあ！"
+                    "en": "OK! Mix, mix... wow! It's green!",
+                    "ja": "いいよ！ まぜ まぜ… わあ！ みどりに なった！"
                   }
                 },
                 {
                   "en": "Let's mix red and white.",
                   "ja": "あかと しろを まぜよう。",
                   "reply": {
-                    "en": "OK! Mix, mix... oh!",
-                    "ja": "いいよ！ まぜ まぜ… あっ！"
+                    "en": "OK! Mix, mix... oh! It's pink!",
+                    "ja": "いいよ！ まぜ まぜ… あっ！ ピンクに なった！"
                   }
                 },
                 {
                   "en": "Let's mix red and blue.",
                   "ja": "あかと あおを まぜよう。",
                   "reply": {
-                    "en": "OK! Mix, mix... look!",
-                    "ja": "いいよ！ まぜ まぜ… みて！"
+                    "en": "OK! Mix, mix... look! It's purple!",
+                    "ja": "いいよ！ まぜ まぜ… みて！ むらさきに なった！"
                   }
                 }
               ]
             },
             {
               "partner": {
-                "en": "Look at the paint! What color is it?",
-                "ja": "えのぐを みて！ なにいろに なった？"
+                "en": "Look! Birimo mixed red and white. What color is it?",
+                "ja": "みて！ ビリモが あかと しろを まぜたよ。なにいろに なった？"
               },
               "answers": [
-                {
-                  "en": "It's green!",
-                  "ja": "みどり だよ！",
-                  "reply": {
-                    "en": "Yes! Blue and yellow make green!",
-                    "ja": "そう！ あおと きいろで みどり！"
-                  }
-                },
                 {
                   "en": "It's pink!",
                   "ja": "ピンク だよ！",
@@ -10119,11 +10111,11 @@
                   }
                 },
                 {
-                  "en": "It's purple!",
-                  "ja": "むらさき だよ！",
+                  "en": "It's orange!",
+                  "ja": "オレンジ だよ！",
                   "reply": {
-                    "en": "Yes! Red and blue make purple!",
-                    "ja": "そう！ あかと あおで むらさき！"
+                    "en": "Oops! Red and yellow make orange. This is pink!",
+                    "ja": "おしい！ あかと きいろで オレンジ。これは ピンクだよ！"
                   }
                 }
               ]
@@ -14493,8 +14485,7 @@
               "title": "おと",
               "items": [
                 "ring",
-                "pink",
-                "sink"
+                "pink"
               ],
               "emoji": "💍"
             },

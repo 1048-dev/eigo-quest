@@ -405,7 +405,7 @@ id: `agree`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| You're right. / Good idea! / That's a good idea. | 1+ | L22 | 59 / 112 / 128 / 145 / 48 |  |  |
+| You're right. / Good idea! / That's a good idea. | 1+ | L22 | 59 / 112 / 127 / 145 / 48 |  |  |
 | Me neither. | 2+ | L368 | 0 / 40 / 7 / 2 / 3 | ✓ | After a negative sentence. |
 | I think so, too. / I don't think so. | 2+ | L400 | 0 / 62 / 8 / 23 / 3 | ✓ | L528. |
 | I agree. / I disagree. / I don't agree. | 3+ | L729 | 0 / 0 / 34 / 168 / 48 | ✓ |  |

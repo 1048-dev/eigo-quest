@@ -38,10 +38,10 @@ export const ER_MORE_WORDS = new Set(["taller", "faster", "bigger", "older", "sm
 
 /** サイトワードの よみかたの ヒント（問題の 説明に つかう） */
 export const SIGHT_TIP: Record<string, string> = {
-  was: "was は「ワズ」。a が「オ」に ちかい おと。saw と もじが ぎゃくだよ。",
+  was: "was は「ワズ」。a は cup の u と おなじ「ア」の おと。saw と もじが ぎゃくだよ。",
   saw: "saw は「ソー」（aw は「オー」）。was と もじが ぎゃくだよ。",
-  what: "what は「ワット」。w の あとの a は「ア」に ちかい おと（want の「オ」とは ちがう）。",
-  want: "want は「ウォント」。w の あとの a は「オ」に ちかい おと。",
+  what: "what は「ワット」。w の あとの a は「ア」に ちかい おと。",
+  want: "want は「ワント」。w の あとの a は くちを たてに おおきく あけた「ア」の おと。",
   were: "were は「ワー」。where（ウェア）とは ちがう おとだよ。",
   we: "we は「ウィー」。",
   her: "her は「ハー」（er は「ア～」）。",

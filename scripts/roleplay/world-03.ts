@@ -315,14 +315,13 @@ export const WORLD_03: LessonRolePlay[] = [
       ["Orange!", "オレンジ！", "That's right! Orange!", "そのとおり！ オレンジ！"],
     ]),
     T("Your turn! What colors do you want to mix?", "きみの ばん！ なにいろと なにいろを まぜる？", [
-      ["Let's mix blue and yellow.", "あおと きいろを まぜよう。", "OK! Mix, mix... wow!", "いいよ！ まぜ まぜ… わあ！"],
-      ["Let's mix red and white.", "あかと しろを まぜよう。", "OK! Mix, mix... oh!", "いいよ！ まぜ まぜ… あっ！"],
-      ["Let's mix red and blue.", "あかと あおを まぜよう。", "OK! Mix, mix... look!", "いいよ！ まぜ まぜ… みて！"],
+      ["Let's mix blue and yellow.", "あおと きいろを まぜよう。", "OK! Mix, mix... wow! It's green!", "いいよ！ まぜ まぜ… わあ！ みどりに なった！"],
+      ["Let's mix red and white.", "あかと しろを まぜよう。", "OK! Mix, mix... oh! It's pink!", "いいよ！ まぜ まぜ… あっ！ ピンクに なった！"],
+      ["Let's mix red and blue.", "あかと あおを まぜよう。", "OK! Mix, mix... look! It's purple!", "いいよ！ まぜ まぜ… みて！ むらさきに なった！"],
     ]),
-    T("Look at the paint! What color is it?", "えのぐを みて！ なにいろに なった？", [
-      ["It's green!", "みどり だよ！", "Yes! Blue and yellow make green!", "そう！ あおと きいろで みどり！"],
+    T("Look! Birimo mixed red and white. What color is it?", "みて！ ビリモが あかと しろを まぜたよ。なにいろに なった？", [
       ["It's pink!", "ピンク だよ！", "Yes! Red and white make pink!", "そう！ あかと しろで ピンク！"],
-      ["It's purple!", "むらさき だよ！", "Yes! Red and blue make purple!", "そう！ あかと あおで むらさき！"],
+      ["It's orange!", "オレンジ だよ！", "Oops! Red and yellow make orange. This is pink!", "おしい！ あかと きいろで オレンジ。これは ピンクだよ！"],
     ]),
   ], ["Mixing colors is like magic!", "いろを まぜるのって まほう みたい！"]),
 

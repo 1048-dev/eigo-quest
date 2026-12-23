@@ -409,9 +409,9 @@ export const WORLD_06: LessonRolePlay[] = [
       ["Then, cut the bread.", "それから、パンを きろう。", "Cut, cut! Be careful!", "きって、きって！ きを つけてね！"],
       ["Then, put on the ham.", "それから、ハムを のせよう。", "Yum! Pink ham!", "おいしそう！ ピンクの ハム！"],
     ]),
-    T("And then? Ham or cheese?", "そのあとは？ ハム？ チーズ？", [
+    T("And then? What's next?", "そのあとは？ つぎは なに？", [
       ["Then, put on the cheese.", "それから、チーズを のせよう。", "Yum! Yellow cheese!", "おいしそう！ きいろい チーズ！"],
-      ["Then, put on ham and cheese!", "それから、ハムと チーズを のせよう。", "Both! Yummy!", "りょうほう！ おいしそう！"],
+      ["Then, put on the tomatoes.", "それから、トマトを のせよう。", "Red tomatoes! Yummy!", "あかい トマト！ おいしそう！"],
     ]),
     T("Look! Our sandwich is ready! What do we do now?", "みて！ サンドイッチが できた！ つぎは どう する？", [
       ["Let's eat!", "たべよう！", "Yum! It's so good!", "おいしい！ さいこう！"],
