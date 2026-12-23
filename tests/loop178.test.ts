@@ -83,7 +83,6 @@ describe("ループ 178: ないよう", () => {
     expect(replies(421)).toEqual(expect.arrayContaining(["Yes! It's moving like the sea!", "Don't worry! I've got it!"]));
     expect(JSON.stringify(rp(319))).toContain("Can I try it on?");
     expect(seg(1069, 5).say).not.toContain("Bow down");
-    expect(lesson(163).tpr.find((t) => t.en === "Go up the stairs.")!.emoji).toBe("⬆️");
     expect(lesson(598).conversation!.lines[6].speaker).toBe("Riko");
   });
 });

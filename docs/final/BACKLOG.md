@@ -10,7 +10,7 @@ owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は な�
 |---|---|---|---|---|
 | 1 | **5年の こたえで 先生が「It's B!」だけ・黒板が こたえの 文で ない**: L905（黒板が 選択肢と ちがう）・L995・L988（黒板「I promise to」）・L940・L957・L806・L864・L996（黒板「blanket」）・L845・L892 | world-27〜34 | 中 | なおした（先生が こたえの 文を いう ＋ 黒板・声 あり） |
 | 2 | **ロールプレイの「Me too!」が さかさま**: キコ「いぬが すき」→ こども「いぬが すき」→ キコ「わたしも！」（L16・L125）・L31「ううん。ほんが すき」→「わたしも！」 | world-01・05・02 | 中 | なおした: You too? Yay!／You too? Here's some jam!／Books are the best! |
-| 3 | **L1194: どちらを えらんでも「でも ちょっと はやかったわね」**（ゆっくり いった 子にも）・**L1136** こたえが しつもんを まるごと くりかえす | world-40・38 | 中 | なおした: Now let's make it even better.／A piece of cake? Not yet! |
+| 3 | **L1194: どちらを えらんでも「でも ちょっと はやかったわね」**（ゆっくり いった 子にも） | world-40 | 中 | なおした: Now let's make it even better.（L1136 の しつもんを くりかえす こたえは レッスンの 目標の 文 なので のこした・run20 の シミュレーション） |
 | 4 | **へんじの さいごの しつもんに こたえる ばんが ない**: L1038（おなじ しつもんが 2かい）・L663「What is it?」→ すぐ「What do you think it is?」・L635／L715（しつもん → すぐ おわり）・L827「like this?」→ ブレスレット・L1102（すぐ こうたい） | world-35・23・22・24・28・37 | 中 | なおした（しつもんで おわらない へんじに） |
 | 5 | **L365（2年）「He or she? Add an S.」の すぐ あとに has**（haves に なる） | world-13 | 中 | なおした: But have becomes has!（字幕 でも have は has に かわる） |
 | 6 | **L693 いきさきが 2つ**: キコ「Moon Lake, please.」→ リコ「たびは Star Station で おわる」 | world-24 | 中 | なおした: 会話・先生・黒板を Star Station, please. に（きっぷを よむ ところ・クイズは Moon Lake の まま） |

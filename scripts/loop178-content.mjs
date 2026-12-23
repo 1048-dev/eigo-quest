@@ -100,9 +100,9 @@ export const OPS = [
     "こたえは A！「もうふを いただけますか？」 もうふで あたたかく なるね。ていねいで ばっちり！",
     ["Could I have a blanket, please?"]),
   ...A(845, 19,
-    "It's A! Opinion, reason, example. I think reading is fun. One reason is that books take us to new places. For example, I visited a dragon island in a story. Five more lenses to go!",
-    "こたえは A！ いけん、りゆう、れい。「よむ ことは たのしい。りゆうは、本が あたらしい ばしょへ つれて いって くれる から。たとえば、おはなしで ドラゴンの しまに いったよ。」 レンズは あと 5こ！",
-    ["Opinion, reason, example.", "I think reading is fun. One reason is that books take us to new places. For example, I visited a dragon island in a story."]),
+    "It's A! Opinion, reason, example. I think reading is fun. One reason is that books take us to new places. Five more lenses to go!",
+    "こたえは A！ いけん、りゆう、れい。「よむ ことは たのしい。りゆうは、本が あたらしい ばしょへ つれて いって くれる から。」 レンズは あと 5こ！",
+    ["Opinion, reason, example.", "I think reading is fun. One reason is that books take us to new places."]),
   ...A(892, 19,
     "It's B! Maybe it will happen. Students might learn at home with robots. Might is a small maybe. You're kinda amazing!",
     "こたえは B！「そう なるかも しれない。」 Students might learn at home with robots。might は ちいさな「かも」。みんな なんか すごい！",
@@ -131,7 +131,7 @@ export const OPS = [
   S(1069, 5, "say", "Take a bow. Bend forward to say thank you. Take a bow!"),
   S(1069, 5, "subtitleEn", "Take a bow. Bend forward to say thank you. Take a bow!"),
   // 8. こまかい ところ
-  [163, "tpr.3.emoji", null, "⬆️"], // Go up the stairs.（🪜 は はしご・ほかの レッスンの うごきは ⬆️）
+  [163, "tpr.3.emoji", null, "🪜"], // Go up the stairs.: ⬆️ は Go straight. と おなじ 絵に なる ので 🪜 の まま（ループ 178 で ためして もどした）
   [64, "teacher.segments.9.subtitleJa", "しずかに「シュー」", "しずかに「シーッ」"],
   [1026, "teacherScript", "Kiko frowns and says, It's not fair", "Riko frowns and says, It's not fair"],
   [598, "conversation.lines.6.speaker", null, "Riko"],

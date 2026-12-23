@@ -36,7 +36,8 @@ describe("6年の 先生の 声（ループ 109）", () => {
     expect(seg(1019)[7].say).toContain("Birimo says, Certainly.");
     expect(seg(1020)[7].say).toContain("Skye says, Congratulations!");
     expect(seg(1157)[6].say).toContain("Snore, snore!");
-    expect(seg(1069)[5].say).toContain("Bow down.");
+    // ループ 178: Bow down は「ひれふす」の いみ → スピーチの おじぎは Take a bow（bow は 1語 だけに しない）
+    expect(seg(1069)[5].say).toContain("Take a bow.");
   });
 
   it("字幕（subtitleEn）は say と おなじ（NOSUB の ほかは）", () => {
