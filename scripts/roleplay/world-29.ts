@@ -46,7 +46,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["I think 〇〇 are great pets because they're cute.", "〇〇 は かわいいから、すてきな ペットだと おもう。", "Oh, that's a nice choice!", "わあ、いい チョイス だね！"],
     ]),
     T("Here's my secret. I think cats are great pets, too, not just dogs! Ask me why!", "ひみつを おしえるね。いぬ だけじゃ なくて、ねこも すてきな ペットだと おもうの！ なぜか きいて みて！", [
-      ["Why do you think so?", "どうして そう おもうの？", "Because they sleep quietly next to me.", "わたしの となりで しずかに ねるから。"],
+      ["Why do you think so?", "どうして そう おもうの？", "Because they sleep quietly next to you.", "そばで しずかに ねるから。"],
       ["Really? Why do you think so?", "ほんと？ どうして そう おもうの？", "Yes! Because they sleep quietly on my bed.", "うん！ わたしの ベッドで しずかに ねるから。"],
     ]),
     T("Now tell me another reason about your animal. Why do you think so?", "こんどは きみが えらんだ どうぶつの りゆうを もう 1つ おしえて。どうして そう おもうの？", [

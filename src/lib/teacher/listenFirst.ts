@@ -157,10 +157,15 @@ export function speakTargetOf(seg: ListenSegment): string | undefined {
  * 「Your turn」で ない セグメント・黒板が 1つ・～ の ある ものだけ → undefined（いままでどおり）。
  */
 export function speakAltsOf(seg: ListenSegment): string[] | undefined {
-  if (seg.focus || !/\byour turn\b/i.test(`${seg.say} ${seg.subtitleEn ?? ""}`)) return undefined;
+  // ループ 202: phonics の「Your turn!」は「ぜんぶ よもう」（shut, shin, shot）→ えらぶ こたえに しない（repeat だけ）
+  if (seg.focus || seg.kind !== "repeat" || !/\byour turn\b/i.test(`${seg.say} ${seg.subtitleEn ?? ""}`)) return undefined;
   if (!speakTargetOf(seg)) return undefined;
   const items = (seg.slide?.items ?? []).filter(isSpeakableItem).slice(0, 3).map(itemSpeech).filter((s) => LATIN.test(s));
-  return items.length >= 2 ? items.map(withStop) : undefined;
+  if (items.length < 2) return undefined;
+  // ループ 202: 先生の しつもん（How are you?）を くりかえす だけで いえた に しない。ぜんぶ しつもん なら（たずねる れんしゅう）そのまま
+  const answers = items.filter((s) => !/\?\s*$/.test(s));
+  const pool = answers.length > 0 && answers.length < items.length ? answers : items;
+  return pool.map(withStop);
 }
 
 const INTRO_KINDS =new Set<TeacherSegment["kind"]>(["words", "tpr", "expressions"]);

@@ -361,7 +361,7 @@ export const WORLD_20: LessonRolePlay[] = [
       ["It will be fun!", "たのしく なるよ！", "Yes! I can't wait!", "うん！ まちきれない！"],
       ["It will be delicious!", "おいしく なるよ！", "Yes! I'm hungry already!", "うん！ もう おなかが すいた！"],
     ]),
-    T("After we make lanterns, what are we going to do?", "ランタンを つくった あとは なにを するの？", [
+    T("After lunch, what are we going to do?", "おひるの あとは なにを するの？", [
       ["We're going to make lanterns.", "ランタンを つくるよ。", "Lanterns! For the festival!", "ランタン！ おまつりに つかうんだね！"],
       ["We're going to make lanterns for the festival.", "おまつりの ランタンを つくるよ。", "Yes! It will be fun!", "うん！ たのしく なるね！"],
     ]),

@@ -781,8 +781,8 @@
           },
           {
             "speaker": "Riko",
-            "en": "Because they sleep quietly next to me.",
-            "ja": "わたしの となりで しずかに ねて くれるから。"
+            "en": "Because they sleep quietly next to you.",
+            "ja": "そばで しずかに ねて くれるから。"
           },
           {
             "speaker": "Ms. Emma",
@@ -892,8 +892,8 @@
                   "en": "Why do you think so?",
                   "ja": "どうして そう おもうの？",
                   "reply": {
-                    "en": "Because they sleep quietly next to me.",
-                    "ja": "わたしの となりで しずかに ねるから。"
+                    "en": "Because they sleep quietly next to you.",
+                    "ja": "そばで しずかに ねるから。"
                   }
                 },
                 {
@@ -1069,16 +1069,16 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Riko says, I think cats are great pets because they're calm. Birimo asks, Why do you think so, Riko? Riko says, Because they sleep quietly next to me.",
-            "subtitleJa": "リコちゃん「わたしは ねこが すてきな ペットだと おもう。おちついて いるから。」 ビリモ「どうして そう おもうの、リコ？」 リコちゃん「わたしの となりで しずかに ねて くれるから。」",
-            "subtitleEn": "Riko says, I think cats are great pets because they're calm. Birimo asks, Why do you think so, Riko? Riko says, Because they sleep quietly next to me.",
+            "say": "Riko says, I think cats are great pets because they're calm. Birimo asks, Why do you think so, Riko? Riko says, Because they sleep quietly next to you.",
+            "subtitleJa": "リコちゃん「わたしは ねこが すてきな ペットだと おもう。おちついて いるから。」 ビリモ「どうして そう おもうの、リコ？」 リコちゃん「そばで しずかに ねて くれるから。」",
+            "subtitleEn": "Riko says, I think cats are great pets because they're calm. Birimo asks, Why do you think so, Riko? Riko says, Because they sleep quietly next to you.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
               "items": [
                 "I think cats are great pets because they're calm.",
                 "Why do you think so, Riko?",
-                "Because they sleep quietly next to me."
+                "Because they sleep quietly next to you."
               ],
               "emoji": "🐈"
             }

@@ -107,10 +107,12 @@ describe("ループ 201: Your turn の えらぶ こたえ", () => {
     for (let n = 1; n <= 1200; n++) for (const s of buildTeacherTimeline(lesson(n)).segments) if (s.speakAlts) {
       count++;
       expect(s.speakTarget, `L${n}`).toBeTruthy();
-      expect(s.speakAlts.length, `L${n}`).toBeGreaterThanOrEqual(2);
+      // ループ 202: しつもん ＋ こたえ の 黒板は こたえ だけ（1つ でも よい）
+      expect(s.speakAlts.length, `L${n}`).toBeGreaterThanOrEqual(1);
     }
     expect(count).toBeGreaterThan(20);
-    // Your turn の 黒板 2〜3 文（Q ＋ こたえ・えらぶ こたえ）: こたえ 1つ でも いえた で よい
-    expect(count).toBeLessThan(1500);
+    // Your turn の 黒板 2〜3 文（Q ＋ こたえ・えらぶ こたえ）: こたえ 1つ でも いえた で よい。
+    // ループ 202: phonics の「ぜんぶ よもう」（約 1,050）は ふくまない → repeat の 約 120 だけ
+    expect(count).toBeLessThan(200);
   }, 120_000);
 });

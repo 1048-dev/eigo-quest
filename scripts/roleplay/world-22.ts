@@ -417,7 +417,7 @@ export const WORLD_22: LessonRolePlay[] = [
       ["In a cave on the mountain.", "やまの どうくつの なか。", "Yes! He stayed there for many days.", "そう！ なんにちも そこに いたの。"],
     ]),
     T("Later, Lulu was cold. What did Ember do?", "その あと、ルルが さむがったの。エンバーは どう した？", [
-      ["Lulu was cold, so he made a fire.", "ルルが さむかった。だから、ひを おこしたの。", "Yes! So kind!", "そう！ やさしいね！"],
+      ["Lulu was cold, so Ember made a fire.", "ルルが さむかった。だから、エンバーが ひを おこしたの。", "Yes! So kind!", "そう！ やさしいね！"],
       ["He made a fire because she was cold.", "ルルが さむかったから、ひを おこしたの。", "Right! He was so kind to her!", "そのとおり！ ルルに とても やさしかったね！"],
     ]),
     T("Now tell me about you! When you're hungry, what do you do?", "こんどは きみの こと おしえて！ おなかが すいた とき、どう する？", [
