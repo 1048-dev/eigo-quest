@@ -5488,3 +5488,37 @@ BACKLOG の ループ 175 の 表の とおり。どうぐ: scripts/loop175-cont
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+## 改善ループ 189（2026-12-24）— 日本語と 英語の いみの ずれ（L1129・L596）・ランダム 25 レッスン（L538／L465／L537／L539 クイズの 黒板・L934 フェン・L288・L88・ロールプレイ L341／L377／L415）（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.21 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa189-rules.md`）
+- A: ループ 188 の 差分 ＋ のこり（`.tmp/qa189a`）→ 188 の 差分は きれい・1年の subtitleEn に いわない 英語 305 こ は timeline.ts が つくる かたち → 0 ops。
+- B: ランダム 25 レッスン（17,52,88,133,176,219,251,288,341,377,415,462,497,538,586,627,668,744,779,851,893,934,976,1062,1121・`.tmp/qa189b`）→ 14 ops ＋ ロールプレイ 6（L893 は ループ 186 の きまりで いれない）。
+- C: あたらしい みかた **日本語と 英語の いみの ずれ**（`.tmp/qa189c/scan*.mjs`・ヒット 約 7,000 ＋ 330 文を 目で）→ ほんもの 2（L1129・L596）・字幕／ja だけ。くりかえさない。
+- じぶんで: B の 気づき から クイズの 黒板が こたえの かたち だけ の L465・L537・L539 を たした（L470・L477・L467 は もんだい なし）。
+- 上位 10 と なおし かたは BACKLOG の ループ 189。
+
+### なおした こと
+- ないよう: `scripts/loop189-content.mjs`（OPS_RANDOM・OPS_JA・RP_OPS・2かい うごかしても おなじ・`.tmp/build189.mjs` で つくる）→ 22 かえた → `npm run roleplay:merge -- 12`・`-- 13`・`-- 14`・`npm run stickers:index`・`npm run phrasebook:doc`。L415 の のこりの「どうして けんこうなの？」も からだに いい に。
+- tests: `tests/loop189.test.ts`（6）。src の かえは なし。
+
+声: `node scripts/disk-guard.mjs --min 60 -- npm run tts:generate -- --reserve 20000` で **9 文**（character-cost 395・--quota-used は つかって いない）。のこり 約 **99,514**。loop24-voice-audit: 86,695 こ・よめない 0。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+
+### ディスク
+- 1かいめの tts:generate（--min 150）は あき 202 MB → 54 MB で disk-guard が とめた（つくった 文 0）。けした もの: `.tmp/check-all/smoke`・`.tmp/check-all/cross-browser`（check:all の スクリーンショット・つぎの check:all で また できる・約 53 MB）・`.tmp/cf-recs.json`（18 MB・まえの ループの メモ）→ 280 MB。2かいめは いちばん 少ない とき 279 MB。.data/tts・public/tts は さわって いない。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt105.mjs`）: **4 shard ぜんぶ PASS・304 ファイル・5,545 こ**。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜189 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜189）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 189「のこした」（🔊 しるし 57 こ・場面の 黒板が 声より ながい 約 1,659・ワークブック PDF の かな版・字幕で おなじ 文が 2かい）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
