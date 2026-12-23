@@ -12,6 +12,7 @@ import { execFileSync } from "node:child_process";
 import { describe, expect, it } from "vitest";
 import { getLesson } from "@/lib/curriculum";
 import { unknownSlideItems } from "@/lib/teacher/timing";
+// @ts-expect-error -- .mjs の スクリプト（型 なし）
 import { OPS } from "../scripts/loop170-content.mjs";
 
 const lesson = (n: number) => getLesson(n)!;
@@ -36,7 +37,7 @@ describe("ループ 170", () => {
   });
 
   it("どの 黒板も unknownSlideItems に とおる", () => {
-    for (const n of new Set(OPS.map(([n]) => n as number))) expect(unknownSlideItems(lesson(n)), `L${n}`).toEqual([]);
+    for (const n of new Set((OPS as [number][]).map(([n]) => n))) expect(unknownSlideItems(lesson(n)), `L${n}`).toEqual([]);
   });
 
   it("L1132: Your turn の 黒板に つぎの クイズの こたえが ない", () => {
