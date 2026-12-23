@@ -5295,3 +5295,34 @@ BACKLOG の ループ 175 の 表の とおり。どうぐ: scripts/loop175-cont
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。
+
+## 改善ループ 183（2026-12-23）— 3年の こたえ のこり 20・4年の こたえ 30（先生が こたえの 文を いう）・だれの ことばか わからない（L1001・L1169）・黒板に あるのに 先生が いわない 11 レッスン・L1153 クイズの 文・L97／L1073 ロールプレイ・字幕の くりかえし（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: **約 0.48〜0.5 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- A: 3年の こたえ L511〜599（`.tmp/qa183a`・`node .tmp/qa176a/scan.mjs 511 600`）→ 20 なおす・こたえの キーの まちがい 0。
+- B: 4年の こたえ L601〜800（`.tmp/qa183b`）→ 75 ヒット・30 なおす・16 は まちがいの ヒット・42 は 境め（黒板に Q ― A の 長い 行）で のこす・キーの まちがい 0。
+- C: ランダム 25 レッスン（6,26,58,77,118,134,190,233,268,316,349,392,437,525,572,648,711,736,779,858,921,953,1001,1105,1169）＋ ループ 182 の のこり（L97・L1073 ロールプレイ・L1153 s17）→ 15。
+- 上位 10 と なおし かたは BACKLOG の ループ 183。
+
+### なおした こと
+- ないよう: `scripts/loop183-content.mjs`（OPS_GRADE3・OPS_GRADE4・OPS_RANDOM・RP_OPS・2かい うごかしても おなじ・`.tmp/build183.mjs` で つくる）→ `npm run roleplay:merge -- 4`・`-- 36`・`npm run stickers:index`・`npm run phrasebook:doc`。
+- テストで みつけて なおした: 4年の 字幕の 3年の 漢字（番号・寒・飲 は readings.json に ない）→ かな（L604・L697・L796・L800）。L97 の goalJa と さいごの「ハルくんと おはなし」→ ビリモ（run19 の テスト）。loop159（L718 s19 黒板）・loop175（L1153 s18）の `to` を あたらしい 文に あわせた（dry 0）。
+- src の かえは なし。tests: `tests/loop183.test.ts`（8）。
+
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **72 文 ＋ 1 文**（character-cost 約 4,000・--quota-used は つかって いない・ディスク いちばん 少ない とき 485 MB）。のこり 約 **114,500**。loop24-voice-audit: 86,696 こ・よめない 0。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（tests こみ）。vitest（`.tmp/vt105.mjs`）1かいめ: 5 つ FAIL（loop146 漢字 4・run19 L97 goalJa・loop159／175／176 の dry）→ なおして 2かいめ **4 shard ぜんぶ PASS・298 ファイル・5,512 こ**（shard 3 の 0xC0000005 は こんかい でなかった）。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜183 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜183）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 183「のこした」（4年の 黒板 42・L605・L660・L514 s19・ワークブック PDF の かな版）。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
