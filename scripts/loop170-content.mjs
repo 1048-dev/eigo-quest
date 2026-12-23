@@ -51,7 +51,7 @@ export const OPS = [
   B(592, 19, ["Yesterday, he ate five banana pancakes."]),
   B(659, 19, ["He was scared."]),
   // 4. こたえの 黒板に こたえが ない（ごほうびの 文・話の 文）
-  B(341, 19, ["Seven is a time."]),
+  B(341, 19, ["I get up at seven."]), // ループ 184: こたえの 文に あわせた
   B(386, 18, ["Does she work?"]),
   B(990, 19, ["Know it, prepare for it, and help each other."]), // ループ 171: 先生の いう 文に
   B(864, 19, ["It comes in five colors.", "We can count the colors, so it's a fact."]), // ループ 178
