@@ -3185,14 +3185,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Good researchers ask that. And look, the Lamp of Knowledge glows. Our first pearl! Hooray!",
-            "subtitleJa": "こたえは A！ いい けんきゅうしゃは そう きくんだよ。そして 見て、ちしきの ランプが ひかる。1つめの しんじゅ！ やったー！",
-            "subtitleEn": "It's A! Good researchers ask that. And look, the Lamp of Knowledge glows. Our first pearl! Hooray!",
+            "say": "It's A! Where did you find that? Good researchers ask that. And look, the Lamp of Knowledge glows. Our first pearl! Hooray!",
+            "subtitleJa": "こたえは A！「どこで しったの？」 いい けんきゅうしゃは そう きくんだよ。そして 見て、ちしきの ランプが ひかる。1つめの しんじゅ！ やったー！",
+            "subtitleEn": "It's A! Where did you find that? Good researchers ask that. And look, the Lamp of Knowledge glows. Our first pearl! Hooray!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "A glowing pearl! That's our first pearl!"
+                "Where did you find that?",
+                "Our first pearl!"
               ],
               "emoji": "🎉"
             }
@@ -6414,7 +6415,7 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "It's the second pearl! Well done, researchers!"
+                "First at the start, finally at the end."
               ],
               "emoji": "🎉"
             }

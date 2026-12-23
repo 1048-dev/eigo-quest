@@ -255,7 +255,7 @@ id: `praise`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1338 / 805 / 689 / 652 / 380 |  |  |
-| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 213 / 155 / 134 / 252 / 101 |  |  |
+| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 213 / 155 / 134 / 252 / 100 |  |  |
 | You said "～" so clearly! | 1+ | - | 0 / 0 / 0 / 0 / 0 |  | Praise the specific thing. |
 
 **Avoid**
@@ -306,7 +306,7 @@ id: `classroom`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 122 / 125 / 90 / 88 / 57 |  |  |
-| Can you ～? | 1+ | L9 | 158 / 209 / 345 / 165 / 145 |  | Softer than Please + verb (style guide §4). |
+| Can you ～? | 1+ | L9 | 158 / 209 / 345 / 165 / 144 |  | Softer than Please + verb (style guide §4). |
 
 **Avoid**
 
@@ -409,7 +409,7 @@ id: `agree`
 | Me neither. | 2+ | L368 | 0 / 40 / 7 / 2 / 3 | ✓ | After a negative sentence. |
 | I think so, too. / I don't think so. | 2+ | L400 | 0 / 62 / 8 / 23 / 3 | ✓ | L528. |
 | I agree. / I disagree. / I don't agree. | 3+ | L729 | 0 / 0 / 34 / 169 / 49 | ✓ |  |
-| I see your point, but ～. | 3+ | L823 | 0 / 0 / 32 / 283 / 29 | ✓ |  |
+| I see your point, but ～. | 3+ | L823 | 0 / 0 / 32 / 286 / 29 | ✓ |  |
 
 **Avoid**
 
@@ -439,7 +439,7 @@ id: `asking`
 | Could you ～? | 1+ | L321 | 13 / 1 / 136 / 262 / 25 |  | Polite request (L328 Could you speak more slowly?). |
 | May I ～? | 2+ | L554 | 0 / 46 / 74 / 24 / 0 | ✓ | Asking permission (school textbook). |
 | Could I have ～? | 4+ | L996 | 0 / 0 / 0 / 78 / 8 | ✓ |  |
-| Would you mind ～ing? ― Not at all. | 4+ | L1002 | 0 / 0 / 0 / 112 / 0 | ✓ | L1002. |
+| Would you mind ～ing? ― Not at all. | 4+ | L1002 | 0 / 0 / 0 / 111 / 0 | ✓ | L1002. |
 
 **Avoid**
 
@@ -506,7 +506,7 @@ id: `offering`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Would you like ～? | 2+ | L407 | 0 / 172 / 25 / 50 / 18 | ✓ |  |
+| Would you like ～? | 2+ | L407 | 0 / 171 / 25 / 50 / 18 | ✓ |  |
 | No, thanks. | 1+ | L36 | 1 / 0 / 1 / 0 / 1 |  |  |
 
 ## Giving opinions and reasons（いけん・りゆう）

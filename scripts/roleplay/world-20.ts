@@ -642,7 +642,7 @@ export const WORLD_20: LessonRolePlay[] = [
     ]),
     T("Look at this photo of me! What do you think?", "ぼくの しゃしんを みて！ どう おもう？", [
       ["Ha ha! This photo makes me smile!", "あはは！ この しゃしんを みると えがおに なる！", "Me too! There's banana on my face!", "ぼくも！ かおに バナナが ついてる！"],
-      ["You look so happy!", "すごく たのしそう！", "I was! I had five pancakes!", "たのしかったよ！ パンケーキを 5まい たべたんだ！"],
+      ["You look so happy!", "すごく たのしそう！", "I was! I ate so many bananas!", "たのしかったよ！ バナナを いっぱい たべたんだ！"],
     ]),
   ], ["Our album is full of happy memories!", "ぼくたちの アルバムは たのしい おもいでで いっぱい！"]),
 

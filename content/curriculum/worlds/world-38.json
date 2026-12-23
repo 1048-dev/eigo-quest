@@ -3350,14 +3350,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! A mix of feelings, like a mix of weather. And red is back in the rainbow. Hooray!",
-            "subtitleJa": "こたえは A！ いろんな 天気が まざる ように、気持ちも まざるんだね。そして にじに 赤が もどったよ。ばんざい！",
-            "subtitleEn": "It's A! A mix of feelings, like a mix of weather. And red is back in the rainbow. Hooray!",
+            "say": "It's A! Cloudy with some sunshine. A mix of feelings, like a mix of weather. And red is back in the rainbow. Hooray!",
+            "subtitleJa": "こたえは A！ くもり ときどき はれ。いろんな 天気が まざる ように、気持ちも まざるんだね。そして にじに 赤が もどったよ。ばんざい！",
+            "subtitleEn": "It's A! Cloudy with some sunshine. A mix of feelings, like a mix of weather. And red is back in the rainbow. Hooray!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Look! The red stripe came back! ― Red returned to the rainbow!"
+                "Cloudy with some sunshine.",
+                "A mix of feelings, like a mix of weather."
               ],
               "emoji": "🎉"
             }
@@ -6749,14 +6750,15 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! And look! Orange returned to the rainbow! We learned to listen with our hearts.",
-            "subtitleJa": "こたえは B！ そして 見て！ にじに オレンジが もどった！ こころで きく ことを 学んだね。",
-            "subtitleEn": "It's B! And look! Orange returned to the rainbow! We learned to listen with our hearts.",
+            "say": "It's B! Let them finish. And look! Orange returned to the rainbow! We learned to listen with our hearts.",
+            "subtitleJa": "こたえは B！ さいごまで きこう。そして 見て！ にじに オレンジが もどった！ こころで きく ことを 学んだね。",
+            "subtitleEn": "It's B! Let them finish. And look! Orange returned to the rainbow! We learned to listen with our hearts.",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Orange returned to the rainbow! Biscuit, you helped too, with your muddy paws!"
+                "Let them finish.",
+                "We learned to listen with our hearts."
               ],
               "emoji": "🌈"
             }
@@ -17271,7 +17273,7 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "Do you have butterflies in your stomach? ― Yes, I'm so nervous!"
+                "I have butterflies in my stomach before a test, or a show."
               ],
               "emoji": "🎤"
             },
