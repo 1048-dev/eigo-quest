@@ -173,7 +173,7 @@ id: `goodbye`
 |---|---|---|---|---|---|
 | Bye-bye! | 1–2 | L2 | 258 / 194 / 0 / 0 / 0 | ✓ auto-fix | Warm with 6–8-year-olds. From Stage 3 it sounds babyish from a teacher: use See you! / Bye! |
 | See you next time! / See you tomorrow! / See you later! / See you soon! | 1+ | L2 | 153 / 56 / 53 / 24 / 2 |  |  |
-| Bye for now! / Take care! / Have a nice day! | 1+ | L1 | 84 / 42 / 73 / 4 / 6 |  |  |
+| Bye for now! / Take care! / Have a nice day! | 1+ | L1 | 84 / 41 / 73 / 4 / 6 |  |  |
 | Good night! | 1+ | L102 | 90 / 62 / 39 / 0 / 1 |  | Only when going to bed or leaving at night. |
 
 **Avoid**
@@ -254,7 +254,7 @@ id: `praise`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1338 / 805 / 689 / 646 / 380 |  |  |
+| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1338 / 801 / 689 / 646 / 380 |  |  |
 | You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 213 / 155 / 134 / 251 / 100 |  |  |
 | You said "～" so clearly! | 1+ | - | 0 / 0 / 0 / 0 / 0 |  | Praise the specific thing. |
 
@@ -305,7 +305,7 @@ id: `classroom`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 122 / 125 / 90 / 88 / 57 |  |  |
+| Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 122 / 125 / 90 / 91 / 57 |  |  |
 | Can you ～? | 1+ | L9 | 158 / 209 / 344 / 165 / 142 |  | Softer than Please + verb (style guide §4). |
 
 **Avoid**
@@ -526,7 +526,7 @@ id: `opinion`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | ～ because ～. | 1+ | L312 | 187 / 293 / 454 / 797 / 741 |  | Simple reasons (I like dogs because they're cute.). |
-| I think ～. | 2+ | L386 | 0 / 388 / 386 / 834 / 274 | ✓ |  |
+| I think ～. | 2+ | L386 | 0 / 390 / 386 / 838 / 274 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 42 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 43 / 143 / 26 |  | Ms. Emma asks it from Stage 1. |
 | What's your opinion? | 3+ | L822 | 0 / 0 / 17 / 4 / 9 |  | L822. |

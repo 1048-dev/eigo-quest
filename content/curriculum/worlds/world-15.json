@@ -612,9 +612,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! For right now, use is plus ing. You caught that answer just like Kiko caught the hat. Super!",
-            "subtitleJa": "こたえは B！ いま の ことは is と ing。キコちゃんが ぼうしを つかまえたみたいに、こたえを つかまえたね。すごい！",
-            "subtitleEn": "It's B! For right now, use is plus ing. You caught that answer just like Kiko caught the hat. Super!",
+            "say": "It's B! The wind is blowing. For right now, use is plus ing. You caught that answer just like Kiko caught the hat!",
+            "subtitleJa": "こたえは B！「かぜが ふいて います。」 いま の ことは is と ing。キコちゃんが ぼうしを つかまえたみたいに、こたえを つかまえたね！",
+            "subtitleEn": "It's B! The wind is blowing. For right now, use is plus ing. You caught that answer just like Kiko caught the hat!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -3844,14 +3844,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Three sheep, so are. Fun fact: one sheep, two sheep, the word doesn't change. Baa! Great job!",
-            "subtitleJa": "こたえは A！ 3びき だから are。まめちしき、ひつじは 1ぴきでも 2ひきでも sheep の まま。メェー！ よく できました！",
-            "subtitleEn": "It's A! Three sheep, so are. Fun fact: one sheep, two sheep, the word doesn't change. Baa! Great job!",
+            "say": "It's A! The sheep are napping. Three sheep, so are. One sheep, two sheep, the word doesn't change. Baa! Great job!",
+            "subtitleJa": "こたえは A！「ひつじたちは ひるねして います。」 3びき だから are。ひつじは 1ぴきでも 2ひきでも sheep の まま。メェー！ よく できました！",
+            "subtitleEn": "It's A! The sheep are napping. Three sheep, so are. One sheep, two sheep, the word doesn't change. Baa! Great job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "And the sheep are napping under the tree."
+                "The sheep are napping."
               ],
               "emoji": "🐑"
             }
@@ -4481,14 +4481,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Behind the rock. Only the ears peek out. I found you, little rabbit. Great eyes!",
-            "subtitleJa": "こたえは B！ いわの うしろ。みみだけ ひょっこり。みつけたよ、うさぎさん。よく みてたね！",
-            "subtitleEn": "It's B! Behind the rock. Only the ears peek out. I found you, little rabbit. Great eyes!",
+            "say": "It's B! It's behind the rock. Only the ears peek out. I found you, little rabbit. Great eyes!",
+            "subtitleJa": "こたえは B！「いわの うしろに いるよ。」 みみだけ ひょっこり。みつけたよ、うさぎさん。よく みてたね！",
+            "subtitleEn": "It's B! It's behind the rock. Only the ears peek out. I found you, little rabbit. Great eyes!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "The rabbit is behind the rock."
+                "It's behind the rock."
               ],
               "emoji": "🐰"
             }
@@ -4910,9 +4910,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Haru says, It's sitting between the big tree and the small tree. Birimo says, Now it's flapping its wings. Where is the bird now? It's in its nest. Look, three eggs!",
-            "subtitleJa": "ハルくん「大きい 木と 小さい 木の あいだに とまってる。」 ビリモ「はねを ぱたぱた してる。とりは いま どこ？」 すの なかよ。みて、たまごが 3つ！",
-            "subtitleEn": "Haru says, It's sitting between the big tree and the small tree. Birimo says, Now it's flapping its wings. Where is the bird now? It's in its nest. Look, three eggs!",
+            "say": "Haru says, It's sitting between the big tree and the small tree. Birimo says, Oh! Now it's flapping its wings. Where is the bird now? I say, It's in its nest. Look, three eggs!",
+            "subtitleJa": "ハルくん「大きい 木と 小さい 木の あいだに とまってる。」 ビリモ「あっ！ はねを ぱたぱた してる。とりは いま どこ？」 わたし「すの なかよ。みて、たまごが 3つ！」",
+            "subtitleEn": "Haru says, It's sitting between the big tree and the small tree. Birimo says, Oh! Now it's flapping its wings. Where is the bird now? I say, It's in its nest. Look, three eggs!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -8146,9 +8146,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Birimo jumps up and down. Don't give up! Look, it's downhill now! Haru calls, You're almost there! I can see the finish line! And Riko crosses it. She did it!",
-            "subtitleJa": "ビリモが ぴょんぴょん。「あきらめないで！ ほら、ここから くだりざか！」 ハルくん「もう すこし！ ゴールが みえる！」 そして リコちゃんが ゴール。やったね！",
-            "subtitleEn": "Birimo jumps up and down. Don't give up! Look, it's downhill now! Haru calls, You're almost there! I can see the finish line! And Riko crosses it. She did it!",
+            "say": "Birimo jumps up and down. Don't give up! Look, it's downhill now! Haru calls, You're almost there! I can see the finish line! And Riko crosses it. She did it! Riko, you did it! We're proud of you!",
+            "subtitleJa": "ビリモが ぴょんぴょん。「あきらめないで！ ほら、ここから くだりざか！」 ハルくん「もう すこし！ ゴールが みえる！」 そして リコちゃんが ゴール。やったね！「リコちゃん、やったね！ みんな ほこらしいよ！」",
+            "subtitleEn": "Birimo jumps up and down. Don't give up! Look, it's downhill now! Haru calls, You're almost there! I can see the finish line! And Riko crosses it. She did it! Riko, you did it! We're proud of you!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -14767,9 +14767,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Many flowers, so are. You're growing, too, my friends. Awesome!",
-            "subtitleJa": "こたえは B！ はなが たくさん だから are。みんなも ぐんぐん そだってるね。さいこう！",
-            "subtitleEn": "It's B! Many flowers, so are. You're growing, too, my friends. Awesome!",
+            "say": "It's B! The sunflowers are growing tall. Many flowers, so are. You're growing, too, my friends. Awesome!",
+            "subtitleJa": "こたえは B！「ひまわりが ぐんぐん のびて います。」 はなが たくさん だから are。みんなも ぐんぐん そだってるね。さいこう！",
+            "subtitleEn": "It's B! The sunflowers are growing tall. Many flowers, so are. You're growing, too, my friends. Awesome!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -16095,14 +16095,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! I'm writing. I am plus ing. Your diary is going to be wonderful!",
-            "subtitleJa": "こたえは B！ I'm writing。I am ＋ ing だね。あなたの にっき、きっと すてきに なるよ！",
-            "subtitleEn": "It's B! I'm writing. I am plus ing. Your diary is going to be wonderful!",
+            "say": "It's B! Today, I'm writing my diary. I am plus ing. Your diary is going to be wonderful!",
+            "subtitleJa": "こたえは B！「きょう、にっきを かいて います。」 I am ＋ ing だね。あなたの にっき、きっと すてきに なるよ！",
+            "subtitleEn": "It's B! Today, I'm writing my diary. I am plus ing. Your diary is going to be wonderful!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Today, I'm writing my diary in the tent."
+                "Today, I'm writing my diary."
               ],
               "emoji": "🎉"
             }
@@ -17374,14 +17374,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! In your hands, holding. On your body, wearing. Super detective!",
-            "subtitleJa": "こたえは B！ てに もつのは holding。からだに つけるのは wearing。すごい たんてい！",
-            "subtitleEn": "It's B! In your hands, holding. On your body, wearing. Super detective!",
+            "say": "It's B! He's holding a balloon. In your hands, holding. On your body, wearing. Super detective!",
+            "subtitleJa": "こたえは B！「ふうせんを もって います。」 てに もつのは holding。からだに つけるのは wearing。すごい たんてい！",
+            "subtitleEn": "It's B! He's holding a balloon. In your hands, holding. On your body, wearing. Super detective!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "He's holding ～."
+                "He's holding a balloon."
               ],
               "emoji": "🔍"
             }
