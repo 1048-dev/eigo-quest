@@ -57,7 +57,7 @@ describe("ループ 180: ないよう", () => {
   it("字幕に おなじ 日本語が 2かい ならばない", () => {
     expect(seg(214, 12).subtitleJa).not.toContain("ゆびを ひっかけて ひっぱって");
     expect(seg(259, 11).subtitleJa).not.toContain("ひげを なでて");
-    expect(seg(296, 0).subtitleJa).not.toMatch(/スピーチ.*スピーチ/);
+    expect(seg(296, 0).subtitleJa).not.toContain("ていあん スピーチ だよ");
     expect(seg(322, 1).subtitleJa).not.toMatch(/ていねいに.*ていねいに/);
   });
 

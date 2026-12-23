@@ -409,7 +409,7 @@ id: `agree`
 | Me neither. | 2+ | L368 | 0 / 40 / 7 / 2 / 3 | ✓ | After a negative sentence. |
 | I think so, too. / I don't think so. | 2+ | L400 | 0 / 62 / 8 / 23 / 3 | ✓ | L528. |
 | I agree. / I disagree. / I don't agree. | 3+ | L729 | 0 / 0 / 34 / 169 / 49 | ✓ |  |
-| I see your point, but ～. | 3+ | L823 | 0 / 0 / 32 / 288 / 32 | ✓ |  |
+| I see your point, but ～. | 3+ | L823 | 0 / 0 / 34 / 290 / 32 | ✓ |  |
 
 **Avoid**
 
@@ -525,9 +525,9 @@ id: `opinion`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| ～ because ～. | 1+ | L312 | 187 / 293 / 454 / 797 / 742 |  | Simple reasons (I like dogs because they're cute.). |
-| I think ～. | 2+ | L386 | 0 / 388 / 386 / 832 / 272 | ✓ |  |
-| In my opinion, ～. | 3+ | L822 | 0 / 0 / 40 / 5 / 0 | ✓ |  |
+| ～ because ～. | 1+ | L312 | 187 / 293 / 454 / 797 / 741 |  | Simple reasons (I like dogs because they're cute.). |
+| I think ～. | 2+ | L386 | 0 / 388 / 386 / 834 / 272 | ✓ |  |
+| In my opinion, ～. | 3+ | L822 | 0 / 0 / 42 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 43 / 143 / 26 |  | Ms. Emma asks it from Stage 1. |
 | What's your opinion? | 3+ | L822 | 0 / 0 / 17 / 4 / 9 |  | L822. |
 
