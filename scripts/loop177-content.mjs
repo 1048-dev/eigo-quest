@@ -88,7 +88,6 @@ export const OPS = [
   S(95, 7, "subtitleEn", "A, please. And T, please! / Here you are. / Thank you! C, A, T. Cat!"),
   [1166, "teacher.segments.10.subtitleJa", "In addition（ad・「di」・tion）、", "In addition、"],
   [658, "phonics.tipJa", "SEC・ond（よわい「ア」）", "second（ond は よわい「ア」）"],
-  B(658, 7, ["What's your favorite part?", "My favorite part is the storm. Kai is so adventurous!", "How many stars?", "Five stars, of course!"]),
   B(759, 10, ["worried", "worrying", "surprised", "surprising"]),
 ];
 

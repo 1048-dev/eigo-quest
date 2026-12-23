@@ -4,7 +4,7 @@ import { describe, expect, it, vi } from "vitest";
 import type { LearningItemDef } from "@/lib/domain/types";
 import type { LessonStep } from "@/lib/curriculum/questions";
 import { stepFirstWords } from "@/lib/speech/stepFirstWords";
-import { emmaSaysRounds } from "@/lib/curriculum/variety";
+import { emmaSaysRounds, findOrder } from "@/lib/curriculum/variety";
 
 const src = (f: string) => readFileSync(path.join(__dirname, "..", f), "utf8");
 const item = (id: string, text: string) => ({ id, text, ja: text, kind: "WORD" }) as unknown as LearningItemDef;
@@ -16,8 +16,8 @@ describe("改善ループ 22: つぎの ステップの さいしょの こと�
     const ids = ["a", "b", "c", "d"];
     expect(stepFirstWords({ kind: "flashcards", minutes: 4, itemIds: ids } as LessonStep, byIds, 1)).toEqual(["apple", "bear", "cat"]);
     expect(stepFirstWords({ kind: "flashcards", minutes: 4, itemIds: ids, game: "mystery" } as LessonStep, byIds, 1)).toEqual(["apple", "bear", "cat"]);
-    // えさがし: きく じゅんばんは 奇数ばんめ → 偶数ばんめ（FindPictures）
-    expect(stepFirstWords({ kind: "flashcards", minutes: 4, itemIds: ids, game: "find", findIds: ["a", "b", "c", "d"] } as LessonStep, byIds, 1)).toEqual(["bear", "dog", "apple"]);
+    // えさがし: きく じゅんばんは FindPictures と おなじ findOrder（改善ループ 177: まえは 奇数ばんめ → 偶数ばんめ）
+    expect(stepFirstWords({ kind: "flashcards", minutes: 4, itemIds: ids, game: "find", findIds: ["a", "b", "c", "d"] } as LessonStep, byIds, 1)).toEqual(findOrder(byIds(ids)).map((x) => x.text).slice(0, 3));
     expect(stepFirstWords({ kind: "tpr", minutes: 4, itemIds: ["c", "d"] } as LessonStep, byIds, 1)).toEqual(["cat", "dog"]);
     const es = stepFirstWords({ kind: "tpr", minutes: 4, itemIds: ids, game: "emma_says" } as LessonStep, byIds, 7);
     const want = [...new Set(emmaSaysRounds(ids, 7).map((r) => ITEMS.find((x) => x.id === r.id)!.text))].slice(0, 3);
