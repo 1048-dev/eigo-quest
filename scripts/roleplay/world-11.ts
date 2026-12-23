@@ -539,7 +539,7 @@ export const WORLD_11: LessonRolePlay[] = [
     ]),
     T("Now, I'm the teacher. Oh, how nice! Would you read your letter?", "こんどは わたしが せんせい。まあ、うれしい！ てがみを よんで くれる？", [
       ["Sure! Thank you for teaching us.", "はい！ おしえて くれて ありがとう ございます。", "That makes me so happy!", "とても うれしいわ！"],
-      ["Yes! Thank you for your kind words.", "はい！ やさしい ことばを ありがとう ございます。", "How sweet!", "なんて やさしいの！"],
+      ["Yes! Thank you for being so kind to us.", "はい！ いつも やさしく して くれて ありがとう ございます。", "How sweet!", "なんて やさしいの！"],
     ]),
     T("Now, my turn! Ask me to read my letter!", "つぎは わたしの ばん！ てがみを よんでって いって！", [
       ["Would you read your letter?", "てがみを よんで くれる？", "Sure! Thank you for teaching us. Your lessons were fun!", "はい！ おしえて くれて ありがとう ございます。じゅぎょうが たのしかったです！"],

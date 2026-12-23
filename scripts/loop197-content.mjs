@@ -32,7 +32,7 @@ export const OPS_LEFTOVER = [
   [763,"teacher.segments.19.slide.items",null,["…","Wait… what's that sound?"]],
   [765,"teacher.segments.9.say","The door is… locked! Long pause!","The door is… locked! said the bird. Long pause!"],
   [765,"teacher.segments.9.subtitleEn","The door is… locked! Long pause!","The door is… locked! said the bird. Long pause!"],
-  [765,"teacher.segments.9.subtitleJa","「ドアに… かぎが かかってる！」 ながい","「ドアに… かぎが かかってる！」と ことり。 ながい"],
+  [765,"teacher.segments.9.subtitleJa","「ドアに… かぎが かかってる！」 ながい","「ドアに… かぎが かかってる！」と ことり。ながい"],
   [539,"teacher.segments.18.say","Perfect! I think so, too!","Perfect! You've got it!"],
   [539,"teacher.segments.18.subtitleEn","Perfect! I think so, too!","Perfect! You've got it!"],
   [539,"teacher.segments.18.subtitleJa","かんぺき！ わたしも そう おもう！","かんぺき！ よく わかったね！"],

@@ -2595,8 +2595,8 @@
       },
       "tpr": [
         {
-          "en": "Walk down the gangway.",
-          "ja": "ふねから おりる はしを あるいて。",
+          "en": "Walk off the ship.",
+          "ja": "ふねから あるいて おりて。",
           "action": "ゆっくり しゃめんを おりる まね",
           "emoji": "🚶"
         },
@@ -3037,14 +3037,14 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Let's move! Walk down the gangway. Slowly, step by step. Now, shake hands with the harbor worker. Nice to meet you!",
-            "subtitleJa": "からだを うごかそう！ ふねから おりる はしを あるいて。ゆっくり、いっぽずつ。つぎは みなとの ひとと あくしゅして。はじめまして！",
-            "subtitleEn": "Let's move! Walk down the gangway. Slowly, step by step. Now, shake hands with the harbor worker. Nice to meet you!",
+            "say": "Let's move! Walk off the ship. Slowly, step by step. Now, shake hands with the harbor worker. Nice to meet you!",
+            "subtitleJa": "からだを うごかそう！ ふねから あるいて おりて。ゆっくり、いっぽずつ。つぎは みなとの ひとと あくしゅして。はじめまして！",
+            "subtitleEn": "Let's move! Walk off the ship. Slowly, step by step. Now, shake hands with the harbor worker. Nice to meet you!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
               "items": [
-                "Walk down the gangway.",
+                "Walk off the ship.",
                 "Shake hands."
               ],
               "emoji": "🤝"
@@ -3071,9 +3071,9 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Speed challenge! Smile! Shake hands! Take a picture! Walk down the gangway! Welcome, travelers!",
-            "subtitleJa": "スピード チャレンジ！ にっこり！ あくしゅ！ しゃしんを とって！ はしを あるいて おりて！ ようこそ、たびびとさん！",
-            "subtitleEn": "Speed challenge! Smile! Shake hands! Take a picture! Walk down the gangway! Welcome, travelers!",
+            "say": "Speed challenge! Smile! Shake hands! Take a picture! Walk off the ship! Welcome, travelers!",
+            "subtitleJa": "スピード チャレンジ！ にっこり！ あくしゅ！ しゃしんを とって！ ふねから あるいて おりて！ ようこそ、たびびとさん！",
+            "subtitleEn": "Speed challenge! Smile! Shake hands! Take a picture! Walk off the ship! Welcome, travelers!",
             "gesture": "mime",
             "slide": {
               "title": "Speed challenge",
@@ -3081,7 +3081,7 @@
                 "Smile!",
                 "Shake hands.",
                 "Take a picture.",
-                "Walk down the gangway."
+                "Walk off the ship."
               ],
               "emoji": "⚡"
             },
