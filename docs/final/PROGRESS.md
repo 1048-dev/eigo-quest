@@ -5077,3 +5077,34 @@ BACKLOG の ループ 175 の 表の とおり。どうぐ: scripts/loop175-cont
 
 ### ほか
 - けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
+
+## 改善ループ 176（2026-12-23）— 6年の こたえ 8・おたからの おしらせ 2かいめ・L912 やねに のぼる・L157 ハルは プリン・L741・L634 フォニックス・黒板 5・シール（いみ・え・かさなり）（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: **約 0.41〜0.65 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ごみ 0。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- A: ループ 175 の 差分 ＋ 175 の のこり（6年の こたえ 7）→ おたからの おしらせの 2かいめの 文（progressService.ts）が ふるい まま・こたえの 文を いわない こたえが 5年 78・6年 65 ある ことが わかった。
+- B: ランダム 25 レッスン（12,39,66,88,121,157,203,228,262,299,318,371,404,447,489,534,589,634,688,741,806,853,912,987,1117）→ L912 やねに のぼる・L157・L741・L634・黒板。
+- C: **あたらしい 見かた: シール 800 まい ぜんぶ** → いみの きれはし 6・え 2・かさなり（ワールドごとに リセット）・ながい めいれいの シール。
+- 上位 10 と なおし かたは BACKLOG の ループ 176。
+
+### なおした こと
+- `scripts/loop176-content.mjs`（RP_OPS・DEEP_OPS・OPS。2かい うごかしても おなじ）→ `npm run roleplay:merge -- 6`・`npm run stickers:index`・`npm run phrasebook:doc`。ループ 159 の スクリプトを うごかして L105／L318 の ことばの スライドの え を vocab に あわせた。
+- ループ 163・164 の L1156 の 値（スクリプトの to・tests/loop164）を あたらしい 文に あわせた（dry run 0 の ため）。
+- src: `src/lib/services/progressService.ts` alertMessage を「～ビリ！」に。`scripts/lib/stickerIndex.ts` ことばは ワールドを こえて おぼえる・めいれい だけの 回は みじかい ものから（183 まい かわった・ことば 535 → 613 しゅるい・30 いないの かさなり 31 → 19）。
+
+声: `node scripts/disk-guard.mjs --min 150 -- npm run tts:generate -- --reserve 20000` で **20 文**（character-cost 833・おなじ よみの 声 70 文は つかいまわし・--quota-used は つかって いない）。のこり 約 **127,200**。1200 / 1200 レッスン そろった まま。loop24-voice-audit: 86,693 こ・よめない 0。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（tests こみ）。vitest **291 ファイル・5,458 こ** ぜんぶ PASS（4 つに わけて・1かいめで）。scripts/loop*-content.mjs ぜんぶの --dry が 0（`.tmp/dry170.mjs`）。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜176 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜176）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。シールが 183 まい かわったので、ブラウザで シールちょうを 1かい 見る。
+- のこした こうほは BACKLOG の ループ 176「のこした」（こたえの 文を いわない 5年 78・6年 57 ほか）。
+
+### ほか
+- けした もの: なし（.tmp に 小さな スクリプトと サブエージェントの メモを ふやした だけ）。サーバー: 立てて いない（ビルド なし）。vitest・tts・voice-audit は ぜんぶ おわって いる。
