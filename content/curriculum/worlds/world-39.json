@@ -5899,9 +5899,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Ten people said no, so we don't say everyone. Careful and true. Great job!",
-            "subtitleJa": "こたえは B！ 10 人は いいえ だったから、「みんな」とは いわないね。ていねいで ただしい。よく できました！",
-            "subtitleEn": "It's B! Ten people said no, so we don't say everyone. Careful and true. Great job!",
+            "say": "It's B! It seems that more people are recycling. Ten people said no, so we don't say everyone. Careful and true. Great job!",
+            "subtitleJa": "こたえは B！「リサイクル する 人が ふえて いる みたい。」 10 人は いいえ だったから、「みんな」とは いわないね。ていねいで ただしい。よく できました！",
+            "subtitleEn": "It's B! It seems that more people are recycling. Ten people said no, so we don't say everyone. Careful and true. Great job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -7840,8 +7840,8 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Short, clear and kind. The reasons come next time. Great job!",
-            "subtitleJa": "こたえは B！ みじかく、はっきり、やさしく。りゆうは つぎの かいに いうよ。すばらしい！",
+            "say": "It's B! We believe that schools should have gardens. Short, clear and kind. The reasons come next time. Great job!",
+            "subtitleJa": "こたえは B！「わたしたちは、学校に はたけが あるべきだと 考えます。」 みじかく、はっきり、やさしく。りゆうは つぎの かいに いうよ。すばらしい！",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -7850,7 +7850,7 @@
               ],
               "emoji": "🎉"
             },
-            "subtitleEn": "It's B! Short, clear and kind. The reasons come next time. Great job!"
+            "subtitleEn": "It's B! We believe that schools should have gardens. Short, clear and kind. The reasons come next time. Great job!"
           },
           {
             "kind": "wrap",
@@ -10423,17 +10423,18 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Take what you need, and leave some for others. Sharing is only fair when everyone gets some. Excellent thinking!",
-            "subtitleJa": "こたえは B！ ひつような ぶんだけ とって、ほかの 人の ぶんも のこす。みんなに いきわたって こそ、フェアな わけあい。すばらしい かんがえ！",
+            "say": "It's B, no! It's not fair. Take what you need, and leave some for others. Sharing is only fair when everyone gets some. Excellent thinking!",
+            "subtitleJa": "こたえは B、ううん！ フェアじゃ ないね。ひつような ぶんだけ とって、ほかの 人の ぶんも のこす。みんなに いきわたって こそ、フェアな わけあい。すばらしい かんがえ！",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "no",
                 "Take what you need, and leave some for others."
               ],
               "emoji": "🎉"
             },
-            "subtitleEn": "It's B! Take what you need, and leave some for others. Sharing is only fair when everyone gets some. Excellent thinking!"
+            "subtitleEn": "It's B, no! It's not fair. Take what you need, and leave some for others. Sharing is only fair when everyone gets some. Excellent thinking!"
           },
           {
             "kind": "wrap",
@@ -14991,14 +14992,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Likely is careful, so people trust you. Super job!",
-            "subtitleJa": "こたえは A！ likely は いいきりすぎない から、しんよう して もらえるね。すごいよ！",
-            "subtitleEn": "It's A! Likely is careful, so people trust you. Super job!",
+            "say": "It's A! It will likely save food. Likely is careful, so people trust you. Super job!",
+            "subtitleJa": "こたえは A！「たぶん 食べものを すくえそう。」 likely は いいきりすぎない から、しんよう して もらえるね。すごいよ！",
+            "subtitleEn": "It's A! It will likely save food. Likely is careful, so people trust you. Super job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "likely"
+                "It will likely save food."
               ],
               "emoji": "🎉"
             }

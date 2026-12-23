@@ -87,8 +87,9 @@ export const OPS = [
   ...["say", "subtitleEn"].map((k) => [1156, `teacher.segments.17.${k}`, "A, yes. B, no. Take what you need, and leave some for others. Think!", "A, yes. B, no. Think!"]),
   [1156, "teacher.segments.17.subtitleJa", "B、ううん。ひつような ぶんだけ とって、ほかの 人の ぶんも のこす。かんがえて！", "B、ううん。かんがえて！"],
   [1156, "teacher.segments.17.slide.items", null, ["yes", "no"]],
-  ...["say", "subtitleEn"].map((k) => [1156, `teacher.segments.18.${k}`, "It's B! Sharing", "It's B! Take what you need, and leave some for others. Sharing"]),
-  [1156, "teacher.segments.18.subtitleJa", "こたえは B！ みんなに", "こたえは B！ ひつような ぶんだけ とって、ほかの 人の ぶんも のこす。みんなに"],
+  // ループ 176 で「It's B, no! It's not fair.」を たした（scripts/loop176-content.mjs）
+  ...["say", "subtitleEn"].map((k) => [1156, `teacher.segments.18.${k}`, null, "It's B, no! It's not fair. Take what you need, and leave some for others. Sharing is only fair when everyone gets some. Excellent thinking!"]),
+  [1156, "teacher.segments.18.subtitleJa", null, "こたえは B、ううん！ フェアじゃ ないね。ひつような ぶんだけ とって、ほかの 人の ぶんも のこす。みんなに いきわたって こそ、フェアな わけあい。すばらしい かんがえ！"],
   // 2. こたえの 黒板に こたえが ない
   [736, "teacher.segments.18.slide.items", null, ["It has keys, but it can't open a door.", "a piano", "a cat"]],
   [736, "teacher.segments.19.slide.items", null, ["A piano!"]],

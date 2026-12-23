@@ -588,7 +588,7 @@ export async function getOrCreateTreasureAlert(userId: string, now = new Date(),
 }
 
 // run20 D: 子どもに 出す 文なので どの 学年も かなで（domain/treasureAlert.ts と おなじ 文）
-const alertMessage = (n: number) => `きみ、すこし まえに やった Lesson ${n} の たんごを わすれかけてるみたいだぞ！いま クリアすると コイン2ばい！`;
+const alertMessage = (n: number) => `きみ、すこし まえに やった Lesson ${n} の たんごを わすれかけてるみたいビリ！いま クリアすると コイン2ばいビリ！`;
 
 /** 「あとで」。改善ループ 46: いちど ちょうせんして とどかなかった あと（ACCEPTED）も とじる（まえは その日 マップを ひらく たびに また 出た） */
 export async function dismissTreasureAlert(userId: string, alertId: string) {

@@ -4690,13 +4690,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B, opposites! Full of care, and without care. Great job!",
-            "subtitleJa": "こたえは B、はんたい！ 気を つける 気持ちで いっぱい と、気を つけない。すばらしい！",
-            "subtitleEn": "It's B, opposites! Full of care, and without care. Great job!",
+            "say": "It's B, they are opposites! Careful means full of care. Careless means without care. Great job!",
+            "subtitleJa": "こたえは B、はんたいの いみ！ careful は 気を つける 気持ちで いっぱい。careless は 気を つけない。すばらしい！",
+            "subtitleEn": "It's B, they are opposites! Careful means full of care. Careless means without care. Great job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "they are opposites",
                 "careful",
                 "careless"
               ],
@@ -14208,9 +14209,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! That's a big, warm thank-you full of gratitude. Wonderful!",
-            "subtitleJa": "こたえは B！ かんしゃの きもちが いっぱいの、大きくて あたたかい ありがとうだね。すばらしい！",
-            "subtitleEn": "It's B! That's a big, warm thank-you full of gratitude. Wonderful!",
+            "say": "It's B! I couldn't have done it without you. That's a big, warm thank-you full of gratitude. Wonderful!",
+            "subtitleJa": "こたえは B！「きみが いなかったら、できなかったよ。」 かんしゃの きもちが いっぱいの、大きくて あたたかい ありがとうだね。すばらしい！",
+            "subtitleEn": "It's B! I couldn't have done it without you. That's a big, warm thank-you full of gratitude. Wonderful!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -17587,14 +17588,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! A big reaction and a follow-up question. Now that's free talk!",
-            "subtitleJa": "こたえは B！ 大きな リアクションと つづきの しつもん。これぞ フリートーク！",
-            "subtitleEn": "It's B! A big reaction and a follow-up question. Now that's free talk!",
+            "say": "It's B! No way! What did it taste like? A big reaction and a follow-up question. Now that's free talk!",
+            "subtitleJa": "こたえは B！「うそでしょ！ どんな あじ だった？」 大きな リアクションと つづきの しつもん。これぞ フリートーク！",
+            "subtitleEn": "It's B! No way! What did it taste like? A big reaction and a follow-up question. Now that's free talk!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "No way! Strawberry soup? What did it taste like?"
+                "No way! What did it taste like?"
               ],
               "emoji": "🎉"
             }

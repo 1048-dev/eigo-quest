@@ -88,7 +88,7 @@ export const OPS = [
   ...["say", "subtitleEn"].map((k) => [1134, `teacher.segments.19.${k}`, "It's A! The big title", "It's A! A quote is the exact words someone said. The big title"]),
   [1134, "teacher.segments.19.subtitleJa", "こたえは A！ 大きな", "こたえは A！ quote は だれかが いった ことば そのまま。大きな"],
   [1134, "teacher.segments.19.slide.items", null, ["A quote is the exact words someone said."]],
-  [1156, "teacher.segments.18.slide.items", null, ["Take what you need, and leave some for others."]],
+  [1156, "teacher.segments.18.slide.items", null, ["no", "Take what you need, and leave some for others."]], // ループ 176 で "no" を たした
   // 10. ループ 163 の 黒板の「Birimo.」の 「.」
   [591, "teacher.segments.18.slide.items.1", null, "Birimo"],
   [620, "teacher.segments.18.slide.items.0", null, "Birimo"],

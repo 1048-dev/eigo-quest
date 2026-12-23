@@ -132,8 +132,8 @@ export const WORLD_06: LessonRolePlay[] = [
       ["I want 〇〇.", "〇〇 が ほしい。", "Yum! Good choice!", "おいしそう！ いいね！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいて！", [
-      ["What do you want?", "なにが ほしい？", "I want ice cream! Strawberry ice cream!", "アイスクリームが ほしい！ いちごの アイス！"],
-      ["What do you want, Haru?", "ハル、なにが ほしい？", "Hmm... I want jelly! Orange jelly!", "うーん… ゼリーが ほしい！ オレンジゼリー！"],
+      ["What do you want?", "なにが ほしい？", "I want pudding! Pudding is my favorite!", "プリンが ほしい！ プリン だいすき！"],
+      ["What do you want, Haru?", "ハル、なにが ほしい？", "Hmm... I want pudding! With caramel!", "うーん… プリンが ほしい！ カラメルつき！"],
     ]),
     T("How many desserts? One or two?", "デザートは いくつ？ 1つ？ 2つ？", [
       ["Just one, please.", "1つだけ ください。", "OK! Just one!", "わかった！ 1つだけね！"],

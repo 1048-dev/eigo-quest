@@ -7219,10 +7219,10 @@
       },
       "tpr": [
         {
-          "en": "Climb onto the roof quietly.",
-          "ja": "そっと やねに のぼって。",
+          "en": "Pretend to climb a ladder.",
+          "ja": "はしごを のぼる まねを して。",
           "action": "はしごを のぼる まねを して、しずかに すわる",
-          "emoji": "🏠"
+          "emoji": "🪜"
         },
         {
           "en": "Look through your telescope.",
@@ -7658,14 +7658,14 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Let's move! Climb onto the roof quietly. Shh! Hand, foot, hand, foot. Now roll a paper tube. Roll, roll, roll!",
-            "subtitleJa": "からだを うごかそう！ しずかに やねに のぼって。シーッ！ て、あし、て、あし。こんどは かみを まるめて つつを つくって。くるくる くるくる！",
-            "subtitleEn": "Let's move! Climb onto the roof quietly. Shh! Hand, foot, hand, foot. Now roll a paper tube. Roll, roll, roll!",
+            "say": "Let's move! Pretend to climb a ladder. Shh! Hand, foot, hand, foot. Now roll a paper tube. Roll, roll, roll!",
+            "subtitleJa": "からだを うごかそう！ はしごを のぼる まねを して。シーッ！ て、あし、て、あし。こんどは かみを まるめて つつを つくって。くるくる くるくる！",
+            "subtitleEn": "Let's move! Pretend to climb a ladder. Shh! Hand, foot, hand, foot. Now roll a paper tube. Roll, roll, roll!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
               "items": [
-                "Climb onto the roof quietly.",
+                "Pretend to climb a ladder.",
                 "Roll a paper tube."
               ],
               "emoji": "🏠"
@@ -7699,7 +7699,7 @@
             "slide": {
               "title": "Let's move!",
               "items": [
-                "Climb onto the roof quietly.",
+                "Pretend to climb a ladder.",
                 "Look through your telescope.",
                 "Roll a paper tube.",
                 "Point to the moon."
@@ -7750,7 +7750,7 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "When she was ten, she loved looking at stars."
+                "When I was five, I loved drawing pictures."
               ],
               "emoji": "🎤"
             },

@@ -5097,13 +5097,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! At night, up. During the day, back down. Excellent!",
-            "subtitleJa": "こたえは A！ よるは 上、ひるは 下へ もどる。 すばらしい！",
-            "subtitleEn": "It's A! At night, up. During the day, back down. Excellent!",
+            "say": "It's A, at night! According to this book, lanternfish swim up at night to eat. During the day, they go back down. Excellent!",
+            "subtitleJa": "こたえは A、よる！「この 本に よると、ハダカイワシは よる えさを たべに 上へ およいで いくんだって。」 ひるは 下へ もどるよ。すばらしい！",
+            "subtitleEn": "It's A, at night! According to this book, lanternfish swim up at night to eat. During the day, they go back down. Excellent!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
+                "at night",
                 "According to this book, lanternfish swim up at night to eat."
               ],
               "emoji": "🎉"

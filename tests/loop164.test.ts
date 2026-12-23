@@ -68,7 +68,7 @@ describe("ループ 164", () => {
     expect(seg(897, 18).slide!.items).toEqual(["An opinion."]);
     expect(seg(1088, 19).say).toContain("The wind was as cold as ice.");
     expect(seg(1134, 19).say).toContain("A quote is the exact words someone said.");
-    expect(seg(1156, 18).slide!.items).toEqual(["Take what you need, and leave some for others."]);
+    expect(seg(1156, 18).slide!.items).toEqual(["no", "Take what you need, and leave some for others."]); // ループ 176 で "no" を たした
     for (const n of [27, 91, 178, 337, 415, 446, 591, 620, 681, 844, 897, 1088, 1134, 1156]) {
       expect(unknownSlideItems(lesson(n)), `L${n}`).toEqual([]);
     }
