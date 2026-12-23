@@ -67,6 +67,7 @@ export const OPS = [
   ...A(496, 19, "It's B! Someday I will go to space. After will, the plain word. You're ready for blast off!", "こたえは B！「いつか うちゅうに 行きます。」 will の あとは そのままの ことば。はっしゃ じゅんび OK だね！", ["Someday I will go to space."]),
   ...A(503, 19, "It's A! Please write back to us! Write back means send a message back. Space friends, we're waiting!", "こたえは A！「おへんじを ください！」 write back は「おへんじを かく」。うちゅうの ともだち、まってるよ！", ["Please write back to us!"]),
   ...A(507, 19, "It's A! Why don't we go together? Why don't we is an invitation. Great idea, and great answer!", "こたえは A！「いっしょに 行かない？」 Why don't we は さそう ことば。いい かんがえ、いい こたえ！", ["Why don't we go together?"]),
+  [474, "teacher.segments.19.lang", null, "en"], // say が 英語だけに なった
   // 2. ループ 181 の のこり: 黒板と 先生の ことばを あわせる（声 あり）
   ...E(1185, 9, "Riko shouts, Look up! The Ray of Courage lit up! Celeste rings like a bell and says, Being brave", "Riko shouts, Wait, look up! The third point of the star is shining! The Ray of Courage lit up! Birimo says, Celeste is ringing like a bell! She says being brave"),
   J(1185, 9, "「上を 見て！ ゆうきの ひかりが ついた！」 セレストが すずのように ひびく 声で「ゆうかんって、きんちょう しない ことじゃ ない。つづける ことなんだ！」", "「まって、上を 見て！ 星の 3 つめの 先が かがやいてる！ ゆうきの ひかりが ついた！」 ビリモ「セレストが すずみたいに 鳴ってる！ ゆうかんって、きんちょう しない ことじゃ ない。つづける ことなんだって！」"),
