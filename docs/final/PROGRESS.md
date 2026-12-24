@@ -6315,3 +6315,35 @@ loop24-voice-audit（`--since 2026-12-24T13:55`・あたらしい 19 こ）: よ
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーは それぞれ じぶんで とまった。`.next-e2e` は けした（ディスク）。
+
+## 改善ループ 214（2026-12-24）— 声が かわらない 日本語（26）: クイズの 字幕が こたえを 先に いう 8・チャンツ Magic e・L681 カップ ＋ check:all（わけて PASS）→ deploy:lean → verify:prod 75/75（本番 = ループ 214）
+
+owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あたらしい Update も なし。C: の あき 約 7.6 GB。
+- ElevenLabs の のこりは 28 → say・黒板・英語は かえない（きまり `.tmp/qa214-rules.md`）。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- A: ループ 213 の 差分（まちがい なし）＋ あたらしい みかた **クイズの 日本語が せいかいと あうか・こたえを 先に いわないか**（982 クイズ・答えの 字の まちがい 0）（`.tmp/qa214a`）。
+- B: ランダム 25 レッスン（8,48,111,147,178,253,313,318,327,344,350,476,542,639,681,705,771,808,863,919,921,981,1042,1084,1182・`.tmp/qa214b`）。
+- C: あたらしい みかた **レッスン いがいの 日本語**（ちからだめし 5・チャンツ・talk・シール・モンスター・おしらせ。ちからだめしの こたえ 115 は ぜんぶ ただしい・会社名 なし）（`.tmp/qa214c`）。
+- 上位 10 と きめた ことは BACKLOG の ループ 214。
+
+### なおした こと
+- `scripts/loop214-content.mjs`（`.tmp/build214.mjs` で つくる）→ **26 かえた**: クイズの 字幕 8（ききとり L413・969・992・994 は ＿＿ に／いみ L698・699・749・769 は えらぶ 文を 英語で）・L147・L771・L649（じょうまえ → ロック）・ロールプレイ 8（L681 コップ → カップ・だっしめん → わた・L111 へび → roleplay:merge 23・4）・チャンツ c-09 Magic e・talk t-animals・ちからだめし 2・5 の ヒント 4。curriculum:index・stickers:index・phrasebook:doc。
+- 1年（L22・47・48）の 案は のこした（日本語の 字幕は 読めない 子の たすけ）。
+- tests: `tests/loop214.test.ts`（4）。
+
+声: つくって いない（のこり 28）。`.tmp/miss211.ts`: 声が ない 文は まえと おなじ 70。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt105.mjs`）: 329 ファイル・5,699 こ ぜんぶ PASS。
+- **check:all**（`--skip tsc,vitest`・93 分）: english-lint・build・data・emoji・smoke-offline 125/125・E2E 40/40（345 OK / 0 NG）・a11y・kana-ui・xbrowser 14/14・links・bundle PASS。render だけ FAIL（問題 2: ワーカーが 0xC0000409〈メモリ〉で おちた・treasure-1155 で 1かいだけ「Invalid argument for Temporal [object Date]」〈gradeKanji.ts の localDate・コードは かわって いない・ループ 213 は PASS〉）→ `--only render` で もう いちど **PASS（問題 0）**。**わけて ぜんぶ PASS**（ぜんぶの レポートは `.tmp/latest214-full.md`）。
+- **デプロイ**: `deploy:lean -- --compare`（ちがう 28・わたしだけ 2）→ `deploy:lean`（30 こ・8.8 分・dpl_DHKmpxqjdp57o1rSAnAF2NE4i3nZ）→ verify:prod 1かいめ 74/75（おうちの方の「ご意見」の「ありがとう」が 30 秒で 出なかった）→ もう いちど **75/75 OK**（ご意見も OK）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 214。
+- VOICE-LATER: talk.json が キャラの きまり（ループ 163）と ちがう（t-dream キコ／リコの ゆめ・t-animals の パンダ・t-food ハルの カレー）・L771 ロールプレイの キコ・クイズの subtitleEn にも こたえ（L413・969・992・994）・L771 s6／L1182 s9／L1042 s8 黒板。OPS_LATER 257（ループ 211）。
+- ねんの ため 見る: render の Temporal エラー（1かいだけ）・verify:prod の ご意見の おそさ（1かいだけ）。
+- ブラウザで まだ 見て いない: ループ 201〜203 の「Your turn」の マイク（L487 s17・L122・L63・L574／L608）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーは それぞれ じぶんで とまった。
