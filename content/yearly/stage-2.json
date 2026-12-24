@@ -271,7 +271,7 @@
     {
       "id": "y2-r12", "skill": "reading", "format": "text", "passageId": "y2-p1",
       "prompt": "What should people bring to the cookie booth?",
-      "promptJa": "もって いく もの",
+      "promptJa": "クッキーの コーナーに もって いく もの",
       "choices": ["A bag.", "A cup.", "Some juice.", "Some fruit."],
       "answer": 0
     },
@@ -285,7 +285,7 @@
     {
       "id": "y2-r14", "skill": "reading", "format": "text", "passageId": "y2-p2",
       "prompt": "How did Kiko and Hana go to the zoo?",
-      "promptJa": "どうやって いった？",
+      "promptJa": "どうぶつえんへ どうやって いった？",
       "choices": ["By car.", "By train.", "On foot.", "By bus."],
       "answer": 3
     },

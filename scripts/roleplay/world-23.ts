@@ -486,19 +486,19 @@ export const WORLD_23: LessonRolePlay[] = [
   ], ["Mystery boxes are so much fun!", "なぞの はこって すごく たのしい！"]),
 
   L(681, "haru", [
-    T("Look at cup A! The seeds have tiny white roots! But what about the dry cup?", "コップAを みて！ たねから ちいさな しろい ねが でてる！ でも かわいた コップは どう？", [
-      ["The seeds in the dry cup didn't change.", "かわいた コップの たねは かわらなかった。", "Right! Nothing happened.", "そうだね！ なにも おきなかった。"],
-      ["Nothing happened in the dry cup.", "かわいた コップでは なにも おきなかった。", "Right! The seeds look the same.", "そうだね！ たねは そのまま。"],
+    T("Look at cup A! The seeds have tiny white roots! But what about the dry cup?", "カップ A を みて！ たねから ちいさな しろい ねが でてる！ でも かわいた カップは どう？", [
+      ["The seeds in the dry cup didn't change.", "かわいた カップの たねは かわらなかった。", "Right! Nothing happened.", "そうだね！ なにも おきなかった。"],
+      ["Nothing happened in the dry cup.", "かわいた カップでは なにも おきなかった。", "Right! The seeds look the same.", "そうだね！ たねは そのまま。"],
     ]),
-    T("And cup C was in the fridge. Nothing happened there, either. So what do seeds need?", "コップCは れいぞうこに あったけど、そこでも なにも おきなかった。じゃあ、たねには なにが ひつよう？", [
+    T("And cup C was in the fridge. Nothing happened there, either. So what do seeds need?", "カップ C は れいぞうこに あったけど、そこでも なにも おきなかった。じゃあ、たねには なにが ひつよう？", [
       ["Seeds need water and warm air.", "たねには みずと あたたかい くうきが ひつよう。", "Yes! That's our result.", "そう！ それが ぼくたちの けっかだね。"],
       ["They need water. And warm air, too!", "みずが ひつよう。あたたかい くうきもね！", "Yes! Both are important.", "そう！ どっちも だいじ なんだ。"],
     ]),
     T("Let's grow more seeds! What do we need to do every day?", "もっと たねを そだてよう！ まいにち なにを しないと いけない？", [
-      ["We need to keep the cotton wet.", "だっしめんを ぬらして おかないと いけない。", "OK! I'll add a little water every day.", "わかった！ まいにち すこし みずを たすね。"],
+      ["We need to keep the cotton wet.", "わたを ぬらして おかないと いけない。", "OK! I'll add a little water every day.", "わかった！ まいにち すこし みずを たすね。"],
       ["We need to give them water.", "みずを あげないと いけない。", "OK! A little water every day.", "わかった！ まいにち すこし みずを あげよう。"],
     ]),
-    T("Where should we put the cup?", "コップは どこに おけば いい？", [
+    T("Where should we put the cup?", "カップは どこに おけば いい？", [
       ["Let's put it in a warm place.", "あたたかい ところに おこう。", "Good idea! Not in the fridge!", "いい かんがえ！ れいぞうこは だめだね！"],
       ["By the window. It's warm there.", "まどの そば。あそこは あたたかいよ。", "Good idea! Not in the fridge!", "いい かんがえ！ れいぞうこは だめだね！"],
     ]),

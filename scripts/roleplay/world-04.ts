@@ -376,7 +376,7 @@ export const WORLD_04: LessonRolePlay[] = [
   ], ["What a wonderful play!", "すばらしい げきだったね！"]),
 
   L(111, "kiko", [
-    T("Look at the snake! Is it long or short?", "ヘビを みて！ ながい？ みじかい？", [
+    T("Look at the snake! Is it long or short?", "へびを みて！ ながい？ みじかい？", [
       ["It's long.", "ながい。", "Yes! It's very long!", "そう！ とっても ながいね！"],
       ["It's very long!", "とっても ながい！", "Yes! Long, long, long!", "そう！ ながーい！"],
     ]),
