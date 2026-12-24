@@ -211,7 +211,7 @@ export function pauseReviewWhy(q: PauseQuestion): string {
 
 /** ことば → にて いる ことば 2つ・どの 音か・こつ */
 const SOUNDS: Record<string, { wrong: [string, string]; pair: string; tip: string }> = {
-  right: { wrong: ["light", "night"], pair: "R と L", tip: "R は したを どこにも つけない。L は したの さきを 上の 歯の うらに つける" },
+  right: { wrong: ["light", "night"], pair: "R と L", tip: "R は したを どこにも つけない。L は したの さきを 上の まえばの うしろの はぐきに つける" },
   read: { wrong: ["lead", "need"], pair: "R と L", tip: "R は くちびるを すこし まるめて、したを どこにも つけない" },
   very: { wrong: ["berry", "merry"], pair: "V と B", tip: "V は 上の 歯を 下の くちびるに かるく あてて ふるわせる" },
   vest: { wrong: ["best", "west"], pair: "V と B", tip: "V は 歯と くちびる、B は くちびるを とじて ぱっと ひらく" },
