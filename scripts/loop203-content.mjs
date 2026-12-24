@@ -47,7 +47,7 @@ export const OPS_LEFTOVER = [
 
 /** ランダム 25 レッスン（L811／L1037 字幕・L903／L1037 ロールプレイ） */
 export const OPS_RANDOM = [
-  [811,"teacher.segments.9.subtitleJa","ながい おと 5つ では ないよ。","ぜんぶ おなじ つよさ では ないよ。"],
+  [811,"teacher.segments.9.subtitleJa","ながい おと 5つ では ないよ。","さいしょの ところ だけが つよいよ。"],
   [1037,"teacher.segments.9.subtitleJa","パー・チェス。","パー・チス。"],
 ];
 
