@@ -9050,9 +9050,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Is it a crab? わかった ときは、Is it a... で こたえよう。Hint, please. は、わからない とき だね。One point for you!",
-            "subtitleJa": "こたえは Is it a crab? わかった ときは Is it a ～? で こたえる。Hint, please. は わからない とき。1てん ゲット！",
-            "subtitleEn": "Is it a crab? Hint, please. One point for you!",
+            "say": "Is it a crab? わかった ときは、Is it a... で こたえよう。Hint, please. は、わからない とき だね。If you got it, one point for you!",
+            "subtitleJa": "こたえは Is it a crab? わかった ときは Is it a ～? で こたえる。Hint, please. は わからない とき。あたったら 1てん ゲット！",
+            "subtitleEn": "Is it a crab? Hint, please. If you got it, one point for you!",
             "gesture": "clap",
             "slide": {
               "title": "こたえ",
@@ -10025,9 +10025,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Squeak! Are you a mouse, Birimo? Yes, I am! Squeak, squeak! ビリモは ねずみ。さいごに エマせんせい。Are you a cat, Haru? Yes, I am. Meow!",
+            "say": "Riko asks, Squeak! Are you a mouse, Birimo? Yes, I am! Squeak, squeak! ビリモは ねずみ。さいごに エマせんせい。Are you a cat, Haru? Haru says, Yes, I am. Meow!",
             "subtitleJa": "リコちゃん「チュー！ ビリモは ねずみ？」 ビリモ「うん、そうだよ！」 エマせんせい「ハルは ねこ？」 ハルくん「うん、そうだよ。ニャー！」",
-            "subtitleEn": "Squeak! Are you a mouse, Birimo? / Yes, I am! Squeak, squeak! / Are you a cat, Haru? / Yes, I am. Meow!",
+            "subtitleEn": "Riko asks, Squeak! Are you a mouse, Birimo? / Yes, I am! Squeak, squeak! / Are you a cat, Haru? / Haru says, Yes, I am. Meow!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
@@ -17232,8 +17232,8 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Kiko asks, Do you like snakes? No, I don't. Birimo asks, What color do you like? I like green. Frogs are green! すきじゃ ない ときは No, I don't. いろを きく ときは What color do you like? だよ。",
-            "subtitleJa": "「へびは すき？」「ううん、すきじゃない。」「なにいろが すき？」「みどりが すき。かえるは みどり！」",
+            "say": "Kiko asks, Do you like snakes? Riko says, No, I don't. Birimo asks, What color do you like? Riko says, I like green. Frogs are green! すきじゃ ない ときは No, I don't. いろを きく ときは What color do you like? だよ。",
+            "subtitleJa": "キコちゃん「へびは すき？」 リコちゃん「ううん、すきじゃない。」 ビリモ「なにいろが すき？」 リコちゃん「みどりが すき。かえるは みどり！」",
             "subtitleEn": "Do you like snakes? / No, I don't. / What color do you like? / I like green. Frogs are green!",
             "gesture": "nod",
             "slide": {

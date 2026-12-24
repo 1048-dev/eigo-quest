@@ -2977,9 +2977,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Kiko says, After that, we're going to watch the stars and drink hot cocoa. Birimo says, Finally, we're going to go to bed. What time? At ten o'clock!",
-            "subtitleJa": "キコちゃん「そのあと、ほしを みて ホットココアを のむ。」 ビリモ「さいごに、ねる。なんじに？」「10じよ！」",
-            "subtitleEn": "Kiko says, After that, we're going to watch the stars and drink hot cocoa. Birimo says, Finally, we're going to go to bed. What time? At ten o'clock!",
+            "say": "Kiko says, After that, we're going to watch the stars and drink hot cocoa. Birimo says, Finally, we're going to go to bed. What time? I say, At ten o'clock!",
+            "subtitleJa": "キコちゃん「そのあと、ほしを みて ホットココアを のむ。」 ビリモ「さいごに、ねる。なんじに？」 わたし「10じよ！」",
+            "subtitleEn": "Kiko says, After that, we're going to watch the stars and drink hot cocoa. Birimo says, Finally, we're going to go to bed. What time? I say, At ten o'clock!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -6826,9 +6826,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Let's listen. Kiko says, Wow, the ceiling is full of stars! I say, The moon goes around the Earth. Haru asks, How long does it take? It takes about one month.",
-            "subtitleJa": "きいてね。キコちゃん「わあ、てんじょうが ほしで いっぱい！」 わたし「つきは ちきゅうの まわりを まわるの。」 ハルくん「どのくらい かかるの？」「だいたい 1かげつよ。」",
-            "subtitleEn": "Let's listen. Kiko says, Wow, the ceiling is full of stars! I say, The moon goes around the Earth. Haru asks, How long does it take? It takes about one month.",
+            "say": "Let's listen. Kiko says, Wow, the ceiling is full of stars! I say, The moon goes around the Earth. Haru asks, How long does it take? I say, It takes about one month.",
+            "subtitleJa": "きいてね。キコちゃん「わあ、てんじょうが ほしで いっぱい！」 わたし「つきは ちきゅうの まわりを まわるの。」 ハルくん「どのくらい かかるの？」 わたし「だいたい 1かげつよ。」",
+            "subtitleEn": "Let's listen. Kiko says, Wow, the ceiling is full of stars! I say, The moon goes around the Earth. Haru asks, How long does it take? I say, It takes about one month.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -9674,9 +9674,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "The answer is... B, Jupiter! That's right! One point for you!",
-            "subtitleJa": "こたえは… B、もくせい！ せいかい！ あなたに 1てん！",
-            "subtitleEn": "The answer is... B, Jupiter! That's right! One point for you!",
+            "say": "The answer is... B, Jupiter! That's right! If you got it, one point for you!",
+            "subtitleJa": "こたえは… B、もくせい！ せいかい！ あたったら 1てん！",
+            "subtitleEn": "The answer is... B, Jupiter! That's right! If you got it, one point for you!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -14293,7 +14293,7 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "Really? I think they look like a guitar."
+                "It looks like a guitar."
               ],
               "emoji": "🎸"
             }

@@ -9576,14 +9576,15 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Kiko looks at the clock. Four? Oh no, it's almost four now! Hurry, Kiko! And Birimo dropped some letters. Oops! Here they are.",
-            "subtitleJa": "キコちゃんが とけいを みる。「4じ？ たいへん、もう すぐ 4じだ！」 いそいで、キコちゃん！ それに ビリモは てがみを おとしちゃった。おっと！ はい、どうぞ。",
-            "subtitleEn": "Kiko looks at the clock. Four? Oh no, it's almost four now! Hurry, Kiko! And Birimo dropped some letters. Oops! Here they are.",
+            "say": "Kiko looks at the clock. Four? Oh no, it's almost four now! Hurry, Kiko! Then Haru asks, Birimo, did you sort the letters? Birimo says, Yes! But I dropped some. Here they are.",
+            "subtitleJa": "キコちゃんが とけいを みる。「4じ？ たいへん、もう すぐ 4じだ！」 いそいで、キコちゃん！ それから ハルくん「ビリモ、てがみ わけた？」 ビリモ「うん！ でも いくつか おとしちゃった。はい、これ。」",
+            "subtitleEn": "Kiko looks at the clock. Four? Oh no, it's almost four now! Hurry, Kiko! Then Haru asks, Birimo, did you sort the letters? Birimo says, Yes! But I dropped some. Here they are.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
               "items": [
                 "Four? Oh no, it's almost four now!",
+                "Birimo, did you sort the letters?",
                 "Yes! But I dropped some. Here they are."
               ],
               "emoji": "⏰"
@@ -9599,9 +9600,9 @@
             "slide": {
               "title": "Point",
               "items": [
+                "Can I take a message?",
                 "～ called.",
-                "She said ～.",
-                "Thank you, everyone. Messages connect people. Great job today!"
+                "She said ～."
               ],
               "emoji": "💡"
             }

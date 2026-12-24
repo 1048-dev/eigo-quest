@@ -16864,9 +16864,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "ビリモの ショーが はじまるよ！ Welcome to the World 2 show! What do you like? I like summer. I want ice cream! Where is my cap? Oh, it's under the table!",
-            "subtitleJa": "「ワールド2 ショーへ ようこそ！ なにが すき？」「なつが すき。アイスクリームが ほしい！」「ぼくの ぼうしは どこ？ あ、テーブルの したに ある！」",
-            "subtitleEn": "Welcome to the World 2 show! What do you like? / I like summer. I want ice cream! / Where is my cap? Oh, it's under the table!",
+            "say": "ビリモの ショーが はじまるよ！ Welcome to the World 2 show! What do you like? Riko says, I like summer. I want ice cream! Haru says, Where is my cap? Oh, it's under the table!",
+            "subtitleJa": "ビリモ「ワールド2 ショーへ ようこそ！ なにが すき？」 リコちゃん「なつが すき。アイスクリームが ほしい！」 ハルくん「ぼくの ぼうしは どこ？ あ、テーブルの したに ある！」",
+            "subtitleEn": "Welcome to the World 2 show! What do you like? / Riko says, I like summer. I want ice cream! / Haru says, Where is my cap? Oh, it's under the table!",
             "gesture": "open_hands",
             "slide": {
               "title": "ビリモの ショー",
@@ -16881,9 +16881,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "こんどは キコちゃんが ビリモに しつもん。Birimo, can you fly? Yes, I can! Great job, everyone! Let's go to World 3! すきな ものと ほしい ものを つなげると、おはなしが ぐんと ひろがるね。",
-            "subtitleJa": "「ビリモ、とべる？」「うん、とべるよ！ みんな すごい！ ワールド3へ いこう！」 すきな ものと ほしい ものを つなげて はなそう。",
-            "subtitleEn": "Birimo, can you fly? / Yes, I can! Great job, everyone! Let's go to World 3!",
+            "say": "こんどは キコちゃんが ビリモに しつもん。Birimo, can you fly? Birimo says, Yes, I can! Great job, everyone! Let's go to World 3! すきな ものと ほしい ものを つなげると、おはなしが ぐんと ひろがるね。",
+            "subtitleJa": "キコちゃん「ビリモ、とべる？」 ビリモ「うん、とべるよ！ みんな すごい！ ワールド3へ いこう！」 すきな ものと ほしい ものを つなげて はなそう。",
+            "subtitleEn": "Birimo, can you fly? / Birimo says, Yes, I can! Great job, everyone! Let's go to World 3!",
             "gesture": "nod",
             "slide": {
               "title": "つなげて はなそう",
@@ -17059,8 +17059,8 @@
             "slide": {
               "title": "クイズ",
               "items": [
-                "Where is my cap? ― It's under the table!",
-                "I like summer. I want ice cream."
+                "Where is my cap?",
+                "I want ice cream."
               ],
               "emoji": "❓"
             },
@@ -17076,7 +17076,7 @@
             "slide": {
               "title": "こたえ",
               "items": [
-                "where"
+                "Where is my cap?"
               ],
               "emoji": "⭕"
             }
