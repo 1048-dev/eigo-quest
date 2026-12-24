@@ -6279,3 +6279,39 @@ loop24-voice-audit（`--since 2026-12-24T13:55`・あたらしい 19 こ）: よ
 
 ### ほか
 - サーバー: 立てて いない。
+
+## 改善ループ 213（2026-12-24）— 声が かわらない 日本語（66）＋ **ディスクが もどった → check:all → デプロイ（本番 = ループ 213・ループ 125〜213 が 本番に）**
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: 「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ 約 0.27 GB → vitest の あと **約 8.4 GB**（なにも けして いない）→ 4 GB の きまりを こえたので ビルド・check:all・デプロイまで した。おわり 約 7.7 GB。
+- ElevenLabs の のこりは 28 → say・黒板・英語は かえない（きまり `.tmp/qa213-rules.md`）。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- A: ループ 212 の 差分（まちがい なし）＋ L849 だいめい ＋ あたらしい みかた **ていど・ひんど・りょうの ことば**（約 113,000 くみ → ほんとうの まちがい 3 しゅるい）（`.tmp/qa213a`）。
+- B: ランダム 25 レッスン（24,103,112,205,238,284,322,342,517,570,581,598,620,640,656,798,901,970,972,1000,1059,1118,1159,1186,1192・`.tmp/qa213b`）→ 3 つ（L620・L656）。
+- C: あたらしい みかた **保護者に みせる だいめい・単元名が ならう ことと あうか**（1,200 レッスン）→ 「ならったこと」見出しが 物語の 場面 45 レッスン・L870 グランドフィナーレ（`.tmp/qa213c`）。
+- 上位 10 と きめた ことは BACKLOG の ループ 213。
+
+### なおした こと
+- ないよう: `scripts/loop213-content.mjs`（`.tmp/build213.mjs` で つくる）→ **66 かえた**（school.topic 45・titleJa 2・字幕／会話の ja 17・ロールプレイ 1〈world-22 → roleplay:merge 22〉・titles.json 2）。curriculum:index・stickers:index・phrasebook:doc。
+- tests: `tests/loop213.test.ts`（4）。`tests/loop122`（L849 の 見出し）・`tests/loop83`（L761 の 見出し）を あたらしい ことばに。
+- 道具（check:all で 見つけた・アプリは かえて いない）:
+  - `scripts/english-words.txt` に Tiago（ループ 165 の 名前かえ → english-lint error 64 → 0）。
+  - `scripts/smoke.ts`: かなモード（おためしの 子）の L401〜 は 漢字の ある 日本語 字幕を 出さない（ループ 138）→ 英語の 字幕で よい。
+  - `scripts/lib/e2eRobot.ts`: カードの「つぎへ」・TPR の「できた！」を 2どおし ガード（350ms・ループ 130）より ゆっくり おす（W1・W3… の 30 ワールドで カード 3まいめで とまって いた）。
+
+声: つくって いない（のこり 28）。`.tmp/miss211.ts`: 声が ない 文は まえと おなじ 70。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt105.mjs`）: 328 ファイル・5,695 こ ぜんぶ PASS。
+- **check:all**（`--skip tsc,vitest`・104 分）: build・data・emoji・render・a11y・kana-ui・xbrowser（WebKit・Firefox 14/14）・links・bundle（/lesson 228/230 kB）PASS。english-lint・smoke-offline（6 NG）・E2E（39 NG）は 上の 道具を なおして `--only english-lint,smoke-offline,e2e` で もう いちど → english-lint・smoke 125/125 PASS・E2E 330 OK / 5 NG（PC の あき メモリ 11〜26 MB の ときの ページ まち）→ `check:e2e -- --only parent,worlds --worlds 11-11 --no-build --workers 1` で 33/33 PASS。**わけて ぜんぶ PASS**（latest.md は さいごの 3 ステップの ぶん だけ）。
+- **デプロイ**: `deploy:lean -- --compare`（本番だけ 0・ちがう 333・わたしだけ 340）→ `deploy:lean`（673 こ・13.9 分・dpl_DdG6bbG3zQhMysEHZDsKxtTfBjXh）→ **verify:prod 75/75 OK**。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 213（コード d5d33433 の 前の f33b1f03 まで おなじ）。
+- ブラウザで まだ 見て いない: ループ 201〜203 の「Your turn」の マイク（L487 s17・L122・L63・L574／L608）。
+- クレジットが もどったら ループ 211 の `OPS_LATER` → tts:generate → voice-audit → デプロイ。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーは それぞれ じぶんで とまった。`.next-e2e` は けした（ディスク）。
