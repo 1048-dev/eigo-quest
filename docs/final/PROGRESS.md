@@ -6247,3 +6247,35 @@ loop24-voice-audit（`--since 2026-12-24T13:55`・あたらしい 19 こ）: よ
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまった）。
+
+## 改善ループ 212（2026-12-24）— 声が かわらない 日本語 だけ（ElevenLabs のこり 28）: I partly agree =「ちょっと さんせい」→「いちぶは さんせい」（56）・ランダム 25 の 字幕 7・クイズ／カードの 日本語 8（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: 「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ 約 0.28 GB・おわり 約 0.27 GB（4 GB に たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。
+- ElevenLabs の のこりは 28 → say・黒板・英語は かえない（きまり `.tmp/qa212-rules.md`）。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- A: ループ 211 の 差分（まちがい なし・L71 s18 の すきま 1）＋「I partly agree」の 日本語（56 か所）＋ あたらしい みかた 字幕の いみが 英語と ちがう（ぜんぶの レッスンを スキャン → ほとんど ノイズ・L963 s7・L942）（`.tmp/qa212a`）。
+- B: ランダム 25 レッスン（19,25,74,102,108,235,365,402,439,453,565,642,664,850,918,929,948,984,987,1020,1023,1026,1055,1104,1182・`.tmp/qa212b`）→ 7 ops・VOICE-LATER 2（L1026 s7・L1104 s6 の 黒板）。
+- C: あたらしい みかた クイズ・カードの 日本語の いみ（vocab・expressions・tpr ぜんぶ）→ L879 baker = パンやさん・全角「～」7（`.tmp/qa212c`）。
+- 上位 10 と きめた ことは BACKLOG の ループ 212。
+
+### なおした こと
+- ないよう: `scripts/loop212-content.mjs`（`.tmp/build212.mjs` で つくる・声に はいる パスは つくる ときに はじく）→ **78 かえた**（字幕・会話の ja・expressions の ja・ロールプレイの ja・vocab の ja だけ）。RP_OPS 4（world-29・35）→ `npm run roleplay:merge -- 29`／`-- 35`。`npm run phrasebook:doc`・`npm run stickers:index`（かわらず）。
+- まえの ループ: `scripts/loop185-content.mjs` の L948 の to を ウマに。`.tmp/dry170.mjs`（まえの ループ ぜんぶ）は 0 かえた。
+- src: かえて いない。tests: `tests/loop212.test.ts`（5）。
+
+声: つくって いない（のこり 28）。`.tmp/miss211.ts`: 声が ない 文は まえと おなじ 70（ふえて いない）。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: 327 ファイル・5,691 こ ぜんぶ PASS（4 つの shard とも 1かいめで PASS）。
+- check:all: **して いない**（ディスク）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜212 は コミットして night-build に push。
+- クレジットが もどったら ループ 211 の `OPS_LATER` → tts:generate。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜212・とくに Your turn の マイク L487 s17・L122・L63・L574／L608）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+
+### ほか
+- サーバー: 立てて いない。
