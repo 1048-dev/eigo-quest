@@ -43,8 +43,8 @@ const S = (n, i, key, value) => [n, `teacher.segments.${i}.${key}`, null, value]
 /** [lesson, path, from, to]  from が null なら まるごと かえる */
 export const OPS = [
   // 2. 5年の こたえ: 先生が こたえの 文を いわない（声 あり）
-  ...A(908, 20, "It's A! Nineteen ninety to nineteen ninety-nine. Ten whole years. Remember the s! Well done!",
-    "こたえは A！「1990ねんから 1999ねん まで。」 まるごと 10ねんかん。s を わすれずに！ よく できました！",
+  ...A(908, 20, "It's A! Nineteen ninety to nineteen ninety-nine. Ten whole years. Remember the s! Did you get it?",
+    "こたえは A！「1990ねんから 1999ねん まで。」 まるごと 10ねんかん。s を わすれずに！ あたったかな？",
     ["the 1990s", "Nineteen ninety to nineteen ninety-nine."]),
   ...A(922, 19, "It's A! Free means it costs nothing. Zero yen, so any child could learn about the sky. Wonderful!",
     "こたえは A！ free は「おかねが いらない」と いう いみ。0えん だから、どんな こどもでも そらの ことを まなべたんだね。すばらしい！",

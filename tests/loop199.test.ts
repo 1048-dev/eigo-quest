@@ -66,7 +66,7 @@ describe("ループ 199: ないよう", () => {
     expect(seg(1042, 15).slide!.items).toEqual(["How about using reusable bags?"]);
     expect(seg(782, 15).slide!.items).toEqual(["I have a headache."]);
     expect(seg(652, 9).slide!.items).toContain("↘");
-    expect(seg(1130, 13).say).toContain("Cheer up your friend with a pat on the back!");
+    expect(seg(1130, 13).say).toContain("Cheer up your friend with a pat on the back");
     expect(lesson(782).phonics!.tipJa).not.toContain("（はいた）");
   });
 

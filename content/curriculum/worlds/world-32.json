@@ -7682,9 +7682,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B, northeast! North or south comes first. You're a map master!",
-            "subtitleJa": "こたえは B、northeast！ north か south が さきだよ。ちずの めいじんだね！",
-            "subtitleEn": "It's B, northeast! North or south comes first. You're a map master!",
+            "say": "It's B, northeast! North or south comes first. Did you get it?",
+            "subtitleJa": "こたえは B、northeast！ north か south が さきだよ。あたったかな？",
+            "subtitleEn": "It's B, northeast! North or south comes first. Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -16026,7 +16026,7 @@
               "title": "Talk",
               "items": [
                 "Look! The Sun Compass is glowing!",
-                "Click! The fifth sun crystal is in. Great job, everyone!"
+                "The fifth sun crystal is in. Great job, everyone!"
               ],
               "emoji": "🧭"
             }

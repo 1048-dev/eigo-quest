@@ -2220,9 +2220,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hey there, artists! Get a pencil and paper. I talk, you draw. It's called Describe and Draw!",
-            "subtitleJa": "やあ、アーティストの みんな！ えんぴつと かみを よういして。わたしが はなして、あなたが かく。「せつめいして かく ゲーム」だよ！",
-            "subtitleEn": "Hey there, artists! Get a pencil and paper. I talk, you draw. It's called Describe and Draw!",
+            "say": "Hey there, artists! One friend talks, one friend draws. It's called Describe and Draw!",
+            "subtitleJa": "やあ、アーティストの みんな！ ひとりが はなして、ひとりが かく。「せつめいして かく ゲーム」だよ！",
+            "subtitleEn": "Hey there, artists! One friend talks, one friend draws. It's called Describe and Draw!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -12029,7 +12029,7 @@
               "items": [
                 "Easy! A banana!",
                 "That's correct! Hmm, it was too simple.",
-                "First, think of an answer. Then, write three hints. Make the first hint difficult."
+                "Make the first hint difficult."
               ],
               "emoji": "🍌"
             }
@@ -12226,9 +12226,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! A carrot! That's correct! Super guessing!",
-            "subtitleJa": "こたえは A！ にんじん！ せいかい！ すごい すいりだね！",
-            "subtitleEn": "It's A! A carrot! That's correct! Super guessing!",
+            "say": "It's A! A carrot! That's correct! Did you guess it?",
+            "subtitleJa": "こたえは A！ にんじん！ せいかい！ あてられたかな？",
+            "subtitleEn": "It's A! A carrot! That's correct! Did you guess it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",

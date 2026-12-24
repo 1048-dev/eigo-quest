@@ -3292,7 +3292,7 @@
         {
           "en": "Pat your friend on the back.",
           "ja": "ともだちの せなかを ぽんと たたいて。",
-          "action": "やさしく せなかを たたく まね",
+          "action": "やさしく せなかを たたく まね（ひとりなら じぶんの かたを）",
           "emoji": "🤗"
         },
         {
@@ -3731,9 +3731,9 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Stretch your arms up high. Reach for the stars! Now, pat your friend on the back. You're doing great!",
-            "subtitleJa": "うでを たかく のばして。ほしに とどくまで！ こんどは ともだちの せなかを ぽんと たたいて。よく がんばってるね！",
-            "subtitleEn": "Stretch your arms up high. Reach for the stars! Now, pat your friend on the back. You're doing great!",
+            "say": "Stretch your arms up high. Reach for the stars! Now, pat your friend on the back, or your own shoulder. You're doing great!",
+            "subtitleJa": "うでを たかく のばして。ほしに とどくまで！ こんどは ともだちの せなかを ぽんと たたいて。ひとりなら じぶんの かたを。よく がんばってるね！",
+            "subtitleEn": "Stretch your arms up high. Reach for the stars! Now, pat your friend on the back, or your own shoulder. You're doing great!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",

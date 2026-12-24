@@ -8570,9 +8570,9 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hello, everyone! Get your pencils and some pretty paper. Today, we write letters to open when we're older! Dear future me... みらいの じぶんへ てがみを かこう。",
-            "subtitleJa": "こんにちは、みんな！ えんぴつと すてきな かみを よういして。きょうは おとなに なったら あける てがみを かくよ！「みらいの わたしへ…」 みらいの じぶんへ てがみを かこう。",
-            "subtitleEn": "Hello, everyone! Get your pencils and some pretty paper. Today, we write letters to open when we're older! Dear future me...",
+            "say": "Hello, everyone! Today, we write letters to open when we're older! Dear future me... みらいの じぶんへの てがみだよ。",
+            "subtitleJa": "こんにちは、みんな！ きょうは おとなに なったら あける てがみを かくよ！「みらいの わたしへ…」 みらいの じぶんへの てがみだよ。",
+            "subtitleEn": "Hello, everyone! Today, we write letters to open when we're older! Dear future me...",
             "gesture": "wave",
             "slide": {
               "title": "おとなに なったら",
@@ -12401,9 +12401,9 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hello, poster makers! Crayons out! Today, everyone shares a club poster in our classroom. It's review day! ぶかつの まとめの ひだよ。",
-            "subtitleJa": "こんにちは、ポスター づくりの みんな！ クレヨンを だして！ きょうは きょうしつで ぶかつの ポスターを はっぴょうするよ。ふりかえりの ひ！ ぶかつの まとめの ひだよ。",
-            "subtitleEn": "Hello, poster makers! Crayons out! Today, everyone shares a club poster in our classroom. It's review day!",
+            "say": "Hello, poster makers! Today, everyone shares a club poster in our classroom. It's review day! ぶかつの まとめの ひだよ。",
+            "subtitleJa": "こんにちは、ポスター づくりの みんな！ きょうは きょうしつで ぶかつの ポスターを はっぴょうするよ。ふりかえりの ひ！ ぶかつの まとめの ひだよ。",
+            "subtitleEn": "Hello, poster makers! Today, everyone shares a club poster in our classroom. It's review day!",
             "gesture": "wave",
             "slide": {
               "title": "ぶかつ ポスター",
@@ -14042,7 +14042,7 @@
         {
           "en": "Smile at your friend.",
           "ja": "ともだちに ほほえんで。",
-          "action": "にっこり",
+          "action": "にっこり（ひとりなら がめんに）",
           "emoji": "😊"
         },
         {
