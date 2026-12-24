@@ -43,9 +43,9 @@ export const OPS_QUIZ = [
   [969,"teacher.segments.18.subtitleJa","ピンポンパンポン。まどを しめて ください。","ピンポンパンポン。「Please close your windows.」 "],
   [413,"teacher.segments.18.subtitleJa","きいてね。Thirty！","きいてね。ビリモ「＿＿！」"],
   [769,"teacher.segments.18.subtitleJa","だいほんに「みぎへ さがる」と ある。","だいほんに「Exit to the right.」と ある。"],
-  [749,"teacher.segments.18.subtitleJa","A、かぜ かもしれない。B、かぜに ちがいない。","A、It might be the wind.B、It must be the wind."],
-  [699,"teacher.segments.18.subtitleJa","A、1かい いった ことが ある。B、2かい いった ことが ある。","A、I've been there once.B、I've been there twice."],
-  [698,"teacher.segments.18.subtitleJa","A、たべた ことが ないよ。B、きのう たべたよ。","A、I've never eaten it.B、I ate it yesterday."],
+  [749,"teacher.segments.18.subtitleJa","A、かぜ かもしれない。B、かぜに ちがいない。","A、It might be the wind. B、It must be the wind. "],
+  [699,"teacher.segments.18.subtitleJa","A、1かい いった ことが ある。B、2かい いった ことが ある。","A、I've been there once. B、I've been there twice. "],
+  [698,"teacher.segments.18.subtitleJa","A、たべた ことが ないよ。B、きのう たべたよ。","A、I've never eaten it. B、I ate it yesterday. "],
 ];
 
 /** ランダム 25 レッスン（L147 うん、もってる・L771 What else? = ほかには？） */
