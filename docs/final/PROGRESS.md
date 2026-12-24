@@ -5952,3 +5952,36 @@ loop24-voice-audit: 86,667 こ・よめない 0（約 600 びょう）。
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+
+## 改善ループ 203（2026-12-24）— ループ 202 の「Your turn」の のこり（たずねる 場面・src）・日本語の 字の まちがい（あたらしい みかた）・英語の 字の まちがい・ランダム 25 レッスン（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.5 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa203-rules.md`）
+- A: ループ 202 の 差分 → ないようは きれい。**src に のこり 1 つ**（たずねる 場面 L574／L608 で しつもんが こたえに ならない）・L484 黒板。英語の 字の まちがい スキャン 155,584 文 → L1047「kiko」だけ（`.tmp/qa203a`）。
+- B: ランダム 25 レッスン（74,164,165,194,203,303,309,316,365,471,552,630,652,664,701,702,811,847,883,899,903,988,989,1037,1044・`.tmp/qa203b`）→ 2 ops ＋ ロールプレイ 3（L903・L1037）。
+- C: あたらしい みかた **日本語の 字の まちがい**（147,724 文・`.tmp/qa203c`）: 2にん／1にん・300ぼん・すきま・まね を → 16 ops ＋ ロールプレイ 14。
+- 上位 10 と きめた ことは BACKLOG の ループ 203。
+
+### なおした こと
+- **src**: `src/lib/teacher/listenFirst.ts` speakAltsOf → say／字幕に ask が ある ときは しつもんを のぞかない（L574・L608 ほか 7 黒板が ループ 201 の まま に）。
+- ないよう: `scripts/loop203-content.mjs`（`.tmp/build203.mjs` で つくる・2かい うごかしても おなじ）→ 38 かえた → `npm run roleplay:merge -- 16`／27／29／30／31／35／40（1つずつ）・`npm run stickers:index`・`npm run phrasebook:doc`。`.tmp/dry170.mjs`（まえの ループ ぜんぶ）は 0 かえた。
+- tests: `tests/loop203.test.ts`（8）。
+
+声: `node scripts/disk-guard.mjs --min 60 -- npm run tts:generate -- --reserve 20000` で **3 文**（character-cost 114・--quota-used は つかって いない・いちばん 少ない とき 417 MB）。のこり 約 **82,070**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 声の けんさ 86,667 こ・よめない 0（約 700 びょう・1かいめは 10 ぷんの きまりで とまった → やりなおし）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: テスト 318 ファイル・5,640 こ ぜんぶ PASS（shard 4 は segfault → --pool=forks で PASS）。
+- check:all: **して いない**（ディスク）。ブラウザでの マイクの たしかめも して いない（ビルド なし）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜203 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜203・とくに Your turn の マイク L487 s17・L122・L63 フォニックス・L574／L608）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 203「のこした」（Your turn の ひらいた しつもん 約 290・🔊 しるし 57 こ・ワークブック PDF の かな版）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
