@@ -24,8 +24,8 @@ export function OtherChildCard({ loginGone = false, plan = false }: { loginGone?
       <h2 className="font-title mt-2 text-xl text-[var(--gold-dark)]">{loginGone ? "ログインが きれたみたい" : "いまは べつの こが えらばれているよ"}</h2>
       <p className="mt-2 text-[var(--ink-2)]">
         {loginGone
-          ? "がんばった ぶんは この たんまつに のこっているよ。おうちの ひとに ログインして もらって、じぶんを えらんでから、もういちど ひらいて「つづきから」を おしてね。"
-          : "がんばった ぶんは この たんまつに のこっているよ。じぶんを えらんでから、もういちど ひらいて「つづきから」を おしてね。"}
+          ? "がんばった ぶんは この きかいに のこっているよ。おうちの ひとに ログインして もらって、じぶんを えらんでから、もういちど ひらいて「つづきから」を おしてね。"
+          : "がんばった ぶんは この きかいに のこっているよ。じぶんを えらんでから、もういちど ひらいて「つづきから」を おしてね。"}
       </p>
       <Link href="/who" className="btn btn-coin mt-4 w-full" data-testid="other-child-who">だれが あそぶ？</Link>
     </div>

@@ -37,9 +37,9 @@ export const SKILL_LABELS_KANA: Record<Skill, string> = {
 };
 
 export const SKILL_LABELS_JA: Record<Skill, string> = {
-  SCHOOL_TEST: "学校テスト対応度",
-  PHONICS: "フォニックス定着度",
-  LISTENING: "リスニング反射力",
+  SCHOOL_TEST: "学校テスト",
+  PHONICS: "フォニックス",
+  LISTENING: "リスニング",
   SPEAKING: "発音",
   VOCABULARY: "語彙",
   WRITING: "筆記・スペル",

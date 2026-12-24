@@ -166,7 +166,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
     const last = state.history[0];
     return (
       <div className="space-y-4">
-        <OfflineNote show={state.offline} note="けっかは この たんまつに のこるよ" />
+        <OfflineNote show={state.offline} note="けっかは この きかいに のこるよ" />
         <Link href="/map" className="-my-2 inline-flex min-h-10 items-center text-sm font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
         <header className="card rpg-rivets p-5 text-center">
           <p className="text-5xl" aria-hidden>🏆</p>
@@ -367,7 +367,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
 
   return (
     <div className="space-y-3">
-      <OfflineNote show={state.offline} note="けっかは この たんまつに のこるよ" />
+      <OfflineNote show={state.offline} note="けっかは この きかいに のこるよ" />
       {head}
       <div className="card space-y-3 p-4">{body}</div>
       {skipLabel && <p className="text-center text-xs font-bold text-[var(--on-dark-2)]">{skipLabel}</p>}

@@ -62,7 +62,7 @@ export function companionLine(i: CompanionInput): CompanionLine {
   }
   const c = i.current;
   if (c?.status === "WAIT_TOMORROW") {
-    return { mood: "sleepy", text: k(`今日の冒険はここまでビリ…。あしたの復習クエストに一発合格すると30コインもらえるビリ！`, `きょうの ぼうけんは ここまでビリ…。あしたの ふくしゅうクエストに 1かいで ごうかく すると 30コイン もらえるビリ！`) };
+    return { mood: "sleepy", text: k(`今日の冒険はここまでビリ…。あしたの復習クエストを一発クリアすると30コインもらえるビリ！`, `きょうの ぼうけんは ここまでビリ…。あしたの ふくしゅうクエストを 1かいで クリアすると 30コイン もらえるビリ！`) };
   }
   if (c?.type === "LESSON" && i.dayDone) {
     return { mood: "sleepy", text: k(`今日のレッスンはここまでビリ！よくがんばったビリ。またあした探検しようビリ！`, `きょうの レッスンは ここまでビリ！よく がんばったビリ。また あした たんけん しようビリ！`) };

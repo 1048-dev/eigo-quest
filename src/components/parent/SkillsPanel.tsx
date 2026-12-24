@@ -13,7 +13,7 @@ import { SKILLS, type Skill } from "@/lib/domain/types";
 import { UNASKED_NOTE_JA } from "@/lib/report/recallNote";
 import type { Guard } from "./ChildCard";
 
-const LABEL: Record<Skill, string> = { SCHOOL_TEST: "学校テスト", PHONICS: "フォニックス", LISTENING: "リスニング", SPEAKING: "発音", VOCABULARY: "語彙", WRITING: "筆記" };
+const LABEL: Record<Skill, string> = { SCHOOL_TEST: "学校テスト", PHONICS: "フォニックス", LISTENING: "リスニング", SPEAKING: "発音", VOCABULARY: "語彙", WRITING: "筆記・スペル" };
 
 export function SkillsPanel({ childId, guard }: { childId: string; guard: Guard }) {
   const [skills, setSkills] = useState<ChildSkills | null>(null);

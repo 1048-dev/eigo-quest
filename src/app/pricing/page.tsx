@@ -22,7 +22,7 @@ export default function PricingPage() {
 
       {!cfg.enabled && (
         <p className="rounded-xl border border-[var(--sky)]/50 bg-[var(--sky)]/10 p-3 text-sm" role="note">
-          現在は試験公開中のため、料金はかかりません。有料での提供を始めるときは、事前にお知らせします。
+          現在は試験公開中のため、料金はかかりません（無料体験の日数の制限もありません）。下の料金・お支払いの内容は、有料での提供を始めたあとのものです。始めるときは、事前にお知らせします。
         </p>
       )}
 

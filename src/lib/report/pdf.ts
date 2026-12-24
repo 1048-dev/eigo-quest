@@ -182,7 +182,7 @@ export function layoutReport(c: Canvas, r: MonthlyReport, level = 0): { dropped:
   para(r.nextLessonNo
     ? "「1か月ワークブック」（このレポートと同じ画面から開けます）は、これから進む 20 レッスンと連動しています。1日1枚を目安に、アプリのあとで取り組んでください。"
     : "これまでの「1か月ワークブック」（このレポートと同じ画面から開けます）で、にがてな所を くり返し 復習できます。", 8.5, 10, GREY);
-  const footer = "Eigo Quest 学習レポート";
+  const footer = "英語クエスト 学習レポート";
   c.text(A4_W / 2 - c.width(footer, 8) / 2, 24, footer, 8, GREY);
   return { dropped };
 }
@@ -225,7 +225,7 @@ export async function renderReportWithPdfLib(r: MonthlyReport, opts: { fontFile?
     width: (s, size) => font.widthOfTextAtSize(s, size),
   }, r);
   const when = opts.now ?? new Date();
-  doc.setTitle(clean(`Eigo Quest ${r.monthLabelJa}の学習レポート（${nameForPdf(r.childName)}）`));
+  doc.setTitle(clean(`英語クエスト ${r.monthLabelJa}の学習レポート（${nameForPdf(r.childName)}）`));
   doc.setProducer("Eigo Quest");
   doc.setCreator("Eigo Quest");
   doc.setCreationDate(when);
@@ -278,7 +278,7 @@ export function basicReportPdf(r: MonthlyReport): Buffer {
     rect: (x, y, w, h, c) => ops.push(`${c.join(" ")} rg ${x.toFixed(2)} ${y.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)} re f`),
     width: approxWidth,
   }, r);
-  return buildPdf(ops.join("\n"), `Eigo Quest ${r.monthLabelJa}の学習レポート`);
+  return buildPdf(ops.join("\n"), `英語クエスト ${r.monthLabelJa}の学習レポート`);
 }
 
 function buildPdf(content: string, title: string): Buffer {

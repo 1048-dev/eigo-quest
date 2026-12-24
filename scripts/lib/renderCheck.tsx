@@ -580,7 +580,7 @@ export function yearlyCases(test: YearlyTest): RenderCase[] {
     { where: `${Y} writing 書いた`, el: <YearlyView state={state} test={test} initial={{ phase: "writing", answers: sample }} />, expect: [test.writing.kind === "words" ? null : test.writing.sample] },
     { where: `${Y} さいてんちゅう`, el: <YearlyView state={state} test={test} initial={{ phase: "submitting" }} />, expect: ["さいてんちゅう"] },
     {
-      where: `${Y} 結果（はじめて）`, el: <YearlyView state={state} test={test} initial={{ phase: "result", outcome: { ok: true, result, growth: null, saved: false, messageJa: "けっかは この たんまつに のこしたよ" } }} />,
+      where: `${Y} 結果（はじめて）`, el: <YearlyView state={state} test={test} initial={{ phase: "result", outcome: { ok: true, result, growth: null, saved: false, messageJa: "けっかは この きかいに のこしたよ" } }} />,
       expect: ["よく がんばったね！", result.band, "おうちの方へ", "はじめての 力だめしです", ...test.speaking.prompts.flatMap((p) => [p.askEn, p.kind !== "readAloud" ? p.sample : null]), test.writing.sample, `${result.total}`],
     },
     { where: `${Y} 結果（のびた）`, el: <YearlyView state={state} test={test} initial={{ phase: "result", outcome: { ok: true, result, growth, saved: true, messageJa: "きろくしたよ" } }} />, expect: [growth.delta.total > 0 ? `ちから スコアが ${growth.delta.total} アップ` : null, "からの のび"] },

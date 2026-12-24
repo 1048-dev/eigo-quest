@@ -67,7 +67,7 @@ export async function submitYearlyTest(test: YearlyTest, answers: YearlyAnswers,
     saveLocalYearly(result);
     return { ok: true, result, growth: prev ? growthBetween(prev, result) : null, saved: false, messageJa };
   };
-  if (offline) return scoreHere("けっかは この たんまつに のこしたよ（おためしモード）。");
+  if (offline) return scoreHere("けっかは この きかいに のこしたよ（おためしモード）。");
   // AI 採点を 待つので ながめに 待つ（二重送信を さけるため リトライは しない）
   const r = await apiRequest("/api/yearly/submit", YearlySubmitResponseSchema, { method: "POST", body: JSON.stringify({ stage: test.stage, answers, learnerRef }) }, { timeoutMs: 45_000, retries: 0 });
   if (r.ok && r.data.ok && r.data.result && r.data.saved) return { ok: true, result: r.data.result as YearlyResult, growth: r.data.growth, saved: true, messageJa: r.data.messageJa };

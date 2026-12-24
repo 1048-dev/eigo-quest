@@ -275,8 +275,8 @@ export const WORLD_04: LessonRolePlay[] = [
       ["Can I have a hint?", "ヒント くれる？", "Sure! It's red. It's small. It's in the sea.", "いいよ！ あかくて ちいさい。うみに いるよ。"],
     ]),
     T("Push the button and ask!", "ボタンを おして きいてね！", [
-      ["Is it a crab?", "カニ かな？", "That's right! One point!", "あたり！ 1てん！"],
-      ["Is it a fish?", "さかな かな？", "Good try! It's a crab!", "おしい！ カニだよ！"],
+      ["Is it a crab?", "かに かな？", "That's right! One point!", "あたり！ 1てん！"],
+      ["Is it a fish?", "さかな かな？", "Good try! It's a crab!", "おしい！ かにだよ！"],
     ]),
     T("Question two! It's yellow. It's long. It's yummy!", "だい2もん！ きいろくて ながくて おいしい！", [
       ["Is it a banana?", "バナナ かな？", "Yes! Another point!", "あたり！ また 1てん！"],

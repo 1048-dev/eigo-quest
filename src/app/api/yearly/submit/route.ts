@@ -51,5 +51,5 @@ export const POST = withApi("yearly-submit", async (req) => {
   const test = await loadYearlyTest(body.stage);
   if (!test) return jsonError("その ちからだめしは みつからないよ。", 404);
   const result = buildResult(test, sanitizeAnswers(test, body.answers), localDate(new Date()));
-  return jsonOk({ ok: true, saved: false, result, growth: null, messageJa: "けっかは この たんまつに のこすよ。" } satisfies YearlySubmitResponse);
+  return jsonOk({ ok: true, saved: false, result, growth: null, messageJa: "けっかは この きかいに のこすよ。" } satisfies YearlySubmitResponse);
 });

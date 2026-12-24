@@ -67,7 +67,7 @@ export function TrialCarryDialog({ child, index, server, onDone }: { child: Chil
           <>
             <h2 id="carry-title" className="rpg-title mt-2 text-xl">おためしで あそんだ きろくを ひきつぐ？</h2>
             <p className="mt-2 text-sm">
-              この たんまつで あそんだ <span className="font-black text-[var(--volt)]">レッスン {lessons}こ</span>
+              この きかいで あそんだ <span className="font-black text-[var(--volt)]">レッスン {lessons}こ</span>
               {tests > 0 && <>・<span className="font-black text-[var(--volt)]">テスト {tests}こ</span></>}
               {coins > 0 && <>・<span className="font-black text-[var(--volt)]">コイン {coins}</span></>}
               {" "}を、<span className="font-black">{child.nickname}さん</span>の きろくに するよ。

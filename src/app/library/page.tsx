@@ -102,7 +102,7 @@ export default function LibraryPage() {
   return (
     <div className="space-y-5">
       <HeroScene title="えいごの としょかん" subtitle="まいにち すこしずつ えいごに ふれよう" variant="dashboard" />
-      <OfflineNote show={state.offline} note="スタンプは この たんまつに のこるよ" />
+      <OfflineNote show={state.offline} note="スタンプは この きかいに のこるよ" />
 
       <CompanionBubble line={{ mood: "happy", text: `ひらいている おはなしは ${openCount}/${stories.length}こ。${nextStory ? `Lesson ${nextStory.unlockLesson} を クリアすると つぎの おはなしが ひらくよ！` : "ぜんぶ ひらいたね！ すごい！"}` }} />
 
