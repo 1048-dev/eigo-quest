@@ -6213,3 +6213,37 @@ loop24-voice-audit: 声の けんさ 86,666 こ・よめない 0（約 715 び�
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまった）。
+
+## 改善ループ 211（2026-12-24）— ElevenLabs の クレジットが ほんとうは のこり 28 → 声が いる なおし 257 ops は OPS_LATER（クレジット まち）・声が できた 50 ops（Good morning → Hello 8・こたえの だん 3・1年の「じょうずに できたね」4・tpr の「見た」4）・tts-generate は API が いった のこりを しんじる（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.29 GB**・おわり 約 0.27 GB（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ばらばらの オブジェクトは 490 こ（45 MB）→ repack は しなかった。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa211-rules.md`）
+- A: ループ 210 の 差分（130 か所・まちがい なし）＋ ループ 210 の のこり → s0 の Good morning 112 レッスンを しらべ 54 を Hello に（あさの 場面 13・レッスンの ことば 24・Good evening 21 は ぜんぶ よるの 場面 → のこす）・L1155 s6・L981 s6（`.tmp/qa211a`）。
+- B: ランダム 25 レッスン（69,71,172,224,258,263,302,387,437,443,454,455,504,666,708,744,824,846,898,1007,1009,1029,1063,1082,1125・`.tmp/qa211b`）→ こたえの だん 16・黒板 17 まい・L455／L1063 s0（69 ops）。
+- C: あたらしい みかた **きまった 声が 子どもの こえを きいた／すがたを 見たと いう**（こたえ いがいの だん ぜんぶ）→ フォニックスの Your turn の あとの「Wonderful reading!」など 14・tpr 8・wrap 2・1年の 字幕 5（84 ops・`.tmp/qa211c`）。
+- 上位 10 と きめた ことは BACKLOG の ループ 211。
+
+### なおした こと
+- ないよう: `scripts/loop211-content.mjs`（`.tmp/build211.mjs` で つくる・`.tmp/mk211.mjs` で かさなり たしかめ・2かい うごかしても おなじ）。はじめ 310 かえた → 声が つくれなかった だんを もどして **50 かえた**（OPS_LEFT 25・OPS_RANDOM 10・OPS_HEARD 15）＋ **OPS_LATER 257**（あてて いない）。L130／L177／L202／L258 の Good morning と L337 は のこした。`npm run phrasebook:doc`・`npm run stickers:index`。
+- **声**: `node scripts/disk-guard.mjs --min 40 -- npm run tts:generate -- --reserve 20000` → 19 文 つくった ところで ElevenLabs が **quota_exceeded（のこり 28 クレジット）**。記録からの 計算（のこり 約 58,300）は まちがい だった。→ 声が ない 95 だんを `.tmp/later211.mjs` で ループ 211 の まえ（b18cd75b）の だんに もどした（ロボットの 声に しない）。`.tmp/miss211.ts`: 声が ない だん 0（のこる 70 は まえから ある かいわの きれはし）。
+- src（scripts）: `scripts/tts-generate.ts` — 記録（quotaSnapshot）の あとに ElevenLabs が「のこり N」と いったら、計算より 少ない とき N を つかう。`--dry-run` で「のこり 28・こんかい つかう 上限 0」と でる ことを たしかめた。
+- まえの ループの スクリプト: いったん loop164 L681・loop180 L1007・loop182 L443／L454 の to を そろえたが、その だんは もどした ので もとの まま。`.tmp/dry170.mjs`（まえの ループ ぜんぶ）は 0 かえた。
+- tests: `tests/loop211.test.ts`（6）。
+
+声: 19 文（character-cost 869）。**のこり 28 クレジット**（ElevenLabs の こたえ）。1200 / 1200 レッスン の 声は そろった まま（もどした ので）。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit（`--since 2026-12-24T13:55`・あたらしい 19 こ）: よめない 0。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: vitest 326 ファイル・5,686 こ PASS（shard 4 の phrasebook 1 こは phrasebook:doc を つくりなおして PASS）
+- check:all: **して いない**（ディスク）。ブラウザでの マイクの たしかめも して いない（ビルド なし）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜211 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- **ElevenLabs の クレジットが 0**: これからの ループは 声が かわらない なおし だけ（say・黒板を かえない）。クレジットが もどったら `OPS_LATER` を あてて tts:generate。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜211・とくに Your turn の マイク L487 s17・L122・L63 フォニックス・L574／L608）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまった）。

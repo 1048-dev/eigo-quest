@@ -70,8 +70,8 @@ id: `greeting`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good morning! / Good afternoon! / Good evening! | 1+ | L3 | 318 / 125 / 45 / 58 / 58 |  | Time-of-day greetings (school textbook unit). |
-| Hi, everyone! / Good morning, everyone! | 1+ | L4 | 128 / 148 / 88 / 139 / 114 |  | Teacher opening. |
+| Good morning! / Good afternoon! / Good evening! | 1+ | L3 | 338 / 165 / 69 / 58 / 58 |  | Time-of-day greetings (school textbook unit). |
+| Hi, everyone! / Good morning, everyone! | 1+ | L4 | 130 / 160 / 98 / 139 / 114 |  | Teacher opening. |
 | Welcome back! | 1+ | L71 | 28 / 13 / 14 / 12 / 6 |  | Teacher opening for a lesson that continues a story. |
 | Hi there! / Hey! | 1+ | L84 | 24 / 49 / 17 / 19 / 22 |  | Casual, between friends. |
 
@@ -254,8 +254,8 @@ id: `praise`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1313 / 768 / 671 / 632 / 370 |  |  |
-| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 205 / 147 / 132 / 244 / 98 |  |  |
+| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1315 / 787 / 673 / 638 / 372 |  |  |
+| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 205 / 147 / 132 / 246 / 98 |  |  |
 | You said "～" so clearly! | 1+ | - | 0 / 0 / 0 / 0 / 0 |  | Praise the specific thing. |
 
 **Avoid**
@@ -306,7 +306,7 @@ id: `classroom`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 122 / 126 / 88 / 90 / 57 |  |  |
-| Can you ～? | 1+ | L9 | 160 / 213 / 344 / 168 / 142 |  | Softer than Please + verb (style guide §4). |
+| Can you ～? | 1+ | L9 | 160 / 209 / 344 / 168 / 142 |  | Softer than Please + verb (style guide §4). |
 
 **Avoid**
 
@@ -405,7 +405,7 @@ id: `agree`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| You're right. / Good idea! / That's a good idea. | 1+ | L22 | 55 / 110 / 125 / 143 / 48 |  |  |
+| You're right. / Good idea! / That's a good idea. | 1+ | L22 | 55 / 110 / 125 / 144 / 48 |  |  |
 | Me neither. | 2+ | L368 | 0 / 40 / 7 / 2 / 3 | ✓ | After a negative sentence. |
 | I think so, too. / I don't think so. | 2+ | L400 | 0 / 60 / 8 / 23 / 3 | ✓ | L528. |
 | I agree. / I disagree. / I don't agree. | 3+ | L729 | 0 / 0 / 34 / 168 / 48 | ✓ |  |
