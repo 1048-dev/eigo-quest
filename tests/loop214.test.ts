@@ -40,7 +40,7 @@ describe("ループ 214: ないよう", () => {
   });
 
   it("ランダムと レッスン いがいの なおし", () => {
-    expect(JSON.stringify(lesson(681).roleplay ?? lesson(681))).not.toContain("コップ");
+    expect(JSON.stringify(lesson(681))).not.toContain("コップ");
     expect(readFileSync("scripts/roleplay/world-23.ts", "utf8")).not.toContain("だっしめん");
     expect(seg(147, 17)).toContain("うん、もってる");
     expect(seg(771, 7)).toContain("ほかには？");
