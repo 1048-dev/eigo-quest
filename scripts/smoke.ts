@@ -226,10 +226,12 @@ async function teacherFlow(browser: Browser) {
       const parts = Number(/(\d+) パート/.exec(await status())?.[1] ?? 0);
       if (parts < 8) fail(name, "teacher", `パートが ${parts} こ（8 こ以上 のはず）`);
       await page.click("[data-testid=teacher-start]");
-      await subJa.first().waitFor({ timeout: 10_000 });
-      const ja1 = (await subJa.first().innerText()).trim();
+      // ループ 213: loop138 から かなモード（おためしの 子 = 1・2年 あつかい）では 漢字の ある 日本語 字幕は 出さない
+      // → L401〜 は 英語の 字幕 だけでも よい（L1〜400 は 日本語が かならず ある）
+      await classroom.locator('p[lang="en"], p[lang="ja"]').first().waitFor({ timeout: 10_000 });
+      const ja1 = (await subJa.count()) ? (await subJa.first().innerText()).trim() : "";
       const en1 = (await subEn.count()) ? (await subEn.first().innerText()).trim() : "";
-      if (!ja1) fail(name, "teacher", "日本語の 字幕が からっぽ");
+      if (!ja1 && (n <= 400 || !en1)) fail(name, "teacher", "日本語の 字幕が からっぽ");
       if (n > 600 && !en1) fail(name, "teacher", "英語だけの ワールドなのに 英語の 字幕が ない");
       if (!/^1 \/ \d+\s+あいさつ/.test(await status())) fail(name, "teacher", `さいしょが あいさつ でない（${await status()}）`);
       await page.click("[data-testid=teacher-skip]");
@@ -243,8 +245,9 @@ async function teacherFlow(browser: Browser) {
       await page.locator('button[aria-label$=": まとめ"]').last().click();
       await page.waitForFunction(() => /まとめ$/.test(([...document.querySelectorAll("[data-testid=virtual-classroom] p.text-center.text-xs.font-bold")].pop()?.textContent ?? "").trim()), undefined, { timeout: 5_000 })
         .catch(() => fail(name, "teacher", "「まとめ」に ジャンプ できない"));
-      const wrapJa = (await subJa.first().innerText().catch(() => "")).trim();
-      if (!wrapJa) fail(name, "teacher", "まとめの 字幕が ない");
+      const wrapJa = (await subJa.first().innerText({ timeout: 3_000 }).catch(() => "")).trim();
+      const wrapEn = (await subEn.first().innerText({ timeout: 3_000 }).catch(() => "")).trim();
+      if (!wrapJa && (n <= 400 || !wrapEn)) fail(name, "teacher", "まとめの 字幕が ない");
       await checkText(page, name);
       await page.click("[data-testid=teacher-next]");
       await classroom.waitFor({ state: "detached", timeout: 10_000 }).catch(() => fail(name, "teacher", "つぎへ で 先生の 画面が おわらない"));
