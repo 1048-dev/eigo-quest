@@ -2481,7 +2481,7 @@
         {
           "en": "Find a friend.",
           "ja": "ともだちを みつけて。",
-          "action": "あるいて ペアを さがす",
+          "action": "あるいて ペアを さがす（ひとりなら ぬいぐるみを さがす）",
           "emoji": "🔍"
         },
         {
@@ -6059,9 +6059,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "June! せいかい！ June is in summer. Sunny and smart!",
-            "subtitleJa": "こたえは June！ せいかい！ 6がつは なつ。あかるくて かしこい！",
-            "subtitleEn": "June! June is in summer. Sunny and smart!",
+            "say": "June! せいかい！ June is in summer. Sunny and fun!",
+            "subtitleJa": "こたえは June！ せいかい！ 6がつは なつ。あかるくて たのしい！",
+            "subtitleEn": "June! June is in summer. Sunny and fun!",
             "gesture": "clap",
             "slide": {
               "title": "こたえ",
@@ -8563,7 +8563,7 @@
         {
           "en": "Turn to your partner.",
           "ja": "となりの ひとの ほうを むいて。",
-          "action": "ペアの ほうを むく",
+          "action": "ペアの ほうを むく（ひとりなら がめんを むく）",
           "emoji": "🔄"
         },
         {
@@ -9108,9 +9108,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "It's A! Same sound, ee. But the meanings are different. You're a sound detective! つづりで いみが かわるんだね。",
-            "subtitleJa": "こたえは A！ おなじ「イー」。でも いみは ちがうよ。おとの たんていさん だね！ つづりで いみが かわるんだね。",
-            "subtitleEn": "It's A! Same sound, ee. But the meanings are different. You're a sound detective!",
+            "say": "It's A! Same sound, ee. But the meanings are different. Be a sound detective! つづりで いみが かわるんだね。",
+            "subtitleJa": "こたえは A！ おなじ「イー」。でも いみは ちがうよ。おとの たんていさんに なろう！ つづりで いみが かわるんだね。",
+            "subtitleEn": "It's A! Same sound, ee. But the meanings are different. Be a sound detective!",
             "gesture": "clap",
             "slide": {
               "title": "こたえ",
@@ -11607,7 +11607,7 @@
         {
           "en": "Stand next to your friend.",
           "ja": "ともだちの となりに たって。",
-          "action": "ペアで ならぶ",
+          "action": "ペアで ならぶ（ひとりなら ぬいぐるみと）",
           "emoji": "🧑‍🤝‍🧑"
         },
         {

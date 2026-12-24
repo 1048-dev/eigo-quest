@@ -1962,7 +1962,7 @@
         {
           "en": "Turn to your friend.",
           "ja": "ともだちの ほうを むいて。",
-          "action": "となりを むく",
+          "action": "となりを むく（ひとりなら がめんを むく）",
           "emoji": "↪️"
         },
         {
@@ -11494,14 +11494,14 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "It's A! Ate is the past. And nobody eats a table, not even Birimo! あはは、せいかい！",
-            "subtitleJa": "こたえは A！ ate は すぎた こと。それに テーブルは だれも たべないよ、ビリモでもね！ あはは、せいかい！",
-            "subtitleEn": "It's A! Ate is the past. And nobody eats a table, not even Birimo!",
+            "say": "It's A, I ate a little cake! Ate is the past. And nobody eats a table, not even Birimo! あはは、せいかい！",
+            "subtitleJa": "こたえは A、「ちいさな ケーキを たべたよ。」 ate は すぎた こと。それに テーブルは だれも たべないよ、ビリモでもね！ あはは、せいかい！",
+            "subtitleEn": "It's A, I ate a little cake! Ate is the past. And nobody eats a table, not even Birimo!",
             "gesture": "clap",
             "slide": {
               "title": "こたえ",
               "items": [
-                "I ate ～."
+                "I ate a little cake."
               ],
               "emoji": "🎉"
             }
@@ -14774,7 +14774,7 @@
         {
           "en": "Ask your partner.",
           "ja": "あいてに しつもんして。",
-          "action": "となりを むいて しつもん",
+          "action": "となりを むいて しつもん（ひとりなら ビリモに）",
           "emoji": "💬"
         },
         {

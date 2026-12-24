@@ -649,9 +649,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! They carry letters to people far away. Super listening!",
-            "subtitleJa": "こたえは B！ とおくに いる ひとたちに てがみを はこぶ。よく きけたね！",
-            "subtitleEn": "It's B! They carry letters to people far away. Super listening!",
+            "say": "It's B! They carry letters to people far away. Did you hear it?",
+            "subtitleJa": "こたえは B！ とおくに いる ひとたちに てがみを はこぶ。よく きけたかな？",
+            "subtitleEn": "It's B! They carry letters to people far away. Did you hear it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -3255,9 +3255,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Hi, it's Kiko. That sounds friendly. This is Kiko speaking. That sounds polite. Both are good. So smart!",
-            "subtitleJa": "こたえは A！ Hi, it's Kiko は したしい いいかた。This is Kiko speaking は ていねい。どちらも いいね。かしこい！",
-            "subtitleEn": "It's A! Hi, it's Kiko. That sounds friendly. This is Kiko speaking. That sounds polite. Both are good. So smart!",
+            "say": "It's A! Hi, it's Kiko. That sounds friendly. This is Kiko speaking. That sounds polite. Both are good. Did you get it?",
+            "subtitleJa": "こたえは A！ Hi, it's Kiko は したしい いいかた。This is Kiko speaking は ていねい。どちらも いいね。わかったかな？",
+            "subtitleEn": "It's A! Hi, it's Kiko. That sounds friendly. This is Kiko speaking. That sounds polite. Both are good. Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -5843,9 +5843,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! On the left, there's a big bookshelf. On the right, there's his bed. Sharp eyes!",
-            "subtitleJa": "こたえは B！ ひだりに おおきな ほんだな。みぎに ベッド。よく みてたね！",
-            "subtitleEn": "It's B! On the left, there's a big bookshelf. On the right, there's his bed. Sharp eyes!",
+            "say": "It's B! On the left, there's a big bookshelf. On the right, there's his bed. Did you see it?",
+            "subtitleJa": "こたえは B！ ひだりに おおきな ほんだな。みぎに ベッド。よく みえたかな？",
+            "subtitleEn": "It's B! On the left, there's a big bookshelf. On the right, there's his bed. Did you see it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -8533,7 +8533,7 @@
         {
           "en": "Whisper to the next person.",
           "ja": "つぎの ひとに ささやいて。",
-          "action": "となりの ひとの みみに てを あてる",
+          "action": "となりの ひとの みみに てを あてる（ひとりなら ぬいぐるみに）",
           "emoji": "👂"
         },
         {
@@ -9110,9 +9110,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! The bus leaves at nine. No bananas leaving at night! Great listening!",
-            "subtitleJa": "こたえは B！ バスは 9じに でる。バナナは よるに でかけないよ。よく きけたね！",
-            "subtitleEn": "It's B! The bus leaves at nine. No bananas leaving at night! Great listening!",
+            "say": "It's B! The bus leaves at nine. No bananas leaving at night! Did you hear it?",
+            "subtitleJa": "こたえは B！ バスは 9じに でる。バナナは よるに でかけないよ。よく きけたかな？",
+            "subtitleEn": "It's B! The bus leaves at nine. No bananas leaving at night! Did you hear it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -11403,9 +11403,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Good morning, everyone! Brrr, it's cold today. Put on your warm hat. Look out the window. Everything is white!",
-            "subtitleJa": "おはよう、みんな！ ぶるぶる、きょうは さむいね。あたたかい ぼうしを かぶって。まどの そとを みて。ぜんぶ まっしろ！",
-            "subtitleEn": "Good morning, everyone! Brrr, it's cold today. Put on your warm hat. Look out the window. Everything is white!",
+            "say": "Good morning, everyone! Brrr, it's cold today. Put on your warm hat. Look out the tower window. Everything is white!",
+            "subtitleJa": "おはよう、みんな！ ぶるぶる、きょうは さむいね。あたたかい ぼうしを かぶって。とうの まどの そとを みて。ぜんぶ まっしろ！",
+            "subtitleEn": "Good morning, everyone! Brrr, it's cold today. Put on your warm hat. Look out the tower window. Everything is white!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -17403,8 +17403,8 @@
             "slide": {
               "title": "Point",
               "items": [
-                "I like letters by bird mail! They're slow, but exciting!",
-                "Great opinions! Everyone has a different reason.",
+                "I like letters by bird mail!",
+                "Everyone has a different reason, and that's OK.",
                 "because ～"
               ],
               "emoji": "💡"

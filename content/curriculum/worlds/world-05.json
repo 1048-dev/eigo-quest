@@ -651,7 +651,7 @@
         {
           "en": "Shake hands with a friend.",
           "ja": "ともだちと あくしゅして。",
-          "action": "となりの ひとと あくしゅ",
+          "action": "となりの ひとと あくしゅ（ひとりなら エアーで）",
           "emoji": "🤝"
         },
         {
@@ -3694,7 +3694,7 @@
         {
           "en": "Tag a friend.",
           "ja": "ともだちに タッチ。",
-          "action": "ともだちの かたに そっと タッチ",
+          "action": "ともだちの かたに そっと タッチ（ひとりなら ぬいぐるみに）",
           "emoji": "👋"
         },
         {
@@ -10845,9 +10845,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Good night! ねる まえは Good night. あさは Wake up! You're so smart!",
-            "subtitleJa": "こたえは Good night. ねる まえは Good night. あさは Wake up! すごい！",
-            "subtitleEn": "Good night! You're so smart!",
+            "say": "Good night! ねる まえは Good night. あさは Wake up! Did you get it?",
+            "subtitleJa": "こたえは Good night. ねる まえは Good night. あさは Wake up! あたったかな？",
+            "subtitleEn": "Good night! Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "こたえ",
@@ -17298,9 +17298,9 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Good morning! It's Monday! げつようびの あさって、ばたばた するよね。きょうは みんなで がっこうの じゅんびを するよ。Are you ready?",
-            "subtitleJa": "おはよう！ げつようびだ！ げつようびの あさって ばたばた するよね。きょうは がっこうの じゅんびを するよ。じゅんび いい？",
-            "subtitleEn": "Good morning! It's Monday! Are you ready?",
+            "say": "Good morning! Let's pretend it's Monday! げつようびの あさって、ばたばた するよね。きょうは みんなで がっこうの じゅんびを するよ。Are you ready?",
+            "subtitleJa": "おはよう！ きょうは げつようびの つもりで いこう！ げつようびの あさって ばたばた するよね。きょうは がっこうの じゅんびを するよ。じゅんび いい？",
+            "subtitleEn": "Good morning! Let's pretend it's Monday! Are you ready?",
             "gesture": "wave",
             "slide": {
               "title": "がっこうの じゅんび",

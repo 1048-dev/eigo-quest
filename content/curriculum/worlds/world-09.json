@@ -1891,9 +1891,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "It's A! Please call me Bibi. First \"call me,\" then the name. Super smart! じゅんばんが だいじ！",
-            "subtitleJa": "こたえは A！「ビビって よんで。」 call me の あとに なまえ。とても かしこいね！ じゅんばんが だいじ！",
-            "subtitleEn": "It's A! Please call me Bibi. First \"call me,\" then the name. Super smart!",
+            "say": "It's A! Please call me Bibi. First \"call me,\" then the name. Did you get it? じゅんばんが だいじ！",
+            "subtitleJa": "こたえは A！「ビビって よんで。」 call me の あとに なまえ。わかったかな？ じゅんばんが だいじ！",
+            "subtitleEn": "It's A! Please call me Bibi. First \"call me,\" then the name. Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "こたえ",
@@ -4464,9 +4464,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "It's A! I usually walk to school. \"Usually\" comes right after \"I.\" You're a pro! I の すぐ あとだね。",
-            "subtitleJa": "こたえは A！「I usually walk to school.」 usually は I の すぐ あと。プロだね！ I の すぐ あとだね。",
-            "subtitleEn": "It's A! I usually walk to school. \"Usually\" comes right after \"I.\" You're a pro!",
+            "say": "It's A! I usually walk to school. \"Usually\" comes right after \"I.\" Did you get it? I の すぐ あとだね。",
+            "subtitleJa": "こたえは A！「I usually walk to school.」 usually は I の すぐ あと。わかったかな？ I の すぐ あとだね。",
+            "subtitleEn": "It's A! I usually walk to school. \"Usually\" comes right after \"I.\" Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "こたえ",
@@ -9680,7 +9680,7 @@
         {
           "en": "Make a pair.",
           "ja": "ペアを つくって。",
-          "action": "となりの ひとと てを つなぐ",
+          "action": "となりの ひとと てを つなぐ（ひとりなら じぶんの てを にぎる）",
           "emoji": "🤝"
         }
       ],
@@ -9933,9 +9933,9 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Welcome back, everyone! Summer vacation is over. We're on the sky beach with Haru and friends. なつやすみの おもいでを はなそう！",
-            "subtitleJa": "みんな、おかえり！ なつやすみが おわったね。ハルくんたちと そらの はまべに いるよ。なつやすみの おもいでを はなそう！",
-            "subtitleEn": "Welcome back, everyone! Summer vacation is over. We're on the sky beach with Haru and friends.",
+            "say": "Welcome back, everyone! Let's pretend summer vacation is over. We're on the sky beach with Haru and friends. なつやすみの おもいでを はなそう！",
+            "subtitleJa": "みんな、おかえり！ なつやすみが おわった つもりで いこう。ハルくんたちと そらの はまべに いるよ。なつやすみの おもいでを はなそう！",
+            "subtitleEn": "Welcome back, everyone! Let's pretend summer vacation is over. We're on the sky beach with Haru and friends.",
             "gesture": "wave",
             "slide": {
               "title": "うみへ いった",
@@ -11224,9 +11224,9 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Good morning, everyone! It's our first day back at school. I missed you! 2がっきの はじまりだね。",
-            "subtitleJa": "みんな、おはよう！ きょうから また がっこうが はじまるよ。あいたかったよ！ 2がっきの はじまりだね。",
-            "subtitleEn": "Good morning, everyone! It's our first day back at school. I missed you!",
+            "say": "Good morning, everyone! Let's pretend it's our first day back at school. I missed you! 2がっきの はじまりの つもりで いこう。",
+            "subtitleJa": "みんな、おはよう！ 2がっきの さいしょの ひの つもりで いこう。あいたかったよ！",
+            "subtitleEn": "Good morning, everyone! Let's pretend it's our first day back at school. I missed you!",
             "gesture": "wave",
             "slide": {
               "title": "なつやすみは どうだった？",
@@ -18697,8 +18697,8 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "It's A! You can see famous paintings. That's a good reason! Excellent thinking! りゆうを いえたね。",
-            "subtitleJa": "こたえは A！「ゆうめいな えが みられるよ。」 いい りゆうだね！ すばらしい かんがえ！ りゆうを いえたね。",
+            "say": "It's A! You can see famous paintings. That's a good reason! Excellent thinking! りゆうを いえるね。",
+            "subtitleJa": "こたえは A！「ゆうめいな えが みられるよ。」 いい りゆうだね！ すばらしい かんがえ！ りゆうを いえるね。",
             "subtitleEn": "It's A! You can see famous paintings. That's a good reason! Excellent thinking!",
             "gesture": "clap",
             "slide": {

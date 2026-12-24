@@ -21,9 +21,9 @@ export const LINE_INSERTS = [];
 
 /** ループ 183 の のこり: L605・L660・L514 と 4年の こたえの 黒板 11 */
 export const OPS_LEFTOVER = [
-  [605,"teacher.segments.19.say",null,"It's A! Hi, it's Kiko. That sounds friendly. This is Kiko speaking. That sounds polite. Both are good. So smart!"],
-  [605,"teacher.segments.19.subtitleEn",null,"It's A! Hi, it's Kiko. That sounds friendly. This is Kiko speaking. That sounds polite. Both are good. So smart!"],
-  [605,"teacher.segments.19.subtitleJa",null,"こたえは A！ Hi, it's Kiko は したしい いいかた。This is Kiko speaking は ていねい。どちらも いいね。かしこい！"],
+  [605,"teacher.segments.19.say",null,"It's A! Hi, it's Kiko. That sounds friendly. This is Kiko speaking. That sounds polite. Both are good. Did you get it?"],
+  [605,"teacher.segments.19.subtitleEn",null,"It's A! Hi, it's Kiko. That sounds friendly. This is Kiko speaking. That sounds polite. Both are good. Did you get it?"],
+  [605,"teacher.segments.19.subtitleJa",null,"こたえは A！ Hi, it's Kiko は したしい いいかた。This is Kiko speaking は ていねい。どちらも いいね。わかったかな？"],
   [605,"teacher.segments.19.slide.items",null,["Hi, it's Kiko."]],
   [660,"teacher.segments.19.say","But wait. Riko found a green leaf on the last page. And a map! It says Green Laboratory.","But wait. Riko says, Look! The last page of the open book has a picture of a green leaf. And a map! It says Green Laboratory. That's our next stop."],
   [660,"teacher.segments.19.subtitleEn","But wait. Riko found a green leaf on the last page. And a map! It says Green Laboratory.","But wait. Riko says, Look! The last page of the open book has a picture of a green leaf. And a map! It says Green Laboratory. That's our next stop."],
@@ -142,9 +142,9 @@ export const OPS_GRADE12 = [
   [237,"teacher.segments.19.say",null,"It's A! Turn right at the second corner. You're a great guide! 2ばんめの かど、せいかい！"],
   [237,"teacher.segments.19.subtitleEn",null,"It's A! Turn right at the second corner. You're a great guide!"],
   [237,"teacher.segments.19.subtitleJa",null,"こたえは A！「Turn right at the second corner.」 すばらしい ガイドだね！ 2ばんめの かど、せいかい！"],
-  [247,"teacher.segments.19.say",null,"It's A! I usually walk to school. \"Usually\" comes right after \"I.\" You're a pro! I の すぐ あとだね。"],
-  [247,"teacher.segments.19.subtitleEn",null,"It's A! I usually walk to school. \"Usually\" comes right after \"I.\" You're a pro!"],
-  [247,"teacher.segments.19.subtitleJa",null,"こたえは A！「I usually walk to school.」 usually は I の すぐ あと。プロだね！ I の すぐ あとだね。"],
+  [247,"teacher.segments.19.say",null,"It's A! I usually walk to school. \"Usually\" comes right after \"I.\" Did you get it? I の すぐ あとだね。"],
+  [247,"teacher.segments.19.subtitleEn",null,"It's A! I usually walk to school. \"Usually\" comes right after \"I.\" Did you get it?"],
+  [247,"teacher.segments.19.subtitleJa",null,"こたえは A！「I usually walk to school.」 usually は I の すぐ あと。わかったかな？ I の すぐ あとだね。"],
   [253,"teacher.segments.19.say",null,"It's A! You can see kangaroos in Australia. In Germany, you can visit old castles. Perfect! しって いたかな？"],
   [253,"teacher.segments.19.subtitleEn",null,"It's A! You can see kangaroos in Australia. In Germany, you can visit old castles. Perfect!"],
   [253,"teacher.segments.19.subtitleJa",null,"こたえは A！「オーストラリアでは カンガルーが みられる。」 ドイツでは ふるい おしろに いけるね。かんぺき！ しって いたかな？"],

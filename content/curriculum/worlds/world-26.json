@@ -392,8 +392,8 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "It's a theater! Hello! … Did you hear that? The echo said hello, too.",
-                "I'm playing Mr. Hoot! Welcome to the theater! The show starts soon."
+                "Hello! Did you hear that? The echo said hello, too.",
+                "Welcome to the theater! The show starts soon."
               ],
               "emoji": "🦉"
             }
@@ -408,8 +408,8 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "Really?! A show? Where do we sit?",
-                "Sit in the front row. But the echoes are very quiet these days."
+                "Really?! Where do we sit?",
+                "Sit in the front row."
               ],
               "emoji": "💺"
             }
@@ -606,9 +606,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Really?! Up, up, up! You sound so happy. Great listening!",
-            "subtitleJa": "こたえは A！ Really?! うえ、うえ、うえ！ とっても うれしそう。よく きけたね！",
-            "subtitleEn": "It's A! Really?! Up, up, up! You sound so happy. Great listening!",
+            "say": "It's A! Really?! Up, up, up! You sound so happy. Did you hear it?",
+            "subtitleJa": "こたえは A！ Really?! うえ、うえ、うえ！ とっても うれしそう。よく きけたかな？",
+            "subtitleEn": "It's A! Really?! Up, up, up! You sound so happy. Did you hear it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -6534,7 +6534,7 @@
         {
           "en": "Give your team a high five.",
           "ja": "チームの なかまと ハイタッチ。",
-          "action": "となりの ひとと ハイタッチする",
+          "action": "となりの ひとと ハイタッチする（ひとりなら エアーで）",
           "emoji": "✋"
         }
       ],
@@ -11643,9 +11643,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! LAST is important. The very last cookie! Wow, great ears!",
-            "subtitleJa": "こたえは B！ LAST が だいじ。いちばん さいごの クッキー！ わあ、よく きけたね！",
-            "subtitleEn": "It's B! LAST is important. The very last cookie! Wow, great ears!",
+            "say": "It's B! LAST is important. The very last cookie! Did you hear it?",
+            "subtitleJa": "こたえは B！ LAST が だいじ。いちばん さいごの クッキー！ よく きけたかな？",
+            "subtitleEn": "It's B! LAST is important. The very last cookie! Did you hear it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -15504,7 +15504,7 @@
         {
           "en": "Hold hands and bow together. One, two, three!",
           "ja": "てを つないで いっしょに おじぎ。いち、に、さん！",
-          "action": "てを つないで おじぎ する",
+          "action": "てを つないで おじぎ する（ひとりなら おじぎだけ）",
           "emoji": "🙇"
         },
         {
@@ -16806,7 +16806,7 @@
         {
           "en": "Show your script to a friend.",
           "ja": "だいほんを ともだちに みせて。",
-          "action": "かみを ともだちに みせる",
+          "action": "かみを ともだちに みせる（ひとりなら がめんに）",
           "emoji": "📜"
         }
       ],
@@ -17430,7 +17430,7 @@
         {
           "en": "Point to the next friend.",
           "ja": "となりの ともだちを ゆびさして。",
-          "action": "となりを ゆびさす",
+          "action": "となりを ゆびさす（ひとりなら ぬいぐるみを）",
           "emoji": "👉"
         },
         {

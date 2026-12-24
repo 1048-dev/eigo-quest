@@ -651,9 +651,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Celeste is the keeper. A baker? Birimo wishes! Great listening!",
-            "subtitleJa": "こたえは A！ セレストは ばんにん だよ。パンやさん？ ビリモは そう だったら いいのにね！ よく きけたね！",
-            "subtitleEn": "It's A! Celeste is the keeper. A baker? Birimo wishes! Great listening!",
+            "say": "It's A! Celeste is the keeper. A baker? Birimo wishes! Did you hear it?",
+            "subtitleJa": "こたえは A！ セレストは ばんにん だよ。パンやさん？ ビリモは そう だったら いいのにね！ よく きけたかな？",
+            "subtitleEn": "It's A! Celeste is the keeper. A baker? Birimo wishes! Did you hear it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -1309,9 +1309,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A, sleepy! But then, Yes! I'm happy now! What a great memory!",
-            "subtitleJa": "こたえは A、ねむい！ でも そのあと「Yes! I'm happy now!」 すごい きおく力だね！",
-            "subtitleEn": "It's A, sleepy! But then, Yes! I'm happy now! What a great memory!",
+            "say": "It's A, sleepy! But then, Yes! I'm happy now! Did you remember?",
+            "subtitleJa": "こたえは A、ねむい！ でも そのあと「Yes! I'm happy now!」 おぼえて いたかな？",
+            "subtitleEn": "It's A, sleepy! But then, Yes! I'm happy now! Did you remember?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -4134,7 +4134,7 @@
         {
           "en": "Smile at your friend!",
           "ja": "友だちに にっこり して！",
-          "action": "となりの 人に えがお",
+          "action": "となりの 人に えがお（ひとりなら がめんに）",
           "emoji": "😊"
         }
       ],
@@ -13631,7 +13631,7 @@
         {
           "en": "Give your friend a high five!",
           "ja": "ともだちと ハイタッチ！",
-          "action": "となりの 人と ハイタッチ",
+          "action": "となりの 人と ハイタッチ（ひとりなら エアーで）",
           "emoji": "✋"
         },
         {
@@ -18353,7 +18353,7 @@
         {
           "en": "Build a bridge with your arms!",
           "ja": "うでで はしを つくって！",
-          "action": "となりの 人と うでで アーチを つくる",
+          "action": "となりの 人と うでで アーチを つくる（ひとりなら じぶんの うでで）",
           "emoji": "🌉"
         },
         {

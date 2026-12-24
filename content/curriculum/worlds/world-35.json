@@ -1691,7 +1691,7 @@
               "title": "Talk",
               "items": [
                 "I partly agree. But then school will finish later.",
-                "Good point. Why don't we make the lunch break longer and the short breaks the same?"
+                "Why don't we make only the lunch break longer?"
               ],
               "emoji": "🍱"
             }
@@ -1887,9 +1887,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Only one part. Longer breaks are nice, but school will finish later. You're so sharp!",
-            "subtitleJa": "こたえは B！ ある ところだけ。ながい 休み時間は いいけど、学校が おわるのが おそく なる。するどいね！",
-            "subtitleEn": "It's B! Only one part. Longer breaks are nice, but school will finish later. You're so sharp!",
+            "say": "It's B! Only one part. Longer breaks are nice, but school will finish later. Did you get it?",
+            "subtitleJa": "こたえは B！ ある ところだけ。ながい 休み時間は いいけど、学校が おわるのが おそく なる。わかったかな？",
+            "subtitleEn": "It's B! Only one part. Longer breaks are nice, but school will finish later. Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -1971,7 +1971,7 @@
         {
           "en": "Change seats with a friend!",
           "ja": "友だちと せきを かわって！",
-          "action": "となりの 人と ばしょを いれかわる",
+          "action": "となりの 人と ばしょを いれかわる（ひとりなら べつの ばしょへ）",
           "emoji": "🪑"
         }
       ],
@@ -3281,7 +3281,7 @@
         {
           "en": "Shake hands with a new friend!",
           "ja": "あたらしい 友だちと あくしゅ！",
-          "action": "となりの 人と あくしゅ する",
+          "action": "となりの 人と あくしゅ する（ひとりなら エアーで）",
           "emoji": "🤝"
         }
       ],
@@ -4556,13 +4556,13 @@
         {
           "en": "Stand next to your friend.",
           "ja": "友だちの となりに たって。",
-          "action": "となりの 人の よこに そっと ならぶ",
+          "action": "となりの 人の よこに そっと ならぶ（ひとりなら ぬいぐるみの よこに）",
           "emoji": "🧑‍🤝‍🧑"
         },
         {
           "en": "Walk with your friend to the teacher.",
           "ja": "友だちと いっしょに 先生の ところへ あるいて。",
-          "action": "となりの 人と ならんで まえへ あるく",
+          "action": "となりの 人と ならんで まえへ あるく（ひとりなら ぬいぐるみと）",
           "emoji": "👩‍🏫"
         }
       ],
@@ -5204,7 +5204,7 @@
         {
           "en": "Make a big circle with everyone!",
           "ja": "みんなで 大きな わに なって！",
-          "action": "となりの 人と 手を つないで わを つくる",
+          "action": "となりの 人と 手を つないで わを つくる（ひとりなら まねで）",
           "emoji": "⭕"
         }
       ],
@@ -10931,9 +10931,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! How about making a map? How about, plus ing. Great listening, brainstormers!",
-            "subtitleJa": "こたえは B！「ちずを つくるのは どう？」 How about の あとは ing。よく きいて いたね、アイデア名人たち！",
-            "subtitleEn": "It's B! How about making a map? How about, plus ing. Great listening, brainstormers!",
+            "say": "It's B! How about making a map? How about, plus ing. Did you hear it, brainstormers?",
+            "subtitleJa": "こたえは B！「ちずを つくるのは どう？」 How about の あとは ing。よく きけたかな、アイデア名人たち？",
+            "subtitleEn": "It's B! How about making a map? How about, plus ing. Did you hear it, brainstormers?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -11015,7 +11015,7 @@
         {
           "en": "Shake hands and say, “That sounds fair!”",
           "ja": "あくしゅ して「それなら こうへいだね！」と いって。",
-          "action": "となりの 人と にっこり あくしゅ する",
+          "action": "となりの 人と にっこり あくしゅ する（ひとりなら エアーで）",
           "emoji": "🤝"
         }
       ],
@@ -14227,7 +14227,7 @@
         {
           "en": "Play Opinion Ping-Pong! Hit the ball to your friend.",
           "ja": "オピニオン・ピンポン！ 友だちに ボールを うって。",
-          "action": "ラケットを ふる まねを して となりの 人を 見る",
+          "action": "ラケットを ふる まねを して となりの 人を 見る（ひとりなら がめんを 見る）",
           "emoji": "🏓"
         },
         {
@@ -14245,7 +14245,7 @@
         {
           "en": "Shake hands with your partner!",
           "ja": "あいてと あくしゅ！",
-          "action": "となりの 人と にっこり あくしゅ する",
+          "action": "となりの 人と にっこり あくしゅ する（ひとりなら エアーで）",
           "emoji": "🤝"
         }
       ],
@@ -18118,7 +18118,7 @@
         {
           "en": "Sit in a circle under the Tree of Voices.",
           "ja": "声の木の 下で わに なって すわって。",
-          "action": "みんなで まるく すわる",
+          "action": "みんなで まるく すわる（ひとりなら その ばで）",
           "emoji": "🌳"
         },
         {
@@ -18732,9 +18732,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Down, down to the bottom of the sea. What an adventure! Great listening!",
-            "subtitleJa": "こたえは B！ したへ したへ、うみの そこまで。すごい ぼうけん！ よく きけたね！",
-            "subtitleEn": "It's B! Down, down to the bottom of the sea. What an adventure! Great listening!",
+            "say": "It's B! Down, down to the bottom of the sea. What an adventure! Did you hear it?",
+            "subtitleJa": "こたえは B！ したへ したへ、うみの そこまで。すごい ぼうけん！ よく きけたかな？",
+            "subtitleEn": "It's B! Down, down to the bottom of the sea. What an adventure! Did you hear it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",

@@ -5142,9 +5142,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! I'm not sure about that. And that's OK! Great listening!",
-            "subtitleJa": "こたえは A！「それは どうかな。」 それで だいじょうぶ！ よく きいて いたね！",
-            "subtitleEn": "It's A! I'm not sure about that. And that's OK! Great listening!",
+            "say": "It's A! I'm not sure about that. And that's OK! Did you hear it?",
+            "subtitleJa": "こたえは A！「それは どうかな。」 それで だいじょうぶ！ よく きけたかな？",
+            "subtitleEn": "It's A! I'm not sure about that. And that's OK! Did you hear it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -5881,7 +5881,7 @@
         {
           "en": "Shake hands with a friend.",
           "ja": "ともだちと あくしゅして。",
-          "action": "となりの ひとと あくしゅする",
+          "action": "となりの ひとと あくしゅする（ひとりなら エアーで）",
           "emoji": "🤝"
         }
       ],
@@ -6548,7 +6548,7 @@
         {
           "en": "Turn to a friend and open your hand.",
           "ja": "ともだちの ほうを むいて、てのひらを むけて。",
-          "action": "となりの ひとに てのひらを 上に して さしだす",
+          "action": "となりの ひとに てのひらを 上に して さしだす（ひとりなら がめんに）",
           "emoji": "🤲"
         },
         {
@@ -13744,7 +13744,7 @@
         {
           "en": "Nod to your friend.",
           "ja": "ともだちに うなずいて。",
-          "action": "となりの ひとを 見て うなずく",
+          "action": "となりの ひとを 見て うなずく（ひとりなら がめんを 見て）",
           "emoji": "↕️"
         }
       ],
@@ -17634,7 +17634,7 @@
         {
           "en": "Read your paragraph to a friend.",
           "ja": "ともだちに 意見文を よんで あげて。",
-          "action": "となりの ひとに むかって かみを よむ",
+          "action": "となりの ひとに むかって かみを よむ（ひとりなら がめんに）",
           "emoji": "📄"
         }
       ],
@@ -19572,9 +19572,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B, a painting of Anchor! Most people chose the painting. You listened so well!",
-            "subtitleJa": "こたえは B、アンカーの え！ いちばん おおくの ひとが えを えらんだね。よく きいて いたね！",
-            "subtitleEn": "It's B, a painting of Anchor! Most people chose the painting. You listened so well!",
+            "say": "It's B, a painting of Anchor! Most people chose the painting. Did you hear it?",
+            "subtitleJa": "こたえは B、アンカーの え！ いちばん おおくの ひとが えを えらんだね。よく きけたかな？",
+            "subtitleEn": "It's B, a painting of Anchor! Most people chose the painting. Did you hear it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",

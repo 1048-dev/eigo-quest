@@ -3843,9 +3843,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Summary. Big beat first. Clap, clap! Super ears!",
-            "subtitleJa": "こたえは A！ summary（「sum」・ma・ry）。さいしょが つよい。ぱち、ぱち！ すばらしい みみ！",
-            "subtitleEn": "It's A! Summary. Big beat first. Clap, clap! Super ears!",
+            "say": "It's A! Summary. Big beat first. Clap, clap! Did you hear it?",
+            "subtitleJa": "こたえは A！ summary（「sum」・ma・ry）。さいしょが つよい。ぱち、ぱち！ よく きけたかな？",
+            "subtitleEn": "It's A! Summary. Big beat first. Clap, clap! Did you hear it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -5799,7 +5799,7 @@
         {
           "en": "Sit around the big round table.",
           "ja": "大きな まるい テーブルの まわりに すわって。",
-          "action": "みんなで まるく すわる",
+          "action": "みんなで まるく すわる（ひとりなら その ばで）",
           "emoji": "🪑"
         },
         {
@@ -15747,7 +15747,7 @@
         {
           "en": "Point to a friend and say, “Go ahead!”",
           "ja": "ともだちを ゆびさして「どうぞ！」と いって。",
-          "action": "てのひらを 上に むけて ともだちに さしだす",
+          "action": "てのひらを 上に むけて ともだちに さしだす（ひとりなら がめんに）",
           "emoji": "👉"
         },
         {
@@ -19091,9 +19091,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! In short, then a little pause. Great summary skills!",
-            "subtitleJa": "こたえは A！ In short、そして ちょっと ひと休み。まとめるのが じょうずだね！",
-            "subtitleEn": "It's A! In short, then a little pause. Great summary skills!",
+            "say": "It's A! In short, then a little pause. Did you get it?",
+            "subtitleJa": "こたえは A！ In short、そして ちょっと ひと休み。わかったかな？",
+            "subtitleEn": "It's A! In short, then a little pause. Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",

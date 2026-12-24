@@ -65,9 +65,9 @@ export const OPS_RANDOM = [
 
 /** あたらしい みかた: アメリカ英語の ことばと いいかた（exclamation point・new term・packed lunch・' ' → “ ”） */
 export const OPS_SUB = [
-  [258,"teacher.segments.0.say","It's the first day of the new term.","It's our first day back at school."],
-  [258,"teacher.segments.0.subtitleEn","It's the first day of the new term.","It's our first day back at school."],
-  [258,"teacher.segments.0.subtitleJa","きょうから あたらしい がっき。","きょうから また がっこうが はじまるよ。"],
+  [258,"teacher.segments.0.say","It's the first day of the new term.","Let's pretend it's our first day back at school."],
+  [258,"teacher.segments.0.subtitleEn","It's the first day of the new term.","Let's pretend it's our first day back at school."],
+  [258,"teacher.segments.0.subtitleJa","きょうから あたらしい がっき。","2がっきの さいしょの ひの つもりで いこう。"],
   [258,"conversation.scene","The first day of the second term on the Sky Continent","The first day back at school after summer vacation, on the Sky Continent"],
   [753,"teacher.segments.9.say","exclamation mark","exclamation point"],
   [753,"teacher.segments.9.subtitleEn","exclamation mark","exclamation point"],

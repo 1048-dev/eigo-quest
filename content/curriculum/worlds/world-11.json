@@ -55,7 +55,7 @@
         {
           "en": "Help your friend.",
           "ja": "ともだちを てつだって。",
-          "action": "となりの ひとに てを さしだす",
+          "action": "となりの ひとに てを さしだす（ひとりなら がめんに）",
           "emoji": "🤝"
         }
       ],
@@ -3691,8 +3691,8 @@
           {
             "kind": "tpr",
             "lang": "mix",
-            "say": "Cheer for your team. Fists up, yay! Now, pass the baton. Here you are! となりの ひとに バトンを わたして。",
-            "subtitleJa": "チームを おうえんして。こぶしを あげて、イエーイ！ つぎは バトンを わたして。はい、どうぞ！ となりの ひとに バトンを わたして。",
+            "say": "Cheer for your team. Fists up, yay! Now, pass the baton. Here you are! バトンを わたす まねを してね。",
+            "subtitleJa": "チームを おうえんして。こぶしを あげて、イエーイ！ つぎは バトンを わたして。はい、どうぞ！ バトンを わたす まねを してね。",
             "subtitleEn": "Cheer for your team. Fists up, yay! Now, pass the baton. Here you are!",
             "gesture": "mime",
             "slide": {
@@ -3893,7 +3893,7 @@
         {
           "en": "Give a high five.",
           "ja": "ハイタッチして。",
-          "action": "となりの ひとと ハイタッチ",
+          "action": "となりの ひとと ハイタッチ（ひとりなら エアーで）",
           "emoji": "✋"
         }
       ],
@@ -5748,7 +5748,7 @@
         {
           "en": "Shake hands.",
           "ja": "あくしゅして。",
-          "action": "となりの ひとと あくしゅ",
+          "action": "となりの ひとと あくしゅ（ひとりなら エアーで）",
           "emoji": "🤝"
         }
       ],

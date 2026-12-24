@@ -1933,9 +1933,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Her brother did. He's an artist. Nora Bell wrote the words. Great memory!",
-            "subtitleJa": "こたえは B！ おにいさんだよ。がかなんだね。ノラ・ベルさんは ことばを かいたの。よく おぼえてたね！",
-            "subtitleEn": "It's B! Her brother did. He's an artist. Nora Bell wrote the words. Great memory!",
+            "say": "It's B! Her brother did. He's an artist. Nora Bell wrote the words. Did you remember?",
+            "subtitleJa": "こたえは B！ おにいさんだよ。がかなんだね。ノラ・ベルさんは ことばを かいたの。おぼえて いたかな？",
+            "subtitleEn": "It's B! Her brother did. He's an artist. Nora Bell wrote the words. Did you remember?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -7225,9 +7225,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Nobody knew his name. But we know it. Ember! Great listening!",
-            "subtitleJa": "こたえは B！ だれも なまえを しらなかった。でも わたしたちは しってるね。エンバー！ よく きいてたね！",
-            "subtitleEn": "It's B! Nobody knew his name. But we know it. Ember! Great listening!",
+            "say": "It's B! Nobody knew his name. But we know it. Ember! Did you hear it?",
+            "subtitleJa": "こたえは B！ だれも なまえを しらなかった。でも わたしたちは しってるね。エンバー！ よく きけたかな？",
+            "subtitleEn": "It's B! Nobody knew his name. But we know it. Ember! Did you hear it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -8598,7 +8598,7 @@
         {
           "en": "Sit in a circle.",
           "ja": "わに なって すわって。",
-          "action": "みんなで まるく すわる",
+          "action": "みんなで まるく すわる（ひとりなら その ばで）",
           "emoji": "⭕"
         },
         {
@@ -15719,7 +15719,7 @@
         {
           "en": "Take a bow together.",
           "ja": "みんなで いっしょに おじぎして。",
-          "action": "てを つないで おじぎ",
+          "action": "てを つないで おじぎ（ひとりなら おじぎだけ）",
           "emoji": "👫"
         }
       ],
@@ -17038,7 +17038,7 @@
         {
           "en": "Tell your ending to a partner.",
           "ja": "ペアの 人に おわりかたを はなして。",
-          "action": "となりの 人に むかって はなす",
+          "action": "となりの 人に むかって はなす（ひとりなら がめんに）",
           "emoji": "🗣️"
         }
       ],

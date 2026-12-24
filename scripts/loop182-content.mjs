@@ -36,12 +36,12 @@ const SE = (n, i, from, to) => [n, `teacher.segments.${i}.subtitleEn`, from, to]
 /** [lesson, path, from, to]  from が null なら まるごと かえる */
 export const OPS = [
   // 1. 3年の こたえ: 先生が こたえの 文を いう（L401〜507 の 31・声 あり。L474 は say に 日本語が まざって いた）
-  ...A(401, 19, "It's B! There are carrots. Lots of carrots, so we say are. You're a real soup detective!", "こたえは B！「にんじんが あります。」 たくさん あるから are。ほんものの スープ たんていだね！", ["There are carrots."]),
+  ...A(401, 19, "It's B! There are carrots. Lots of carrots, so we say are. Did you get it, soup detective?", "こたえは B！「にんじんが あります。」 たくさん あるから are。あたったかな、スープ たんていさん？", ["There are carrots."]),
   ...A(402, 19, "It's A! First, cut the carrots. The action word comes right after First. You're a super chef!", "こたえは A！「まず、にんじんを きります。」 First の すぐ あとに うごきの ことば。スーパー シェフだね！", ["First, cut the carrots."]),
   ...A(408, 19, "It's A! Does this cake have eggs in it? Asking is smart and safe. Great job!", "こたえは A！「この ケーキに たまごは 入って いますか？」 きくのは かしこくて あんぜん。よく できました！", ["Does this cake have eggs in it?"]),
   ...A(411, 18, "It's B! People in Italy eat a lot of pasta. People means many, so eat has no S. You're a world food expert!", "こたえは B！「イタリアの 人は パスタを たくさん たべます。」 people は おおぜい だから、eat に s は つかないよ。せかいの たべもの はかせ だね！", ["People in Italy eat a lot of pasta."]),
   ...A(414, 19, "It's B! Rice gives you energy. We don't count rice, so gives. A gold star and a big piece of broccoli for you!", "こたえは B！「ごはんは げんきの もとに なります。」 かぞえない ことば だから gives。きんの ほしと おおきな ブロッコリーを プレゼント！", ["Rice gives you energy."]),
-  ...A(421, 19, "It's B! The wind is blowing. For right now, use is plus ing. You caught that answer just like Kiko caught the hat!", "こたえは B！「かぜが ふいて います。」 いま の ことは is と ing。キコちゃんが ぼうしを つかまえたみたいに、こたえを つかまえたね！", ["The wind is blowing."]),
+  ...A(421, 19, "It's B! The wind is blowing. For right now, use is plus ing. Did you catch the answer, just like Kiko caught the hat?", "こたえは B！「かぜが ふいて います。」 いま の ことは is と ing。キコちゃんが ぼうしを つかまえたみたいに、こたえを つかまえたかな？", ["The wind is blowing."]),
   ...A(426, 19, "It's A! The sheep are napping. Three sheep, so are. One sheep, two sheep, the word doesn't change. Baa! Great job!", "こたえは A！「ひつじたちは ひるねして います。」 3びき だから are。ひつじは 1ぴきでも 2ひきでも sheep の まま。メェー！ よく できました！", ["The sheep are napping."]),
   ...A(427, 19, "It's B! It's behind the rock. Only the ears peek out. I found you, little rabbit. Did you see it?", "こたえは B！「いわの うしろに いるよ。」 みみだけ ひょっこり。みつけたよ、うさぎさん。よく みえたかな？", ["It's behind the rock."]),
   ...A(443, 19, "It's B! The sunflowers are growing tall. Many flowers, so are. You're growing, too, my friends. Awesome!", "こたえは B！「ひまわりが ぐんぐん のびて います。」 はなが たくさん だから are。みんなも ぐんぐん そだってるね。さいこう！", ["The sunflowers are growing tall."]),

@@ -254,7 +254,7 @@ id: `praise`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1323 / 787 / 689 / 642 / 380 |  |  |
+| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1319 / 787 / 675 / 638 / 372 |  |  |
 | You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 205 / 149 / 132 / 248 / 98 |  |  |
 | You said "～" so clearly! | 1+ | - | 0 / 0 / 0 / 0 / 0 |  | Praise the specific thing. |
 
@@ -306,7 +306,7 @@ id: `classroom`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 122 / 126 / 88 / 90 / 57 |  |  |
-| Can you ～? | 1+ | L9 | 158 / 209 / 344 / 165 / 142 |  | Softer than Please + verb (style guide §4). |
+| Can you ～? | 1+ | L9 | 158 / 209 / 344 / 168 / 142 |  | Softer than Please + verb (style guide §4). |
 
 **Avoid**
 

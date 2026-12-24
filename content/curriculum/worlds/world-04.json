@@ -2481,13 +2481,13 @@
         {
           "en": "Stand in a circle.",
           "ja": "わに なって たって。",
-          "action": "みんなで まるく ならぶ",
+          "action": "みんなで まるく ならぶ（ひとりなら その ばで）",
           "emoji": "⭕"
         },
         {
           "en": "Swap cards.",
           "ja": "カードを こうかんして。",
-          "action": "となりの ひとと カードを とりかえる",
+          "action": "となりの ひとと カードを とりかえる（ひとりなら エアーで）",
           "emoji": "🔄"
         },
         {
@@ -6764,7 +6764,7 @@
         {
           "en": "Whisper the answer.",
           "ja": "こたえを こそこそ いって。",
-          "action": "となりの ひとに ちいさな こえで いう",
+          "action": "となりの ひとに ちいさな こえで いう（ひとりなら ぬいぐるみに）",
           "emoji": "🤫"
         }
       ],
@@ -7858,9 +7858,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "No, it isn't! さかなは ジャンプ じゃなくて、すいすい およぐ もんね。カエルは ぴょんと ジャンプ するよ。It's a frog! You're so smart!",
-            "subtitleJa": "こたえは No, it isn't. さかなは およぐ もんね。カエルだよ！ かしこい！",
-            "subtitleEn": "No, it isn't! It's a frog! You're so smart!",
+            "say": "No, it isn't! さかなは ジャンプ じゃなくて、すいすい およぐ もんね。カエルは ぴょんと ジャンプ するよ。It's a frog! Did you get it?",
+            "subtitleJa": "こたえは No, it isn't. さかなは およぐ もんね。カエルだよ！ あたったかな？",
+            "subtitleEn": "No, it isn't! It's a frog! Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "こたえ",
@@ -16805,8 +16805,8 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "You can do it! せいかい！ やさしい ことばで おうえん できたね。You're a great friend!",
-            "subtitleJa": "こたえは You can do it! せいかい！ やさしく おうえん できたね。すてきな ともだち！",
+            "say": "You can do it! せいかい！ やさしい ことばで おうえん できるね。You're a great friend!",
+            "subtitleJa": "こたえは You can do it! せいかい！ やさしく おうえん できるね。すてきな ともだち！",
             "subtitleEn": "You can do it! You're a great friend!",
             "gesture": "clap",
             "slide": {
