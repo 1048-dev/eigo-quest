@@ -136,7 +136,7 @@ export const OPS_GRADE4 = [
   [628,"teacher.segments.19.slide.items",null,["Could you take this letter to my family?"]],
   [631,"teacher.segments.19.say",null,"It's B! Where can I find picture books? Professor Quill flaps a wing. Hoo! Over there! Great question!"],
   [631,"teacher.segments.19.subtitleEn",null,"It's B! Where can I find picture books? Professor Quill flaps a wing. Hoo! Over there! Great question!"],
-  [631,"teacher.segments.19.subtitleJa",null,"こたえは B！「えほんは どこに ありますか？」 クイルはかせが つばさを パタパタ。「ホー！ あっちだよ！」 じょうずに きけたね！"],
+  [631,"teacher.segments.19.subtitleJa",null,"こたえは B！「えほんは どこに ありますか？」 クイルはかせが つばさを パタパタ。「ホー！ あっちだよ！」 いい しつもんだね！"],
   [631,"teacher.segments.19.slide.items",null,["Where can I find picture books?"]],
   [651,"teacher.segments.18.say",null,"It's B! Thank you, whispered the boy. Whispered is quiet. Shouted is loud. Say them that way. Did you get it?"],
   [651,"teacher.segments.18.subtitleEn",null,"It's B! Thank you, whispered the boy. Whispered is quiet. Shouted is loud. Say them that way. Did you get it?"],

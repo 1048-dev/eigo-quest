@@ -6992,8 +6992,8 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Let's move! Sit around the round table. Now turn to a friend and open your hand.",
-            "subtitleJa": "からだを うごかそう！ まるい テーブルの まわりに すわって。こんどは ともだちの ほうを むいて、てのひらを むけて。",
+            "say": "Let's move! Sit around the round table. Now turn to a friend and open your hand. No friend nearby? Turn to me!",
+            "subtitleJa": "からだを うごかそう！ まるい テーブルの まわりに すわって。こんどは ともだちの ほうを むいて、てのひらを むけて。ちかくに いなければ、せんせいの ほうを むいてね！",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -7004,7 +7004,7 @@
               "emoji": "🪑"
             },
             "pauseMs": 4000,
-            "subtitleEn": "Let's move! Sit around the round table. Now turn to a friend and open your hand."
+            "subtitleEn": "Let's move! Sit around the round table. Now turn to a friend and open your hand. No friend nearby? Turn to me!"
           },
           {
             "kind": "tpr",
@@ -11040,8 +11040,8 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Not quite. I mean we should finish before lunch. Super listening!",
-            "subtitleJa": "こたえは B！「ちょっと ちがう。おひるまえに おわらせようって こと。」 よく きけたね！",
+            "say": "It's B! Not quite. I mean we should finish before lunch. Did you hear it?",
+            "subtitleJa": "こたえは B！「ちょっと ちがう。おひるまえに おわらせようって こと。」 よく きけたかな？",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -11050,7 +11050,7 @@
               ],
               "emoji": "🎉"
             },
-            "subtitleEn": "It's B! Not quite. I mean we should finish before lunch. Super listening!"
+            "subtitleEn": "It's B! Not quite. I mean we should finish before lunch. Did you hear it?"
           },
           {
             "kind": "wrap",

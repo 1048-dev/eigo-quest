@@ -60,7 +60,7 @@ export const OPS = [
   ...A(852, 19, "It's A! Thank you, Gus. Next, Gale, please. You're a great chair!", "こたえは A！「ありがとう、ガス。つぎは ゲイル、おねがい。」 すてきな しかいさんだね！", ["Thank you, Gus. Next, Gale, please."]),
   ...A(860, 19, "It's B! That's interesting! What happened next? Look, the fourth lens is shining!", "こたえは B！「おもしろいね！ それから どう なったの？」 見て、4つめの レンズが ひかって いる！", ["That's interesting! What happened next?"]),
   ...A(885, 20, "It's A! Thank you for listening. Perfect ending!", "こたえは A！「きいて くれて ありがとう。」 かんぺきな おわりかた！", ["Thank you for listening."]),
-  ...A(902, 19, "It's A! People used to walk to faraway towns. Airplanes came much later. Great listening!", "こたえは A！「人は とおくの まちまで あるいて いった。」 ひこうきは ずっと あとに できたよ。よく きけたね！", ["People used to walk to faraway towns."]),
+  ...A(902, 19, "It's A! People used to walk to faraway towns. Airplanes came much later. Did you hear it?", "こたえは A！「人は とおくの まちまで あるいて いった。」 ひこうきは ずっと あとに できたよ。よく きけたかな？", ["People used to walk to faraway towns."]),
   ...A(904, 20, "It's A! They used to make their own toys. With wood, paper, and cloth!", "こたえは A！「じぶんで おもちゃを つくって いた。」 木や かみや ぬので つくったんだ！", ["They used to make their own toys."]),
   ...A(913, 19, "It's A! Her family was poor, so she borrowed books from the library. Great job!", "こたえは A！「いえが まずしかったので、としょかんで ほんを かりた。」 よく できました！", ["Her family was poor, so she borrowed books from the library."]),
   ...A(980, 19, "It's A! This is a drill. Please listen carefully. Calm and clear. Perfect hosting!", "こたえは A！「これは くんれんです。よく きいて ください。」 おちついて はっきり。かんぺきな しかい！", ["This is a drill. Please listen carefully."]),
