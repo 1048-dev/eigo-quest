@@ -5985,3 +5985,35 @@ loop24-voice-audit: 声の けんさ 86,667 こ・よめない 0（約 700 び�
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+## 改善ループ 204（2026-12-24）— ループ 203 の のこり（L811 字幕・ask の きまり src）・ランダム 25 レッスン・レッスンの あいだの コピーの のこり（あたらしい みかた・ほんもの 0）（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.1 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ばらばらの オブジェクトは 154 こ（10 MB）だけ → repack は しなかった。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa204-rules.md`）
+- A: ループ 203 の 差分 → src の ask の きまりは いまの 6 場面 ぜんぶ ただしい・半分だけの なおし なし。のこり: L811 字幕 1 つ（`.tmp/qa204a`）。
+- B: ランダム 25 レッスン（49,66,68,95,241,285,324,340,549,625,632,710,732,790,815,832,849,927,983,987,1020,1022,1048,1156,1169・`.tmp/qa204b`）→ 5 ops（L987・L324・L1020）。
+- C: あたらしい みかた **レッスンの あいだの コピーの のこり**（約 3,000 の しるし・`.tmp/qa204c`）→ ほんもの 0（くりかえさない）。
+- 上位 10 と きめた ことは BACKLOG の ループ 204。
+
+### なおした こと
+- **src**: `src/lib/teacher/listenFirst.ts` speakAltsOf → ask の 前が I'll／I will／let me／I の ときは きかない（いまの レッスンでは かわらない）。
+- ないよう: `scripts/loop204-content.mjs`（`.tmp/build204.mjs` で つくる・2かい うごかしても おなじ）→ 6 かえた（world-11・28・33・34）。ループ 203 の スクリプトの L811 の to も あわせた → `.tmp/dry170.mjs`（まえの ループ ぜんぶ）は 0 かえた。ロールプレイ・ステッカー・phrasebook は かわらない。
+- tests: `tests/loop204.test.ts`（6）。
+
+声: `node scripts/disk-guard.mjs --min 40 -- npm run tts:generate -- --reserve 20000` で **1 文**（L987・character-cost 130・--quota-used は つかって いない・いちばん 少ない とき 174 MB）。のこり 約 **81,940**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 声の けんさ 86,667 こ・よめない 0（約 510 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: vitest 319 ファイル・5,646 こ ぜんぶ PASS（4 つの shard とも 1かいめで PASS）。
+- check:all: **して いない**（ディスク）。ブラウザでの マイクの たしかめも して いない（ビルド なし）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜204 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜204・とくに Your turn の マイク L487 s17・L122・L63 フォニックス・L574／L608）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 204「のこした」。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
