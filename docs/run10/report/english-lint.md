@@ -1,25 +1,25 @@
 # English lint: all
 
-- 日付: 2026-12-21
+- 日付: 2026-12-24
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
-- しらべた 文字列: 198665（1756 ユニット）
-- 結果: **error 0 / warn 527 / info 713**
+- しらべた 文字列: 199812（1761 ユニット）
+- 結果: **error 0 / warn 531 / info 715**
 
 ルールの いみは docs/english-style-guide.md §11。
 
 | rule | error | warn | info |
 |---|---:|---:|---:|
 | capitalization | 0 | 3 | 0 |
-| contraction | 0 | 0 | 75 |
-| grammar-habit | 0 | 8 | 0 |
-| inconsistent-form | 0 | 46 | 0 |
+| contraction | 0 | 0 | 76 |
+| grammar-habit | 0 | 9 | 0 |
+| inconsistent-form | 0 | 48 | 0 |
 | lets-overuse | 0 | 0 | 450 |
 | near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 18 |
-| punctuation | 0 | 321 | 0 |
-| sentence-length | 0 | 58 | 0 |
-| stiff-phrase | 0 | 15 | 115 |
-| uk-word | 0 | 74 | 22 |
+| punctuation | 0 | 319 | 0 |
+| sentence-length | 0 | 60 | 0 |
+| stiff-phrase | 0 | 17 | 116 |
+| uk-word | 0 | 73 | 22 |
 | wasei-eigo | 0 | 2 | 0 |
 
 ## ユニットごと
@@ -51,6 +51,10 @@
   > Look at the sloth. It's small. It's slow. / No! It's small. Very, very small!
 - **info** stiff-phrase `teacher.segments[7].slide.items[1]` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > No! It's small. Very, very small!
+
+### L0175 — Our Picture Book
+- **warn** sentence-length `conversation.lines[0].en` — 10 words > 8 (stage 1): "The title is “The Little Cat.” Once upon a time..."  
+  > The title is “The Little Cat.” Once upon a time... I'm a little cat.
 
 ### L0194 — My Favorite Subject
 - **info** contraction `conversation.lines[4].en` — "is not" → "isn't"?
@@ -137,8 +141,8 @@
   > I want to be a baker because I like bread.
 - **warn** sentence-length `school.expressions[2].en` — 10 words > 8 (stage 1): "I want to be a writer because I like stories."  
   > I want to be a writer because I like stories.
-- **warn** sentence-length `conversation.lines[4].en` — 10 words > 8 (stage 1): "I want to be a writer because I like stories."  
-  > I want to be a writer because I like stories.
+- **warn** sentence-length `conversation.lines[4].en` — 10 words > 8 (stage 1): "I want to be a singer because I love music."  
+  > I want to be a singer because I love music.
 - **warn** sentence-length `conversation.rolePlay.turns[4].answers[0].en` — 10 words > 8 (stage 1): "I want to be a writer because I like stories."  
   > I want to be a writer because I like stories.
 - **warn** sentence-length `conversation.rolePlay.turns[4].answers[1].en` — 10 words > 8 (stage 1): "I want to be a baker because I like bread."  
@@ -279,10 +283,12 @@
   > Quiz time! Which one is right? A, Can I have a bread? Or B, Can I have some bread? Think!
 - **warn** grammar-habit `teacher.segments[18].subtitleEn` — "a bread" → uncountable: no a/an (some ~ / a piece of ~) (teacher script: intentional?)  
   > Quiz time! Which one is right? A, Can I have a bread? Or B, Can I have some bread? Think!
+- **warn** grammar-habit `teacher.segments[18].slide.items[0]` — "a bread" → uncountable: no a/an (some ~ / a piece of ~) (teacher script: intentional?)  
+  > Can I have a bread?
 - **warn** grammar-habit `teacher.segments[19].say` — "a bread" → uncountable: no a/an (some ~ / a piece of ~) (teacher script: intentional?)  
-  > It's B! We don't say a bread. Some bread, please. You're a top baker's helper!
+  > It's B! Can I have some bread? We don't say a bread. You're a top baker's helper!
 - **warn** grammar-habit `teacher.segments[19].subtitleEn` — "a bread" → uncountable: no a/an (some ~ / a piece of ~) (teacher script: intentional?)  
-  > It's B! We don't say a bread. Some bread, please. You're a top baker's helper!
+  > It's B! Can I have some bread? We don't say a bread. You're a top baker's helper!
 - **warn** grammar-habit `teacher.segments[20].say` — "a bread" → uncountable: no a/an (some ~ / a piece of ~) (teacher script: intentional?)  
   > Nice work! You can ask, Can I have some bread? You know we don't say a bread. And you can say, Here you go. Next, talk with Birimo! ビリモ と お…
 - **warn** grammar-habit `teacher.segments[20].subtitleEn` — "a bread" → uncountable: no a/an (some ~ / a piece of ~) (teacher script: intentional?)  
@@ -463,15 +469,17 @@
 - **warn** stiff-phrase `conversation.lines[6].en` — "that's all for today" → That's it for today! / Great job today!  
   > He opened it very slowly. But that's all for today!
 - **warn** stiff-phrase `teacher.segments[7].say` — "that's all for today" → That's it for today! / Great job today!  
-  > Riko leans in. Can you tell me more? I say, The door was very small, and the cat was waiting there. Haru asks, And then? He opened it very …
+  > Riko leans in. Can you tell me more? I say, The door was very small, and a cat was waiting there. Haru asks, And then? I say, He opened it …
 - **warn** stiff-phrase `teacher.segments[7].subtitleEn` — "that's all for today" → That's it for today! / Great job today!  
-  > Riko leans in. Can you tell me more? I say, The door was very small, and the cat was waiting there. Haru asks, And then? He opened it very …
+  > Riko leans in. Can you tell me more? I say, The door was very small, and a cat was waiting there. Haru asks, And then? I say, He opened it …
 - **warn** stiff-phrase `teacher.segments[7].slide.items[3]` — "that's all for today" → That's it for today! / Great job today!  
   > He opened it very slowly. But that's all for today!
 - **warn** stiff-phrase `teacher.segments[18].say` — "That's all for today" → That's it for today! / Great job today!  
   > Quiz time! Your friend tells a story. You want more details. What do you say? A, Can you tell me more? B, That's all for today. Think!
 - **warn** stiff-phrase `teacher.segments[18].subtitleEn` — "That's all for today" → That's it for today! / Great job today!  
   > Quiz time! Your friend tells a story. You want more details. What do you say? A, Can you tell me more? B, That's all for today. Think!
+- **warn** stiff-phrase `teacher.segments[18].slide.items[1]` — "That's all for today" → That's it for today! / Great job today!  
+  > That's all for today.
 
 ### L0651 — "Help!" Shouted the Boy
 - **info** stiff-phrase `teacher.segments[2].say` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -573,12 +581,10 @@
   > It's a theater! Hello! … Did you hear that? The echo said hello, too.
 - **warn** punctuation `conversation.lines[3].en` — use one ! or ?  
   > Really?! A show? Where do we sit?
-- **warn** punctuation `teacher.segments[6].slide.items[0]` — "…" → "..."  
-  > It's a theater! Hello! … Did you hear that? The echo said hello, too.
 - **warn** punctuation `teacher.segments[7].subtitleEn` — use one ! or ?  
   > Riko jumps. Really?! Where do we sit? Mr. Hoot says, Sit in the front row. That's the first line of seats!
 - **warn** punctuation `teacher.segments[7].slide.items[0]` — use one ! or ?  
-  > Really?! A show? Where do we sit?
+  > Really?! Where do we sit?
 - **warn** punctuation `teacher.segments[9].subtitleEn` — use one ! or ?  
   > Sound time! Today, it's your voice! Really?! Up, up, up. I'm surprised! Oh, really... Down, down. I'm a little sad.
 - **warn** punctuation `teacher.segments[9].slide.items[2]` — use one ! or ?  
@@ -600,7 +606,7 @@
 - **warn** punctuation `teacher.segments[18].slide.items[1]` — "…" → "..."  
   > Oh, really…
 - **warn** punctuation `teacher.segments[19].subtitleEn` — use one ! or ?  
-  > It's A! Really?! Up, up, up! You sound so happy. Great listening!
+  > It's A! Really?! Up, up, up! You sound so happy. Did you hear it?
 - **warn** punctuation `teacher.segments[19].slide.items[0]` — use one ! or ?  
   > Really?!
 - **warn** punctuation `teacher.segments[20].slide.items[2]` — use one ! or ?  
@@ -616,7 +622,7 @@
   > Yes… I think so.
 - **warn** punctuation `teacher.segments[10].slide.items[3]` — "…" → "..."  
   > Thank you… goodbye.
-- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0753 — I Want to Be the Dragon
 - **warn** punctuation `phonics.words[1]` — "…" → "..."  
@@ -628,7 +634,7 @@
 - **warn** punctuation `teacher.segments[10].slide.items[2]` — "…" → "..."  
   > I'm so sleepy…
 - **warn** punctuation `teacher.segments[18].slide.items[1]` — "…" → "..."  
-  > Oh no… I forgot my lines.
+  > Oh no…
 - **warn** punctuation `teacher.segments[19].slide.items[0]` — "…" → "..."  
   > Oh no… I forgot my lines.
 - **info** stiff-phrase `conversation.rolePlay.turns[4].answers[2].reply.en` — "Do your best" → You can do it! (Do your best is OK)  
@@ -703,8 +709,6 @@
 ### L0760 — Feelings Charades
 - **warn** punctuation `conversation.lines[3].en` — "…" → "..."  
   > Now Birimo. Hmm… you look bored.
-- **warn** punctuation `teacher.segments[7].slide.items[0]` — "…" → "..."  
-  > Now Birimo. Hmm… you look bored.
 
 ### L0761 — I Decided to Write a Play
 - **warn** punctuation `teacher.segments[5].subtitleEn` — "…" → "..."  
@@ -746,7 +750,7 @@
 - **warn** punctuation `teacher.segments[7].slide.items[2]` — "…" → "..."  
   > Wait… what's that sound? Tweet, tweet! It's the bird!
 - **warn** punctuation `teacher.segments[9].subtitleEn` — "…" → "..."  
-  > Sound time! See these three dots? They mean wait. A longer pause. Listen. I'm… I'm scared, whispered the princess. Wait… what's that sound?
+  > Sound time! See these three dots? They mean wait. A longer pause. Listen. I'm… I'm scared, whispered the princess. Wait… what's that sound?…
 - **warn** punctuation `teacher.segments[9].slide.items[4]` — "…" → "..."  
   > "I'm… I'm scared," whispered the princess.
 - **warn** punctuation `teacher.segments[9].slide.items[5]` — "…" → "..."  
@@ -756,9 +760,9 @@
 - **warn** punctuation `teacher.segments[10].slide.items[2]` — "…" → "..."  
   > "The door is… locked!" said the bird.
 - **warn** punctuation `teacher.segments[19].subtitleEn` — "…" → "..."  
-  > It's B! Three dots. Wait… what's that sound? You've got it!
+  > It's B! Three dots. Wait… what's that sound? Did you get it?
 - **warn** punctuation `teacher.segments[19].slide.items[1]` — "…" → "..."  
-  > "Wait… what's that sound?" asked the knight.
+  > Wait… what's that sound?
 - **warn** punctuation `teacher.segments[20].slide.items[2]` — "…" → "..."  
   > "Wait… what's that sound?" asked the knight.
 - **info** stiff-phrase `teacher.segments[3].say` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -949,8 +953,6 @@
   > Once… upon… a… time…
 - **warn** punctuation `teacher.segments[16].subtitleEn` — "…" → "..."  
   > Your turn! Once upon a time, a dragon ate a… What? Say one silly word!
-- **warn** punctuation `teacher.segments[19].slide.items[1]` — "…" → "..."  
-  > Once… upon… a… time…
 - **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
 
 ### L0779 — Theater of Echoes Review
@@ -1012,9 +1014,7 @@
 - **warn** punctuation `conversation.lines[4].en` — "…" → "..."  
   > Ahh… I feel calm now. Thank you.
 - **warn** punctuation `conversation.lines[5].en` — "…" → "..."  
-  > Me too! But my nose smells cake. Breathe in… cake!
-- **warn** punctuation `teacher.segments[7].slide.items[2]` — "…" → "..."  
-  > Ahh… I feel calm now. Thank you.
+  > Me too! But I can smell cake. Breathe in… cake!
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0805 — My Calm-Down Plan
@@ -1225,9 +1225,9 @@
 - **info** stiff-phrase `teacherScript` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Hello, everyone! Last time, we said, Volcanoes make hot springs and new islands. Today is the Earth Science Show at the museum! Dr. Mori, E…
 - **info** stiff-phrase `teacher.segments[19].say` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
-  > It's B! Very, very slowly. Only a few centimeters a year. Bravo!
+  > It's B! As fast as your fingernails grow. Very, very slowly. Only a few centimeters a year. Bravo!
 - **info** stiff-phrase `teacher.segments[19].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
-  > It's B! Very, very slowly. Only a few centimeters a year. Bravo!
+  > It's B! As fast as your fingernails grow. Very, very slowly. Only a few centimeters a year. Bravo!
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0968 — Tsunami Warnings
@@ -1248,7 +1248,6 @@
 ### L0980 — Evacuation Drill
 - **info** please-command `conversation.lines[1].en` — "Please listen carefully." → Can you ~? / Let's ~. / plain imperative  
   > Good morning, everyone. This is a drill. Please listen carefully.
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0983 — Helping People Who Don't Speak Japanese
 - **info** contraction `conversation.lines[0].en` — "What is" → "what's"?
@@ -1413,6 +1412,8 @@
   > Quiz time! Which is better for a script? A, Lanternfish are very, very, very cute! B, Many lanternfish swim up toward the surface at night …
 - **warn** stiff-phrase `teacher.segments[19].subtitleEn` — "very, very, very" → really ~ / super ~ / so ~  
   > Quiz time! Which is better for a script? A, Lanternfish are very, very, very cute! B, Many lanternfish swim up toward the surface at night …
+- **warn** stiff-phrase `teacher.segments[19].slide.items[0]` — "very, very, very" → really ~ / super ~ / so ~  
+  > Lanternfish are very, very, very cute!
 - **info** stiff-phrase `teacherScript` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Hello, everyone! Last time, we said, We need to protect the places where these animals live. Today, it's time to write our presentation scr…
 - **info** stiff-phrase `conversation.lines[2].en` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -1429,6 +1430,8 @@
   > Quiz time! Which is better for a script? A, Lanternfish are very, very, very cute! B, Many lanternfish swim up toward the surface at night …
 - **info** stiff-phrase `teacher.segments[19].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Quiz time! Which is better for a script? A, Lanternfish are very, very, very cute! B, Many lanternfish swim up toward the surface at night …
+- **info** stiff-phrase `teacher.segments[19].slide.items[0]` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
+  > Lanternfish are very, very, very cute!
 - **info** lets-overuse `(lesson)` — 11 "Let's" in one lesson (aim ≤ 3)
 
 ### L1081 — The Labyrinth of Tales
@@ -1529,12 +1532,16 @@
 ### L1101 — Telling a Story Aloud
 - **warn** punctuation `teacher.segments[17].subtitleEn` — "…" → "..."  
   > Your turn! Make your own tiny surprise. The old box was very quiet, and then… it moved! BOO!
+- **warn** punctuation `teacher.segments[17].slide.items[0]` — "…" → "..."  
+  > The old box was very quiet, and then… it moved! BOO!
 
 ### L1105 — Storytelling Night
 - **warn** punctuation `teacher.segments[10].subtitleEn` — "…" → "..."  
   > Out of the giant egg came… a baby star! Wait after came. Flutter has a short u, like up. Your turn! Out of the giant egg came… a baby star.…
 - **warn** punctuation `teacher.segments[17].subtitleEn` — "…" → "..."  
   > Your turn! Begin your own story. Once, in a land beyond the sea, there lived… who? You choose!
+- **warn** punctuation `teacher.segments[17].slide.items[0]` — "…" → "..."  
+  > Once, in a land beyond the sea, there lived…
 
 ### L1106 — Reading a Longer Tale
 - **warn** punctuation `teacher.segments[2].subtitleEn` — "…" → "..."  
@@ -1648,11 +1655,9 @@
 - **warn** uk-word `conversation.rolePlay.turns[3].answers[0].en` — "Biscuit" → cookie(s)  
   > I think so, too! Now it's a painting by you and Biscuit.
 - **warn** uk-word `teacher.segments[7].say` — "Biscuit" → cookie(s)  
-  > Biscuit ran right across it! Kiko asks, Then what happened? My painting got muddy. There are paw prints all over my hills!
+  > Biscuit ran right across it! Kiko asks, Then what happened? Riko says, My painting got muddy. There are paw prints all over my hills!
 - **warn** uk-word `teacher.segments[7].subtitleEn` — "Biscuit" → cookie(s)  
-  > Biscuit ran right across it! Kiko asks, Then what happened? My painting got muddy. There are paw prints all over my hills!
-- **warn** uk-word `teacher.segments[19].slide.items[0]` — "Biscuit" → cookie(s)  
-  > Orange returned to the rainbow! Biscuit, you helped too, with your muddy paws!
+  > Biscuit ran right across it! Kiko asks, Then what happened? Riko says, My painting got muddy. There are paw prints all over my hills!
 
 ### L1126 — Wouldn't It Be Better If…?
 - **warn** punctuation `title` — "…" → "..."  
@@ -1958,6 +1963,10 @@
 ### story:s1-07 — The Big Pig
 - **info** contraction `lines[6].en` — "is not" → "isn't"?
 
+### story:s1-20 — My Dream
+- **warn** sentence-length `lines[1].en` — 9 words > 8 (stage 1): "Haru says, "I want to be a soccer player."  
+  > Haru says, "I want to be a soccer player. I want to score lots of goals."
+
 ### story:s2-13 — A Letter to the Future
 - **warn** punctuation `lines[8].en` — missing end mark (. ! ?)  
   > From Kiko of today
@@ -1970,6 +1979,7 @@
 - **info** contraction `lines[10].en` — "I am" → "I'm"?
 
 ### story:s4-08 — What If...?
+- **info** contraction `lines[0].en` — "it is" → "it's"?
 - **info** contraction `lines[7].en` — "it is" → "it's"?
 
 ### story:s4-11 — The Map on the Tent
@@ -2098,6 +2108,9 @@
 ### L0086 — My Profile Card
 - **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
+### L0089 — Birimo's World Trip
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
 ### L0091 — The ABC Song
 - **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
@@ -2141,7 +2154,7 @@
 - **info** lets-overuse `(lesson)` — 14 "Let's" in one lesson (aim ≤ 3)
 
 ### L0132 — Friday, Saturday, Sunday
-- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0134 — Let's Play on Saturday!
 - **info** lets-overuse `(lesson)` — 11 "Let's" in one lesson (aim ≤ 3)
@@ -2206,9 +2219,6 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0181 — Hello, New Friends!
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
-
-### L0189 — A Birthday Wish
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0192 — What Do You Have on Monday?
@@ -2633,6 +2643,9 @@
 ### L0709 — Lunch on the Train
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
+### L0711 — How Long Does It Take?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
 ### L0716 — My Travel Blog
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
@@ -2895,7 +2908,7 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0977 — Stay Calm
-- **info** lets-overuse `(lesson)` — 10 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
 ### L0978 — As Soon As the Shaking Stops
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
@@ -3115,7 +3128,7 @@
 
 ## 書きかたの ゆれ（はんい ぜんたい）
 - "riko" ×316 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
-- "yes. I'm ready" ×29 (L0003, L0035, L0118, …) vs "yes, I'm ready" ×2 (L0772, L0773)
+- "yes. I'm ready" ×28 (L0003, L0035, L0118, …) vs "yes, I'm ready" ×2 (L0772, L0773)
 - "yes. Let's go" ×14 (L0003, L0054, L0057, …) vs "yes, let's go" ×1 (L0796)
 - "thank you" ×56 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
 - "hmm. Yes, I do" ×1 (L0020) vs "hmm. yes, I do" ×1 (L0088)
@@ -3123,6 +3136,7 @@
 - "oh. There it is. Thanks" ×2 (L0060, L0424) vs "oh, there it is. Thanks" ×1 (L0371)
 - "here. Have some water" ×1 (L0067) vs "here, have some water" ×1 (L0796)
 - "wow, so many" ×2 (L0072, L0089) vs "wow. So many" ×1 (L0291)
+- "no, I don't like spiders" ×1 (L0086) vs "no. I don't like spiders" ×1 (L0368)
 - "beep, beep" ×1 (L0104) vs "beep beep" ×1 (L0498)
 - "wow, great" ×11 (L0120, L0199, L0202, …) vs "wow. Great" ×2 (L0228, L0240)
 - "thank you. You, too" ×1 (L0124) vs "thank you. You too" ×1 (L0710)
@@ -3136,6 +3150,7 @@
 - "bow like this" ×1 (L0221) vs "bow. Like this" ×1 (L0297)
 - "wow. I want to see it" ×4 (L0221, L0222, L0303, …) vs "wow, I want to see it" ×1 (L0286)
 - "wow. Lucky you" ×1 (L0232) vs "wow, lucky you" ×1 (L0372)
+- "i want to be a baker" ×2 (L0311, L0312) vs "i want to be. a baker" ×1 (story:s1-20)
 - "wow, early" ×3 (L0341, L0344, L0345) vs "wow. Early" ×1 (L0375)
 - "oh. Thank you" ×2 (L0371, L0770) vs "oh, thank you" ×1 (L0611) vs "oh. thank you" ×1 (L0770)
 - "let's pretend I'm a kid from this town. Hi. I like collecting badges" ×1 (L0381) vs "let's pretend. I'm a kid from this town. Hi. I like collecting badges" ×1 (L0381)
