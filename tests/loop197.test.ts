@@ -55,7 +55,7 @@ describe("ループ 197: ないよう", () => {
   it("のこり: L763／L765 は だれが いったかも いう・L539 s18", () => {
     expect(seg(763, 9).say).toContain("asked the knight");
     expect(seg(765, 9).say).toContain("said the bird");
-    expect(seg(539, 18).say).toContain("You've got it!");
+    expect(seg(539, 18).say).toContain("Did you get it?"); // ループ 207: きめつけない
     expect(seg(539, 18).say).not.toContain("I think so, too");
   });
 

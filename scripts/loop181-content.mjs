@@ -50,7 +50,7 @@ export const OPS = [
   ...A(1071, 19, "It's A! That's a great question. It gives you time, and your friend feels happy. Great!", "こたえは A！「いい しつもんだね。」 かんがえる じかんが できるし、友だちも うれしく なるよ。すごい！", ["That's a great question."]),
   ...A(1082, 17, "It's B! She tricked him with a smart idea. She used her brain, not her legs. Clever!", "こたえは B！「かしこい アイデアで だました。」 あしじゃ なくて あたまを つかったんだ。かしこいね！", ["She tricked him with a smart idea."]),
   ...A(1085, 18, "It's A! Don't give up. Pip tried again and again. Just like you!", "こたえは A！「あきらめないで。」 ピップは なんども なんども がんばったね。みんなと おなじ！", ["Don't give up."]),
-  ...A(1112, 20, "It's B! I'm over the moon! It means super, super happy. You got it, and I'm delighted!", "こたえは B！「もう さいこうに しあわせ！」 すごく すごく うれしい ことだよ。せいかい！ わたしも とっても うれしいよ！", ["I'm over the moon!"]),
+  ...A(1112, 20, "It's B! I'm over the moon! It means super, super happy. If you got it, I'm delighted!", "こたえは B！「もう さいこうに しあわせ！」 すごく すごく うれしい ことだよ。あたったら、わたしも とっても うれしいよ！", ["I'm over the moon!"]),
   ...A(1154, 18, "It's B! Good point, but what about summer vacation? Kind words first, then the question. Superb!", "こたえは B！「いい ポイント。でも 夏休みは？」 まず やさしい ことば、それから しつもん。さいこう！", ["Good point, but what about summer vacation?"]),
   ...A(1182, 20, "It's B! He's walking a dog. In a picture, use is and ing. Super!", "こたえは B！「男の子は いま 犬の さんぽを して いる。」 絵の せつめいは is と ing を つかうよ。すごい！", ["He's walking a dog."]),
   // 2. 5年の こたえ: 先生が こたえの 文を いう（声 あり）

@@ -53,7 +53,7 @@ export const OPS_LEFTOVER = [
   [76,"teacher.segments.6.subtitleJa","「わたしも！ あおは かっこいい。キコは？」「むらさきが すき。」「すてきな はた！」","リコちゃん「わたしも！ あおは かっこいい。キコは？」 キコちゃん「むらさきが すき。」 ビリモ「すてきな はた！」 "],
   [61,"teacher.segments.6.subtitleEn",null,"Listen! Birimo is back from his trip. Hola! Ni hao! Bonjour! I'm back! Kiko is surprised. Wow! What's Hola? It's hello in Spanish!"],
   [72,"teacher.segments.5.subtitleEn",null,"Listen to our friends. Look at my stickers! Wow, so many! How many stickers? Let's count. Eighteen, nineteen, twenty! Twenty stickers! Cool!"],
-  [80,"teacher.segments.4.subtitleEn",null,"Haru comes to Birimo's shop. Welcome to my T-shirt shop! What color do you like? I like blue. A blue T-shirt, please. Here you are! A star or a heart? A star, please! Thank you."],
+  [80,"teacher.segments.4.subtitleEn",null,"Haru comes to Birimo's shop. Welcome to my T-shirt shop! What color do you like? Haru says, I like blue. A blue T-shirt, please. Birimo says, Here you are! A star or a heart? Haru says, A star, please! Thank you."],
 ];
 
 /** ランダム 25 レッスン（L1187 英語・だれが いったか L637／L981／L86・字幕 L205・黒板 L1089／L739） */

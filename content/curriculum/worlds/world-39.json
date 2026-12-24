@@ -1138,15 +1138,17 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Good news! Can I have a smaller serving, please? Sure. You can come back for more. What can we do with leftovers? We can make fried rice!",
-            "subtitleJa": "いい ニュース！「すこし へらして もらえますか？ ― いいよ。おかわり しに きてね。」「のこりもので なにが できる？ ― チャーハンが つくれるよ！」",
-            "subtitleEn": "Good news! Can I have a smaller serving, please? Sure. You can come back for more. What can we do with leftovers? We can make fried rice!",
+            "say": "Good news! Birimo asks, Can I have a smaller serving, please? Riko says, Sure. You can come back for more. Haru asks, What can we do with leftovers? Kiko says, We can make fried rice!",
+            "subtitleJa": "いい ニュース！ ビリモ「すこし へらして もらえますか？」 リコちゃん「いいよ。おかわり しに きてね。」 ハルくん「のこりもので なにが できる？」 キコちゃん「チャーハンが つくれるよ！」",
+            "subtitleEn": "Good news! Birimo asks, Can I have a smaller serving, please? Riko says, Sure. You can come back for more. Haru asks, What can we do with leftovers? Kiko says, We can make fried rice!",
             "gesture": "nod",
             "slide": {
               "title": "Point",
               "items": [
-                "Can I have a smaller serving, please? ― Sure. You can come back for more.",
-                "What can we do with leftovers? ― We can make fried rice!"
+                "Can I have a smaller serving, please?",
+                "Sure. You can come back for more.",
+                "What can we do with leftovers?",
+                "We can make fried rice!"
               ],
               "emoji": "💡"
             }
@@ -3817,7 +3819,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru asks, Why are they hard to sell? I say, Some shops only want straight carrots. Kiko says, From the farmer's point of view, every carrot is precious. Precious means very important.",
-            "subtitleJa": "ハルくんが きくよ。「どうして 売りにくいの？」 わたし「まっすぐな にんじんしか ほしがらない お店も あるの。」キコちゃん「のうかの 人の 立場から 見ると、どの にんじんも たいせつなんだ。」 precious は「とても たいせつ」と いう いみ。",
+            "subtitleJa": "ハルくんが きくよ。「どうして 売りにくいの？」 わたし「まっすぐな にんじんしか ほしがらない お店も あるの。」 キコちゃん「のうかの 人の 立場から 見ると、どの にんじんも たいせつなんだ。」 precious は「とても たいせつ」と いう いみ。",
             "subtitleEn": "Haru asks, Why are they hard to sell? I say, Some shops only want straight carrots. Kiko says, From the farmer's point of view, every carrot is precious. Precious means very important.",
             "gesture": "open_hands",
             "slide": {
@@ -8476,8 +8478,8 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! At Tiago's school, children grow beans. A real example is strong evidence. You've got it!",
-            "subtitleJa": "こたえは B！「ティアゴの 学校では 子どもが 豆を そだてて いる。」 ほんとうの れいは つよい しょうこ だよ。わかったね！",
+            "say": "It's B! At Tiago's school, children grow beans. A real example is strong evidence. Did you get it?",
+            "subtitleJa": "こたえは B！「ティアゴの 学校では 子どもが 豆を そだてて いる。」 ほんとうの れいは つよい しょうこ だよ。わかったかな？",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -8486,7 +8488,7 @@
               ],
               "emoji": "🎉"
             },
-            "subtitleEn": "It's B! At Tiago's school, children grow beans. A real example is strong evidence. You've got it!"
+            "subtitleEn": "It's B! At Tiago's school, children grow beans. A real example is strong evidence. Did you get it?"
           },
           {
             "kind": "wrap",

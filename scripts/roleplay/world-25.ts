@@ -719,7 +719,7 @@ export const WORLD_25: LessonRolePlay[] = [
     ]),
     T("Now it's your turn. Tell us your riddle!", "こんどは きみの ばん。なぞなぞを だして！", [
       ["It has four legs, but it can't walk. What is it?", "あしが 4ほん あるけど、あるけない。なーんだ？", "I know! It's a table!", "わかった！ テーブル だね！"],
-      ["The more you take, the more you leave behind. What am I?", "とれば とるほど、うしろに のこして いく。なーんだ？", "I know! Footsteps!", "わかった！ あしあと だね！"],
+      ["The more you take, the more you leave behind. What are they?", "とれば とるほど、うしろに のこして いく。なーんだ？", "I know! Footsteps!", "わかった！ あしあと だね！"],
     ]),
     T("Now, the crown mystery! Tell the audience the answer!", "つぎは おうかんの じけん！ おきゃくさんに こたえを いって！", [
       ["The thief was the crow! The case is closed!", "どろぼうは カラス だった！ じけん かいけつ！", "Yes! The crown is back with Luma.", "そう！ おうかんは ルーマの ところに もどったよ。"],

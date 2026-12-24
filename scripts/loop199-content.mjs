@@ -45,7 +45,7 @@ export const OPS_LEFTOVER = [
   [765,"teacher.segments.9.subtitleJa","と ことり。 ながい","と ことり。ながい"],
   [80,"teacher.segments.4.say","Haru comes in.","Haru comes to Birimo's shop."],
   [80,"teacher.segments.4.subtitleEn","Haru comes in.","Haru comes to Birimo's shop."],
-  [80,"teacher.segments.4.subtitleJa","「Tシャツやさんへ ようこそ！","ハルくんが ビリモの おみせに きたよ。「Tシャツやさんへ ようこそ！"],
+  [80,"teacher.segments.4.subtitleJa","「Tシャツやさんへ ようこそ！","ハルくんが ビリモの おみせに きたよ。 ビリモ「Tシャツやさんへ ようこそ！"],
 ];
 
 /** ランダム 25 レッスン（黒板と 声の ずれ L1041／L1042／L782／L652・L1130・L782 はいた） */

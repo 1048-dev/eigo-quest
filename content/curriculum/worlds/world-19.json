@@ -2571,9 +2571,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Not quite. Turn it the other way. Not quite is a kind way to help. You got it!",
-            "subtitleJa": "こたえは B！「ちょっと ちがう。はんたいに まわして。」 Not quite は やさしく たすける いいかた。せいかい！",
-            "subtitleEn": "It's B! Not quite. Turn it the other way. Not quite is a kind way to help. You got it!",
+            "say": "It's B! Not quite. Turn it the other way. Not quite is a kind way to help. Did you get it?",
+            "subtitleJa": "こたえは B！「ちょっと ちがう。はんたいに まわして。」 Not quite は やさしく たすける いいかた。あたったかな？",
+            "subtitleEn": "It's B! Not quite. Turn it the other way. Not quite is a kind way to help. Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -18052,7 +18052,7 @@
               "title": "Talk",
               "items": [
                 "Finally, open the top and pour some water in.",
-                "Let me try. ... It works! No leaks!",
+                "It works! No leaks!",
                 "Your card is clear and easy to follow. Well done!"
               ],
               "emoji": "🥤"

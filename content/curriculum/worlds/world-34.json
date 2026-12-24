@@ -1061,15 +1061,17 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "May I see your passports, please? Here you are. How many bags are you checking? Riko says, Two bags, please. Bye, bags!",
-            "subtitleJa": "「パスポートを 見せて いただけますか？」「はい、どうぞ。」「にもつは いくつ あずけますか？」 リコちゃん「2つ おねがいします。にもつさん、バイバイ！」",
-            "subtitleEn": "May I see your passports, please? Here you are. How many bags are you checking? Riko says, Two bags, please. Bye, bags!",
+            "say": "Birimo asks, May I see your passports, please? I say, Here you are. He asks, How many bags are you checking? Riko says, Two bags, please. Bye, bags!",
+            "subtitleJa": "ビリモ「パスポートを 見せて いただけますか？」 わたし「はい、どうぞ。」 ビリモ「にもつは いくつ あずけますか？」 リコちゃん「2つ おねがいします。にもつさん、バイバイ！」",
+            "subtitleEn": "Birimo asks, May I see your passports, please? I say, Here you are. He asks, How many bags are you checking? Riko says, Two bags, please. Bye, bags!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
               "items": [
-                "May I see your passports, please? ― Here you are.",
-                "How many bags are you checking? ― Two bags, please."
+                "May I see your passports, please?",
+                "Here you are.",
+                "How many bags are you checking?",
+                "Two bags, please."
               ],
               "emoji": "🧳"
             }
@@ -8215,9 +8217,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Do you know where the station is? The word is goes to the end. You've got it!",
-            "subtitleJa": "こたえは B！ 「Do you know where the station is?」 is が さいごに いくんだね。ばっちり！",
-            "subtitleEn": "It's B! Do you know where the station is? The word is goes to the end. You've got it!",
+            "say": "It's B! Do you know where the station is? The word is goes to the end. Did you get it?",
+            "subtitleJa": "こたえは B！ 「Do you know where the station is?」 is が さいごに いくんだね。あたったかな？",
+            "subtitleEn": "It's B! Do you know where the station is? The word is goes to the end. Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -8662,8 +8664,8 @@
               "items": [
                 "How about the fish restaurant by the river? The fish soup is excellent!",
                 "Is there a children's menu?",
-                "Yes! Fish and chips and fruit juice.",
-                "That sounds perfect. Thank you for the idea!"
+                "Yes! Fish and chips.",
+                "That sounds perfect!"
               ],
               "emoji": "🍲"
             }
@@ -8818,7 +8820,8 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "What kind of food do you like? ― We love fish."
+                "We love noodles!",
+                "We love curry!"
               ],
               "emoji": "🎤"
             },
@@ -9307,9 +9310,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Would you mind waiting a moment? Not at all. Here you are, a yellow one. Please bring it back before you check out. And look! Skye brings our third stamp!",
-            "subtitleJa": "「すこし まって いただけますか？」「ぜんぜん かまいませんよ。」「はい どうぞ、きいろの かさです。チェックアウトの まえに かえして くださいね。」 そして 見て！ スカイが 3つめの スタンプを もって きた！",
-            "subtitleEn": "Would you mind waiting a moment? Not at all. Here you are, a yellow one. Please bring it back before you check out. And look! Skye brings our third stamp!",
+            "say": "Mr. Lee asks, Would you mind waiting a moment? Kiko says, Not at all. Mr. Lee says, Here you are, a yellow one. Please bring it back before you check out. And look! Skye brings our third stamp!",
+            "subtitleJa": "リーさん「すこし まって いただけますか？」 キコちゃん「ぜんぜん かまいませんよ。」 リーさん「はい どうぞ、きいろの かさです。チェックアウトの まえに かえして くださいね。」 そして 見て！ スカイが 3つめの スタンプを もって きた！",
+            "subtitleEn": "Mr. Lee asks, Would you mind waiting a moment? Kiko says, Not at all. Mr. Lee says, Here you are, a yellow one. Please bring it back before you check out. And look! Skye brings our third stamp!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -15002,7 +15005,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko asks, Where can we see the dinosaur? Birimo says, It's in the Science Center, on the second floor. Haru asks, Does Birimo need a ticket, too? I say, Yes! Birimo counts as a child.",
-            "subtitleJa": "リコちゃん「きょうりゅうは どこで 見られますか？」「2かいの サイエンス・センターに あります。」 ハルくん「ビリモも チケットが いるの？」 わたし「うん！ ビリモは こども 1人に かぞえるのよ。」",
+            "subtitleJa": "リコちゃん「きょうりゅうは どこで 見られますか？」 ビリモ「2かいの サイエンス・センターに あります。」 ハルくん「ビリモも チケットが いるの？」 わたし「うん！ ビリモは こども 1人に かぞえるのよ。」",
             "subtitleEn": "Riko asks, Where can we see the dinosaur? Birimo says, It's in the Science Center, on the second floor. Haru asks, Does Birimo need a ticket, too? I say, Yes! Birimo counts as a child.",
             "gesture": "open_hands",
             "slide": {
@@ -17153,9 +17156,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B, the Castle Walk! Wear good shoes! You got it!",
-            "subtitleJa": "こたえは B、キャッスル・ウォーク！ はきやすい くつで いこうね！ せいかい！",
-            "subtitleEn": "It's B, the Castle Walk! Wear good shoes! You got it!",
+            "say": "It's B, the Castle Walk! Wear good shoes! Did you get it?",
+            "subtitleJa": "こたえは B、キャッスル・ウォーク！ はきやすい くつで いこうね！ あたったかな？",
+            "subtitleEn": "It's B, the Castle Walk! Wear good shoes! Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -18496,9 +18499,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A, not at all! It means, I'm happy to help. Tricky, but you got it!",
-            "subtitleJa": "こたえは A、Not at all！「よろこんで てつだいますよ」と いう いみ。むずかしいのに、よく わかったね！",
-            "subtitleEn": "It's A, not at all! It means, I'm happy to help. Tricky, but you got it!",
+            "say": "It's A, not at all! It means, I'm happy to help. Tricky! Did you get it?",
+            "subtitleJa": "こたえは A、Not at all！「よろこんで てつだいますよ」と いう いみ。むずかしいね。わかったかな？",
+            "subtitleEn": "It's A, not at all! It means, I'm happy to help. Tricky! Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",

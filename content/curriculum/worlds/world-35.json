@@ -12318,7 +12318,7 @@
       "vocab": [
         {
           "en": "proposal",
-          "ja": "提案（あん）",
+          "ja": "提案",
           "emoji": "📄",
           "core": true,
           "abstract": true
@@ -12663,8 +12663,9 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "I'm playing Mayor Hart! Why do you think visitors need a map?",
-                "Because many people get lost at the station. For example, Priya and her teacher couldn't find the Hall of Wisdom."
+                "Our proposal is to make a map for visitors.",
+                "Why do you think visitors need a map?",
+                "Because many people get lost at the station."
               ],
               "emoji": "🗺️"
             }
@@ -12679,7 +12680,7 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "I see. But why not use a phone instead?",
+                "Why not use a phone instead?",
                 "I see your point, but not everyone has a phone. A paper map is easy for everyone."
               ],
               "emoji": "🗺️"
@@ -16110,9 +16111,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Not at all means, I'm happy to help. Tricky, but you got it!",
-            "subtitleJa": "こたえは B！ Not at all は「よろこんで てつだうよ」と いう いみ。むずかしいけど、せいかい！",
-            "subtitleEn": "It's B! Not at all means, I'm happy to help. Tricky, but you got it!",
+            "say": "It's B! Not at all means, I'm happy to help. Tricky! Did you get it?",
+            "subtitleJa": "こたえは B！ Not at all は「よろこんで てつだうよ」と いう いみ。むずかしいね。あたったかな？",
+            "subtitleEn": "It's B! Not at all means, I'm happy to help. Tricky! Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
