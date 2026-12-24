@@ -6417,3 +6417,37 @@ owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あ�
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーは それぞれ じぶんで とまった。
+
+
+## 改善ループ 217（2026-12-25）— 声が かわらない 日本語（レッスン 8・コード 2・としょかん 27）: 小3〜6 の 読みかえで べつの ことばに なる（大洋 → たいよう・自信 → じしん・表に → ひょうに）・L の はぐき の のこり・としょかんの 日本語（てるてるぼうず・じまん・どくしょ コーナー・1しゅうかん）＋ check:all いっかいで PASS → deploy:lean → verify:prod 75/75（本番 = ループ 217）
+
+owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あたらしい Update も なし。C: の あき 約 7 GB。
+- ElevenLabs の のこりは 28 → say・黒板・英語は かえない（きまり `.tmp/qa217-rules.md`）。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- A: ループ 216 の 差分（まちがい なし・のこり 4）＋ あたらしい みかた **小3〜6 の 読みかえ（jaForGrade・readings.json）**: 92,011 文 × 学年 4 つ → もれる 漢字 0・表の よみの まちがい 0・テストの ポイントが かくれる 0。のこるのは「かなに すると べつの ことばに 見える」もの だけ（`.tmp/qa217a`）。
+- B: ランダム 25 レッスン（23,71,118,147,199,236,274,333,367,412,448,486,537,572,618,655,703,741,808,861,919,958,1027,1086,1163・`.tmp/qa217b`）→ **なおす もの 0**。
+- C: あたらしい みかた **としょかんの 日本語**（ものがたり 1〜5・チャンツ。1・2年で ひらく ものに 漢字 0・名前の ゆれ 0）→ 27（`.tmp/qa217c`）。
+- 上位 10 と きめた ことは BACKLOG の ループ 217。
+
+### なおした こと
+- `scripts/loop217-content.mjs`（`.tmp/build217.mjs` で つくる）→ **35 かえた**: ことばカード 5（L1190 海・大きな 海・L1119 自信・じぶんを しんじる 気持ち・L1104 バージョン・L1170 式・L1177 表・チャート）・L1108 s2 おもてに・L1178 TPR と L1200 s9 の はぐき・としょかん 27（stories-1〜5・chants）。stickers:index・curriculum:index・phrasebook:doc。
+- コード: `w26Phonics.ts`（SOUND_TIP.l）・`w40Phonics.ts`（right.tip）の L の 解説を「まえばの うしろの はぐき」に（画面だけ・声なし）。
+- おさらいの sayJa に ことばカードの ja が はいるが、ElevenLabs で つくるのは 英語 だけ → `.tmp/miss211.ts` は 70 の まま（声が なくなった 文 0）。
+- tests: `tests/loop217.test.ts`（5）。
+
+声: つくって いない（のこり 28）。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt105.mjs`）: shard 3 だけ segfault（0xC0000005）→ `--pool=forks` で PASS。**332 ファイル・5,715 こ ぜんぶ PASS**。
+- **check:all**（`--skip tsc,vitest`・84m52s・ログ `.tmp/checkall217.log`）: **12 ステップ いっかいで ぜんぶ PASS**（render 問題 0・smoke-offline 125/125・E2E 40/40 345 OK / 0 NG・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 228/230 kB）。
+- **デプロイ**: `npx vercel whoami` → `deploy:lean -- --compare`（おなじ 1430・ちがう 23・わたしだけ 2）→ `deploy:lean`（25 こ・9.0 分・dpl_BMtSkHz9BffogeiWC98xyh5cMAfg）→ **verify:prod 75/75 OK**（1かいめで）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 217（31caffad まで）。
+- VOICE-LATER: 声の 日本語が「はの うら」: L2 s9・L21 s7・L25 s7・L57 s7・L96 s9・L107 s9・L112 s8・L127 s9・L132 s9・ループ 216 の のこり（L395／L401 s8・L310・L376 s9・L266）。OPS_LATER 257（ループ 211）。
+- ことばカードの ja は 月の ワークブック（静的 PDF）にも でる → つぎに ワークブックを つくりなおす とき。`public/samples/report-sample.pdf` の ふるい アプリ名。
+- ブラウザで まだ 見て いない: ループ 201〜203 の「Your turn」の マイク（L487 s17・L122・L63・L574／L608）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
