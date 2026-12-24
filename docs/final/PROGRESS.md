@@ -6147,3 +6147,36 @@ loop24-voice-audit: 声の けんさ 86,667 こ・よめない 0（約 610 び�
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+## 改善ループ 209（2026-12-24）— 4〜6年の こたえの だんで「Great ears!」「Super listening!」と きめつけない（51 だん）・のこりの ほめことば（40 だん）・ランダム 25 レッスン・tpr の ふたりで する うごきに「ひとりなら」（90）・きまった 声が 子どもの まわりを きめつける（あたらしい みかた・7 だん）（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.18 GB**・とちゅう 0.14〜0.17 GB・おわり 約 0.31 GB（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ばらばらの オブジェクトは 376〜433 こ（33〜39 MB）・ごみ 0 → repack は しなかった。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa209-rules.md`）
+- A: ループ 208 の 差分（まちがい なし）＋ ループ 208 で 用意した OPS_LATER（4〜6年 51 だん）の みなおし → 8 だん（L734／L747／L969／L994／L1121／L1145／L1157／L1172）で 字幕に「よく きけたね」が のこる → なおした ＋ のこりの ほめことば（Super smart!／You found it!／You're so kind! など 40 だん）・L348 s19 こたえの 黒板（`.tmp/qa209a`）。
+- B: ランダム 25 レッスン（156,223,226,262,298,306,315,323,384,393,431,481,514,627,751,801,829,878,895,912,940,1019,1023,1144,1157・`.tmp/qa209b`）→ 16 レッスン・34 ops（こたえの だん 4・黒板と 声 11・L306 バトン・L878・L1019 字幕）。
+- C: tpr[].action の「となりの ひとと あくしゅ」など ひとりの ことば なし（しるし 165 → 90）＋ あたらしい みかた **きまった 声が 子どもの まわりを きめつける**（しるし 約 1,550 → ほんもの 7: L258 2がっき・L256 なつやすみ・L149 月よう・L22 ゆき・L618／L684 まどの そと・L25 はれ）（`.tmp/qa209c`）。
+- 上位 10 と きめた ことは BACKLOG の ループ 209。
+
+### なおした こと
+- ないよう: `scripts/loop209-content.mjs`（`.tmp/build209.mjs` で つくる・`.tmp/mk209.mjs` で かさなり たしかめ・B の 3 だんは OPS_LATER と おなじ なので はずした・A の 6 つは OPS_LATER の op に まとめた・2かい うごかしても おなじ）→ **415 かえた**（OPS_LATER 145・ほめことば 126・ランダム 34・tpr 90・まわり 20）。ロールプレイは かえて いない。`npm run phrasebook:doc`・`npm run stickers:index`（かわらず）。
+- まえの ループの スクリプトを そろえた: loop184 L247／L605・loop183 L697／L788（まるごと op・`.tmp/old209.mjs`）・loop197 L258（`.tmp/old209b.mjs`）・loop179 L966／L991／L880・loop180 L1037／L829・loop182 L401／L421（A() の 文・`.tmp/old209c.mjs`／`old209d.mjs`）。`.tmp/dry170.mjs`（まえの ループ ぜんぶ）は 0 かえた。
+- src: かえて いない。
+- tests: `tests/loop209.test.ts`（5）。
+
+声: `node scripts/disk-guard.mjs --min 40 -- npm run tts:generate -- --reserve 20000` で **119 文**（character-cost 5,745・--quota-used は つかって いない・おなじ よみ 70 文は つかいまわし）。のこり 約 **61,158**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 声の けんさ 86,666 こ・よめない 0（約 575 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`・voice-audit の あとに ひとりで）: **324 ファイル・5,675 こ ぜんぶ PASS**（4 つの shard とも 1かいめで PASS）。
+- check:all: **して いない**（ディスク）。ブラウザでの マイクの たしかめも して いない（ビルド なし）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜209 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜209・とくに Your turn の マイク L487 s17・L122・L63 フォニックス・L574／L608）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 209「のこした」（こたえの だんの「Great listening!」「Well done!」・おはなしの じかんが ない「Good morning」約 30・Pat your friend など）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
