@@ -6373,3 +6373,15 @@ owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あ�
 - tsc PASS。vitest（`.tmp/vt105.mjs`）: 1かいめ loop37 の 1 こ だけ FAIL（上の L15・L67）→ もどして PASS。
 - **check:all**（`--skip tsc,vitest`・90 分）: english-lint・build・data・emoji・render・smoke-offline 125/125・a11y・kana-ui・xbrowser 14/14・links・bundle PASS。E2E だけ 343 OK / 1 NG（まとめ動画・あき メモリ 78 MB の とき）→ `.tmp/e2e215-extras.ts`（確認用 DB 5544 を たてて progress,extras だけ）で **27/27 PASS**。わけて ぜんぶ PASS（レポート `.tmp/latest215-full.md`）。
 - **デプロイ 1**: `deploy:lean -- --compare`（ちがう 43・わたしだけ 2）→ `deploy:lean`（45 こ・9.0 分・dpl_DkdPMjCuJhnEMnFaGjRd81h8K6jh）→ verify:prod 74/75 が 2かい（ご意見 だけ → 上の なおし）。
+- vitest（ご意見の なおしの あと）: 5,705 こ ぜんぶ PASS（4 shard とも 1かいめ）・tsc PASS。
+- **check:all 2かいめ**（`--skip tsc,vitest`・88 分）: **12 ステップ いっかいで ぜんぶ PASS**（E2E 345 OK / 0 NG）。
+- **デプロイ 2**: `deploy:lean`（12 こ・7.7 分・dpl_FyDaP7G6H6SeesBU9WLArJQPauPv）→ **verify:prod 75/75 OK**（ご意見も OK・ためしの ご意見は けした）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 215（4e6d229f の ご意見の なおし まで）。
+- VOICE-LATER: L266 s9（声「Thirs, tee」・字幕「Thirs, ty」）・ループ 214 の talk.json の キャラ ほか。OPS_LATER 257（ループ 211）。
+- 画面の のこり: 子どもの 文の「たんまつ」8 か所・保護者ページの スキル名 3 しゅるい（PDF と いっしょに）・一発合格／一発クリア・メールの「担当者」。
+- ブラウザで まだ 見て いない: ループ 201〜203 の「Your turn」の マイク（L487 s17・L122・L63・L574／L608）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB（eq-check-db）は それぞれ じぶんで とまった。
