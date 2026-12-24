@@ -14,7 +14,7 @@ const week = (from: number, n: number) => buildWeeklyDigest({ today: "2026-12-21
 
 describe("改善ループ 122: 保護者ページ", () => {
   it("長い 単元名（物語の 場面）は レッスンの 題名に・みじかい 単元名は そのまま", () => {
-    expect(parentTopicJa(getLesson(849)!)).toBe("ちょっとだけ さんせい");
+    expect(parentTopicJa(getLesson(849)!)).toBe("いちぶだけ さんせい"); // ループ 213
     expect(parentTopicJa(getLesson(852)!)).toBe("みんなの いけんを きこう");
     expect(parentTopicJa(getLesson(3)!)).toBe("あいさつ・ちょうし");
   });

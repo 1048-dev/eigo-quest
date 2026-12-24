@@ -626,7 +626,7 @@ export const WORLD_22: LessonRolePlay[] = [
   ], ["Bravo! What a wonderful play!", "ブラボー！ すてきな げき だったね！"]),
 
   L(656, "birimo", [
-    T("The key worked! But there's another lock. Look, three empty spaces! How do we open it?", "かぎが あいた！ でも もう 1つ かぎが ある。みて、あいて いる ところが 3つ！ どうやって あけるの？", [
+    T("The key worked! But there's another lock. Look, three empty spaces! How do we open it?", "かぎが あいた！ でも もう 1つ かぎが かかってる。みて、あいて いる ところが 3つ！ どうやって あけるの？", [
       ["We need three words to open it!", "あけるには ことばが 3つ いるんだよ！", "Right! Let's find them!", "そうだね！ さがそう！"],
       ["We need the magic words to open it!", "あけるには まほうの ことばが いるんだよ！", "Yes! Let's think hard!", "うん！ よく かんがえよう！"],
     ]),

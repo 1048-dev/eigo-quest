@@ -42,8 +42,8 @@ describe("学校の 単元名（おうちの方）", () => {
         expect(JA.test(t.topicJa), `L${t.lessonNo}`).toBe(true);
       }
     }
-    // L761「We decided to write our own play.：ふるい だいほんの おわりが ない。じぶんたちで …」
+    // L761「We decided to write our own play.：きめた ことを いう（げきづくり）。ふるい だいほんの …」（ループ 213 で 1文めを ならう ことに）
     const r761 = buildMonthlyReport({ child, month: "2026-11", completedLessons: new Map(Array.from({ length: 760 }, (_, i) => [i + 1, "2026-11-10"] as [number, string])), attempts: [], mastery, words: new Map(), now: new Date("2026-12-01T01:00:00Z") });
-    expect(r761.nextTopics[0]).toMatchObject({ lessonNo: 761, topicJa: "ふるい だいほんの おわりが ない" });
+    expect(r761.nextTopics[0]).toMatchObject({ lessonNo: 761, topicJa: "きめた ことを いう（げきづくり）" });
   });
 });

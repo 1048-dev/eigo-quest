@@ -124,7 +124,7 @@ export function shortTopicJa(topic: string): string {
 const MAX_TOPIC_CHARS = 20;
 
 /**
- * 改善ループ 122: 保護者に 見せる レッスンの 見出し。みじかい 単元名は そのまま、長い ものは レッスンの 題名（「ちょっとだけ さんせい」）。
+ * 改善ループ 122: 保護者に 見せる レッスンの 見出し。みじかい 単元名は そのまま、長い ものは レッスンの 題名（「いちぶだけ さんせい」）。
  * まえは 3年 いこうの 半分 いじょうで、「ならったこと（学校の単元）」に 物語の 文が ならび、何を 習ったか わからなかった
  */
 export function parentTopicJa(l: Pick<LessonDef, "titleJa"> & { school: Pick<LessonDef["school"], "topic"> }): string {
