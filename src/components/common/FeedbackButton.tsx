@@ -6,7 +6,7 @@
  * 送れなかったら 入力は そのまま のこり、もう一度 送れる（おなじ clientId なので 2件に ならない）。
  */
 import { useState } from "react";
-import { apiPost } from "@/lib/api/client";
+import { apiPost, SAVE_TIMEOUT_MS } from "@/lib/api/client";
 import { FEEDBACK_MESSAGE_MAX, FeedbackResponseSchema, type FEEDBACK_PAGES } from "@/lib/api/contracts";
 import { detectDevice } from "@/lib/feedback/device";
 import { useK } from "@/lib/kana/KanaMode";
@@ -52,9 +52,11 @@ export function FeedbackButton({ page, lessonNo, variant = "inline", initialPhas
     setPhase("sending");
     setError(null);
     const path = typeof window !== "undefined" ? window.location.pathname : undefined;
+    // ループ 215: 本番で あまり つかわれない 関数は さいしょ（コールドスタート）に 8 秒を こえ、「通信がうまくいきませんでした」に なって いた
+    // （verify:prod で 2 ループ つづけて）→ きろくを のこす POST と おなじ 20 秒 ＋ とどかなければ 1かい だけ もう いちど（おなじ clientId なので 2件に ならない）
     const r = await apiPost(FEEDBACK_URL, FeedbackResponseSchema, {
       clientId, page, path, lessonNo, rating: rating ?? undefined, message: message.trim() || undefined, device: detectDevice(),
-    });
+    }, { timeoutMs: SAVE_TIMEOUT_MS, retries: 1 });
     if (r.ok && r.data.saved) {
       setThanks(r.data.messageJa || "ご意見をお送りいただき、ありがとうございます。");
       setMessage("");

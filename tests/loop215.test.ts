@@ -52,4 +52,8 @@ describe("ループ 215: ないよう", () => {
     expect(src("src/components/yearly/YearlyView.tsx")).not.toContain("会員登録");
     expect(src("content/announcements.json")).not.toContain("召喚画面");
   });
+
+  it("ご意見は コールドスタートでも まつ（20 秒・とどかなければ 1かい もう いちど）", () => {
+    expect(src("src/components/common/FeedbackButton.tsx")).toMatch(/timeoutMs: SAVE_TIMEOUT_MS, retries: 1/);
+  });
 });
