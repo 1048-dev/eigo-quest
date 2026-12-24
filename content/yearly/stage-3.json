@@ -367,7 +367,7 @@
           "emoji": "🏞️🌳👦🎣👧📖🐕",
           "descriptionEn": "This is a lake. A boy is fishing. A girl is reading a book under a tree. A dog is running."
         },
-        "keywords": ["fishing", "reading", "book", "dog", "lake"],
+        "keywords": ["fishing", "reading", "book", "dog", "lake", "fish", "boy", "girl", "tree"],
         "minWords": 10,
         "sample": "A boy is fishing in the lake. A girl is reading a book under a tree. A dog is running near them."
       },
@@ -376,7 +376,7 @@
         "kind": "question",
         "askEn": "Have you ever been to the ocean or a river? Tell me about it.",
         "askJa": "海や 川に 行った ことは ある？ その ことを おしえてね。",
-        "keywords": ["have", "been", "went", "sea", "river", "swam"],
+        "keywords": ["have", "been", "went", "sea", "river", "swam", "ocean", "beach", "lake", "swim", "haven't", "fishing"],
         "minWords": 12,
         "sample": "Yes, I have. I went to the beach with my family last summer. We swam and built a big sandcastle."
       },
@@ -385,7 +385,7 @@
         "kind": "question",
         "askEn": "What do you usually do after school? Can you tell me two things?",
         "askJa": "学校の あと、ふだん なにを しているかな？ 2 つ おしえてね。",
-        "keywords": ["usually", "after", "school", "play", "homework"],
+        "keywords": ["usually", "after", "school", "play", "homework", "watch", "read", "study", "practice", "lesson", "friends"],
         "minWords": 12,
         "sample": "I usually do my homework first. Then I play soccer with my friends in the park."
       }

@@ -128,13 +128,13 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
     const r = await submitYearlyTest(test, answers, state.offline, state.learnerRef);
     // まえに おくった ぶんが とどいて いて 返事だけ きえた →「もう うけた」に なる。きろくされた けっかを 見せる
     if (!r.ok && opts.again && (r.code === "WAIT" || r.code === "TRIAL_USED")) {
-      const s = await loadYearlyState();
+      const s = await loadYearlyState({ kana });
       if (!s.offline && s.history.length > 0) { clearYearlyResume(ref); setResume(null); setState(s); setPhase("intro"); return; }
     }
     if (r.ok) { clearYearlyResume(ref); setResume(null); }
     setOutcome(r);
     setPhase("result");
-    if (r.ok) setState(await loadYearlyState());
+    if (r.ok) setState(await loadYearlyState({ kana }));
   };
 
   const next = () => {

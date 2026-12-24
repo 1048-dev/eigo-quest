@@ -17075,11 +17075,11 @@
       "world": 20,
       "reviewed": "run9",
       "title": "My Five-Sentence Speech",
-      "titleJa": "5ぶんの スピーチ",
+      "titleJa": "5つの ぶんの スピーチ",
       "school": {
         "grade": "中2",
-        "topic": "Hello. I'm ～. I like ～. Last year, ～. Next year, ～.：いま・むかし・みらいを つかって 5ぶんの スピーチを つくる",
-        "grammar": "Hello. / I'm ～. / I like ～. / Last year, ～. / Next year, ～.（5ぶんスピーチ・現在・過去・未来）",
+        "topic": "Hello. I'm ～. I like ～. Last year, ～. Next year, ～.：いま・むかし・みらいを つかって 5つの ぶんの スピーチを つくる",
+        "grammar": "Hello. / I'm ～. / I like ～. / Last year, ～. / Next year, ～.（5つの ぶんの スピーチ・現在・過去・未来）",
         "expressions": [
           {
             "en": "Hello. I'm Kiko. I like music.",
@@ -17096,7 +17096,7 @@
           }
         ],
         "testPoints": [
-          "5ぶん（あいさつ・なまえ・すきな もの・きょねん・らいねん）で スピーチできる",
+          "5つの ぶん（あいさつ・なまえ・すきな もの・きょねん・らいねん）で スピーチできる",
           "ステージ2 の つづりの まとめ（future・near・again・celebration・danced）"
         ]
       },
@@ -17181,12 +17181,12 @@
       "teacherScript": "Hello, everyone! Today, let's make a five-sentence speech. Sentence one, Hello. Sentence two, I'm and your name. Sentence three, I like something. Sentence four, Last year. Sentence five, Next year. Listen. Hello. I'm Kiko. I like music. Last year, I couldn't swim, but now I can. Next year, I'm going to learn the drums. Say it with me. Hello. I'm Kiko. I like music. Great! 5つの ぶんで、いまと むかしと みらいを はなそう。 Use the present, the past, and the future. You can use a nickname. Look at Haru's speech. Hello. I'm Haru. I like soccer. Last year, I went to Sunrise Harbor. Next year, I'm going to climb a mountain. Now, phonics review. Future. Near. Again. Celebration. Danced. Now, make your speech. Hold up five fingers and count. One, two, three, four, five!",
       "conversation": {
         "scene": "Making five-sentence speeches",
-        "sceneJa": "5ぶんスピーチを つくる",
+        "sceneJa": "5つの ぶんの スピーチを つくる",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Let's make five-sentence speeches. Who wants to try first?",
-            "ja": "5ぶんスピーチを つくりましょう。だれから やってみる？"
+            "ja": "5つの ぶんの スピーチを つくりましょう。だれから やってみる？"
           },
           {
             "speaker": "Kiko",
@@ -17196,7 +17196,7 @@
           {
             "speaker": "Riko",
             "en": "Wonderful! Five sentences. The present, the past, and the future!",
-            "ja": "すばらしい！5ぶん。いまと むかしと みらいが はいってる！"
+            "ja": "すばらしい！5つの ぶん。いまと むかしと みらいが はいってる！"
           },
           {
             "speaker": "Haru",
@@ -17220,7 +17220,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルと、5ぶん（Hello. / I'm ～. / I like ～. / Last year, ～. / Next year, ～.）で スピーチしよう。ほんとうの なまえは いわなくて OK（ニックネームで いいよ）",
+          "goalJa": "ハルと、5つの ぶん（Hello. / I'm ～. / I like ～. / Last year, ～. / Next year, ～.）で スピーチしよう。ほんとうの なまえは いわなくて OK（ニックネームで いいよ）",
           "starterEn": "Let's make five-sentence speeches! How do you start?",
           "targetExpressions": [
             "Hello. I'm ～.",
@@ -17397,7 +17397,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, speakers! Tap, tap, is this microphone on? Today, everyone is going to make a short speech. Just five sentences!",
-            "subtitleJa": "こんにちは、スピーカーの みんな！ トン、トン、マイクは はいってる？ きょうは みんなで みじかい スピーチを つくるよ。たった 5ぶん！",
+            "subtitleJa": "こんにちは、スピーカーの みんな！ トン、トン、マイクは はいってる？ きょうは みんなで みじかい スピーチを つくるよ。たった 5つの ぶん！",
             "subtitleEn": "Hello, speakers! Tap, tap, is this microphone on? Today, everyone is going to make a short speech. Just five sentences!",
             "gesture": "wave",
             "slide": {
@@ -17412,7 +17412,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Make a five-sentence speech. Hello. I'm... I like... Last year... Next year... sentence は ぶん.",
-            "subtitleJa": "きょうの ゴール。5ぶんの スピーチを つくろう。Hello. I'm… I like… Last year… Next year… sentence は「ぶん」。",
+            "subtitleJa": "きょうの ゴール。5つの ぶんの スピーチを つくろう。Hello. I'm… I like… Last year… Next year… sentence は「ぶん」。",
             "subtitleEn": "Today's goal. Make a five-sentence speech. Hello. I'm... I like... Last year... Next year...",
             "gesture": "point",
             "slide": {
@@ -17586,7 +17586,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Let's get ready! Stand up straight. Shoulders back! Now, hold up five fingers. One for each sentence!",
-            "subtitleJa": "じゅんび しよう！ まっすぐ たって。かたを うしろへ！ つぎは ゆびを 5ほん たてて。1ぶんに 1ぽん！",
+            "subtitleJa": "じゅんび しよう！ まっすぐ たって。かたを うしろへ！ つぎは ゆびを 5ほん たてて。1つの ぶんに 1ぽん！",
             "subtitleEn": "Let's get ready! Stand up straight. Shoulders back! Now, hold up five fingers. One for each sentence!",
             "gesture": "mime",
             "slide": {

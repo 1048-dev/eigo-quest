@@ -120,7 +120,8 @@ export function keywordHits(text: string, keywords: readonly string[]): number {
   return n;
 }
 
-const SUBJECT = /\b(i|i'm|you|we|they|he|she|it|it's|there|my|this|that|the|people|children|kids|someone)\b/;
+// ループ 218: 絵の もんだいの「A boy is playing soccer.」「Students are cleaning.」が 文に ならず 1点 へって いた → a／an／some と 人・どうぶつの ことばも 主語に
+const SUBJECT = /\b(i|i'm|you|we|they|he|she|it|it's|there|my|this|that|the|a|an|some|people|children|kids|someone|boy|boys|girl|girls|students|man|men|woman|women|dog|dogs|cat|cats)\b/;
 const VERB = /\b(am|is|are|was|were|be|been|have|has|had|do|does|did|can|could|will|would|should|must|like|likes|liked|want|wants|play|plays|played|go|goes|went|think|thinks|eat|eats|ate|see|saw|make|made|get|got|love|loves|enjoy|enjoyed|help|helps|need|needs|feel|felt|[a-z]+ed|[a-z]{3,}s|i'm|it's|they're|we're|he's|she's|there's|i'll|i've)\b/;
 /** 主語と 動詞が ある「文」に なっているか（ざっくり） */
 export function hasClause(text: string): boolean {
@@ -180,7 +181,7 @@ export function scoreSpeakingRule(p: SpeakingPrompt, text: string): RubricScore 
   const tips: string[] = [];
   if (length < 2) tips.push("もうすこし ながく はなしてみよう");
   if (!content) tips.push("しつもんに あう ことばを いれよう");
-  if (!structure) tips.push(opinion ? "because（なぜなら）で りゆうを いおう" : "I like ～. のような ぶんで いってみよう");
+  if (!structure) tips.push(opinion ? "because（なぜなら）で りゆうを いおう" : p.kind === "picture" ? "A boy is ～ing. のような ぶんで いってみよう" : "I like ～. のような ぶんで いってみよう");
   return r(score, score >= 4 ? "しっかり つたわったよ！ すばらしい！" : tips.length ? `${score >= 2 ? "いいね！" : "がんばったね！"} ${tips[0]}。` : "いいね！");
 }
 

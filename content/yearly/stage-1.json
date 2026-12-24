@@ -164,7 +164,7 @@
         "id": "y1-s1", "kind": "intro",
         "askEn": "Hello! Tell me about yourself. What do you like?",
         "askJa": "こんにちは！ きみの ことを おしえて。なにが すき？",
-        "keywords": ["i", "like"],
+        "keywords": ["i", "like", "love", "cat", "dog", "rabbit", "soccer", "baseball", "tennis", "swimming", "game", "music", "book", "red", "blue", "pink", "green", "yellow"],
         "minWords": 3,
         "sample": "Hello! I like cats. I like soccer, too."
       },
@@ -172,7 +172,7 @@
         "id": "y1-s2", "kind": "question",
         "askEn": "What food do you like?",
         "askJa": "どんな たべものが すき？",
-        "keywords": ["i", "like"],
+        "keywords": ["i", "like", "love", "curry", "rice", "sushi", "pizza", "ramen", "noodles", "udon", "bread", "cake", "ice cream", "apple", "banana", "strawberry", "strawberries", "grape", "melon", "chocolate", "spaghetti", "hamburger", "egg", "chicken", "fish", "salad", "cookie", "donut", "candy", "onigiri"],
         "minWords": 3,
         "sample": "I like curry and rice."
       },
@@ -180,7 +180,7 @@
         "id": "y1-s3", "kind": "question",
         "askEn": "What can you do?",
         "askJa": "きみは なにが できる？",
-        "keywords": ["i", "can"],
+        "keywords": ["i", "can", "swim", "swimming", "run", "running", "dance", "sing", "jump", "skate", "ski", "cook", "ride", "play", "read", "draw", "write", "climb"],
         "minWords": 3,
         "sample": "I can swim. I can play the piano, too."
       }
@@ -191,9 +191,9 @@
     "promptEn": "Look at the picture. Choose the word.",
     "promptJa": "えを みて、あう えいごの ことばを えらぼう。",
     "items": [
-      { "emoji": "🐱", "answer": "cat", "hintJa": "どうぶつ（3もじ）" },
-      { "emoji": "☀️", "answer": "sun", "hintJa": "そらに ある もの（3もじ）" },
-      { "emoji": "🚌", "answer": "bus", "hintJa": "のりもの（3もじ）" }
+      { "emoji": "🐱", "answer": "cat", "hintJa": "どうぶつ" },
+      { "emoji": "☀️", "answer": "sun", "hintJa": "そらに ある もの" },
+      { "emoji": "🚌", "answer": "bus", "hintJa": "のりもの" }
     ],
     "sample": "cat / sun / bus"
   }

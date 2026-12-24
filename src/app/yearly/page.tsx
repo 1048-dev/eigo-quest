@@ -13,21 +13,24 @@ import { AwayCard } from "@/components/common/AwayCard";
 import { OtherChildCard } from "@/components/common/OtherChildCard";
 import { hasAccountMark } from "@/lib/auth/accountMark";
 import { reloadOnce } from "@/lib/device/freshPage";
+import { useKanaMode } from "@/lib/kana/KanaMode";
 
 export default function YearlyPage() {
   const [state, setState] = useState<YearlyState | null>(null);
   const [test, setTest] = useState<YearlyTest | null | undefined>(undefined);
   const [failed, setFailed] = useState(false);
+  const kana = useKanaMode();
 
   useEffect(() => {
     let alive = true;
-    void loadYearlyState().then(async (s) => {
+    void loadYearlyState({ kana }).then(async (s) => {
       if (!alive) return;
       setState(s);
       const t = await loadYearlyTest(s.stage);
       if (alive) setTest(t);
     }).catch((e) => { if (alive && !reloadOnce(e)) setFailed(true); });
     return () => { alive = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- さいしょの 1かい だけ（かなモードは その ときの 値）
   }, []);
 
   if (failed) return <AwayCard testId="load-failed" note="ちからだめしの もんだいを よみこめなかったよ。" back={{ href: "/map", label: "マップへ もどる" }} />;

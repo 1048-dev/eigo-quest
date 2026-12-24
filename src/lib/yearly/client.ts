@@ -32,7 +32,8 @@ const localSummary = (r: YearlyResult, i: number): YearlySummaryDto => ({
   id: `local-${i}`, stage: r.stage, takenOn: r.takenOn, scores: r.scores, total: r.total, band: r.band, scaled: r.scaled, gradedBy: r.gradedBy,
 });
 
-export async function loadYearlyState(): Promise<YearlyState> {
+/** ループ 218: opts.kana = この 子が かなモード（1・2年）。オフラインでも サーバー（loop154）と おなじく ステージ1 に する */
+export async function loadYearlyState(opts: { kana?: boolean } = {}): Promise<YearlyState> {
   const r = await apiGet("/api/yearly", YearlyStatusResponseSchema);
   if (r.ok && !r.data.offline) {
     return { offline: false, stage: r.data.stage, reachedLesson: r.data.reachedLesson, isTrial: r.data.isTrial, availability: r.data.availability, history: r.data.history, learnerRef: r.data.learnerRef };
@@ -42,7 +43,7 @@ export async function loadYearlyState(): Promise<YearlyState> {
   return {
     ...(r.status === 402 ? { planEnded: true } : {}),
     offline: true,
-    stage: testStageFor(reachedLesson),
+    stage: opts.kana ? 1 : testStageFor(reachedLesson),
     reachedLesson,
     isTrial: true,
     availability: yearlyAvailability({ isTrial: true, takenDays: local.map((x) => x.takenOn), today: localDate(new Date()) }),
