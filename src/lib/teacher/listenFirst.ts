@@ -165,7 +165,8 @@ export function speakAltsOf(seg: ListenSegment): string[] | undefined {
   // ループ 202: 先生の しつもん（How are you?）を くりかえす だけで いえた に しない。ぜんぶ しつもん なら（たずねる れんしゅう）そのまま
   // ループ 203: 「Ask your friend…」「Ask me again!」の ように 子どもが たずねる 場面では しつもんも こたえに のこす（L574・L608）
   // ループ 204: 先生じしんが たずねる「I'll ask you…」「Let me ask…」は のぞく
-  const asks = /(?<!\b(?:I'll|I will|let me|I)\s+)\bask\b/i.test(`${seg.say} ${seg.subtitleEn ?? ""}`);
+  // ループ 205: まがった ’（I’ll）も・子どもの「Can I ask…?」「May I ask…?」は 子どもが たずねる ほう
+  const asks = /(?<!\b(?:I['’]ll|I will|let me|(?<!\b(?:can|may|could)\s+)I)\s+)\bask\b/i.test(`${seg.say} ${seg.subtitleEn ?? ""}`);
   const answers = items.filter((s) => !/\?\s*$/.test(s));
   const pool = !asks && answers.length > 0 && answers.length < items.length ? answers : items;
   return pool.map(withStop);
