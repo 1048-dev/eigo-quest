@@ -36,8 +36,10 @@ describe("声の クイズで A と B が ききわけ られる（ループ 104
       expect(s.say).not.toMatch(/\bblank\b/);
     }
     // こたえの ほめことばも「きく」でなく「つづり」
-    expect(seg(497)[19].say).toContain("Great spelling!");
-    expect(seg(498)[19].say).toContain("Super eyes!");
+    // ループ 208: こたえの だんで きめつけない（Great spelling!／Super eyes! → たずねる かたち）
+    expect(seg(497)[19].say).toContain("Did you get it?");
+    expect(seg(498)[19].say).toContain("Did you see it?");
+    expect(seg(497)[19].say).not.toMatch(/listening|ears/i);
   });
 });
 

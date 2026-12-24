@@ -6114,3 +6114,36 @@ loop24-voice-audit: 声の けんさ 86,667 こ・よめない 0（約 430 び�
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+## 改善ループ 208（2026-12-24）— こたえの だんで「Great ears!」「Great memory!」「よく きけたね」と きめつけない（1〜3年 ＋ 5 レッスン・58 だん）・ランダム 25 レッスン・ひとりで できない きょうしつの さしず（あたらしい みかた・24 だん）（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.08 GB**（81 MB・4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ばらばらの オブジェクトは 322 こ（27 MB）だけ・ごみ 0 → repack は しなかった。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa208-rules.md`）
+- A: ループ 207 の 差分（まちがい なし・L1005 s7 の 黒板 だけ）＋ **1つの ちからを ほめる ことば**（Great ears!／Great memory!／Sharp eyes!／Super listening!／よく きけたね・こたえの だん 約 95）→ 1〜3年 ＋ L857／L902／L926／L929／L728 の 58 だん（163 ops・`.tmp/qa208a`）。4〜6年の 51 だんは OPS_LATER に のこした。
+- B: ランダム 25 レッスン（9,19,21,38,122,130,160,180,218,348,349,499,512,633,651,743,747,781,809,836,886,1096,1131,1140,1149・`.tmp/qa208b`）→ 12 ops（黒板と 字幕 だけ・声 なし）。
+- C: あたらしい みかた **ひとりで できない きょうしつの さしず**（「Ask your partner」「となりの ひとと」「ペアで」など しるし 5,339 → ほんもの 約 40 → 24 だん・61 ops・`.tmp/qa208c`）。TPR の めいれいは そのまま、「or to me!」「エアーで」「おうちの ひとか、ビリモに」を たした。
+- 上位 10 と きめた ことは BACKLOG の ループ 208。
+
+### なおした こと
+- ないよう: `scripts/loop208-content.mjs`（`.tmp/build208.mjs` で つくる・`.tmp/mk208.mjs` で かさなり 0・2かい うごかしても おなじ）→ **236 かえた**。ロールプレイは かえて いない。`npm run phrasebook:doc`。
+- まえの ループの スクリプトを そろえた（`.tmp/old208.mjs`・`old208b.mjs`）: loop184 L326／L341・loop183 L631（まるごと op の to）・loop181 L902・loop182 L427／L472（A() の 文）。`.tmp/dry170.mjs`（まえの ループ ぜんぶ）は 0 かえた。tests/loop104 の きたい（L497／L498 の ほめことば）を あたらしい 文に。
+- src: かえて いない。
+- tests: `tests/loop208.test.ts`（5）。
+
+声: `node scripts/disk-guard.mjs --min 40 -- npm run tts:generate -- --reserve 20000` で **88 文**（character-cost 3,915・--quota-used は つかって いない・おなじ よみ 70 文は つかいまわし）。のこり 約 **66,903**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 声の けんさ 86,667 こ・よめない 0（約 610 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: shard 2〜4 PASS・shard 1 は 2 つ おちた → tests/loop104（L497 の「Great spelling!」を まって いた → きたいを なおした）と tests/line-monthly（voice-audit と いっしょに うごいて hook の 10 びょう timeout）→ 2 ファイル だけ もういちど うごかして 45 こ PASS。
+- check:all: **して いない**（ディスク）。ブラウザでの マイクの たしかめも して いない（ビルド なし）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜208 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜208・とくに Your turn の マイク L487 s17・L122・L63 フォニックス・L574／L608）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 208「のこした」（とくに 4〜6年の おなじ ほめことば 51 だん = `.tmp/qa208a/ops.mjs` の OPS_LATER・tpr[].action の「となりの ひとと」約 70）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
