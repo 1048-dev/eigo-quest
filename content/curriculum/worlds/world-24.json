@@ -1612,9 +1612,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Good morning, everyone! We're back at the ticket office. Birimo is the clerk again. Next, please! But today, he has a tricky question.",
-            "subtitleJa": "みんな、おはよう！ また きっぷうりばに きたよ。ビリモが また えきいんさん。「つぎの かた どうぞ！」 でも きょうは、ちょっと むずかしい しつもんが あるの。",
-            "subtitleEn": "Good morning, everyone! We're back at the ticket office. Birimo is the clerk again. Next, please! But today, he has a tricky question.",
+            "say": "Hello, everyone! We're back at the ticket office. Birimo is the clerk again. Next, please! But today, he has a tricky question.",
+            "subtitleJa": "みんな、こんにちは！ また きっぷうりばに きたよ。ビリモが また えきいんさん。「つぎの かた どうぞ！」 でも きょうは、ちょっと むずかしい しつもんが あるの。",
+            "subtitleEn": "Hello, everyone! We're back at the ticket office. Birimo is the clerk again. Next, please! But today, he has a tricky question.",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -2458,9 +2458,9 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Go up the stairs. Up, up, up! Now, wait behind the line. Freeze! Good waiting!",
-            "subtitleJa": "かいだんを のぼって。うえ、うえ、うえ！ つぎは せんの うしろで まって。ぴたっ！ じょうずに まてたね！",
-            "subtitleEn": "Go up the stairs. Up, up, up! Now, wait behind the line. Freeze! Good waiting!",
+            "say": "Go up the stairs. Up, up, up! Now, wait behind the line. Freeze! Wait quietly!",
+            "subtitleJa": "かいだんを のぼって。うえ、うえ、うえ！ つぎは せんの うしろで まって。ぴたっ！ しずかに まってね！",
+            "subtitleEn": "Go up the stairs. Up, up, up! Now, wait behind the line. Freeze! Wait quietly!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -2931,9 +2931,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Good morning, everyone! Today is a special day. You are the station staff at Cloud Junction! Put on your hat. Stand up tall. Ready?",
-            "subtitleJa": "みんな、おはよう！ きょうは とくべつな ひ。あなたが クラウド・ジャンクションの えきいんさん！ ぼうしを かぶって。せすじを のばして。じゅんびは いい？",
-            "subtitleEn": "Good morning, everyone! Today is a special day. You are the station staff at Cloud Junction! Put on your hat. Stand up tall. Ready?",
+            "say": "Hello, everyone! Today is a special day. You are the station staff at Cloud Junction! Put on your hat. Stand up tall. Ready?",
+            "subtitleJa": "みんな、こんにちは！ きょうは とくべつな ひ。あなたが クラウド・ジャンクションの えきいんさん！ ぼうしを かぶって。せすじを のばして。じゅんびは いい？",
+            "subtitleEn": "Hello, everyone! Today is a special day. You are the station staff at Cloud Junction! Put on your hat. Stand up tall. Ready?",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -8107,9 +8107,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Good morning, everyone! We're back on the Cloudtop Railway. Oh! Kiko looks worried. What's wrong, Kiko?",
-            "subtitleJa": "みんな、おはよう！ また クラウドトップ てつどうに もどって きたよ。あれ！ キコちゃんが こまった かお。どうしたの、キコちゃん？",
-            "subtitleEn": "Good morning, everyone! We're back on the Cloudtop Railway. Oh! Kiko looks worried. What's wrong, Kiko?",
+            "say": "Hello, everyone! We're back on the Cloudtop Railway. Oh! Kiko looks worried. What's wrong, Kiko?",
+            "subtitleJa": "みんな、こんにちは！ また クラウドトップ てつどうに もどって きたよ。あれ！ キコちゃんが こまった かお。どうしたの、キコちゃん？",
+            "subtitleEn": "Hello, everyone! We're back on the Cloudtop Railway. Oh! Kiko looks worried. What's wrong, Kiko?",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -11456,7 +11456,7 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "There's one seat over there. Excuse me. Is this seat taken?",
+                "Excuse me. Is this seat taken?",
                 "No, it isn't! Sorry, that's my bag. Please sit down."
               ],
               "emoji": "👜"
@@ -11472,7 +11472,7 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "Birimo, put your bag up there. Can I put my bag up there, too?",
+                "Can I put my bag up there, too?",
                 "Sure. Big bags go on the overhead rack. Here, let me help."
               ],
               "emoji": "🧳"
@@ -11488,7 +11488,7 @@
             "slide": {
               "title": "Point",
               "items": [
-                "Oh, an older man is standing. Excuse me, please take this seat.",
+                "Excuse me, please take this seat.",
                 "Excuse me. Is this seat taken?"
               ],
               "emoji": "💡"

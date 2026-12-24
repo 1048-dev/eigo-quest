@@ -8044,9 +8044,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hi, everyone! Last time, we found the main point. Today, we're back in the Coral Library. Look out the window. Something white is falling. Is it snowing under the sea?",
-            "subtitleJa": "やあ、みんな！ まえの かいは いちばん 大切な ことを 見つけたね。きょうは また サンゴ としょかんだよ。まどの そとを 見て。白い ものが おちて くる。海の 中で 雪が ふって いるの？",
-            "subtitleEn": "Hi, everyone! Last time, we found the main point. Today, we're back in the Coral Library. Look out the window. Something white is falling. Is it snowing under the sea?",
+            "say": "Hi, everyone! Last time, we found the main point. Today, we're back in the Coral Library. Look out the library window. Something white is falling. Is it snowing under the sea?",
+            "subtitleJa": "やあ、みんな！ まえの かいは いちばん 大切な ことを 見つけたね。きょうは また サンゴ としょかんだよ。としょかんの まどの そとを 見て。白い ものが おちて くる。海の 中で 雪が ふって いるの？",
+            "subtitleEn": "Hi, everyone! Last time, we found the main point. Today, we're back in the Coral Library. Look out the library window. Something white is falling. Is it snowing under the sea?",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -8145,7 +8145,7 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "Look out the window! Is it snowing under the sea?",
+                "Is it snowing under the sea?",
                 "Can you tell us about the article in three sentences?"
               ],
               "emoji": "🪟"
@@ -8354,9 +8354,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Start with the topic. Then the main fact, then why it matters. Super!",
-            "subtitleJa": "こたえは A！ まず テーマ。つぎに 大切な こと、それから なぜ 大切か。すごい！",
-            "subtitleEn": "It's A! Start with the topic. Then the main fact, then why it matters. Super!",
+            "say": "It's A! Start with the topic. Then the main fact, then why it matters. Did you get it?",
+            "subtitleJa": "こたえは A！ まず テーマ。つぎに 大切な こと、それから なぜ 大切か。あたったかな？",
+            "subtitleEn": "It's A! Start with the topic. Then the main fact, then why it matters. Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
