@@ -6081,3 +6081,36 @@ loop24-voice-audit: 声の けんさ 86,666 こ・よめない 0（約 480 び�
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+## 改善ループ 207（2026-12-24）— こたえの だんで「You got it!」と きめつけない（のこり 54 だん）・ランダム 25 レッスン・たのみ／さそい → こたえ に 名前が ない（あたらしい みかた・9 だん）（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.1 GB**（99 MB・4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ばらばらの オブジェクトは 260 こ（21 MB）だけ・ごみ 0 → repack は しなかった。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa207-rules.md`）
+- A: ループ 206 の 差分（230 か所・まちがい なし・字幕 2 つ L1014／L1146）＋ **「You got it!」「You remembered!」「よく きけたね」など のこり**（`.tmp/qa206c/notes.md` → 54 だん・161 ops・`.tmp/qa207a`）。L88 s18「Bingo! You got it!」は レッスンの めあての 文 → つかわなかった。
+- B: ランダム 25 レッスン（57,88,104,294,328,509,568,643,655,660,661,728,750,780,850,857,902,926,929,953,967,992,1004,1040,1071・`.tmp/qa207b`）→ 30 ops ＋ ロールプレイ 1（L992 s7 と L967 s19 は A／C と かさなった → A／C を つかった）。
+- C: あたらしい みかた **たのみ・さそい・すすめ → こたえ に 名前が ない**（24,967 だん・ことばの スキャン 100 ＋ 会話の ペア 863 から 62 → ぜんぶ 読んで 9 だん・34 ops・`.tmp/qa207c`）。L1122 s6「Puff asks Haru」は 会話では エマ先生 → I ask Haru。
+- 上位 10 と きめた ことは BACKLOG の ループ 207。
+
+### なおした こと
+- ないよう: `scripts/loop207-content.mjs`（`.tmp/mk207.mjs` → `.tmp/build207.mjs` で つくる・2かい うごかしても おなじ）→ **217 かえた**（34 ワールド）。ロールプレイ world-25（L750 What are they?）→ `npm run roleplay:merge -- 25`。`npm run phrasebook:doc`。
+- まえの ループの スクリプトを そろえた（`.tmp/old207.mjs`・`old207b.mjs`・`old207c.mjs`）: loop177 L978・loop181 L1112・loop183 L544／L586／L602／L651・loop184 L253・loop198 L80（まるごと op の to）・loop197 L539・loop199 L80（部分 op の to）・tests/loop197 の きたい。`.tmp/dry170.mjs`（まえの ループ ぜんぶ）は 0 かえた。
+- src: かえて いない。
+- tests: `tests/loop207.test.ts`（5）。
+
+声: `node scripts/disk-guard.mjs --min 40 -- npm run tts:generate -- --reserve 20000` で **77 文**（character-cost 3,702・--quota-used は つかって いない）。のこり 約 **70,818**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 声の けんさ 86,667 こ・よめない 0（約 430 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: 322 ファイル・5,665 こ ぜんぶ PASS（4 つの shard とも 1かいめで PASS）。
+- check:all: **して いない**（ディスク）。ブラウザでの マイクの たしかめも して いない（ビルド なし）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜207 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜207・とくに Your turn の マイク L487 s17・L122・L63 フォニックス・L574／L608）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 207「のこした」（1年生の mix の 場面の 名前・やわらかい ほめことば）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
