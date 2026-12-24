@@ -6049,3 +6049,35 @@ loop24-voice-audit: 声の けんさ 86,666 こ・よめない 0（約 470 び�
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+## 改善ループ 206（2026-12-24）— だれが こたえたか（ぜんぶの レッスン・46 だん）・ランダム 25 レッスン・きまった 声が 子どもの けっかを きめつける（あたらしい みかた・20 だん）（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.11 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ばらばらの オブジェクトは 211 こ（15 MB）だけ → repack は しなかった。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa206-rules.md`）
+- A: ループ 205 の 差分（ただしい・listenFirst.ts も だいじょうぶ）＋ **ぜんぶの レッスンの「X asks, …? こたえ」スキャン**（442 しるし → 会話で べつの 人が こたえる 109 を ぜんぶ 読んだ）→ 46 だん・135 ops（`.tmp/qa206a`）。
+- B: ランダム 25 レッスン（60,76,107,142,256,291,305,359,360,366,401,434,472,502,579,615,626,670,733,853,859,933,976,1137,1153・`.tmp/qa206b`）→ 13 もんだい・41 ops（L1153 と A と おなじ L670 は つかわなかった）。
+- C: あたらしい みかた **きまった 声が 子どもの けっかを きめつける**（24,967 だん・声は いつも おなじ: `useTeacherPlayer.ts`）→ クイズの こたえの だんで 約 82・わるい 20 を なおした（60 ops・`.tmp/qa206c`）。
+- 上位 10 と きめた ことは BACKLOG の ループ 206。
+
+### なおした こと
+- ないよう: `scripts/loop206-content.mjs`（`.tmp/mk206.mjs` → `.tmp/build206.mjs` で つくる・2かい うごかしても おなじ）→ **230 かえた**（31 ワールド）。L327 は ループ 184 が まるごと きめた 文 → `scripts/loop184-content.mjs` の to も かえた。`.tmp/dry170.mjs`（まえの ループ ぜんぶ）は 0 かえた。ロールプレイ・ステッカーは かわらない。`npm run phrasebook:doc` で docs/phrasebook.md を つくりなおし。
+- src: かえて いない。
+- tests: `tests/loop206.test.ts`（5）。
+
+声: `node scripts/disk-guard.mjs --min 40 -- npm run tts:generate -- --reserve 20000` で **77 文**（character-cost 6,127・--quota-used は つかって いない・いちばん 少ない とき 96 MB）。のこり 約 **74,520**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 声の けんさ 86,666 こ・よめない 0（約 480 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: 321 ファイル・5,660 こ ぜんぶ PASS（shard 3 は segfault → `--pool=forks --maxWorkers=1` で PASS・shard 4 の phrasebook は phrasebook:doc の あと PASS）。
+- check:all: **して いない**（ディスク）。ブラウザでの マイクの たしかめも して いない（ビルド なし）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜206 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜206・とくに Your turn の マイク L487 s17・L122・L63 フォニックス・L574／L608）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 206「のこした」（とくに こたえの だんの「You got it!」約 60）。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
