@@ -6385,3 +6385,35 @@ owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あ�
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB（eq-check-db）は それぞれ じぶんで とまった。
+
+## 改善ループ 216（2026-12-25）— 声が かわらない 日本語（レッスン 14・画面 19）: L・t の したの ばしょ（はの うら → はぐき）・wh＝ワ・たんまつ → この きかい・保護者の スキル名を 1 しゅるいに・料金ページの 無料体験 ＋ check:all → deploy:lean → verify:prod 75/75（本番 = ループ 216）
+
+owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あたらしい Update も なし。C: の あき 約 6.9 GB。
+- ElevenLabs の のこりは 28 → say・黒板・英語は かえない（きまり `.tmp/qa216-rules.md`）。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- A: ループ 215 の 差分（まちがい なし）＋ あたらしい みかた **やりかたを おしえる ヒント**（tipJa 1,200・TPR 4,762 ぎょう・マウスカード 15・ミニゲームの あそびかた）（`.tmp/qa216a`）。
+- B: ランダム 25 レッスン（5,85,154,156,180,310,316,358,376,395,401,492,501,528,541,599,776,786,802,847,982,995,1070,1079,1099・`.tmp/qa216b`）→ 3 つ だけ（クイズの こたえ・1・2年の 漢字は もんだい なし）。
+- C: ループ 215 の のこり（画面）＋ あたらしい みかた **画面 いがいの おうちの方むけ 文**（メール・LINE・月の PDF・料金・エラー文。会社名 なし・数字 ただしい）（`.tmp/qa216c`）。
+- 上位 10 と きめた ことは BACKLOG の ループ 216。
+
+### なおした こと
+- `scripts/loop216-content.mjs`（`.tmp/build216.mjs` で つくる）→ **14 かえた**: L・t の はぐき 5（L2・L773・L1191 ×2・L1200）・wh 2（L158・L859）・ワッシズ／ワッチズ（L366・L367）・L802・L1070・L376・ロールプレイ L105 かに 2（roleplay:merge 4）。stickers:index・curriculum:index・phrasebook:doc。
+- 画面（`.tmp/apply216src.mjs`・19）: たんまつ → この きかい 8・ビリモの 一発合格 → 一発クリア 2・パスワードの「担当者」→「運営者」・スキル名（mastery.ts の SKILL_LABELS_JA と SkillsPanel を 学校テスト／フォニックス／リスニング／発音／語彙／筆記・スペル に）4・料金ページの 注（無料体験の 日数の 制限 なし）・月の PDF の アプリ名 3。`scripts/lib/renderCheck.tsx` の ためしの 文も この きかい に。
+- tests: `tests/loop216.test.ts`（5）。
+
+声: つくって いない（のこり 28）。`.tmp/miss211.ts`: 声が ない 文は まえと おなじ 70。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt105.mjs`）: shard 3 だけ segfault（0xC0000005）→ `--pool=forks` で もう いちど PASS。**331 ファイル・5,710 こ ぜんぶ PASS**。
+- **check:all**（`--skip tsc,vitest`・約 100 分・ログ `.tmp/checkall216.log`）: english-lint・build・data・emoji・smoke-offline 125/125・E2E 40/40（345 OK / 0 NG）・a11y・kana-ui・xbrowser 14/14・links・bundle（/lesson 228/230 kB）PASS。render だけ FAIL（問題 5 = ぜんぶ ワーカーが 0xC0000409／134〈メモリ〉で おちた・ないようの 問題 0）→ `--only render` で **PASS（問題 0）**。**わけて ぜんぶ PASS**（latest.md は render の ぶん だけ）。
+- **デプロイ**: さいしょの `deploy:lean -- --compare` が「本番の デプロイが 見つからない（403）」→ `npx vercel whoami` で トークンが あたらしく なって なおった → compare（おなじ 1430・ちがう 35・わたしだけ 2）→ `deploy:lean`（37 こ・9.0 分・dpl_AikddqPUJwdzMj7PcjWUv99vx49P）→ **verify:prod 75/75 OK**（1かいめで・ご意見も OK）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 216（343adc17 まで）。
+- VOICE-LATER: 1・2年の mix 字幕の「はの うら」6（L2 s9・L21 s7・L96 s9・L112 s8・L127 s9・L132 s9）・L395／L401 s8 some・L310 ロールプレイ T3・L376 s9・L310 s19・ループ 215 の L266 ほか。OPS_LATER 257（ループ 211）。
+- `public/samples/report-sample.pdf` は ふるい アプリ名「Eigo Quest」の まま（つぎに sample-report を うごかす とき）。
+- ブラウザで まだ 見て いない: ループ 201〜203 の「Your turn」の マイク（L487 s17・L122・L63・L574／L608）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーは それぞれ じぶんで とまった。

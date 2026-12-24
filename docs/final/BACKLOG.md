@@ -24,6 +24,8 @@ owner-notes: 「(no new notes yet)」。PLAN の あたらしい Update は な�
 - ワールド 4 の カエル／かえる・フクロウ／ふくろう は「その レッスンの カードに あわせる」（ループ 215 の きまり）の まま。
 - `public/samples/report-sample.pdf` は ふるい アプリ名の まま（つぎに sample-report を うごかす とき かわる）。
 
+check:all: render だけ ワーカーの メモリ おち（問題 5・ないようは 0）→ `--only render` で PASS・ほか 11 ステップ PASS → deploy:lean（さいしょ 403 → `npx vercel whoami` で なおる）→ **verify:prod 75/75**。本番 = ループ 216。
+
 のこした（つぎの こうほ）:
 - **VOICE-LATER**: 上の 6 つの mix 字幕・L395／L401 s8「数えられない → some」と some eggs・L310 ロールプレイ T3（ほめられたのは キコ）・L376 s9 short a と watch・L310 s19「Bite your tongue softly」・ループ 215 の L266 ほか。**OPS_LATER 257**（ループ 211）。
 - おうちの方へ: パスワード再設定の「LINEでログイン」（本番は LINE 未設定 → LINE を つかわない なら けす・OWNER-TODO 6）。
