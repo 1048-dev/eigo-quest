@@ -6017,3 +6017,35 @@ loop24-voice-audit: 声の けんさ 86,667 こ・よめない 0（約 510 び�
 
 ### ほか
 - サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
+
+## 改善ループ 205（2026-12-24）— ループ 204 の のこり（L1048 会話・L847〜850）・だれが こたえたか・発音の せつめい（あたらしい みかた・L174 だけ）・ランダム 25 レッスン（ビルド・デプロイ なし）
+
+### はじめに
+- PLAN.md を 読んだ（あたらしい Update は なし）。owner-notes: `git show origin/owner-notes:NOTES.md` は「(no new notes yet)」→ する ことは なし。
+- C: の あき: はじめ **約 0.12 GB**（4 GB の きまりに たりない）→ ビルド・ブラウザの QA・check:all・デプロイは しない。git の ばらばらの オブジェクトは 179 こ（12 MB）だけ → repack は しなかった。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景・きまりは `.tmp/qa205-rules.md`）
+- A: ループ 204 の 差分（ただしい）＋ のこり（L1048・L847〜850）＋ L1101〜1200 の 10 レッスン → 27 ops（`.tmp/qa205a`・L1135 の 1 つは つかわなかった）。src の ask の きまりの すきま（’・Can I ask）も。
+- B: ランダム 25 レッスン（23,327,356,441,450,464,477,486,496,521,533,647,659,694,700,719,831,840,894,1002,1051,1080,1093,1097,1122・`.tmp/qa205b`）→ 25 ops（L1002・L1122・L1093・L894・L533・黒板 3）。
+- C: あたらしい みかた **発音の せつめい**（約 1,970 の 文・`.tmp/qa205c`）→ まちがい 1（L174 tube）・2 ops（くりかえさない）。
+- 上位 10 と きめた ことは BACKLOG の ループ 205。
+
+### なおした こと
+- **src**: `src/lib/teacher/listenFirst.ts` speakAltsOf → ask の 前の I’ll（まがった ’）も のぞく・can／may／could の あとの I は 子どもが たずねる ほう（のぞかない）。
+- ないよう: `scripts/loop205-content.mjs`（`.tmp/mk205.mjs` → `.tmp/build205.mjs` で つくる・2かい うごかしても おなじ）→ 54 かえた（world-06・17・18・28・29・30・34・35・36・37・38・40）。`.tmp/dry170.mjs`（まえの ループ ぜんぶ）は 0 かえた。ロールプレイ・ステッカー・phrasebook は かわらない。
+- tests: `tests/loop205.test.ts`（9）。
+
+声: `node scripts/disk-guard.mjs --min 40 -- npm run tts:generate -- --reserve 20000` で **15 文**（character-cost 1,293・--quota-used は つかって いない・いちばん 少ない とき 117 MB）。のこり 約 **80,650**。1200 / 1200 レッスン そろった まま。Gemini は つかって いない（173 / 180）。
+loop24-voice-audit: 声の けんさ 86,666 こ・よめない 0（約 470 びょう）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`・エラー 0）。vitest（`.tmp/vt105.mjs`）: vitest 320 ファイル・5,655 こ ぜんぶ PASS（4 つの shard とも 1かいめで PASS）。
+- check:all: **して いない**（ディスク）。ブラウザでの マイクの たしかめも して いない（ビルド なし）。
+
+### とまった ところ（つぎの ループへ）
+- **本番は まだ ループ 124**。ループ 125〜205 は コミットして night-build に push。あたらしい 声も public/tts に ある だけ。
+- C: の あきが 4 GB に なったら: `npm run build` → QA（ループ 125〜205・とくに Your turn の マイク L487 s17・L122・L63 フォニックス・L574／L608）→ `npm run check:all` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。
+- のこした こうほは BACKLOG の ループ 205「のこした」。
+
+### ほか
+- サーバー: 立てて いない（ビルド なし。voice-audit の 小さな サーバーは じぶんで とまる）。
