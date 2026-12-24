@@ -6347,3 +6347,29 @@ owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あ�
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーは それぞれ じぶんで とまった。
+
+## 改善ループ 215（2026-12-24〜25）— 声が かわらない 日本語（レッスン 41・画面 11・おしらせ 4）: ロールプレイの どうぶつ名を カードと おなじ ひらがなに・L92 Thank you・「レアガチャけん」→「レアしょうかんけん」＋ ご意見の 送信を 20 秒 まつ ＋ check:all → deploy:lean
+
+owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あたらしい Update も なし。C: の あき 約 7 GB。
+- ElevenLabs の のこりは 28 → say・黒板・英語は かえない（きまり `.tmp/qa215-rules.md`）。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- A: ループ 214 の 差分（まちがい なし）＋ あたらしい みかた **おなじ 英語の ことばの 日本語の ゆれ**（5,687 ことば・ゆれ 470 は もんだい なし → ロールプレイの どうぶつ名だけ カタカナ）（`.tmp/qa215a`）。
+- B: ランダム 25 レッスン（15,67,92,139,186,221,266,301,359,388,433,467,512,559,603,647,688,733,784,826,877,934,967,1013,1138・`.tmp/qa215b`）。
+- C: あたらしい みかた **アプリの 画面の 日本語（src/）**（1・2年に 漢字が でる 画面 0・会社名 0 → ことばの ゆれ 11）（`.tmp/qa215c`）。
+- 上位 10 と きめた ことは BACKLOG の ループ 215。
+
+### なおした こと
+- `scripts/loop215-content.mjs`（`.tmp/build215.mjs` で つくる）→ レッスン 13 ＋ ロールプレイ 23（どうぶつ名 18〈L101〜120・454・471・522・529・639・654〉・L647・L688・L784・L1138）＋ おしらせ 4。roleplay:merge（1・3・4・16・18・22・23・27・38 を 1つずつ）・stickers:index・curriculum:index・phrasebook:doc。
+- `scripts/loop182-content.mjs` の L433 の あとの 文も「みんなの じまんだよ！」に（もどさない ため）。
+- 画面（`.tmp/apply215src.mjs`）: レアしょうかんけん（LessonPlayer・TestRunner・api/gacha）・ちからだめし「おうちの 人が とうろく すると」・アリーナ「かく」・おしらせ バッジ「おうちの方へ」・FirstTimeGuide の aria・保護者の もどる リンク・ChildCard の「年に1回の 力だめし」・マイクの「ゆるす（きょか）」。
+- L15・L67 の ロールプレイ（わたしの ばん・わたしも）は tests/loop37（1年の こたえに わたし／ぼく を いれない）で FAIL → もとに もどした。
+- **ご意見の 送信**（`FeedbackButton.tsx`）: verify:prod で 2 ループ つづけて「通信がうまくいきませんでした」（8 秒の 時間ぎれ・本番の コールドスタート）→ 20 秒（SAVE_TIMEOUT_MS）＋ とどかなければ 1かい もう いちど（おなじ clientId なので 2件に ならない）。
+- tests: `tests/loop215.test.ts`（6）。
+
+声: つくって いない（のこり 28）。`.tmp/miss211.ts`: 声が ない 文は まえと おなじ 70。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS。vitest（`.tmp/vt105.mjs`）: 1かいめ loop37 の 1 こ だけ FAIL（上の L15・L67）→ もどして PASS。
+- **check:all**（`--skip tsc,vitest`・90 分）: english-lint・build・data・emoji・render・smoke-offline 125/125・a11y・kana-ui・xbrowser 14/14・links・bundle PASS。E2E だけ 343 OK / 1 NG（まとめ動画・あき メモリ 78 MB の とき）→ `.tmp/e2e215-extras.ts`（確認用 DB 5544 を たてて progress,extras だけ）で **27/27 PASS**。わけて ぜんぶ PASS（レポート `.tmp/latest215-full.md`）。
+- **デプロイ 1**: `deploy:lean -- --compare`（ちがう 43・わたしだけ 2）→ `deploy:lean`（45 こ・9.0 分・dpl_DkdPMjCuJhnEMnFaGjRd81h8K6jh）→ verify:prod 74/75 が 2かい（ご意見 だけ → 上の なおし）。
