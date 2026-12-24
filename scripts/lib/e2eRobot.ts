@@ -7,6 +7,10 @@
  * どの 操作にも 時間制限が ある（ふだんは 30 秒）。
  */
 import type { Locator, Page } from "playwright";
+import { DOUBLE_TAP_MS } from "../../src/lib/device/tapGuard";
+
+/** ループ 213: 2どおし ガード（src/lib/device/tapGuard.ts）より すこし ながく まってから つぎの タップ */
+const TAP_GAP_MS = DOUBLE_TAP_MS + 80;
 
 /**
  * ブラウザに 入れる にせものの 声と マイク（tsx が 関数に __name を 入れるので 文字列で わたす）。
@@ -259,6 +263,8 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
         for (let i = 0; i < total; i++) {
           await page.getByText(new RegExp(`(?:カードをタップしてね|カードを タップして いみを みよう)（${i + 1}/${total}）`)).waitFor({ timeout: T });
           await page.locator("button[class*='aspect-[3/4]']").click();
+          // ループ 213: カードの「つぎへ」は ループ 130 から 2どおし ガード（DOUBLE_TAP_MS 350）。ロボットの はやい タップは むしされて 3まいめで とまった
+          await page.waitForTimeout(TAP_GAP_MS);
           await btn(page, "つぎへ ▶").click();
         }
         return total;
@@ -312,7 +318,7 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
         }
         detail = `エマせんせいが いったら ${n}`;
       } else {
-        while (n < 40 && (await btn(page, "できた！").isVisible().catch(() => false))) { await btn(page, "できた！").click(); n++; }
+        while (n < 40 && (await btn(page, "できた！").isVisible().catch(() => false))) { await page.waitForTimeout(TAP_GAP_MS); await btn(page, "できた！").click(); n++; }
         detail = `めいれい ${n}`;
       }
       await waitText(page, /からだで おぼえたね/);
