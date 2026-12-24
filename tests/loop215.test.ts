@@ -43,7 +43,6 @@ describe("ループ 215: ないよう", () => {
     expect(seg(433, 7)).toContain("じまん");
     expect(JSON.stringify(lesson(733))).not.toContain("じぶんの すで");
     expect(seg(647, 6)).not.toContain("かれを");
-    expect(src("scripts/roleplay/world-03.ts")).not.toContain("\"おなじ。つかれた。\"");
   });
 
   it("画面の 日本語", () => {

@@ -229,7 +229,7 @@ export const WORLD_01: LessonRolePlay[] = [
 
   L(15, "kiko", [
     T("Let's play 'Emma says'! Who goes first?", "「エマせんせいが いいました」ゲームを しよう！ だれから？", [
-      ["My turn!", "わたしの ばん！", "OK! You go first!", "いいよ！ きみから どうぞ！"],
+      ["My turn!", "じぶんの ばん！", "OK! You go first!", "いいよ！ きみから どうぞ！"],
       ["You first, Kiko!", "キコから どうぞ！", "Thank you! But you go first!", "ありがとう！ でも きみから どうぞ！"],
     ]),
     T("Your turn! Tell me what to do!", "きみの ばん！ なにを するか いってね！", [
