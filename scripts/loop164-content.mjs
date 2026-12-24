@@ -93,8 +93,8 @@ export const OPS = [
   [591, "teacher.segments.18.slide.items.1", null, "Birimo"],
   [620, "teacher.segments.18.slide.items.0", null, "Birimo"],
   // 8. L681: たねの カップは この レッスンで はじめて 出る
-  ...["say", "subtitleEn"].map((k) => [681, `teacher.segments.0.${k}`, null, "Hello, scientists! Dr. Moss has three seed cups for us. Let's start an experiment!"]),
-  [681, "teacher.segments.0.subtitleJa", null, "こんにちは、かがくしゃの みんな！ モスはかせが たねの カップを 3つ くれたよ。じっけんを はじめよう！"],
+  ...["say", "subtitleEn"].map((k) => [681, `teacher.segments.0.${k}`, null, "Good morning, scientists! Dr. Moss has three seed cups for us. Let's start an experiment!"]),
+  [681, "teacher.segments.0.subtitleJa", null, "おはよう、かがくしゃの みんな！ モスはかせが たねの カップを 3つ くれたよ。じっけんを はじめよう！"],
 ];
 
 function main() {

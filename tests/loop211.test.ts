@@ -10,7 +10,7 @@ import { describe, expect, it } from "vitest";
 import { getLesson } from "@/lib/curriculum";
 import { scriptMs, TEACHER_MAX_MS, TEACHER_MIN_MS, unknownSlideItems } from "@/lib/teacher/timing";
 // @ts-expect-error -- .mjs の スクリプト（型 なし）
-import { OPS, OPS_LEFT, OPS_RANDOM } from "../scripts/loop211-content.mjs";
+import { OPS, OPS_LATER, OPS_LEFT } from "../scripts/loop211-content.mjs";
 
 const lesson = (n: number) => getLesson(n)!;
 type Op = [number, string, unknown, unknown];
@@ -25,7 +25,7 @@ describe("ループ 211: ないよう", () => {
 
   it("どの 黒板も unknownSlideItems に とおる・先生の じかんも はんいの なか", () => {
     const ns = [...new Set((OPS as Op[]).filter(([, p]) => p.startsWith("teacher.")).map(([n]) => n))];
-    expect(ns.length).toBeGreaterThan(80);
+    expect(ns.length).toBeGreaterThan(15);
     for (const n of ns) {
       expect(unknownSlideItems(lesson(n)), `L${n}`).toEqual([]);
       const ms = scriptMs(lesson(n).teacher!);
@@ -52,23 +52,34 @@ describe("ループ 211: ないよう", () => {
 
   it("s0 の Good morning → Hello（あさの 場面や めあての ことばは のこる）", () => {
     const ns = [...new Set((OPS_LEFT as Op[]).filter(([, p]) => p === "teacher.segments.0.say").map(([n]) => n))];
-    expect(ns.length).toBeGreaterThanOrEqual(50);
+    expect(ns.length).toBeGreaterThanOrEqual(8);
     for (const n of ns) expect(seg(n, 0).say, `L${n}`).not.toMatch(/Good morning/);
     for (const n of [3, 21, 25, 47, 130, 150, 177, 202, 258]) expect(seg(n, 0).say, `L${n}`).toMatch(/Good morning/);
-    expect(seg(1155, 6).say).toContain("I say, Beep!");
-    expect(seg(981, 6).say).toContain("Birimo plays Grandma Tomo.");
   });
 
-  it("きまった 声が きいた／見たと いわない・こたえの だんで きめつけない", () => {
-    for (const n of [373, 374, 378, 389, 405, 433, 457, 460, 465, 470, 516, 520, 575, 965])
-      expect(seg(n, 10).say, `L${n}`).not.toMatch(/Wonderful reading|Nice ears|Perfect rhythm|じょうずに いえたね|かんぺき/);
-    expect(seg(606, 12).say).not.toContain("Now I can see you");
-    for (const [n, i] of [[80, 10], [587, 12]]) expect(seg(n, i).say, `L${n}`).toContain("I bet you look great!");
+  it("きまった 声が 見たと いわない・こたえの だんで きめつけない（声が できた ぶん）", () => {
+    for (const [n, i] of [[69, 19], [71, 18], [224, 19]]) expect(seg(n, i).say, `L${n}`).toContain("Did you get it?");
+    expect(seg(80, 10).say).toContain("I bet you look great!");
+    expect(seg(108, 13).say).not.toContain("Great job freezing");
     expect(seg(337, 19).say).toContain("You sound like a real English speaker!");
-    const answers = (OPS_RANDOM as Op[]).filter(([, p, , to]) => p.endsWith(".say") && typeof to === "string" && /Did you get it\?/.test(to));
-    expect(answers.length).toBeGreaterThanOrEqual(12);
-    for (const [n, p] of answers) expect(seg(n, Number(p.split(".")[2])).say, `L${n}`).toContain("Did you get it?");
-    expect((OPS_RANDOM as Op[]).filter(([, p]) => p.endsWith("slide.items")).length).toBeGreaterThanOrEqual(15);
     expect(lesson(88).teacher!.segments[18].say).toContain("You got it!");
+  });
+
+  it("OPS_LATER（クレジット まち）は まだ あてて いない・あとで そのまま あてられる", () => {
+    expect((OPS_LATER as Op[]).length).toBeGreaterThan(200);
+    const cur = new Map<string, unknown>();
+    const get = (n: number, path: string) => {
+      const k = n + "|" + path;
+      if (!cur.has(k)) cur.set(k, path.split(".").reduce<any>((o, key) => o?.[key], lesson(n)));
+      return cur.get(k);
+    };
+    for (const [n, path, from, to] of OPS_LATER as Op[]) {
+      const v = get(n, path);
+      if (from === null) { cur.set(n + "|" + path, to); continue; }
+      expect(typeof v === "string" && v.includes(from as string), `L${n} ${path}`).toBe(true);
+      cur.set(n + "|" + path, (v as string).replace(from as string, to as string));
+    }
+    expect(seg(1155, 6).say).not.toContain("I say, Beep!");
+    for (const n of [373, 460, 965]) expect(seg(n, 10).say, `L${n}`).not.toContain("Did you say them all?");
   });
 });

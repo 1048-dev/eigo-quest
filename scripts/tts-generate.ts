@@ -370,7 +370,11 @@ async function main(): Promise<number> {
   } else if (snap && snapAgeDays < 31) {
     const since = manifest.snapshotSpend ?? Math.max(0, manifest.chars - snap.charsAt);
     const topup = manifest.topupTotal ?? 0;
-    const remaining = Math.max(0, snap.limit - snap.used - since + topup);
+    // 改善ループ 211: 記録からの 計算（のこり 約 58,000）より ElevenLabs が あとで「のこり 28」と 言った → 記録の あとに API が 言った のこりが 少なければ そちらを しんじる
+    const lr = manifest.lastRemaining;
+    const apiLeft = lr && lr.month === month && Date.parse(lr.at) > Date.parse(snap.at) ? lr.remaining : Number.POSITIVE_INFINITY;
+    const remaining = Math.min(apiLeft, Math.max(0, snap.limit - snap.used - since + topup));
+    if (Number.isFinite(apiLeft)) console.log(`   のこりは ElevenLabs が さいごに 言った ${apiLeft.toLocaleString()} を つかう（記録からの 計算より 少ない とき）`);
     const credits = repair || reserve !== null ? Math.max(0, remaining - floor) : budgetOf(snap.limit, remaining);
     if (reserve !== null) creditBudget = credits;
     // 1 文字 あたりの クレジット（ヘッダーで 1,000 文字 いじょう はかれた とき だけ。1 より 大きく しない）

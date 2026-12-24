@@ -59,8 +59,8 @@ export const OPS = [
   ...E(791, 2, "I live, you live. Your home is in a place.", "Live. Your home is where you live."),
   J(791, 2, "わたしも あなたも live（すむ）。ある ばしょに いえが ある こと。", "live は「すむ」。いえの ある ばしょに いる こと。"),
   // 7. 6年の こたえ: 先生が こたえの 文を いう（声 あり）
-  ...A(1007, 18, "It's B! I'm afraid it's broken. I'm afraid makes it calm and kind. Did you get it?",
-    "こたえは B！「ざんねんですが、こわれて います。」 I'm afraid で おちついて、やさしく なるね。あたったかな？",
+  ...A(1007, 18, "It's B! I'm afraid it's broken. I'm afraid makes it calm and kind. Perfect!",
+    "こたえは B！「ざんねんですが、こわれて います。」 I'm afraid で おちついて、やさしく なるね。かんぺき！",
     ["I'm afraid it's broken."]),
   ...A(1036, 19, "It's A! I suggest that we plant flowers. It's soft and polite. Mayor Hart loves it. Super!",
     "こたえは A！「花を うえる ことを ていあん します。」 やわらかくて ていねい。ハート市長も 大よろこび。すごい！",

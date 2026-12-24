@@ -22,12 +22,6 @@ export const LINE_INSERTS = [];
 
 /** ループ 210 の のこり: s0 の Good morning → Hello（おはなしに あさの 場面が ない もの）・L1155 s6・L981 s6 */
 export const OPS_LEFT = [
-  [1155,"teacher.segments.6.say","have gardens. Beep! Thank you.","have gardens. I say, Beep! Thank you."],
-  [1155,"teacher.segments.6.subtitleEn","have gardens. Beep! Thank you.","have gardens. I say, Beep! Thank you."],
-  [1155,"teacher.segments.6.subtitleJa","考えます。」 ピピッ！「ありがとう。","考えます。」 わたし「ピピッ！ ありがとう。"],
-  [981,"teacher.segments.6.say","Grandma Tomo smiles. Thank you!","Birimo plays Grandma Tomo. She smiles. Thank you!"],
-  [981,"teacher.segments.6.subtitleEn","Grandma Tomo smiles. Thank you!","Birimo plays Grandma Tomo. She smiles. Thank you!"],
-  [981,"teacher.segments.6.subtitleJa","トモおばあちゃんが にっこり。","ビリモが トモおばあちゃんの やく。にっこり。"],
   [93,"teacher.segments.0.say","Good morning","Hello"],
   [93,"teacher.segments.0.subtitleEn","Good morning","Hello"],
   [93,"teacher.segments.0.subtitleJa","おはよう","こんにちは"],
@@ -53,6 +47,49 @@ export const OPS_LEFT = [
   [213,"teacher.segments.0.say","Good morning","Hello"],
   [213,"teacher.segments.0.subtitleEn","Good morning","Hello"],
   [213,"teacher.segments.0.subtitleJa","おはよう","こんにちは"],
+];
+
+/** ランダム 25 レッスン（こたえの だん 16・黒板 17・L455／L1063 s0） */
+export const OPS_RANDOM = [
+  [69,"teacher.segments.19.say","Excellent!","Did you get it?"],
+  [69,"teacher.segments.19.subtitleEn","Excellent!","Did you get it?"],
+  [69,"teacher.segments.19.subtitleJa","すばらしい！","あたったかな？"],
+  [71,"teacher.segments.18.say","Great job!","Did you get it?"],
+  [71,"teacher.segments.18.subtitleEn","Great job!","Did you get it?"],
+  [71,"teacher.segments.18.subtitleJa","よく できたね。","あたったかな？"],
+  [224,"teacher.segments.19.say","Super answer!","Did you get it?"],
+  [224,"teacher.segments.19.subtitleEn","Super answer!","Did you get it?"],
+  [224,"teacher.segments.19.subtitleJa","すごい こたえ！","あたったかな？"],
+  [1125,"teacher.segments.17.slide.items",null,["Find a solution.","Calm down."]],
+];
+
+/** あたらしい みかた: きまった 声が 子どもの こえを きいた／すがたを 見たと いう（フォニックス 14・tpr 8・wrap 2・1年の 字幕 5・こたえ 2） */
+export const OPS_HEARD = [
+  [10,"teacher.segments.4.say","じょうずに なってきたね！","さいごまで いえたかな？"],
+  [20,"teacher.segments.7.say","ぜんぶ よめたね！","ぜんぶ よめたかな？"],
+  [55,"teacher.segments.7.say","ほら、もう えいごの ぶんが よめたね。","ほら、もう えいごの ぶんに なったよ。"],
+  [91,"teacher.segments.8.say","じょうずに うたえたね。","たのしく うたえたかな？"],
+  [91,"teacher.segments.8.subtitleJa","じょうずに うたえたね。","たのしく うたえたかな？"],
+  [80,"teacher.segments.10.say","You look great!","I bet you look great!"],
+  [80,"teacher.segments.10.subtitleEn","You look great!","I bet you look great!"],
+  [80,"teacher.segments.10.subtitleJa","まわって！ すてき！","まわって！ きっと すてき！"],
+  [132,"teacher.segments.13.say","じょうずに ねてるね。","ぐっすり ねてね。"],
+  [132,"teacher.segments.13.subtitleJa","じょうずに ねてるね！","ぐっすり ねてね！"],
+  [108,"teacher.segments.13.say","Great job freezing!","Can you freeze like a statue?"],
+  [108,"teacher.segments.13.subtitleEn","Great job freezing!","Can you freeze like a statue?"],
+  [108,"teacher.segments.13.subtitleJa","ぴたっと できたね！","ぴたっと とまれるかな？"],
+  [133,"teacher.segments.13.say","すごい、ぜんぶ できたね！","ぜんぶ できたかな？"],
+  [133,"teacher.segments.13.subtitleJa","すごい、ぜんぶ できたね！","ぜんぶ できたかな？"],
+];
+
+/** クレジットが たりなくて 声が つくれなかった だん（ElevenLabs「のこり 28」）。クレジットが もどったら OPS に いれて node scripts/loop211-content.mjs → tts:generate */
+export const OPS_LATER = [
+  [1155,"teacher.segments.6.say","have gardens. Beep! Thank you.","have gardens. I say, Beep! Thank you."],
+  [1155,"teacher.segments.6.subtitleEn","have gardens. Beep! Thank you.","have gardens. I say, Beep! Thank you."],
+  [1155,"teacher.segments.6.subtitleJa","考えます。」 ピピッ！「ありがとう。","考えます。」 わたし「ピピッ！ ありがとう。"],
+  [981,"teacher.segments.6.say","Grandma Tomo smiles. Thank you!","Birimo plays Grandma Tomo. She smiles. Thank you!"],
+  [981,"teacher.segments.6.subtitleEn","Grandma Tomo smiles. Thank you!","Birimo plays Grandma Tomo. She smiles. Thank you!"],
+  [981,"teacher.segments.6.subtitleJa","トモおばあちゃんが にっこり。","ビリモが トモおばあちゃんの やく。にっこり。"],
   [225,"teacher.segments.0.say","Good morning","Hello"],
   [225,"teacher.segments.0.subtitleEn","Good morning","Hello"],
   [225,"teacher.segments.0.subtitleJa","おはよう","こんにちは"],
@@ -179,19 +216,6 @@ export const OPS_LEFT = [
   [703,"teacher.segments.0.say","Good morning","Hello"],
   [703,"teacher.segments.0.subtitleEn","Good morning","Hello"],
   [703,"teacher.segments.0.subtitleJa","おはよう","こんにちは"],
-];
-
-/** ランダム 25 レッスン（こたえの だん 16・黒板 17・L455／L1063 s0） */
-export const OPS_RANDOM = [
-  [69,"teacher.segments.19.say","Excellent!","Did you get it?"],
-  [69,"teacher.segments.19.subtitleEn","Excellent!","Did you get it?"],
-  [69,"teacher.segments.19.subtitleJa","すばらしい！","あたったかな？"],
-  [71,"teacher.segments.18.say","Great job!","Did you get it?"],
-  [71,"teacher.segments.18.subtitleEn","Great job!","Did you get it?"],
-  [71,"teacher.segments.18.subtitleJa","よく できたね。","あたったかな？"],
-  [224,"teacher.segments.19.say","Super answer!","Did you get it?"],
-  [224,"teacher.segments.19.subtitleEn","Super answer!","Did you get it?"],
-  [224,"teacher.segments.19.subtitleJa","すごい こたえ！","あたったかな？"],
   [258,"teacher.segments.19.say","You're a star!","Did you get it?"],
   [258,"teacher.segments.19.subtitleEn","You're a star!","Did you get it?"],
   [258,"teacher.segments.19.subtitleJa","スターだね！","あたったかな？"],
@@ -245,17 +269,12 @@ export const OPS_RANDOM = [
   [1063,"teacher.segments.6.slide.items",null,["Is it snowing under the sea?","Can you tell us about the article in three sentences?"]],
   [1125,"teacher.segments.7.slide.items",null,["What should you do first?","Eat a pancake!","No, Birimo! Take three deep breaths and calm down."]],
   [1125,"teacher.segments.8.slide.items",null,["We had a fight and made up. ― That's great!","Look, the yellow stripe comes back to the rainbow!"]],
-  [1125,"teacher.segments.17.slide.items",null,["Find a solution.","Calm down."]],
   [455,"teacher.segments.0.say"," Did you bring your diary?",""],
   [455,"teacher.segments.0.subtitleEn"," Did you bring your diary?",""],
   [455,"teacher.segments.0.subtitleJa"," にっき、もってきた？",""],
   [1063,"teacher.segments.0.say","Look out the window.","Look out the library window."],
   [1063,"teacher.segments.0.subtitleEn","Look out the window.","Look out the library window."],
   [1063,"teacher.segments.0.subtitleJa","だよ。まどの そとを 見て。","だよ。としょかんの まどの そとを 見て。"],
-];
-
-/** あたらしい みかた: きまった 声が 子どもの こえを きいた／すがたを 見たと いう（フォニックス 14・tpr 8・wrap 2・1年の 字幕 5・こたえ 2） */
-export const OPS_HEARD = [
   [373,"teacher.segments.10.say","studies. Great job!","studies. Did you say them all?"],
   [373,"teacher.segments.10.subtitleEn","studies. Great job!","studies. Did you say them all?"],
   [373,"teacher.segments.10.subtitleJa","じょうずに いえたね！","ぜんぶ いえたかな？"],
@@ -298,36 +317,21 @@ export const OPS_HEARD = [
   [965,"teacher.segments.10.say","Abrupt. Perfect!","Abrupt. Did you say them all?"],
   [965,"teacher.segments.10.subtitleEn","Abrupt. Perfect!","Abrupt. Did you say them all?"],
   [965,"teacher.segments.10.subtitleJa","かんぺき！","ぜんぶ いえたかな？"],
-  [10,"teacher.segments.4.say","じょうずに なってきたね！","さいごまで いえたかな？"],
-  [20,"teacher.segments.7.say","ぜんぶ よめたね！","ぜんぶ よめたかな？"],
-  [55,"teacher.segments.7.say","ほら、もう えいごの ぶんが よめたね。","ほら、もう えいごの ぶんに なったよ。"],
-  [91,"teacher.segments.8.say","じょうずに うたえたね。","たのしく うたえたかな？"],
-  [91,"teacher.segments.8.subtitleJa","じょうずに うたえたね。","たのしく うたえたかな？"],
   [449,"teacher.segments.8.say","You've got it!","Got it?"],
   [449,"teacher.segments.8.subtitleEn","You've got it!","Got it?"],
   [449,"teacher.segments.8.subtitleJa","わかったね！","わかったかな？"],
   [606,"teacher.segments.12.say","Now I can see you.","Now your friend can see you."],
   [606,"teacher.segments.12.subtitleEn","Now I can see you.","Now your friend can see you."],
   [606,"teacher.segments.12.subtitleJa","これで みえる。","これで ともだちから みえるね。"],
-  [80,"teacher.segments.10.say","You look great!","I bet you look great!"],
-  [80,"teacher.segments.10.subtitleEn","You look great!","I bet you look great!"],
-  [80,"teacher.segments.10.subtitleJa","まわって！ すてき！","まわって！ きっと すてき！"],
   [587,"teacher.segments.12.say","You look great!","I bet you look great!"],
   [587,"teacher.segments.12.subtitleEn","You look great!","I bet you look great!"],
   [587,"teacher.segments.12.subtitleJa","まわって。すてき！","まわって。きっと すてき！"],
   [574,"teacher.segments.13.say","You're great dancers!","Dancing is fun!"],
   [574,"teacher.segments.13.subtitleEn","You're great dancers!","Dancing is fun!"],
   [574,"teacher.segments.13.subtitleJa","ダンスが じょうずだね！","ダンスって たのしいね！"],
-  [132,"teacher.segments.13.say","じょうずに ねてるね。","ぐっすり ねてね。"],
-  [132,"teacher.segments.13.subtitleJa","じょうずに ねてるね！","ぐっすり ねてね！"],
   [694,"teacher.segments.12.say","Good waiting!","Wait quietly!"],
   [694,"teacher.segments.12.subtitleEn","Good waiting!","Wait quietly!"],
   [694,"teacher.segments.12.subtitleJa","じょうずに まてたね！","しずかに まってね！"],
-  [108,"teacher.segments.13.say","Great job freezing!","Can you freeze like a statue?"],
-  [108,"teacher.segments.13.subtitleEn","Great job freezing!","Can you freeze like a statue?"],
-  [108,"teacher.segments.13.subtitleJa","ぴたっと できたね！","ぴたっと とまれるかな？"],
-  [133,"teacher.segments.13.say","すごい、ぜんぶ できたね！","ぜんぶ できたかな？"],
-  [133,"teacher.segments.13.subtitleJa","すごい、ぜんぶ できたね！","ぜんぶ できたかな？"],
   [606,"teacher.segments.20.say","Loud and clear, everyone!","Great job, everyone!"],
   [606,"teacher.segments.20.subtitleEn","Loud and clear, everyone!","Great job, everyone!"],
   [606,"teacher.segments.20.subtitleJa","はっきり きこえたよ、みんな！","よく がんばったね、みんな！"],
