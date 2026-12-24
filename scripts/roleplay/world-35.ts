@@ -508,7 +508,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Is that a fact or an opinion?", "それって じじつ？ それとも いけん？", "Ha ha! It's an opinion. You can't check it in a book!", "あはは！ いけん だね。ほんでは たしかめられないもん！"],
       ["Interesting! Is that a fact or an opinion?", "おもしろいね！ それって じじつ？ それとも いけん？", "Well, it's my opinion. But I really think so!", "えっと、ぼくの いけん だね。でも ほんとうに そう おもうんだ！"],
     ]),
-  ], ["Let's switch back! I'm Amara again. I partly agree with you now! Maybe I can visit foxes at an animal sanctuary with an adult.", "また こうたい！ ぼくが アマラに もどるね。いまは きみの いけんに ちょっと さんせい！ おとなと いっしょに どうぶつの ほごしせつで キツネに あえるかも。"]),
+  ], ["Let's switch back! I'm Amara again. I partly agree with you now! Maybe I can visit foxes at an animal sanctuary with an adult.", "また こうたい！ ぼくが アマラに もどるね。いまは きみの いけんに いちぶ さんせい！ おとなと いっしょに どうぶつの ほごしせつで キツネに あえるかも。"]),
 
   L(1042, "riko", [
     T("Let's pretend I'm Priya. I counted thirty-one plastic bottles in the recycling bin this week! What should we do?", "わたしは プリヤって ことに しよう。こんしゅう、リサイクルばこに ペットボトルが 31ぽんも あったの！ どう すれば いい？", [

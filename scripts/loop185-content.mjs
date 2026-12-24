@@ -89,7 +89,7 @@ export const OPS_LEFTOVER = [
   [934,"teacher.segments.19.subtitleJa","こたえは A！ 1ねんじゅう さむい","こたえは A！ 1ねんじゅう あつくて あめが おおい。1ねんじゅう さむい"],
   [948,"teacher.segments.20.say","It's B! Forty is twice twenty","It's B! There are twice as many camels as horses. Forty is twice twenty"],
   [948,"teacher.segments.20.subtitleEn","It's B! Forty is twice twenty","It's B! There are twice as many camels as horses. Forty is twice twenty"],
-  [948,"teacher.segments.20.subtitleJa","こたえは B！ 40は","こたえは B！「ラクダは 馬の 2ばい いる。」 40は"],
+  [948,"teacher.segments.20.subtitleJa","こたえは B！ 40は","こたえは B！「ラクダは ウマの 2ばい いる。」 40は"],
   [948,"teacher.segments.20.slide.items",null,["There are twice as many camels as horses."]],
   [949,"teacher.segments.20.say","It's A! Our planet","It's A! Water. About seventy percent of Earth's surface is water. Our planet"],
   [949,"teacher.segments.20.subtitleEn","It's A! Our planet","It's A! Water. About seventy percent of Earth's surface is water. Our planet"],

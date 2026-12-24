@@ -212,7 +212,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["I like 〇〇 because it's fun.", "たのしい から、〇〇 が すき。", "Oh, nice!", "わあ、いいね！"],
     ]),
     T("I think summer is the best season. We can eat ice cream every day! Do you agree?", "ぼくは なつが いちばん いい きせつだと おもう。まいにち アイスが たべられる！ きみも そう おもう？", [
-      ["I partly agree. Summer is fun, but it's too hot.", "すこしだけ さんせい。なつは たのしいけど、あつすぎる。", "Too hot? Well, that's true today!", "あつすぎる？ うん、きょうは ほんとに そうだね！"],
+      ["I partly agree. Summer is fun, but it's too hot.", "いちぶは さんせい。なつは たのしいけど、あつすぎる。", "Too hot? Well, that's true today!", "あつすぎる？ うん、きょうは ほんとに そうだね！"],
       ["Yes! I love ice cream, too.", "うん！ わたしも アイス だいすき。", "Yum! Ice cream friends!", "おいしいよね！ アイス なかま！"],
       ["No. I think spring is better.", "ううん。はるの ほうが いいと おもう。", "Spring? It's nice, too.", "はる？ それも いいね。"],
     ]),
@@ -650,7 +650,7 @@ export const WORLD_29: LessonRolePlay[] = [
     ]),
     T("How about a little homework, like ten minutes?", "10ぷんくらいの すこしの しゅくだいは どう？", [
       ["That's a good idea!", "それは いい かんがえ！", "Ten minutes, then playtime!", "10ぷん やったら、あそびの じかん！"],
-      ["I partly agree. Ten minutes is OK, but not on Sundays.", "すこしだけ さんせい。10ぷんなら いいけど、にちようびは いや。", "No homework on Sundays! Fair enough.", "にちようびは しゅくだい なし！ それで いいね。"],
+      ["I partly agree. Ten minutes is OK, but not on Sundays.", "いちぶは さんせい。10ぷんなら いいけど、にちようびは いや。", "No homework on Sundays! Fair enough.", "にちようびは しゅくだい なし！ それで いいね。"],
     ]),
   ], ["Both ideas are good. We listened to each other well!", "どっちの かんがえも いいね。おたがいの はなしを よく きけたね！"]),
 
@@ -687,7 +687,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Sure! I think we should play outside. First, it's fun. Second, it's healthy. So, let's play!", "いいよ！ そとで あそぶと いいと おもう。まず、たのしい。つぎに、けんこうに いい。だから、あそぼう！", "Wonderful! I want to play outside now.", "すばらしい！ いますぐ そとで あそびたく なった。"],
     ]),
     T("Now here's mine. I think we should eat cake every day. First, it's sweet. Second, it's sweet!", "こんどは ぼくの。まいにち ケーキを たべると いいと おもう。まず、あまい。つぎに、あまい！", [
-      ["Ha ha! I partly agree. You need a different second reason.", "あはは！ すこしだけ さんせい。2つめは ちがう りゆうが いるよ。", "Oops! Let me think again.", "おっと！ もう いちど かんがえるね。"],
+      ["Ha ha! I partly agree. You need a different second reason.", "あはは！ いちぶは さんせい。2つめは ちがう りゆうが いるよ。", "Oops! Let me think again.", "おっと！ もう いちど かんがえるね。"],
       ["Cake is great, but you need a different reason.", "ケーキは いいけど、ちがう りゆうが いるよ。", "Oh, you're right! Let me think.", "あっ、そうだね！ かんがえて みる。"],
     ]),
     T("OK! Second, it makes everyone smile! How should I end it?", "よし！ つぎに、みんなを えがおに する！ さいごは どう しめくくれば いい？", [
