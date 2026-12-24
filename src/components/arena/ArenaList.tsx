@@ -20,7 +20,7 @@ const MODES: { mode: string; label: string; buddy: CharacterId }[] = [
   { mode: "MIXED", label: "ミックス", buddy: "haru" },
   { mode: "LISTENING", label: "リスニング", buddy: "birimo" },
   { mode: "SPEAKING", label: "はつおん", buddy: "riko" },
-  { mode: "WRITING", label: "ひっき", buddy: "kiko" },
+  { mode: "WRITING", label: "かく", buddy: "kiko" },
 ];
 const ARENA_BOSSES = ["mon-006", "mon-056", "mon-091"];
 /** はじめに 見せる ひらいた アリーナの 数（あたらしい じゅん） */

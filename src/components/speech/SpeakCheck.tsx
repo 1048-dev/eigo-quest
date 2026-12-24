@@ -258,7 +258,7 @@ export function SpeakCheck({ target, alts, model, onFinish, autoStart = false, m
       {help && (
         <p className={`max-w-sm rounded-xl p-2 text-xs leading-relaxed ${dark ? "bg-black/40 text-[#e6f4ec]" : "bg-[var(--bg)] text-[var(--ink-2)]"}`} data-testid="mic-help">
           {s.micIssue === "denied"
-            ? "🎤 マイクが つかえない みたい。おうちの ひとと ブラウザの せっていで マイクを「ゆるす」に すると、エマせんせいが きいて くれるよ。いまは「いえたよ！」を おしてね。"
+            ? "🎤 マイクが つかえない みたい。おうちの ひとと ブラウザの せっていで マイクを「ゆるす（きょか）」に すると、エマせんせいが きいて くれるよ。いまは「いえたよ！」を おしてね。"
             : s.micIssue === "unavailable" && siriOff
               ? `${SIRI_OFF_JA} いまは「いえたよ！」を おしてね。`
               : s.micIssue === "unavailable"

@@ -208,7 +208,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
           <div className="card space-y-3 p-5">
             <p className="font-black">
               {state.availability.reason === "TRIAL_USED"
-                ? k("おためしでは 力だめしは 1 かいだけ。つづきは 会員登録を すると 1 年に 1 かい 受けられるよ。", "おためしでは ちからだめしは 1 かいだけ。つづきは おうちの ひとが とうろく すると 1 ねんに 1 かい うけられるよ。")
+                ? k("おためしでは 力だめしは 1 かいだけ。つづきは おうちの 人が とうろく すると 1 年に 1 かい 受けられるよ。", "おためしでは ちからだめしは 1 かいだけ。つづきは おうちの ひとが とうろく すると 1 ねんに 1 かい うけられるよ。")
                 : k(`つぎの 力だめしは ${formatDayJa(state.availability.nextOn)} から 受けられるよ。それまで レッスンと としょかんで ちからを ためよう！`, `つぎの ちからだめしは ${day(state.availability.nextOn)} から うけられるよ。それまで レッスンと としょかんで ちからを ためよう！`)}
             </p>
             {last && <YearlyResultCard result={last} heading={k("さいしんの 結果", "さいしんの けっか")} nextOn={state.availability.reason === "WAIT" ? state.availability.nextOn : null} />}

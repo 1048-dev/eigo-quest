@@ -47,7 +47,7 @@ export function FirstTimeGuide({ lessonsCleared, learnerRef }: { lessonsCleared:
   const s = GUIDE_SLIDES[i];
   const last = i + 1 >= GUIDE_SLIDES.length;
   return (
-    <section className="card rpg-rivets p-4" aria-label="はじめての かたへ" data-testid="first-guide">
+    <section className="card rpg-rivets p-4" aria-label="はじめての きみへ" data-testid="first-guide">
       <div className="flex items-start gap-3">
         <EmmaFace size={64} />
         <div className="min-w-0 flex-1">

@@ -708,7 +708,7 @@ export const WORLD_38: LessonRolePlay[] = [
   L(1138, "riko", [
     T("Let's pretend I'm the baker in the village. Oh dear, I dropped all my bread rolls!", "わたしは むらの パンやさんって ことに しよう。たいへん、ロールパンを ぜんぶ おとしちゃった！", [
       ["Let me help you pick them up!", "ひろうのを てつだうね！", "Oh, you're so kind!", "まあ、なんて やさしいの！"],
-      ["Are you OK? I'll help you.", "だいじょうぶ？ てつだうよ。", "Oh, what a kind kid!", "まあ、やさしい こね！"],
+      ["Are you OK? I'll help you.", "だいじょうぶ？ てつだうよ。", "Oh, what a kind kid!", "まあ、やさしいのね！"],
     ]),
     T("Thank you for your help!", "てつだって くれて ありがとう！", [
       ["You're welcome. Pass it on!", "どういたしまして。つぎの ひとにも つないでね！", "Pass it on? I'll be kind to someone, too!", "つないで？ わたしも だれかに やさしく するわね！"],

@@ -27,7 +27,7 @@ export const POST = withOffline("gacha", async (req) => {
     let kind: "NORMAL" | "RARE" = "NORMAL";
     if (useRareTicket) {
       const ticket = await tx.gachaTicket.findFirst({ where: { userId, kind: "RARE", usedAt: null } });
-      if (!ticket) return fail("レアガチャけんが ないよ。ボスを たおすと もらえるよ！");
+      if (!ticket) return fail("レアしょうかんけんが ないよ。ボスを たおすと もらえるよ！");
       // 2つの 端末から 同時に おしても、券も コインも 1回ぶんしか つかえない（まだ つかって いない ときだけ）
       const used = await tx.gachaTicket.updateMany({ where: { id: ticket.id, usedAt: null }, data: { usedAt: new Date() } });
       if (used.count === 0) return fail("もう いっかい おしてね。");

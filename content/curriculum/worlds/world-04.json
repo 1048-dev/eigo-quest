@@ -1179,7 +1179,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "Thank you! が せいかい。Here you are. と わたされたら、えがおで Thank you だね。Perfect! You're a card master!",
-            "subtitleJa": "こたえは Thank you.「はい、どうぞ」と わたされたら、えがおで「ありがとう」。かんぺき！ カードの めいじんだね！",
+            "subtitleJa": "こたえは Thank you.（ありがとう）。Here you are.（はい、どうぞ）と わたされたら、えがおで「ありがとう」。かんぺき！ カードの めいじんだね！",
             "subtitleEn": "Thank you! Here you are. Thank you. Perfect! You're a card master!",
             "gesture": "clap",
             "slide": {
@@ -6296,10 +6296,10 @@
               "answers": [
                 {
                   "en": "It's a crab!",
-                  "ja": "カニ！",
+                  "ja": "かに！",
                   "reply": {
                     "en": "Yes! It's a crab!",
-                    "ja": "あたり！ カニだよ！"
+                    "ja": "あたり！ かにだよ！"
                   }
                 },
                 {
@@ -6307,7 +6307,7 @@
                   "ja": "クモ！",
                   "reply": {
                     "en": "Good guess! It's a crab! Look!",
-                    "ja": "おしい！ カニだよ！ ほら！"
+                    "ja": "おしい！ かにだよ！ ほら！"
                   }
                 },
                 {
@@ -6315,7 +6315,7 @@
                   "ja": "わからない。",
                   "reply": {
                     "en": "It's a crab! Look!",
-                    "ja": "カニだよ！ ほら！"
+                    "ja": "かにだよ！ ほら！"
                   }
                 }
               ]
@@ -9874,7 +9874,7 @@
             {
               "partner": {
                 "en": "Here's a new mask! Are you a seal now?",
-                "ja": "あたらしい おめんだよ！ こんどは アザラシ？"
+                "ja": "あたらしい おめんだよ！ こんどは あざらし？"
               },
               "answers": [
                 {
@@ -9882,7 +9882,7 @@
                   "ja": "うん、そうだよ！ アウ アウ！",
                   "reply": {
                     "en": "Ha ha! Clap, clap, little seal!",
-                    "ja": "あはは！ パチ パチ、ちいさな アザラシさん！"
+                    "ja": "あはは！ パチ パチ、ちいさな あざらしさん！"
                   }
                 },
                 {
@@ -11005,7 +11005,7 @@
             {
               "partner": {
                 "en": "Let's act out the story! I'm an owl. Hoo, hoo! Who are you?",
-                "ja": "おはなしごっこを しよう！ ぼくは フクロウ。ホー ホー！ きみは だれ？"
+                "ja": "おはなしごっこを しよう！ ぼくは ふくろう。ホー ホー！ きみは だれ？"
               },
               "answers": [
                 {
@@ -11066,7 +11066,7 @@
                 },
                 {
                   "en": "Come with me, Owl!",
-                  "ja": "フクロウさん、いっしょに きて！",
+                  "ja": "ふくろうさん、いっしょに きて！",
                   "reply": {
                     "en": "Hoo, hoo! Let's go together!",
                     "ja": "ホー ホー！ いっしょに いこう！"
@@ -11627,10 +11627,10 @@
               "answers": [
                 {
                   "en": "Hello! I'm a frog. Ribbit!",
-                  "ja": "こんにちは！ カエルだよ。ケロケロ！",
+                  "ja": "こんにちは！ かえるだよ。ケロケロ！",
                   "reply": {
                     "en": "Hello, Frog!",
-                    "ja": "こんにちは、カエルさん！"
+                    "ja": "こんにちは、かえるさん！"
                   }
                 },
                 {
@@ -13446,7 +13446,7 @@
             {
               "partner": {
                 "en": "Now the turtle! Fast or slow?",
-                "ja": "こんどは カメ！ はやい？ おそい？"
+                "ja": "こんどは かめ！ はやい？ おそい？"
               },
               "answers": [
                 {
@@ -13454,7 +13454,7 @@
                   "ja": "おそい。",
                   "reply": {
                     "en": "Yes! Go, turtle, go!",
-                    "ja": "そう！ がんばれ、カメさん！"
+                    "ja": "そう！ がんばれ、かめさん！"
                   }
                 },
                 {
@@ -14022,7 +14022,7 @@
               "answers": [
                 {
                   "en": "It's a snake!",
-                  "ja": "ヘビ！",
+                  "ja": "へび！",
                   "reply": {
                     "en": "That's right! Hiss!",
                     "ja": "あたり！ シュー！"
@@ -14033,7 +14033,7 @@
                   "ja": "トカゲ！",
                   "reply": {
                     "en": "Good try! It's a snake!",
-                    "ja": "おしい！ ヘビだよ！"
+                    "ja": "おしい！ へびだよ！"
                   }
                 }
               ]
@@ -14070,7 +14070,7 @@
               "answers": [
                 {
                   "en": "It's an owl!",
-                  "ja": "フクロウ！",
+                  "ja": "ふくろう！",
                   "reply": {
                     "en": "That's right!",
                     "ja": "あたり！"
@@ -14081,7 +14081,7 @@
                   "ja": "とり！",
                   "reply": {
                     "en": "Almost! It's an owl!",
-                    "ja": "おしい！ フクロウだよ！"
+                    "ja": "おしい！ ふくろうだよ！"
                   }
                 }
               ]
@@ -16997,15 +16997,15 @@
               "answers": [
                 {
                   "en": "Do you like frogs?",
-                  "ja": "カエルは すき？",
+                  "ja": "かえるは すき？",
                   "reply": {
                     "en": "Yes, I do! Frogs are cute!",
-                    "ja": "うん、すき！ カエル かわいい！"
+                    "ja": "うん、すき！ かえる かわいい！"
                   }
                 },
                 {
                   "en": "Do you like snakes?",
-                  "ja": "ヘビは すき？",
+                  "ja": "へびは すき？",
                   "reply": {
                     "en": "No, I don't. They're scary!",
                     "ja": "ううん、すきじゃない。こわいもん！"
@@ -17032,7 +17032,7 @@
                   "ja": "なにいろが すき？",
                   "reply": {
                     "en": "I like green! Frogs are green!",
-                    "ja": "みどりが すき！ カエルは みどりだもん！"
+                    "ja": "みどりが すき！ かえるは みどりだもん！"
                   }
                 },
                 {
@@ -17080,7 +17080,7 @@
             {
               "partner": {
                 "en": "Do you like frogs, too?",
-                "ja": "きみも カエルは すき？"
+                "ja": "きみも かえるは すき？"
               },
               "answers": [
                 {
@@ -17088,7 +17088,7 @@
                   "ja": "うん、すき！",
                   "reply": {
                     "en": "Yay! Frog friends!",
-                    "ja": "やった！ カエル なかま！"
+                    "ja": "やった！ かえる なかま！"
                   }
                 },
                 {
@@ -17096,7 +17096,7 @@
                   "ja": "ううん、すきじゃない。",
                   "reply": {
                     "en": "That's OK! Frogs are funny!",
-                    "ja": "いいよ！ カエルって おもしろいよ！"
+                    "ja": "いいよ！ かえるって おもしろいよ！"
                   }
                 }
               ]
@@ -17640,10 +17640,10 @@
                 },
                 {
                   "en": "I like frogs.",
-                  "ja": "カエルが すき。",
+                  "ja": "かえるが すき。",
                   "reply": {
                     "en": "Ribbit! Frogs are fun!",
-                    "ja": "ケロケロ！ カエル たのしいね！"
+                    "ja": "ケロケロ！ かえる たのしいね！"
                   }
                 },
                 {
@@ -17696,7 +17696,7 @@
               "answers": [
                 {
                   "en": "It's a snake!",
-                  "ja": "ヘビ！",
+                  "ja": "へび！",
                   "reply": {
                     "en": "That's right! Hiss!",
                     "ja": "あたり！ シュー！"
@@ -17704,7 +17704,7 @@
                 },
                 {
                   "en": "A snake!",
-                  "ja": "ヘビ！",
+                  "ja": "へび！",
                   "reply": {
                     "en": "Yes! You're a riddle star!",
                     "ja": "そう！ なぞなぞの スターだね！"
@@ -17712,10 +17712,10 @@
                 },
                 {
                   "en": "It's a frog!",
-                  "ja": "カエル！",
+                  "ja": "かえる！",
                   "reply": {
                     "en": "Good try! It's a snake!",
-                    "ja": "おしい！ ヘビだよ！"
+                    "ja": "おしい！ へびだよ！"
                   }
                 }
               ]

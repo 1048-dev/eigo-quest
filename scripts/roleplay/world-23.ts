@@ -660,11 +660,11 @@ export const WORLD_23: LessonRolePlay[] = [
       ["The purpose of our experiment was to test plants with music.", "じっけんの もくてきは、おんがくで しょくぶつを ためす こと だったよ。", "A great purpose!", "すてきな もくてき！"],
     ]),
     T("What did you predict?", "どう よそうしたの？", [
-      ["We predicted the music plant would grow taller.", "おんがくの しょくぶつの ほうが たかく なると よそうしたよ。", "I predicted that, too!", "ぼくも おなじ よそう だった！"],
+      ["We predicted the music plant would grow taller.", "おんがくを きかせた しょくぶつの ほうが たかく なると よそうしたよ。", "I predicted that, too!", "ぼくも おなじ よそう だった！"],
       ["We predicted plants like music.", "しょくぶつは おんがくが すきだと よそうしたよ。", "I predicted that, too!", "ぼくも おなじ よそう だった！"],
     ]),
     T("And the result?", "それで、けっかは？", [
-      ["The music plant was one centimeter taller.", "おんがくの しょくぶつが 1センチメートル たかかったよ。", "One centimeter taller!", "1センチ たかい！"],
+      ["The music plant was one centimeter taller.", "おんがくを きかせた しょくぶつが 1センチメートル たかかったよ。", "One centimeter taller!", "1センチ たかい！"],
       ["The result was a small difference. Only one centimeter.", "けっかは ちいさな ちがい。たった 1センチメートル。", "Only one centimeter!", "たった 1センチ！"],
     ]),
     T("So plants like music, right?", "じゃあ、しょくぶつは おんがくが すき なんだよね？", [

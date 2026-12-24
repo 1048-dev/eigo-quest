@@ -101,7 +101,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["Sleep well. You'll feel better soon.", "よく ねて ください。すぐに よく なりますよ。", "Thank you, Doctor!", "ありがとう ございます、せんせい！"],
     ]),
     T("Let's switch back! I'm Dr. Fern again. So, how do you feel now?", "もとに もどろう！ ぼくは また ファーンせんせい。さて、いまは ぐあいは どう？", [
-      ["I'm a little better. Thank you!", "すこし よく なりました。ありがとう ございます！", "Wonderful! Keep resting.", "よかった！ やすみつづけて くださいね。"],
+      ["I'm a little better. Thank you!", "すこし よく なりました。ありがとう ございます！", "Wonderful! Keep resting.", "よかった！ そのまま ゆっくり やすんで くださいね。"],
       ["I'm still a little tired.", "まだ すこし つかれて います。", "That's OK. Rest and sleep well tonight.", "だいじょうぶ。こんやは やすんで よく ねてね。"],
     ]),
   ], ["Take care, and come back if you need me!", "おだいじに。また なにか あったら きてね！"]),

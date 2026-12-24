@@ -230,7 +230,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
           {/* 改善ループ 119: エマ先生も けっかに（ごうかく → おおよろこび・まだ → はげます。おなじ テストの くりかえしでも 点で かわる） */}
           <EmmaResult passed={result.passed} seed={Math.round(result.score * 100) + session.questions.length} />
           {!unsaved && result.reward.coins.map((c, i) => <p key={i} className="mt-2 text-lg font-black text-[var(--coin)]">🪙 +{c.amount} {k(c.labelJa, c.labelKana || c.labelJa)}</p>)}
-          {!unsaved && result.reward.rareGachaTickets > 0 && <p className="mt-2 text-lg font-black">🎟️ レアガチャけん ×{result.reward.rareGachaTickets}</p>}
+          {!unsaved && result.reward.rareGachaTickets > 0 && <p className="mt-2 text-lg font-black">🎟️ レアしょうかんけん ×{result.reward.rareGachaTickets}</p>}
           {/* loop149: きろく できなかった ときは 出さない（サーバーでは まだ ボスが ひらいた まま・マップに ぜんぶクリアが ない） */}
           {!unsaved && result.passed && kind === "BOSS" && session.assessment.rangeEnd >= TOTAL_LESSONS && (
             <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>

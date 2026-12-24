@@ -112,7 +112,7 @@ export const WORLD_03: LessonRolePlay[] = [
 
   L(67, "kiko", [
     T("Whew! We ran a lot! I'm tired. How about you?", "ふう！ たくさん はしったね！ わたしは つかれた。きみは？", [
-      ["Me too. I'm tired.", "おなじ。つかれた。", "Let's sit down here.", "ここに すわろう。"],
+      ["Me too. I'm tired.", "わたしも。つかれた。", "Let's sit down here.", "ここに すわろう。"],
       ["I'm sleepy.", "ねむい。", "Big yawn! Ha ha!", "おおきな あくび！ あはは！"],
       ["I'm hot!", "あつい！", "Me too! Let's rest in the shade.", "わたしも！ ひかげで やすもう。"],
     ]),
@@ -125,7 +125,7 @@ export const WORLD_03: LessonRolePlay[] = [
       ["Look! It's under the bench!", "みて！ ベンチの したに ある！", "Yay! There it is!", "やった！ あった！"],
     ]),
     T("I'm happy now! How about you?", "もう うれしい！ きみは？", [
-      ["Me too. I'm happy!", "おなじ。うれしい！", "Yay! Happy friends!", "やった！ にこにこ ともだち！"],
+      ["Me too. I'm happy!", "わたしも。うれしい！", "Yay! Happy friends!", "やった！ にこにこ ともだち！"],
       ["I'm happy! Let's play!", "うれしい！ あそぼう！", "Hooray! Let's play tag!", "やったあ！ おにごっこ しよう！"],
     ]),
   ], ["Let's play again after the break!", "やすんだら また あそぼうね！"]),

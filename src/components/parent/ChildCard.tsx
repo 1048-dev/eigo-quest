@@ -209,7 +209,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
           </details>
         ) : (
           <p className="rounded-xl border border-[var(--gold)]/30 bg-black/20 p-2 text-xs text-[var(--ink-2)]">
-            🏆 年に1回の力だめし（聞く・読む・話す・書く）は、まだ受けていません。お子さまのマップの「力だめし」から受けられます（年度末がおすすめです）。
+            🏆 年に1回の力だめし（聞く・読む・話す・書く）は、まだ受けていません。お子さまのマップの「年に1回の 力だめし」（1・2年生の画面では「ちからだめし」）から受けられます（年度末がおすすめです）。
           </p>
         )}
       </div>

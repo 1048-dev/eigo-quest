@@ -107,7 +107,7 @@ export const OPS = [
   ...E(593, 7, "Kiko says, I think", "Kiko says, I'm going to practice swimming every week. I think"),
   J(593, 7, "キコちゃん「もっと", "キコちゃん「まいしゅう およぐ れんしゅうを する つもり。もっと"),
   ...E(433, 7, "And Riko crosses it. She did it!", "And Riko crosses it. She did it! Riko, you did it! We're proud of you!"),
-  J(433, 7, "リコちゃんが ゴール。やったね！", "リコちゃんが ゴール。やったね！「リコちゃん、やったね！ みんな ほこらしいよ！」"),
+  J(433, 7, "リコちゃんが ゴール。やったね！", "リコちゃんが ゴール。やったね！「リコちゃん、やったね！ みんなの じまんだよ！」"),  // ループ 215: ほこらしい → じまん
   // 4. 先生の ことばを 黒板に あわせる（声 あり）
   ...E(745, 7, "So, the thief was the crow.", "So, the thief was the crow. Crow feathers look blue in the lamp light."),
   J(745, 7, "どろぼうは カラス でした。」", "どろぼうは カラス でした。カラスの はねは ランプの ひかりで あおく みえるんです。」"),

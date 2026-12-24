@@ -208,9 +208,9 @@ export const WORLD_04: LessonRolePlay[] = [
       ["I don't know.", "わからない。", "That's OK! Here's a hint.", "だいじょうぶ！ ヒントだよ。"],
     ]),
     T("It has legs. It walks like this! Guess again!", "あしが あるよ。こんなふうに あるくよ！ もう いちど あててね！", [
-      ["It's a crab!", "カニ！", "Yes! It's a crab!", "あたり！ カニだよ！"],
-      ["It's a spider!", "クモ！", "Good guess! It's a crab! Look!", "おしい！ カニだよ！ ほら！"],
-      ["I don't know.", "わからない。", "It's a crab! Look!", "カニだよ！ ほら！"],
+      ["It's a crab!", "かに！", "Yes! It's a crab!", "あたり！ かにだよ！"],
+      ["It's a spider!", "クモ！", "Good guess! It's a crab! Look!", "おしい！ かにだよ！ ほら！"],
+      ["I don't know.", "わからない。", "It's a crab! Look!", "かにだよ！ ほら！"],
     ]),
     T("Now touch this! What's this? It's soft and small.", "こんどは これを さわって！ これ なあに？ やわらかくて ちいさいよ。", [
       ["It's a mouse!", "ねずみ！", "Yes! A little toy mouse!", "あたり！ ちいさな ねずみの おもちゃ！"],
@@ -314,8 +314,8 @@ export const WORLD_04: LessonRolePlay[] = [
       ["Are you a mouse?", "ねずみ？", "Yes, I am! Squeak!", "そうだよ！ チュー！"],
       ["Are you a cat?", "ねこ？", "No, I'm not. I'm a mouse!", "ううん、ちがう。ねずみだよ！"],
     ]),
-    T("Here's a new mask! Are you a seal now?", "あたらしい おめんだよ！ こんどは アザラシ？", [
-      ["Yes, I am! Arf, arf!", "うん、そうだよ！ アウ アウ！", "Ha ha! Clap, clap, little seal!", "あはは！ パチ パチ、ちいさな アザラシさん！"],
+    T("Here's a new mask! Are you a seal now?", "あたらしい おめんだよ！ こんどは あざらし？", [
+      ["Yes, I am! Arf, arf!", "うん、そうだよ！ アウ アウ！", "Ha ha! Clap, clap, little seal!", "あはは！ パチ パチ、ちいさな あざらしさん！"],
       ["No, I'm not. I'm a dog.", "ううん、ちがう。いぬだよ。", "Ha ha! Silly me!", "あはは！ まちがえちゃった！"],
     ]),
   ], ["Masks are so fun!", "おめんって たのしいね！"]),
@@ -337,7 +337,7 @@ export const WORLD_04: LessonRolePlay[] = [
   ], ["That was a funny game!", "おもしろい ゲームだったね！"]),
 
   L(109, "haru", [
-    T("Let's act out the story! I'm an owl. Hoo, hoo! Who are you?", "おはなしごっこを しよう！ ぼくは フクロウ。ホー ホー！ きみは だれ？", [
+    T("Let's act out the story! I'm an owl. Hoo, hoo! Who are you?", "おはなしごっこを しよう！ ぼくは ふくろう。ホー ホー！ きみは だれ？", [
       ["I'm a mouse.", "ねずみだよ。", "Hello, little mouse!", "こんにちは、ちいさな ねずみさん！"],
       ["I'm a little mouse. Squeak!", "ちいさな ねずみだよ。チュー！", "Hello! Don't be scared!", "こんにちは！ こわがらないで！"],
     ]),
@@ -347,7 +347,7 @@ export const WORLD_04: LessonRolePlay[] = [
     ]),
     T("I want to go with you! What do you say?", "ぼくも いっしょに いきたいな！ なんて いう？", [
       ["Come with me!", "いっしょに きて！", "OK! Let's go together!", "いいよ！ いっしょに いこう！"],
-      ["Come with me, Owl!", "フクロウさん、いっしょに きて！", "Hoo, hoo! Let's go together!", "ホー ホー！ いっしょに いこう！"],
+      ["Come with me, Owl!", "ふくろうさん、いっしょに きて！", "Hoo, hoo! Let's go together!", "ホー ホー！ いっしょに いこう！"],
     ]),
     T("Oh! Now I'm a big bear! Roar! Who are you?", "おっと！ こんどは ぼく、おおきな くま！ ガオー！ きみは だれ？", [
       ["I'm a mouse. Come with me!", "ねずみだよ。いっしょに きて！", "OK! Let's go together!", "いいよ！ いっしょに いこう！"],
@@ -357,7 +357,7 @@ export const WORLD_04: LessonRolePlay[] = [
 
   L(110, "riko", [
     T("Welcome to our play! Who are you?", "げきへ ようこそ！ あなたは だれ？", [
-      ["Hello! I'm a frog. Ribbit!", "こんにちは！ カエルだよ。ケロケロ！", "Hello, Frog!", "こんにちは、カエルさん！"],
+      ["Hello! I'm a frog. Ribbit!", "こんにちは！ かえるだよ。ケロケロ！", "Hello, Frog!", "こんにちは、かえるさん！"],
       ["Hello! I'm a rabbit.", "こんにちは！ うさぎだよ。", "Hello, Rabbit!", "こんにちは、うさぎさん！"],
       ["Hello! I'm a 〇〇.", "こんにちは！ 〇〇 だよ。", "Hello! Nice mask!", "こんにちは！ すてきな おめん！"],
     ]),
@@ -418,8 +418,8 @@ export const WORLD_04: LessonRolePlay[] = [
       ["It's fast.", "はやい。", "Yes! Zoom!", "そう！ ビューン！"],
       ["It's super fast!", "すごく はやい！", "Yes! Zoom, zoom!", "そう！ ビューン ビューン！"],
     ]),
-    T("Now the turtle! Fast or slow?", "こんどは カメ！ はやい？ おそい？", [
-      ["It's slow.", "おそい。", "Yes! Go, turtle, go!", "そう！ がんばれ、カメさん！"],
+    T("Now the turtle! Fast or slow?", "こんどは かめ！ はやい？ おそい？", [
+      ["It's slow.", "おそい。", "Yes! Go, turtle, go!", "そう！ がんばれ、かめさん！"],
       ["It's very slow!", "とっても おそい！", "Ha ha! Slow and steady!", "あはは！ ゆっくり こつこつ！"],
     ]),
     T("Look at the elephant! It can lift a log!", "ぞうを みて！ まるたを もちあげられるよ！", [
@@ -434,16 +434,16 @@ export const WORLD_04: LessonRolePlay[] = [
 
   L(114, "riko", [
     T("Riddle time! It's long and green. It can't walk. What animal is it?", "なぞなぞ だよ！ ながくて みどり。あるけない。なんの どうぶつ？", [
-      ["It's a snake!", "ヘビ！", "That's right! Hiss!", "あたり！ シュー！"],
-      ["It's a lizard!", "トカゲ！", "Good try! It's a snake!", "おしい！ ヘビだよ！"],
+      ["It's a snake!", "へび！", "That's right! Hiss!", "あたり！ シュー！"],
+      ["It's a lizard!", "トカゲ！", "Good try! It's a snake!", "おしい！ へびだよ！"],
     ]),
     T("Your turn! Give me a riddle!", "きみの ばん！ なぞなぞを だして！", [
       ["It's big. It's gray. It's strong.", "おおきい。はいいろ。ちからもち。", "I know! It's an elephant!", "わかった！ ぞうだ！"],
       ["It's small. It's white. It can hop.", "ちいさい。しろい。ぴょんと とぶ。", "I know! It's a rabbit!", "わかった！ うさぎだ！"],
     ]),
     T("One more from me! It's small. It's brown. It can fly. Hoo, hoo!", "もう ひとつ だすね！ ちいさくて ちゃいろ。とべるよ。ホー ホー！", [
-      ["It's an owl!", "フクロウ！", "That's right!", "あたり！"],
-      ["It's a bird!", "とり！", "Almost! It's an owl!", "おしい！ フクロウだよ！"],
+      ["It's an owl!", "ふくろう！", "That's right!", "あたり！"],
+      ["It's a bird!", "とり！", "Almost! It's an owl!", "おしい！ ふくろうだよ！"],
     ]),
     T("Wow! One more from you?", "すごい！ もう ひとつ だしてくれる？", [
       ["OK! It's pink. It's round. It says oink!", "いいよ！ ピンクで まるい。ブーって なくよ！", "I know! It's a pig!", "わかった！ ぶただ！"],
@@ -530,12 +530,12 @@ export const WORLD_04: LessonRolePlay[] = [
 
   L(119, "haru", [
     T("I'm Haru. I like animals. Any questions?", "ぼくは ハル。どうぶつが すき。しつもんは ある？", [
-      ["Do you like frogs?", "カエルは すき？", "Yes, I do! Frogs are cute!", "うん、すき！ カエル かわいい！"],
-      ["Do you like snakes?", "ヘビは すき？", "No, I don't. They're scary!", "ううん、すきじゃない。こわいもん！"],
+      ["Do you like frogs?", "かえるは すき？", "Yes, I do! Frogs are cute!", "うん、すき！ かえる かわいい！"],
+      ["Do you like snakes?", "へびは すき？", "No, I don't. They're scary!", "ううん、すきじゃない。こわいもん！"],
       ["Do you like 〇〇?", "〇〇 は すき？", "Good question! Hmm... yes, I do!", "いい しつもん！ うーん… すきだよ！"],
     ]),
     T("Thank you! Any more questions?", "ありがとう！ ほかに しつもんは？", [
-      ["What color do you like?", "なにいろが すき？", "I like green! Frogs are green!", "みどりが すき！ カエルは みどりだもん！"],
+      ["What color do you like?", "なにいろが すき？", "I like green! Frogs are green!", "みどりが すき！ かえるは みどりだもん！"],
       ["What animal do you like?", "どんな どうぶつが すき？", "I like pandas!", "パンダが すき！"],
     ]),
     T("My turn to ask! What color do you like?", "こんどは ぼくが きくね！ なにいろが すき？", [
@@ -543,9 +543,9 @@ export const WORLD_04: LessonRolePlay[] = [
       ["I like blue.", "あおが すき。", "Blue is cool!", "あお、かっこいい！"],
       ["I like 〇〇.", "〇〇 が すき。", "Nice color!", "いい いろだね！"],
     ]),
-    T("Do you like frogs, too?", "きみも カエルは すき？", [
-      ["Yes, I do!", "うん、すき！", "Yay! Frog friends!", "やった！ カエル なかま！"],
-      ["No, I don't.", "ううん、すきじゃない。", "That's OK! Frogs are funny!", "いいよ！ カエルって おもしろいよ！"],
+    T("Do you like frogs, too?", "きみも かえるは すき？", [
+      ["Yes, I do!", "うん、すき！", "Yay! Frog friends!", "やった！ かえる なかま！"],
+      ["No, I don't.", "ううん、すきじゃない。", "That's OK! Frogs are funny!", "いいよ！ かえるって おもしろいよ！"],
     ]),
   ], ["Great questions! Thank you!", "いい しつもん ありがとう！"]),
 
@@ -556,7 +556,7 @@ export const WORLD_04: LessonRolePlay[] = [
     ]),
     T("What do you like?", "なにが すき？", [
       ["I like stars.", "ほしが すき。", "Me too! Stars are pretty!", "わたしも！ ほし、きれいだよね！"],
-      ["I like frogs.", "カエルが すき。", "Ribbit! Frogs are fun!", "ケロケロ！ カエル たのしいね！"],
+      ["I like frogs.", "かえるが すき。", "Ribbit! Frogs are fun!", "ケロケロ！ かえる たのしいね！"],
       ["I like 〇〇.", "〇〇 が すき。", "Oh, nice!", "いいね！"],
     ]),
     T("What can you do?", "なにが できる？", [
@@ -565,9 +565,9 @@ export const WORLD_04: LessonRolePlay[] = [
       ["I can 〇〇.", "〇〇 できるよ。", "Wow, great!", "わあ、すごい！"],
     ]),
     T("Riddle time! It's long and green. What's this?", "なぞなぞ だよ！ ながくて みどり。これ なあに？", [
-      ["It's a snake!", "ヘビ！", "That's right! Hiss!", "あたり！ シュー！"],
-      ["A snake!", "ヘビ！", "Yes! You're a riddle star!", "そう！ なぞなぞの スターだね！"],
-      ["It's a frog!", "カエル！", "Good try! It's a snake!", "おしい！ ヘビだよ！"],
+      ["It's a snake!", "へび！", "That's right! Hiss!", "あたり！ シュー！"],
+      ["A snake!", "へび！", "Yes! You're a riddle star!", "そう！ なぞなぞの スターだね！"],
+      ["It's a frog!", "かえる！", "Good try! It's a snake!", "おしい！ へびだよ！"],
     ]),
   ], ["What a great show! You're a star!", "すてきな はっぴょう！ きみは スターだね！"]),
 ];

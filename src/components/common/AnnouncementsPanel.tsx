@@ -13,7 +13,7 @@ export const CATEGORY: Record<Announcement["category"], { label: string; color: 
   update: { label: "アップデート", color: "#1f7a70" },
   event: { label: "イベント", color: "#b4500f" },
   tips: { label: "コツ", color: "#7442d8" },
-  parents: { label: "保護者の方へ", color: "#866a0e" },
+  parents: { label: "おうちの方へ", color: "#866a0e" },
   maintenance: { label: "メンテナンス", color: "#5f646c" },
 };
 /** run20 D: 小1・小2 の 札（かな） */

@@ -147,7 +147,7 @@ function ParentPage() {
   if (phase === "offline") {
     return (
       <div className="pb-6">
-        <AccountHeader title="おうちの方のページ" back={{ href: "/map", label: "ゲームにもどる" }} />
+        <AccountHeader title="おうちの方のページ" back={{ href: "/map", label: "お子さまの画面へ" }} />
         <section className="card p-5">
           <p className="font-bold">ただいまアカウント機能を利用できません。しばらくしてからもう一度お試しください。</p>
           <p className="mt-1 text-sm text-[var(--ink-2)]">おためしモードはそのまま遊べます。</p>

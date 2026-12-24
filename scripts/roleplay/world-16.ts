@@ -87,18 +87,18 @@ export const WORLD_16: LessonRolePlay[] = [
       ["No, I didn't.", "ううん、きこえなかった。", "OK. Maybe it was nothing.", "そっか。きのせい かもね。"],
     ]),
     T("Look! Over there! Now you ask me!", "みて！ あそこ！ こんどは きみが きいてみて！", [
-      ["Did you see that?", "いまの みた？", "Yes, I did! It's just a little lizard!", "うん、みた！ ちいさな トカゲ だよ！"],
-      ["Kiko, did you see that?", "キコ、いまの みた？", "Yes! It's a cute little lizard!", "うん！ かわいい ちいさな トカゲ だよ！"],
+      ["Did you see that?", "いまの みた？", "Yes, I did! It's just a little lizard!", "うん、みた！ ちいさな とかげ だよ！"],
+      ["Kiko, did you see that?", "キコ、いまの みた？", "Yes! It's a cute little lizard!", "うん！ かわいい ちいさな とかげ だよ！"],
     ]),
     T("It hurried into a hole. Did you see it go?", "あなに いそいで はいったよ。はいる ところ みた？", [
       ["Yes, I did! It was so fast!", "うん、みた！ すごく はやかった！", "Yes! Zoom! It was gone!", "そう！ ビューン！ いなく なった！"],
-      ["No, I didn't. It was too quick!", "ううん、みて ない。はやすぎたよ！", "Ha ha! It was a fast lizard!", "あはは！ はやい トカゲ だったね！"],
+      ["No, I didn't. It was too quick!", "ううん、みて ない。はやすぎたよ！", "Ha ha! It was a fast lizard!", "あはは！ はやい とかげ だったね！"],
     ]),
     T("Oh! I was a little scared. Were you scared?", "あー、わたし ちょっと こわかった。きみは こわかった？", [
       ["No, I wasn't. It was cute!", "ううん、こわく なかった。かわいかった！", "You're right. It was cute!", "そうだね。かわいかった！"],
       ["Yes, a little! But I'm OK now.", "うん、ちょっと！ でも もう だいじょうぶ。", "Me too! We're OK now!", "わたしも！ もう だいじょうぶ！"],
     ]),
-  ], ["Bye, little lizard! Have a nice day!", "バイバイ、トカゲさん！ いい 1にちを！"]),
+  ], ["Bye, little lizard! Have a nice day!", "バイバイ、とかげさん！ いい 1にちを！"]),
 
   L(455, "haru", [
     T("Let's read our ruins diaries! Can you go first?", "いせき にっきを よみあおう！ さきに よんで くれる？", [
@@ -504,7 +504,7 @@ export const WORLD_16: LessonRolePlay[] = [
     ]),
     T("What was the best part?", "いちばん よかった ことは？", [
       ["I swam in the sea!", "うみで およいだ！", "Fun! I love the sea!", "たのしそう！ うみ だいすき！"],
-      ["I ate watermelon!", "スイカを たべた！", "Yum! I love watermelon!", "おいしそう！ スイカ だいすき！"],
+      ["I ate watermelon!", "すいかを たべた！", "Yum! I love watermelon!", "おいしそう！ すいか だいすき！"],
       ["I saw fireworks!", "はなびを みた！", "Wow! So pretty!", "わあ！ きれい だよね！"],
     ]),
     T("Now ask me!", "こんどは きみが きいてみて！", [

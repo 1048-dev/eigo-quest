@@ -284,20 +284,20 @@ export const WORLD_18: LessonRolePlay[] = [
       ["No. I'm not as strong as a gorilla.", "ううん。ゴリラほど つよく ないよ。", "Gorillas are super strong!", "ゴリラって ものすごく つよいもんね！"],
       ["No! A gorilla is stronger than me.", "ううん！ ゴリラは わたしより つよいよ。", "Right! Gorillas are so strong!", "そう！ ゴリラって すごく つよいの！"],
     ]),
-    T("But look at that turtle. Are you faster than a turtle?", "でも あの カメを みて。きみは カメより はやい？", [
-      ["Yes! I'm faster than a turtle.", "うん！ カメより はやいよ。", "Ha ha! Yes, you are!", "あはは！ そうだね！"],
-      ["Yes, I am! Turtles are slow.", "うん、はやいよ！ カメは ゆっくりだもん。", "Right! They walk so slowly!", "そうだね！ すごく ゆっくり あるくもんね！"],
+    T("But look at that turtle. Are you faster than a turtle?", "でも あの かめを みて。きみは かめより はやい？", [
+      ["Yes! I'm faster than a turtle.", "うん！ かめより はやいよ。", "Ha ha! Yes, you are!", "あはは！ そうだね！"],
+      ["Yes, I am! Turtles are slow.", "うん、はやいよ！ かめは ゆっくりだもん。", "Right! They walk so slowly!", "そうだね！ すごく ゆっくり あるくもんね！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
       ["Are you stronger than Birimo?", "ビリモより ちからもち？", "Ha ha! Yes! He's so little!", "あはは！ うん！ ビリモは ちいさいもん！"],
-      ["Riko, are you faster than a turtle?", "リコ、カメより はやい？", "Yes! But the turtle never gives up!", "うん！ でも カメは ぜったい あきらめないの！"],
+      ["Riko, are you faster than a turtle?", "リコ、かめより はやい？", "Yes! But the turtle never gives up!", "うん！ でも かめは ぜったい あきらめないの！"],
     ]),
     T("We all have a special power. What can you do well?", "みんな とくべつな ちからを もってるよ。きみは なにが とくい？", [
       ["I'm not as fast as a horse, but I can swim!", "うまほど はやく ないけど、およげるよ！", "Swimming is a great power!", "およげるって すごい ちからだね！"],
       ["I can draw well!", "えを かくのが とくい！", "That's a great power, too!", "それも すてきな ちからだね！"],
       ["I can 〇〇.", "〇〇 が できるよ。", "Wow! That's your power!", "わあ！ それが きみの ちからだね！"],
     ]),
-  ], ["Let's do our best, like the turtle!", "カメみたいに がんばろうね！"]),
+  ], ["Let's do our best, like the turtle!", "かめみたいに がんばろうね！"]),
 
   L(523, "kiko", [
     T("We're in the bird hut. The birds are sleeping. How should we walk?", "とりの かんさつごやに いるよ。とりたちが ねてるの。どうやって あるいたら いい？", [
@@ -453,11 +453,11 @@ export const WORLD_18: LessonRolePlay[] = [
       ["Why?", "どうして？", "Because it's bigger! It fits my head.", "もっと おおきい から！ ぼくの あたまに ぴったり。"],
       ["Why do you like it better?", "どうして そっちが すきなの？", "Because it's softer! Feel it!", "もっと やわらかい から！ さわって みて！"],
     ]),
-    T("Now look at these stuffed animals. A bear and a rabbit! Which one do you like better? Why?", "こんどは この ぬいぐるみを みて。クマと ウサギ！ どっちが すき？ どうして？", [
-      ["I like the bear better because it's bigger.", "クマの ほうが すき。もっと おおきい から。", "Big bears are great for hugs!", "おおきな クマは ぎゅって するのに ぴったり！"],
-      ["I like the rabbit better because it's cuter.", "ウサギの ほうが すき。もっと かわいい から。", "Yes! Look at its long ears!", "そう！ ながい みみを みて！"],
+    T("Now look at these stuffed animals. A bear and a rabbit! Which one do you like better? Why?", "こんどは この ぬいぐるみを みて。くまと うさぎ！ どっちが すき？ どうして？", [
+      ["I like the bear better because it's bigger.", "くまの ほうが すき。もっと おおきい から。", "Big bears are great for hugs!", "おおきな くまは ぎゅって するのに ぴったり！"],
+      ["I like the rabbit better because it's cuter.", "うさぎの ほうが すき。もっと かわいい から。", "Yes! Look at its long ears!", "そう！ ながい みみを みて！"],
     ]),
-    T("Kiko likes the rabbit. Birimo likes the rabbit, too. Why do they like it, do you think?", "キコは ウサギが すき。ビリモも ウサギが すき。どうして すきだと おもう？", [
+    T("Kiko likes the rabbit. Birimo likes the rabbit, too. Why do they like it, do you think?", "キコは うさぎが すき。ビリモも うさぎが すき。どうして すきだと おもう？", [
       ["Because it's softer!", "もっと やわらかい から！", "Maybe! It's really soft!", "そう かも！ ほんとうに やわらかいね！"],
       ["Because its ears are longer!", "みみが もっと ながい から！", "Ha ha! Birimo loves long ears!", "あはは！ ビリモは ながい みみが だいすき！"],
     ]),

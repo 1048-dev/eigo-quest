@@ -210,7 +210,7 @@ export const WORLD_22: LessonRolePlay[] = [
 
   L(639, "kiko", [
     T("Let's talk about The Magic Stone! I like the old man because he's funny. Which character do you like?", "『まほうの いし』の はなしを しよう！ わたしは おじいさんが すき。おもしろいから。きみは どの とうじょうじんぶつが すき？", [
-      ["I like the fox because he's clever.", "キツネが すき。かしこいから。", "Rusty! He tricked the guards with leaves!", "ラスティ！ はっぱで みはりを だましたよね！"],
+      ["I like the fox because he's clever.", "きつねが すき。かしこいから。", "Rusty! He tricked the guards with leaves!", "ラスティ！ はっぱで みはりを だましたよね！"],
       ["I like Kai because she never gives up.", "カイが すき。ぜったいに あきらめないから。", "Kai is so brave!", "カイって すごく ゆうかんだよね！"],
     ]),
     T("Your turn! Ask me a question!", "きみの ばん！ わたしに しつもん して！", [
@@ -223,11 +223,11 @@ export const WORLD_22: LessonRolePlay[] = [
     ]),
     T("What about the old man? Do you like him?", "おじいさんは どう？ すき？", [
       ["Yes! I like him because he's funny.", "うん！ おもしろいから すき。", "He makes me laugh, too!", "わたしも わらっちゃう！"],
-      ["Yes, but I like the fox more!", "うん、でも キツネの ほうが すき！", "The fox is great, too!", "キツネも すてき だよね！"],
+      ["Yes, but I like the fox more!", "うん、でも きつねの ほうが すき！", "The fox is great, too!", "きつねも すてき だよね！"],
     ]),
     T("Which character do you want to meet?", "どの とうじょうじんぶつに あいたい？", [
       ["I want to meet Kai! She's so brave!", "カイに あいたい！ すごく ゆうかん だから！", "Me too! Let's go on an adventure with her!", "わたしも！ カイと いっしょに ぼうけんに いこう！"],
-      ["I want to meet the fox! He's so clever!", "キツネに あいたい！ すごく かしこい から！", "He can teach us some tricks!", "とくいの わざを おしえて もらえるね！"],
+      ["I want to meet the fox! He's so clever!", "きつねに あいたい！ すごく かしこい から！", "He can teach us some tricks!", "とくいの わざを おしえて もらえるね！"],
     ]),
   ], ["I love talking about books with you!", "きみと ほんの はなしを するの、だいすき！"]),
 
@@ -409,7 +409,7 @@ export const WORLD_22: LessonRolePlay[] = [
 
   L(647, "kiko", [
     T("Look at this page. A hunter came to Ember's mountain. How did Ember feel?", "この ページを みて。かりゅうどが エンバーの やまに きたの。エンバーは どんな きもち だった？", [
-      ["He was scared, so he ran away.", "こわかったから、にげたの。", "Yes. Poor Ember!", "うん。かわいそうな エンバー！"],
+      ["He was scared, so he ran away.", "エンバーは こわかった。だから にげたの。", "Yes. Poor Ember!", "うん。かわいそうな エンバー！"],
       ["He was scared because the hunter was big.", "かりゅうどが おおきかったから、こわかったの。", "Right. So he ran away!", "そうだね。だから にげたんだね！"],
     ]),
     T("Where did he go?", "エンバーは どこへ いったの？", [
@@ -576,7 +576,7 @@ export const WORLD_22: LessonRolePlay[] = [
 
   L(654, "riko", [
     T("The little children are here! Can you tell them a story?", "ちいさい 子たちが きたよ！ おはなしを して あげて くれる？", [
-      ["Sure! Once upon a time, there was a little fox.", "いいよ！ むかしむかし、ちいさな キツネが いました。", "A little fox! They're listening!", "ちいさな キツネ！ みんな きいてるよ！"],
+      ["Sure! Once upon a time, there was a little fox.", "いいよ！ むかしむかし、ちいさな きつねが いました。", "A little fox! They're listening!", "ちいさな きつね！ みんな きいてるよ！"],
       ["OK! Once upon a time, there was a big bear.", "うん！ むかしむかし、おおきな クマが いました。", "A big bear! The children love bears!", "おおきな クマ！ こどもたち、クマが だいすき！"],
       ["Sure! Once upon a time, there was 〇〇.", "いいよ！ むかしむかし、〇〇 が いました。", "Oh! The children look excited!", "わあ！ こどもたち、わくわく してる！"],
     ]),

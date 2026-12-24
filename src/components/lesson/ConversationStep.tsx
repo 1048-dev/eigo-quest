@@ -437,7 +437,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
           {micIssue && (
             <p className="rounded-lg bg-[var(--surface)] p-2 text-center text-xs text-[var(--ink-2)]">
               {micIssue === "denied"
-                ? "🎤 マイクが つかえない みたい。おうちの ひとと ブラウザの せっていで マイクを「ゆるす」に してね。いまは ことばを タップしても おはなし できるよ。"
+                ? "🎤 マイクが つかえない みたい。おうちの ひとと ブラウザの せっていで マイクを「ゆるす（きょか）」に してね。いまは ことばを タップしても おはなし できるよ。"
                 : micIssue === "siri"
                   ? `${SIRI_OFF_JA} いまは ことばを タップしても おはなし できるよ。`
                   : noTyping ? "🎤 いまは マイクで きけないよ。ことばを タップして こたえてね。" : "🎤 いまは マイクで きけないよ。ことばを タップするか、キーボードで いれてね。"}
