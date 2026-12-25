@@ -6451,3 +6451,38 @@ owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あ�
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+
+## 改善ループ 218（2026-12-25）— 声が かわらない なおし（文の かずの「Nぶん」→「Nつの ぶん」34・字幕の くりかえし 4・だいめい 2）＋ ちからだめしの ルール採点（1・2年の 1語の こたえが 0点・絵の 文）・オフラインの 1・2年は ステージ1 ／ **check:all は PC の メモリ ぶそくで おわらず → デプロイ して いない（本番 = ループ 217 の まま）**
+
+owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あたらしい Update も なし。C: の あき 約 7.8 GB。
+- ElevenLabs の のこりは 28 → say・黒板・英語は かえない（きまり `.tmp/qa218-rules.md`）。
+
+### QA（コードと ないようを 読む・サブエージェント 3 つ・前景）
+- A: ループ 217 の 差分（まちがい なし）＋ あたらしい みかた **ずかん・シール・だいめいの 日本語**（モンスター 100・シール 800・だいめい 1,200 → 1・2年に 漢字 0・いみの まちがい 0。ちかくの レッスン文で「Nぶん」を 見つけた）（`.tmp/qa218a`）。
+- B: ランダム 25 レッスン（12,48,97,133,171,209,257,318,389,427,469,553,591,624,679,725,798,834,889,941,976,1012,1058,1121,1187・`.tmp/qa218b`）→ 字幕の くりかえし 4・L97 s6。
+- C: あたらしい みかた **ちからだめし**（ステージ 1〜5。えらぶ もんだい 160 の こたえは ぜんぶ ただしい。採点を 子どもの こたえで ためした・`.tmp/qa218c/sim.mjs`）。
+- 上位 10 と きめた ことは BACKLOG の ループ 218。
+
+### なおした こと
+- `scripts/loop218-content.mjs`（`.tmp/build218.mjs` で つくる）→ **51 かえた**: 「Nぶん」→「Nつの ぶん」34（L365・370・375・387・388・390・460・597。L597 の だいめいは「5つの ぶんの スピーチ」）・だいめい L1008／L419・字幕の くりかえし L270・L318・L325・L350・L97 s6・ちからだめし（stage-1 の キーワード 3・（3もじ）3、stage-3 の キーワード 3、stage-4 の maxWords 70 → 60）。stickers:index・curriculum:index・phrasebook:doc。
+- コード（`.tmp/apply218src.mjs`）: `src/lib/yearly/scoring.ts` の 主語に a／an／some・boy／girl／students ほか（絵の もんだいの「A boy is playing soccer.」が 文に なる）・絵の ときの ヒント「A boy is ～ing.」。`src/lib/yearly/client.ts`・`src/app/yearly/page.tsx`・`YearlyView.tsx`: オフラインでも かなモード（1・2年）は ステージ1（サーバーの loop154 と おなじ）。
+- tests: `tests/loop218.test.ts`（8）。
+
+声: つくって いない（のこり 28）。`.tmp/miss211.ts`: 声が ない 文は まえと おなじ 70。Gemini は つかって いない（173 / 180）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest: shard 1 は PASS（threads）・2〜4 は メモリ おち → `.tmp/vt218.mjs`（`--pool=forks`）で 3・4 PASS（4 は さいごに vitest の「Timeout calling onTaskUpdate」だけ・テストは ぜんぶ PASS）・2 は もう いちど で PASS。**333 ファイル・5,723 こ ぜんぶ PASS**。
+- **check:all 1かいめ**（`--skip tsc,vitest`・74m44s・ログ `.tmp/checkall218.log`）: english-lint・build（102 routes）・data・emoji PASS。render FAIL（問題 7 = ぜんぶ ワーカーが 134／0xC0000409〈メモリ〉で おちた・ないようの 問題 0）。smoke-offline は サーバーが 60 秒で たちあがらず FAIL。E2E は 確認用 DB の `prisma migrate deploy` が 時間ぎれ（SIGTERM）→ a11y・kana-ui・xbrowser・links は SKIP。bundle は 120 秒で 時間ぎれ。
+- **check:all 2かいめ**（`--only smoke-offline,e2e,a11y,kana-ui,xbrowser,links,bundle`・35m49s・ログ `.tmp/checkall218b.log`）: おなじ（smoke の サーバーが たたない・DB が たたない）。
+- 原因: PC の あき メモリが 170〜600 MB（オーナーの アプリ: Edge・YouTube・Gmail・WSL/Docker など。CPU は ひま・ページングで ぜんぶ おそい）。わたしの サーバー・node は のこって いない（ポート 3100・5544 に だれも いない）。`bundle-budget.ts` だけ 手で うごかして **PASS（/lesson 228/230 kB）**、ただし ふだん 数秒が 8分34秒。
+- **デプロイ して いない**（PLAN: check:all が とおってから）。本番 = ループ 217 の まま。
+
+### とまった ところ（つぎの ループへ）
+- **さいしょに**: あき メモリが 1.5 GB くらい ある ときに `npm run check:all -- --only render,smoke-offline,e2e,a11y,kana-ui,xbrowser,links,bundle`（build は ループ 218 の .next が ある・english-lint・data・emoji は PASS ずみ）→ とおったら `npx vercel whoami` → `npm run deploy:lean -- --compare` → `npm run deploy:lean` → verify:prod。（あき メモリは `node .tmp/mem218.mjs` で みられる）
+- ステージ4 y4-r04 の「hesitate／refuse」は どの レッスンにも でない（英語を かえる → 声と テストの 見なおし）。
+- VOICE-LATER: ループ 217 の のこり（「はの うら」9・L395／L401 s8・L310・L376 s9・L266）。OPS_LATER 257（ループ 211）。
+- `public/samples/report-sample.pdf` の ふるい アプリ名。ブラウザで まだ 見て いない: ループ 201〜203 の「Your turn」の マイク（L487 s17・L122・L63・L574／L608）。
+
+### ほか
+- サーバー: check:all の サーバーと 確認用 DB は それぞれ じぶんで とまった（ポート 3100・3000・5544 に のこり なし）。

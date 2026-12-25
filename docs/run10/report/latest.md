@@ -1,24 +1,19 @@
 # check:all レポート（さいごの 実行）
 
-- 日時: 2026-12-24T20:46:01.908Z
-- コミット: 3fe657cd 改善ループ 217: BACKLOG（上位 10）（コミット前の 変更あり）
-- コマンド: `npm run check:all -- --skip tsc,vitest`
-- けっか: **PASS**（12 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 84m52s
+- 日時: 2026-12-25T01:06:10.387Z
+- コミット: 885170e8 改善ループ 218: BACKLOG（上位 10）（コミット前の 変更あり）
+- コマンド: `npm run check:all -- --only smoke-offline,e2e,a11y,kana-ui,xbrowser,links,bundle`
+- けっか: **FAIL**（0 PASS / 2 FAIL / 5 SKIP）・ぜんぶで 35m49s
 
 | # | name | result | count | time | note |
 |---|---|---|---|---|---|
-| 1 | english:lint（ぜんぶ） | ✅ PASS | 199809 strings / 1761 units・error 0 warn 531 info 715 | 22s |  |
-| 2 | next build | ✅ PASS | 102 routes | 8m56s |  |
-| 3 | データの 確認（Phase 2） | ✅ PASS | レッスン 1,200・テスト 2,719・問題 442,929・おはなし 100・力だめし 5・問題の ある データ 0 | 3m33s |  |
-| 4 | 絵文字（Unicode 14+・おなじ 絵・文字・絵にできない ことば） | ✅ PASS | レッスン 1,200・ことばとうごき 9,614・テスト 2,719・問題 256,020・絵を えらぶ 問題 35,188・としょかんと力だめし 144・ファイル 516・問題 0 | 3m30s |  |
-| 5 | 画面の 描画（Phase 3） | ✅ PASS | レッスン 1,200・テスト 3,035・おはなし 100・力だめし 5・描画 380,929・問題 0 | 4m45s |  |
-| 6 | DB 停止の スモーク | ✅ PASS | 125 OK / 0 NG | 7m00s |  |
-| 7 | E2E（本物の DB・Phase 4） | ✅ PASS | worlds 40/40・checks 345 OK / 0 NG・1965s | 36m11s |  |
-| 8 | アクセシビリティ（axe） | ✅ PASS | 29 pages・critical/serious 0・moderate/minor 0 | 1m50s |  |
-| 9 | 小1〜2 の 画面に 漢字が ない（run20 D） | ✅ PASS | 55 screens・kanji 0・errors 0・kanji-kids ok | 3m16s |  |
-| 10 | ちがう ブラウザ（WebKit・Firefox） | ✅ PASS | 14 scenarios・fail 0（webkit,firefox） | 12m23s |  |
-| 11 | 内部リンク | ✅ PASS | 4151 URLs（画面 32）・broken 0・crawl errors 0 | 2m57s |  |
-| 12 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 210/230 kB・/lesson/[lessonNo] 228/230 kB | 2s |  |
+| 1 | DB 停止の スモーク | ❌ FAIL | 0 OK / 1 NG | 5m03s | 終了コード 1: ✖ server did not start（60秒） |
+| 2 | E2E（本物の DB・Phase 4） | ⏭ SKIP | - | 25m56s | DB なし: npx prisma migrate deploy に 失敗（SIGTERM） |
+| 3 | アクセシビリティ（axe） | ⏭ SKIP | - | 1ms | サーバーなし: npx prisma migrate deploy に 失敗（SIGTERM） |
+| 4 | 小1〜2 の 画面に 漢字が ない（run20 D） | ⏭ SKIP | - | 0ms | サーバーなし: npx prisma migrate deploy に 失敗（SIGTERM） |
+| 5 | ちがう ブラウザ（WebKit・Firefox） | ⏭ SKIP | - | 1ms | サーバーなし: npx prisma migrate deploy に 失敗（SIGTERM） |
+| 6 | 内部リンク | ⏭ SKIP | - | 0ms | サーバーなし: npx prisma migrate deploy に 失敗（SIGTERM） |
+| 7 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ⏱ TIMEOUT | 0 OK / 0 NG | 2m50s | 120秒で とめた |
 
 ## JS の 大きさ（First Load JS）
 
