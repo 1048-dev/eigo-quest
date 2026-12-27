@@ -65,21 +65,15 @@ describe("ループ 211: ないよう", () => {
     expect(lesson(88).teacher!.segments[18].say).toContain("You got it!");
   });
 
-  it("OPS_LATER（クレジット まち）は まだ あてて いない・あとで そのまま あてられる", () => {
+  // ループ 219: クレジットが もどって OPS_LATER を あてた（scripts/loop219-content.mjs）→ あてた あとの すがたを みる
+  it("OPS_LATER（クレジット まち）は ループ 219 で あてた", () => {
     expect((OPS_LATER as Op[]).length).toBeGreaterThan(200);
-    const cur = new Map<string, unknown>();
-    const get = (n: number, path: string) => {
-      const k = n + "|" + path;
-      if (!cur.has(k)) cur.set(k, path.split(".").reduce<any>((o, key) => o?.[key], lesson(n)));
-      return cur.get(k);
-    };
     for (const [n, path, from, to] of OPS_LATER as Op[]) {
-      const v = get(n, path);
-      if (from === null) { cur.set(n + "|" + path, to); continue; }
-      expect(typeof v === "string" && v.includes(from as string), `L${n} ${path}`).toBe(true);
-      cur.set(n + "|" + path, (v as string).replace(from as string, to as string));
+      const v = path.split(".").reduce<any>((o, key) => o?.[key], lesson(n));
+      if (from === null) { expect(v, `L${n} ${path}`).toEqual(to); continue; }
+      if ((to as string) === "") continue;
+      expect(typeof v === "string" && v.includes(to as string), `L${n} ${path}`).toBe(true);
     }
-    expect(seg(1155, 6).say).not.toContain("I say, Beep!");
-    for (const n of [373, 460, 965]) expect(seg(n, 10).say, `L${n}`).not.toContain("Did you say them all?");
+    for (const n of [373, 460, 965]) expect(seg(n, 10).say, `L${n}`).toContain("Did you");
   });
 });

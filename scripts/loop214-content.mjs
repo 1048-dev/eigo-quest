@@ -23,7 +23,7 @@ export const RP_OPS = [
 /** レッスン いがいの JSON: [file, from（1か所だけ）, to]（チャンツ Magic e・talk・ちからだめしの ヒント） */
 export const FILE_OPS = [
   ["content/library/chants.json","マジック e、しずかな e、まえの もじが なまえで よまれるよ！","マジック e、しずかな e、まえの a・i・o・u が なまえの おとに なるよ！"],
-  ["content/library/talk.json","わたしは イルカが すき。はやく およげるの。イルカは すき？","わたしは イルカが すき。イルカって はやく およげるんだよ。イルカは すき？"],
+  ["content/library/talk.json","わたしは パンダが すき。きに のぼれるの。パンダは すき？","わたしは パンダが すき。パンダって きに のぼれるんだよ。パンダは すき？"],
   ["content/yearly/stage-2.json","\"promptJa\": \"もって いく もの\"","\"promptJa\": \"クッキーの コーナーに もって いく もの\""],
   ["content/yearly/stage-2.json","\"promptJa\": \"どうやって いった？\"","\"promptJa\": \"どうぶつえんへ どうやって いった？\""],
   ["content/yearly/stage-5.json","はっきり、くぎりで ひと息 いれよう。","はっきり、コンマ（,）や ピリオド（.）で ひと息 いれよう。"],
