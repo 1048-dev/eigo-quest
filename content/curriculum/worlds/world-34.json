@@ -1250,7 +1250,7 @@
             "lang": "en",
             "say": "Quiz time! Listen. Check-in opens at seven fifteen. Is that seven fifteen or seven fifty? A, fifteen. B, fifty. Think!",
             "subtitleJa": "クイズ！ きいてね。「チェックインは 7じ ＿＿ふんに はじまります。」 それは 7:15？ それとも 7:50？ A、fifteen。B、fifty。かんがえて！",
-            "subtitleEn": "Quiz time! Listen. Check-in opens at seven fifteen. Is that seven fifteen or seven fifty? A, fifteen. B, fifty. Think!",
+            "subtitleEn": "Quiz time! Listen. Check-in opens at seven ___. Is that seven fifteen or seven fifty? A, fifteen. B, fifty. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
@@ -2529,7 +2529,7 @@
             "lang": "en",
             "say": "Quiz time! Flight two oh five is now boarding at gate twenty-three B. Which gate? A, forty-one C. B, twenty-three B. Think!",
             "subtitleJa": "クイズ！ きいてね。「205びんは ただいま ＿＿ ばんゲートで ごとうじょう いただいて います。」 どの ゲート？ A、41C。B、23B。かんがえて！",
-            "subtitleEn": "Quiz time! Flight two oh five is now boarding at gate twenty-three B. Which gate? A, forty-one C. B, twenty-three B. Think!",
+            "subtitleEn": "Quiz time! Flight two oh five is now boarding at gate ___. Which gate? A, forty-one C. B, twenty-three B. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
@@ -10740,9 +10740,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! I'm afraid it's broken. I'm afraid makes it calm and kind. Perfect!",
-            "subtitleJa": "こたえは B！「ざんねんですが、こわれて います。」 I'm afraid で おちついて、やさしく なるね。かんぺき！",
-            "subtitleEn": "It's B! I'm afraid it's broken. I'm afraid makes it calm and kind. Perfect!",
+            "say": "It's B! I'm afraid it's broken. I'm afraid makes it calm and kind. Did you get it?",
+            "subtitleJa": "こたえは B！「ざんねんですが、こわれて います。」 I'm afraid で おちついて、やさしく なるね。あたったかな？",
+            "subtitleEn": "It's B! I'm afraid it's broken. I'm afraid makes it calm and kind. Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -11801,7 +11801,7 @@
               "title": "Talk",
               "items": [
                 "Excuse me, Mr. Lee. I lost my passport. What should I do?",
-                "I'm playing Mr. Lee! Don't worry. Where did you last use it?",
+                "Don't worry. Where did you last use it?",
                 "At the Baggage Service desk! Could you call the airport for us, please?"
               ],
               "emoji": "☎️"

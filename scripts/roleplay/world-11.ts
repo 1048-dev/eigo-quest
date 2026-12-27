@@ -239,7 +239,7 @@ export const WORLD_11: LessonRolePlay[] = [
       ["There were many people.", "ひとが たくさん いたよ。", "Yes! It was so busy!", "そう！ すごく にぎやか だったね！"],
     ]),
     T("What did our teacher say?", "せんせいは なんて いった？", [
-      ["Our teacher said, \"Great running!\"", "せんせいは「よく はしったね！」って いったよ。", "Yes! I was so happy!", "そう！ とても うれしかった！"],
+      ["Our teacher said, \"Great running!\"", "せんせいは「よく はしったね！」って いったよ。", "Yes! Kiko was so happy!", "そう！ キコ、すごく うれしそう だったね！"],
       ["She said, \"Well done!\"", "「よく できたね！」って いったよ。", "Yes! Let's write it!", "そう！ それを かこう！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [

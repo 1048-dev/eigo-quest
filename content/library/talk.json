@@ -9,8 +9,8 @@
       "targetExpressions": ["I like ～.", "What do you like?", "It's yummy!"],
       "lines": [
         { "speaker": "Birimo", "en": "What food do you like?", "ja": "どんな たべものが すき？" },
-        { "speaker": "Haru", "en": "I like curry.", "ja": "カレーが すき。" },
-        { "speaker": "Birimo", "en": "Curry! It's yummy! Do you like sweets?", "ja": "カレー！ おいしいよね！ あまい ものは すき？" },
+        { "speaker": "Haru", "en": "I like ramen.", "ja": "ラーメンが すき。" },
+        { "speaker": "Birimo", "en": "Ramen! It's yummy! Do you like sweets?", "ja": "ラーメン！ おいしいよね！ あまい ものは すき？" },
         { "speaker": "Haru", "en": "Yes, I do. I like chocolate.", "ja": "うん。チョコレートが すき。" },
         { "speaker": "Birimo", "en": "Me too! I like carrots, too. What do you like for breakfast?", "ja": "ぼくも！ にんじんも すき。あさごはんは なにが すき？" },
         { "speaker": "Haru", "en": "I like toast and milk.", "ja": "トーストと ぎゅうにゅうが すき。" },
@@ -25,10 +25,10 @@
       "targetExpressions": ["I like ～.", "It can ～.", "It's cute!"],
       "lines": [
         { "speaker": "Riko", "en": "What animal do you like?", "ja": "どんな どうぶつが すき？" },
-        { "speaker": "Kiko", "en": "I like pandas.", "ja": "パンダが すき。" },
-        { "speaker": "Riko", "en": "Pandas are cute! What can a panda do?", "ja": "パンダ かわいいね！ パンダは なにが できる？" },
-        { "speaker": "Kiko", "en": "It can climb trees.", "ja": "きに のぼれるよ。" },
-        { "speaker": "Riko", "en": "Wow! I like dolphins. They can swim fast. Do you like dolphins?", "ja": "すごい！ わたしは イルカが すき。イルカって はやく およげるんだよ。イルカは すき？" },
+        { "speaker": "Kiko", "en": "I like dolphins.", "ja": "イルカが すき。" },
+        { "speaker": "Riko", "en": "Dolphins are cute! What can a dolphin do?", "ja": "イルカ かわいいね！ イルカは なにが できる？" },
+        { "speaker": "Kiko", "en": "It can swim fast.", "ja": "はやく およげるよ。" },
+        { "speaker": "Riko", "en": "Wow! I like pandas. They can climb trees. Do you like pandas?", "ja": "すごい！ わたしは パンダが すき。パンダって きに のぼれるんだよ。パンダは すき？" },
         { "speaker": "Kiko", "en": "Yes! They're cute!", "ja": "うん！ かわいい！" },
         { "speaker": "Riko", "en": "What color is your favorite animal?", "ja": "あなたの すきな どうぶつは なにいろ？" }
       ]
@@ -100,15 +100,15 @@
     {
       "id": "t-dream", "stage": 1, "reviewed": "run9", "unlockLesson": 320, "emoji": "🌟", "character": "kiko",
       "titleJa": "しょうらいの ゆめ", "scene": "Talking about future dreams", "sceneJa": "しょうらいの ゆめの はなし",
-      "starterEn": "Hi! I want to be a writer. What do you want to be?",
+      "starterEn": "Hi! I want to be a singer. What do you want to be?",
       "goalJa": "なりたい ものと、その りゆうを because で いおう",
       "targetExpressions": ["I want to be ～.", "Because ～.", "What do you want to be?"],
       "lines": [
         { "speaker": "Kiko", "en": "What do you want to be?", "ja": "なにに なりたい？" },
-        { "speaker": "Riko", "en": "I want to be a doctor.", "ja": "いしゃに なりたい。" },
-        { "speaker": "Kiko", "en": "Why do you want to be a doctor?", "ja": "どうして いしゃに なりたいの？" },
-        { "speaker": "Riko", "en": "Because I want to help people.", "ja": "ひとを たすけたいから。" },
-        { "speaker": "Kiko", "en": "That's wonderful! I want to be a writer because I love stories. What are you good at?", "ja": "すてき！ わたしは おはなしが すきだから さっかに なりたいの。あなたは なにが とくい？" },
+        { "speaker": "Riko", "en": "I want to be a teacher.", "ja": "せんせいに なりたい。" },
+        { "speaker": "Kiko", "en": "Why do you want to be a teacher?", "ja": "どうして せんせいに なりたいの？" },
+        { "speaker": "Riko", "en": "Because I love school.", "ja": "がっこうが だいすきだから。" },
+        { "speaker": "Kiko", "en": "That's wonderful! I want to be a singer because I love music. What are you good at?", "ja": "すてき！ わたしは うたが すきだから かしゅに なりたいの。あなたは なにが とくい？" },
         { "speaker": "Riko", "en": "I'm good at science.", "ja": "りかが とくい。" },
         { "speaker": "Kiko", "en": "Great! What do you want to study?", "ja": "すごい！ なにを べんきょう したい？" }
       ]

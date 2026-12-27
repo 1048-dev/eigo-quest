@@ -2343,7 +2343,7 @@
               "items": [
                 "Look, it's just a little lizard. It hurried into a hole.",
                 "Phew! I hugged Riko because I was scared.",
-                "That's OK. Bye, little lizard!"
+                "Bye, little lizard!"
               ],
               "emoji": "🦎"
             }
@@ -2544,9 +2544,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Did you see that? After did, the action word stays plain. See, not saw. Awesome!",
-            "subtitleJa": "こたえは B！「いまの、見た？」 did の あとは うごきの ことばは そのまま。saw じゃ なくて see。すごい！",
-            "subtitleEn": "It's B! Did you see that? After did, the action word stays plain. See, not saw. Awesome!",
+            "say": "It's B! Did you see that? After did, the action word stays plain. See, not saw. Did you get it?",
+            "subtitleJa": "こたえは B！「いまの、見た？」 did の あとは うごきの ことばは そのまま。saw じゃ なくて see。あたったかな？",
+            "subtitleEn": "It's B! Did you see that? After did, the action word stays plain. See, not saw. Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -2898,9 +2898,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Good evening, everyone! We're back in our cozy tent. The lantern is on. It's diary time! Did you bring your diary?",
-            "subtitleJa": "こんばんは、みんな！ ぽかぽかの テントに もどってきたよ。ランタンも ついてる。にっきの じかん！ にっき、もってきた？",
-            "subtitleEn": "Good evening, everyone! We're back in our cozy tent. The lantern is on. It's diary time! Did you bring your diary?",
+            "say": "Good evening, everyone! We're back in our cozy tent. The lantern is on. It's diary time!",
+            "subtitleJa": "こんばんは、みんな！ ぽかぽかの テントに もどってきたよ。ランタンも ついてる。にっきの じかん！",
+            "subtitleEn": "Good evening, everyone! We're back in our cozy tent. The lantern is on. It's diary time!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -3000,9 +3000,9 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "Let's read our ruins diaries. Who wants to go first?",
+                "Who wants to go first?",
                 "Me! We walked to the ruins. We found a door.",
-                "Nice! Was it dark inside?",
+                "Was it dark inside?",
                 "Yes, it was. But we weren't scared."
               ],
               "emoji": "📔"
@@ -3220,9 +3220,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! It was dark, but we weren't scared. We means two or more, so were. Weren't means were not. You're a diary star!",
-            "subtitleJa": "こたえは B！「くらかったけど、わたしたちは こわく なかった。」 we は ふたり いじょう だから were。weren't は were not。にっきの スター だね！",
-            "subtitleEn": "It's B! It was dark, but we weren't scared. We means two or more, so were. Weren't means were not. You're a diary star!",
+            "say": "It's B! It was dark, but we weren't scared. We means two or more, so were. Weren't means were not. Did you get it?",
+            "subtitleJa": "こたえは B！「くらかったけど、わたしたちは こわく なかった。」 we は ふたり いじょう だから were。weren't は were not。あたったかな？",
+            "subtitleEn": "It's B! It was dark, but we weren't scared. We means two or more, so were. Weren't means were not. Did you get it?",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -4368,9 +4368,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Your turn. Began. Gave. Sank. Drank. Short A, long A, short A, short A. Nice ears!",
-            "subtitleJa": "あなたの ばん。began、gave、sank、drank。みじかい「ア」、ながい「エイ」、「ア」、「ア」。いい みみ だね！",
-            "subtitleEn": "Your turn. Began. Gave. Sank. Drank. Short A, long A, short A, short A. Nice ears!",
+            "say": "Your turn. Began. Gave. Sank. Drank. Short A, long A, short A, short A. Can you hear the difference?",
+            "subtitleJa": "あなたの ばん。began、gave、sank、drank。みじかい「ア」、ながい「エイ」、「ア」、「ア」。ちがいが きこえるかな？",
+            "subtitleEn": "Your turn. Began. Gave. Sank. Drank. Short A, long A, short A, short A. Can you hear the difference?",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -6349,9 +6349,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Your turn. Swam. Sang. Stopped. Tried. Stopped ends with t. Tried ends with d. Perfect!",
-            "subtitleJa": "あなたの ばん。swam、sang、stopped、tried。stopped は「ト」、tried は「ド」で おわるよ。かんぺき！",
-            "subtitleEn": "Your turn. Swam. Sang. Stopped. Tried. Stopped ends with t. Tried ends with d. Perfect!",
+            "say": "Your turn. Swam. Sang. Stopped. Tried. Stopped ends with t. Tried ends with d. Did you hear the difference?",
+            "subtitleJa": "あなたの ばん。swam、sang、stopped、tried。stopped は「ト」、tried は「ド」で おわるよ。ちがいが きこえたかな？",
+            "subtitleEn": "Your turn. Swam. Sang. Stopped. Tried. Stopped ends with t. Tried ends with d. Did you hear the difference?",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -8796,9 +8796,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Good morning, climbers! Look up, way up. That's the top of the tower. There are one hundred stairs. Are you ready? Let's go!",
-            "subtitleJa": "おはよう、のぼる チームの みんな！ うえを みて、ずっと うえ。あれが とうの てっぺん。かいだんは 100だん あるよ。じゅんびは いい？ さあ いこう！",
-            "subtitleEn": "Good morning, climbers! Look up, way up. That's the top of the tower. There are one hundred stairs. Are you ready? Let's go!",
+            "say": "Hello, climbers! Look up, way up. That's the top of the tower. There are one hundred stairs. Are you ready? Let's go!",
+            "subtitleJa": "こんにちは、のぼる チームの みんな！ うえを みて、ずっと うえ。あれが とうの てっぺん。かいだんは 100だん あるよ。じゅんびは いい？ さあ いこう！",
+            "subtitleEn": "Hello, climbers! Look up, way up. That's the top of the tower. There are one hundred stairs. Are you ready? Let's go!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -9624,9 +9624,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Your turn! Wrote. Froze. Grew. Flew. Write, wrote. Freeze, froze. Grow, grew. Fly, flew. Great sounds!",
-            "subtitleJa": "あなたの ばん！ wrote、froze、grew、flew。write、wrote。freeze、froze。grow、grew。fly、flew。いい おと！",
-            "subtitleEn": "Your turn! Wrote. Froze. Grew. Flew. Write, wrote. Freeze, froze. Grow, grew. Fly, flew. Great sounds!",
+            "say": "Your turn! Wrote. Froze. Grew. Flew. Write, wrote. Freeze, froze. Grow, grew. Fly, flew. Did you say them all?",
+            "subtitleJa": "あなたの ばん！ wrote、froze、grew、flew。write、wrote。freeze、froze。grow、grew。fly、flew。ぜんぶ いえたかな？",
+            "subtitleEn": "Your turn! Wrote. Froze. Grew. Flew. Write, wrote. Freeze, froze. Grow, grew. Fly, flew. Did you say them all?",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -12875,9 +12875,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Your turn! Thought. Caught. Rode. Knew. Think, thought. Catch, caught. Ride, rode. Know, knew. Perfect!",
-            "subtitleJa": "あなたの ばん！ thought、caught、rode、knew。think、thought。catch、caught。ride、rode。know、knew。かんぺき！",
-            "subtitleEn": "Your turn! Thought. Caught. Rode. Knew. Think, thought. Catch, caught. Ride, rode. Know, knew. Perfect!",
+            "say": "Your turn! Thought. Caught. Rode. Knew. Think, thought. Catch, caught. Ride, rode. Know, knew. Did you get them all?",
+            "subtitleJa": "あなたの ばん！ thought、caught、rode、knew。think、thought。catch、caught。ride、rode。know、knew。ぜんぶ いえたかな？",
+            "subtitleEn": "Your turn! Thought. Caught. Rode. Knew. Think, thought. Catch, caught. Ride, rode. Know, knew. Did you get them all?",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -15933,9 +15933,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Good morning, reporters! Today, our classroom is a TV studio. Lights, camera, action! It's time for a memory interview.",
-            "subtitleJa": "おはよう、レポーターの みんな！ きょうの きょうしつは テレビの スタジオ。ライト、カメラ、アクション！ おもいで インタビューの じかんだよ。",
-            "subtitleEn": "Good morning, reporters! Today, our classroom is a TV studio. Lights, camera, action! It's time for a memory interview.",
+            "say": "Hello, reporters! Today, our classroom is a TV studio. Lights, camera, action! It's time for a memory interview.",
+            "subtitleJa": "こんにちは、レポーターの みんな！ きょうの きょうしつは テレビの スタジオ。ライト、カメラ、アクション！ おもいで インタビューの じかんだよ。",
+            "subtitleEn": "Hello, reporters! Today, our classroom is a TV studio. Lights, camera, action! It's time for a memory interview.",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
