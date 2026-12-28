@@ -3,7 +3,7 @@
 - 日付: 2026-12-28
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
 - しらべた 文字列: 199823（1761 ユニット）
-- 結果: **error 0 / warn 531 / info 715**
+- 結果: **error 0 / warn 533 / info 715**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -16,7 +16,7 @@
 | lets-overuse | 0 | 0 | 450 |
 | near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 18 |
-| punctuation | 0 | 319 | 0 |
+| punctuation | 0 | 321 | 0 |
 | sentence-length | 0 | 60 | 0 |
 | stiff-phrase | 0 | 17 | 116 |
 | uk-word | 0 | 73 | 22 |
@@ -1497,6 +1497,10 @@
   > came …
 - **warn** punctuation `teacher.segments[10].slide.items[1]` — "…" → "..."  
   > sat …
+- **warn** punctuation `teacher.segments[10].slide.items[2]` — "…" → "..."  
+  > Out of the egg came … a baby star
+- **warn** punctuation `teacher.segments[10].slide.items[3]` — "…" → "..."  
+  > Under the cup sat … a frog
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1094 — She Had Never Seen the Sea
