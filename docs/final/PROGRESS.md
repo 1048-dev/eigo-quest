@@ -6768,3 +6768,32 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+## 改善ループ 228（2026-12-29）— ランダム 50 レッスン（1〜3年 25・4〜6年 25）→ 16 ＋ おなじ 形 5 か所（黒板の キャラの 文を つぎの 人の あとに もう いちど 読む 12 レッスン・「Your turn」の マイクが 黒板の れいぶんを まつ 7・L1058・L1077）・声 23 文 1,593 クレジット ＋ check:all いっかいで PASS → deploy:lean → verify:prod 75/75 OK（本番 = ループ 228）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 2.7 GB。
+
+### QA と 上位 10（BACKLOG の ループ 228）
+- きまりは `.tmp/qa228-rules.md`（qa227 の コピー）。レッスンは 種 20261230・ループ 226／227 の 100 を のぞく（`.tmp/qa228/pick.mjs`）。
+- サブエージェント 2 つ（前景・いっしょに）: A = 1〜3年 25 レッスン（`.tmp/qa228a`・1 → スキャン 41 だんから おなじ 形 5 を たのんで たした）・B = 4〜6年 25 レッスン（`.tmp/qa228b`・15）。
+- 上位 10: Your turn の マイクが れいぶんを まつ（L55・L427・L637・L415・L498・L194）・L1016・L1111・L1058 s14・L1077／L1042／L863／L901・L1011／L1098／L1051／L619／L768・L1077 s11 フォニックスの じゅん・L786 s17・L1042 の 引用符（のこした）・ループ 227 #8〜#10（のこした）。
+
+### なおした こと
+- `scripts/loop228-content.mjs`（OPS 33・`.tmp/gen228.mjs` で つくった）→ world-02・07・14・15・17・21・22・26・27・29・31・34・35・36・37・38。`stickers:index`。`.tmp/dryall215.mjs` で まえの ループの スクリプト 71 は ぜんぶ 0（loop219 の L1042 s8・loop201 の L427 s17 を あたらしい 黒板に そろえた）。
+- `src/lib/teacher/timing.ts` `spokenInSegment`: 「Your turn」（repeat）の ～ の わくは、～ の 前後が その だんの 先生の 文で きこえれば 黒板に のせて よい（L427「My ～ is behind the ～.」が unknownSlideItems に かかった ため。声の isSpoken と おなじ 考え）。
+- まよって やめた もの: L427 を レッスンの わく「The ～ is behind / in front of / next to the ～.」に すると 声が「The is behind in front of next to the.」を たす → やめた。L786 を「I exercise ～.」に すると 声が「I exercise.」を たす → れいの こたえ 2 つ に。L1042 の 引用符は lesson.tpr と ちがうと 黒板の チェックに かかる ので もとに もどした。
+- tests: `tests/loop228.test.ts`（24: なおした だんで 声の 文が 台本 どおり・Your turn の わくは きまった めあて なし・L786・L1058・L1077）。`docs/phrasebook.md` を つくりなおし。
+- 声: `tts:generate -- --reserve 20000` → 23 文（3,284 字）・character-cost 1,593（記録の のこり 50,688 → 49,095）→ `loop24-voice-audit --since` 23/23 よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。L55／L427 を かえた あとは 声 0 文（おなじ 文）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt228.mjs` forks 2 ワーカー）: 1 かいめ shard 1・2 で 黒板の チェック 6 こ（L55・L427・L1042）→ なおして shard 1〜4 PASS（shard 4 の phrasebook は つくりなおして PASS）。
+- **check:all**（`--skip tsc,vitest`・80m48s・`.tmp/checkall228.log`）: **12 ステップ いっかいで ぜんぶ PASS**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 229/230 kB）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1462・ちがう 37・わたしだけ 3）→ `deploy:lean`（40 こ・8.3 分・dpl_F4uMyFvqhKiaSuNTsN3bERCvinvv）→ **verify:prod 75/75 OK**（647 秒）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 228。
+- Your turn の れいぶんを 先生の れいの あとに もう いちど 読む（L744・L768・L901・L917・L942・L1011 ほか 11）・こたえの あとの くりかえし 208・Here's the point 680・わくの きれはし（大きい 声の つくりなおし）。
+- /lesson の bundle 229/230 kB。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
