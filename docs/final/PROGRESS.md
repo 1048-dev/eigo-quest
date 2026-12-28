@@ -6648,3 +6648,33 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+
+## 改善ループ 224（2026-12-28）— あたらしい みかた「マイクで ほんとうに いえた に なるか」→ phonics の おとの しるしの めあて 511 → 2（src・声 なし）・L122 How are you の きもちの こたえ ＋ ブラウザで マイクを たしかめた ＋ check:all いっかいで PASS → deploy:lean → verify:prod 75/75 OK（本番 = ループ 224）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 3.2 GB。
+
+### QA と 上位 10（BACKLOG の ループ 224）
+- きまりは `.tmp/qa224-rules.md`（qa223 の コピー）。サブエージェント 1 つ（前景）: A = **マイクで いえるか**（`.tmp/qa224a`・先生／発音／アリーナの めあて 29,474 を ほんものの コードで・認識が 書かない ことば（かけら・発音記号・1 文字・なまえ）を おとして matchSpeechAny）→ phonics の 511 が どう いっても だめ。
+- わたし（`.tmp/qa224`）: 「Repeat after me」で 先生が 黒板の 一部 だけ いう（ループ 223 の のこり）→ 55 か所・まねして ぜんぶ いえた（0）。How are you の こたえ（`how.mts`）→ L122 だけ ほんとうの もんだい。
+- 上位 10: phonics の おとの しるし 511（L1 s・L61 sh・-nd・st・i_e・ee）・'m／n't・語根と geo・L122 I'm fine・声が よむ 発音記号の のこり 271（のこした）・kn／wr（のこした）・ながい めあて 270（のこした）・なまえ 44（のこした）・Repeat の 一部（0）・ブラウザで マイク（した）。
+
+### なおした こと
+- src `listenFirst.ts`: `isPhonemeNotation`・`isSoundLabel`（サブエージェントの S1・S2）→ speakTargetOf は おとの しるしを とばして ほんとうの ことば 3 つ・しるし だけ なら めあて なし（まち時間）。phonics の めあて 979 が かわり、141 は マイク なし。S3（発音記号を よまない・声 271 セグメント 約 30,400 クレジット）は しなかった。
+- src `speakAltsOf`: How are you ＋ 黒板の こたえが「I'm ～.」→ よく ある きもちの こたえ 10 も いえた に（I'm so-so. は phrasebook の きまりで はずした）。しつもんを くりかえす だけ では だめの まま。
+- tests: `tests/loop224.test.ts`（5）・loop202／loop203 の「I'm good. だけ」を「さいしょが I'm good.」に。
+- 声: なし（言う 文は かわらない）。`.tmp/miss211.ts` 70 の まま。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt224.mjs` forks 2 ワーカー）: shard 1〜3 PASS・shard 4 は phrasebook 1 こ（I'm so-so）→ はずして PASS。
+- **check:all**（`--skip tsc,vitest`・70m27s・`.tmp/checkall224.log`）: **12 ステップ いっかいで ぜんぶ PASS**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 229/230 kB）。
+- **ブラウザで マイク**（`.tmp/qa224/mic.mts`・headless・mute・にせものの 認識・確認用 DB 5544）: 7/7 OK — L122 I'm fine. → ⭐⭐⭐・しつもん だけ → もういちど・L487 It will rain.・L933 geothermal・L1 Sun. Sock. → ⭐⭐⭐・L31 わく・L61 sh → マイクの パネル なし。ループ 201〜203・223 の まって いた たしかめは おわり。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1435・ちがう 15・わたしだけ 1）→ `deploy:lean`（16 こ・8.3 分・dpl_AbWmeCxSAK71jfkgEAR3YXt3Kbye）→ **verify:prod 75/75 OK**。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 224。
+- 声が 発音記号の のこり（d.・j r.・kw.）を よむ 271 セグメント（`.tmp/qa224a/ops.mjs` の S3・約 30,400 クレジット）・kn／wr／mb（きいて から）。
+- ながい めあて（12 ことば より ながい・4〜6年）。/lesson の bundle 229/230 kB。
+
+### ほか
+- サーバー: check:all・E2E・mic.mts・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
