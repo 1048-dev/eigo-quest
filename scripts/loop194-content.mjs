@@ -51,7 +51,7 @@ export const OPS_LEFTOVER = [
   [845,"teacher.segments.17.slide.items",null,["I think singing is fun.","One reason is that it makes me happy.","For example, I sing with my family."]],
   [857,"teacher.segments.17.slide.items",null,["So you mean we should take umbrellas?"]],
   [882,"teacher.segments.18.slide.items",null,["My idea is a robot that waters the flowers."]],
-  [885,"teacher.segments.18.slide.items",null,["This is an invention that helps children wake up."]],
+  [885,"teacher.segments.18.slide.items",null,["This is an invention that helps ～."]], // ループ 229: わくに
   [888,"teacher.segments.18.slide.items",null,["Think before you click."]],
   [892,"teacher.segments.17.slide.items",null,["Students might swim every day.","That might be fun, but I'd be very tired!"]],
   [895,"teacher.segments.16.slide.items",null,["There will be a pool on every roof.","One reason is that summer is hot!"]],

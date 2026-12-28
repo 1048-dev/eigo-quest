@@ -3,6 +3,7 @@
  * テスト・バーチャル先生プレイヤー・動画エクスポーターで 同じ 計算を つかう。
  */
 import type { LessonDef, TeacherScript, TeacherSegment } from "@/lib/domain/types";
+import { numberWords } from "@/lib/speech/speechMatch";
 
 /** 英語 1 語あたり（こども向けの ゆっくりめ。約 130 語/分） */
 export const MS_PER_EN_WORD = 460;
@@ -125,7 +126,8 @@ export function spokenInSegment(item: string, say: string | undefined, kind: str
   // loop185: 会話の 場面（expressions）と まとめ（wrap）の 黒板も、その セグメントで いう 文なら よい（L1091 なぞなぞ・L343・L778 ほか）
   if (!say || !["check", "repeat", "phonics", "expressions", "wrap"].includes(kind ?? "")) return false;
   // loop155: スライドの「___」は 先生が いう「blank」（「The races, blank, exciting.」→「The races ___ exciting.」）
-  const words = (s: string) => s.toLowerCase().replace(/_{2,}/g, " blank ").replace(/[’‘]/g, "'").replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim();
+  // loop229: 黒板の 数字は 先生が ことばで いえば よい（1900 → nineteen hundred・−2 degrees → minus two degrees）
+  const words = (s: string) => s.toLowerCase().replace(/_{2,}/g, " blank ").replace(/\d+/g, (d) => ` ${numberWords(Number(d))} `).replace(/[’‘]/g, "'").replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim();
   const heard = ` ${words(say)} `;
   // loop228: 「Your turn」の ～ の わく（My ～ is behind the ～.）は、～ の 前後が それぞれ 先生の れいぶんで きこえれば よい
   if (kind === "repeat" && /[～〜]/.test(item)) {

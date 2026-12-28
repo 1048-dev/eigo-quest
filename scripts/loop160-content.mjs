@@ -66,7 +66,7 @@ export const OPS = [
   // こたえの 黒板 ＝ その セグメントで 先生が いう 文
   [1062, "teacher.segments.19.slide.items", null, ["The deep sea needs our help."]], // ループ 174: こたえ A の 文
   [1117, "teacher.segments.20.slide.items", null, ["One mistake doesn't stop the music.", "Being nervous is normal."]], // ループ 163: こたえ A も 黒板に
-  [687, "teacher.segments.18.slide.items", null, ["I played the piano every day!"]],
+  [687, "teacher.segments.18.slide.items", null, ["I ～ every day!"]], // ループ 229: わくに
   // 7. L718: ハルの せりふは「いつか イタリアに」（カナダは リコが いった くに）
   ...["say", "subtitleEn"].map((k) => [718, `teacher.segments.17.${k}`, "I want to visit Canada someday!", "I want to visit Italy someday!"]),
   [718, "teacher.segments.17.subtitleJa", "いつか カナダに いきたい！", "いつか イタリアに いきたい！"],

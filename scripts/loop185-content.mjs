@@ -185,7 +185,7 @@ export const OPS_RANDOM = [
   [574,"teacher.segments.7.slide.items.1",null,"Oh, it's easy! Shall we join the circle?"],
   [888,"teacher.segments.17.slide.items.0",null,"I'll choose a different photo."],
   [958,"teacher.segments.6.slide.items.0",null,"What does the graph show, Kiko?"],
-  [958,"teacher.segments.7.slide.items.0",null,"The graph shows the number of trees in the village. It increased from 100 to 900."],
+  [958,"teacher.segments.7.slide.items.0",null,"It increased from 100 to 900."], // ループ 229: 先生が いう 文だけ
   [1055,"teacher.segments.6.slide.items.0",null,"One amazing fact is that giant squid have eyes as big as plates."],
   [1055,"teacher.segments.6.slide.items.1",null,"Wait, really? Where did you find that?"],
   [1055,"teacher.segments.6.slide.items.2",null,"I read it on a sign in the aquarium hall."],

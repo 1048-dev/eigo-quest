@@ -1087,7 +1087,7 @@
             "slide": {
               "title": "Point",
               "items": [
-                "To talk? Then I'll blink my hands. Blink, blink! That means hello!"
+                "Blink, blink! That means hello!"
               ],
               "emoji": "💡"
             }
@@ -16850,7 +16850,7 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "Wait, really? Which one is right?",
+                "Which one is right?",
                 "Maybe both! They might be about two different squid.",
                 "What does source C say? ― It says scientists are still finding out."
               ],
@@ -16892,16 +16892,16 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Ecologist. A person who studies living things and their homes. Every night... they swim up to find food. Minus two degrees. Your turn! Ecologist. Minus two degrees.",
-            "subtitleJa": "ecologist は 生きものと その すみかを 学ぶ 人。Every night の あとで ひと休み、they swim up to find food。minus two degrees。あなたの ばん！ ecologist。マイナス 2 ど。",
-            "subtitleEn": "Ecologist. A person who studies living things and their homes. Every night... they swim up to find food. Minus two degrees. Your turn! Ecologist. Minus two degrees.",
+            "say": "Ecologist. A person who studies living things and their homes. Every night... they swim up to find food. Minus two degrees. Your turn! Ecologist. Every night... they swim up to find food. Minus two degrees.",
+            "subtitleJa": "ecologist は 生きものと その すみかを 学ぶ 人。Every night の あとで ひと休み、they swim up to find food。minus two degrees。あなたの ばん！ ecologist。Every night… they swim up to find food。マイナス 2 ど。",
+            "subtitleEn": "Ecologist. A person who studies living things and their homes. Every night... they swim up to find food. Minus two degrees. Your turn! Ecologist. Every night... they swim up to find food. Minus two degrees.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
               "items": [
                 "ecologist",
                 "Every night, they swim up to find food",
-                "−2°C"
+                "−2 degrees"
               ],
               "emoji": "🔬"
             },
@@ -16995,9 +16995,9 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "What does source C say?",
-            "subtitleJa": "「しりょう C は なんて いってる？」",
-            "subtitleEn": "What does source C say?",
+            "say": "What does source C say? It says scientists are still finding out.",
+            "subtitleJa": "「しりょう C は なんて いってる？」「かがくしゃたちは まだ しらべて いる ところ だって。」",
+            "subtitleEn": "What does source C say? It says scientists are still finding out.",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
@@ -17006,7 +17006,7 @@
               ],
               "emoji": "🎤"
             },
-            "pauseMs": 2500
+            "pauseMs": 4000
           },
           {
             "kind": "repeat",
