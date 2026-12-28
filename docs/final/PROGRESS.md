@@ -6520,3 +6520,37 @@ owner-notes: **あたらしい 1 つ「2026-12-25 ElevenLabs credits renewed」�
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+
+## 改善ループ 220（2026-12-28）— あたらしい みかた「クイズの こたえ」「ロールプレイの 英語と すじ」＋ ループ 219 の のこり → 27 なおし・声 11 文（491 クレジット）＋ check:all いっかいで PASS → deploy:lean → verify:prod 75/75（本番 = ループ 220）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 3.5 GB・あき メモリ 約 1.1 GB。
+
+### QA と 上位 10（BACKLOG の ループ 220）
+- きまりは `.tmp/qa220-rules.md`（声も かえて よい・ほんとうの まちがい だけ）。サブエージェント 3 つ（前景）:
+  - A = ループ 219 の 差分（298 文・まちがい 1: L1155 s6 の ピピッ）＋ のこり（y4-r04・L771・LINE・report-sample.pdf）（`.tmp/qa220a`）
+  - B = **クイズの こたえ**（1,200 レッスンの Quiz／Answer を ぜんぶ 手で・ちからだめし 169 もん）→ ちがう ほうも ただしい 4（`.tmp/qa220b`）
+  - C = **ロールプレイの 英語の 文法と すじ**（33,035 ぎょう スキャン・約 100 レッスン 手で）→ 文法 0・すじ 2（`.tmp/qa220c`）
+- 上位 10: クイズ 4（L331・L466・L550・L903）・y4-r04 の ことば・L771 ロールプレイ（キコは マントを ぬえる）・LINE が ない サーバーの パスワード再設定の 文・L1155 s6・L771 黒板・L551 again・L150 Me too・report-sample.pdf の アプリ名・vitest の 並列で ときどき おちる 「もう いちど 0」テスト（まだ）。
+
+### なおした こと
+- `scripts/loop220-content.mjs`（OPS 22・RP_OPS 4・FILE_OPS 1・`.tmp/gen220.mjs` で qa の ops から つくった）→ 27 かえた（2かいめ 0）。roleplay:merge 5・19・26・stickers:index・curriculum:index。
+- src: `recoveryMessages.ts` に MAIL_UNAVAILABLE_RESET_NO_LINE_JA・`password-reset/request/route.ts` は `lineLoginConfig()` が ない とき それを かえす（501 MAIL_UNAVAILABLE は おなじ）。
+- まえの スクリプト loop156（L466 黒板）・loop211（L1155 の OPS_LATER）を いまの 文に そろえた（`.tmp/dryall215.mjs` で ぜんぶ 0）。tests/loop156 の L466 黒板も。
+- `npx tsx scripts/sample-report.ts` → public/samples/report-sample.pdf（タイトル 英語クエスト）。
+- 声: `tts:generate -- --reserve 20000` → 11 文・491 クレジット（記録の のこり 92,737）→ `loop24-voice-audit` よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+- tests: `tests/loop220.test.ts`（6）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt219.mjs` forks 2 ワーカー）: shard 2〜4 PASS・shard 1 は「もう いちど 0」5 こ FAIL → 1 ワーカーで その 5 ファイル 26 こ PASS（並列の きょうそう・ループ 219 でも でた → BACKLOG #10）。
+- **check:all**（`--skip tsc,vitest`・80m10s・`.tmp/checkall220.log`）: **12 ステップ いっかいで ぜんぶ PASS**（render 問題 0・smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 228/230 kB）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1433・ちがう 34・わたしだけ 2）→ `deploy:lean`（36 こ・7.4 分・dpl_4hUnfzS2qzAVJaH4LyUaS1WUr61B）→ **verify:prod 75/75 OK**（1かいめで）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 220。
+- vitest の 並列で 「もう いちど 0」テストが ときどき おちる 原因（どこかの テストが ないようを 一時 書きかえる？）。
+- ことばカードの ja と 月の ワークブック（静的 PDF）。英語の まがった “ ” 55 ぎょう（もう 声 あり・のこす）。
+- ブラウザで まだ 見て いない: ループ 201〜203 の「Your turn」の マイク（L487 s17・L122・L63・L574／L608）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
