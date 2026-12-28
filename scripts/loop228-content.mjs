@@ -1,7 +1,7 @@
 // ループ 228: QA（ランダム 50 レッスン）で 見つけた なおし
 //  - 黒板に キャラの 文 ぜんぶ・先生は みじかく いう → 声が つぎの 人の あとに もう いちど 読む（ループ 227 と おなじ 形）
 //  - 「Your turn」の マイクが 黒板の 文を まつ → じぶんの 文が「もういちど」に なる（黒板を わくに）
-//  - L1058 s14 こたえ だけ いう くりかえし・L1077 s11 フォニックスの じゅん・L1042 の まがった 引用符
+//  - L1058 s14 こたえ だけ いう くりかえし・L1077 s11 フォニックスの じゅん
 //  レッスン: L55・L194・L415・L427・L498・L619・L637・L768・L786・L863・L901・L1011・L1016・L1042・L1051・L1058・L1077・L1098・L1111
 // node scripts/loop228-content.mjs [--dry]   （2かい うごかしても おなじ）
 // あてた あとは npm run tts:generate -- --reserve 20000 → loop24-voice-audit → .tmp/miss211.ts
@@ -20,7 +20,7 @@ export const FILE_OPS = [];
 
 /** [lesson, path, from, to] */
 export const OPS = [
-  [55,"teacher.segments.15.slide.items",null,["Let's go to the ～ by ～."]],
+  [55,"teacher.segments.15.slide.items",null,["Let's go to the ～."]],
   [415,"teacher.segments.17.slide.items",null,["My lunch box has ～."]],
   [427,"teacher.segments.17.slide.items",null,["My ～ is behind the ～."]],
   [637,"teacher.segments.17.slide.items",null,["What's ～ like?","She's ～ and ～."]],
@@ -53,8 +53,6 @@ export const OPS = [
   [768,"teacher.segments.7.slide.items",null,["Which word is important? YOUR is important.","So whose cake did you eat?","I ate MY cake! But… I ate the LAST cookie, too."]],
   [1077,"teacher.segments.11.slide.items",null,["evidence","zoology","200 meters","If you take notes, you can remember more"]],
   [786,"teacher.segments.17.slide.items",null,["Once a week.","Every day."]],
-  [1042,"teacher.segments.12.slide.items.1",null,"Shake your head and say, No straw, thank you!"],
-  [1042,"teacher.segments.13.slide.items.3",null,"Shake your head and say, No straw, thank you!"],
 ];
 
 function main() {

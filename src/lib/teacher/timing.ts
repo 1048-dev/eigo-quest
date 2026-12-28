@@ -126,8 +126,14 @@ export function spokenInSegment(item: string, say: string | undefined, kind: str
   if (!say || !["check", "repeat", "phonics", "expressions", "wrap"].includes(kind ?? "")) return false;
   // loop155: スライドの「___」は 先生が いう「blank」（「The races, blank, exciting.」→「The races ___ exciting.」）
   const words = (s: string) => s.toLowerCase().replace(/_{2,}/g, " blank ").replace(/[’‘]/g, "'").replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim();
+  const heard = ` ${words(say)} `;
+  // loop228: 「Your turn」の ～ の わく（My ～ is behind the ～.）は、～ の 前後が それぞれ 先生の れいぶんで きこえれば よい
+  if (kind === "repeat" && /[～〜]/.test(item)) {
+    const parts = item.split(/[～〜]/).map(words).filter(Boolean);
+    return parts.length > 0 && parts.every((p) => heard.includes(` ${p} `));
+  }
   const it = words(item);
-  return it.length > 0 && ` ${words(say)} `.includes(` ${it} `);
+  return it.length > 0 && heard.includes(` ${it} `);
 }
 
 /** レッスンに ない スライドの ことば（空なら OK） */

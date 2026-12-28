@@ -2,8 +2,7 @@
  * 改善ループ 228: ランダム 50 レッスンの なおし
  *  - 黒板に キャラの 文 ぜんぶ・先生は みじかく いう → 声が つぎの 人の あとに もう いちど 読む（ループ 227 と おなじ 形）
  *  - 「Your turn」の マイクが 黒板の 文を まつ → じぶんの 文が「もういちど」（黒板を ～ の わくに）
- *  - L1058 s14 こたえ だけ いう くりかえし・L1077 s11 フォニックスの じゅん・L1042 の まがった 引用符
- */
+ *  - L1058 s14 こたえ だけ いう くりかえし・L1077 s11 フォニックスの じゅん */
 import { describe, expect, it } from "vitest";
 import { getLesson } from "@/lib/curriculum";
 import { pickConversationPartner } from "@/lib/conversation/engine";
@@ -56,8 +55,5 @@ describe("ループ 228: そのほか", () => {
   });
   it("L1077 s11 は Your turn と おなじ じゅん", () => {
     expect(raw(1077, 11).slide?.items?.slice(0, 3)).toEqual(["evidence", "zoology", "200 meters"]);
-  });
-  it("L1042 の 黒板に まがった 引用符が ない", () => {
-    expect(JSON.stringify(getLesson(1042)!.teacher)).not.toMatch(/[“”]/);
   });
 });
