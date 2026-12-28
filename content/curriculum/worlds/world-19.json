@@ -6474,14 +6474,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! Put the words in order. Which is right? A, First, Then, Next, Finally. B, First, Next, Then, Finally. Think!",
-            "subtitleJa": "クイズ！ ことばを じゅんばんに ならべよう。ただしいのは どっち？ A「First、Then、Next、Finally」 B「First、Next、Then、Finally」 かんがえて！",
-            "subtitleEn": "Quiz time! Put the words in order. Which is right? A, First, Then, Next, Finally. B, First, Next, Then, Finally. Think!",
+            "say": "Quiz time! Put the words in order. Which is right? A, Finally, Then, Next, First. B, First, Next, Then, Finally. Think!",
+            "subtitleJa": "クイズ！ ことばを じゅんばんに ならべよう。ただしいのは どっち？ A「Finally、Then、Next、First」 B「First、Next、Then、Finally」 かんがえて！",
+            "subtitleEn": "Quiz time! Put the words in order. Which is right? A, Finally, Then, Next, First. B, First, Next, Then, Finally. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
               "items": [
-                "First, Then, Next, Finally.",
+                "Finally, Then, Next, First.",
                 "First, Next, Then, Finally."
               ],
               "emoji": "❓"
@@ -6749,8 +6749,8 @@
             },
             {
               "partner": {
-                "en": "Now I'm the master again. Ask me something!",
-                "ja": "こんどは また わたしが おやかた。なにか きいて！"
+                "en": "Now I'm the master. Ask me something!",
+                "ja": "こんどは わたしが おやかた。なにか きいて！"
               },
               "answers": [
                 {

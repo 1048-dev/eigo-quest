@@ -585,7 +585,7 @@ export const WORLD_05: LessonRolePlay[] = [
     ]),
     T("I like Fridays. Your turn!", "わたしは きんようびが すき。きみの ばん！", [
       ["I like Saturdays.", "どようびが すき。", "Saturdays are fun!", "どようび、たのしいよね！"],
-      ["I like Sundays.", "にちようびが すき。", "Me too! No school!", "わたしも！ がっこう おやすみ！"],
+      ["I like Sundays.", "にちようびが すき。", "Sundays are fun, too! No school!", "にちようびも いいね！ がっこう おやすみ！"],
       ["I like 〇〇.", "〇〇 が すき。", "Nice!", "いいね！"],
     ]),
     T("Look outside! How's the weather?", "そとを みて！ てんきは どう？", [

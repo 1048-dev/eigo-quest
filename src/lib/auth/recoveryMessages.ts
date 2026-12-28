@@ -7,6 +7,9 @@ export const FORGOT_PASSWORD_SENT_JA =
 /** メールの 送り方が まだ 設定されて いない（docs/final/EMAIL-LINE.md）。登録の有無とは 関係なく いつも この答え */
 export const MAIL_UNAVAILABLE_RESET_JA =
   "申し訳ありません。メールの送信は準備中のため、いまはパスワードを再設定できません。LINE と連携ずみの方は「LINEでログイン」をお試しください。それ以外の方は、このアプリをご案内した運営者にご連絡ください。お子さまの記録は残っています。";
+/** おなじ（ループ 220: LINE ログインも 未設定の サーバーでは「LINEでログイン」ボタンが ない ので さそわない） */
+export const MAIL_UNAVAILABLE_RESET_NO_LINE_JA =
+  "申し訳ありません。メールの送信は準備中のため、いまはパスワードを再設定できません。このアプリをご案内した運営者にご連絡ください。お子さまの記録は残っています。";
 export const MAIL_UNAVAILABLE_ADD_JA =
   "申し訳ありません。メールの送信は準備中のため、いまはメールアドレスを追加できません。これまでどおり LINE でログインしてお使いください。";
 

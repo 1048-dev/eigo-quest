@@ -1,6 +1,7 @@
 import { authFail, authOk, parseBody, tooManyAttempts, withAuthApi } from "@/lib/auth/api";
 import { clientIp, forgotEmailLimiter, forgotIpLimiter } from "@/lib/auth/rateLimit";
-import { FORGOT_PASSWORD_SENT_JA, MAIL_UNAVAILABLE_RESET_JA } from "@/lib/auth/recoveryMessages";
+import { lineLoginConfig } from "@/lib/auth/line";
+import { FORGOT_PASSWORD_SENT_JA, MAIL_UNAVAILABLE_RESET_JA, MAIL_UNAVAILABLE_RESET_NO_LINE_JA } from "@/lib/auth/recoveryMessages";
 import { ForgotPasswordRequestSchema } from "@/lib/api/contracts";
 import { canSendMail } from "@/lib/mail";
 import { runAfterResponse } from "@/lib/mail/background";
@@ -18,7 +19,7 @@ export const POST = withAuthApi("password-reset-request", async (req) => {
   const byIp = await forgotIpLimiter.hit(clientIp(req));
   if (!byIp.ok) return tooManyAttempts(byIp.retryAfterSec);
 
-  if (!canSendMail()) return authFail(MAIL_UNAVAILABLE_RESET_JA, 501, "MAIL_UNAVAILABLE");
+  if (!canSendMail()) return authFail(lineLoginConfig() ? MAIL_UNAVAILABLE_RESET_JA : MAIL_UNAVAILABLE_RESET_NO_LINE_JA, 501, "MAIL_UNAVAILABLE");
 
   const email = parsed.data.email;
   if ((await forgotEmailLimiter.hit(email)).ok) {

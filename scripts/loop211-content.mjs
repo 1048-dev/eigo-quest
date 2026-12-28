@@ -84,9 +84,9 @@ export const OPS_HEARD = [
 
 /** クレジットが たりなくて 声が つくれなかった だん（ElevenLabs「のこり 28」）。クレジットが もどったら OPS に いれて node scripts/loop211-content.mjs → tts:generate */
 export const OPS_LATER = [
-  [1155,"teacher.segments.6.say","have gardens. Beep! Thank you.","have gardens. I say, Beep! Thank you."],
-  [1155,"teacher.segments.6.subtitleEn","have gardens. Beep! Thank you.","have gardens. I say, Beep! Thank you."],
-  [1155,"teacher.segments.6.subtitleJa","考えます。」 ピピッ！「ありがとう。","考えます。」 わたし「ピピッ！ ありがとう。"],
+  [1155,"teacher.segments.6.say","have gardens. Beep! Thank you.","have gardens. Birimo says, Beep! I say, Thank you."],
+  [1155,"teacher.segments.6.subtitleEn","have gardens. Beep! Thank you.","have gardens. Birimo says, Beep! I say, Thank you."],
+  [1155,"teacher.segments.6.subtitleJa","考えます。」 ピピッ！「ありがとう。","考えます。」 ビリモ「ピピッ！」 わたし「ありがとう。"],
   [981,"teacher.segments.6.say","Grandma Tomo smiles. Thank you!","Birimo plays Grandma Tomo. She smiles. Thank you!"],
   [981,"teacher.segments.6.subtitleEn","Grandma Tomo smiles. Thank you!","Birimo plays Grandma Tomo. She smiles. Thank you!"],
   [981,"teacher.segments.6.subtitleJa","トモおばあちゃんが にっこり。","ビリモが トモおばあちゃんの やく。にっこり。"],

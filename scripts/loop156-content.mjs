@@ -73,7 +73,7 @@ slide(377, 18, "She, blank, at the bakery", ["She ___ at the bakery.", "work", "
 slide(379, 18, "Who, blank, the fish", ["Who ___ the fish?", "catch", "catches"]);
 slide(457, 18, "Yesterday I, blank, a letter", ["Yesterday I ___ a letter to Birimo.", "writed", "wrote"]);
 slide(455, 18, "but we, blank, scared", ["It was dark, but we ___ scared.", "wasn't", "weren't"]);
-slide(466, 18, "A, One day. Or B, Once upon a time", ["One day", "Once upon a time"]);
+slide(466, 18, "A, The end. Or B, Once upon a time", ["The end", "Once upon a time"]); // ループ 220: One day も ただしい → The end
 slide(988, 18, "A, I promise to check my flashlight", ["I promise to check my flashlight.", "I promise check my flashlight."]);
 slide(435, 18, "A, Kiko and Birimo is jumping rope", ["Kiko and Birimo is jumping rope.", "Kiko and Birimo are jumping rope."]);
 slide(150, 19, "What time is it? Or what day is it?", ["What time is it?", "What day is it?"]);

@@ -263,7 +263,7 @@ export const WORLD_19: LessonRolePlay[] = [
       ["Yes, you do.", "うん、そうだよ。", "OK! I'll keep them on!", "わかった！ ずっと つけて おくね！"],
       ["Yes! They protect your eyes.", "うん！ めを まもって くれるよ。", "OK! My eyes are safe!", "わかった！ めは あんぜん！"],
     ]),
-    T("Now I'm the master again. Ask me something!", "こんどは また わたしが おやかた。なにか きいて！", [
+    T("Now I'm the master. Ask me something!", "こんどは わたしが おやかた。なにか きいて！", [
       ["Do I have to wear gloves, too?", "てぶくろも つけなきゃ いけない？", "Yes, you do! Gloves keep your hands safe.", "うん、そうだよ！ てぶくろは てを まもって くれるの。"],
       ["Do I have to clean up?", "かたづけを しなきゃ いけない？", "Yes, you do! A clean workshop is safe.", "うん、そうだよ！ きれいな こうぼうは あんぜん なの。"],
     ]),

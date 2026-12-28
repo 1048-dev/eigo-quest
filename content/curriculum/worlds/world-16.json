@@ -10406,14 +10406,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! How does a story start? A, One day. Or B, Once upon a time. Think!",
-            "subtitleJa": "クイズ！ おはなしは どう はじまる？ A「One day」 B「Once upon a time」 かんがえて！",
-            "subtitleEn": "Quiz time! How does a story start? A, One day. Or B, Once upon a time. Think!",
+            "say": "Quiz time! How does a story start? A, The end. Or B, Once upon a time. Think!",
+            "subtitleJa": "クイズ！ おはなしは どう はじまる？ A「The end」 B「Once upon a time」 かんがえて！",
+            "subtitleEn": "Quiz time! How does a story start? A, The end. Or B, Once upon a time. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
               "items": [
-                "One day",
+                "The end",
                 "Once upon a time"
               ],
               "emoji": "❓"
@@ -10423,9 +10423,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Once upon a time starts the story. One day comes next. You're a real storyteller!",
-            "subtitleJa": "こたえは B！ Once upon a time で はじまって、つぎに One day。ほんものの おはなし めいじん だね！",
-            "subtitleEn": "It's B! Once upon a time starts the story. One day comes next. You're a real storyteller!",
+            "say": "It's B! Once upon a time starts the story. The end comes last. You're a real storyteller!",
+            "subtitleJa": "こたえは B！ Once upon a time で はじまって、さいごは The end。ほんものの おはなし めいじん だね！",
+            "subtitleEn": "It's B! Once upon a time starts the story. The end comes last. You're a real storyteller!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",

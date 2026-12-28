@@ -515,10 +515,10 @@ export const WORLD_26: LessonRolePlay[] = [
       ["Do we need anything else?", "ほかにも なにか いる？", "Yes! Big green wings for the dragon!", "うん！ ドラゴンの おおきな みどりの はね！"],
     ]),
     T("Wings are hard to make. Who can make the cape? Ask me for help!", "はねは つくるのが たいへん。マントは だれが つくる？ わたしに たのんで みて！", [
-      ["Can you make the cape?", "マントを つくって くれる？", "Oh, sorry! I'm busy with my bird costume.", "あ、ごめんね！ ことりの いしょうで いそがしいの。"],
-      ["Could you make the cape, please?", "マントを つくって もらえる？", "Oh, sorry! I'm busy with my bird costume.", "あ、ごめんね！ ことりの いしょうで いそがしいの。"],
+      ["Can you make the cape?", "マントを つくって くれる？", "Sure! I can sew the cape.", "いいよ！ わたし、マントを ぬえるよ。"],
+      ["Could you make the cape, please?", "マントを つくって もらえる？", "Sure! I can sew the cape.", "いいよ！ わたし、マントを ぬえるよ。"],
     ]),
-    T("Can you make it instead?", "かわりに つくって くれる？", [
+    T("Can you help me? You cut the cloth, and I'll sew it.", "てつだって くれる？ きみが ぬのを きって、わたしが ぬうね。", [
       ["Sure. I'll use red cloth.", "いいよ。あかい ぬのを つかうね。", "Thank you! Red is perfect for a knight.", "ありがとう！ きしには あかが ぴったり。"],
       ["OK! I'll try my best.", "うん！ がんばって みる。", "Thank you! You can use my red cloth.", "ありがとう！ わたしの あかい ぬのを つかってね。"],
     ]),

@@ -33,7 +33,7 @@ describe("1. クイズの 黒板", () => {
     [234, 18, ["You ___ see stars at night.", "can", "have"]],
     [373, 18, ["What time ___ she get up?", "do", "does"]],
     [455, 18, ["It was dark, but we ___ scared.", "wasn't", "weren't"]],
-    [466, 18, ["One day", "Once upon a time"]],
+    [466, 18, ["The end", "Once upon a time"]], // ループ 220: One day も ただしい → The end
     [988, 18, ["I promise to check my flashlight.", "I promise check my flashlight."]],
     [150, 19, ["What time is it?", "What day is it?"]],
     [1099, 17, ["The hero changes.", "A new problem starts."]],
