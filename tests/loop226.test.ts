@@ -34,3 +34,14 @@ describe("ループ 226: 数の 書きかたの ちがいは おなじと みる
     expect(all.some((s) => /two oh five is now boarding/i.test(s))).toBe(true);
   });
 });
+
+describe("ループ 226: ランダム 50 レッスンの なおし", () => {
+  it("L164 は「Are you OK, Birimo?」を 2 回 読まない・L526 は We're here. を 2 回 読まない", () => {
+    expect(says(164).some((s) => (s.match(/Are you OK, Birimo\?/g) ?? []).length > 1)).toBe(false);
+    expect(says(526).some((s) => (s.match(/We're here\./g) ?? []).length > 1)).toBe(false);
+  });
+  it("L93 の Here! の ばんは「Where is the S?」を 黒板から たさない", () => {
+    const l = getLesson(93)!;
+    expect(l.teacher!.segments[16].slide?.items?.[0]).toBe("Here!");
+  });
+});
