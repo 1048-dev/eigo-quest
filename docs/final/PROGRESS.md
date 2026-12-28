@@ -6614,3 +6614,37 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+
+## 改善ループ 223（2026-12-28）— あたらしい みかた「マイクの めあて」「3〜6年の 文法の ことば」→ マイクの めあて 226 を けす（src）・黒板 14・testPoints など 41・1〜3年の 解説 8 ＋ 声 6 文（270 クレジット）＋ check:all いっかいで PASS → deploy:lean → verify:prod 75/75 OK（本番 = ループ 223）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 1.9 GB（とちゅうで 3.1〜3.3 GB に ふえた）・あき メモリ 約 2.2 GB。
+
+### QA と 上位 10（BACKLOG の ループ 223）
+- きまりは `.tmp/qa223-rules.md`（qa222 の コピー ＋「学校の めあての 文は のこす」）。サブエージェント 2 つ（前景）:
+  - A = **3〜6年の 文法の ことば**（L401〜1200 の こどもが 見る 日本語・スキャン 約 1,380 ヒット）→ testPoints（L801〜 は こどもに 見える）35・tipJa／字幕 3・w14Phonics.ts の 解説 3（`.tmp/qa223a`）
+  - B = **マイクの めあてと 先生の しつもん**（ほんものの speakTargetOf／speakAltsOf で 16,506 めあて）→ ただしい こたえが「もういちど」に なる 約 320（`.tmp/qa223b`）
+- 上位 10: わく＋しつもん（81）・Make your own／Say yours（約 150）・あなたの ばん の えらぶ こたえ（13）・ことば 1つの 黒板 5・ひらいた しつもんの 黒板 5・かたほうの 黒板 2・ちがう 黒板 2・testPoints の 文法の ことば 35・どうし＝動詞 5・解説の しいん／ぼいん。
+- L324 could は 学校の 教科書の 文 → のこす と きめた（ループ 222 #5）。
+
+### なおした こと
+- src `listenFirst.ts`: `isOwnAnswerTurn`（Your turn／あなたの ばん ＋ ～ の わくで ほかは しつもん・ことば 1つ だけ、または Make your own／Say yours／You choose／Change it ＋ 黒板の 文 1つ → きまった めあて なし。子どもが たずねる 場面は のこす）・speakAltsOf も「あなたの ばん」。B の 案の「Now you」は ふつうの まねも けす ので けずった。けした めあて 226（`.tmp/cnt223.mts` → before 16,506／after 16,280・alts 124 → 137）・30 こ 目で 見て ぜんぶ ひらいた しつもん（`.tmp/diff223.mjs`）。
+- `scripts/loop223-content.mjs`（OPS 52・`.tmp/gen223.mjs` で つくった）→ 52 かえた（2かいめ 0）。まえの loop194（L779）・loop198（L739）の 黒板を いまの 文に そろえた → `.tmp/dryall215.mjs` ぜんぶ 0。
+- src 解説: w14Phonics.ts 3（`.tmp/apply223a.mjs`）・phonicsQ/w13.ts 7 と questions.ts 1（`.tmp/apply223c.mjs`）の ぼいん／しいん → a・e・i・o・u。
+- docs/phrasebook.md を つくりなおし（vitest shard 4 で おちた）。
+- 声: `tts:generate -- --reserve 20000` → 6 文・270 クレジット（記録の のこり 92,087）→ `loop24-voice-audit` 86,671 よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+- tests: `tests/loop223.test.ts`（8）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt223.mjs` forks 2 ワーカー）: shard 1〜3 PASS・shard 4 は phrasebook 1 こ → つくりなおして PASS。
+- **check:all**（`--skip tsc,vitest`・70m34s・`.tmp/checkall223.log`）: **12 ステップ いっかいで ぜんぶ PASS**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 229/230 kB）。あき 1.9 GB で はじめた（check:all は 700 MB で じぶんで とまる）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1434・ちがう 40・わたしだけ 2）→ `deploy:lean`（42 こ・8.3 分・dpl_9e4wvDfebx5dyxU8LnN1qiqiDghs）→ **verify:prod 75/75 OK**。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 223。
+- /lesson の bundle が 229/230 kB（あと 1 kB）。
+- ブラウザで まだ 見て いない: ループ 201〜203・223 の「Your turn」の マイク（L487 s17・L122・L31・L933）。
+- 3〜4年の testPoints の 文法の ことば（おうちの方 だけ・`.tmp/qa223a/tp.txt`）・L1036 黒板「＋ どうし.」（声）・5・6年の「Repeat after me」で 黒板の 一部 だけ いう 149。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
