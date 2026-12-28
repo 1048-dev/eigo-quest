@@ -6585,3 +6585,32 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+
+## 改善ループ 222（2026-12-28）— あたらしい みかた「レッスンの おまけ（tpr・school・会話・vocab・recap）」「ロールプレイの 日本語」→ なおし 1（L1146）・声 1 文（32 クレジット）＋ check:all いっかいで PASS → deploy:lean → verify:prod 75/75（本番 = ループ 222）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 2.7 GB。
+
+### QA と 上位 10（BACKLOG の ループ 222）
+- きまりは `.tmp/qa222-rules.md`（qa221 の コピー）。サブエージェント 2 つ（前景）:
+  - A = **レッスンの おまけ**（1,200 レッスンの tpr／school／会話／vocab／recap・スキャン 10 しゅ ＋ 約 155 レッスン 手で ＋ vocab ぜんぶ）→ まちがい 1（L1146）（`.tmp/qa222a`）
+  - B = **ロールプレイの 日本語が 英語と あうか**（33,035 ぎょう・スキャン 16 しゅ ＋ seed 222 の 100 レッスン 手で）→ 0（`.tmp/qa222b`）
+- 上位 10: L1146 No way・ロールプレイの 日本語（0）・1・2年の おまけの 漢字（0）・school.grade（画面に でない）・L324 could（23 か所・のこした）・L1152・L1137・L334 など これは・みらい都市／みらいの まち・まがった “ ”（黒板の 声の キーが かわる ので のこした）。
+
+### なおした こと
+- `scripts/loop222-content.mjs`（OPS 2・`.tmp/gen222.mjs` で つくった）→ 2 かえた（2かいめ 0）。`.tmp/dryall215.mjs` で まえの スクリプト 67 こ ぜんぶ 0。
+- 声: `tts:generate -- --reserve 20000` → 1 文・32 クレジット（記録の のこり 92,357）→ `loop24-voice-audit` よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+- tests: `tests/loop222.test.ts`（2）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt222.mjs` forks 2 ワーカー）: shard 1〜4 ぜんぶ PASS（5,742 こ・「もう いちど 0」の きょうそうも でなかった）。
+- **check:all**（`--skip tsc,vitest`・72m20s・`.tmp/checkall222.log`）: **12 ステップ いっかいで ぜんぶ PASS**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 228/230 kB）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1434・ちがう 17・わたしだけ 2）→ `deploy:lean`（19 こ・7.8 分・dpl_HZ58pYm2k6wFY2bhsR4A4vAT4kLf）→ **verify:prod 75/75 OK**（1かいめで）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 222。
+- L324「Because of you, I could speak English.」（23 か所・声）。まがった “ ” の まとめ なおし。ことばカードの ja と 月の ワークブック（静的 PDF）。
+- ブラウザで まだ 見て いない: ループ 201〜203 の「Your turn」の マイク（L487 s17・L122・L63・L574／L608）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
