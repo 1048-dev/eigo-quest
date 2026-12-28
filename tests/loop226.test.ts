@@ -17,7 +17,7 @@ const says = (n: number): string[] => {
 
 describe("ループ 226: 数の 書きかたの ちがいは おなじと みる", () => {
   it("isSpoken", () => {
-    const seg = (say: string) => ({ kind: "teach" as const, lang: "en" as const, say });
+    const seg = (say: string) => ({ kind: "repeat" as const, lang: "en" as const, say });
     expect(isSpoken(seg("The water is twenty degrees."), "The water is 20 degrees.")).toBe(true);
     expect(isSpoken(seg("Flight two oh five is now boarding at gate twenty-three B."), "Flight 205 is now boarding at gate 23B.")).toBe(true);
     expect(isSpoken(seg("My birthday is July third."), "My birthday is July 3rd.")).toBe(true);
