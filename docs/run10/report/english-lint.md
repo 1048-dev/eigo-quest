@@ -1,8 +1,8 @@
 # English lint: all
 
-- 日付: 2026-12-24
+- 日付: 2026-12-27
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
-- しらべた 文字列: 199810（1761 ユニット）
+- しらべた 文字列: 199811（1761 ユニット）
 - 結果: **error 0 / warn 531 / info 715**
 
 ルールの いみは docs/english-style-guide.md §11。
@@ -2001,11 +2001,11 @@
 
 ### talk:t-food — すきな たべもの
 - **info** uk-word `lines[2].en` — "sweets" → candy (sweets is OK for 'sweet things')  
-  > Curry! It's yummy! Do you like sweets?
+  > Ramen! It's yummy! Do you like sweets?
 
 ### talk:t-dream — しょうらいの ゆめ
-- **warn** sentence-length `lines[4].en` — 10 words > 8 (stage 1): "I want to be a writer because I love stories."  
-  > That's wonderful! I want to be a writer because I love stories. What are you good at?
+- **warn** sentence-length `lines[4].en` — 10 words > 8 (stage 1): "I want to be a singer because I love music."  
+  > That's wonderful! I want to be a singer because I love music. What are you good at?
 
 ### yearly:3 — ステージ3 の 力だめし
 - **info** contraction `listening[18].audio[0].en` — "do not" → "don't"?
