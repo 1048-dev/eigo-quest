@@ -6738,3 +6738,33 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+
+## 改善ループ 227（2026-12-29）— ランダム 50 レッスン（1〜3年 25・4〜6年 25）→ 23 か所（黒板と 先生の 文の ずれで 2 回 読む 17 レッスン・クイズで こたえが ばれる 2・L499 キコ・マイクの わく 5）・声 32 文 2,400 クレジット ＋ check:all いっかいで PASS → deploy:lean → verify:prod 75/75 OK（本番 = ループ 227）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 2.8 GB。
+
+### QA と 上位 10（BACKLOG の ループ 227）
+- きまりは `.tmp/qa227-rules.md`（qa226 の コピー）。レッスンは 種 20261229・ループ 226 の 50 を のぞく（`.tmp/qa227/pick.mjs`）。
+- サブエージェント 2 つ（前景・いっしょに）: A = 1〜3年 25 レッスン（`.tmp/qa227a`・4 ＋ おなじ 形の マイクの わく 4）・B = 4〜6年 25 レッスン（`.tmp/qa227b`・19。さいしょ 10 → クレジットに よゆうが ある ので のこり 9 も）。
+- 上位 10: クイズで こたえが ばれる（L1127・L127）・マイクの めあてが「Repeat after me. …」（L269・L273・L467・L638・L585）・黒板の キャラの 文を つぎの 人の あとに もう いちど 読む 16 レッスン・L1083 の 黒板・L1050 s16・L499 キコ・L679・こたえの あとの くりかえし 208 と「Here's the point」680（のこした）・L161（のこした）・わくの きれはし（のこした）。
+
+### なおした こと
+- `scripts/loop227-content.mjs`（OPS 82・RP_OPS 3）→ world-05・09・10・13・16・17・20〜23・28・29・35・37・38。`roleplay:merge 17`・`stickers:index`。`.tmp/dryall215.mjs` で まえの ループの スクリプトは ぜんぶ 0。
+- L624 の 字幕で B が「じゅうしょを きいてきたよ」に したのが teacher.test（ほんとうの じゅうしょを きかない）に かかった →「おうちの ばしょを きいてきたよ」に（リコの 文と おなじ）。
+- `docs/phrasebook.md` を `phrasebook:doc` で つくりなおし。
+- tests: `tests/loop227.test.ts`（26: なおした 31 だんで 声の 文が 台本 どおり〈おわりに たさない〉・クイズ・L499・マイクの 黒板）。
+- 声: `tts:generate -- --reserve 20000` → 32 文（4,952 字）・character-cost 2,400（記録の のこり 53,088 → 50,688）→ `loop24-voice-audit --since` 32/32 よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt227.mjs` forks 2 ワーカー）: shard 1・3 PASS・shard 2 は teacher.test 1 こ（上の L624）→ なおして shard 2 PASS（2,957）・shard 4 は phrasebook 1 こ → つくりなおして PASS。1〜4 を いっきに 回すと バックグラウンドの 10 分で きれる ので わけて 回した。
+- **check:all**（`--skip tsc,vitest`・75m23s・`.tmp/checkall227.log`）: **12 ステップ いっかいで ぜんぶ PASS**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 229/230 kB）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1461・ちがう 32・わたしだけ 4）→ `deploy:lean`（36 こ・8.2 分・dpl_771ZScEZFNqcZBpCrW2zxH3V5fge）→ **verify:prod 75/75 OK**（659 秒・timeout なしで 回した）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 227。
+- こたえの あとに 黒板の 文を もう いちど 読む 208・「Here's the point」の あとの くりかえし 680（B の scan・大きい 声の つくりなおし）。L161 s7（声 いる）。わくの きれはし 577 だん。
+- /lesson の bundle 229/230 kB。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
