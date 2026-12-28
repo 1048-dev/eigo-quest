@@ -8,6 +8,7 @@
  *  5. こどもが 見る testPoints／tipJa の 強勢・動詞・名詞・句動詞・過去分詞・しいん／ぼいん → こどもの ことば（声 なし）
  */
 import { execFileSync } from "node:child_process";
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { getLesson } from "@/lib/curriculum";
 import { speakAltsOf, speakTargetOf, type ListenSegment } from "@/lib/teacher/listenFirst";
@@ -55,6 +56,13 @@ describe("ループ 223", () => {
     expect(getLesson(566)!.teacher!.segments[17].slide!.items).toEqual(["Squeeze it.", "Push it.", "Shake it."]);
     expect(getLesson(623)!.teacher!.segments[17].slide!.items).toEqual(["Take care.", "Talk to you later."]);
     expect(getLesson(745)!.teacher!.segments[17].slide!.items).toEqual(["First, ～.", "Then, ～."]);
+  });
+
+  it("1〜3年の クイズの 解説（w13・w14・questions.ts の y）に ぼいん／しいん を つかわない（コメント いがい）", () => {
+    for (const f of ["src/lib/curriculum/phonicsQ/w13.ts", "src/lib/curriculum/w14Phonics.ts", "src/lib/curriculum/questions.ts"]) {
+      const code = readFileSync(f, "utf8").split(/\r?\n/).filter((l) => !/^\s*(\/\/|\/?\*)/.test(l)).map((l) => l.replace(/\/\/.*$/, ""));
+      expect(code.filter((l) => /ぼいん|しいん/.test(l)), f).toEqual([]);
+    }
   });
 
   it("こどもが 見る testPoints に 文法の むずかしい ことばが ない（L801〜1200）", () => {

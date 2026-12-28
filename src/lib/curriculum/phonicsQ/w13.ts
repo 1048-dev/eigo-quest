@@ -34,7 +34,7 @@ export function w13Question(item: LearningItemDef, rng: () => number): Pick<Ques
       const opts: SSound[] = item.lessonNo >= W13_IZ_START || s === "iz" ? ["s", "z", "iz"] : ["s", "z"];
       const why = s === "iz" ? "s・x・ch・sh や ce・ge で おわる ことばの おわりの s は「イズ」と いうよ。"
         : s === "s" ? "p・t・k・f のような いきだけの おとの あとの s は「ス」と いうよ。"
-        : "こえの でる おと（n・m・l・d・y や ぼいん）の あとの s は「ズ」と いうよ。";
+        : "こえの でる おと（n・m・l・d・y や a・e・i・o・u）の あとの s は「ズ」と いうよ。";
       return { promptJa: "この ことばの おわりの s は どの おと？", display: item.text,
         choices: shuffle(opts, rng).map((x) => ({ id: x, label: S_LABEL[x] })), answer: s,
         explanationJa: `${item.text} の おわりは「${S_KANA[s]}」。${why}` };
@@ -42,8 +42,8 @@ export function w13Question(item: LearningItemDef, rng: () => number): Pick<Ques
     if ((W13_HE_FOCUS as readonly string[]).includes(f)) {
       const h = heSpelling(w);
       if (!h) continue;
-      const why = h.kind === "ies" ? `${h.base} は y の まえが しいんなので、y を i に かえて es を つけるよ。`
-        : h.kind === "ys" ? `${h.base} は y の まえが ぼいん（a e i o u）なので、そのまま s を つけるよ。`
+      const why = h.kind === "ies" ? `${h.base} は y の まえが a・e・i・o・u では ないので、y を i に かえて es を つけるよ。`
+        : h.kind === "ys" ? `${h.base} は y の まえが a・e・i・o・u の どれかなので、そのまま s を つけるよ。`
         : `${h.base} は he / she の とき とくべつな かたち「${h.answer}」に なるよ。`;
       return { promptJa: "he / she の ときの ただしい つづりは どれ？", choices: pick([h.answer, ...h.wrong]), answer: h.answer,
         explanationJa: `ただしい つづりは「${h.answer}」。${why}` };
@@ -60,7 +60,7 @@ export function w13Question(item: LearningItemDef, rng: () => number): Pick<Ques
         // loop159: じぶんの ことば（much）を「much も」と ならべない
         const others = ["much", "rich", "which", "such"].filter((x) => !new RegExp(`\\b${x}\\b`).test(w)).slice(0, 3).join("・");
         return { promptJa: "＿ に はいる つづりは どれ？", display: b.display, choices: pick(CH_CHOICES[b.answer]), answer: b.answer,
-          explanationJa: `${item.text} は「${b.answer}」。みじかい ぼいんの あと だけど ${b.answer} と かく とくべつな ことば だよ（${others} も）。` };
+          explanationJa: `${item.text} は「${b.answer}」。みじかい a・e・i・o・u の おとの あと だけど ${b.answer} と かく とくべつな ことば だよ（${others} も）。` };
       }
       // loop159: touch の ou は みじかい「ア」の おと（ouch の ou とは ちがう）
       if (b.answer === "ch" && vowelTeam === "ou" && /\btouch/.test(w)) {
@@ -73,10 +73,10 @@ export function w13Question(item: LearningItemDef, rng: () => number): Pick<Ques
       const magicE = b.answer === "ge" && !vowelTeam && LONG[b.before] !== undefined;
       return { promptJa: "＿ に はいる つづりは どれ？", display: b.display, choices: pick(CH_CHOICES[b.answer]), answer: b.answer,
         explanationJa: short
-          ? `${item.text} は「${b.answer}」。みじかい ぼいん（${b.before}）の すぐ あとの「${sound}」は ${b.answer} と かく ことが おおいよ。`
+          ? `${item.text} は「${b.answer}」。みじかい ${b.before} の おとの すぐ あとの「${sound}」は ${b.answer} と かく ことが おおいよ。`
           : magicE
-            ? `${item.text} は「${b.answer}」。${b.before} は おわりの e で ながく「${LONG[b.before]}」と よむ おと。みじかい ぼいんの すぐ あと では ないので ${b.answer} と かくよ。`
-            : `${item.text} は「${b.answer}」。みじかい ぼいんの すぐ あと では ない（${vowelTeam || b.before} の あと）ので ${b.answer} と かくよ。` };
+            ? `${item.text} は「${b.answer}」。${b.before} は おわりの e で ながく「${LONG[b.before]}」と よむ おと。みじかい a・e・i・o・u の おとの すぐ あと では ないので ${b.answer} と かくよ。`
+            : `${item.text} は「${b.answer}」。みじかい a・e・i・o・u の おとの すぐ あと では ない（${vowelTeam || b.before} の あと）ので ${b.answer} と かくよ。` };
     }
   }
   return null;

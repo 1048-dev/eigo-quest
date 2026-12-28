@@ -357,7 +357,7 @@ export function w10Question(item: LearningItemDef, rng: () => number): Pick<Ques
       return { promptJa: "おわりの y は どの つづりと おなじ おと？", display: item.text, choices: pick([answer, other, ...fill]), answer,
         explanationJa: ys === "イー"
           ? `${item.text} の おわりの y は「イー」（ee と おなじ おと）。2つ いじょうの まとまりの ことばの おわりの y は「イー」が おおいよ。`
-          : `${item.text} の おわりの y は「アイ」（igh と おなじ おと）。ほかに ぼいんの ない みじかい ことばの y は「アイ」だよ。` };
+          : `${item.text} の おわりの y は「アイ」（igh と おなじ おと）。ほかに a・e・i・o・u の ない みじかい ことばの y は「アイ」だよ。` };
     }
     if (f === "-le") {
       if (!w.endsWith("le")) continue;
