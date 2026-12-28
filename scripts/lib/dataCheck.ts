@@ -23,7 +23,7 @@ import { gradeLocally, normalizeInput } from "../../src/lib/grading/localGrader"
 import { offlineTestSubmit } from "../../src/lib/offline/tests";
 import { buildTeacherTimeline } from "../../src/lib/teacher/timeline";
 import { TEACHER_MIN_MS, TEACHER_TIMELINE_MAX_MS, lessonSlideVocabulary, spokenInSegment } from "../../src/lib/teacher/timing";
-import { unspokenItems } from "../../src/lib/teacher/listenFirst";
+import { isUnreadableItem, unspokenItems } from "../../src/lib/teacher/listenFirst";
 import { RECAP_TIMING, buildRecapScript, introducedCharacter, recapSpeakerIssues } from "../../src/lib/recap/script";
 import { simulateConversation } from "../../src/lib/conversation/simulate";
 import {
@@ -372,7 +372,8 @@ export function teacherProblems(lesson: LessonDef): { problems: string[]; ms: nu
     for (const x of [s.say, s.subtitleJa, s.subtitleEn, s.slide.title, ...s.slide.items]) if (TEMPLATE_BUG.test(x)) out.push(`${at}: 「${x}」`);
     for (const it of s.slide.items) if (!vocab.has(norm(it)) && !spokenInSegment(it, s.say, s.kind)) out.push(`${at}: スライドの「${it}」が レッスンに ない`);
     // run15: 黒板の 英語は かならず 声で きこえる
-    for (const it of unspokenItems(s)) out.push(`${at}: 黒板の「${it}」が 声で きこえない`);
+    // ループ 225: 声で 読むと こわれる わく（I like ～s.・～, please.・日本語・（ ））は わざと 読まない
+    for (const it of unspokenItems(s).filter((x) => !isUnreadableItem(x))) out.push(`${at}: 黒板の「${it}」が 声で きこえない`);
   }
   if (t !== tl.totalMs) out.push(`${where}: 合計 ${tl.totalMs} ≠ ${t}`);
   return { problems: out, ms: tl.totalMs, source: tl.source };
