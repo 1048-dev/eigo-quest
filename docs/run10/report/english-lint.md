@@ -2,7 +2,7 @@
 
 - 日付: 2026-12-28
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
-- しらべた 文字列: 199826（1761 ユニット）
+- しらべた 文字列: 199823（1761 ユニット）
 - 結果: **error 0 / warn 531 / info 715**
 
 ルールの いみは docs/english-style-guide.md §11。
@@ -828,7 +828,7 @@
 - **warn** punctuation `teacher.segments[7].subtitleEn` — "…" → "..."  
   > Riko says, Which word is important? YOUR is important. Kiko asks, So whose cake did you eat? Birimo says, I ate MY cake! But… I ate the LAS…
 - **warn** punctuation `teacher.segments[7].slide.items[2]` — "…" → "..."  
-  > I ate MY cake! The strawberry one. But… I ate the LAST cookie, too.
+  > I ate MY cake! But… I ate the LAST cookie, too.
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0769 — Stage Directions
