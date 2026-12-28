@@ -76,7 +76,7 @@ export const OPS = [
   [859,"teacher.segments.7.subtitleJa","つぎに わたしが ビリモに「ふねには どうして 灯台が","それから わたし「つぎの カード。ビリモ、ふねには どうして とうだいが"],
   [624,"teacher.segments.6.say","asked where I live","asked for my address"],
   [624,"teacher.segments.6.subtitleEn","asked where I live","asked for my address"],
-  [624,"teacher.segments.6.subtitleJa","ぼくが どこに すんでいるか きいてきたよ","じゅうしょを きいてきたよ"],
+  [624,"teacher.segments.6.subtitleJa","ぼくが どこに すんでいるか きいてきたよ","おうちの ばしょを きいてきたよ"],
   [624,"teacher.segments.8.say","So Birimo comes to me. I say,","So Birimo comes to me and says, OK. Ms. Emma, can I talk to you? This message feels strange. I say,"],
   [624,"teacher.segments.8.subtitleEn","So Birimo comes to me. I say,","So Birimo comes to me and says, OK. Ms. Emma, can I talk to you? This message feels strange. I say,"],
   [624,"teacher.segments.8.subtitleJa","それで ビリモは わたしの ところへ。","それで ビリモが わたしの ところへ きて「わかった。エマせんせい、はなしても いい？ この メッセージ、なんだか へんなんだ。」"],
