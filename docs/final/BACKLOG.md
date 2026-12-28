@@ -2,6 +2,29 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 225（2026-12-28）— **あたらしい みかた: 声が ほんとうに 読む 文（ElevenLabs に おくる さいごの 文 86,741）→ 発音記号の のこり（d.・kw.・j r.）271・こわれた わく（I like s.・, please.・6 10.）163・英語の あいだの 。、が きえる 103 を なおした（src・声 536 文・約 29,900 クレジット）**
+
+owner-notes: あたらしい もの なし。PLAN の あたらしい Update は なし。C: の あき 約 3.1 GB。きまりは `.tmp/qa225-rules.md`（qa224 の コピー）。QA: サブエージェント 1 つ（前景）A = **声が ほんとうに 読む 文**（`.tmp/qa225a`・ほんものの allTtsJobs で 86,741 文 4.42M 文字を スキャン・listen-first が 文の おわりに たす 黒板の ことば 5,302 セグメントを しらべた）＋ わたし（ループ 224 の #5 の S3 を した）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | 先生の 文の おわりに 発音記号の のこりを 1 文字ずつ 読む（L22「jet は ジェットき。 d.」・L29「kw.」・L574「Pure. j r.」・L156「a.」）。listen-first が 黒板の /dʒ/ を たし、itemSpeech が IPA の 字を けす ため（271 セグメント） | listenFirst.ts isSpoken | 高 | なおした（発音記号は 読む ものに しない）→ 声 271 文・14,756 クレジット |
+| 2 | わくの 文を こわれた 英語で 読む:「I like s.」「It's used for ing.」「, please.」（L10・L16・L33・L254・L304〜320・L414〜439 ほか） | listenFirst.ts applyListenFirst | 高 | なおした（isUnreadableItem: ～ が ことばに くっつく・～ で はじまる わくは たさない） |
+| 3 | 日本語や（ ）の 説明の ある 黒板を 読む:「Let's count. 6 10.」(L9)・「We have in ( ).」(L223)・「(spring summer fall winter)」(L56・L137)・「hands (of a clock)」(L747) | listenFirst.ts | 中 | なおした（#2 と おなじ。#2＋#3 で 163 文） |
+| 4 | 英語と 英語の あいだの「。」「、」が きえて 間なしに 読む:「shop Shop!」(L93)・「body Body!」(L94)・「on in under」(L50)・「tired sleepy hot」(L70)・「ck ng nk」(L85) | timeline.ts speechUnits | 中 | なおした（foldPunctuation: 「。」→「.」・「、」→「,」）103 文。#2〜#4 で 声 265 文・15,148 クレジット |
+| 5 | 数を 2 回 読む（ことばと 数字）:「The water is twenty degrees. … The water is 20 degrees.」(L664)・年号 L906〜930・L991／L994「two oh five」と おしえた あとに「Flight 205」 | listenFirst.ts isSpoken | 中 | のこした（`.tmp/qa225a/ops-N.mjs`・143 文・約 8,800 クレジット。ちがう 数を おなじと みる おそれ が すこし。L991 は ElevenLabs が 205 を どう 読むか きいて から） |
+| 6 | さようならの あとに 黒板の ことばを 読む（「…See you! cat. dog. rabbit.」1,087 文） | wrap の listen-first | 低 | のこした（156k 文字。ふくしゅうに なる ので こわれて は いない） |
+| 7 | ほかの わくの きれはし（「Hello. I'm.」「It's a.」「First,. Second,.」607 文） | listenFirst.ts | 低 | のこした（75k 文字） |
+| 8 | phonics の つづりの しるしを 読む（kn.・wr.・mb.・tch.・ph.・-st.・-nd.・a_e.・'ll.）527 文 | 声 | 低 | のこした（ElevenLabs が どう 読むか きいて から・61k 文字） |
+| 9 | 強勢の 大文字（PHO.・TRIC.・MAG.・O, SA, ka L671〜694）が 1 文字ずつ 読まれる かも（約 10） | 声 | 低 | のこした（きいて から） |
+| 10 | しつもんと こたえの 黒板の こたえ だけ ない とき、しつもんごと もういちど 読む（L1034・L1056・L1075・L1187） | listenFirst.ts | 低 | のこした（#7 と いっしょの 大きな かえかた） |
+
+きめた こと:
+- data-check・tests/listen-first の「黒板の 英語は かならず 声で きこえる」は isUnreadableItem の わくを のぞく（わざと 読まない）。
+- クレジット（記録）: 92,087 → 62,183（つかった 29,904）。`--reserve 20000`。
+
+のこした（つぎの こうほ）: #5（ops-N）・#8（きいて から）・/lesson の bundle 229/230 kB。
+
 ## ループ 224（2026-12-28）— **あたらしい みかた: マイクで ほんとうに「いえた」に なるか（29,474 めあて）→ phonics の めあてが「sh.」「-nd.」「/dʒ/」「geo.」の ような おとの しるしで、ただしく いっても「もういちど」に なる 511 か所を なおした（src・声 なし）**
 
 owner-notes: あたらしい もの なし。PLAN の あたらしい Update は なし。C: の あき 約 3.2 GB。きまりは `.tmp/qa224-rules.md`（qa223 の コピー）。QA: サブエージェント 1 つ（前景）A = **マイクで いえるか**（`.tmp/qa224a`・ほんものの speakTargetOf／buildLessonFlow ＋ cspell の 英語の じしょで「ブラウザの 認識が 書かない ことば」を おとして matchSpeechAny）＋ わたし（`.tmp/qa224`: 「Repeat after me」で 先生が 黒板の 一部 だけ いう・How are you の こたえ・ブラウザで マイク）。
