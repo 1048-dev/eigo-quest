@@ -144,6 +144,10 @@ function spokenEnglish(seg: TeacherSegment): string {
   return ` ${parts.map(normKey).join(" ")} `;
 }
 
+/** ループ 226: かずの 書きかたの ちがい（20 ↔ twenty・205 ↔ two oh five・5th ↔ fifth）を そろえる（くらべる 形の 中だけ） */
+const NUM_WORDS = /\b(?:zero|oh|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|twelfth|twentieth|thirtieth|hundredth|thousandth)\b/g;
+const numKey = (k: string) => ` ${k} `.replace(/\d+(?:st|nd|rd|th)?/g, " # ").replace(NUM_WORDS, "#").replace(/#(?:\s+#)+/g, "#").replace(/\s+/g, " ");
+
 /** 黒板の ことばが 声で きこえるか（～ の ある ものは ～ の 前後が それぞれ きこえるか） */
 export function isSpoken(seg: TeacherSegment, item: string): boolean {
   // ループ 225: 発音記号（/dʒ/・/jʊr/）は 読みあげない（まえは 文の おわりに「d.」「j r.」と 1 文字ずつ 読んで いた）
@@ -153,7 +157,7 @@ export function isSpoken(seg: TeacherSegment, item: string): boolean {
     .split(/[～〜]|＿+|_{2,}|[―—]/)
     .map(normKey)
     .filter((p) => LATIN.test(p))
-    .every((p) => said.includes(` ${p} `));
+    .every((p) => (/\d/.test(p) ? numKey(said).includes(numKey(p)) : said.includes(` ${p} `)));
 }
 
 /** 声で きこえない 黒板の ことば */
