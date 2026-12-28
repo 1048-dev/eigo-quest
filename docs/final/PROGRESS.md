@@ -6486,3 +6486,37 @@ owner-notes: 「(no new notes yet)」→ する ことは なし。PLAN の あ�
 
 ### ほか
 - サーバー: check:all の サーバーと 確認用 DB は それぞれ じぶんで とまった（ポート 3100・3000・5544 に のこり なし）。
+
+
+## 改善ループ 219（2026-12-28）— owner-notes「ElevenLabs の クレジットが もどった（12/25）」→ 声が かわる なおしを ぜんぶ あてて 声を つくった（ループ 211 の OPS_LATER 257 ＋ VOICE-LATER 56・125 文・6,772 クレジット・音声 1200/1200）＋ check:all いっかいで PASS → deploy:lean → verify:prod 75/75（本番 = ループ 219）
+
+owner-notes: **あたらしい 1 つ「2026-12-25 ElevenLabs credits renewed」→ した**（1. API で のこりを 見る 2. OPS_LATER と まって いた 声の なおし → tts:generate --reserve 20000 → 監査 → check:all → デプロイ → verify）。PLAN の あたらしい Update は なし。C: の あき 3.5〜3.8 GB・あき メモリ 0.6〜1.7 GB。
+
+### クレジット（owner-notes の 1）
+- `GET /v1/user/subscription` は 401「missing the permission user_read」（キーは 声を つくる 権限 だけ・まえと おなじ）→ **ほんとうの 数字は API で とれない**（キーは 表示して いない・`.tmp/sub219.mjs`）。
+- かわりに 3 もじの ためし（クレジット 1）→ とおった・同時実行数 15（Scale）。ループ 211 の「のこり 28」は ふるい。
+- `npm run tts:generate -- --quota-used 0 --quota-limit 100000 --reserve 20000`（ほんとうの プランより 小さい あんぜんな 上限。たりなければ ElevenLabs が とめる）→ **125 文 ぜんぶ できた・つかった クレジット 6,772（character-cost の 合計）**。記録の 計算の のこりは 93,228（小さめの 見つもり。ほんとうは もっと 多い はず）。
+
+### QA と 上位 10（BACKLOG の ループ 219）
+- ループ 212〜218 の VOICE-LATER メモ（`.tmp/qa212b`〜`qa218b` の notes・BACKLOG）を サブエージェント 1 つ（前景）で ops に → `.tmp/qa219v/ops.mjs`（いまの 文で ぜんぶ たしかめた 56/56・1・2年に 漢字 0・英語に かな 0）。
+- 上位 10: OPS_LATER 257・L・t の「はの うら」→ はぐき（声の 日本語 9 レッスン）・L395／L401 some・L376 short vowel・L771 コーラ・黒板と 声 4（L1182・L1042・L1026・L1104）・subtitleEn の こたえ 3（L413・L992・L994）・L310 ロールプレイ（キコ）・talk.json の キャラ（キコ = かしゅ・リコ = せんせい／パンダ・ハル = ラーメン）。
+
+### なおした こと
+- `scripts/loop219-content.mjs`（OPS_LATER を loop211 から import ＋ VOICE_OPS 34・RP_OPS 1・FILE_OPS 21・`.tmp/build219.mjs` で はりこみ）→ **313 かえた**（2かいめは 0）。roleplay:merge 11・stickers:index・curriculum:index・phrasebook:doc。
+- 声: 125 文 つくった → `loop24-voice-audit` よめない 0・`.tmp/miss211.ts` 声が ない 文は まえと おなじ 70（ふるい 会話の かけら）。**音声が そろった レッスン 1200 / 1200**。
+- まえの スクリプト（loop164・180・182 の まるごと 文・loop214 の talk.json）を いまの 文に そろえた（`.tmp/fixold219.mjs`・`.tmp/dry219.mjs` で ぜんぶ dry 0）。`tests/loop211` の OPS_LATER テストを「まだ あてて いない」→「あてた」に。
+- tests: `tests/loop219.test.ts`（6）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt219.mjs`・forks）: 1かいめ shard 1 で「もう いちど うごかしても 0」の 5 こ FAIL（上の まえの スクリプト）→ なおして その 10 ファイル 98 こ PASS・shard 2〜4 は 1かいめで PASS（334 ファイル）。
+- **check:all**（`--skip tsc,vitest`・74m56s・ログ `.tmp/checkall219.log`）: **12 ステップ いっかいで ぜんぶ PASS**（data・render 問題 0・smoke-offline 125/125・E2E 40/40 345 OK / 0 NG・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 228/230 kB）。
+- **デプロイ**: `npx vercel whoami` → `deploy:lean -- --compare`（おなじ 1429・ちがう 65・わたしだけ 8）→ `deploy:lean`（73 こ・8.6 分・dpl_78N7rXVSEfViJofVX7ogynihHt7S）→ **verify:prod 75/75 OK**（1かいめで・本番の manifest 90,836 文 ＝ 手元と おなじ）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 219。
+- いまは 声を かえる なおしも できる（`tts:generate -- --reserve 20000` → `loop24-voice-audit` → `.tmp/miss211.ts`）。
+- ステージ4 y4-r04 の「hesitate／refuse」が レッスンに でない。L771 ロールプレイの キコ「busy」。ことばカードの ja と 月の ワークブック（静的 PDF）。`public/samples/report-sample.pdf` の ふるい アプリ名。
+- ブラウザで まだ 見て いない: ループ 201〜203 の「Your turn」の マイク（L487 s17・L122・L63・L574／L608）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
