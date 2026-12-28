@@ -74,7 +74,7 @@ export const OPS_RANDOM = [
   [86,"teacher.segments.6.say","I like chocolate. I don't like spiders! Ha ha!","Riko says, I like chocolate. I don't like spiders! Haru says, Ha ha!"],
   [86,"teacher.segments.6.subtitleEn","I like chocolate. I don't like spiders! / Ha ha!","Riko says, I like chocolate. I don't like spiders! / Haru says, Ha ha!"],
   [1089,"teacher.segments.17.slide.items",null,["Splash! I jumped into the pool."]],
-  [739,"teacher.segments.17.slide.items",null,["It's white.","It's round."]],
+  [739,"teacher.segments.17.slide.items",null,["It's ～."]],
 ];
 
 /** あたらしい みかた: 先生の 英語が 学年に むずかしすぎないか（1〜3年の むずかしい ことば 14） */

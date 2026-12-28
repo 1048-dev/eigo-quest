@@ -143,6 +143,7 @@ export function unspokenItems(seg: TeacherSegment): string[] {
 export function speakTargetOf(seg: ListenSegment): string | undefined {
   if (seg.focus) return isSpeakableItem(seg.focus.en) ? itemSpeech(seg.focus.en) || undefined : undefined;
   if (!seg.pauseMs || seg.pauseMs <= 0 || seg.kind === "tpr" || seg.kind === "check") return undefined;
+  if (isOwnAnswerTurn(seg)) return undefined;
   const items = (seg.slide?.items ?? []).filter(isSpeakableItem).slice(0, 3).map(itemSpeech).filter((s) => LATIN.test(s));
   if (items.length > 0) return items.map(withStop).join(" ");
   const sub = itemSpeech(seg.subtitleEn ?? "");
@@ -158,7 +159,8 @@ export function speakTargetOf(seg: ListenSegment): string | undefined {
  */
 export function speakAltsOf(seg: ListenSegment): string[] | undefined {
   // ループ 202: phonics の「Your turn!」は「ぜんぶ よもう」（shut, shin, shot）→ えらぶ こたえに しない（repeat だけ）
-  if (seg.focus || seg.kind !== "repeat" || !/\byour turn\b/i.test(`${seg.say} ${seg.subtitleEn ?? ""}`)) return undefined;
+  // ループ 223: 1・2年の「あなたの ばん」も おなじ（I'm fine. ／ I'm great! の どちらか）
+  if (seg.focus || seg.kind !== "repeat" || !CHILD_TURN.test(`${seg.say} ${seg.subtitleEn ?? ""}`)) return undefined;
   if (!speakTargetOf(seg)) return undefined;
   const items = (seg.slide?.items ?? []).filter(isSpeakableItem).slice(0, 3).map(itemSpeech).filter((s) => LATIN.test(s));
   if (items.length < 2) return undefined;
@@ -170,6 +172,36 @@ export function speakAltsOf(seg: ListenSegment): string[] | undefined {
   const answers = items.filter((s) => !/\?\s*$/.test(s));
   const pool = !asks && answers.length > 0 && answers.length < items.length ? answers : items;
   return pool.map(withStop);
+}
+
+/** 子どもの ばん（Your turn・あなたの ばん） */
+const CHILD_TURN = /\byour turn\b|あなたの\s*ばん/i;
+/** ループ 223 B: 先生が「じぶんの 文で」と いう ことば */
+const OWN_ANSWER = /\b(say yours|tell me yours|(make|use|say|give|ask|in) (it )?your own|you choose|you decide|(say it|answer|finish it) your way|make (it|one|them) up|make up (a|an|your)|change it\b|change the \w+|change one word|about yourself|real or made up|doesn't have to be true)\b|ほんとう ?(の ことで|で) なくても/i;
+/** ～ の わく（I like ～.）＝ 子どもが じぶんの ことばを 入れる */
+const isFrameItem = (t: string) => LATIN.test(t) && /[～〜]|＿|__/.test(t);
+/** 子どもが たずねる 場面（Ask your friend…）。先生じしんの「I'll ask」「Let me ask」は のぞく（ループ 203〜205 と おなじ） */
+const CHILD_ASKS = /(?<!\b(?:I['’]ll|I will|let me|(?<!\b(?:can|may|could)\s+)I)\s+)\bask\b/i;
+
+/**
+ * ループ 223: 子どもの ばん（repeat）で 黒板に ～ の わく（I like ～.）が あり、ほかの 英語が 先生の しつもん（What do you like?）・
+ * わくに 入れる ことば 1つ（spider・bread）・なにも ない とき、子どもは わくに じぶんの こたえを 入れて いう。まえは マイクの めあてが
+ * 先生の しつもん・字幕の「Your turn! I want...」・字幕の れいぶん（It can jump.）・ことば 1つ に なり、ほんとうの こたえ（I like dogs.・
+ * I see a spider.）で「もういちど」だった（81 か所）→ きまった めあては なし（～ の ある 文と おなじ まち時間）。
+ * 子どもが たずねる 場面（Then ask me, What about you?）は しつもんを めあてに のこす。
+ */
+function isOwnAnswerTurn(seg: ListenSegment): boolean {
+  if (seg.kind !== "repeat") return false;
+  const text = `${seg.say} ${seg.subtitleEn ?? ""}`;
+  const board = seg.slide?.items ?? [];
+  if (!CHILD_TURN.test(text)) return false;
+  // ループ 223 B:「Make your own!」「Say yours!」「You choose!」で 黒板の 文が 1つ（えらぶ こたえ では ない）→ 子どもの 文は 黒板と ちがって よい。
+  // まえは 黒板の れいぶん（An oasis is a place where water comes out.）だけが めあてで、先生の れい（A library is a place where I read.）を
+  // まねしても「もういちど」だった（グレード 3〜6 で 約 75）
+  if (OWN_ANSWER.test(text) && board.filter(isSpeakableItem).length < 2) return true;
+  if (!board.some(isFrameItem)) return false;
+  const asks = CHILD_ASKS.test(text);
+  return board.filter(isSpeakableItem).every((t) => wordCount(t) <= 1 || (/\?\s*$/.test(t) && !asks));
 }
 
 const INTRO_KINDS =new Set<TeacherSegment["kind"]>(["words", "tpr", "expressions"]);

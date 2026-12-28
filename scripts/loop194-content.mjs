@@ -38,7 +38,7 @@ export const OPS_LEFTOVER = [
   [774,"teacher.segments.16.slide.items",null,["In the end, they danced together!"]],
   [775,"teacher.segments.16.slide.items",null,["My favorite part was the song!"]],
   [776,"teacher.segments.16.slide.items",null,["Next time, we should speak louder!"]],
-  [779,"teacher.segments.16.slide.items",null,["I enjoy drawing!"]],
+  [779,"teacher.segments.16.slide.items",null,["I enjoy ～."]],
   [780,"teacher.segments.16.slide.items",null,["Thank you for watching my dance!"]],
   [794,"teacher.segments.17.slide.items",null,["We've been here for three minutes!"]],
   [799,"teacher.segments.17.slide.items",null,["You should drink warm milk before bed!"]],
