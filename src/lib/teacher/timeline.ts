@@ -170,9 +170,28 @@ function sentences(text: string, lang: SpeechLang): string[] {
   return merged;
 }
 
+/**
+ * ループ 225: 英語の あとの「。」「、」だけの かたまり（ぜんぶ shop。Shop!・a、b、c）が 英語と 英語の あいだに ある ときは 英語の 区切り（. ,）に する。
+ * まえは 記号だけの かたまりを すてて いたので、声では「shop Shop!」と 間なしで つづけて 読んで いた
+ */
+function foldPunctuation(chunks: { lang: SpeechLang; text: string }[]): { lang: SpeechLang; text: string }[] {
+  const out: { lang: SpeechLang; text: string }[] = [];
+  for (const [i, c] of chunks.entries()) {
+    const prev = out[out.length - 1];
+    if (prev?.lang === "en" && c.lang === "ja" && /^[。、！？\s]+$/.test(c.text) && chunks[i + 1]?.lang === "en") {
+      const p = c.text.trim()[0] === "、" ? "," : c.text.trim()[0] === "！" ? "!" : c.text.trim()[0] === "？" ? "?" : ".";
+      if (!/[.,!?]$/.test(prev.text)) prev.text += p;
+      continue;
+    }
+    if (prev && prev.lang === c.lang) prev.text = `${prev.text} ${c.text}`;
+    else out.push({ ...c });
+  }
+  return out;
+}
+
 /** セグメントの say を 読み上げの 単位に する */
 export function speechUnits(say: string, lang: TeacherSegment["lang"]): SpeechUnit[] {
-  const chunks = lang === "en" && !JA.test(say) ? [{ lang: "en" as const, text: say }] : splitByLanguage(say);
+  const chunks = lang === "en" && !JA.test(say) ? [{ lang: "en" as const, text: say }] : foldPunctuation(splitByLanguage(say));
   const out: SpeechUnit[] = [];
   for (const c of chunks) {
     for (const s of sentences(c.text, c.lang)) {

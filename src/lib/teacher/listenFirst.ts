@@ -146,7 +146,8 @@ function spokenEnglish(seg: TeacherSegment): string {
 
 /** 黒板の ことばが 声で きこえるか（～ の ある ものは ～ の 前後が それぞれ きこえるか） */
 export function isSpoken(seg: TeacherSegment, item: string): boolean {
-  if (!LATIN.test(item)) return true;
+  // ループ 225: 発音記号（/dʒ/・/jʊr/）は 読みあげない（まえは 文の おわりに「d.」「j r.」と 1 文字ずつ 読んで いた）
+  if (!LATIN.test(item) || isPhonemeNotation(item)) return true;
   const said = spokenEnglish(seg);
   return item
     .split(/[～〜]|＿+|_{2,}|[―—]/)
@@ -245,6 +246,9 @@ function isOwnAnswerTurn(seg: ListenSegment): boolean {
 }
 
 const INTRO_KINDS =new Set<TeacherSegment["kind"]>(["words", "tpr", "expressions"]);
+/** ループ 225: 声で 読むと こわれた 英語に なる 黒板の ことば（～s・～ing・～ で はじまる・日本語・（ ）の 説明） */
+const BROKEN_TAIL = /[～〜][A-Za-z]|^\s*[～〜]|[()（）]|[ぁ-んァ-ヶ一-龯]/;
+export const isUnreadableItem = (item: string): boolean => BROKEN_TAIL.test(item);
 /** 1 つの セグメントの 前に つける listen-first の 数の 上限（授業が ながく なりすぎない ように） */
 const MAX_INTRO_PER_SEGMENT = 3;
 /** 表現（会話の 文）を 2 回 きく のは みじかい 文だけ（ながい 文は 場面の 中で きく） */
@@ -288,7 +292,10 @@ export function applyListenFirst(segs: TeacherSegment[], lesson: TimelineLesson,
       if (seg.kind === "greet") {
         next = { ...next, slide: { ...next.slide!, items: slideItems.filter((it) => !missing.includes(it)) } };
       } else {
-        const extra = missing.map((it) => withStop(itemSpeech(it))).filter((s) => LATIN.test(s)).join(" ");
+        // ループ 225: ～ が ことばに くっついた わく（I like ～s.・It's used for ～ing.）・～ で はじまる わく（～, please.）・
+        // 日本語や（ ）の 説明が ある もの（かず 6〜10・(つき)・(of a clock)）は 読まない。まえは「I like s.」「It's used for ing.」
+        // 「, please.」「Let's count. 6 10.」「We have in ( ).」と こわれた 英語を 読んで いた
+        const extra = missing.filter((it) => !BROKEN_TAIL.test(it)).map((it) => withStop(itemSpeech(it))).filter((s) => LATIN.test(s)).join(" ");
         if (extra) next = { ...next, lang: next.lang === "ja" ? "mix" : next.lang, say: `${next.say.trim()} ${extra}` };
       }
     }
