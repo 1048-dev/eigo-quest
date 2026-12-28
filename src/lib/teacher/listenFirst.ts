@@ -212,7 +212,7 @@ export function speakAltsOf(seg: ListenSegment): string[] | undefined {
 
 /** ループ 224: 「I'm good.」の ような きもちの こたえ（1 ことば）と、子どもが よく いう きもちの こたえ */
 const FEELING_ANSWER = /^I['’]m [a-z-]+[.!]?$/i;
-const FEELINGS = ["I'm fine.", "I'm good.", "I'm great.", "I'm happy.", "I'm OK.", "I'm so-so.", "I'm sleepy.", "I'm hungry.", "I'm tired.", "I'm sad.", "I'm excited."];
+const FEELINGS = ["I'm fine.", "I'm good.", "I'm great.", "I'm happy.", "I'm OK.", "I'm sleepy.", "I'm hungry.", "I'm tired.", "I'm sad.", "I'm excited."];
 
 /** 子どもの ばん（Your turn・あなたの ばん） */
 const CHILD_TURN = /\byour turn\b|あなたの\s*ばん/i;
