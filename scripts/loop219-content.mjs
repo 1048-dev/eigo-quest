@@ -96,7 +96,7 @@ export const VOICE_OPS = [
   // --- 黒板を 先生の 声に あわせる ---
   [1182, "teacher.segments.9.slide.items", null, ["erupt", "interrupt"]],
   [1042, "teacher.segments.8.slide.items", null, [
-    "Great! And how about using reusable bags, too?",
+    "How about using reusable bags, too?", // ループ 228: 先生が いう ぶん だけ（「Great! And」を 2 回 読まない）
     "That's a good idea, because they last a long time.",
   ]],
   [1026, "teacher.segments.7.slide.items", null, [

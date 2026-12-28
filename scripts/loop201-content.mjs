@@ -66,7 +66,7 @@ export const OPS_RANDOM = [
   [418,"teacher.segments.18.subtitleJa","B「I washes the strawberries.」","B「I washed the strawberries.」"],
   [418,"teacher.segments.18.slide.items",null,["Wash the strawberries.","I washed the strawberries."]],
   [427,"teacher.segments.6.slide.items",null,["Where is the rabbit?","Shh! The rabbit is behind the rock.","Now it's running! It's in front of the rock!"]],
-  [427,"teacher.segments.17.slide.items",null,["My bear is behind the sofa.","in front of ～","next to ～"]],
+  [427,"teacher.segments.17.slide.items",null,["My ～ is behind the ～."]], // ループ 228: じぶんの 文で マイクが とおる わく
   [427,"teacher.segments.20.slide.items",null,["The rabbit is behind the rock.","in front of ～","next to ～","running"]],
   [252,"teacher.segments.18.slide.items",null,["I want to see the pyramids.","Why do you want to go to Egypt?","What do you want to eat?"]],
   [252,"teacher.segments.19.slide.items",null,["Why do you want to go to Egypt?"]],

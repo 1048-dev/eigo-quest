@@ -433,7 +433,7 @@
               "title": "Talk",
               "items": [
                 "Look through the porthole! The water is getting darker and darker.",
-                "Wait, really? So there's no sunlight at all down here?",
+                "So there's no sunlight at all down here?",
                 "This is the place where light never reaches."
               ],
               "emoji": "👀"
@@ -4937,7 +4937,7 @@
               "title": "Talk",
               "items": [
                 "Do they stay up there? ― No. According to the book, they go back down during the day.",
-                "Ha ha! According to my tummy, it's time for us to eat, too!"
+                "According to my tummy, it's time for us to eat, too!"
               ],
               "emoji": "🌙"
             }
@@ -5048,9 +5048,9 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "I found it in a book called Lights of the Deep.",
-            "subtitleJa": "「『しんかいの ひかり』という 本で 見つけたよ。」",
-            "subtitleEn": "I found it in a book called Lights of the Deep.",
+            "say": "Where did you find that? I found it in a book called Lights of the Deep.",
+            "subtitleJa": "「それ、どこで 見つけたの？ ― 『しんかいの ひかり』という 本で 見つけたよ。」",
+            "subtitleEn": "Where did you find that? I found it in a book called Lights of the Deep.",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
@@ -17516,8 +17516,8 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "Look at this photo. There's a plastic bag at the bottom of the trench!",
-                "No way! How did it get all the way down there?"
+                "There's a plastic bag at the bottom of the trench!",
+                "How did it get all the way down there?"
               ],
               "emoji": "📷"
             }
@@ -17548,7 +17548,7 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "I agree. But the deep sea is so far away. What can kids do?",
+                "But the deep sea is so far away. What can kids do?",
                 "What can kids do? ― We can use less plastic and bring our own bottles."
               ],
               "emoji": "🧴"
@@ -17596,9 +17596,10 @@
             "slide": {
               "title": "Sounds",
               "items": [
-                "If you take notes, you can remember more",
+                "evidence",
                 "zoology",
-                "200 meters"
+                "200 meters",
+                "If you take notes, you can remember more"
               ],
               "emoji": "📝"
             },
