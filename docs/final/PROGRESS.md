@@ -6554,3 +6554,34 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+
+## 改善ループ 221（2026-12-28）— あたらしい みかた「としょかんの 英語」「先生の 英語の 文法」→ 7 なおし・声 7 文（348 クレジット）＋ vitest の きょうそうを しらべた ＋ check:all いっかいで PASS → deploy:lean → verify:prod 75/75（本番 = ループ 221）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 3.3 GB。
+
+### QA と 上位 10（BACKLOG の ループ 221）
+- きまりは `.tmp/qa221-rules.md`（qa220 の コピー・声も かえて よい）。サブエージェント 2 つ（前景）:
+  - A = **としょかんの 英語**（おはなし 100・チャンツ 28 を ぜんぶ・機械スキャン ＋ 数／名前／つながり）→ まちがい 1（s3-07）（`.tmp/qa221a`）
+  - B = **先生の 英語の 文法**（5 スキャン ＋ seed 221 の 100 レッスン 手で）→ 文法 0・しぜんで ない 2・文中の 大文字 4（`.tmp/qa221b`）
+- 上位 10: s3-07 ハルの まめ・L466 s0・L618 s1・L381 s11／s12・L383 s11・L390 s12・vitest の きょうそう（しらべた）・まがった “ ” 261（のこした）・チャンツの ちかい 韻 2（のこした）。
+
+### なおした こと
+- `scripts/loop221-content.mjs`（OPS 16・FILE_OPS 2・`.tmp/gen221.mjs` で つくった）→ 18 かえた（2かいめ 0）。`.tmp/dryall215.mjs` で まえの スクリプト 66 こ ぜんぶ 0。
+- docs/phrasebook.md を つくりなおし（L618 の めあて・vitest shard 4 で おちた）。
+- 声: `tts:generate -- --reserve 20000` → 7 文・348 クレジット（記録の のこり 92,389）→ `loop24-voice-audit` よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+- tests: `tests/loop221.test.ts`（5）。
+- vitest の きょうそう（BACKLOG 220 #10）: テストが ないようを 書く ところを さがした（`.tmp/race221.mjs`）→ なし（`--dry` なしで うごく のは loop156 だけで `--write` が ない と 書かない・import で main が うごく スクリプト 0）。こんかいは 2 ワーカーで shard 1 も PASS。メモリ ふそくの ときの じかんぎれ と みる。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt221.mjs` forks 2 ワーカー）: shard 1〜3 PASS・shard 4 は phrasebook 1 こ → つくりなおして PASS。
+- **check:all**（`--skip tsc,vitest`・71m21s・`.tmp/checkall221.log`）: **12 ステップ いっかいで ぜんぶ PASS**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 228/230 kB）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1434・ちがう 20・わたしだけ 3）→ `deploy:lean`（23 こ・7.6 分・dpl_4Z8FKr2s4KMnYYAWSAJ6nKUUjz2S）→ **verify:prod 75/75 OK**（1かいめで）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 221。
+- まがった “ ” の まとめ なおし（`.tmp/qa221b/hits2.tsv`・声の つくりなおしが いる）。ことばカードの ja と 月の ワークブック（静的 PDF）。
+- ブラウザで まだ 見て いない: ループ 201〜203 の「Your turn」の マイク（L487 s17・L122・L63・L574／L608）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
