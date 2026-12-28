@@ -26,7 +26,7 @@ describe("ループ 202: Your turn の えらぶ こたえ", () => {
   });
 
   it("しつもん ＋ こたえ → こたえ だけ・ぜんぶ しつもん → そのまま", () => {
-    expect(speakAltsOf(sg("repeat", "Your turn! How are you? I'm good.", ["How are you?", "I'm good."]))).toEqual(["I'm good."]);
+    expect(speakAltsOf(sg("repeat", "Your turn! How are you? I'm good.", ["How are you?", "I'm good."]))?.slice(0, 1)).toEqual(["I'm good."]); // ループ 224: きもちの こたえも あとに たす
     expect(speakAltsOf(sg("repeat", "Your turn!", ["Yes, I do.", "No, I don't."]))).toEqual(["Yes, I do.", "No, I don't."]);
     expect(speakAltsOf(sg("repeat", "Your turn! Ask me.", ["Can you swim?", "Do you like dogs?"]))).toEqual(["Can you swim?", "Do you like dogs?"]);
   });

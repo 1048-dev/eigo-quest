@@ -27,7 +27,7 @@ describe("ループ 203: Your turn の えらぶ こたえ", () => {
       "Can you say that again?",
       "The screen froze.",
     ]);
-    expect(speakAltsOf(sg("Your turn! How are you? I'm good.", ["How are you?", "I'm good."]))).toEqual(["I'm good."]);
+    expect(speakAltsOf(sg("Your turn! How are you? I'm good.", ["How are you?", "I'm good."]))?.slice(0, 1)).toEqual(["I'm good."]); // ループ 224: きもちの こたえも あとに たす
   });
 
   it("L608 s17: Can you say that again? で いえた", () => {

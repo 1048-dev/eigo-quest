@@ -83,6 +83,33 @@ function isSpeakableItem(text: string): boolean {
   return LATIN.test(text) && !/[～〜]|＿|__/.test(text);
 }
 
+/** ループ 224: 発音記号（/dʒ/・/jʊr/・/s/）。英語の ことばでは ない（he/she の スラッシュは ちがう） */
+const PHONEME = /(?:^|\s)\/[^/\s]+\/(?=$|[\s.,!?])|[ɑæɐəɚɛɜɝɪɔʊʌθðʃʒŋːˈˌ]/;
+export const isPhonemeNotation = (text: string): boolean => PHONEME.test(text);
+/** 母音が なくても ことばとして 書かれる もの */
+const NO_VOWEL_WORDS = new Set(["mr", "mrs", "ms", "dr", "tv", "cd", "dvd", "pc", "pm", "hmm", "shh", "psst", "brr", "grr", "zzz", "mmm"]);
+/** 2 文字の ことば（phonics の 黒板でも ことば として いう） */
+const TWO_LETTER_WORDS = new Set(["am", "an", "as", "at", "be", "by", "do", "go", "he", "hi", "if", "in", "is", "it", "me", "my", "no", "of", "oh", "ok", "on", "or", "ox", "so", "to", "up", "us", "we", "ow"]);
+/** phonics の 語根（4 文字 いじょう。ことばとしては 書かれない） */
+const ROOTS = new Set(["inter", "struct", "spect", "rupt", "dict", "ject", "tele", "auto", "trans", "micro", "therm", "thermo", "scope", "phon", "ough"]);
+/**
+ * ループ 224: 黒板の「おとの しるし」— 発音記号（/dʒ/）・つづりの かたまり（sh・ck・st・str・-nd・-ure・i_e）・1 文字（s・t）・
+ * phonics の ことばの 一部（geo ← geothermal・qu ← queen・oa ← boat）。子どもが まねるのは 音で、ブラウザの 認識は これを
+ * ことばとして 書かない（「sh.」「-nd.」「s. s. sun.」は ただしく いっても「もういちど」だった。phonics の マイクの めあて 2,362 の うち 511）
+ */
+export function isSoundLabel(text: string, board: readonly string[] = [], kind?: string): boolean {
+  const t = text.trim().replace(/[.!?]+$/, "");
+  if (isPhonemeNotation(t) || /[a-z]_[a-z]/i.test(t) || /^-|-$/.test(t) || /^['’]|^n['’]t$/.test(t)) return true;
+  if (!/^[A-Za-z]+$/.test(t)) return false;
+  if (t.length === 1) return t !== "I" && t !== "A";
+  if (t === t.toLowerCase() && !/[aeiouy]/.test(t) && !NO_VOWEL_WORDS.has(t)) return true;
+  if (kind !== "phonics") return false;
+  // phonics: 2 文字の つづり（ee・oa・ai・ew・gu）と、ほかの ことばの 一部（geo・struct・rupt・inter）
+  const low = t.toLowerCase();
+  if (t === low && t.length === 2 && !TWO_LETTER_WORDS.has(t)) return true;
+  return (t.length <= 3 || ROOTS.has(low)) && board.some((o) => /^[A-Za-z]+$/.test(o.trim()) && o.trim().length >= t.length + 2 && o.trim().toLowerCase().includes(low));
+}
+
 /** まねして いう 時間（ことばが ながいほど ながく。ふつうの 子どもが 1 回 いえる くらい） */
 export function listenRepeatPause(en: string): number {
   const words = (en.match(/[A-Za-z][A-Za-z'’-]*/g) ?? []).length;
@@ -145,7 +172,11 @@ export function speakTargetOf(seg: ListenSegment): string | undefined {
   if (!seg.pauseMs || seg.pauseMs <= 0 || seg.kind === "tpr" || seg.kind === "check") return undefined;
   if (isOwnAnswerTurn(seg)) return undefined;
   const items = (seg.slide?.items ?? []).filter(isSpeakableItem).slice(0, 3).map(itemSpeech).filter((s) => LATIN.test(s));
-  if (items.length > 0) return items.map(withStop).join(" ");
+  // ループ 224: 黒板の おとの しるし（sh・-nd・/dʒ/・i_e・geo）は 認識が 書かない → めあてに しない。しるし だけ なら マイクなし（まち時間）
+  const board = (seg.slide?.items ?? []).filter(isSpeakableItem);
+  const words = board.filter((t) => !isSoundLabel(t, board, seg.kind)).slice(0, 3).map(itemSpeech).filter((s) => LATIN.test(s));
+  if (words.length > 0) return words.map(withStop).join(" ");
+  if (items.length > 0) return undefined;
   const sub = itemSpeech(seg.subtitleEn ?? "");
   if (sub && LATIN.test(sub) && !/[～〜]|＿|__/.test(seg.subtitleEn ?? "") && wordCount(sub) <= 8) return sub;
   return undefined;
@@ -170,9 +201,18 @@ export function speakAltsOf(seg: ListenSegment): string[] | undefined {
   // ループ 205: まがった ’（I’ll）も・子どもの「Can I ask…?」「May I ask…?」は 子どもが たずねる ほう
   const asks = /(?<!\b(?:I['’]ll|I will|let me|(?<!\b(?:can|may|could)\s+)I)\s+)\bask\b/i.test(`${seg.say} ${seg.subtitleEn ?? ""}`);
   const answers = items.filter((s) => !/\?\s*$/.test(s));
-  const pool = !asks && answers.length > 0 && answers.length < items.length ? answers : items;
-  return pool.map(withStop);
+  const pool = (!asks && answers.length > 0 && answers.length < items.length ? answers : items).map(withStop);
+  // ループ 224: 「How are you today?」に じぶんの きもちで こたえる ばん（L122・L3）で 黒板の れい（I'm good.）だけ だと、
+  // 学校で ならう「I'm fine.」や「I'm great.」で「もういちど」だった → よく ある きもちの こたえも いえた に する
+  if (!asks && /\bhow are you\b/i.test(`${seg.say} ${seg.subtitleEn ?? ""}`) && answers.length > 0 && answers.every((s) => FEELING_ANSWER.test(s))) {
+    return [...pool, ...FEELINGS.filter((f) => !pool.some((p) => p.toLowerCase() === f.toLowerCase()))];
+  }
+  return pool;
 }
+
+/** ループ 224: 「I'm good.」の ような きもちの こたえ（1 ことば）と、子どもが よく いう きもちの こたえ */
+const FEELING_ANSWER = /^I['’]m [a-z-]+[.!]?$/i;
+const FEELINGS = ["I'm fine.", "I'm good.", "I'm great.", "I'm happy.", "I'm OK.", "I'm so-so.", "I'm sleepy.", "I'm hungry.", "I'm tired.", "I'm sad.", "I'm excited."];
 
 /** 子どもの ばん（Your turn・あなたの ばん） */
 const CHILD_TURN = /\byour turn\b|あなたの\s*ばん/i;
