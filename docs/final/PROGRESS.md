@@ -6708,3 +6708,33 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+
+## 改善ループ 226（2026-12-29）— 数を 2 回 読まない（ループ 225 の #5・src・声 143 文）・あたらしい みかた「声の ファイルの はかった 数」→ もんだい なし・ランダム 50 レッスン → 5 ＋ check:all いっかいで PASS → deploy:lean → verify:prod 75/75 OK（本番 = ループ 226）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 2.9 GB。
+
+### QA と 上位 10（BACKLOG の ループ 226）
+- きまりは `.tmp/qa226-rules.md`（qa225 の コピー ＋ 声を かえる 文は 6,000 字 まで）。
+- わたし: 声の ファイル 86,670 の はかった 数（`.tmp/loop24/voice.json`・`.tmp/qa226/b.mjs`・`d.mjs`）→ はやさ・しずか・音われ・小さい 声 に もんだい なし。つづりの しるしで おわる 529 文も おわりの しずかな 時間は ほかと おなじ。
+- サブエージェント 2 つ（前景・いっしょに）: A = 1〜3年 25 レッスン（`.tmp/qa226a`・4）・B = 4〜6年 25 レッスン（`.tmp/qa226b`・1）。
+- 上位 10: 数を 2 回 読む 143 文・L93 Here!・L164・L526 の 2 回 読み・L76／L965 字幕・声の データ（なし）・わくの きれはし（のこした）・スピードチャレンジの くりかえし（のこした）・L1188／L691（のこした）。
+
+### なおした こと
+- src `listenFirst.ts` isSpoken: 数字の ある 黒板は 数を「#」に して くらべる（20 = twenty・205 = two oh five・3rd = third）→ 先生が もう いった 数の 文を 文の おわりに たさない（143 文）。案は `.tmp/qa225a/ops-N.mjs`。
+- `scripts/loop226-content.mjs`（7 ops）: L93 s16 黒板 → 「Here!」・L164 s8 say／字幕に Here's a bandage.・L526 s7 黒板から We're here.・L76 s6 字幕・L965 s6 字幕の 『』。`scripts/loop198-content.mjs` の L76 字幕も そろえた（dryall215: ぜんぶ 0）。
+- tests: `tests/loop226.test.ts`（5）。
+- 声: `tts:generate -- --reserve 20000` 2 かい → 143 文 8,914 ＋ 2 文 181 ＝ 9,095 クレジット（記録の のこり 62,183 → 53,088）→ `loop24-voice-audit` 86,670 よめない 0（あとの 2 文も --since で 0）・`.tmp/miss211.ts` 70 の まま・1200/1200。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt226.mjs` forks 2 ワーカー）: shard 1〜4 ぜんぶ PASS（5,767 テスト）。
+- **check:all**（`--skip tsc,vitest`・75m45s・`.tmp/checkall226.log`）: **12 ステップ いっかいで ぜんぶ PASS**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 229/230 kB）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1455・ちがう 23・わたしだけ 7）→ `deploy:lean`（30 こ・8.5 分・dpl_3wpeBen8Hn836EjxFytAxPuSeLaa）→ verify:prod 1 かいめは わたしの timeout 590 秒で とちゅうで きれ、admin の ブラウザが Target crashed（67/68）→ timeout なしで もう いちど → **verify:prod 75/75 OK**。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 226。
+- わくの きれはし（I like.・First,.）577 だん・さようならの あとの 黒板 1,087 文（大きい 声の つくりなおし）・つづりの しるし（kn.・-tion.）は きいて から。
+- /lesson の bundle 229/230 kB。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
