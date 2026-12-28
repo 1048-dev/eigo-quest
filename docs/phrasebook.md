@@ -172,7 +172,7 @@ id: `goodbye`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Bye-bye! | 1–2 | L2 | 258 / 194 / 0 / 0 / 0 | ✓ auto-fix | Warm with 6–8-year-olds. From Stage 3 it sounds babyish from a teacher: use See you! / Bye! |
-| See you next time! / See you tomorrow! / See you later! / See you soon! | 1+ | L2 | 153 / 56 / 53 / 24 / 2 |  |  |
+| See you next time! / See you tomorrow! / See you later! / See you soon! | 1+ | L2 | 153 / 56 / 52 / 24 / 2 |  |  |
 | Bye for now! / Take care! / Have a nice day! | 1+ | L1 | 84 / 41 / 73 / 4 / 6 |  |  |
 | Good night! | 1+ | L102 | 90 / 62 / 39 / 0 / 1 |  | Only when going to bed or leaving at night. |
 
@@ -435,7 +435,7 @@ id: `asking`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| I'd like ～. | 1+ | L216 | 134 / 22 / 10 / 218 / 180 |  | Ordering (school textbook: What would you like? ― I'd like ～.). |
+| I'd like ～. | 1+ | L216 | 134 / 22 / 10 / 219 / 180 |  | Ordering (school textbook: What would you like? ― I'd like ～.). |
 | Could you ～? | 1+ | L321 | 13 / 1 / 137 / 265 / 28 |  | Polite request (L328 Could you speak more slowly?). |
 | May I ～? | 2+ | L554 | 0 / 46 / 74 / 24 / 0 | ✓ | Asking permission (school textbook). |
 | Could I have ～? | 4+ | L996 | 0 / 0 / 0 / 85 / 8 | ✓ |  |
@@ -526,7 +526,7 @@ id: `opinion`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | ～ because ～. | 1+ | L312 | 186 / 295 / 457 / 792 / 739 |  | Simple reasons (I like dogs because they're cute.). |
-| I think ～. | 2+ | L386 | 0 / 385 / 383 / 834 / 273 | ✓ |  |
+| I think ～. | 2+ | L386 | 0 / 385 / 383 / 835 / 273 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 42 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 43 / 142 / 26 |  | Ms. Emma asks it from Stage 1. |
 | What's your opinion? | 3+ | L822 | 0 / 0 / 17 / 4 / 9 |  | L822. |
@@ -574,7 +574,7 @@ id: `word-questions`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| What does ～ mean? | 2+ | L376 | 0 / 2 / 19 / 40 / 36 | ✓ |  |
+| What does ～ mean? | 2+ | L376 | 0 / 2 / 19 / 41 / 36 | ✓ |  |
 
 **Avoid**
 
