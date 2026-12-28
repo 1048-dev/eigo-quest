@@ -6678,3 +6678,33 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・mic.mts・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+
+## 改善ループ 225（2026-12-28）— あたらしい みかた「声が ほんとうに 読む 文」（allTtsJobs 86,741 文）→ 発音記号の のこり 271・こわれた わく 163・英語の あいだの 。、 103 を なおした（src・声 536 文・29,904 クレジット）→ check:all いっかいで PASS → deploy:lean → verify:prod 75/75 OK（本番 = ループ 225）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 3.1 GB。
+
+### QA と 上位 10（BACKLOG の ループ 225）
+- きまりは `.tmp/qa225-rules.md`（qa224 の コピー）。サブエージェント 1 つ（前景）: A = **声が ほんとうに 読む 文**（`.tmp/qa225a`・ほんものの allTtsJobs で 86,741 文・4.42M 文字・listen-first が 文の おわりに たす 黒板の ことば 5,302 セグメント）。
+- わたし: ループ 224 の #5（S3・発音記号を 読まない）を した。
+- 上位 10: 発音記号の のこり 271・わくの きれはし（I like s.・, please.）・日本語／（ ）の 黒板・。、が きえる 103・数を 2 回（のこした）・さようならの あとの ことば 1,087（のこした）・ほかの わく 607（のこした）・kn／wr（のこした）・強勢の 大文字（のこした）・しつもんの くりかえし（のこした）。
+
+### なおした こと
+- src `listenFirst.ts`: isSpoken が 発音記号（/dʒ/）を 読む ものに しない → 文の おわりの「d.」「kw.」「j r.」が きえた（271 文）。`isUnreadableItem`（～ が ことばに くっつく・～ で はじまる・日本語・（ ））の 黒板は たさない（163 文）。
+- src `timeline.ts`: `foldPunctuation` — 英語と 英語の あいだの「。」「、」だけの かたまりを「.」「,」に（103 文）。
+- `scripts/lib/dataCheck.ts`・`tests/listen-first.test.ts`: 「黒板の 英語は かならず 声で きこえる」から isUnreadableItem を のぞく。
+- tests: `tests/loop225.test.ts`（8）。
+- 声: `tts:generate -- --reserve 20000` 2 かい → 271 文 14,756 ＋ 265 文 15,148 ＝ 29,904 クレジット（記録の のこり 92,087 → 62,183）→ `loop24-voice-audit` 86,670 よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt225.mjs` forks 2 ワーカー）: shard 1・3・4 PASS・shard 2 は data-check 1 こ（わくを 読まない ので）→ dataCheck を なおして PASS。
+- **check:all**（`--skip tsc,vitest`・78m53s・`.tmp/checkall225.log`）: **12 ステップ いっかいで ぜんぶ PASS**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 229/230 kB）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1434・ちがう 20・わたしだけ 22）→ `deploy:lean`（42 こ・8.7 分・dpl_ChEXjKft7sxPLmg3JdetHqJX5YWz）→ **verify:prod 75/75 OK**。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 225。
+- 数を 2 回 読む（`.tmp/qa225a/ops-N.mjs`・143 文・約 8,800 クレジット・L991 の「Flight 205」は ElevenLabs の 読みかたを きいて から）。kn／wr／-nd の しるし（527 文）。さようならの あとの ことば（1,087 文・156k 文字）。
+- /lesson の bundle 229/230 kB。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
