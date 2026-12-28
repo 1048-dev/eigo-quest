@@ -451,9 +451,9 @@ export const WORLD_17: LessonRolePlay[] = [
       ["I want to go to Saturn because the rings are pretty.", "わが きれい だから どせいに いきたい。", "Yes! They're so pretty!", "そう！ とても きれいだよね！"],
       ["I want to go to 〇〇 because it's cool.", "かっこいい から 〇〇 に いきたい。", "Oh, nice choice!", "へえ、いいね！"],
     ]),
-    T("I want to go to the moon. Ask me why!", "わたしは つきに いきたいな。どうしてか きいて！", [
-      ["Why?", "どうして？", "Because it's close! I can come home for dinner!", "ちかい から！ ばんごはんに かえって こられるもん！"],
-      ["Why the moon?", "どうして つきなの？", "It's close! I can come home for dinner!", "ちかいの！ ばんごはんに かえって こられるもん！"],
+    T("I want to go to Saturn. Ask me why!", "わたしは どせいに いきたいな。どうしてか きいて！", [
+      ["Why?", "どうして？", "Because the rings are pretty! I love them!", "わが きれい だから！ だいすきなの！"],
+      ["Why Saturn?", "どうして どせいなの？", "The rings are so pretty! I want to see them!", "わが とても きれいなの！ みて みたいな！"],
     ]),
     T("Why do you want to go to space?", "きみは どうして うちゅうに いきたいの？", [
       ["Because I want to see the stars.", "ほしを みたい から。", "Wow! So many stars in space!", "わあ！ うちゅうには ほしが いっぱい！"],
