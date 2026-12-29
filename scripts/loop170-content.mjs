@@ -27,7 +27,7 @@ const sayEn = (n, i, from, to) => ["say", "subtitleEn"].map((k) => [n, `teacher.
 /** [lesson, path, from, to]  from が null なら まるごと かえる */
 export const OPS = [
   // 1. ループ 169 の のこり: Your turn の 黒板が つぎの クイズの こたえ（How did you feel…）を みせて いた
-  B(1132, 17, ["I was nervous before my first lesson."]),
+  B(1132, 17, ["Why ～?"]), // ループ 233: マイクが 先生の 文を まって いた → わくに
   // 2. こたえの 黒板が こたえと くいちがう
   B(429, 19, ["Yes, it is."]),
   B(851, 19, ["What do you think, Riko?"]),

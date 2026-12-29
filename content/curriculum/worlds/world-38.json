@@ -14429,7 +14429,7 @@
             "slide": {
               "title": "Talk",
               "items": [
-                "I played my flute again. My hands were shaking before I started.",
+                "My hands were shaking before I played my flute.",
                 "How did you feel at that moment?"
               ],
               "emoji": "🎤"
@@ -14446,7 +14446,7 @@
               "title": "Talk",
               "items": [
                 "Ooh, follow-up question! Why did you decide to try again?",
-                "Because my friends believed in me. That made me feel brave."
+                "Because my friends believed in me."
               ],
               "emoji": "🔁"
             },
@@ -14608,19 +14608,19 @@
           },
           {
             "kind": "repeat",
-            "say": "Your turn! Interview me. I was nervous before my first lesson. Ask me a deep question.",
-            "subtitleJa": "あなたの ばん！ わたしに インタビュー してね。わたしは さいしょの じゅぎょうの まえ、きんちょう したの。ふかい 質問を してみて。",
+            "say": "Your turn! Interview me. I was nervous before my first lesson. Ask me a deep question, like, Why were you nervous?",
+            "subtitleJa": "あなたの ばん！ わたしに インタビュー してね。わたしは さいしょの じゅぎょうの まえ、きんちょう したの。ふかい 質問を してみて。たとえば「どうして ドキドキしたの？」",
             "gesture": "open_hands",
             "slide": {
               "title": "Say it!",
               "items": [
-                "I was nervous before my first lesson."
+                "Why ～?"
               ],
               "emoji": "🎤"
             },
             "pauseMs": 5000,
             "lang": "en",
-            "subtitleEn": "Your turn! Interview me. I was nervous before my first lesson. Ask me a deep question."
+            "subtitleEn": "Your turn! Interview me. I was nervous before my first lesson. Ask me a deep question, like, Why were you nervous?"
           },
           {
             "kind": "check",

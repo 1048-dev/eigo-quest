@@ -41,7 +41,7 @@ describe("ループ 170", () => {
   });
 
   it("L1132: Your turn の 黒板に つぎの クイズの こたえが ない", () => {
-    expect(board(1132, 17)).toEqual(["I was nervous before my first lesson."]);
+    expect(board(1132, 17)).toEqual(["Why ～?"]); // ループ 233: マイクが 先生の 文を まって いた → わく
     expect(board(1132, 18)).toContain("How did you feel at that moment?");
   });
 

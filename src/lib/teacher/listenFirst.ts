@@ -41,6 +41,8 @@ const LATIN = /[A-Za-z]/;
 export function normKey(s: string): string {
   return s
     .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "") // ループ 233: piñata → pinata（itemSpeech と おなじ）
     .replace(/[’‘]/g, "'")
     .replace(/[^a-z0-9'～〜~ ]+/g, " ")
     .replace(/\s+/g, " ")
@@ -69,6 +71,9 @@ export function itemEmoji(map: Map<string, ListenItem>, text: string): string | 
 /** タップして きく / 2 回 いう ときの 読み上げ用（/s/ の スラッシュ・～ を よまない） */
 export function itemSpeech(text: string): string {
   return text
+    // ループ 233: piñata・Café の アクセントつきの 字を まるごと けして「pi ata」と 読んで いた → アクセントだけ とる
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
     .replace(/\//g, " ")
     .replace(/\s*[～〜]\s*/g, " ")
     .replace(/\s*[―—]\s*/g, ", ")

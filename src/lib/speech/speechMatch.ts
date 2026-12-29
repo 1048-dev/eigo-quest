@@ -216,8 +216,19 @@ export function coverageNeeded(targetWords: number): number {
   return 0.6;
 }
 
-/** 1 つの 認識の 文と くらべる */
+/**
+ * 1 つの 認識の 文と くらべる。
+ * ループ 233: お手本が 音節で わけた ことば（vol-ca-no. cam-er-a.）の とき、認識は いつも「volcano」と 書くので
+ * 「again」に なって いた（53 か所）→ ハイフンを つないだ お手本でも くらべ、よい ほうを つかう（ゆるく なる だけ）。
+ */
 export function matchOne(target: string, transcript: string): SpeechMatch {
+  const plain = matchOnePlain(target, transcript);
+  if (plain.ok || !/[a-z]-[a-z]/i.test(target)) return plain;
+  const joined = matchOnePlain(target.replace(/([a-z])-(?=[a-z])/gi, "$1"), transcript);
+  return joined.ok || joined.score > plain.score ? joined : plain;
+}
+
+function matchOnePlain(target: string, transcript: string): SpeechMatch {
   const t = speechWords(target);
   const h = speechWords(heardFor(target, transcript));
   if (t.length === 0) return { ok: true, score: 1, heard: transcript, words: [], complete: true, said: [] };
