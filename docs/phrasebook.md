@@ -254,7 +254,7 @@ id: `praise`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1313 / 768 / 671 / 632 / 370 |  |  |
+| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1313 / 767 / 671 / 632 / 370 |  |  |
 | You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 205 / 147 / 132 / 244 / 98 |  |  |
 | You said "～" so clearly! | 1+ | - | 0 / 0 / 0 / 0 / 0 |  | Praise the specific thing. |
 
@@ -306,7 +306,7 @@ id: `classroom`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 122 / 126 / 88 / 90 / 56 |  |  |
-| Can you ～? | 1+ | L9 | 160 / 213 / 344 / 168 / 142 |  | Softer than Please + verb (style guide §4). |
+| Can you ～? | 1+ | L9 | 160 / 211 / 344 / 168 / 142 |  | Softer than Please + verb (style guide §4). |
 
 **Avoid**
 
@@ -525,8 +525,8 @@ id: `opinion`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| ～ because ～. | 1+ | L312 | 186 / 295 / 457 / 793 / 743 |  | Simple reasons (I like dogs because they're cute.). |
-| I think ～. | 2+ | L386 | 0 / 385 / 383 / 833 / 275 | ✓ |  |
+| ～ because ～. | 1+ | L312 | 186 / 295 / 457 / 792 / 743 |  | Simple reasons (I like dogs because they're cute.). |
+| I think ～. | 2+ | L386 | 0 / 385 / 383 / 832 / 275 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 42 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 43 / 142 / 26 |  | Ms. Emma asks it from Stage 1. |
 | What's your opinion? | 3+ | L822 | 0 / 0 / 17 / 4 / 9 |  | L822. |
