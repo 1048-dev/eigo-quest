@@ -72,7 +72,9 @@ describe("ループ 175", () => {
 
   it("字幕と 黒板の こまかい ところ", () => {
     expect(board(959, 18)).toEqual(["I turn off the faucet."]);
-    expect(norm(seg(1141, 16).say)).toContain(norm(board(1141, 16)[0]));
+    // ループ 236: 黒板は れいぶん → わく「～, because ～!」（マイクが れいぶんを またない）。れいぶんは say に のこる
+    expect(board(1141, 16)).toEqual(["～, because ～!"]);
+    expect(norm(seg(1141, 16).say)).toContain("oceania, because i love the sea");
     expect(seg(621, 8).subtitleEn).toBe(seg(621, 8).say);
     expect(seg(737, 17).subtitleEn).toBe(seg(737, 17).say);
     expect(seg(1183, 20).subtitleJa).toContain("たもつから");
