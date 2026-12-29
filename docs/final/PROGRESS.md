@@ -6946,3 +6946,35 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+
+## 改善ループ 234（2026-12-29）— ランダム 50 レッスン（1〜3年 25・4〜6年 25）＋ ループ 232／233 の のこり → 31 レッスン 45 か所（ほぼ 黒板だけ・L37／L550／L1031 は say も）＋ src: W1〜10 は 先生が いわなかった ～ の わく（「I want.」）を 声で 読まない・声 155 文 8,604 クレジット ＋ check:all 12 ステップ いっかいで PASS → deploy:lean → verify:prod 75/75 OK（610 秒）（本番 = ループ 234）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 2.3〜2.4 GB。
+
+### QA と 上位 10（BACKLOG の ループ 234）
+- きまりは `.tmp/qa234-rules.md`（qa233 の コピー・つかえる クレジット 約 14,000・声は 3,500 字 まで）。レッスンは 種 20270105・ループ 230〜233 の 200 を のぞく（`.tmp/qa234/pick.mjs`）。
+- サブエージェント 2 つ（前景・いっしょに）: A = 1〜3年 25 レッスン ＋ ループ 233 の のこり（`.tmp/qa234a`・OPS 17・声 1,351 字）・B = 4〜6年 25 レッスン ＋ ループ 232／233 の のこり（`.tmp/qa234b`・OPS 28・声 2,019 字・のこした 38 は `skipped-ops.mjs` に すぐ つかえる 形で）。
+- 上位 10: ～ の わくの きれはし（全体 322 か所）・Your turn の マイクが 黒板の れいぶんを まつ 13（L57 は「I want a watermelon.」で again・L1111 は 先生の れいでも again）・Your turn の きれはし 6・point の きれはし 4・ほめた あとに べつの 文 4・おなじ 文 2 回 4・キャラの 文 もう いちど 5・まがった 引用符・L316・のこり。
+
+### なおした こと
+- `scripts/loop234-content.mjs`（OPS 45・`.tmp/gen234.mjs` で つくった）→ 31 レッスン。古い スクリプト loop159／160（L718）・loop186（L757 の まがった 引用符）・loop192（L704）・loop193（L872）・loop194（L1069）も あたらしい 黒板に そろえた → `.tmp/dryall215.mjs` 77 ぜんぶ 0。tests/loop159／160／187 も そろえた。`phrasebook:doc`。
+- src `listenFirst.ts`: 先生が いわなかった ～ の わく（I want ～.・He works at ～.・What would you do if ～? ― If I found ～, I would ～.）は、声で 読むと「I want.」「What would you do if?, If I found, I would.」と こわれる → 読まない（`isUnreadableItem(item, world)`・`FRAME_SLOT_MAX_WORLD = 10`）。全体では 約 590 文（約 78,500 字・約 36,000 クレジット）かわる ので、こんかいは W1〜10（L1〜300・小1 と 小2 の はんぶん）だけ。W11〜40 は クレジットが ふえたら 数を 上げる だけ（のこり 約 62,000 字 ≒ 約 30,000 クレジット）。data-check と tests/listen-first も おなじ きまり。/lesson の bundle は 230 kB の まま。
+- tests: `tests/loop234.test.ts`（Your turn は きまった めあて なし 18・声が 台本 どおり 16・L644 は 3 つの しつもん どれでも・W1〜10 ぜんぶの 授業に わくの きれはしが ない・W11〜 は まえ どおり）。
+- L316 ハルの 部活（レッスンは バスケ・ロールプレイは サッカー・L320／327／336／340 も バスケ）は キャラの きまり（ループ 163）に かかわる ので のこした（あんは BACKLOG）。
+
+### 声
+- `tts:generate -- --reserve 20000` → 155 文（17,744 字）・character-cost 8,604（記録の のこり 35,419 → 26,815）→ `loop24-voice-audit --since` 155/155 よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard: さいしょは 古い テスト 3 つ（L718／L757 の 黒板を きめて いた）と phrasebook が FAIL → なおして その ファイルは PASS（shard 1〜3 は 1148／3052／847 ほか ぜんぶ PASS・shard 4 1001＋phrasebook 28）。
+- **check:all**（`--skip tsc,vitest`・`.tmp/checkall234.log`）: **12 ステップ いっかいで ぜんぶ PASS（75m40s）**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 230/230 kB の まま）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1472・ちがう 48・わたしだけ 9・本番だけ 0）→ `deploy:lean`（57 こ・8.5 分・dpl_3CkBLSqRVXfDC3EB71SNy14TAHQ6）→ **verify:prod 75/75 OK（610 秒）**。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 234。
+- ～ の わくを 読まない きまりを W11 いこうへ（`FRAME_SLOT_MAX_WORLD` を 上げる・1 ワールド 約 1,000〜4,000 字・`.tmp/qa234/costw.mts` で ワールドごとの 字数）。クレジットの のこり 26,815（記録）・予備 20,000 → いま つかえる のは 約 6,800。
+- B の のこり 38（`.tmp/qa234b/skipped-ops.mjs`）・A の のこり（L77 s17・L242／L523／L549 s19・L173 s18/19）・L316・ループ 233 の「point」の きれはし・L1013 ロールプレイの まがった 引用符・React #418（まれ）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。vitest の shard 1〜3 は タスクの 時間ぎれの あとも うごいて おわった（shard 4 は とちゅうで きえた ので ひとつで やりなおし）。
