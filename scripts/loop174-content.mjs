@@ -41,7 +41,7 @@ export const OPS = [
   ...ans(1028, 19, "B", "Calmly say, Stop it, and tell a teacher.", "おちついて「やめて」と いって、先生に しらせる。", ["calmly say, Stop it, and tell a teacher"], "Calm words"),
   ...ans(1068, 19, "B", "Stand to the side of the screen.", "スクリーンの よこに 立とう。", ["to the side of the screen"], "Then"),
   ...ans(1151, 18, "B", "I see your point, but here's my reason.", "「いいたい ことは わかるよ。でも わたしの りゆうは こうだよ。」", ["I see your point, but here's my reason."], "Kind"),
-  ...ans(1104, 19, "B", "She ran like the wind up the stairs.", "かぜの ように かいだんを かけあがった。", ["She ran like the wind up the stairs."], "A strong"),
+  ...ans(1104, 19, "B", "She ran like the wind up the stairs.", "風の ように かいだんを かけあがった。" /* ループ 240 */, ["She ran like the wind up the stairs."], "A strong"),
   // 3. 6年の こたえの 黒板が ごほうびの 文・べつの 文 → こたえ（声 あり）
   ...ans(1062, 19, "A", "The deep sea needs our help. That's the main point.", "しんかいは わたしたちの たすけが ひつよう。それが いちばん いいたい こと。", ["The deep sea needs our help."], "The ear"),
   ...ans(1118, 20, "B", "Nod and let them finish.", "うなずいて、さいごまで きこう。", ["Nod and let them finish.", "Talk to a grown-up you trust."], "And if"),

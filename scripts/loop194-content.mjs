@@ -86,7 +86,7 @@ export const OPS_LEFTOVER = [
   [1096,"teacher.segments.17.slide.items",null,["My hero is a ～ who can ～."]],
   [1099,"teacher.segments.16.slide.items",null,["In the end, my cat found her way home."]],
   [1142,"teacher.segments.17.slide.items",null,["What can your family make with leftovers?","We can make soup!"]],
-  [1164,"teacher.segments.17.slide.items",null,["That's a great point. However, we need more time."]],
+  [1164,"teacher.segments.17.slide.items",null,["That's a great point. However, ～."]], /* ループ 240 */
   [1166,"teacher.segments.17.slide.items",null,["I agree with ～, because ～."]] /* ループ 235 */,
   [1169,"teacher.segments.16.slide.items",null,["What did you learn here?","I learned that ～."]] /* ループ 236 */,
   [1176,"teacher.segments.17.slide.items",null,["This is the picture I drew.","This is the letter I wrote."]],
@@ -95,7 +95,7 @@ export const OPS_LEFTOVER = [
 
 /** ランダム 25 レッスン ＋ L659・L1061 */
 export const OPS_RANDOM = [
-  [846,"teacher.segments.17.slide.items",null,["I agree with you. Drawing is fun because I can use lots of colors."]],
+  [846,"teacher.segments.17.slide.items",null,["I agree with you. ～ is fun because ～."]], /* ループ 240 */
   [903,"teacher.segments.17.slide.items",null,["There were no cars, so people walked."]],
   [1148,"teacher.segments.16.slide.items",null,["Candy is yummy. However, it's not good for your teeth."]],
   [1168,"teacher.segments.16.slide.items",null,["We will take only what we can eat."]],

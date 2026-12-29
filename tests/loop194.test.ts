@@ -85,6 +85,7 @@ describe("ループ 194: ないよう", () => {
     expect(JSON.stringify(lesson(1061).conversation!.lines)).not.toContain("Research Center");
     expect(block(36, 1061)).not.toContain("ひかる ルアー");
     expect(seg(253, 0).subtitleJa).not.toContain("りょこうポスターを つくろう。りょこうポスターを つくろう");
-    expect(JSON.stringify(seg(846, 17).slide!.items)).toContain("Drawing is fun");
+    // ループ 240: 黒板は ～ の わく（じぶんの 文で マイクが とおる）・先生の れいは say の なか
+    expect(seg(846, 17).say).toContain("Drawing is fun");
   });
 });
