@@ -84,7 +84,7 @@ export const OPS = [
   J(1089, 8, "キコちゃん「Splash は どう？」 リコちゃん", "キコちゃん「Splash は どう？」 ハルくん「Crash の ほうが いいと 思う！」 リコちゃん"),
   // 5. 「やってみよう」の 黒板を 先生の 例に
   B(769, 17, ["Walk to the door. Then, jump!"]),
-  B(881, 18, ["The problem is that the park has no shade."]),
+  B(881, 18, ["The problem is that ～."]), /* ループ 237 */
   S(113, 16, "It's fast みたいに いってみよう。", "It's fast, It's slow, It's strong みたいに いってみよう。"),
   SE(113, 16, "Your turn. It's fast.", "Your turn. It's fast. It's slow. It's strong."),
   B(113, 16, ["It's fast.", "It's slow.", "It's strong."]),

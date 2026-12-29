@@ -255,7 +255,7 @@ id: `praise`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1313 / 767 / 671 / 632 / 368 |  |  |
-| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 205 / 147 / 131 / 244 / 98 |  |  |
+| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 205 / 147 / 131 / 243 / 98 |  |  |
 | You said "～" so clearly! | 1+ | - | 0 / 0 / 0 / 0 / 0 |  | Praise the specific thing. |
 
 **Avoid**
@@ -406,7 +406,7 @@ id: `agree`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | You're right. / Good idea! / That's a good idea. | 1+ | L22 | 55 / 110 / 124 / 141 / 48 |  |  |
-| Me neither. | 2+ | L368 | 0 / 40 / 7 / 2 / 3 | ✓ | After a negative sentence. |
+| Me neither. | 2+ | L368 | 0 / 39 / 7 / 2 / 3 | ✓ | After a negative sentence. |
 | I think so, too. / I don't think so. | 2+ | L400 | 0 / 60 / 8 / 23 / 3 | ✓ | L528. |
 | I agree. / I disagree. / I don't agree. | 3+ | L729 | 0 / 0 / 34 / 168 / 47 | ✓ |  |
 | I see your point, but ～. | 3+ | L823 | 0 / 0 / 34 / 289 / 31 | ✓ |  |
@@ -436,7 +436,7 @@ id: `asking`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | I'd like ～. | 1+ | L216 | 134 / 22 / 10 / 218 / 180 |  | Ordering (school textbook: What would you like? ― I'd like ～.). |
-| Could you ～? | 1+ | L321 | 13 / 1 / 137 / 265 / 28 |  | Polite request (L328 Could you speak more slowly?). |
+| Could you ～? | 1+ | L321 | 13 / 1 / 137 / 264 / 28 |  | Polite request (L328 Could you speak more slowly?). |
 | May I ～? | 2+ | L554 | 0 / 46 / 74 / 24 / 0 | ✓ | Asking permission (school textbook). |
 | Could I have ～? | 4+ | L996 | 0 / 0 / 0 / 85 / 8 | ✓ |  |
 | Would you mind ～ing? ― Not at all. | 4+ | L1002 | 0 / 0 / 0 / 111 / 0 | ✓ | L1002. |
@@ -526,7 +526,7 @@ id: `opinion`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | ～ because ～. | 1+ | L312 | 186 / 294 / 457 / 791 / 744 |  | Simple reasons (I like dogs because they're cute.). |
-| I think ～. | 2+ | L386 | 0 / 385 / 383 / 832 / 275 | ✓ |  |
+| I think ～. | 2+ | L386 | 0 / 385 / 383 / 831 / 275 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 42 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 43 / 142 / 26 |  | Ms. Emma asks it from Stage 1. |
 | What's your opinion? | 3+ | L822 | 0 / 0 / 17 / 4 / 9 |  | L822. |

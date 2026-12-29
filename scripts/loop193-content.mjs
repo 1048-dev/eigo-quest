@@ -51,7 +51,7 @@ export const OPS_LEFTOVER = [
   [876,"teacher.segments.17.slide.items",null,["He's a person who bakes bread."]],
   [877,"teacher.segments.17.slide.items",null,["Teachers are people who help us learn."]],
   [878,"teacher.segments.17.slide.items",null,["I fell off my bike many times, but I didn't give up."]],
-  [879,"teacher.segments.17.slide.items",null,["I'm a person who gets up early and makes bread."]],
+  [879,"teacher.segments.17.slide.items",null,["I'm a person who ～."]], /* ループ 237 */
   [880,"teacher.segments.17.slide.items",null,["I want to be a robot doctor because I like machines."]],
   [894,"teacher.segments.17.slide.items",null,["If we ride bikes, the city will be quieter."]],
   [897,"teacher.segments.16.slide.items",null,["This article is about a bus that drives itself!"]],
