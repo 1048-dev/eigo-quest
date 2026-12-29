@@ -1,9 +1,9 @@
 # おはようございます（12/29・改善ループ 233 の あと）
 
 **本番:** https://eigo-quest-iota.vercel.app（合い言葉は デスクトップの ひみつファイルの `SITE_ACCESS_PASSWORD`）
-**いま 本番に ある もの:** **改善ループ 233**（12/29 デプロイ・deploy:lean・verify:prod VERIFY_RESULT）
+**いま 本番に ある もの:** **改善ループ 233**（12/29 デプロイ・deploy:lean・verify:prod 75/75 OK（605 秒））
 
-> **ループ 233:** 本番に 入れました（check:all 12 ステップ いっかいで ぜんぶ PASS → デプロイ → verify:prod VERIFY_RESULT）。
+> **ループ 233:** 本番に 入れました（check:all 12 ステップ いっかいで ぜんぶ PASS → デプロイ → verify:prod 75/75 OK（605 秒））。
 > - **マイク: 音節で わけた お手本（「vol-ca-no. cam-er-a.」）に「Volcano. Camera.」と ふつうに いっても「もういちど」に なって いました**（50 レッスン 53 か所）→ ふつうに いえば とおる（ちがう ことばは まえ どおり「もういちど」）。
 > - **ランダム 50 レッスン（1〜3年 25・4〜6年 25）＋ まえの のこりで 22 レッスン 38 か所 なおしました**（ほぼ 黒板 だけ）: 「あなたの ばん」で じぶんの 文が とおらない（L975・L970・L943 など 8）・おなじ 文を 2 回 つづけて（L1145「The Lantern of Knowing lit up!」など）・L1132「Interview me.」で しつもんを しても とおらない・「This is the most place in.」の ような きれはし。
 > - 黒板の「piñata」を「pi ata」と 読んで いた（L835）→ なおしました。

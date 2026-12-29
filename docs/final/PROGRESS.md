@@ -6914,7 +6914,7 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB（parent の やりなおしも）は それぞれ じぶんで とまった。
 
 
-## 改善ループ 233（2026-12-29）— ランダム 50 レッスン（1〜3年 25・4〜6年 25）＋ ループ 232 の のこり → 22 レッスン 38 か所（ほぼ 黒板だけ・L48／L437／L1132 は say も）＋ マイク: 音節で わけた お手本（vol-ca-no）53 か所 ＋ piñata／Café の アクセント・声 38 文 2,278 クレジット ＋ check:all 12 ステップ いっかいで PASS → deploy:lean → verify:prod VERIFY_RESULT（本番 = ループ 233）
+## 改善ループ 233（2026-12-29）— ランダム 50 レッスン（1〜3年 25・4〜6年 25）＋ ループ 232 の のこり → 22 レッスン 38 か所（ほぼ 黒板だけ・L48／L437／L1132 は say も）＋ マイク: 音節で わけた お手本（vol-ca-no）53 か所 ＋ piñata／Café の アクセント・声 38 文 2,278 クレジット ＋ check:all 12 ステップ いっかいで PASS → deploy:lean → verify:prod 75/75 OK（605 秒）（本番 = ループ 233）
 
 owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 2.5 GB。
 
@@ -6936,7 +6936,7 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 ### たしかめた こと
 - tsc PASS（`--incremental false`）。vitest（`.tmp/vt233.mjs` forks 2 ワーカー）: shard 1〜4 いっかいで ぜんぶ PASS（6,010 テスト）。
 - **check:all**（`--skip tsc,vitest`・76m39s・`.tmp/checkall233.log`）: **12 ステップ いっかいで ぜんぶ PASS**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151）。**bundle /lesson 230/230 kB（上限 ちょうど・まえは 229）**→ つぎに src を ふやす ときは まず へらす こと。
-- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1470・ちがう 37・わたしだけ 3・本番だけ 0）→ `deploy:lean`（40 こ・8.3 分・dpl_9ZWT7KCiyevhCYPX3rVq6Dg1o8Y7）→ **verify:prod VERIFY_RESULT**。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1470・ちがう 37・わたしだけ 3・本番だけ 0）→ `deploy:lean`（40 こ・8.3 分・dpl_9ZWT7KCiyevhCYPX3rVq6Dg1o8Y7）→ **verify:prod 75/75 OK（605 秒）**。
 
 ### とまった ところ（つぎの ループへ）
 - 本番 = ループ 233。
