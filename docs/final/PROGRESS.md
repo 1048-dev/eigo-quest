@@ -6978,3 +6978,35 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。vitest の shard 1〜3 は タスクの 時間ぎれの あとも うごいて おわった（shard 4 は とちゅうで きえた ので ひとつで やりなおし）。
+
+
+## 改善ループ 235（2026-12-29）— ランダム 50 レッスン（1〜3年 25・4〜6年 25）＋ ループ 234 の のこり → 31 レッスン 35 か所（ぜんぶ 黒板・say の ことばは かえない）＋ src: ～ の わくを 読まない きまりを W11〜12 まで（FRAME_SLOT_MAX_WORLD = 12）・声 72 文 3,900 クレジット ＋ check:all 12 ステップ いっかいで PASS → deploy:lean → verify:prod 75/75 OK（608 秒）（本番 = ループ 235）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 2.1 GB。
+
+### QA と 上位 10（BACKLOG の ループ 235）
+- きまりは `.tmp/qa235-rules.md`（qa234 の コピー・つかえる クレジット 約 6,800・声は 1 人 1,500 字 まで）。レッスンは 種 20270106・ループ 231〜234 の 200 を のぞく（`.tmp/qa235/pick.mjs`）。
+- サブエージェント 2 つ（前景・いっしょに）: A = 1〜3年 25 レッスン ＋ ループ 234 の のこり（`.tmp/qa235a`・OPS 15・声 1,454 字）・B = 4〜6年 25 レッスン ＋ ループ 234 の のこり 38（`.tmp/qa235b`・OPS 32 ＋ RP 5・声 1,412 字・のこした 66 は `skipped-ops.mjs`）。
+- 上位 10: Your turn の マイクが 黒板の れいぶんを まつ 9（L1140「I learned to listen.」0.16・L14 は「That's OK.」で again）・こわれた ～ の わく（L378「He fixes.」・L354「How was?」ほか）・ほめた あとに こたえ 6・おなじ 文 2 回・キャラの 文 2 回・L652 クイズの まえに こたえ・point の きれはし・まがった 引用符（→ もんだい では なかった）・のこり・L316。
+
+### なおした こと
+- `scripts/loop235-content.mjs`（OPS 35・`.tmp/gen235.mjs` で つくった）→ 31 レッスン。古い スクリプト loop192（L893）・loop193（L915）・loop194（L1166）も あたらしい 黒板に そろえた（`.tmp/qa235/older.mjs`）→ `.tmp/dryall215.mjs` 78 ぜんぶ 0。`stickers:index`・`phrasebook:doc`。
+- **とりけした もの**: B が「英語に まがった 引用符」と して とった 12 ops ＋ ロールプレイ 5（L770・L1010・L1049・L1191・L1005／L1013）は、loop35／36 の きまり（says, “…” の “ ” は 字幕に のこし、声では とる）に あわず vitest（loop35／36）が FAIL → もとに もどした（`.tmp/qa235/uncurly.mjs`・world-34／35.ts は a41e2fcd に もどして roleplay:merge）。ループ 234 の BACKLOG の「L1013 ロールプレイの まがった 引用符」も もんだい では ない。**つぎの QA の きまりに「says, “…” の “ ” は けさない」を いれる こと。**
+- src `listenFirst.ts`: `FRAME_SLOT_MAX_WORLD` 10 → 12（L301〜360 の「I want.」「How was?」の ような きれはしを 読まない・約 48 文）。のこり W13〜40 は 約 56,000 字（`.tmp/qa234/costw.mts` で 40 に して はかった）。
+- tests: `tests/loop235.test.ts`（Your turn は きまった めあて なし 11 ＋ L14「That's OK.」・声が 台本 どおり 23・L652・黒板・says, “…” は のこす）。
+
+### 声
+- `tts:generate -- --reserve 20000` → 72 文（8,042 字）・character-cost 3,900（記録の のこり 26,815 → **22,915**・予備を のぞくと 約 2,900）→ `loop24-voice-audit --since` 72/72 よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）: shard 1 で loop35／36 が FAIL（上の まがった 引用符）→ とりけして shard 1 もう いちど PASS（1174）・shard 2〜4 PASS（3061／848／1007）。
+- **check:all**（`--skip tsc,vitest`・`.tmp/checkall235.log`）: **12 ステップ いっかいで ぜんぶ PASS（80m16s）**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 230/230 kB の まま）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1478・ちがう 47・わたしだけ 4・本番だけ 0）→ `deploy:lean`（51 こ・8.1 分・dpl_EaGCFR2n4oKQYUrcoZqNri4K1stW）→ **verify:prod 75/75 OK（608 秒）**。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 235。
+- ～ の わくを 読まない きまりを W13 いこうへ（1 ワールド 約 1,200〜4,400 字）。クレジットの のこり 22,915（記録）→ いま つかえる のは 約 2,900 なので、つぎの ループは 声を かえない なおし（黒板で 声が みじかく なる だけ・字幕）を 先に。
+- B の のこり 66（`.tmp/qa235b/skipped-ops.mjs`・キャラの 文 もう いちど 26 ほか）・A の L77 s17／L242 s19・L316・/lesson の bundle 230/230 kB・React #418（まれ）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
