@@ -1,9 +1,9 @@
 # English lint: all
 
-- 日付: 2026-12-28
+- 日付: 2026-12-29
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
-- しらべた 文字列: 199823（1761 ユニット）
-- 結果: **error 0 / warn 533 / info 715**
+- しらべた 文字列: 199820（1761 ユニット）
+- 結果: **error 0 / warn 532 / info 715**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -19,7 +19,7 @@
 | punctuation | 0 | 321 | 0 |
 | sentence-length | 0 | 60 | 0 |
 | stiff-phrase | 0 | 17 | 116 |
-| uk-word | 0 | 73 | 22 |
+| uk-word | 0 | 72 | 22 |
 | wasei-eigo | 0 | 2 | 0 |
 
 ## ユニットごと
@@ -1304,8 +1304,6 @@
   > Birimo plays Amara. This is Biscuit the dog, and this is Pepper the cat. Who is responsible for feeding the cat? Kiko says, Amara is. She f…
 - **warn** uk-word `teacher.segments[6].subtitleEn` — "Biscuit" → cookie(s)  
   > Birimo plays Amara. This is Biscuit the dog, and this is Pepper the cat. Who is responsible for feeding the cat? Kiko says, Amara is. She f…
-- **warn** uk-word `teacher.segments[6].slide.items[0]` — "Biscuit" → cookie(s)  
-  > I'm playing Amara! This is Biscuit, and this is Pepper. Who is responsible for feeding the cat?
 
 ### L1033 — Helping at Home
 - **warn** uk-word `teacher.segments[0].say` — "Biscuit" → cookie(s)  
