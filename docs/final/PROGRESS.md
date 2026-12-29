@@ -6797,3 +6797,32 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+## 改善ループ 229（2026-12-29）— ランダム 50 レッスン（1〜3年 25・4〜6年 25）→ 28 ＋ スキャンで おなじ 形 7 レッスン（黒板の キャラの 文を つぎの 人の あとに もう いちど 読む 24 レッスン・「Your turn」の マイクが 黒板の れいぶんを まつ 9・しつもんと こたえの くりかえし 4）・声 44 文 3,045 クレジット ＋ check:all いっかいで PASS → deploy:lean → verify:prod 75/75 OK（本番 = ループ 229）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 2.7 GB。
+
+### QA と 上位 10（BACKLOG の ループ 229）
+- きまりは `.tmp/qa229-rules.md`（qa228 の コピー）。レッスンは 種 20261231・ループ 226〜228 の 150 を のぞく（`.tmp/qa229/pick.mjs`）。
+- サブエージェント 2 つ（前景・いっしょに）: A = 1〜3年 25 レッスン（`.tmp/qa229a`・9 ＋ L1〜600 の スキャンから おなじ 形 7）・B = 4〜6年 25 レッスン（`.tmp/qa229b`・19）。
+- 上位 10: L535「tallest animal … It's Jupiter!」・L1093／L1183／L885 キャラの 文 3 つ ぶん・Your turn の マイクが れいぶんを まつ 9（L701・L1036・L798・L969・L1183・L885・L687・L175・L168）・しつもんと こたえ（L701・L1036・L1076・L916）・L528／L531／L580／L303／L193／L199・スキャンの L599／L534／L566／L600／L484／L457・L798／L803／L906／L958／L990／L1052／L664／L1076・L1076 の −2°C・L316 ハルの 部活（のこした）・声の 予算で のこした もの。
+
+### なおした こと
+- `scripts/loop229-content.mjs`（OPS 63・`.tmp/gen229.mjs` で つくった）→ 31 レッスン（world-06・07・11・16〜20・23・24・27・30〜33・35〜37・40）。`stickers:index`。`.tmp/dryall215.mjs`: loop160（L687 s18）・loop185（L958 s7）・loop194（L885 s18）が もとに もどす ので あたらしい 黒板に そろえた → 72 ぜんぶ 0。
+- `src/lib/teacher/timing.ts` `spokenInSegment`: 黒板の 数字は 先生が ことばで いえば よい（マイクの `numberWords` で 読む: 1900 = nineteen hundred・100 to 900・−2 degrees）。L916・L958・L1076 が unknownSlideItems に かかった ため。
+- tests: `tests/loop229.test.ts`（39）・`tests/loop160.test.ts` の L687 s18 を わくに。`docs/phrasebook.md` を つくりなおし。
+- 声: `tts:generate -- --reserve 20000` → 44 文（6,280 字）・character-cost 3,045（記録の のこり 49,095 → 46,050）→ `loop24-voice-audit --since` 44/44 よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt229.mjs` forks 2 ワーカー）: shard 1・2 PASS・shard 3 loop160（L687 の 黒板）・shard 4 phrasebook → なおして その 3 ファイル PASS。
+- **check:all**（`--skip tsc,vitest`・76m07s・`.tmp/checkall229.log`）: **12 ステップ いっかいで ぜんぶ PASS**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 229/230 kB）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1463・ちがう 42・わたしだけ 4）→ `deploy:lean`（46 こ・8.8 分・dpl_6k63VtTJzXyr5QFn9AD2x3bMQATD）→ **verify:prod 75/75 OK**（635 秒）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 229。
+- スキャンの のこり（L1〜600: ものがたり 141・Your turn 105 の おわりに 黒板の 文。多くは 気に ならない・`.tmp/qa229a/scan2-1-600.txt`）・L458・L598・L425・L381・L844 s7・L969 s8・L1093 s9・L1036 の まがった 引用符。
+- L316 ハルの 部活（ロールプレイ サッカー・CONV バスケ）: まえの ループで サッカーに きめた。CONV を そろえるか つぎに みる。
+- /lesson の bundle 229/230 kB。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
