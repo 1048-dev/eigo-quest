@@ -201,7 +201,7 @@ id: `thanks`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Thank you very much! | 1+ | L29 | 5 / 2 / 1 / 3 / 2 |  |  |
-| Thank you for ～. | 1+ | L5 | 361 / 224 / 237 / 286 / 178 |  | Thank you for listening. (speeches) |
+| Thank you for ～. | 1+ | L5 | 361 / 224 / 237 / 286 / 177 |  | Thank you for listening. (speeches) |
 | No problem! | 2+ | L484 | 0 / 7 / 25 / 3 / 27 | ✓ | Casual reply to thanks or to a request. |
 | No worries! | 3+ | - | 0 / 0 / 0 / 0 / 0 | ✓ auto-fix | Casual; Stage 1–2 use No problem! (one casual reply). |
 | My pleasure. | 4+ | L998 | 0 / 0 / 0 / 4 / 0 | ✓ | Polite (hotel, guide). |
@@ -280,7 +280,7 @@ id: `encouragement`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Don't give up! / Keep going! / Keep trying! / Almost! / So close! / Take your time. | 1+ | L9 | 17 / 131 / 84 / 23 / 57 |  |  |
+| Don't give up! / Keep going! / Keep trying! / Almost! / So close! / Take your time. | 1+ | L9 | 17 / 130 / 84 / 23 / 57 |  |  |
 | Break a leg! | 3+ | L773 | 0 / 0 / 37 / 0 / 0 | ✓ | Idiom before a show (L773). |
 
 **Avoid**
@@ -525,7 +525,7 @@ id: `opinion`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| ～ because ～. | 1+ | L312 | 186 / 294 / 457 / 792 / 744 |  | Simple reasons (I like dogs because they're cute.). |
+| ～ because ～. | 1+ | L312 | 186 / 294 / 457 / 791 / 744 |  | Simple reasons (I like dogs because they're cute.). |
 | I think ～. | 2+ | L386 | 0 / 385 / 383 / 832 / 275 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 42 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 43 / 142 / 26 |  | Ms. Emma asks it from Stage 1. |

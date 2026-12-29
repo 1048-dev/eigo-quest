@@ -75,7 +75,7 @@ export const OPS_RANDOM = [
   [361,"teacher.segments.6.subtitleJa","わあ！ ビリモが あたらしい ちずを もってる。","わあ！ ビリモに あたらしい ちずが ふえたね。"],
   [361,"conversation.lines.1.ja","わあ！ビリモが あたらしい ちずを もってる。","わあ！ビリモに あたらしい ちずが ふえたね。"],
   [915,"teacher.segments.14.slide.items",null,["She was born in a small village.","She became a scientist."]],
-  [915,"teacher.segments.17.slide.items",null,["He became a baker.","He is famous for his melon bread!"]],
+  [915,"teacher.segments.17.slide.items",null,["He became ～.","He is famous for ～!"]] /* ループ 235 */,
   [915,"teacher.segments.19.slide.items",null,["She is famous for finding a comet."]],
   [777,"teacher.segments.16.slide.items",null,["Narrator: One day, a cat found a magic shoe!"]],
   [740,"teacher.segments.17.slide.items",null,["I'm round.","I have a handle."]],

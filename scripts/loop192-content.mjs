@@ -55,7 +55,7 @@ export const OPS_LEFTOVER = [
 
 /** ランダム 25 レッスン ＋ L345・L612（黒板・字幕・L345 の say） */
 export const OPS_RANDOM = [
-  [893,"teacher.segments.17.slide.items",null,["My future home will have a door that opens by itself!"]],
+  [893,"teacher.segments.17.slide.items",null,["My future home will have ～ that ～."]] /* ループ 235 */,
   [973,"teacher.segments.17.slide.items",null,["Our family meeting place is the school.","By the red bench!"]],
   [1003,"teacher.segments.16.slide.items",null,["Do you know where the nearest park is?"]],
   [1008,"teacher.segments.16.slide.items",null,["Could I have juice instead?"]],

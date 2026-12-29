@@ -87,7 +87,7 @@ export const OPS_LEFTOVER = [
   [1099,"teacher.segments.16.slide.items",null,["In the end, my cat found her way home."]],
   [1142,"teacher.segments.17.slide.items",null,["What can your family make with leftovers?","We can make soup!"]],
   [1164,"teacher.segments.17.slide.items",null,["That's a great point. However, we need more time."]],
-  [1166,"teacher.segments.17.slide.items",null,["I agree with article B, because feeling safe is important."]],
+  [1166,"teacher.segments.17.slide.items",null,["I agree with ～, because ～."]] /* ループ 235 */,
   [1169,"teacher.segments.16.slide.items",null,["What did you learn here?","I learned that listening is the first step."]],
   [1176,"teacher.segments.17.slide.items",null,["This is the picture I drew.","This is the letter I wrote."]],
   [1197,"teacher.segments.17.slide.items",null,["Once upon a time, a child started learning English."]],
