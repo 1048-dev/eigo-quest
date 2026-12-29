@@ -29,7 +29,7 @@ export const OPS_LEFTOVER = [
   [680,"teacher.segments.17.slide.items",null,["It's made of wood."]],
   [691,"teacher.segments.17.slide.items",null,["This train runs under the sea!"]],
   [726,"teacher.segments.17.slide.items",null,["It might be rain!"]],
-  [761,"teacher.segments.17.slide.items",null,["We decided to make a cake."]],
+  [761,"teacher.segments.17.slide.items",null,["We decided to ～."]], /* ループ 238 */
   [763,"teacher.segments.17.slide.items",null,["Luckily, a kind dog helped them."]],
   [764,"teacher.segments.17.slide.items",null,["I tried to catch the ball, but it was too fast."]],
   [765,"teacher.segments.17.slide.items",null,["In the end, everyone was happy."]],

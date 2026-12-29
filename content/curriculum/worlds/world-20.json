@@ -8469,7 +8469,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A! Thank you for having me. B is for the host, when guests arrive. Did you remember?",
-            "subtitleJa": "こたえは A！ Thank you for having me. B は おきゃくさんが きた ときの ことばだね。おぼえて いたかな？",
+            "subtitleJa": "こたえは A！ Thank you for having me. B は おきゃくさんが きた ときに、むかえる 人が いう ことばだね。おぼえて いたかな？",
             "subtitleEn": "It's A! Thank you for having me. B is for the host, when guests arrive. Did you remember?",
             "gesture": "clap",
             "slide": {
@@ -16188,9 +16188,9 @@
             "slide": {
               "title": "Point",
               "items": [
-                "You have to ～.",
-                "You must not ～.",
-                "You should ～."
+                "have to ～",
+                "must not ～",
+                "should ～"
               ],
               "emoji": "💡"
             }

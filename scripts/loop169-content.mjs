@@ -107,7 +107,7 @@ export const OPS = [
   B(1121, 16, ["I had a fight about ～."]),
   B(1094, 17, ["Before that day, I had never seen snow."]),
   B(1150, 16, ["Biking is fun. Moreover, it's good for the earth."]),
-  B(1065, 17, ["In short, I played outside and had lots of fun."]),
+  B(1065, 17, ["In short, ～."]), /* ループ 238 */
   B(1054, 17, ["It has a special body because ～."]),
   B(1034, 17, ["What can you do for your community?", "We can ～."]),
   B(868, 17, ["I think we should ～.", "First, ～.", "Second, ～."]),
