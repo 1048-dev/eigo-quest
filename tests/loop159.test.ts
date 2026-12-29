@@ -69,7 +69,7 @@ describe("ループ 159", () => {
   });
 
   it("こたえ・Your turn の 黒板は 先生が いう ことば", () => {
-    expect(seg(718, 17).slide!.items[0]).toContain("Italy"); // loop160: ハルの せりふは イタリア（先生の ことばも なおした）
+    expect(seg(718, 17).slide!.items[0]).toContain("I want to visit ～ someday!"); // ループ 234: Your turn は わく // loop160: ハルの せりふは イタリア（先生の ことばも なおした）
     expect(seg(199, 19).slide!.items).toEqual(["She is good at drawing."]);
     expect(seg(730, 17).slide!.items[0]).toContain("pencil");
     expect(seg(512, 18).slide!.items).toEqual(["The cat is shorter than the giraffe."]);
@@ -78,7 +78,7 @@ describe("ループ 159", () => {
     expect(seg(1164, 18).slide!.items).toContain("That's wrong.");
     for (const [n, i] of [[718, 17], [730, 17], [738, 17], [803, 17], [715, 17], [902, 17], [961, 18], [199, 19], [512, 18], [584, 19], [856, 19]] as const) {
       const say = seg(n, i).say.toLowerCase().replace(/[^a-z' ]/g, " ").replace(/\s+/g, " ");
-      for (const item of seg(n, i).slide!.items) {
+      for (const item of seg(n, i).slide!.items.filter((t) => !t.includes("～"))) { // ループ 234: ～ の わくは のぞく
         const it2 = item.toLowerCase().replace(/[^a-z' ]/g, " ").replace(/\s+/g, " ").trim();
         expect(say, `L${n} s${i}: ${item}`).toContain(it2);
       }

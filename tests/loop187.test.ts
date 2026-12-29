@@ -49,7 +49,7 @@ describe("ループ 187: ないよう", () => {
     expect(seg(747, 8).say).toContain("bottom left corner");
     expect(seg(533, 4).say).not.toContain("apples");
     expect(seg(1087, 2).say).not.toContain("holding up my book");
-    expect(seg(757, 7).slide!.items![0]).toContain("“I'm excited.”");
+    expect(seg(757, 7).slide!.items![0]).toContain("you mean, I'm excited."); // ループ 234: まがった 引用符を とった
   });
 
   it("ランダム: 黒板の 文を 先生が いう（L1051・L865・L520・L1110）", () => {

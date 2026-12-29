@@ -86,7 +86,7 @@ describe("ループ 160", () => {
   it("L718・L721・L586・L958・L1027・L490", () => {
     expect(seg(718, 17).say).toContain("I want to visit Italy someday!");
     expect(seg(718, 17).subtitleJa).toContain("イタリア");
-    expect(seg(718, 17).slide!.items).toEqual(["I haven't been abroad yet. I want to visit Italy someday!"]);
+    expect(seg(718, 17).slide!.items).toEqual(["I haven't been abroad yet. I want to visit ～ someday!"]); // ループ 234: Your turn は わく
     expect(seg(721, 7).say).toMatch(/^Riko asks, Kiko, you have a flashlight/);
     expect(seg(721, 7).subtitleJa).toMatch(/^リコちゃん「/);
     expect(seg(586, 7).say).toContain("I say, Yes! The food stands");
