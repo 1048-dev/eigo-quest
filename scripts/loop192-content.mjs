@@ -28,7 +28,7 @@ export const OPS_LEFTOVER = [
   [676,"teacher.segments.17.slide.items",null,["My desk is made of wood!"]],
   [677,"teacher.segments.17.slide.items",null,["We can recycle old boxes!"]],
   [703,"teacher.segments.17.slide.items",null,["I left my hat on the train."]],
-  [704,"teacher.segments.17.slide.items",null,["It's a big green bag with a cat on it."]],
+  [704,"teacher.segments.17.slide.items",null,["It's a ～ bag with a ～ on it."]] /* ループ 234 */,
   [706,"teacher.segments.17.slide.items",null,["What a view! I can see a big tree."]],
   [707,"teacher.segments.17.slide.items",null,["Look out the window! There's a big tree."]],
   [709,"teacher.segments.17.slide.items",null,["I'll have rice balls, please."]],

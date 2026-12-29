@@ -3908,9 +3908,9 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "あなたの ばん。せんせいが きくね。What do you want? sandwich でも tea でも いいよ。さいごの please を わすれずに！",
+            "say": "あなたの ばん。せんせいが きくね。What do you want? sandwich でも tea でも いいよ。I want... の さいごに please を わすれずに！",
             "subtitleJa": "「なにが ほしい？」に、I want ～, please. で こたえてみよう。",
-            "subtitleEn": "What do you want? sandwich, tea. please",
+            "subtitleEn": "What do you want? sandwich, tea. I want... please",
             "gesture": "open_hands",
             "slide": {
               "title": "いってみよう",
@@ -15292,7 +15292,8 @@
             "slide": {
               "title": "いってみよう",
               "items": [
-                "Yes! I want a goldfish.",
+                "I want ～.",
+                "goldfish",
                 "watermelon"
               ],
               "emoji": "🎤"

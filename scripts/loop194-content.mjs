@@ -79,7 +79,7 @@ export const OPS_LEFTOVER = [
   [1032,"teacher.segments.17.slide.items",null,["We are responsible for walking the dog."]],
   [1062,"teacher.segments.17.slide.items",null,["The main point is that friends help each other."]],
   [1068,"teacher.segments.17.slide.items",null,["As you can see in this picture, the beach is sunny."]],
-  [1069,"teacher.segments.17.slide.items",null,["In conclusion, summer is full of fun!"]],
+  [1069,"teacher.segments.17.slide.items",null,["In conclusion, ～ is full of fun!"]] /* ループ 234 */,
   [1073,"teacher.segments.18.slide.items",null,["I have a question about the octopus."]],
   [1083,"teacher.segments.15.slide.items",null,["Long ago, people told stories to explain the stars."]],
   [1086,"teacher.segments.17.slide.items",null,["The story takes place in a little village by the sea."]],

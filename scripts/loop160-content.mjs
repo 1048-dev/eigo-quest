@@ -70,7 +70,7 @@ export const OPS = [
   // 7. L718: ハルの せりふは「いつか イタリアに」（カナダは リコが いった くに）
   ...["say", "subtitleEn"].map((k) => [718, `teacher.segments.17.${k}`, "I want to visit Canada someday!", "I want to visit Italy someday!"]),
   [718, "teacher.segments.17.subtitleJa", "いつか カナダに いきたい！", "いつか イタリアに いきたい！"],
-  [718, "teacher.segments.17.slide.items", null, ["I haven't been abroad yet. I want to visit Italy someday!"]],
+  [718, "teacher.segments.17.slide.items", null, ["I haven't been abroad yet. I want to visit ～ someday!"]] /* ループ 234 */,
   // 8. だれの ことばか わからない せりふ（L721 は リコの しつもんが なく「Yes!」だけ・L586 は 先生の こたえ）
   ...["say", "subtitleEn"].map((k) => [721, `teacher.segments.7.${k}`, "Kiko says, Yes! Here it is.", "Riko asks, Kiko, you have a flashlight in your blue bag, right? Kiko says, Yes! Here it is."]),
   [721, "teacher.segments.7.subtitleJa", "キコちゃん「うん！ はい、これ。", "リコちゃん「キコ、あおい かばんに かいちゅうでんとうが はいってるよね？」 キコちゃん「うん！ はい、これ。"],

@@ -7048,14 +7048,14 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Your turn! Which right is most important to you? Choose one and say because.",
-            "subtitleJa": "あなたの ばん！ あなたに とって いちばん たいせつな けんりは どれ？ ひとつ えらんで、because で りゆうも いってね。",
-            "subtitleEn": "Your turn! Which right is most important to you? Choose one and say because.",
+            "say": "Your turn! Which right is most important to you? Choose one. Say, The right to, and give a reason with because.",
+            "subtitleJa": "あなたの ばん！ あなたに とって いちばん たいせつな けんりは どれ？ ひとつ えらんで、The right to の あとに いってね。because で りゆうも いおう。",
+            "subtitleEn": "Your turn! Which right is most important to you? Choose one. Say, The right to, and give a reason with because.",
             "gesture": "open_hands",
             "slide": {
               "title": "Say it!",
               "items": [
-                "Which right is the most important to you? ― The right to be safe, because everyone needs to feel safe."
+                "The right to ～, because ～."
               ],
               "emoji": "🎤"
             },
@@ -9609,7 +9609,7 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "I'd like to talk about rights and responsibilities. ― Go ahead. We're listening."
+                "I'd like to talk about rights and responsibilities."
               ],
               "emoji": "🎤"
             },
@@ -9625,7 +9625,7 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "I'd like to talk about rights and responsibilities. ― Go ahead. We're listening."
+                "Go ahead. We're listening."
               ],
               "emoji": "🎤"
             },

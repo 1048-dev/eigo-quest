@@ -6299,16 +6299,15 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Here's the point. A great show has three parts. Start with Today, I'll show you how to make. Then give four steps. End with Thank you for watching!",
-            "subtitleJa": "ポイント。すてきな はっぴょうは 3つの パート。Today, I'll show you how to make で はじめる。それから 4つの ステップ。さいごは Thank you for watching!",
-            "subtitleEn": "Here's the point. A great show has three parts. Start with Today, I'll show you how to make. Then give four steps. End with Thank you for watching!",
+            "say": "Here's the point. A great show has three parts. Start with Today, I'll show you how to make. Then give four steps. First, Next, Then, Finally. End with Thank you for watching!",
+            "subtitleJa": "ポイント。すてきな はっぴょうは 3つの パート。Today, I'll show you how to make で はじめる。それから 4つの ステップ（First、Next、Then、Finally）。さいごは Thank you for watching!",
+            "subtitleEn": "Here's the point. A great show has three parts. Start with Today, I'll show you how to make. Then give four steps. First, Next, Then, Finally. End with Thank you for watching!",
             "gesture": "nod",
             "slide": {
               "title": "Point",
               "items": [
                 "Today, I'll show you how to make ～.",
-                "First, ～. Next, ～.",
-                "Then, ～. Finally, ～.",
+                "First, Next, Then, Finally.",
                 "Thank you for watching!"
               ],
               "emoji": "💡"
@@ -6498,7 +6497,7 @@
             "slide": {
               "title": "Answer",
               "items": [
-                "First, cut. Next, fold. Then, glue. Finally, play!"
+                "First, Next, Then, Finally."
               ],
               "emoji": "🏆"
             }

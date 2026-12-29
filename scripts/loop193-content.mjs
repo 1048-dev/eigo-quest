@@ -45,7 +45,7 @@ export const OPS_LEFTOVER = [
   [850,"teacher.segments.17.slide.items",null,["I disagree because fall is my favorite season."]],
   [862,"teacher.segments.17.slide.items",null,["It's just my opinion, but I think yellow is the best color."]],
   [871,"teacher.segments.17.slide.items",null,["Cars fly and robots dance here!"]],
-  [872,"teacher.segments.17.slide.items",null,["This is a robot that waters the flowers."]],
+  [872,"teacher.segments.17.slide.items",null,["This is a robot that ～."]] /* ループ 234 */,
   [874,"teacher.segments.17.slide.items",null,["It's a building which makes energy from the wind."]],
   [875,"teacher.segments.17.slide.items",null,["This is a park that has a big slide."]],
   [876,"teacher.segments.17.slide.items",null,["He's a person who bakes bread."]],
