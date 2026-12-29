@@ -79,7 +79,7 @@ export const OPS_RANDOM = [
   [915,"teacher.segments.19.slide.items",null,["She is famous for finding a comet."]],
   [777,"teacher.segments.16.slide.items",null,["Narrator: One day, a cat found a magic shoe!"]],
   [740,"teacher.segments.17.slide.items",null,["I'm round.","I have a handle."]],
-  [1170,"teacher.segments.16.slide.items",null,["What's your hope for the future?","I hope every town has clean water."]],
+  [1170,"teacher.segments.16.slide.items",null,["What's your hope for the future?","I hope ～."]] /* ループ 236 */,
 ];
 
 /** あたらしい みかた: 図書館／ちからだめしの クイズ（レッスンの なおしは なし） */

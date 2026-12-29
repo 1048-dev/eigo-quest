@@ -100,7 +100,7 @@ export const OPS = [
   B(1000, 16, ["We've arrived!", "The best part was the window seat!"]),
   B(1020, 16, ["The best part was the boat ride."]),
   B(1097, 16, ["Boom! The sky lit up over my town."]),
-  B(1100, 16, ["A little robot wants to be a chef, but it burns every pancake!"]),
+  B(1100, 16, ["～ wants to ～, but ～!"]) /* ループ 236 */,
   B(1101, 17, ["The old box was very quiet, and then… it moved! BOO!"]),
   B(1143, 17, ["I turn off the water when I brush my teeth."]),
   B(1158, 16, ["I can ～."]),

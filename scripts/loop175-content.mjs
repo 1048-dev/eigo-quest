@@ -90,7 +90,7 @@ export const OPS = [
   [1101, "tpr.1.emoji", "🔥", "👂"],
   // 9. Your turn の 黒板が 先生の れいと ちがう・字幕の 英語が 声と ちがう・L1183 の 日本語
   B(959, 18, ["I turn off the faucet."]),
-  B(1141, 16, ["Oceania, because I love the sea!"]),
+  B(1141, 16, ["～, because ～!"]) /* ループ 236 */,
   [621, "teacher.segments.8.subtitleEn", "write Please write back soon!", "write, Please write back soon!"],
   [737, "teacher.segments.17.subtitleEn", "Say it your way, Hmm,", "Say it your way. Hmm,"],
   ja(1183, 20, "こたえは B！ 「そう 思います。じてんしゃは 空気を きれいに たもつから。」いけんと", "こたえは B！「そう 思います。じてんしゃは 空気を きれいに たもつから。」 いけんと"),
