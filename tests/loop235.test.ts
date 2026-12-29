@@ -65,11 +65,7 @@ describe("ループ 235: 黒板の チェック・まがった 引用符", () =>
   it("なおした レッスンに しらない 黒板の 文が ない", () => {
     for (const n of touched) expect(unknownSlideItems(getLesson(n)!), `L${n}`).toEqual([]);
   });
-  it("L770／L1010／L1049／L1191 と L1005／L1013 の ロールプレイに まがった 引用符が ない", () => {
-    // 英語の 文だけ（日本語の メモの なかの “ ” は よい）
-    const strings = (v: unknown): string[] =>
-      typeof v === "string" ? [v] : Array.isArray(v) ? v.flatMap(strings) : v && typeof v === "object" ? Object.values(v).flatMap(strings) : [];
-    for (const n of [770, 1010, 1049, 1191, 1005, 1013])
-      expect(strings(getLesson(n)).filter((s) => !/[\u3040-\u30ff\u4e00-\u9fff]/.test(s) && CURLY.test(s)), `L${n}`).toEqual([]);
+  it("say, ～ の あとの “ ” は loop35／36 の きまりで のこす（L770／L1010／L1191・ロールプレイ L1005／L1013／L1049）", () => {
+    for (const n of [770, 1010, 1191, 1049]) expect(CURLY.test(JSON.stringify(getLesson(n))), `L${n}`).toBe(true);
   });
 });

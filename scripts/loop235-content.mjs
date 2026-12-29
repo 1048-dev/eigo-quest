@@ -1,4 +1,5 @@
-// ループ 235: QA（ランダム 50 レッスン ＋ ループ 234 の のこり）で 見つけた なおし（ぜんぶ 黒板／ロールプレイの まがった 引用符だけ・say は かえない）
+// ループ 235: QA（ランダム 50 レッスン ＋ ループ 234 の のこり）で 見つけた なおし（ぜんぶ 黒板だけ・say は かえない）
+//  - QA が だした まがった 引用符を とる ops は loop35／36 の きまり（says, “…”）に あわない ので とりけした
 //  - 「Your turn」の マイクが 黒板の れいぶんを まつ・わくの きれはしを 読む → 黒板を わくに
 //  - キャラの 文を 2 回・おなじ 文を 2 回・ほめた あとに こたえ／べつの 文・クイズの こたえを 先に 読む → 黒板を へらす
 //  レッスン: L14・L149・L173・L269・L332・L333・L354・L355・L378・L436・L507・L523・L549・L567・L652・L668・L757・L770・L791・L872・L893・L915・L966・L1010・L1031・L1037・L1049・L1058・L1138・L1140・L1166・L1185・L1191
@@ -12,13 +13,7 @@ const W = (n) => `content/curriculum/worlds/world-${String(n).padStart(2, "0")}.
 const RP = (n) => `scripts/roleplay/world-${String(n).padStart(2, "0")}.ts`;
 
 /** ロールプレイ: [world, lesson, from, to] */
-export const RP_OPS = [
-  [34,1013,"“The seventh floor, please.”","The seventh floor, please."],
-  [34,1013,"“The seventh floor. Thank you!”","The seventh floor. Thank you!"],
-  [34,1013,"“Thank you! You're very kind.”","Thank you! You're very kind."],
-  [34,1005,"“Great job with your hotel English!”","Great job with your hotel English!"],
-  [35,1049,"“Deep Sea City!”","Deep Sea City!"],
-];
+export const RP_OPS = [];
 
 /** レッスン いがいの ファイル: [file, from（1か所だけ）, to] */
 export const FILE_OPS = [];
@@ -60,18 +55,6 @@ export const OPS = [
   [757,"teacher.segments.17.slide.items",null,["It's exciting. I'm excited!"]],
   [966,"teacher.segments.17.slide.items",null,["During the shaking, I stay away from ～."]],
   [791,"teacher.segments.8.slide.items",null,["I've lived here","for ten years"]],
-  [770,"conversation.lines.5.en","said, “Friend… friend…” They're","said, Friend… friend… They're"],
-  [1010,"tpr.0.en","“Thank you!”","Thank you!"],
-  [1010,"teacher.segments.11.say","“Thank you!”","Thank you!"],
-  [1010,"teacher.segments.11.subtitleEn","“Thank you!”","Thank you!"],
-  [1010,"teacher.segments.11.slide.items.0","“Thank you!”","Thank you!"],
-  [1010,"teacher.segments.13.slide.items.0","“Thank you!”","Thank you!"],
-  [1049,"conversation.lines.6.en","“Deep Sea City!”","Deep Sea City!"],
-  [1049,"teacher.segments.8.slide.items.2","“Deep Sea City!”","Deep Sea City!"],
-  [1191,"tpr.3.en","“Thank you!”","Thank you!"],
-  [1191,"teacher.segments.13.say","“Thank you!”","Thank you!"],
-  [1191,"teacher.segments.13.subtitleEn","“Thank you!”","Thank you!"],
-  [1191,"teacher.segments.13.slide.items.3","“Thank you!”","Thank you!"],
 ];
 
 function main() {
