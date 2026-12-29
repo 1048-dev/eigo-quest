@@ -6854,3 +6854,31 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+## 改善ループ 231（2026-12-29）— ランダム 50 レッスン（1〜3年 25・4〜6年 25）＋ ループ 230 の のこり 13 → 32 レッスン 45 か所（黒板だけ: 黒板の キャラの 文を つぎの 人の あとに もう いちど 読む 25 レッスン・「Your turn」の マイクが 黒板の れいぶんを まつ／わくの きれはしを 読む 12）・声 43 文 2,756 クレジット ＋ check:all いっかいで PASS → deploy:lean → verify:prod 75/75 OK（本番 = ループ 231）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 2.6 GB。
+
+### QA と 上位 10（BACKLOG の ループ 231）
+- きまりは `.tmp/qa231-rules.md`（qa230 の コピー・つかえる クレジット 約 22,000）。レッスンは 種 20270102・ループ 227〜230 の 200 を のぞく（`.tmp/qa231/pick.mjs`）。
+- サブエージェント 2 つ（前景・いっしょに）: A = 1〜3年 25 レッスン（`.tmp/qa231a`・8 ＋ のこり 6 レッスン・OPS 18・声 2,534 字）・B = 4〜6年 25 レッスン（`.tmp/qa231b`・のこり 7 を ふくめ OPS 27・声 3,150 字）。
+- 上位 10: Your turn の マイクが べつの れいぶんを まつ（L873・L1006・L1015・L891 s17・L997 s16・L1093 s17）・「じぶんの ことばで」の あとに 教科書の 文（L907・L1167・L1093・L848・L444）・L718 s6・L254 s6・L359／L414／L483／L326・L511／L483 の わくの きれはし・4〜6年 L826／L646／L682／L1006／L1015／L1067／L1167／L675・のこり 1〜3年 L490／L492／L594／L597／L205／L184・のこり 4〜6年 L1093 s9／L1150 s7／L1046 s8／L658／L606・のこした もの。
+
+### なおした こと
+- `scripts/loop231-content.mjs`（OPS 45・ぜんぶ 黒板・`.tmp/gen231.mjs` で つくった）→ 32 レッスン。`stickers:index`。`.tmp/dryall215.mjs`: まえの ループの スクリプト 74 は ぜんぶ 0（loop156 は「changes: 0」の 書きかた）。
+- tests: `tests/loop231.test.ts`（38: なおした だんで 声の 文が 台本 どおり・Your turn は きまった めあて なし・黒板の チェック）。`docs/phrasebook.md` を つくりなおし。
+- 声: `tts:generate -- --reserve 20000` → 43 文（5,684 字）・character-cost 2,756（記録の のこり 42,782 → 40,026）→ `loop24-voice-audit --since` 158 はかって よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt231.mjs` forks 2 ワーカー）: shard 1〜4 いっかいで ぜんぶ PASS（5,932 テスト）。
+- **check:all**（`--skip tsc,vitest`・76m18s・`.tmp/checkall231.log`）: **12 ステップ いっかいで ぜんぶ PASS**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 229/230 kB）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1467・ちがう 40・わたしだけ 3）→ `deploy:lean`（43 こ・8.2 分・dpl_Dnh5P9mr8U7AhtPNJPmufKf5AJ8H）→ **verify:prod 75/75 OK**（615 秒）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 231。
+- おなじ 形の のこり 12（L675 s7・L718 s7・L826 s6・L853 s7・L900 s6・L907 s6・L946 s7・L1015 s6・L1045 s6・L1067 s7・L1090 s6・L1167 s7・なおしかたは `.tmp/qa231b/notes.md`）。
+- Your turn の 黒板が 先生の れいで マイクが それを まつ 9（L682・L714・L718・L722・L900・L946・L1045・L1067・L1090）。L220 s17「I'd like, please.」（say を かえる）。
+- わくの きれはし（L1〜600 で 249 レッスン）・まがった 引用符・L316 ハルの 部活・/lesson の bundle 229/230 kB。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
