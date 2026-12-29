@@ -7099,3 +7099,32 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。待ちの ループも おわった。
+
+## 改善ループ 239（2026-12-30）— ランダム 50 レッスン（1〜3年 25・4〜6年 25）＋ ループ 238 の のこり → 10 レッスン 11 か所（ぜんぶ 黒板・say の ことばは かえない・声は みじかく なる だけ）・声 6 文 266 クレジット ＋ check:all 12 ステップ いっかいで PASS → deploy:lean → verify:prod 75/75 OK（619 秒）（本番 = ループ 239）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 1.65〜2.1 GB。
+
+### QA と 上位 10（BACKLOG の ループ 239）
+- きまりは `.tmp/qa239-rules.md`（qa238 の コピー・つかえる クレジット 約 850 → 声の かわらない なおしを 先に・声は 1 人 350 字 まで・予算の ない ものは `skipped-ops.mjs`）。レッスンは 種 20270110・ループ 234〜238 の 250 を のぞく（`.tmp/qa239/pick.mjs`）。
+- サブエージェント 2 つ（前景・いっしょに）: A = 1〜3年 25 ＋ ループ 238 の のこり 6（`.tmp/qa239a`・OPS 4・声 298 字・のこし 11）・B = 4〜6年 25 ＋ ループ 238 の のこり 122（`.tmp/qa239b`・OPS 7・声 327 字・のこし 150）。
+- 上位 10: くりかえしで マイクが とい＋こたえ を まつ 4（L1196 s16／s17・L1057・L1155）・L386 Your turn で 先生が こたえと へんじ まで 言う・Your turn で いわれた こたえが again（L711・L1190）・L494「It's a secret!」だけ だと again・L1046 phonics の めあて・L596 クイズの 黒板が わく・L366「My brother plays.」・のこり・FRAME_SLOT_MAX_WORLD／L316／bundle。
+
+### なおした こと
+- `scripts/loop239-content.mjs`（OPS 11・`.tmp/gen239.mjs` で つくった）→ 10 レッスン。`.tmp/dryall215.mjs` 82 ぜんぶ 0。`.tmp/qa239/unk.mts`（しらない 黒板の 文）0。`stickers:index`・`phrasebook:doc`。
+- tests: `tests/loop239.test.ts`（Your turn は きまった めあて なし 4・めあては みじかい 文 6・声は 台本 どおり・L596 黒板・黒板の チェック）。
+
+### 声
+- `tts:generate -- --reserve 20000` → 6 文（547 字）・character-cost 266（記録の のこり 20,877 → **20,611**・予備を のぞくと 約 611）→ `loop24-voice-audit --since` 6/6 よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）: **いっかいで ぜんぶ PASS**（1187／3086／866／1027）。
+- **check:all**（`--skip tsc,vitest`・`.tmp/checkall239.log`）: **12 ステップ いっかいで ぜんぶ PASS**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 230/230 kB の まま）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1482・ちがう 26・わたしだけ 2・本番だけ 0）→ `deploy:lean`（27 こ・7.9 分・dpl_F3FKULJfUmXd2vAJunRWBijHRYSq）→ **verify:prod 75/75 OK（619 秒）**。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 239。
+- クレジットの のこり 20,611（記録）→ つかえる のは 約 611（約 1,250 字）。つぎからは 声を かえない なおし（字幕・画面・読まれない 黒板・～ の わくに なる 黒板）だけに する。
+- のこり: `.tmp/qa239a/skipped-ops.mjs` 11（L573 s8・L596 s7・L482 s6・L578 s6・L386 wrap・ループ 238 の 6）・`.tmp/qa239b/skipped-ops.mjs` 150（ループ 238 の 122 ＋ あたらしい 28・マイクが とおらない L1112 s18／L1196 s18／L1155 s16・L789）・～ の わくを 読まない きまりの W13 いこう（約 56,000 字）・ほめた あとの こたえ 190（約 12,000 字）・L316・/lesson の bundle 230/230 kB・React #418（まれ）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。待ちの ループも おわった。
