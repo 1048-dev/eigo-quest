@@ -39,7 +39,7 @@ export const OPS_LEFTOVER = [
   [1049,"teacher.segments.17.slide.items",null,["On the one hand, I'm tired. On the other hand, I'm happy."]],
   [1088,"teacher.segments.17.slide.items",null,["I was as busy as a bee today!"]],
   [1165,"teacher.segments.16.slide.items",null,["We all agree that recess is fun."]],
-  [817,"teacher.segments.17.slide.items",null,["A pencil is used for writing!"]],
+  [817,"teacher.segments.17.slide.items",null,["A ～ is used for ～."]],
   [842,"teacher.segments.17.slide.items",null,["I think rabbits are great pets because they're gentle."]],
   [849,"teacher.segments.17.slide.items",null,["I partly agree. Winter is fun, but it's too cold."]],
   [850,"teacher.segments.17.slide.items",null,["I disagree because fall is my favorite season."]],
