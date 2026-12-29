@@ -255,7 +255,7 @@ id: `praise`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1313 / 767 / 671 / 632 / 368 |  |  |
-| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 205 / 147 / 131 / 243 / 98 |  |  |
+| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 205 / 146 / 131 / 243 / 98 |  |  |
 | You said "～" so clearly! | 1+ | - | 0 / 0 / 0 / 0 / 0 |  | Praise the specific thing. |
 
 **Avoid**
