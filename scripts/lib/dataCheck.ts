@@ -373,7 +373,7 @@ export function teacherProblems(lesson: LessonDef): { problems: string[]; ms: nu
     for (const it of s.slide.items) if (!vocab.has(norm(it)) && !spokenInSegment(it, s.say, s.kind)) out.push(`${at}: スライドの「${it}」が レッスンに ない`);
     // run15: 黒板の 英語は かならず 声で きこえる
     // ループ 225: 声で 読むと こわれる わく（I like ～s.・～, please.・日本語・（ ））は わざと 読まない
-    for (const it of unspokenItems(s).filter((x) => !isUnreadableItem(x))) out.push(`${at}: 黒板の「${it}」が 声で きこえない`);
+    for (const it of unspokenItems(s).filter((x) => !isUnreadableItem(x, lesson.world))) out.push(`${at}: 黒板の「${it}」が 声で きこえない`);
   }
   if (t !== tl.totalMs) out.push(`${where}: 合計 ${tl.totalMs} ≠ ${t}`);
   return { problems: out, ms: tl.totalMs, source: tl.source };

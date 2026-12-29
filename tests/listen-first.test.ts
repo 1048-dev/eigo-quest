@@ -81,7 +81,7 @@ describe("ぜんぶの レッスン", () => {
       const partner = lesson.conversation ? pickConversationPartner(lesson.lessonNo, lesson.conversation) : undefined;
       const tl = buildTeacherTimeline(lesson, { partner });
       // ループ 225: 声で 読むと こわれる わく（I like ～s.・～, please.・日本語・（ ））は わざと 読まない
-      for (const s of tl.segments) expect(unspokenItems(s).filter((it) => !isUnreadableItem(it)), `L${lesson.lessonNo} #${s.index} ${s.kind}`).toEqual([]);
+      for (const s of tl.segments) expect(unspokenItems(s).filter((it) => !isUnreadableItem(it, lesson.world)), `L${lesson.lessonNo} #${s.index} ${s.kind}`).toEqual([]);
       expect(tl.totalMs, `L${lesson.lessonNo}`).toBeGreaterThanOrEqual(TEACHER_MIN_MS);
       expect(tl.totalMs, `L${lesson.lessonNo}`).toBeLessThanOrEqual(TEACHER_TIMELINE_MAX_MS);
       const firstWords = tl.segments.find((s) => s.kind === "words");
