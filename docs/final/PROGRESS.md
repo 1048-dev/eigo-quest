@@ -6912,3 +6912,37 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB（parent の やりなおしも）は それぞれ じぶんで とまった。
+
+
+## 改善ループ 233（2026-12-29）— ランダム 50 レッスン（1〜3年 25・4〜6年 25）＋ ループ 232 の のこり → 22 レッスン 38 か所（ほぼ 黒板だけ・L48／L437／L1132 は say も）＋ マイク: 音節で わけた お手本（vol-ca-no）53 か所 ＋ piñata／Café の アクセント・声 38 文 2,278 クレジット ＋ check:all 12 ステップ いっかいで PASS → deploy:lean → verify:prod VERIFY_RESULT（本番 = ループ 233）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 2.5 GB。
+
+### QA と 上位 10（BACKLOG の ループ 233）
+- きまりは `.tmp/qa233-rules.md`（qa232 の コピー・つかえる クレジット 約 17,000・声は 4,000 字 まで）。レッスンは 種 20270104・ループ 229〜232 の 200 を のぞく（`.tmp/qa233/pick.mjs`）。
+- サブエージェント 2 つ（前景・いっしょに）: A = 1〜3年 25 レッスン ＋ L94（`.tmp/qa233a`・OPS 13・声 1,233 字）・B = 4〜6年 25 レッスン ＋ ループ 232 の のこり 20（`.tmp/qa233b`・OPS 25・声 2,573 字）。
+- 上位 10: Your turn の マイクが 黒板の れいぶんを まつ 8（L975 は わくの きれはしも）・音節で わけた お手本 53 か所（L538「vol-ca-no.」に「Volcano.」で 0.19）・おなじ 文を 2 回（L1145 s8 ほか）・L1132 s17・キャラの 文 もう いちど 10・わくの きれはし 7（1〜3年）・piñata を「pi ata」・L94・のこり・のこした もの。
+
+### なおした こと
+- `scripts/loop233-content.mjs`（OPS 38・`.tmp/gen233.mjs` で つくった）→ 22 レッスン。`stickers:index`・`phrasebook:doc`（かわらず）。
+- L1132 s17: B の あんは「like, How did you feel?」だったが、つぎの クイズの こたえ（B「How did you feel at that moment?」）を 先に いう ことに なる（loop170 の テストが 見つけた）→「like, Why were you nervous?」・黒板「Why ～?」に した。loop169／loop170 の スクリプトと tests/loop170 も そろえた → `.tmp/dryall215.mjs` 76 ぜんぶ 0。
+- src `speechMatch.ts` `matchOne`: お手本に「a-b」の ハイフンが あって とおらない とき、ハイフンを つないだ お手本でも くらべて よい ほう（ゆるく なる だけ）。`.tmp/qa233/hy2.mts`: 53/53 とおる・ちがう ことばは again。twenty-one／T-shirt は まえ どおり。
+- src `listenFirst.ts` `itemSpeech`／`normKey`: NFD で アクセントだけ とる（piñata → pinata・Café → Cafe）。まえは 字を まるごと けして「pi ata」と 読み、マイクの めあても「pi ata」だった（L835 の goal・TPR・wrap・s16）。
+- tests: `tests/loop233.test.ts`（なおした だんで 声の 文が 台本 どおり 18・Your turn は きまった めあて なし 11・マイクは いった 文 3・音節／アクセント 4・黒板の チェック）。
+
+### 声
+- `tts:generate -- --reserve 20000` → 38 文（4,692 字）・character-cost 2,278（記録の のこり 37,697 → 35,419）→ `loop24-voice-audit --since` 38/38 よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest（`.tmp/vt233.mjs` forks 2 ワーカー）: shard 1〜4 いっかいで ぜんぶ PASS（6,010 テスト）。
+- **check:all**（`--skip tsc,vitest`・76m39s・`.tmp/checkall233.log`）: **12 ステップ いっかいで ぜんぶ PASS**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151）。**bundle /lesson 230/230 kB（上限 ちょうど・まえは 229）**→ つぎに src を ふやす ときは まず へらす こと。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1470・ちがう 37・わたしだけ 3・本番だけ 0）→ `deploy:lean`（40 こ・8.3 分・dpl_9ZWT7KCiyevhCYPX3rVq6Dg1o8Y7）→ **verify:prod VERIFY_RESULT**。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 233。
+- キャラの 文を もう いちど の のこり（L647 s7・L654 s7・L678 s7・L742 s6/7・L746 s6/7・L767 s7・L1013 s6/7・L1068 s6・なおしかたは `.tmp/qa232b/notes.md`）・こんかいの 小さい もの（L835 s6・L832 s6・L975 s6・L939 s7・L737 s7・L653 s7・L831 s7・L897 s7・`.tmp/qa233b/notes.md`）。
+- ほめた あとに こたえを もう いちど（L77 s17・L242／L419／L523／L549 s19・`.tmp/qa233a/notes.md` に やすい なおしかた）。
+- 「point」の わくの きれはし（L793・L831・L835・L897・L921・L943・L970・L992 s8）・L718 s17・まがった 引用符（L1013 ロールプレイ）・L316・/lesson の bundle 230/230 kB・React #418（まれ）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
