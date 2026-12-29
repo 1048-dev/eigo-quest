@@ -261,8 +261,9 @@ const FRAME_SLOT = /[～〜]/;
 /**
  * ループ 234: 先生が いわなかった ～ の わく（I want ～.）を 読まない ワールドの 上限。
  * 声の 文が かわる（W1〜10 = 約 300 文・W11〜40 は あと 約 290 文・約 62,000 字）ので、クレジットが ある だけ 上げて いく
+ * ループ 235: W11〜12（L301〜360）まで（約 48 文・約 5,300 字）。のこり W13〜40 は 約 56,000 字
  */
-export const FRAME_SLOT_MAX_WORLD = 10;
+export const FRAME_SLOT_MAX_WORLD = 12;
 export const isUnreadableItem = (item: string, world = 99): boolean => BROKEN_TAIL.test(item) || (world <= FRAME_SLOT_MAX_WORLD && FRAME_SLOT.test(item));
 /** 1 つの セグメントの 前に つける listen-first の 数の 上限（授業が ながく なりすぎない ように） */
 const MAX_INTRO_PER_SEGMENT = 3;
