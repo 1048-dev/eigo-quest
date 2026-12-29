@@ -254,7 +254,7 @@ id: `praise`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1313 / 767 / 671 / 632 / 370 |  |  |
+| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1313 / 767 / 671 / 632 / 369 |  |  |
 | You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 205 / 147 / 132 / 244 / 98 |  |  |
 | You said "～" so clearly! | 1+ | - | 0 / 0 / 0 / 0 / 0 |  | Praise the specific thing. |
 
@@ -525,7 +525,7 @@ id: `opinion`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| ～ because ～. | 1+ | L312 | 186 / 295 / 457 / 792 / 743 |  | Simple reasons (I like dogs because they're cute.). |
+| ～ because ～. | 1+ | L312 | 186 / 294 / 457 / 792 / 743 |  | Simple reasons (I like dogs because they're cute.). |
 | I think ～. | 2+ | L386 | 0 / 385 / 383 / 832 / 275 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 42 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 43 / 142 / 26 |  | Ms. Emma asks it from Stage 1. |
