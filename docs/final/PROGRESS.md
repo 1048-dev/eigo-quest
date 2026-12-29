@@ -7010,3 +7010,33 @@ owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。
+
+
+## 改善ループ 236（2026-12-29〜30）— ランダム 50 レッスン（1〜3年 25・4〜6年 25）＋ ループ 235 の のこり → 19 レッスン 19 か所（ぜんぶ 黒板・say の ことばは かえない・声は みじかく なる だけ）・声 13 文 569 クレジット ＋ check:all 12 ステップ いっかいで PASS → deploy:lean → verify:prod 75/75 OK（611 秒）（本番 = ループ 236）
+
+owner-notes: あたらしい もの なし（12/25 の 1 つは ループ 219 で した・git fetch は 許可が いる ので 手元の origin/owner-notes を よんだ）。PLAN の あたらしい Update は なし。C: の あき 約 2.1 GB。
+
+### QA と 上位 10（BACKLOG の ループ 236）
+- きまりは `.tmp/qa236-rules.md`（qa235 の コピー・つかえる クレジット 約 2,900 → 声の かわらない なおしを 先に・声は 1 人 600 字 まで・予算の ない ものは `skipped-ops.mjs`）。レッスンは 種 20270107・ループ 232〜235 の 200 を のぞく（`.tmp/qa236/pick.mjs`）。
+- サブエージェント 2 つ（前景・いっしょに）: A = 1〜3年 25 ＋ L77／L242（`.tmp/qa236a`・OPS 7・声 583 字・のこし 7）・B = 4〜6年 25 ＋ ループ 235 の のこり 66 を たしかめ（`.tmp/qa236b`・OPS 12・声 591 字・のこし 26）。
+- 上位 10: Your turn の マイクが 黒板の れいぶんを まつ 8（L1169 0.18・L1170 は レッスンの 文でも 0.21・L1141 0.29 ほか）・わくの きれはし（L374「I after school.」・L829・L811・L991）・2 回 読む（L369・L595・L1058）・ほめた あとに こたえ 4・point の きれはし W13〜（のこした）・字幕／クイズ／漢字は もんだい なし・L316・bundle。
+
+### なおした こと
+- `scripts/loop236-content.mjs`（OPS 19・`.tmp/gen236.mjs` で つくった）→ 19 レッスン。古い スクリプト loop169（L1100）・loop175（L1141）・loop193（L1170）・loop194（L1024／L1086／L1169）も あたらしい 黒板に そろえた（`.tmp/qa236/older.mjs`）→ `.tmp/dryall215.mjs` 79 ぜんぶ 0。`stickers:index`・`phrasebook:doc`。
+- tests: `tests/loop236.test.ts`（Your turn は きまった めあて なし 9・L374 は「What about you?」で とおる・声が 台本 どおり 9・黒板）。`tests/loop175.test.ts` の L1141 を あたらしい わくに そろえた。
+
+### 声
+- `tts:generate -- --reserve 20000` → 13 文（1,177 字）・character-cost 569（記録の のこり 22,915 → **22,346**・予備を のぞくと 約 2,350）→ `loop24-voice-audit --since` 313/313 よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）: shard 3 で tests/loop175（L1141 の 黒板を きめて いた）だけ FAIL → なおして PASS・ほかは PASS（1174／3061／847＋1／1027）。
+- **check:all**（`--skip tsc,vitest`・`.tmp/checkall236.log`）: **12 ステップ いっかいで ぜんぶ PASS（79m17s）**（smoke 125/125・E2E 40/40 345 OK・a11y・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 230/230 kB の まま）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1481・ちがう 36・わたしだけ 3・本番だけ 0）→ `deploy:lean`（39 こ・13.3 分・dpl_3i3A3FkMwF98RZLmMxxAp3LqdMao）→ **verify:prod 75/75 OK（611 秒）**。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 236。
+- クレジットの のこり 22,346（記録）→ つかえる のは 約 2,350。～ の わくを 読まない きまりの W13 いこう（約 56,000 字）は できない。つぎも 声を かえない なおしを 先に。
+- のこり: `.tmp/qa236a/skipped-ops.mjs` 7（point の きれはし L452／L457／L468／L587／L595・L452 s6・L221 s6）・`.tmp/qa236b/skipped-ops.mjs` 26（point の きれはし 9 ほか）・`.tmp/qa235b/skipped-ops.mjs` 65・L316・/lesson の bundle 230/230 kB・React #418（まれ）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。待ちの ループも とめた。
