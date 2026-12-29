@@ -6115,9 +6115,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Here's the point. Order, ask the price, then pay. I'd like... How much is it? Here you are. ちゅうもん、ねだん、しはらい の じゅんばん！",
-            "subtitleJa": "ポイント。ちゅうもん、ねだん、しはらい の じゅん。I'd like. How much is it? Here you are. ちゅうもん → ねだん → しはらい の じゅんばん！",
-            "subtitleEn": "Here's the point. Order, ask the price, then pay. I'd like... How much is it? Here you are.",
+            "say": "Here's the point. Order, ask the price, then pay. I'd like... please. How much is it? Here you are. ちゅうもん、ねだん、しはらい の じゅんばん！",
+            "subtitleJa": "ポイント。ちゅうもん、ねだん、しはらい の じゅん。I'd like ～, please. How much is it? Here you are. ちゅうもん → ねだん → しはらい の じゅんばん！",
+            "subtitleEn": "Here's the point. Order, ask the price, then pay. I'd like... please. How much is it? Here you are.",
             "gesture": "nod",
             "slide": {
               "title": "つかいかた",
@@ -6271,9 +6271,9 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn! I'm the waiter. Welcome! What would you like? I'd like... How much is it? すきな たべもので ちゅうもんして、ねだんも きいてね。",
-            "subtitleJa": "あなたの ばん！ せんせいが てんいんさん。「いらっしゃいませ！ なにに なさいますか？」 I'd like… How much is it? すきな たべもので ちゅうもんして、ねだんも きいてね。",
-            "subtitleEn": "Your turn! I'm the waiter. Welcome! What would you like? I'd like... How much is it?",
+            "say": "Your turn! I'm the waiter. Welcome! What would you like? I'd like... please. How much is it? すきな たべもので ちゅうもんして、ねだんも きいてね。",
+            "subtitleJa": "あなたの ばん！ せんせいが てんいんさん。「いらっしゃいませ！ なにに なさいますか？」 I'd like… please. How much is it? すきな たべもので ちゅうもんして、ねだんも きいてね。",
+            "subtitleEn": "Your turn! I'm the waiter. Welcome! What would you like? I'd like... please. How much is it?",
             "gesture": "open_hands",
             "slide": {
               "title": "いってみよう",
@@ -8839,8 +8839,7 @@
             "slide": {
               "title": "いってみよう",
               "items": [
-                "It's sweet.",
-                "It's delicious."
+                "It's ～ and ～."
               ],
               "emoji": "🎤"
             },

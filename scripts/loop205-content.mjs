@@ -74,7 +74,7 @@ export const OPS_RANDOM = [
   [533,"teacher.segments.7.say","Riko says, In picture B, the tent is untidy.","Riko says, And look at the tent. In picture B, it's untidy. There are shoes everywhere!"],
   [533,"teacher.segments.7.subtitleEn","Riko says, In picture B, the tent is untidy.","Riko says, And look at the tent. In picture B, it's untidy. There are shoes everywhere!"],
   [533,"teacher.segments.7.subtitleJa","リコちゃん「Bの えでは テントが ちらかってる。」","リコちゃん「それに テントを みて。Bの えでは ちらかってる。くつが あちこちに ある！」"],
-  [533,"teacher.segments.7.slide.items",null,["And look at the tent. In picture B, it's untidy. There are shoes everywhere!","That's unusual! Who left their shoes there?","Ha ha. Maybe it was you, Birimo!"]],
+  [533,"teacher.segments.7.slide.items",null,["And look at the tent. In picture B, it's untidy. There are shoes everywhere!","That's unusual! Who left their shoes there?","Maybe it was you, Birimo!"]], // ループ 232: 2 回 よまない
   [486,"teacher.segments.7.slide.items",null,["I think it will. The clouds are dark.","I don't think so. The wind is strong. It will blow the clouds away.","I hope Birimo is right!"]],
   [840,"teacher.segments.7.slide.items",null,["We finished Stage 3! Thank you, Iris! Thank you, everyone!","Next stop, the Lighthouse of Ideas!","Do they have snacks there?"]],
   [1080,"teacher.segments.7.slide.items",null,["How big are their eyes?","As big as dinner plates!","Do giant squid sleep?","I'm not sure. Scientists are still finding out."]],

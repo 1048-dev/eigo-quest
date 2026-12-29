@@ -73,7 +73,7 @@ export const OPS_LEFTOVER = [
   [1007,"teacher.segments.16.slide.items",null,["I'm afraid the light is broken."]],
   [1016,"teacher.segments.17.slide.items",null,["I'm writing to ask about the hotel pool."]],
   [1021,"teacher.segments.17.slide.items",null,["I think a circle is a great idea because everyone can see each other."]],
-  [1023,"teacher.segments.17.slide.items",null,["I think we should have a longer lunch break because we need time to rest."]],
+  [1023,"teacher.segments.17.slide.items",null,["I think we should ～ because ～."]], // ループ 232: わくに
   [1024,"teacher.segments.17.slide.items",null,["Most students want to have a longer lunch break."]],
   [1026,"teacher.segments.17.slide.items",null,["It's not fair if only one person can use the swing."]],
   [1032,"teacher.segments.17.slide.items",null,["We are responsible for walking the dog."]],

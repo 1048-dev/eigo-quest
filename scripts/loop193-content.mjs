@@ -55,7 +55,7 @@ export const OPS_LEFTOVER = [
   [880,"teacher.segments.17.slide.items",null,["I want to be a robot doctor because I like machines."]],
   [894,"teacher.segments.17.slide.items",null,["If we ride bikes, the city will be quieter."]],
   [897,"teacher.segments.16.slide.items",null,["This article is about a bus that drives itself!"]],
-  [900,"teacher.segments.17.slide.items",null,["The future is something that we build with kind ideas."]],
+  [900,"teacher.segments.17.slide.items",null,["The future is something that we ～."]], // ループ 232: わくに
   [911,"teacher.segments.16.slide.items",null,["She was born in a big city."]],
   [988,"teacher.segments.17.slide.items",null,["I promise to remember our family meeting place."]],
   [697,"teacher.segments.17.slide.items",null,["I've been to the zoo!"]],
