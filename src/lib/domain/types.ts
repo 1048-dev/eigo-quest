@@ -56,6 +56,8 @@ export interface TeacherSegment {
   gesture?: TeacherGesture;
   /** 話した あとの「まち時間」（子どもが まねして いう / からだを うごかす）ミリ秒 */
   pauseMs?: number;
+  /** ループ 242: 「Your turn」で 子どもが じぶんの こたえを いう（黒板の 文は 先生の れい）→ マイクは きまった めあて なし（声は かわらない） */
+  ownAnswer?: boolean;
 }
 
 export interface TeacherScript {

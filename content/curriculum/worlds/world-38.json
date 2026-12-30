@@ -1320,7 +1320,8 @@
               ],
               "emoji": "🎤"
             },
-            "pauseMs": 5000
+            "pauseMs": 5000,
+            "ownAnswer": true
           },
           {
             "kind": "check",
@@ -1988,7 +1989,8 @@
               ],
               "emoji": "🎤"
             },
-            "pauseMs": 5000
+            "pauseMs": 5000,
+            "ownAnswer": true
           },
           {
             "kind": "check",
@@ -5353,7 +5355,8 @@
               ],
               "emoji": "🎤"
             },
-            "pauseMs": 5000
+            "pauseMs": 5000,
+            "ownAnswer": true
           },
           {
             "kind": "check",
@@ -8654,7 +8657,8 @@
               ],
               "emoji": "🎤"
             },
-            "pauseMs": 5000
+            "pauseMs": 5000,
+            "ownAnswer": true
           },
           {
             "kind": "check",
@@ -9329,7 +9333,8 @@
               ],
               "emoji": "🎤"
             },
-            "pauseMs": 4500
+            "pauseMs": 4500,
+            "ownAnswer": true
           },
           {
             "kind": "check",
@@ -15272,7 +15277,8 @@
             },
             "pauseMs": 5000,
             "lang": "en",
-            "subtitleEn": "Your turn! Who could you interview? Maybe a grandma or an older neighbor. Ask them your first question, nice and polite."
+            "subtitleEn": "Your turn! Who could you interview? Maybe a grandma or an older neighbor. Ask them your first question, nice and polite.",
+            "ownAnswer": true
           },
           {
             "kind": "check",
@@ -19298,7 +19304,8 @@
               "emoji": "🎤"
             },
             "pauseMs": 5000,
-            "subtitleEn": "Your turn! What was your favorite moment in the highlands? Say it, and add because."
+            "subtitleEn": "Your turn! What was your favorite moment in the highlands? Say it, and add because.",
+            "ownAnswer": true
           },
           {
             "kind": "check",

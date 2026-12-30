@@ -1976,7 +1976,8 @@
               ],
               "emoji": "🎤"
             },
-            "pauseMs": 4500
+            "pauseMs": 4500,
+            "ownAnswer": true
           },
           {
             "kind": "check",
@@ -9757,7 +9758,8 @@
               "emoji": "🎤"
             },
             "pauseMs": 4500,
-            "subtitleEn": "Your turn! You are the chair. Start a debate about your own topic. Maybe pets at school. Yes team, please begin!"
+            "subtitleEn": "Your turn! You are the chair. Start a debate about your own topic. Maybe pets at school. Yes team, please begin!",
+            "ownAnswer": true
           },
           {
             "kind": "check",
@@ -10403,7 +10405,8 @@
               "emoji": "🎤"
             },
             "pauseMs": 5000,
-            "subtitleEn": "Your turn! Think of a small problem, like lost pencils. Say, One solution is to, and add your idea."
+            "subtitleEn": "Your turn! Think of a small problem, like lost pencils. Say, One solution is to, and add your idea.",
+            "ownAnswer": true
           },
           {
             "kind": "check",
@@ -11033,7 +11036,8 @@
               "emoji": "🎤"
             },
             "pauseMs": 5000,
-            "subtitleEn": "Your turn! Imagine your own idea. If everyone, then your action, we would, then the result."
+            "subtitleEn": "Your turn! Imagine your own idea. If everyone, then your action, we would, then the result.",
+            "ownAnswer": true
           },
           {
             "kind": "check",
@@ -14323,7 +14327,8 @@
               ],
               "emoji": "🎤"
             },
-            "pauseMs": 4500
+            "pauseMs": 4500,
+            "ownAnswer": true
           },
           {
             "kind": "check",

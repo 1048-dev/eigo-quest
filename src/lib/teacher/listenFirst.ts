@@ -242,6 +242,8 @@ const CHILD_ASKS = /(?<!\b(?:I['’]ll|I will|let me|(?<!\b(?:can|may|could)\s+)
  */
 function isOwnAnswerTurn(seg: ListenSegment): boolean {
   if (seg.kind !== "repeat") return false;
+  // ループ 242: 台本で「じぶんの こたえ」と きめた Your turn（全 Your turn スキャンで 先生の れいでも again だった 136 か所）
+  if (seg.ownAnswer) return true;
   const text = `${seg.say} ${seg.subtitleEn ?? ""}`;
   const board = seg.slide?.items ?? [];
   if (!CHILD_TURN.test(text)) return false;

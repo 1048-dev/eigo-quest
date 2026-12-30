@@ -259,6 +259,7 @@ const TeacherSegmentSchema = z.object({
   slide: z.object({ title: str(), items: safeArray(z.string()), emoji: z.string().optional().catch(undefined) }).optional().catch(undefined),
   gesture: z.enum(["wave", "point", "nod", "clap", "think", "open_hands", "mime"]).optional().catch(undefined),
   pauseMs: z.number().finite().nonnegative().optional().catch(undefined),
+  ownAnswer: z.boolean().optional().catch(undefined),
 });
 const RolePlayTextSchema = z.object({ en: z.string(), ja: z.string() });
 export const TeacherScriptSchema = z.object({ minutes: num(3), segments: safeArray(TeacherSegmentSchema) });
