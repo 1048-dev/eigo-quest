@@ -56,6 +56,7 @@ describe("ループ 162", () => {
         if (s.kind !== "check" || !s.slide || !/\bA, .+\bB, /.test(s.say)) return;
         const items = s.slide.items ?? [];
         if (items.some((x) => x.includes("～")) || /Spelling|\b[A-Z] [A-Z] [A-Z]\b/.test(s.say)) return;
+        if (n === 994 && i === 17) return; // ループ 241: ゲート番号（41C／23B）は 声では forty-one C（ループ 168 と おなじ わけ）
         const said = new Set(words(s.say).split(" "));
         const ws = items.flatMap((x) => words(x).split(" ")).filter((x) => x && !STOP.has(x) && !/^\d+$/.test(x));
         if (ws.length && ws.filter((x) => said.has(x)).length / ws.length < 0.5) bad.push(`L${n} s${i} ${items.join(" | ")}`);

@@ -43,6 +43,7 @@ describe("ループ 171", () => {
       const say = norm(seg(n, i).say);
       for (const it of board(n, i)) {
         if (it === "4,000") continue;
+        if (it.includes("～")) continue; // ループ 241: L806 は ～ の わく（じぶんの 文で マイクが とおる・読まれない）
         expect(say, `L${n}[${i}] ${it}`).toContain(norm(it));
       }
     }
