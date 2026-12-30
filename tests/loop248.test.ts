@@ -1,6 +1,6 @@
 /**
  * 改善ループ 248（声 0）: ランダム 30 レッスン QA ＋ クイズ 1,200・ライブラリ の スキャン の なおし
- *  - L100 ハル「はろう！」→「のりで はろう！」・L491 クイズの 黒板を えらぶ ことば（go／goes）に・L1102 ふたりの ことばに ―
+ *  - L100 ハル「はろう！」→「のりで はろう！」・L491 クイズの 黒板を A と B の 文に・L1102 ふたりの ことばに ―
  */
 import { describe, expect, it } from "vitest";
 import { getLesson } from "@/lib/curriculum";
@@ -25,8 +25,8 @@ describe("ループ 248: 字幕・黒板の なおし（声は かわらない�
     expect(seg(100, 6).subtitleJa).toContain("のりで はろう！");
     expect(seg(100, 6).subtitleJa).not.toMatch(/[\u4e00-\u9fff]/);
   });
-  it("L491 クイズの 黒板は go／goes・よむ 文は もとの まま", () => {
-    expect(seg(491, 18).slide!.items).toEqual(["go", "goes"]);
+  it("L491 クイズの 黒板は A と B の 文・よむ 文は もとの まま", () => {
+    expect(seg(491, 18).slide!.items).toEqual(["The moon go around the Earth.", "The moon goes around the Earth."]);
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const s = (buildTeacherTimeline(getLesson(491)! as never).segments as any[]).find((x) => /^Quiz! A, The moon go around/.test(x.say ?? ""));
     expect(s.say).toBe("Quiz! A, The moon go around the Earth. Or B, The moon goes around the Earth. Think!");

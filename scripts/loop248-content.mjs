@@ -1,5 +1,5 @@
 // ループ 248: QA（ランダム 30 レッスン）＋ クイズ 1,200 と ライブラリ ぜんぶの スキャン の なおし（声 0）
-//  - L100 ハル「はろう！」→「のりで はろう！」（1年は「ハロー」と よめる）・L491 クイズの 黒板「moon／Earth」→「go／goes」（よむ 文は かわらない）・L1102 ふたりの ことばに ―
+//  - L100 ハル「はろう！」→「のりで はろう！」（1年は「ハロー」と よめる）・L491 クイズの 黒板「moon／Earth」→ A と B の 文（ループ 163 の きまり・よむ 文は かわらない）・L1102 ふたりの ことばに ―
 // node scripts/loop248-content.mjs [--dry]   （2かい うごかしても おなじ）
 import { readFileSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
@@ -18,7 +18,7 @@ export const FILE_OPS = [];
 export const OPS = [
   [100,"teacher.segments.6.subtitleJa","ハル「はい、どうぞ。はろう！」","ハル「はい、どうぞ。のりで はろう！」"],
   [100,"conversation.lines.1.ja","はい、どうぞ。はろう！","はい、どうぞ。のりで はろう！"],
-  [491,"teacher.segments.18.slide.items",null,["go","goes"]],
+  [491,"teacher.segments.18.slide.items",null,["The moon go around the Earth.","The moon goes around the Earth."]],
   [1102,"teacher.segments.15.subtitleJa","「だれが 山を のぼったと 思う？ クマ！」","「だれが 山を のぼったと 思う？ ― クマ！」"],
 ];
 
