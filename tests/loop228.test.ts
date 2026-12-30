@@ -43,9 +43,9 @@ describe("ループ 228: Your turn は じぶんの 文で マイクが とお�
       expect(s.speakTarget, `L${n}`).toBeUndefined();
     });
   }
-  it("L786 s17 は こたえる 文（しつもんでは ない）を まつ", () => {
+  it("L786 s17 は しつもんを またない（ループ 242: じぶんの こたえ〈Twice a week.〉も とおる → めあて なし）", () => {
     const s = timeline(786).find((x) => x.say.startsWith(raw(786, 17).say.slice(0, 25)))!;
-    expect(s.speakAlts).toEqual(["Once a week.", "Every day."]);
+    expect(s.speakTarget).toBeUndefined();
   });
 });
 

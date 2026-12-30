@@ -19,9 +19,8 @@ const find = (n: number, i: number) => {
   return timeline(n).filter((x) => x.say.startsWith(say.slice(0, 25)));
 };
 
-const ownAnswer: Array<[number, number]> = [[846, 17], [1164, 17]];
+const ownAnswer: Array<[number, number]> = [[846, 17], [1164, 17], [758, 17]]; // ループ 242: L758 も じぶんの アイデア（ownAnswer）
 const target: Array<[number, number, string]> = [
-  [758, 17, "How about adding a dance?"],
   [1074, 9, "400 times."],
 ];
 

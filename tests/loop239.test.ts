@@ -21,10 +21,9 @@ const find = (n: number, i: number) => {
 };
 
 /** Your turn: じぶんの 文 → きまった めあて なし */
-const ownAnswer: Array<[number, number]> = [[386, 16], [366, 17], [711, 17], [1190, 18]];
+const ownAnswer: Array<[number, number]> = [[386, 16], [366, 17], [711, 17], [1190, 18], [494, 17]]; // ループ 242: L494 は ねがいを 言っても よい（ownAnswer）
 /** めあては この 文 だけ */
 const target: Array<[number, number, string]> = [
-  [494, 17, "It's a secret!"],
   [1196, 16, "Have you ever tried it?"],
   [1196, 17, "What happened next?"],
   [1057, 15, "Can I interview you for my research?"],
