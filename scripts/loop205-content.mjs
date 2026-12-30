@@ -58,7 +58,7 @@ export const OPS_RANDOM = [
   [1002,"teacher.segments.6.subtitleJa","もらえる？」「もちろん","もらえる？」 ハルくん「もちろん"],
   [1002,"teacher.segments.7.say","curtains? Not at all.","curtains? Riko says, Not at all."],
   [1002,"teacher.segments.7.subtitleEn","curtains? Not at all.","curtains? Riko says, Not at all."],
-  [1002,"teacher.segments.7.subtitleJa","もらえる？」「ぜんぜん","もらえる？」 リコちゃん「ぜんぜん"],
+  [1002,"teacher.segments.7.subtitleJa","もらえる？」「ぜんぜん","もらえる？ 日が 目に はいって まぶしいの。」 リコちゃん「ぜんぜん"], // ループ 251 で 字幕に 1 文 たした,
   [1122,"teacher.segments.7.say","Are you OK now? Better.","Are you OK now? Riko says, Better."],
   [1122,"teacher.segments.7.subtitleEn","Are you OK now? Better.","Are you OK now? Riko says, Better."],
   [1122,"teacher.segments.7.subtitleJa","だいじょうぶ？」「さっきより","だいじょうぶ？」 リコちゃん「さっきより"],

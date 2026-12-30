@@ -144,7 +144,7 @@ export const OPS_LEFTOVER = [
   [1144,"teacher.segments.6.subtitleJa","いるの？ ― とおくに すんで いる 子も いるんだ。」","いるの？」 わたし「とおくに すんで いる 子も いるのよ。」"],
   [1146,"teacher.segments.7.say","sell? Some shops","sell? I say, Some shops"],
   [1146,"teacher.segments.7.subtitleEn","sell? Some shops","sell? I say, Some shops"],
-  [1146,"teacher.segments.7.subtitleJa","売りにくいの？」 まっすぐな にんじんしか ほしがらない お店も あるの。","売りにくいの？」 わたし「まっすぐな にんじんしか ほしがらない お店も あるの。」"],
+  [1146,"teacher.segments.7.subtitleJa","売りにくいの？」 まっすぐな にんじんしか ほしがらない お店も あるの。","いうんだ。どうして？」 わたし「まっすぐな にんじんしか ほしがらない お店も あるの。」"], // ループ 251 で ハルくんの ことばを ふやした
   [1146,"teacher.segments.8.say","carrot? About three months. Do funny-shaped carrots taste different? No, they","carrot? His uncle says, About three months. Tiago asks, Do funny-shaped carrots taste different? His uncle says, No, they"],
   [1146,"teacher.segments.8.subtitleEn","carrot? About three months. Do funny-shaped carrots taste different? No, they","carrot? His uncle says, About three months. Tiago asks, Do funny-shaped carrots taste different? His uncle says, No, they"],
   [1146,"teacher.segments.8.subtitleJa",null,"ティアゴが おじさんに きくよ。「にんじんを そだてるのに どれくらい かかるの？」 おじさん「やく 3 か月だよ。」 ティアゴ「かたちの おもしろい にんじんは 味が ちがうの？」 おじさん「ううん、おなじ くらい あまいよ。」 かたちは かんけい ないね！"],
