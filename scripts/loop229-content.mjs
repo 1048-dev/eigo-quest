@@ -73,7 +73,7 @@ export const OPS = [
   [1076,"teacher.segments.10.subtitleJa","あなたの ばん！ ecologist。マイナス 2 ど。","あなたの ばん！ ecologist。Every night… they swim up to find food。マイナス 2 ど。"],
   [1093,"teacher.segments.6.slide.items.0",null,"What would you do if you found a magic key?"],
   [1093,"teacher.segments.7.slide.items",null,["Haru, what would you do if you had an invisible cape?","OK, OK. I would help people quietly.","Like a secret hero!"]],
-  [1093,"teacher.segments.10.slide.items",null,["came …","sat …","Out of the egg came … a baby star","Under the cup sat … a frog"]],
+  [1093,"teacher.segments.10.slide.items",null,["sat …","Under the cup sat … a frog","came …","Out of the egg came … a baby star"]], /* ループ 241 */
   [1183,"teacher.segments.6.slide.items.0",null,"Do you think more people will ride bikes in the future?"],
   [1183,"teacher.segments.7.say","because riding in the rain is hard. Kiko says","because riding in the rain is hard, and some towns are full of hills. Kiko says"],
   [1183,"teacher.segments.7.subtitleEn","because riding in the rain is hard. Kiko says","because riding in the rain is hard, and some towns are full of hills. Kiko says"],

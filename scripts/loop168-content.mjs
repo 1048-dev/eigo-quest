@@ -49,7 +49,7 @@ export const OPS = [
   B(757, 18, ["exciting", "excited"]),
   B(759, 18, ["surprising", "surprised"]),
   B(806, 18, ["I'm going to play outside.", "I'm going to eat more vegetables."]), // ループ 170
-  B(994, 17, ["Gate 41C", "Gate 23B"]),
+  B(994, 17, ["41C", "23B"]), /* ループ 241 */
   // 3. クイズの 黒板に A・B が ない（しつもん だけ・ちがう 文・かたち だけ）
   B(333, 18, ["Yes, he is.", "Yes, I am."]),
   B(369, 18, ["Yes, she does.", "Yes, she likes."]),

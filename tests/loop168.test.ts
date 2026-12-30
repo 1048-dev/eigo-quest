@@ -40,7 +40,7 @@ describe("ループ 168", () => {
       // ことば だけの 黒板（rock／bridge）と ゲート番号は 声と 字が ちがう ので じゅんばん だけ べつに みる
       if (pos.every((p) => p >= 0)) expect(pos[0], `L${n} ${JSON.stringify(items)}`).toBeLessThan(pos[1]);
     }
-    expect(board(994, 17)).toEqual(["Gate 41C", "Gate 23B"]);
+    expect(board(994, 17)).toEqual(["41C", "23B"]); // ループ 241: "Gate 41C" は 声で さいごに 読まれた → ゲート番号 だけ
     expect(board(1137, 18)).toEqual(["two s's", "two p's"]);
   });
 

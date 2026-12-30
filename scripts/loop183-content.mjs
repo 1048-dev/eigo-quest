@@ -100,7 +100,7 @@ export const OPS_GRADE3 = [
   [587,"teacher.segments.19.slide.items",null,["They can reuse old shirts."]],
   [593,"teacher.segments.19.say",null,"It's A! Next year, I'm going to learn the drums. Don't forget I'm and to. Fantastic!"],
   [593,"teacher.segments.19.subtitleEn",null,"It's A! Next year, I'm going to learn the drums. Don't forget I'm and to. Fantastic!"],
-  [593,"teacher.segments.19.subtitleJa",null,"こたえは A！「らい年、ドラムを ならう つもりです。」 I'm と to を わすれずに。すばらしい！"],
+  [593,"teacher.segments.19.subtitleJa",null,"こたえは A！「らいねん、たいこを ならう つもりです。」 I'm と to を わすれずに。すばらしい！"], /* ループ 241 */
   [593,"teacher.segments.19.slide.items",null,["Next year, I'm going to learn the drums."]],
   [595,"teacher.segments.19.say",null,"It's B! Stay in one place and ask a helper. Don't walk around alone. You're safe and smart!"],
   [595,"teacher.segments.19.subtitleEn",null,"It's B! Stay in one place and ask a helper. Don't walk around alone. You're safe and smart!"],

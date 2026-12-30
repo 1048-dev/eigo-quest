@@ -71,7 +71,7 @@ export const OPS = [
   B(1178, 19, ["Her friends practiced with her every day.", "Little by little, her voice got stronger."]),
   // 5. Your turn の 黒板が 先生の れいぶんと ちがう
   B(1136, 17, ["I have butterflies in my stomach before a test, or a show."]),
-  B(806, 17, ["On Sunday, I'm going to stretch."]),
+  B(806, 17, ["On ～, I'm going to ～."]), /* ループ 241 */
   B(762, 17, ["Suddenly, it started to rain.", "Suddenly, a cat jumped in."]),
   B(1192, 18, ["Thank you for always believing in me."]),
   // 6. くりかえしの 黒板が 2つの 文を いっしょに みせる（先生は 1つ ずつ）

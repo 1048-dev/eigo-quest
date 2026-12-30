@@ -42,7 +42,7 @@ export const OPS_LEFTOVER = [
   [817,"teacher.segments.17.slide.items",null,["A ～ is used for ～."]],
   [842,"teacher.segments.17.slide.items",null,["I think rabbits are great pets because they're gentle."]],
   [849,"teacher.segments.17.slide.items",null,["I partly agree. Winter is fun, but it's too cold."]],
-  [850,"teacher.segments.17.slide.items",null,["I disagree because fall is my favorite season."]],
+  [850,"teacher.segments.17.slide.items",null,["I disagree because ～."]], /* ループ 241 */
   [862,"teacher.segments.17.slide.items",null,["It's just my opinion, but I think yellow is the best color."]],
   [871,"teacher.segments.17.slide.items",null,["Cars fly and robots dance here!"]],
   [872,"teacher.segments.17.slide.items",null,["This is a robot that ～."]] /* ループ 234 */,
