@@ -7241,3 +7241,34 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった（E2E extras の DB も「DB stopped」）。待ちの ループも おわった。
+
+## 改善ループ 244（2026-12-30）— ランダム 50 レッスン（1〜3年 25・4〜6年 25）→ 6 レッスン 7 か所（声 0）＋ めあての ない「いってみよう！」に「いえたね！👏」→ check:all いっかいで PASS（E2E 345/0）→ deploy:lean → verify:prod 75/75（本番 = ループ 244）
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 1.0 GB（check:all の あいだ 0.9〜1.0 GB・とまらなかった）。
+
+### QA と 上位 10（BACKLOG の ループ 244）
+- ランダム 50 レッスン（種 20270115・ループ 236〜241 の ものを のぞく・`.tmp/qa244/pick.mjs`）。きまりは `.tmp/qa244-rules.md`（qa241 の コピー・**声を かえる なおしは 0**・ownAnswer の つかいかたを 足した）。サブエージェント 2 つ（前景・いっしょに・約 4 分）。
+- A（L29〜L590）: L513「石だ」→「石です」（やく と 字幕）・L97 英語の 字幕の「Birimo says,」。声が いる もの 2（L590 s18・L588 s6）。
+- B（L603〜L1150）: L802 s17「Be the teacher」で 先生の れいでも again 0.59 → ownAnswer・L1142 s15 字幕に こたえも（マイクは とい＋こたえ・字幕を 読むと again 0.47）・L795「3かかん」→「みっかかん」・L835 s7 エマの ことばに「わたし」。声が いる もの 5（L752 s19 クイズの 黒板・L1142 s15・L802 s17 黒板・L647 s7・L620 s7）。
+- クイズの こたえ・ロールプレイ・漢字・1〜2年 かな・Your turn の マイク（0.66〜0.90）は もんだい なし。
+
+### なおした こと（声 0）
+- `scripts/loop244-content.mjs`（7 ops・2かい うごかしても 0・`.tmp/gen244.mjs` で つくった。ownAnswer の ように まだ ない キーも つけられる ように した）。
+- ループ 243 の「つぎ」: きまった めあての ない ばん（ownAnswer・～ の わく）は 子どもが 言っても 画面が かわらなかった → `VirtualClassroom.tsx` の Countdown で、マイクの メーターが 2 かい 0.3 いじょう なら「いってみよう！」→「いえたね！👏」（マイク OFF なら いままで どおり・ばんが かわると もどる）。/lesson の bundle は 230/230 kB の まま。
+- tests/loop244.test.ts（5）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）PASS（1195＋3093＋1010＋1038）。
+- **check:all**（`--skip tsc,vitest`・`.tmp/checkall244.log`）: **いっかいで PASS（76m57s）**・E2E worlds 40/40・345 OK / 0 NG・smoke 125/125・a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 230/230 kB。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1484・ちがう 17・わたしだけ 2・本番だけ 0）→ `deploy:lean`（19 こ・8.0 分・dpl_GmVZGaLAPYcGbpzYgoSoEJNGU4t4）→ **verify:prod 75/75 OK（606 秒）**。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,309（予備を のぞくと 約 309）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 244。
+- のこり: `.tmp/qa244a|b/skipped-ops.mjs`（7）・`.tmp/qa240a|b`・`qa241a` の skipped-ops・L789 s10 黒板「silent h」・W13 いこうの ～ の わく（約 56,000 字）・L316・bundle 230/230 kB（もう 1 バイトも ふやせない かも → つぎに 大きな UI を 足す まえに へらす）・React #418／まとめ動画の とまり（メモリ ふそくの とき だけ）。
+- つぎの 候補: ランダム 50 レッスン QA を つづける・「いえたね」を ほんものの iPhone で（マイクの メーター）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。待ちの ループも おわった。
