@@ -43,7 +43,7 @@ export const OPS_LEFTOVER = [
 export const OPS_RANDOM = [
   [1092,"teacher.segments.7.say","I wish I could talk to animals. That's a kind wish!","I wish I could talk to animals. Riko says, That's a kind wish!"],
   [1092,"teacher.segments.7.subtitleEn","I wish I could talk to animals. That's a kind wish!","I wish I could talk to animals. Riko says, That's a kind wish!"],
-  [1092,"teacher.segments.7.subtitleJa","「やさしい ねがいだね！」","リコちゃん「やさしい ねがいだね！」"],
+  [1092,"teacher.segments.7.subtitleJa","「やさしい ねがいだね！」","リコちゃん「やさしい ねがいだね！"], // ループ 251 で「見て、水が きらきら！」も リコの「…」に
   [1007,"teacher.segments.7.say","Birimo says, I'm sorry.","At the front desk, Birimo says, I'm sorry."],
   [1007,"teacher.segments.7.subtitleEn","Birimo says, I'm sorry.","At the front desk, Birimo says, I'm sorry."],
   [1007,"teacher.segments.7.subtitleJa","しらべて いただけますか？」「もうしわけ","しらべて いただけますか？」 フロントの やくは ビリモ。「もうしわけ"],
