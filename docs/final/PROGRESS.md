@@ -7364,3 +7364,36 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。待ちの ループも とめた。
+
+
+## 改善ループ 248（2026-12-31）— ランダム 30 レッスン ＋ クイズ 1,200 と ライブラリ ぜんぶの スキャン → 3 レッスン 4 か所（声 0）→ check:all PASS（E2E 345/0・ディスクの とめ の あと 5 ステップ やりなおし）→ deploy:lean → verify:prod 75/75 OK（600 秒）（本番 = ループ 248）
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 0.64 GB → `.next-e2e`（E2E で かならず つくりなおす）を けして 約 1.1 GB。
+
+### QA と 上位 10（BACKLOG の ループ 248）
+- きまりは `.tmp/qa248-rules.md`（qa247 の コピー・**声を かえる なおしは 0**）。ランダムは 種 20270123・ループ 237〜247 の ものを のぞく（`.tmp/qa248/pick.mjs`）。サブエージェント 3 つ（前景・いっしょに・約 3 分）。
+- A ランダム 30 レッスン（41〜1133）: L100 ハル「Let's glue it on!」の 字幕が「はろう！」だけ（1年は「ハロー」と よむ）・L1102 s15 とい と こたえ（ふたり）に ― が ない。声が いる もの: L800 ロールプレイ「頭が いたい」→「おとなに つたえて」が ない（`.tmp/qa248a/skipped-ops.mjs`）。Your turn の マイク 11 は じぶんの こたえで とおる。
+- B クイズ（check 区切り 2,400・1,200 くみ）スキャン 4 つ（こたえの A/B と ばしょ 984・えらぶ ものの ぬけ／だぶり 105・ならび 24・「じゃ ない」8）: こたえの まちがい 0。**L491 s18 の 黒板が「moon／Earth」**（えらぶ ものは「The moon go/goes around the Earth.」）。声が いる もの: L184 s18 B だけ「― I like gray.」（`.tmp/qa248b/skipped-ops.mjs`）。
+- C ライブラリ ぜんぶ（おはなし 100・約 1,100 行・とい 300・チャンツ 28・トーク 11）: 数・なまえ・はい/いいえ・時制・こたえ・1〜2年 漢字 → **まちがい 0**。
+
+### なおした こと（声 0）
+- `scripts/loop248-content.mjs`（4 ops・2かい うごかしても 0・`.tmp/gen248.mjs`）: L100 s6 subtitleJa と conversation.lines.1.ja「のりで はろう！」・L491 s18 黒板・L1102 s15 subtitleJa に ―。
+- L491 は さいしょ「go／goes」に したが、tests/loop163（L401〜 の クイズの 黒板に A と B の 文が ある きまり）が おちた → ループ 163 と おなじ 形「The moon go around the Earth.／The moon goes around the Earth.」に。よむ 文は buildTeacherTimeline で まえと おなじ（`.tmp/qa248/spoken.mts`）→ 声 0。
+- tests/loop248.test.ts（4）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）: さいしょ loop163／164／176 の 4 テストが L491 で おちた → なおして その 4 ファイル ＋ loop248 PASS（28）。ほかは ぜんぶ PASS（91＋90＋90＋89 ファイル）。
+- **check:all**（`--skip tsc,vitest`・`.tmp/checkall248.log`）: english-lint・build・data・emoji・render・smoke 125/125・**E2E worlds 40/40・345 OK / 0 NG** PASS。そのあと ディスクの あき 550 MB で とまった（`.next-e2e` を けす ばんの スクリプトが まにあわなかった。**しくじり**: さいしょの ばんは 結果の 行を 1 つ かぞえまちがえ、E2E ビルドの とちゅうで `.next-e2e` を けした → ビルドは そのまま PASS した）。→ あき 0.96 GB で `--only a11y,kana-ui,xbrowser,links,bundle`（`.tmp/checkall248b.log`）: a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151 broken 0・bundle /lesson 230/230 kB → **PASS**（20m19s）。レポート `docs/run10/report/latest.md` に さきの 7 ステップも かいた。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1484・ちがう 14・わたしだけ 2・本番だけ 0）→ `deploy:lean`（16 こ・7.9 分・dpl_3kGHD6XnxtxoaDUxeJNCYenpQoCh）→ **verify:prod 75/75 OK（600 秒）**。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,309（予備を のぞくと 約 309）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 248。
+- **ディスク**: おわりで 約 0.9 GB。check:all は E2E の あと `.next-e2e`（約 420 MB）が のこって 700 MB の とめに かかりやすい。つぎは E2E の 結果の 行（`  → ` の 8 こめ・tsc/vitest を skip した とき）を まって けす（`.tmp/qa248/after-e2e.mjs`）か、さいしょから 2 つに わけて 走らせる。
+- のこり（声が いる → 1月）: L800 ロールプレイ・L184 s18・`.tmp/qa247a|b`・`qa246a`・`qa245a|b`・`qa244a|b`・`qa240a|b`・`qa241a` の skipped-ops・L1092／L1094 #14・say ≠ 黒板 で 2 回 読む 約 30 文・L416 s18・L789 s10・W13 いこうの ～ の わく・L316。ほか bundle 230/230 kB・React #418（まれ）。
+- つぎの 候補: ランダム QA を つづける（クイズ・ライブラリ・会話の ja・小さい ja は ぜんぶ スキャンずみ）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。待ちの ループも おわった。
