@@ -7219,3 +7219,25 @@ owner-notes: あたらしい もの なし（さいごは 12/25・ループ 219 
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。待ちの ループも おわった。
+
+## 改善ループ 243（2026-12-30）— 「Your turn」いがいの じぶんの こたえの マイク ＋ のこりの マイクの もんだいを スキャン → 6 か所 ownAnswer ＋ phonics「silent ～」を めあてから はずす（声 0）→ check:all PASS（E2E 343/1 → extras だけ もう いちど 27/0）→ deploy:lean → verify:prod 75/75（本番 = ループ 243）
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 1.1 GB（check:all の あいだ 1.1〜1.5 GB・とまらなかった）。
+
+### した こと
+- **スキャン**（ループ 242 の「つぎ」）: (1) `.tmp/qa243/scan.mts` = Your turn と 書いて いない けれど じぶんの こたえを きく マイク（What about you・あなたは？・すきな・えらんで など）→ マイク 15,899 の うち 44・ほとんどは「Repeat after me.」の しつもん（そのままで よい）(2) `.tmp/qa243/own.mts` =「your own／じぶんの」の Your turn に ほんとうの こたえ（18 レッスン）(3) `.tmp/qa243/skipmic.mts` = 声まちの のこり（skipped-ops）の うち マイク だけの もの 11。
+- **なおした（声 0・say／黒板／字幕は かえない）**: `scripts/loop243-content.mjs` で ownAnswer: true を 6 か所 — L4 s17（1年「I'm happy.」が again 0.33）・L600 s17（ホスト「Would you like to dance with us?」0.14・ループ 240 #6）・L971 s18（0.58）・L1116 s18（0.43・声まちの op が いらなく なった → `.tmp/qa240b/skipped-ops.mjs` で コメントに）・L1131 s17（0.65 ぎりぎり）・L1163 s17（じぶんの ていあん 0.55）。
+- **コード**: `src/lib/teacher/listenFirst.ts` の isSoundLabel — phonics の「silent ＋ 1 文字」（黒板 43 か所）は おとの しるし（マイクの めあて だけ・声は かわらない）。L789 s9・s10 talk, palm, calf → 1.00。
+- 声の チェック（`.tmp/qa242/voice.mts`）: まえも あとも「missing voice 362」で おなじ → TTS の テキストは かわらない。
+- tests/loop243.test.ts（9）。tsc PASS。vitest 4 shard PASS（1195＋3093＋1010＋1033）。
+- **check:all**（`--skip tsc,vitest`・`.tmp/checkall243.log`・76 分）: 11 ステップ PASS・**E2E 343/1**（[extras] L1 の まとめ動画が 1:59/2:16 で 止まった・あき メモリ 121 MB・おくれ 489 秒）→ `.tmp/e2e215-extras.ts` で progress,extras だけ もう いちど **27/0 PASS**。smoke 125/125・a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 230/230 kB。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1484・ちがう 17・わたしだけ 2）→ `deploy:lean`（19 こ・8.0 分・dpl_61e4eRQZLc3K1n9eJ9HSqjFw3sqH）→ **verify:prod 75/75 OK（605 秒）**。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 243。クレジットの のこり 20,309（記録）→ つかえる のは 約 309。つぎも 声を かえない なおし だけ。
+- のこり: L789 s10 の 黒板「silent h」（talk・palm・calf は silent l・声）・`.tmp/qa240a/skipped-ops.mjs` 15・`.tmp/qa240b/skipped-ops.mjs` 154・`.tmp/qa241a/skipped-ops.mjs` 2・W13 いこうの ～ の わく（約 56,000 字）・L316・bundle 230/230 kB・React #418／まとめ動画の とまり（どちらも メモリ ふそくの とき だけ）。
+- ボーダー（のこした）: L138・L162・L170・L400 は 先生が いう きまった 文を ぬかすと again（いれれば とおる）。
+- つぎの 候補: マイクの ない まち時間（ownAnswer の ばん）で 子どもが なにも 言わなくても すすむ — 1〜2年で「言えたよ」の ほめが あるか 画面で たしかめる。ランダム 50 レッスンの QA に もどる。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった（E2E extras の DB も「DB stopped」）。待ちの ループも おわった。
