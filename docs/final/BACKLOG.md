@@ -2,6 +2,23 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 243（2026-12-30）— **「Your turn」いがいの マイク ＋ のこりの マイクの もんだいを スキャン → 6 か所 ownAnswer ＋ phonics の「silent ～」を めあてから はずす（声 0）**
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 1.1 GB。ループ 242 の「つぎ」を した: (1) Your turn と 書いて いない けれど じぶんの こたえを きく マイク（What about you・あなたは？・すきな・えらんで など）を 1,200 レッスン ぜんぶ スキャン（`.tmp/qa243/scan.mts`・15,899 の うち 44）(2)「your own／じぶんの」の Your turn を ほんとうの こたえで ためす（`.tmp/qa243/own.mts`）(3) 声まちの のこり（skipped-ops）の うち マイク だけの もの 11 を いまの マッチャーで ためす（`.tmp/qa243/skipmic.mts`）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | L4 s17（1年・さいしょの 週）「あなたは いま どんな きもち？ … I'm の あとに つけて」→ めあて「happy. sleepy. hungry.」（3 つ ぜんぶ）で「I'm happy.」が again 0.33 | 1年 | 高 | なおした（ownAnswer・声 0） |
+| 2 | L1163 s17「Now your own proposal!」→ じぶんの ていあんが again 0.55（めあては 先生の 2 つめの れい） | 6年 | 高 | なおした（ownAnswer） |
+| 3 | L1116 s18 ともだちに かける ことば「What's wrong? That must be hard.」（先生の いう とおり）が again 0.43（声まちの のこりに あった） | 6年 | 高 | なおした（ownAnswer → 声の なおしは いらなく なった） |
+| 4 | L600 s17 ホストの ばん（Welcome everyone, and invite them.）→「Would you like to dance with us?」が again 0.14（ループ 240 #6） | 3年 | 中 | なおした（ownAnswer） |
+| 5 | L971 s18「Pack your own kit.」→ じぶんの キットが again 0.58 | 5年 | 中 | なおした（ownAnswer） |
+| 6 | L789 s9・s10 phonics の マイクの めあてに きまりの なまえ「silent l.」「silent h.」→ talk, palm, calf を いっても again 0.50 | 4年（ほか「silent ～」43 か所） | 中 | なおした（コード: phonics の「silent ＋ 1 文字」は おとの しるし・マイク だけ） |
+| 7 | L1131 s17 じぶんの ロールモデル → 0.65 で ぎりぎり とおる | 6年 | 低 | なおした（ownAnswer） |
+| 8 | 声まちの のこりの マイクの もの（L1012・L1057・L1155・L759・L1112・L1196）は ループ 242 の ownAnswer で もう とおる | | — | たしかめた（のこるのは 声の なおし だけ） |
+| 9 | ボーダー: L138・L162・L170・L400 で 先生が いう きまった 文（Wake up!・This is my favorite place.・Welcome!）を ぬかして じぶんの ことば だけ だと again | 1〜3年 | 低 | のこした（先生が その 文を いう ように いって いる・いれれば とおる） |
+| 10 | のこり（声の 予算）: L789 s10 の 黒板「silent h」（talk・palm・calf は silent l）・`.tmp/qa240a/skipped-ops.mjs` 15・`.tmp/qa240b/skipped-ops.mjs` 154・`.tmp/qa241a/skipped-ops.mjs` 2・FRAME_SLOT_MAX_WORLD・L316・bundle 230/230 kB・React #418（まれ） | | 低 | のこした（クレジット） |
+
 ## ループ 242（2026-12-30）— **ぜんぶの「Your turn」の マイクを スキャン（434 か所）→ じぶんの こたえの ばん 136 か所に ownAnswer（声は かわらない）**
 
 owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 1.4 GB。ループ 241 の「つぎは ぜんぶの Your turn を matchSpeechAny で しらべる」を した。ランダム 50 レッスンの かわりに、1,200 レッスンの「Your turn／あなたの ばん」で きまった マイクの めあてが ある 434 か所 ぜんぶ（`.tmp/qa242/scan.mts` → `scan.txt`）を サブエージェント 2 つ（前景・約 3 分・きまりは `.tmp/qa242-rules.md`）が よみ、先生の いう とおりに じぶんの ことを 言った 文を ほんものの マッチャーで ためした（`.tmp/qa242a|b/flags.json`・`notes.md`）。
