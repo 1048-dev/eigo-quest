@@ -7397,3 +7397,36 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。待ちの ループも おわった。
+
+
+## 改善ループ 249（2026-12-31）— ランダム 42 レッスン → 8 レッスン 11 か所（字幕だけ・声 0）→ check:all PASS（2 つに わけて・E2E 344/0）→ deploy:lean → verify:prod 75/75 OK（604 秒）（本番 = ループ 249）
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 0.82 GB。
+
+### QA と 上位 10（BACKLOG の ループ 249）
+- きまりは `.tmp/qa249-rules.md`（qa248 の コピー・**声を かえる なおしは 0**）。ランダムは 種 20270131・ループ 237〜248 の ものを のぞく（`.tmp/qa249/pick.mjs`）。サブエージェント 3 つ（前景・いっしょに・2〜5 分）。
+- A 1〜2年 14（L66〜L376）: L148 s6／s8 ふたりの ことばに なまえ が ない・L283 s2 英語の 字幕が 声と はんたいの じゅんばん（ループ 105 の なおしが はんたいの はし）。
+- B 3〜4年 14（L446〜L786）: もんだい なし（クイズ・字幕・漢字・Your turn の マイク 4 つ）。
+- C 5〜6年 14（L812〜L1188）: 声が さいごに 黒板の 文を 読むのに 字幕に ない 4 か所（L1115 s6・L954 s7・L1020 s8・L984 s17）・ふたりの ことばに ― が ない 4 か所（L1079 s15／s16・L1115 s15／s16）。声が いる もの 9 ops は `.tmp/qa249c/skipped-ops.mjs`（黒板の 文を 2 回 読む L1115 s7・L823 s7・L1069 s7 など）。スキャン: 黒板の 文を ほぼ 2 回 読む 区切りは 1,200 レッスンで 557（`.tmp/qa249c/dupscan.txt`・listenFirst の きまりで なおせるが 声が ぜんぶ かわる → 1月）。
+
+### なおした こと（声 0）
+- `scripts/loop249-content.mjs`（11 ops・2かい うごかしても 0・`.tmp/gen249.mjs`）: 上の 字幕 だけ（subtitleJa 10・subtitleEn 1）。1〜2年の 字幕に 漢字 0。
+- `.tmp/miss211.ts` は miss 70 の まま（声 かわらない）・`.tmp/dryall215.mjs` ふるい ループ 92 こ ぜんぶ 0。
+- tests/loop249.test.ts（4）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）いっかいで PASS（91×4 ＝ 364 ファイル・6,359 テスト）。
+- **check:all**: ディスクが 0.83 GB なので ふるい `.next` を けして（1.25 GB）2 つに わけた。① `--skip tsc,vitest,e2e`（`.tmp/checkall249.log`）: english-lint・build 102・data・emoji・render・smoke 125/125・a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151 broken 0・bundle /lesson 230/230 kB → **PASS（44m19s・いちばん ひくい あき 714 MB）**。② `.next` を けして `--only e2e`（`.tmp/checkall249b.log`）: **worlds 40/40・344 OK / 0 NG PASS（34m20s）**。レポート `docs/run10/report/latest.md` は ① ＋ ② を つないだ。おわってから `.next-e2e` を けした（1.1 GB）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1484・ちがう 18・わたしだけ 2・本番だけ 0）→ `deploy:lean`（20 こ・7.7 分・dpl_9FyfECU1XJPKBtmxQDnZ1x46tzkL）→ **verify:prod 75/75 OK（604 秒）**。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,309（予備を のぞくと 約 309）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 249。
+- **ディスク**: おわりで 約 1.1 GB（`.next` も `.next-e2e` も ない）。「`.next` を けして E2E いがい → `.next` を けして E2E だけ」の 2 つわけは ディスクの とめに かからなかった → つぎも この やりかたで。
+- のこり（声が いる → 1月）: `.tmp/qa249c/skipped-ops.mjs`・黒板の 文を 2 回 読む かたち 557（`.tmp/qa249c/dupscan.txt`）・L800 ロールプレイ・L184 s18・`.tmp/qa240a|b`〜`qa248a|b` の skipped-ops・L1092／L1094 #14・L416 s18・L789 s10・W13 いこうの ～ の わく・L316。ほか bundle 230/230 kB・React #418（まれ）。
+- つぎの 候補: ランダム QA を つづける（5〜6年で「声に ある 黒板の 文が 字幕に ない」が 4 つ → 1,200 ぜんぶ スキャンする かち あり・字幕 だけなら 声 0）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
