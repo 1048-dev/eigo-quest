@@ -105,6 +105,9 @@ const ROOTS = new Set(["inter", "struct", "spect", "rupt", "dict", "ject", "tele
 export function isSoundLabel(text: string, board: readonly string[] = [], kind?: string): boolean {
   const t = text.trim().replace(/[.!?]+$/, "");
   if (isPhonemeNotation(t) || /[a-z]_[a-z]/i.test(t) || /^-|-$/.test(t) || /^['’]|^n['’]t$/.test(t)) return true;
+  // ループ 243: phonics の きまりの なまえ「silent l」「silent h」（L789 など 43 か所）は 子どもが いう ことば では ない
+  //（まえは マイクの めあてが「silent l. talk. palm.」→ talk, palm, calf を いっても「もういちど」0.50）
+  if (kind === "phonics" && /^silent [a-z]$/i.test(t)) return true;
   if (!/^[A-Za-z]+$/.test(t)) return false;
   if (t.length === 1) return t !== "I" && t !== "A";
   if (t === t.toLowerCase() && !/[aeiouy]/.test(t) && !NO_VOWEL_WORDS.has(t)) return true;
