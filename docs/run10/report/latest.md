@@ -1,23 +1,23 @@
 # check:all レポート（さいごの 実行）
 
-- 日時: 2026-12-30T07:26:52.342Z
-- コミット: 8b09152c 改善ループ 244: BACKLOG（ランダム 50 レッスン → 7 か所 声 0 ＋ いえたね）（コミット前の 変更あり）
+- 日時: 2026-12-30T09:36:33.361Z
+- コミット: 7e7d1568 改善ループ 245: BACKLOG（ランダム 50 レッスン → 6 か所 字幕だけ・声 0）（コミット前の 変更あり）
 - コマンド: `npm run check:all -- --skip tsc,vitest`
-- けっか: **PASS**（12 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 76m57s
+- けっか: **PASS**（12 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 76m24s
 
 | # | name | result | count | time | note |
 |---|---|---|---|---|---|
 | 1 | english:lint（ぜんぶ） | ✅ PASS | 199828 strings / 1761 units・error 0 warn 533 info 715 | 19s |  |
-| 2 | next build | ✅ PASS | 102 routes | 7m40s |  |
-| 3 | データの 確認（Phase 2） | ✅ PASS | レッスン 1,200・テスト 2,719・問題 442,929・おはなし 100・力だめし 5・問題の ある データ 0 | 3m07s |  |
-| 4 | 絵文字（Unicode 14+・おなじ 絵・文字・絵にできない ことば） | ✅ PASS | レッスン 1,200・ことばとうごき 9,614・テスト 2,719・問題 256,020・絵を えらぶ 問題 35,188・としょかんと力だめし 144・ファイル 516・問題 0 | 3m06s |  |
-| 5 | 画面の 描画（Phase 3） | ✅ PASS | レッスン 1,200・テスト 3,035・おはなし 100・力だめし 5・描画 380,879・問題 0 | 3m47s |  |
-| 6 | DB 停止の スモーク | ✅ PASS | 125 OK / 0 NG | 6m54s |  |
-| 7 | E2E（本物の DB・Phase 4） | ✅ PASS | worlds 40/40・checks 345 OK / 0 NG・1916s | 34m47s |  |
-| 8 | アクセシビリティ（axe） | ✅ PASS | 29 pages・critical/serious 0・moderate/minor 0 | 1m46s |  |
+| 2 | next build | ✅ PASS | 102 routes | 7m53s |  |
+| 3 | データの 確認（Phase 2） | ✅ PASS | レッスン 1,200・テスト 2,719・問題 442,929・おはなし 100・力だめし 5・問題の ある データ 0 | 3m11s |  |
+| 4 | 絵文字（Unicode 14+・おなじ 絵・文字・絵にできない ことば） | ✅ PASS | レッスン 1,200・ことばとうごき 9,614・テスト 2,719・問題 256,020・絵を えらぶ 問題 35,188・としょかんと力だめし 144・ファイル 516・問題 0 | 3m05s |  |
+| 5 | 画面の 描画（Phase 3） | ✅ PASS | レッスン 1,200・テスト 3,035・おはなし 100・力だめし 5・描画 380,879・問題 0 | 3m37s |  |
+| 6 | DB 停止の スモーク | ✅ PASS | 125 OK / 0 NG | 6m52s |  |
+| 7 | E2E（本物の DB・Phase 4） | ✅ PASS | worlds 40/40・checks 345 OK / 0 NG・1884s | 34m14s |  |
+| 8 | アクセシビリティ（axe） | ✅ PASS | 29 pages・critical/serious 0・moderate/minor 0 | 1m50s |  |
 | 9 | 小1〜2 の 画面に 漢字が ない（run20 D） | ✅ PASS | 55 screens・kanji 0・errors 0・kanji-kids ok | 3m14s |  |
-| 10 | ちがう ブラウザ（WebKit・Firefox） | ✅ PASS | 14 scenarios・fail 0（webkit,firefox） | 9m22s |  |
-| 11 | 内部リンク | ✅ PASS | 4151 URLs（画面 32）・broken 0・crawl errors 0 | 2m48s |  |
+| 10 | ちがう ブラウザ（WebKit・Firefox） | ✅ PASS | 14 scenarios・fail 0（webkit,firefox） | 9m16s |  |
+| 11 | 内部リンク | ✅ PASS | 4151 URLs（画面 32）・broken 0・crawl errors 0 | 2m47s |  |
 | 12 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 211/230 kB・/lesson/[lessonNo] 230/230 kB | 2s |  |
 
 ## JS の 大きさ（First Load JS）
