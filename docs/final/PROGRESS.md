@@ -7430,3 +7430,36 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
+
+
+## 改善ループ 250（2026-12-31）— 1,200 レッスン スキャン「声で よむ 黒板の 文が 字幕に ない」→ 55 レッスン 58 か所（字幕だけ・声 0）＋ ランダム 16 → 0 → check:all PASS（3 つに わけて・E2E 344/0）→ deploy:lean → verify:prod 75/75 OK（607 秒）（本番 = ループ 250）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・クレジットの 件は ループ 240 ごろ すみ）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 1.1 GB。
+
+### QA と 上位 10（BACKLOG の ループ 250）
+- きまりは `.tmp/qa250-rules.md`（qa249 の コピー・**声を かえる なおしは 0**）。`.tmp/qa250/pick.mjs`（種 20270207・ループ 237〜249 を のぞく）。サブエージェント 2 つ（前景・いっしょに・5〜8 分）。
+- A **1,200 レッスン スキャン**（`.tmp/qa250a/scan2.mts`・本物の listenFirst で 区切りを 1 つずつ ならべる）: 黒板から 声に つづく 文で、say の だぶりでも ～ の わくでも ない もの → ほとんどは その レッスンの キーフレーズ（4,415・ふつうの おてほん）。ほんとうの すきまは **おはなしの 区切りで 黒板に ある もう 1 文を 字幕が やくして いない 267 区切り**（1〜6年: 3・6・15・69・67・107）。L750 まで ぜんぶ 1 つずつ 見て 55 レッスン 58 ops。のこり 204 は `.tmp/qa250a/rest-ids.txt`。クイズの こたえの あとの おてほんの 文 134 は のこす。声が いる もの: L61／L66／L102／L104 の とい・L1110 s21・L1147 s9。
+- **気づき**: ループ 249 の `app.mts`／`dupscan.mts` は「おなじ はじまりの say」で 区切りを まちがえる ことが ある（L92 s16 ↔ s19）→ 557 の だぶりで 声の なおしを つくる まえに scan2.mts の ならべかたで スキャンしなおす。
+- B ランダム 16（L17・L44・L76・L91・L129・L132・L244・L248・L257・L400・L420・L616・L649・L672・L765・L780）: クイズ・字幕・漢字・マイク 9 → **もんだい なし**（`.tmp/qa250b/notes.md`）。
+
+### なおした こと（声 0）
+- `scripts/loop250-content.mjs`（58 ops・subtitleJa だけ・2かい うごかしても 0・`.tmp/gen250.mjs`）。1〜2年（L221〜L340）は かな だけ。
+- `.tmp/miss211.ts` miss 70 の まま（声 かわらない）・`.tmp/dryall215.mjs` ふるい ループ 93 こ ぜんぶ 0。
+- tests/loop250.test.ts（3）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）いっかいで PASS（92＋92＋92＋89 ＝ 365 ファイル・6,362 テスト）。
+- **check:all**: ① `--skip tsc,vitest,e2e`（`.tmp/checkall250.log`）: english-lint・build 102・data・emoji・render・smoke 125/125・a11y 29 PASS → **kana-ui の まえで ディスク 663 MB（700 MB の とめ）で とまった**。`.tmp/check-all`・`.tmp/prod-verify` を けし、`npm cache verify`（110 MB）と `npm cache clean --force`（_cacache 約 270 MB・_npx は のこした）→ あき 約 0.97 GB。② `--only kana-ui,xbrowser,links,bundle`（`.tmp/checkall250b.log`）: kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151 broken 0・bundle /lesson 230/230 kB → PASS（19m47s）。③ `.next` を けして `--only e2e`（`.tmp/checkall250c.log`）: **worlds 40/40・344 OK / 0 NG PASS（34m01s）**。レポート `docs/run10/report/latest.md` は ①②③ を つないだ。おわってから `.next-e2e` を けした。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1484・ちがう 30・わたしだけ 2・本番だけ 0）→ `deploy:lean`（32 こ・8.1 分・dpl_2zRFumTNZXjH1F9dH2TFCziNz4F6）→ **verify:prod 75/75 OK（607 秒）**。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,309（予備を のぞくと 約 309）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 250。
+- **ディスク**: おわりで 約 1.4 GB（`.next`・`.next-e2e` なし）。npm の キャッシュは もう ほぼ ない → つぎに たりなく なったら `.tmp` の ふるい もの か `git repack -d -q`。
+- **つぎの 候補（声 0）**: `.tmp/qa250a/rest-ids.txt` の 204 区切り（L751〜・おなじ かたち・`.tmp/qa250a/look.mts` で 1 つずつ 見られる）。
+- のこり（声が いる → 1月）: 上の L61／L66／L102／L104・L1110 s21・L1147 s9・`.tmp/qa249c/skipped-ops.mjs`・だぶり 557（scan2 で しなおす）・L800 ロールプレイ・L184 s18・`.tmp/qa240a|b`〜`qa248a|b` の skipped-ops・L1092／L1094 #14・L416 s18・L789 s10・W13 いこうの ～ の わく・L316。ほか bundle 230/230 kB・React #418（まれ）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
