@@ -7188,3 +7188,34 @@ owner-notes: あたらしい もの なし（さいごは 12/25・ループ 219 
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。待ちの ループも おわった。
+
+## 改善ループ 242（2026-12-30）— ぜんぶの「Your turn」の マイクを スキャン（434 か所）→ じぶんの こたえの ばん 136 か所に ownAnswer（きまった めあて なし・声 0）＋ check:all 11 ステップ PASS ＋ E2E 344/1（まれな React #418）→ parent だけ もう いちど 26/0 → deploy:lean → verify:prod 75/75 OK（599 秒）（本番 = ループ 242）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・ループ 219 で した）。PLAN の あたらしい Update は なし。C: の あき 約 1.4 GB（check:all は じぶんの 700 MB ストップを たよりに スタート・さいごまで 1.4 GB）。
+
+### QA と 上位 10（BACKLOG の ループ 242）
+- ループ 241 の「つぎは ぜんぶの Your turn を matchSpeechAny で しらべる」を した（ランダム 50 レッスンの かわり）。`.tmp/qa242/scan.mts`（ほんものの buildTeacherTimeline）→ 1,200 レッスンで「Your turn／あなたの ばん」の repeat に きまった めあてが ある ところ **434 か所**（`scan.txt`・セグメント番号つき）。
+- サブエージェント 2 つ（前景・いっしょに・約 3 分・きまりは `.tmp/qa242-rules.md`）が 217 ずつ よみ、先生の いう とおりに じぶんの ことを 言った 文を `matchSpeechAny` で ためした → **136 か所**（A = L1〜777 で 43・B = L778〜1200 で 93・`.tmp/qa242a|b/flags.json`・`notes.md`）。先生の れいでも again（L52「By car!」・L741・L758・L763・L691・L765・L735）・L681 めあてと ちがう れい・L712／L721 めあてが 言わせたい 文と ちがう・L766 めあてが しじ「Say it with feeling.」・5〜6年で とい＋こたえ まるごと。
+- 黒板を ～ の わくに する（ループ 223〜241 の やりかた）と 声を つくりなおす（1 か所 約 50 クレジット・のこり 約 309）→ 136 か所は むり。
+
+### なおした こと（声 0）
+- 台本の セグメントに **`ownAnswer: true`**（`src/lib/domain/types.ts`）→ `listenFirst.ts` の `isOwnAnswerTurn` が さいしょに みる → きまった めあて なし（どんな こたえでも とおる・まち時間は おなじ）。API の `LessonSchema`（contracts.ts）にも 足した（zod が しらない キーを すてる ので、クライアントで めあてが もどらない ように）。
+- `scripts/loop242-content.mjs`（OWN_ANSWER 136・Your turn で ない セグメントなら とまる・2かい うごかしても 0・`.tmp/gen242.mjs` で つくった）。say・黒板・字幕は かえない → TTS の ジョブ 131,529 の うち 声の ない もの 362 は まえと おなじ（`.tmp/qa242/voice.mts`）。
+- tests: `tests/loop242.test.ts`（136 か所 めあて なし・LessonSchema を とおっても のこる・ownAnswer の ない Your turn〈L42〉は めあて あり）。古い テスト: loop228（L786 は めあて なし）・loop239（L494）・loop240（L758）を じぶんの こたえに（`.tmp/qa242/older.mjs`）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり **20,309**（予備を のぞくと 約 309）の まま。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）: shard 3・4 PASS（1005／1027）、shard 1・2 は 古い テスト 3 つ（L758・L786・L494 に めあてが ある と みて いた）→ なおして その 4 ファイル 182/182 PASS。
+- **check:all**（`--skip tsc,vitest`・`.tmp/checkall242.log`）: 11 ステップ PASS・**E2E 344/1**（[parent] 保護者（C）の /login で まれな React #418・その とき あき メモリ 133 MB）→ `.tmp/e2e232-parent.ts` で parent だけ もう いちど **26/0 PASS**。smoke 125/125・a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151・bundle /lesson 230/230 kB の まま。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1484・ちがう 46・わたしだけ 2・本番だけ 0）→ `deploy:lean`（48 こ・8.0 分・dpl_Aou2HDaLgERja2PtuEbm8Ae5dHBN）→ **verify:prod 75/75 OK（599 秒）**。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 242。
+- クレジットの のこり 20,309（記録）→ つかえる のは 約 309。つぎからも 声を かえない なおし だけ（1月に クレジットが もどるまで）。
+- のこり: `.tmp/qa240a/skipped-ops.mjs` 15・`.tmp/qa240b/skipped-ops.mjs` 155・`.tmp/qa241a/skipped-ops.mjs` 2・L600 さそう 文の マイク・～ の わくを 読まない きまりの W13 いこう（約 56,000 字）・ほめた あとの こたえ 190（約 12,000 字）・L316・/lesson の bundle 230/230 kB・React #418（まれ・/login）。
+- ownAnswer で、まえの ループの「黒板を ～ の わくに して 声を つくりなおす」なおしが いらなく なった。skipped-ops の うち マイクの めあて だけの もの（声が いる）は ownAnswer で 声なしに できる かも → つぎに しらべる。repeat いがいの マイク（words・expressions の くりかえし）の めあても おなじ スキャンが できる。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。待ちの ループも おわった。
