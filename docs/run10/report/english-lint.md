@@ -1,8 +1,8 @@
 # English lint: all
 
-- 日付: 2026-12-29
+- 日付: 2026-12-30
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
-- しらべた 文字列: 199826（1761 ユニット）
+- しらべた 文字列: 199828（1761 ユニット）
 - 結果: **error 0 / warn 533 / info 715**
 
 ルールの いみは docs/english-style-guide.md §11。
@@ -1494,13 +1494,13 @@
 - **warn** punctuation `teacher.segments[10].subtitleEn` — "…" → "..."  
   > Out of the egg came … a baby star! Keep a baby star together. Your turn! Under the cup sat … a frog!
 - **warn** punctuation `teacher.segments[10].slide.items[0]` — "…" → "..."  
-  > came …
-- **warn** punctuation `teacher.segments[10].slide.items[1]` — "…" → "..."  
   > sat …
-- **warn** punctuation `teacher.segments[10].slide.items[2]` — "…" → "..."  
-  > Out of the egg came … a baby star
-- **warn** punctuation `teacher.segments[10].slide.items[3]` — "…" → "..."  
+- **warn** punctuation `teacher.segments[10].slide.items[1]` — "…" → "..."  
   > Under the cup sat … a frog
+- **warn** punctuation `teacher.segments[10].slide.items[2]` — "…" → "..."  
+  > came …
+- **warn** punctuation `teacher.segments[10].slide.items[3]` — "…" → "..."  
+  > Out of the egg came … a baby star
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1094 — She Had Never Seen the Sea
