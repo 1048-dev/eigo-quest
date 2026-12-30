@@ -159,12 +159,22 @@ function Countdown({ left, total, prompt, mic, compact }: { left: number; total:
   const r = 34;
   const c = 2 * Math.PI * r;
   const frac = total > 0 ? Math.max(0, Math.min(1, left / total)) : 0;
+  // ループ 244: きまった めあての ない ばん（じぶんの こたえ・～ の わく）は 声を きいても なにも かわらなかった →
+  // マイクの メーターが 2 かい 0.3 いじょう（こえが きこえた）なら「いえたね！」（ばんが かわると key で もどる）
+  const loud = useRef(0);
+  const [heard, setHeard] = useState(false);
+  useEffect(() => {
+    if (heard || !mic.on || mic.level < 0.3) return;
+    loud.current++;
+    if (loud.current >= 2) setHeard(true);
+  }, [mic.on, mic.level, heard]);
+  const text = heard && prompt === "いってみよう！" ? "いえたね！👏" : prompt;
   const box = compact
     ? "ring-pop absolute inset-x-2 bottom-2 flex items-center justify-center gap-3 rounded-xl bg-[#0f2a20]/85 px-3 py-1 backdrop-blur-[2px]"
     : "ring-pop absolute inset-0 flex flex-col items-center justify-center gap-1 rounded-xl bg-[#0f2a20]/80 backdrop-blur-[2px]";
   return (
     <div className={box} role="status" aria-live="polite">
-      <p className={`font-chalk font-black text-[#ffe066] ${compact ? "text-lg sm:text-xl" : "text-xl sm:text-2xl"}`}>{compact ? `🎤 ${prompt}` : prompt}</p>
+      <p className={`font-chalk font-black text-[#ffe066] ${compact ? "text-lg sm:text-xl" : "text-xl sm:text-2xl"}`}>{compact ? `🎤 ${text}` : text}</p>
       <svg viewBox="0 0 80 80" className={compact ? "h-11 w-11" : "h-20 w-20 sm:h-24 sm:w-24"} aria-hidden>
         <circle cx={40} cy={40} r={r} fill="none" stroke="#ffffff22" strokeWidth={7} />
         <circle cx={40} cy={40} r={r} fill="none" stroke="#ffe066" strokeWidth={7} strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - frac)} transform="rotate(-90 40 40)" style={{ transition: "stroke-dashoffset 80ms linear" }} />

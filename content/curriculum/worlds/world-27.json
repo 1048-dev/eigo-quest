@@ -9247,7 +9247,7 @@
           {
             "speaker": "Riko",
             "en": "For three days. It's hard, but I love it, too!",
-            "ja": "3かかん だよ。むずかしいけど、わたしも だいすき！"
+            "ja": "みっかかん だよ。むずかしいけど、わたしも だいすき！"
           }
         ],
         "aiTask": {
@@ -14307,7 +14307,8 @@
               ],
               "emoji": "🎤"
             },
-            "pauseMs": 5000
+            "pauseMs": 5000,
+            "ownAnswer": true
           },
           {
             "kind": "check",
