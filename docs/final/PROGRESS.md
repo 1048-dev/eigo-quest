@@ -7332,3 +7332,35 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。待ちの ループも おわった。
+
+## 改善ループ 247（2026-12-30〜31）— ランダム 30 レッスン ＋ 1,200 レッスン ぜんぶの スキャン 2 つ → 4 か所 ＋ マイクの めあての きまり 1 つ（12 区切り）（声 0）→ check:all PASS（E2E 345/0・ディスクの とめ の あと 2 ステップ やりなおし）→ deploy:lean → verify:prod 75/75 OK（605 秒）（本番 = ループ 247）
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 0.75 GB（`git repack -d -q` では ふえず）。
+
+### QA と 上位 10（BACKLOG の ループ 247）
+- きまりは `.tmp/qa247-rules.md`（qa246 の コピー・**声を かえる なおしは 0**・ループ 246 で スキャンずみ の ものを 足した）。サブエージェント 3 つ（前景・いっしょに・約 5〜6 分）。
+- A ランダム 30 レッスン（種 20270122・ループ 237〜246 の ものを のぞく・`.tmp/qa247/pick.mjs`）: **phonics の マイクの めあてに 語根「port」「rupt」が のこる**（L1044 s10「Your turn! Transport. Erupt. Project.」→ めあて「port. rupt. transport.」→ ただしく 言っても again 0.33）。1,200 レッスン スキャンで 12 区切り（L921×2・L922・L923・L924・L961・L1042×2・L1044×2・L1045・L1049）。ほか L391 s0 まちの なまえ「サンライズ ハーバー」→ あさひのみなとまち・L1091 s9／L1095 s9 字幕が マイクの めあて（黒板の 文）より みじかい（again 0.48）。
+- B 会話の ja スキャン（ぜんぶ 7,645 行・数／はい いいえ／ない／なまえ／ずれ など 6 つの スキャナ・約 1,100 フラグを 見た）: **ほんものの まちがい 0**。声が いる うすい もの 1（L1085「three nests before one stayed up」）。
+- C 小さい ja の スキャン（expressions 4,700・tpr 4,800・vocab 4,900・phonics tip 1,200・recap 3,600）: ほんもの 1（L1179 tpr「new learners」の ja が「あたらしい 1 年生」）。うすい もの（L492 ring 💍・L945 north＝みぎ・L390/L375 recap「4 文」）は のこした。
+
+### なおした こと（声 0）
+- `src/lib/teacher/listenFirst.ts` `isSoundLabel`: ROOTS に port・語根は 1 文字 ながい ことばでも 一部と みる（rupt ← erupt）。マイクの めあて だけ が かわる（声・字幕は そのまま）。
+- `scripts/loop247-content.mjs`（4 ops・2かい うごかしても 0・`.tmp/gen247.mjs`）: L391 s0・L1091 s9・L1095 s9 の subtitleJa・L1179 tpr.0.ja。1〜2年の 字幕に 漢字 0。
+- tests/loop247.test.ts（5）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）PASS（1200＋3104＋1010＋1037・362 ファイル）。
+- **check:all**（`--skip tsc,vitest`・`.tmp/checkall247.log`）: 11 ステップ PASS（E2E worlds 40/40・345 OK / 0 NG・smoke 125/125・a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14）・73m24s。**さいごの 内部リンク の まえに ディスクの あき 698 MB で じぶんで とまった**（700 MB の とめ）。→ `.tmp` の ふるい ダンプ 3 つ（約 11 MB）を けして `--only links,bundle`: links PASS（4151・broken 0）・bundle は また 646 MB で とまった → bundle は ビルドの ログを 読む だけ なので `scripts/bundle-budget.ts` を じかに: PASS（/map 211・/lesson 230/230 kB）。レポート `docs/run10/report/latest.md` に つづきを かいた。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1484・ちがう 15・わたしだけ 2・本番だけ 0）→ `deploy:lean`（17 こ・8.3 分・dpl_4TX6vLNU9MGwf3cZGqcnKAdywhh9）→ **verify:prod 75/75 OK（605 秒）**。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,309（予備を のぞくと 約 309）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 247。
+- **ディスク**: check:all の あいだに 0.81 → 0.65 GB まで へった（オーナーさんの アプリ？）。つぎは はじめに あきを 見て、0.8 GB より すくなければ `.tmp` の ふるい もの（voice.json いがい）を けしてから。
+- のこり: L1092 #14・L1094 #14 phonics「Your turn!」の 文が マイクの めあてに ない（黒板＝声 → 1月）・`.tmp/qa247a|b/skipped-ops.mjs`（L207 s18・L1085）・`.tmp/qa246b|c/notes.md`・say ≠ 黒板 で 2 回 読む 約 30 文・L416 s18・L789 s10・W13 いこうの ～ の わく・L316・bundle 230/230 kB・React #418（まれ）。
+- 会話の ja と 小さい ja は ぜんぶ スキャンして ほぼ きれい。つぎの 候補: ランダム QA を つづける・phonics の マイクの めあての のこり（L1092 の かたち）を ぜんぶ スキャン。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。待ちの ループも とめた。
