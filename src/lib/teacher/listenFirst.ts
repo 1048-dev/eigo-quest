@@ -96,7 +96,7 @@ const NO_VOWEL_WORDS = new Set(["mr", "mrs", "ms", "dr", "tv", "cd", "dvd", "pc"
 /** 2 文字の ことば（phonics の 黒板でも ことば として いう） */
 const TWO_LETTER_WORDS = new Set(["am", "an", "as", "at", "be", "by", "do", "go", "he", "hi", "if", "in", "is", "it", "me", "my", "no", "of", "oh", "ok", "on", "or", "ox", "so", "to", "up", "us", "we", "ow"]);
 /** phonics の 語根（4 文字 いじょう。ことばとしては 書かれない） */
-const ROOTS = new Set(["inter", "struct", "spect", "rupt", "dict", "ject", "tele", "auto", "trans", "micro", "therm", "thermo", "scope", "phon", "ough"]);
+const ROOTS = new Set(["inter", "struct", "spect", "rupt", "dict", "ject", "tele", "auto", "trans", "micro", "therm", "thermo", "scope", "phon", "ough", "port"]);
 /**
  * ループ 224: 黒板の「おとの しるし」— 発音記号（/dʒ/）・つづりの かたまり（sh・ck・st・str・-nd・-ure・i_e）・1 文字（s・t）・
  * phonics の ことばの 一部（geo ← geothermal・qu ← queen・oa ← boat）。子どもが まねるのは 音で、ブラウザの 認識は これを
@@ -115,7 +115,8 @@ export function isSoundLabel(text: string, board: readonly string[] = [], kind?:
   // phonics: 2 文字の つづり（ee・oa・ai・ew・gu）と、ほかの ことばの 一部（geo・struct・rupt・inter）
   const low = t.toLowerCase();
   if (t === low && t.length === 2 && !TWO_LETTER_WORDS.has(t)) return true;
-  return (t.length <= 3 || ROOTS.has(low)) && board.some((o) => /^[A-Za-z]+$/.test(o.trim()) && o.trim().length >= t.length + 2 && o.trim().toLowerCase().includes(low));
+  // ループ 247: 語根は 1 文字 ながい ことばでも 一部（rupt ← erupt・port ← transport）。まえは L1044 など 12 か所で めあてに のこり「もういちど」
+  return (t.length <= 3 || ROOTS.has(low)) && board.some((o) => /^[A-Za-z]+$/.test(o.trim()) && o.trim().length >= t.length + (ROOTS.has(low) ? 1 : 2) && o.trim().toLowerCase().includes(low));
 }
 
 /** まねして いう 時間（ことばが ながいほど ながく。ふつうの 子どもが 1 回 いえる くらい） */
