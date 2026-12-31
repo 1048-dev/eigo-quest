@@ -2,6 +2,23 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 254（2026-12-31）— **TPR の「Say thank you.」で「thank you」だけ でも とおる（src・49 か所）＋「Say ○○」スキャン 218 ＋ じぶんの こたえ 2 か所 ＋ ランダム 14 → 字幕 2 か所・声 0**
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 1.3 GB。スキャン `.tmp/qa254/say.mts`（マイクの ある 区切りで 先生が「Say ○○」と いう 218 → ○○ だけ いうと とおらない 129 → なおして 73・のこりは ほぼ フォニックスの「Say it fast」など まちがい ヒット）・TPR の えらぶ こたえ `.tmp/qa254/tpr.mts`・じぶんの こたえ `.tmp/qa254/own.mts`。ランダム 14（1〜4年・種 20270254・`.tmp/qa254/pick.mjs`・サブエージェント 1 つ 前景）: L160 L185 L195 L220 L259 L299 L385 L407 L459 L464 L543 L602 L642 L735（`.tmp/qa254a/notes.md`）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | TPR の「Say thank you.」で マイクの めあてが めいれい ぜんぶ（Say thank you.）→ いわれた とおり「thank you」だけ いうと「もういちど」（1〜2年に おおい） | L37・L65・L79・L82・L88・L89・L185・L189・L308 ほか 49 区切り | 中 | なおした（src `tprSayPhrase`: Say の あとの ことばも えらぶ こたえに・and bow／with a smile／in a big voice は のぞく・めいれい ぜんぶも とおる・声 0） |
+| 2 | 「Say "Oh no!" sadly.」「Say Shh! with your finger.」「Say slowly, Check... your... sources!」 | L653・L726・L1057・L718・L633・L766・L1124 | 中 | なおした（#1 と おなじ） |
+| 3 | L667 s17「What did you see? Say, I observed...」・L987 s17「Say your morning steps.」で めあてが れいぶん だけ → じぶんの こたえ（I observed the raisins go up…）で「もういちど」 | L667・L987 | 中 | なおした（ownAnswer・声 0） |
+| 4 | ほかの じぶんの こたえ（L706・L707・L752・L810・L1075・L1117・L1122・L1142 ほか）| 10 か所 | — | たしかめた（じぶんの こたえで とおる・`.tmp/qa254/own.mts`） |
+| 5 | L464 s19: 声で 読む 黒板の 文（The stairs weren't wide…）が 字幕に ない | L464 | 小 | なおした（字幕） |
+| 6 | L459 s17: 声が「I went to... I stayed home.」で おわるのに 字幕は I went to… だけ | L459 | 小 | なおした（字幕）。声を「Or, I stayed home.」に する のは `.tmp/qa254a/skipped-ops.mjs` |
+| 7 | L62 TPR「Say your name.」（じぶんの 名まえ）| L62 | 小 | のこす（字幕は「まねして いってみよう」＝ めいれい ぜんぶ を いう） |
+| 8 | 「Say the letters.」「Say the answer.」「Say R, then L!」（ことばの 名まえ）| L182・L458・L1178 ほか | — | のこす（めいれい ぜんぶ で とおる） |
+| 9 | ループ 253 #6〜#9（L979 s17・いいかたの 指示・-ity・L991）| — | 小 | のこす |
+| 10 | 声が いる もの（ループ 251〜253 の のこり） | — | — | 1月（クレジット） |
+
 ## ループ 253（2026-12-31）— **フォニックスの「Your turn! Can it fly? What is it?」で マイクの めあてを 先生が いった 英語に（src・14 か所）＋ フォニックス いがいの Your turn スキャン → 0 ＋ ランダム 14 → 字幕 4 か所・声 0**
 
 owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 0.97 GB。スキャン `.tmp/qa253/yt.mts`（フォニックス いがい 236 → 1 つ だけ・まちがい ヒット）・ぜんぶの マイクの めあて `.tmp/qa253/dump.mts`（15,891・まえ `before.tsv`／あと `after.tsv`・くらべ `cmp.mjs`）。ランダム 14（5〜6年・種 20270253・`.tmp/qa253/pick.mjs`・サブエージェント 1 つ 前景）: L808 L853 L863 L893 L932 L953 L979 L1058 L1071 L1073 L1096 L1129 L1158 L1167（`.tmp/qa253a/notes.md`）。
