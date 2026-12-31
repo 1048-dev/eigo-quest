@@ -51,4 +51,14 @@ describe("ループ 254: TPR の Say ○○ は ○○ だけ でも とおる",
     const s = segs(987).find((x) => /morning steps/.test(x.say))!;
     expect(s.speakTarget).toBeUndefined();
   });
+  it("字幕 2 こ（L464・L459）・もう はいって いる", () => {
+    const subs = (OPS as [number, string, string, string][]).filter(([, p]) => p.endsWith("subtitleJa"));
+    expect(subs.length).toBe(2);
+    for (const [n, path, , to] of subs) {
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      let v: any = getLesson(n);
+      for (const k of path.split(".")) v = v?.[k];
+      expect(v, `L${n} ${path}`).toContain(to);
+    }
+  });
 });

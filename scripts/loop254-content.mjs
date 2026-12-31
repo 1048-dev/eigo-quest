@@ -20,6 +20,9 @@ export const OPS = [
   // Your turn の じぶんの こたえ（ループ 254 の Say スキャン）: れいぶん だけが めあてで、じぶんの こたえ（I observed the raisins go up…・First, I brush my teeth…）だと「もういちど」
   [667, "teacher.segments.17.ownAnswer", null, true],
   [987, "teacher.segments.17.ownAnswer", null, true],
+  // ランダム 14（1〜4年・.tmp/qa254a/notes.md）: 声で 読む 黒板の 文が 字幕に ない（字幕だけ・声 0）
+  [464, "teacher.segments.19.subtitleJa", "この もんだいも らくらく のぼれたね！", "この もんだいも らくらく のぼれたね！「かいだんは ひろく なかったので、きを つけました。」"],
+  [459, "teacher.segments.17.subtitleJa", "ほんとうの ことで なくても いいよ。I went to…", "ほんとうの ことで なくても いいよ。I went to…（いった ところ）か I stayed home.（いえに いた）で こたえてね。"],
 ];
 
 function main() {
