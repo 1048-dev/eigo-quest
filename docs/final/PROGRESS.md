@@ -7605,3 +7605,36 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
+
+## 改善ループ 255（2026-12-31）— TPR の「Hold hands and say, Together!」「Bow and say thank you.」で ことばだけ でも とおる（src・36 区切り）＋「Tell me ○○」スキャン 108 ＋ じぶんの こたえ 1 か所 ＋ ランダム 14（5〜6年）→ 字幕 2 か所・声 0 → check:all PASS（3 つに わけて・E2E 344/0）→ deploy:lean → verify:prod 75/75 OK（605 秒）
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 1.1 GB（`deploy-prod --slim` は けす パック 0）。
+
+### QA と 上位 10（BACKLOG の ループ 255）
+- ループ 254 の「つぎの 候補」: あたらしい スキャン `.tmp/qa255/tell.mts`（マイクの ある 区切りで 先生が「Tell me／Ask me／Answer／How about you」と いう 108 → `.tmp/qa255/tell.txt`）。じぶんの こたえを 17 区切りで 31 とおり ためした（`.tmp/qa255/own.mts`）→ とおらない のは L1017 s17（ツアーを えらんで りゆうを いう・れいぶんは Market Food Tour）だけ → **ownAnswer**。L62「I'm Kiko. How about you?」は 名まえ ＋ How about you? なら とおる（先生が「Then ask」と いう）→ のこす。
+- ランダム 14（5〜6年・種 20270255・`.tmp/qa255/pick.mjs`・サブエージェント 1 つ 前景）: L820 L825 L834 L934 L938 L978 L1000 L1032 L1040 L1100 L1143 L1168 L1170 L1192 → 本当の もんだい 5。
+  - **TPR の「＜うごき＞ and say ○○」**（L1170「Hold hands and say, Together!」・L1192「Jump out and say, Surprise!」）で ことばだけ いうと「もういちど」。ループ 254 の tprSayPhrase は Say で はじまる ものだけ だった → **src で なおした**（`tprSayPhrase` の 正規表現に「＜うごき＞ and 」を つけた）。26 めいれい・36 区切り（L35〜L1199）。TPR の えらぶ こたえ 49 → 85（`.tmp/qa255/andsay.mts`）。「Stand up and say your riddle.」「…say the topic.」は じぶんの ことば なので つかない。
+  - 字幕 2: L978 s16（ふたりの ことばの あいだに ―）・L1000 s7（「ありがとう、スカイ！」に リコちゃん）。
+  - のこす 2（声が いる → `.tmp/qa255a/skipped-ops.mjs`）: L1143 クイズ「Where is Amina's new pump?」の こたえ（市場の すぐ となり）が レッスンで いわれない・L1143 s20 の 黒板が「Me too.」で はじまる。
+
+### なおした こと（声 0）
+- `src/lib/teacher/listenFirst.ts`（tprSayPhrase）・`scripts/loop255-content.mjs`（ownAnswer 1・字幕 2・2かい うごかしても 0）・tests/loop255.test.ts（4）。
+- `.tmp/dryall215.mjs` ふるい ループ 98 こ ぜんぶ 0・`.tmp/miss211.ts` miss 70 の まま（声 かわらない）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）1 回で PASS（93＋93＋93＋91 ファイル・6,380 テスト）。
+- **check:all**（3 つに わけた・`.tmp/checkall255〜255c.log`）: ① `--skip tsc,vitest,e2e` → english-lint・build 102・data・emoji・render・smoke 125/125・a11y 29 まで PASS、つぎの まえに ディスク 658 MB で 700 MB の とめに かかった → **`.run17-art/venv`（run17 の 絵の Python。いまは つかって いない・405 MB・つくりなおし かたは scripts/art-process.py の 上に ある）を けした**（Gemini の 絵 raw・rejects・review は のこした）→ ② `--only kana-ui,xbrowser,links,bundle`: kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151 broken 0・bundle /lesson 230/230 kB → ③ `.next` を けして `--only e2e` **worlds 40/40・344 OK / 0 NG（34m37s）**。ぜんぶ PASS。レポート `docs/run10/report/latest.md`（`.tmp/qa255/join.mjs`）。`.next-e2e` は けした。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（パック 1484 ぜんぶ 本番と おなじ・わたしだけ 2・本番だけ 0・ちがう 14）→ `deploy:lean`（16 こ・7.8 分・dpl_FwKj8kwhmXU3gKXnEiDiqrqQKXfy）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,309（予備を のぞくと 約 309）。
+- **verify:prod 75/75 OK（605 秒）**。本番 = ループ 255。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 255。
+- **ディスク**: おわりで 約 1.3 GB（`.next`・`.next-e2e` なし）。
+- **つぎの 候補（声 0）**: TPR いがいで「＜うごき＞ and say」の かたち（repeat・phonics）の マイクの めあて。「Tell ○○ to ＜だれか＞」「Ask ＜だれか＞ ○○」の あとの めあて。
+- のこり（声が いる → 1月）: ループ 254 と おなじ ＋ L1143 2 こ（`.tmp/qa255a/skipped-ops.mjs`）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
