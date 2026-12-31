@@ -2,6 +2,23 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 256（2026-12-31）— **ランダム 14（1〜4年）→ L128 クイズの 声 ＋ まって いた 声の なおし 2（L459・L1143）・声 3 文 204 クレジット ＋ マイクの めあてに めいれいが のこる スキャン**
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 1.3 GB。スキャン `.tmp/qa256/instr.mts`（マイクの めあてに「and say／Say／Tell ○○／Ask ○○」が のこる 115 → `.tmp/qa256/instr.txt`）。ランダム 14（1〜4年・種 20270256・`.tmp/qa256/pick.mjs`・サブエージェント 1 つ 前景）: L24 L87 L123 L128 L204 L320 L342 L533 L542 L640 L675 L725 L737 L793（`.tmp/qa256a/notes.md`）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | L128 クイズ（1年）: 黒板の こたえ B が キコの セリフ ぜんぶ「Yay! I win! Let's do a puzzle next.」→ 先生が「Your turn? Or I win?」と きいた すぐ あとに それを よみ、じぶんで こたえて いる ように きこえる | L128 s18 | 中 | なおした（黒板 B ＝「I win!」・声は みじかく なる・字幕は もう「Your turn. / I win!」） |
+| 2 | L1143 クイズ「Where is Amina's new pump?」の こたえ（市場の すぐ となり）が レッスンで いわれない（ループ 255 の のこり） | L1143 s8 | 中 | なおした（おはなしに「with a pump, right next to the market」・字幕 英・日 も） |
+| 3 | L459 s17: 黒板の「I stayed home.」が「I went to...」の すぐ あとに つき、先生が ひとりで こたえて いる ように きこえる（ループ 254 の のこり） | L459 | 小 | なおした（「I went to... Or, I stayed home.」・おなじ 文は 1かい だけ） |
+| 4 | L1143 s20: 声に つく 黒板の 文が「Me too.」で はじまる（ループ 255 の のこり） | L1143 | 小 | のこす（約 125 クレジット・のこりの 約 100 では たりない → 1月） |
+| 5 | TPR の めあてに めいれいが のこる 27（Say your name・Ask a question・Say it in a dragon voice・Say R, then L! ほか）| L62・L85・L315・L652 ほか | — | のこす（子どもは めいれいを まねする か じぶんの ことば・まねすれば とおる・ループ 254 と おなじ 判断） |
+| 6 | repeat の「Say it with feeling.」（L766）「Tell me what happened.」（L1120）・words の「say sorry」（L744） | 3 か所 | — | もんだい なし（Repeat after me で その 文を まねする） |
+| 7 | L725・L793 じぶんの こたえ・14 レッスンの フォニックス／TPR／repeat マイク | — | — | たしかめた（0.63〜1.00 で とおる） |
+| 8 | repeat「Drop the ball.」「Footsteps!」で みじかく すると「もういちど」 | L24・L342 ほか | — | のこす（文 ぜんぶを まねする ばん） |
+| 9 | ～ の わくを 声に つける・ほぼ おなじ 文を 2かい（L640・L793・L737） | — | — | のこす（まえから の 既知） |
+| 10 | 声が いる もの（ループ 251〜255 の のこり） | — | — | 1月（クレジット・記録の のこり 20,105） |
+
 ## ループ 255（2026-12-31）— **TPR の「Bow and say thank you.」「Hold hands and say, Together!」で ことばだけ でも とおる（src・36 か所）＋「Tell me ○○」スキャン 108 ＋ じぶんの こたえ 1 か所 ＋ ランダム 14 → 字幕 2 か所・声 0**
 
 owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 1.1 GB。スキャン `.tmp/qa255/tell.mts`（マイクの ある 区切りで「Tell me／Ask me／Answer／How about you」108 → `.tmp/qa255/tell.txt`）・じぶんの こたえ `.tmp/qa255/own.mts`（17 区切り・31 の こたえ）・and say `.tmp/qa255/andsay.mts`。ランダム 14（5〜6年・種 20270255・`.tmp/qa255/pick.mjs`・サブエージェント 1 つ 前景）: L820 L825 L834 L934 L938 L978 L1000 L1032 L1040 L1100 L1143 L1168 L1170 L1192（`.tmp/qa255a/notes.md`）。
