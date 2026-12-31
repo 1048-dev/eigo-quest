@@ -7759,3 +7759,35 @@ owner-notes: あたらしい もの なし（さいごは 12/25・FETCH_HEAD = o
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
+
+## 改善ループ 260（2027-01-01）— ランダム 14（1〜4年）→ もんだい なし ＋ 声に つく 黒板の 3〜5 語の スキャン（332 区切りを 1 つずつ）→ 字幕 2（L122・L1151）・声が いる 3 こ → 1月（声 0）→ check:all PASS（3 つに わけて・E2E 344/0）→ deploy:lean → verify:prod 75/75 OK（598 秒）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・FETCH_HEAD = origin/owner-notes）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 1.4 GB → `%TEMP%` の ふるい `wctD741.tmp`（151 MB・12/22）を けして 約 1.6 GB（`.tmp/qa260/tempclean.mjs`: 5 日より ふるい wct*.tmp だけ けす・あきも 出す）。
+
+### QA と 上位 10（BACKLOG の ループ 260）
+- ランダム 14（1〜4年・種 20270260・`.tmp/qa260/pick.mjs`・きまり `.tmp/qa260-rules.md`・サブエージェント 1 つ 前景・約 2 分）: L170 L189 L223 L226 L261 L304 L346 L454 L461 L487 L539 L571 L682 L723 → 本当の もんだい 0（`.tmp/qa260a/notes.md`）。マイク（L170・L454・L487・L539・L723 の じぶんの こたえ）・クイズの こたえ・1〜2年の かな・1年の わたし／ぼく なし を たしかめた。小さい ずれ（L454 の「Bye, little lizard」を いう 人・L571 の ランタン／ちょうちん）は のこす。
+- スキャン（ループ 259 の つぎの 候補・サブエージェント 1 つ 前景・約 2 分・`.tmp/qa260b/scan.mts`）: 声に 黒板の 3〜5 語が つく 1,221 区切り → goal／wrap／tpr の 889 を のぞいて 332 を 1 つずつ 見た → 本当の 5:
+  - 字幕に ない（声 0 で なおせる）: **L122 s20**（1年・「Jambo! It's hello in Kenya.」の ケニア）・**L1151 s8**（「this is the KEY point」）。
+  - 声が いる（→ 1月・`.tmp/qa260b/skipped-ops.mjs`）: **L104 s17**「Good try? Or I know?」の あと「I know! It's a truck.」・**L102 s19**「…I know! It's an apple!」・**L75 s16**「…My turn! Seven pins.」— どれも ちがう ほうの こたえの 文を 声の さいごに よむ（L1126 と おなじ かたち）。黒板を 2 つの みじかい こたえに すると なにも つかない（verify.mts）。声 約 193 字（約 93 クレジット）。
+
+### なおした こと（声 0）
+- `scripts/loop260-content.mjs`（OPS 2・ぜんぶ subtitleJa・2かい うごかしても 0）・tests/loop260.test.ts（3）・`stickers:index`・`phrasebook:doc`。L122 は かなだけ。
+- `.tmp/dryall215.mjs` ふるい ループ 103 こ ぜんぶ 0。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）1 回で PASS（94・94・94・93 ファイル・6,395 テスト）。
+- **check:all**（ディスクの ため 3 つ）: ① `--skip tsc,vitest,e2e`（`.tmp/checkall260.log`）10 ステップ PASS（english-lint・build 102・data・emoji・render・smoke 125/125・a11y 29・kana-ui 55 画面 漢字 0・links 4151 broken 0・bundle /lesson 230/230 kB・44m29s）。**xbrowser だけ FAIL 1**: WebKit lesson1-native で クイズの ボタンが 10 秒 おせなかった（ほかの 13 は OK）。この ループの かえた ことは L122／L1151 の 字幕だけで L1 には ふれて いない → PC の おもさの 一回きり と みて ② `--only xbrowser`（`.tmp/checkall260b.log`）→ **14/14 PASS**（lesson1-native は 245 秒 かかった・PC が おもい）→ ③ `.next` を けして `--only e2e`（`.tmp/checkall260c.log`）**worlds 40/40・344 OK / 0 NG（34m51s）**。E2E の ビルドで あきは さいてい 約 0.89 GB。レポート `docs/run10/report/latest.md`（`.tmp/qa260/join.mjs`）。`.next-e2e` は けした。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（パック 1484 ぜんぶ 本番と おなじ・わたしだけ 2・本番だけ 0・ちがう 13）→ `deploy:lean`（15 こ・8.5 分・dpl_6AVm7whFSb6z5aDjDwwDCcT86Am3）。READY の とき「aliases 1」と 出たが、`vercel inspect` で eigo-quest-iota と eigo-quest-1066 の 2 つが ついて いる ことを たしかめた（エイリアスは あとから つく）。
+- **verify:prod 75/75 OK（598 秒）**。本番 = ループ 260。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。ループ 260 の 3 こ（約 93）だけなら たりるが、記録は API で なく（キーは TTS だけ）ずれが ありうる・ループ 259 の 1年の 3 こ（L9・L15・L66）の ほうが さき → いまは つかわない。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 260。
+- のこり（声が いる → 1月）: ループ 259 まで と おなじ ＋ L75 s16・L102 s19・L104 s17（`.tmp/qa260b/skipped-ops.mjs`）。1年（L9・L15・L66・L75・L102・L104）は さいしょに 子どもが あう ので 声が もどったら さきに。
+- つぎの 候補（声 0）: 「X? Or Y?」の クイズで 黒板が 長い 文 2 つの とき、こたえの 区切り（つぎの 区切り）で ただしい 文が ちゃんと よまれて いるか と、字幕の こたえが あって いるかの スキャン。
+- WebKit lesson1-native の タイムアウトが また でたら、クイズの ボタンが でる までの まち時間（10 秒）を しらべる。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
