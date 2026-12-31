@@ -15,6 +15,7 @@
  */
 import type { TeacherSegment } from "@/lib/domain/types";
 import type { TimelineLesson } from "./timeline";
+import { matchSpeech } from "@/lib/speech/speechMatch";
 
 /** 黒板の 1 つの ことばの 情報 */
 export interface ListenItem {
@@ -185,6 +186,12 @@ export function speakTargetOf(seg: ListenSegment): string | undefined {
   if (seg.focus) return isSpeakableItem(seg.focus.en) ? itemSpeech(seg.focus.en) || undefined : undefined;
   if (!seg.pauseMs || seg.pauseMs <= 0 || seg.kind === "tpr" || seg.kind === "check") return undefined;
   if (isOwnAnswerTurn(seg)) return undefined;
+  const board = boardTargetOf(seg);
+  const asked = askedTurnTarget(seg);
+  return asked && !(board && matchSpeech(board, [asked]).ok) ? asked : board;
+}
+
+function boardTargetOf(seg: ListenSegment): string | undefined {
   const items = (seg.slide?.items ?? []).filter(isSpeakableItem).slice(0, 3).map(itemSpeech).filter((s) => LATIN.test(s));
   // ループ 224: 黒板の おとの しるし（sh・-nd・/dʒ/・i_e・geo）は 認識が 書かない → めあてに しない。しるし だけ なら マイクなし（まち時間）
   const board = (seg.slide?.items ?? []).filter(isSpeakableItem);
@@ -201,6 +208,32 @@ export function speakTargetOf(seg: ListenSegment): string | undefined {
   const sub = itemSpeech(seg.subtitleEn ?? "");
   if (sub && LATIN.test(sub) && !/[～〜]|＿|__/.test(seg.subtitleEn ?? "") && wordCount(sub) <= 8) return sub;
   return undefined;
+}
+
+/** ループ 253: phonics の「Your turn! …」の あとが 子どもへの いいかた（Clap and say!・Read them fast!）の とき */
+const TURN_INSTRUCTION = /\b(say|read|clap|them|list|strong word|you know)\b/i;
+/**
+ * ループ 253: phonics の「Your turn! Can it fly? What is it?」の ように 先生が いう ことばを はっきり いう とき、
+ * マイクの めあては その ことば。まえは 黒板の はじめ 3 つ（What is it. Where does it live.）で、いわれた とおり いっても
+ * 「もういちど」だった（L741・L743・L851・L891・L892・L894・L987・L989・L990・L1034・L1048・L1137・L1138 など）。
+ * いいかたの 指示（Clap and say!）・日本語・～ の わく・黒板に その ことばが 1 つも ない ものは いままでどおり（黒板）。
+ * 黒板の めあてで もう とおる もの（shut, shin, shot, mash! など 約 600）も いままでどおり（speakTargetOf）。
+ * 声は かわらない（say も 黒板も そのまま）。
+ */
+function askedTurnTarget(seg: ListenSegment): string | undefined {
+  if (seg.kind !== "phonics") return undefined;
+  const m = /\byour turn[!.,]?\s+(.+)$/i.exec(seg.say ?? "");
+  if (!m) return undefined;
+  const tail = m[1].trim();
+  if (!LATIN.test(tail) || /[ぁ-んァ-ヶ一-龯～〜＿]|__/.test(tail) || TURN_INSTRUCTION.test(tail)) return undefined;
+  const raw = tail.split(/(?<=[.!?])\s+|,\s+/).filter((p) => LATIN.test(p));
+  // おとの しるし（-ity.・-s.）は ことば では ない
+  if (raw.length === 0 || raw.length > 5 || raw.some((p) => isSoundLabel(p) || /^\s*-/.test(p))) return undefined;
+  const phrases = raw.map(normKey);
+  const board = ` ${(seg.slide?.items ?? []).map(normKey).join(" | ")} `;
+  if (!phrases.some((p) => board.includes(` ${p} `))) return undefined;
+  const t = itemSpeech(tail);
+  return t && LATIN.test(t) ? withStop(t) : undefined;
 }
 
 /**
