@@ -278,7 +278,8 @@ export function speakAltsOf(seg: ListenSegment): string[] | undefined {
  */
 export function tprSayPhrase(cmd: string): string | undefined {
   const c = cmd.replace(/\.\.\.|…/g, "").replace(/\s+/g, " ").trim();
-  const m = /^Say[,:]?\s+(?:(?:slowly|softly|loudly|quietly|happily|sadly)[,:]?\s+)?(?:[“"]([^”"]+)[”"]|(.+?[!.?])(?=\s|$))/i.exec(c);
+  // ループ 255: 「Bow and say thank you.」「Hold hands and say, Together!」の ように うごきの あとの「and say」も おなじ（36 か所）
+  const m = /^(?:[A-Za-z' ]+? and )?Say[,:]?\s+(?:(?:slowly|softly|loudly|quietly|happily|sadly)[,:]?\s+)?(?:[“"]([^”"]+)[”"]|(.+?[!.?])(?=\s|$))/i.exec(c);
   if (!m) return undefined;
   // うごき・いいかたの 指示（and bow・with a smile・in a big voice・out loud）は のぞく
   const p = (m[1] ?? m[2])

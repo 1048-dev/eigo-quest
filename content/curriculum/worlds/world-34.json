@@ -6158,7 +6158,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "At the arrivals gate, a big golden balloon is waiting. Birimo cries, Skye! You're here! Skye says, Welcome to Brightwater! Congratulations! Here's your second stamp. Thank you, Skye!",
-            "subtitleJa": "とうちゃく ロビーで 大きな 金色の ふうせんが まって いるよ。ビリモ「スカイ！ きて くれたんだ！」 スカイ「ブライトウォーターへ ようこそ！ おめでとう！ 2つめの スタンプよ。」「ありがとう、スカイ！」",
+            "subtitleJa": "とうちゃく ロビーで 大きな 金色の ふうせんが まって いるよ。ビリモ「スカイ！ きて くれたんだ！」 スカイ「ブライトウォーターへ ようこそ！ おめでとう！ 2つめの スタンプよ。」 リコちゃん「ありがとう、スカイ！」",
             "subtitleEn": "At the arrivals gate, a big golden balloon is waiting. Birimo cries, Skye! You're here! Skye says, Welcome to Brightwater! Congratulations! Here's your second stamp. Thank you, Skye!",
             "gesture": "open_hands",
             "slide": {
@@ -17144,7 +17144,8 @@
               ],
               "emoji": "🎤"
             },
-            "pauseMs": 5000
+            "pauseMs": 5000,
+            "ownAnswer": true
           },
           {
             "kind": "check",
