@@ -7497,3 +7497,31 @@ owner-notes: あたらしい もの なし（さいごは 12/25・クレジッ�
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
+
+
+## 改善ループ 252（2026-12-31）— フォニックスの「Your turn!」927 区切りの スキャン → 先生が いった とおりに いうと「もういちど」だった 25 か所（黒板の ならび／ことばを たす 19 ＋ おなじ ことば 2 回の めあて 6）＋ ランダム 14 → 2・声 0 → check:all PASS（ディスクで 6 つに わけて・E2E 344/0）→ deploy:lean → verify:prod（下）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・クレジットの 件は すみ）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 0.9 GB。
+
+### QA と 上位 10（BACKLOG の ループ 252）
+- ループ 251 の「つぎの 候補」: `.tmp/qa251d/ph.mts` で フォニックスの Your turn 927 区切りを スキャン → 81 ヒット（`.tmp/qa252/ph.txt`・日本語の ヒント・「Clap and say!」などの まちがい ヒットを のぞいて 約 45）。
+- `.tmp/qa252/gen.mts`: 先生が いう ことばを 黒板の まえに ならべる／黒板に たす → **レッスン ぜんたいの 声の 文が まったく おなじ** で、いわれた とおりに いうと とおる ものだけ op に（19）。
+  - 1 ことば だけの 黒板（「Your turn! Gasp. Stumble. Glance.」で 黒板は glance だけ → ほかの ことばが おおすぎて「もういちど」）: L315・L1082・L1083・L1085・L1120・L1133・L1134。
+  - ことばが 黒板の 4〜6 ばんめ（マイクの こたえ = はじめ 3 つ）: L255・L760・L865・L893・L926・L929・L986・L1074・L1139・L1140・L742・L744。
+- **src**: `speakTargetOf`（listenFirst.ts）で 黒板の おなじ ことば（Thanks to you ／ thanks to YOU…＝ つよく いう 形）は めあてに 1 回だけ → L1135・L1195〜L1200 が とおる（めあてが かわるのは 全 1,200 レッスンで 24 区切り・ぜんぶ フォニックスの つよく いう れんしゅうで、2 回 いっても とおる → やさしく なる だけ。`.tmp/qa252/before.txt`／`after.txt`）。
+- ランダム 14（1〜4年・種 20270252・`.tmp/qa252/pick.mjs`・サブエージェント 1 つ 前景）: L126 L143 L182 L218 L300 L384 L394 L471 L476 L546 L643 L650 L685 L700 → L700 s17「Make your own bingo question… Ask me!」で じぶんの しつもんが「もういちど」→ ownAnswer・L471 s16 字幕に「How about you?」（`.tmp/qa252a/notes.md`）。
+- のこす: L741・L743・L894・L1137・L1138・L1048・L989・L990（黒板を へらさないと とおらない → 声が かわる かも）・L476 s9（Your turn では ない）。
+
+### なおした こと（声 0）
+- `scripts/loop252-content.mjs`（21 ops: 黒板 19・ownAnswer 1・字幕 1・2かい うごかしても 0）・`src/lib/teacher/listenFirst.ts`（おなじ ことばを 1 回）。
+- `.tmp/dryall215.mjs` ふるい ループ 95 こ ぜんぶ 0・`.tmp/miss211.ts` miss 70 の まま（声 かわらない）。
+- tests/loop252.test.ts（3）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）PASS（92＋92＋92＋91・6,369 テスト。shard 2 の loop252 は ops を たして いる とちゅうに 走った ので 走らせなおして PASS）＋ ownAnswer を みる loop23x〜25x を もういちど PASS。
+- **check:all**（ディスクが たりず 700 MB の とめで 6 つに わけた・`.tmp/checkall252〜252f.log`）: english-lint・build 102 → data・emoji・render・smoke 125/125・a11y 29 → kana-ui 55 画面 漢字 0 → xbrowser 14/14 → links 4151 broken 0 → bundle（とめで とまった ので `scripts/bundle-budget.ts` を じかに: /lesson 230/230 kB）→ `.next` を けして E2E **worlds 40/40・344 OK / 0 NG（34m29s）**。ぜんぶ PASS。レポート `docs/run10/report/latest.md`（`.tmp/qa252/join.mjs`）。`.next-e2e` は けした。
+- ディスクを あけた: `.tmp/check-all`・`.tmp/prod-verify`・`node_modules/.cache`・`npm cache clean --force`（約 200 MB）・`git repack -d`・`.tmp` の ふるい 画像（`.tmp/qa252/clean.mjs`）・`.tmp/qa-play/QA-loop1xx`（clean2.mjs）・git に 入らない ふるい スクショ `docs/run7|8|9/screens`・`docs/run15/screens/prod`（verify:prod が また つくる）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1484・ちがう 26・わたしだけ 2・本番だけ 0）→ `deploy:lean`（28 こ・8.2 分・dpl_EEohMhn1hHkwLPcj53rgTbffhC88）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,309（予備を のぞくと 約 309）。
