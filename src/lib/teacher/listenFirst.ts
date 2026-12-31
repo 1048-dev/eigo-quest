@@ -188,7 +188,14 @@ export function speakTargetOf(seg: ListenSegment): string | undefined {
   const items = (seg.slide?.items ?? []).filter(isSpeakableItem).slice(0, 3).map(itemSpeech).filter((s) => LATIN.test(s));
   // ループ 224: 黒板の おとの しるし（sh・-nd・/dʒ/・i_e・geo）は 認識が 書かない → めあてに しない。しるし だけ なら マイクなし（まち時間）
   const board = (seg.slide?.items ?? []).filter(isSpeakableItem);
-  const words = board.filter((t) => !isSoundLabel(t, board, seg.kind)).slice(0, 3).map(itemSpeech).filter((s) => LATIN.test(s));
+  // ループ 252: 黒板に おなじ ことばが 2 回（Thanks to you ／ thanks to YOU…＝ つよく いう 形）→ めあては 1 回だけ。
+  // まえは「Thanks to you. thanks to YOU.」と 2 回 いわないと「もういちど」だった（L1135・L1195〜L1200 の Your turn）
+  const words = board
+    .filter((t) => !isSoundLabel(t, board, seg.kind))
+    .slice(0, 3)
+    .map(itemSpeech)
+    .filter((s) => LATIN.test(s))
+    .filter((s, i, a) => a.findIndex((x) => normKey(x) === normKey(s)) === i);
   if (words.length > 0) return words.map(withStop).join(" ");
   if (items.length > 0) return undefined;
   const sub = itemSpeech(seg.subtitleEn ?? "");
