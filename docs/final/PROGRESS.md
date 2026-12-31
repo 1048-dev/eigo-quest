@@ -7570,3 +7570,38 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
+
+
+## 改善ループ 254（2026-12-31）— TPR の「Say thank you.」で「thank you」だけ でも とおる（src・49 区切り）＋「Say ○○」スキャン 218 ＋ じぶんの こたえ 2 か所 ＋ ランダム 14（1〜4年）→ 字幕 2 か所・声 0 → check:all PASS（E2E だけ わけて・E2E 344/0）→ deploy:lean → verify:prod 75/75
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 1.3 GB（`deploy-prod --slim` は けす パック 0）。
+
+### QA と 上位 10（BACKLOG の ループ 254）
+- ループ 253 の「つぎの 候補」: フォニックスの のこり FAIL 17 を 見なおした → いいかたの 指示・-ity・L375（先生が じぶんで ぜんぶ いう）・L1034（めあて = 先生の 英語で とおる）→ もんだい なし。
+- あたらしい スキャン `.tmp/qa254/say.mts`: マイクの ある 区切りで 先生が「Say ○○」と いう 218 → ○○ だけ いうと とおらない 129（TPR 58・フォニックス 50・repeat 19・goal 2）。
+  - **TPR**: めあてが めいれい ぜんぶ（Say thank you.）→ 子どもが いわれた とおり「thank you」と いうと「もういちど」。**src で なおした**: `tprSayPhrase`（listenFirst.ts）で Say の あとの ことばを えらぶ こたえ（speakAlts）に（"…" の 中・Shh! with your finger → Shh!・and bow／with a smile／in a big voice は のぞく・Say your name／the answer／R, then L は なし）。TPR の マイク 4,214 の うち 49 に つく（`.tmp/qa254/tpr.mts`）。めあては かわらない ので めいれい ぜんぶも とおる。のこる TPR は L62「Say your name.」だけ（字幕が「まねして いってみよう」）。
+  - **repeat**: じぶんの こたえの 場面 12 を `.tmp/qa254/own.mts` で ためした → L667 s17（I observed the raisins go up and down）・L987 s17（First, I brush my teeth…）だけ FAIL → ownAnswer。ほか（L706・L707・L752・L810・L1075・L1117・L1122・L1142 ほか）は とおる。
+  - フォニックス 50 は「Say it fast」「Say all five」など まちがい ヒット。
+- ランダム 14（1〜4年・種 20270254・`.tmp/qa254/pick.mjs`・サブエージェント 1 つ 前景）: L160 L185 L195 L220 L259 L299 L385 L407 L459 L464 L543 L602 L642 L735 → 字幕 2（L464 s19 声で 読む 黒板の 文・L459 s17「I stayed home.」）・のこす 1（L459 の 声を「Or, I stayed home.」→ `.tmp/qa254a/skipped-ops.mjs`）。じぶんの こたえ（L543・L464・L385・L407）は ぜんぶ とおる。
+
+### なおした こと（声 0）
+- `src/lib/teacher/listenFirst.ts`（tprSayPhrase・speakAltsOf の TPR）・`scripts/loop254-content.mjs`（ownAnswer 2・字幕 2・2かい うごかしても 0）・tests/loop254.test.ts（4）。
+- `.tmp/dryall215.mjs` ふるい ループ 97 こ ぜんぶ 0・`.tmp/miss211.ts` miss 70 の まま（声 かわらない）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）: 1・3・4 PASS・shard 2 は loop254 の 字幕 テストが ops を たして いる とちゅうに 走って 1 FAIL → loop254＋loop20x〜25x の 50 ファイル 753 テストを 走らせなおして PASS。
+- **check:all**: ① `--skip tsc,vitest,e2e` が 1 回で とおった（english-lint・build 102・data・emoji・render・smoke 125/125・a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151 broken 0・bundle /lesson 230/230 kB・45 分）→ ② `.next` を けして `--only e2e` **worlds 40/40・344 OK / 0 NG（34m10s）**。ぜんぶ PASS。レポート `docs/run10/report/latest.md`（`.tmp/qa254/join.mjs`）。`.next-e2e` は けした。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（パック 1484 ぜんぶ 本番と おなじ・わたしだけ 2・本番だけ 0・ちがう 15）→ `deploy:lean`（17 こ・7.8 分・dpl_3sR7innXH97sgyqxJCFpVuQiNKLa）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,309（予備を のぞくと 約 309）。
+- **verify:prod 75/75 OK（601 秒）**。本番 = ループ 254。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 254。
+- **ディスク**: おわりで 約 1.1 GB（`.next`・`.next-e2e` なし）。
+- **つぎの 候補（声 0）**: 先生の「Tell me ○○」「Ask me ○○」「Answer, ○○」の あとの マイクの めあて スキャン（`.tmp/qa254/say.mts` の 正規表現を かえる）。L62「Say your name.」を ownAnswer に する か（字幕も かえる）。
+- のこり（声が いる → 1月）: ループ 253 と おなじ ＋ L459 s17（`.tmp/qa254a/skipped-ops.mjs`）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
