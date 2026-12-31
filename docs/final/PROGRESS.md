@@ -7638,3 +7638,35 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
+
+## 改善ループ 256（2026-12-31）— ランダム 14（1〜4年）→ L128 クイズの 声 ＋ まって いた 声の なおし 2（L459・L1143）・声 3 文 204 クレジット ＋ マイクの めあてに めいれいが のこる スキャン → check:all PASS（2 つに わけて・E2E 344/0）→ deploy:lean → verify:prod 75/75 OK（610 秒）
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 1.3 GB（`deploy-prod --slim` は けす パック 0）。
+
+### QA と 上位 10（BACKLOG の ループ 256）
+- ループ 255 の「つぎの 候補」: スキャン `.tmp/qa256/instr.mts`（マイクの めあてに「and say／Say／Tell ○○／Ask ○○」が のこる 115 → `.tmp/qa256/instr.txt`）→ TPR の えらぶ こたえ ある 85・ない 27（Say your name・Ask a question・Say it in a dragon voice・Say R, then L! など じぶんの ことば か まねする もの → のこす）・repeat 2（Say it with feeling.・Tell me what happened. は Repeat after me）・words 1（say sorry）→ なおす もの なし。
+- ランダム 14（1〜4年・種 20270256・`.tmp/qa256/pick.mjs`・きまり `.tmp/qa256-rules.md`・サブエージェント 1 つ 前景・約 3 分）: L24 L87 L123 L128 L204 L320 L342 L533 L542 L640 L675 L725 L737 L793 → 本当の もんだい 1（`.tmp/qa256a/notes.md`）: **L128 クイズ s18** の 黒板 B が キコの セリフ ぜんぶ（Yay! I win! Let's do a puzzle next.）で、listenFirst が しつもんの あとに よむ → 先生が じぶんで こたえて いる ように きこえる。クイズの こたえ・会話・マイク（L725・L793 じぶんの こたえ を ふくむ）は ほかに もんだい なし。
+- 声: 予備を のぞいて 約 309 クレジット。のこりの 声の なおし 4 つを `.tmp/qa256/try.mts`（メモリで あてて あたらしい 声の 文を だす）で はかった → ぜんぶで 680 字（約 326）で たりない → 大事な 3 つ（L128・L1143 s8 クイズの こたえ・L459 s17）を えらび、L1143 s20（約 125）は のこした。
+
+### なおした こと
+- `scripts/loop256-content.mjs`（OPS 6: L128 黒板 B ＝「I win!」・L459 s17 say／subtitleEn「I went to... Or, I stayed home.」・L1143 s8 say／subtitleEn／subtitleJa「with a pump, right next to the market」・2かい うごかしても 0）・tests/loop256.test.ts（4）・`stickers:index`・`phrasebook:doc`。
+- `.tmp/dryall215.mjs` ふるい ループ 99 こ ぜんぶ 0。
+
+### 声
+- `tts:generate -- --reserve 20000` → 3 文（421 字）・character-cost 204（記録の のこり 20,309 → **20,105**・予備を のぞくと 約 105）→ `loop24-voice-audit --since 2026-12-31T10:13:00` 3/3 よめない 0・`.tmp/miss211.ts` 70 の まま・1200/1200。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）1 回で PASS（93＋93＋93＋92 ファイル・6,384 テスト）。
+- **check:all**（2 つに わけた）: ① `--skip tsc,vitest,e2e`（`.tmp/checkall256.log`）11 ステップ 1 回で PASS（english-lint・build 102・data・emoji・render・smoke 125/125・a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151 broken 0・bundle /lesson 230/230 kB・46m30s・ディスクは さいてい 747 MB）→ ② `.next` を けして `--only e2e`（`.tmp/checkall256c.log`）**worlds 40/40・344 OK / 0 NG（34m17s）**。ぜんぶ PASS。レポート `docs/run10/report/latest.md`（`.tmp/qa256/join.mjs`）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1483・わたしだけ 2・本番だけ 0・ちがう 19）→ `deploy:lean`（21 こ・8.4 分・dpl_6MHiKaT4uHZ2VZhgoiqGyJZytVxp）。
+- **verify:prod 75/75 OK（610 秒）**。本番 = ループ 256。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 256。
+- **ディスク**: おわりで 約 1.2 GB（`.next`・`.next-e2e` なし）。
+- **声**: つかえる のは 約 105 クレジット（約 210 字）だけ → つぎからは また 声 0 の なおし だけ。
+- のこり（声が いる → 1月）: ループ 255 まで と おなじ ＋ L1143 s20（`.tmp/qa255a/skipped-ops.mjs` の さいご）。L128・L459・L1143 s8 は おわった（`.tmp/qa256a`・`.tmp/qa254a`・`.tmp/qa255a` の skipped-ops から は つかった）。
+- つぎの 候補（声 0）: 黒板の こたえが セリフ ぜんぶで、クイズの しつもんの あとに よまれる ところの スキャン（L128 と おなじ かたち・声が いるので 1月に まとめて）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
