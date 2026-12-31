@@ -7729,3 +7729,33 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
+
+## 改善ループ 259（2027-01-01）— ランダム 14（5〜6年）→ L1183 の 字幕 ＋ クイズの 黒板が 1〜2 語で 声に つく 区切りの スキャン（ぜんぶ 24,967 区切り）→ 本当の 5 こは 声が いる → 1月（なおしは subtitleJa だけ・声 0）→ check:all PASS（2 つに わけて・E2E 344/0）→ deploy:lean → verify:prod 75/75 OK（606 秒）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・FETCH_HEAD = origin/owner-notes）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 1.6 GB（`node_modules/.prisma/client` の のこり コピー 0）。
+
+### QA と 上位 10（BACKLOG の ループ 259）
+- ランダム 14（5〜6年・種 20270259・`.tmp/qa259/pick.mjs`・きまり `.tmp/qa259-rules.md`・サブエージェント 1 つ 前景・約 3 分）: L829 L841 L845 L873 L900 L944 L997 L1003 L1025 L1055 L1077 L1153 L1165 L1183 → 本当の もんだい 1（`.tmp/qa259a/notes.md`）: **L1183 s8** の 声の さいごの 先生の 文「Both answers are great. Each one has a clear opinion and two reasons.」が 字幕に ない。L1025 s17・L1077 s18（じぶんの こたえで おてほんの 文を もう 1 つ よむ）は 声が いるので のこす。クイズ・こたえ・会話・マイク（L845・L1165・L1003 の じぶんの こたえ・nine hundred など）は もんだい なし。
+- スキャン（ループ 258 の つぎの 候補・サブエージェント 1 つ 前景・約 3 分・`.tmp/qa259b/scan.mts`）: 声に 黒板の 語が つく 4,500 区切り → 1〜2 語の かけら 424 → wrap／goal／tpr 253 を のぞいて 171 を 1 つずつ 見た → **本当の 5**: L1126 s17「Think! feel blue.」（ちがう ほうの こたえに きこえる）・L66 s18「I'm great!」（1年・こたえを いう ように きこえる）・L15 s16 Emma says の あとに「Stand up.」（1年）・L9 s17「ひとりで かぞえて」の あとに 先生が「six. seven. eight. nine.」（1年）・L536 s17（ループ 258）。mp3 は 黒板の 語を たした 文の ハッシュ → 本番の 声に その 語が 本当に 入って いる（manifest で たしかめた）。なおすには 声 約 416 字（約 200 クレジット）が いる → 予備の うえ 約 105 では たりない → **1月**（`.tmp/qa259b/skipped-ops.mjs`）。
+
+### なおした こと（声 0）
+- `scripts/loop259-content.mjs`（OPS 1・subtitleJa・2かい うごかしても 0）・tests/loop259.test.ts（2）・`stickers:index`・`phrasebook:doc`。
+- `.tmp/dryall215.mjs` ふるい ループ 102 こ ぜんぶ 0。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）1 回で PASS（94・94・94・92 ファイル・6,392 テスト）。
+- **check:all**（ディスクの ため 2 つ）: ① `--skip tsc,vitest,e2e`（`.tmp/checkall259.log`）11 ステップ 1 回で PASS（english-lint・build 102・data・emoji・render・smoke 125/125・a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151 broken 0・bundle /lesson 230/230 kB・46m57s。とちゅう あきが 一時 約 560 MB まで さがったが もどった）→ ② `.next` を けして `--only e2e`（`.tmp/checkall259b.log`）**worlds 40/40・344 OK / 0 NG（34m43s）**。E2E の ビルドで あき 242 MB まで さがった ので `npm cache clean --force`（約 300 MB）で 約 970 MB に もどした。レポート `docs/run10/report/latest.md`（`.tmp/qa259/join.mjs`）。`.next-e2e` は けした。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（パック 1484 ぜんぶ 本番と おなじ・わたしだけ 2・本番だけ 0・ちがう 12）→ `deploy:lean`（14 こ・7.6 分・dpl_CbKSnxvhWeCC3C8Uegr88knqQmM8）。
+- **verify:prod 75/75 OK（606 秒）**。本番 = ループ 259。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 259。
+- **ディスク**: `%TEMP%` に ふるい もの（`wctD741.tmp` 144 MB〈12/22〉・`DockerDesktopUpdates` 207 MB・`claude` 951 MB）。npm cache は いま 空。E2E の ビルドで 約 700 MB つかう → あきが 1.5 GB より すくない ときは さきに 何かを けす。
+- のこり（声が いる → 1月）: ループ 258 まで と おなじ ＋ L9 s17・L15 s16・L66 s18・L1126 s17（`.tmp/qa259b/skipped-ops.mjs`）・L1025 s17・L1077 s18（`.tmp/qa259a/skipped-ops.mjs`）。1年の L9・L15・L66 は さいしょに 子どもが あう ので 声が もどったら さきに。
+- つぎの 候補（声 0）: 声に つく 黒板の 語の うち 3 語 いじょうの かけら（ことばの ならび でない もの）の スキャン（`.tmp/qa259b/scan.mts` を 3〜5 語に ひろげる）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
