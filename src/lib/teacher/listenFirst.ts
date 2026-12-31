@@ -243,6 +243,13 @@ function askedTurnTarget(seg: ListenSegment): string | undefined {
  * 「Your turn」で ない セグメント・黒板が 1つ・～ の ある ものだけ → undefined（いままでどおり）。
  */
 export function speakAltsOf(seg: ListenSegment): string[] | undefined {
+  // ループ 254: TPR の「Say thank you.」「Say "Oh no!" sadly.」で、子どもが いわれた とおり「thank you」だけ いうと「もういちど」だった
+  // （めあては めいれい ぜんぶ）→ 「Say」の あとの ことばだけ でも いえた に する（めいれい ぜんぶも いままで どおり とおる）
+  if (seg.kind === "tpr") {
+    const t = speakTargetOf(seg);
+    const p = t ? tprSayPhrase(t) : undefined;
+    return p ? [p] : undefined;
+  }
   // ループ 202: phonics の「Your turn!」は「ぜんぶ よもう」（shut, shin, shot）→ えらぶ こたえに しない（repeat だけ）
   // ループ 223: 1・2年の「あなたの ばん」も おなじ（I'm fine. ／ I'm great! の どちらか）
   if (seg.focus || seg.kind !== "repeat" || !CHILD_TURN.test(`${seg.say} ${seg.subtitleEn ?? ""}`)) return undefined;
@@ -262,6 +269,23 @@ export function speakAltsOf(seg: ListenSegment): string[] | undefined {
     return [...pool, ...FEELINGS.filter((f) => !pool.some((p) => p.toLowerCase() === f.toLowerCase()))];
   }
   return pool;
+}
+
+/**
+ * ループ 254: TPR の めいれい「Say ＜ことば＞ …」の ＜ことば＞（Say thank you. → thank you・Say "Oh no!" sadly. → Oh no!・
+ * Say slowly, Check... your... sources! → Check your sources!・Say Shh! with your finger. → Shh!）。
+ * 「Say your name.」の ように 子どもが じぶんの ことばを 入れる ものは なし。
+ */
+export function tprSayPhrase(cmd: string): string | undefined {
+  const c = cmd.replace(/\.\.\.|…/g, "").replace(/\s+/g, " ").trim();
+  const m = /^Say[,:]?\s+(?:(?:slowly|softly|loudly|quietly|happily|sadly)[,:]?\s+)?(?:[“"]([^”"]+)[”"]|(.+?[!.?])(?=\s|$))/i.exec(c);
+  if (!m) return undefined;
+  // うごき・いいかたの 指示（and bow・with a smile・in a big voice・out loud）は のぞく
+  const p = (m[1] ?? m[2])
+    .replace(/\s+(?:and (?:bow|smile|wave|clap|jump)|with (?:a |your )?[a-z ]+|in a [a-z ]+ voice|out loud|loud and clear)(?=[!.?]?$)/i, "")
+    .trim();
+  if (!LATIN.test(p) || /^(it|that|this|them|the|one|a|an|your)\b/i.test(p) || /\byour (name|own)\b/i.test(p) || /\bthen\b/i.test(p)) return undefined;
+  return p;
 }
 
 /** ループ 224: 「I'm good.」の ような きもちの こたえ（1 ことば）と、子どもが よく いう きもちの こたえ */
