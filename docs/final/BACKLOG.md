@@ -2,6 +2,23 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 255（2026-12-31）— **TPR の「Bow and say thank you.」「Hold hands and say, Together!」で ことばだけ でも とおる（src・36 か所）＋「Tell me ○○」スキャン 108 ＋ じぶんの こたえ 1 か所 ＋ ランダム 14 → 字幕 2 か所・声 0**
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 1.1 GB。スキャン `.tmp/qa255/tell.mts`（マイクの ある 区切りで「Tell me／Ask me／Answer／How about you」108 → `.tmp/qa255/tell.txt`）・じぶんの こたえ `.tmp/qa255/own.mts`（17 区切り・31 の こたえ）・and say `.tmp/qa255/andsay.mts`。ランダム 14（5〜6年・種 20270255・`.tmp/qa255/pick.mjs`・サブエージェント 1 つ 前景）: L820 L825 L834 L934 L938 L978 L1000 L1032 L1040 L1100 L1143 L1168 L1170 L1192（`.tmp/qa255a/notes.md`）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | TPR の「Hold hands and say, Together!」「Jump out and say, Surprise!」で めあてが めいれい ぜんぶ → ことばだけ（Together!）だと「もういちど」。ループ 254 の tprSayPhrase は Say で はじまる ものだけ | L1170・L1192・L35・L124・L321・L354・L995 ほか 26 めいれい・36 区切り | 中 | なおした（src `tprSayPhrase` に「＜うごき＞ and say」・TPR の えらぶ こたえ 49 → 85・めいれい ぜんぶも とおる・声 0） |
+| 2 | 「Stand up and say your riddle.」「Stand up and say the topic.」（じぶんの ことば）| L740・L855 | — | のこす（えらぶ こたえ なし・めいれい ぜんぶで とおる） |
+| 3 | L1017 s17「Pick one tour and tell me why.」で めあてが れいぶん（Market Food Tour）だけ → じぶんの こたえ（I'd choose the River Tour because I like boats.）で「もういちど」 | L1017 | 中 | なおした（ownAnswer・声 0） |
+| 4 | ほかの「Tell me／How about you」の じぶんの こたえ（L374・L519・L601・L694・L699・L775・L787・L818・L1067・L1114・L1142・L471・L438・L698・L752）| 15 か所 | — | たしかめた（じぶんの こたえで とおる） |
+| 5 | L978 s16: ふたりの ことば（しつもん と こたえ）の あいだに ― が ない | L978 | 小 | なおした（字幕） |
+| 6 | L1000 s7:「ありがとう、スカイ！」に いう ひとが なく、スカイが じぶんに おれいを いって いる ように よめる | L1000 | 小 | なおした（字幕に リコちゃん） |
+| 7 | L1143 クイズ「Where is Amina's new pump?」の こたえ（市場の すぐ となり）が レッスンの どこにも ない | L1143 | 中 | のこす（声が いる → `.tmp/qa255a/skipped-ops.mjs`） |
+| 8 | L1143 s20: 声に つく 黒板の 文が「Me too.」で はじまり、先生の いった ことを くりかえす | L1143 | 小 | のこす（声 → skipped-ops） |
+| 9 | L62「I'm Kiko. How about you?」で 名まえだけ（I'm Sota.）は とおらない | L62 | 小 | のこす（先生が「Then ask, How about you?」と いう・名まえ ＋ How about you? は とおる） |
+| 10 | 声が いる もの（ループ 251〜254 の のこり） | — | — | 1月（クレジット） |
+
 ## ループ 254（2026-12-31）— **TPR の「Say thank you.」で「thank you」だけ でも とおる（src・49 か所）＋「Say ○○」スキャン 218 ＋ じぶんの こたえ 2 か所 ＋ ランダム 14 → 字幕 2 か所・声 0**
 
 owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 1.3 GB。スキャン `.tmp/qa254/say.mts`（マイクの ある 区切りで 先生が「Say ○○」と いう 218 → ○○ だけ いうと とおらない 129 → なおして 73・のこりは ほぼ フォニックスの「Say it fast」など まちがい ヒット）・TPR の えらぶ こたえ `.tmp/qa254/tpr.mts`・じぶんの こたえ `.tmp/qa254/own.mts`。ランダム 14（1〜4年・種 20270254・`.tmp/qa254/pick.mjs`・サブエージェント 1 つ 前景）: L160 L185 L195 L220 L259 L299 L385 L407 L459 L464 L543 L602 L642 L735（`.tmp/qa254a/notes.md`）。
