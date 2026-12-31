@@ -7791,3 +7791,37 @@ owner-notes: あたらしい もの なし（さいごは 12/25・FETCH_HEAD = o
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
+
+## 改善ループ 261（2027-01-01）— ランダム 14（5〜6年）→ L1118 の 字幕 1 ＋「X? Or Y?」クイズで 黒板が 長い 文 2 つの スキャン（156 区切り）→ 声が いる 2 こ（L119・L192）→ 1月（声 0）→ check:all PASS（2 つに わけて・E2E 344/0）→ deploy:lean → verify:prod 75/75 OK（606 秒）
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 1.38 GB（ふるい wct*.tmp・prisma の のこり コピー は 0）。`.tmp/qa261/sizes.mjs`（`.next`・`%TEMP%` の 大きさと あき）。
+
+### QA と 上位 10（BACKLOG の ループ 261）
+- ランダム 14（5〜6年・種 20270261・`.tmp/qa261/pick.mjs`・きまり `.tmp/qa261-rules.md`・サブエージェント 前景・約 3 分）: L819 L875 L888 L889 L901 L913 L937 L1029 L1038 L1048 L1051 L1087 L1118 L1152 → 本当の もんだい 1（`.tmp/qa261a/notes.md`）: **L1118 s16** 黒板は 2 人の 文（I just want you to listen, please. ― Sure. I'm listening.）なのに 字幕が「…いいよ。うん。…」と 1 人の ように つながる。
+  - L1152 s11 の TPR「Say your claim loudly and clearly!」で じぶんの 主張を いうと マイクが「もういちど」という 指摘 → しらべた（`.tmp/qa261/sayyour.mts`・おなじ かたち 13 か所）: 字幕が「よく きいて、まねして いってみよう。」で めいれいを まねする 場面なので いまの めあてで ただしい → かえない。
+- スキャン（ループ 260 の つぎの 候補・サブエージェント 前景・約 2 分・`.tmp/qa261b/scan.mts`）: 「X? Or Y?」／どっち？ で 黒板が 長い 文 2 つの 156 区切り（check 87）＋ check の「or」 378 ぜんぶ → こたえの 区切りは ぜんぶ ただしい 文と 字幕。本当の 2 こは 声が いる（→ 1月・`.tmp/qa261b/skipped-ops.mjs`）:
+  - **L119 s17**（1年）「Yes, I do? それとも No, I don't?」の あとに ちがう ほうの「Yes, I do! Frogs are cute.」（L104 と おなじ なかま・約 95 字）。
+  - **L192 s17**（1年）「どっちが いいかな？」の すぐ あとに こたえの 文を よむ（約 130 字・ひくい）。
+- ついでに「Q ― A」黒板で 字幕に ― が ない 52 区切りを 見た（`.tmp/qa261/dash2.txt`）→ こたえの 説明 や ？で わかれて いる ので もんだい なし。
+
+### なおした こと（声 0）
+- `scripts/loop261-content.mjs`（OPS 1・subtitleJa・2かい うごかしても 0）・tests/loop261.test.ts（2）・`stickers:index`・`phrasebook:doc`。
+- `.tmp/dryall215.mjs` ふるい ループ 104 こ ぜんぶ 0。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）1 回で PASS（94×4 ファイル・6,397 テスト）。
+- **check:all**（ディスクの ため 2 つ）: ① `--skip tsc,vitest,e2e`（`.tmp/checkall261.log`）11 ステップ 1 回で PASS（english-lint・build 102・data・emoji・render・smoke 125/125・a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151 broken 0・bundle /lesson 230/230 kB・47m04s。とちゅう あき 約 0.81 GB）→ `.next` を けし `npm cache clean --force` で 1.28 GB → ② `--only e2e`（`.tmp/checkall261b.log`）**worlds 40/40・344 OK / 0 NG（34m15s）**。E2E の あいだ あき さいてい 約 0.71 GB。レポート `docs/run10/report/latest.md`（`.tmp/qa261/join.mjs`）。`.next-e2e` は けした。
+- **デプロイ**: whoami（トークン のこり 約 3.5 時間）→ `deploy:lean -- --compare`（パック 1484 ぜんぶ 本番と おなじ・わたしだけ 2・本番だけ 0・ちがう 12）→ `deploy:lean`（14 こ・7.8 分・dpl_5uaqgwJmXbXTQrrXFVehJn7kKHwj・aliases 2）。
+- **verify:prod 75/75 OK（606 秒）**。本番 = ループ 261。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 261。
+- のこり（声が いる → 1月）: ループ 260 まで と おなじ ＋ L119 s17・L192 s17（`.tmp/qa261b/skipped-ops.mjs`）。1年（L9・L15・L66・L75・L102・L104・L119・L192）は さいしょに 子どもが あう ので 声が もどったら さきに。
+- つぎの 候補（声 0）: 2 人の 会話を 1 つの 黒板に のせた repeat（― の ない もの も ふくめ「A. B.」の ような 2 人の 文）で 字幕が 1 人の ように よめる もの の スキャン（L1118 の なかま）。
+- **ディスク**: あき 約 1.2 GB（`.next` は ① の あと けした）。`%TEMP%/DockerDesktopUpdates`（217 MB・12/28・オーナーの もの）は のこした。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
