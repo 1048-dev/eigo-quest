@@ -7670,3 +7670,33 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
+
+## 改善ループ 257（2026-12-31）— ランダム 14（5〜6年）→ L1138 の 字幕 2 ＋「Q ― A」黒板の 区切りの スキャン → 字幕 7（ぜんぶ subtitleJa・声 0）→ check:all PASS（5 つに わけて・E2E 344/0）→ deploy:lean → verify:prod 75/75 OK（601 秒）
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 1.1 GB（`deploy-prod --slim` は けす パック 1 こ・0 MB）。
+
+### QA と 上位 10（BACKLOG の ループ 257）
+- ランダム 14（5〜6年・種 20270257・`.tmp/qa257/pick.mjs`・きまり `.tmp/qa257-rules.md`・サブエージェント 1 つ 前景・約 2 分）: L815 L822 L840 L896 L905 L930 L942 L1007 L1008 L1076 L1086 L1136 L1138 L1176 → 本当の もんだい 2（`.tmp/qa257a/notes.md`）: **L1138 s6・s7** で 先生の 声の さいごに よむ 黒板の 文（ハル「And it all started with one kind word to the baker. That's amazing.」・キコ「…I think she's asking him to play.」）の 日本語が 字幕に ない。クイズ 14・会話・マイク（L896 going to・L930 twenty-first・L1076 minus two・L1008／L1136 じぶんの こたえ）は もんだい なし。
+- なぜ のこって いた か: ループ 250 の スキャン（`.tmp/qa250a/scan2.mts`）は 黒板に「Q ― A」が ある 区切りを まるごと とばして いた。→ **スキャン `.tmp/qa257/dash.mts`**（「―」の ある 黒板の、ほかの 文が 声の さいごに つく 区切り 550・1〜6年: 24・26・11・86・144・259。wrap／goal は キーフレーズの おてほん なので のぞく）→ おはなしの かたち（expressions）で 字幕に ない 文 34（`.tmp/qa257/story.txt`）→ サブエージェント 1 つ（前景）が `.tmp/qa250a/look.mts` で 1 つずつ 見た（`.tmp/qa257b/notes.md`）→ 本当の すきま 7（L924・L1061・L1070・L1095・L1126・L1130 s6・L1139）・のこす 25（ほぼ おなじ 文・「Here's the point」・みじかい あいづち・L1086 は まえから 保留）。
+
+### なおした こと（声 0）
+- `scripts/loop257-content.mjs`（OPS 9・ぜんぶ subtitleJa・2かい うごかしても 0）・tests/loop257.test.ts（3）・`stickers:index`・`phrasebook:doc`。日本語は その レッスンの 会話の ja から。おなじ 人の「」が 字幕の さいごに ある ときは その なかへ。
+- `.tmp/dryall215.mjs` ふるい ループ 100 こ ぜんぶ 0。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）1 回で PASS（93×4 ファイル・6,387 テスト）。
+- **check:all**（ディスクの ため 5 つに わけた・`.tmp/checkall257〜257e.log`）: ① `--skip tsc,vitest,e2e` → english-lint・build 102 PASS、データの まえに 665 MB で 700 MB の とめに かかった → `.run17-art/rejects`・`cut`（112 MB・ボツ絵と きりぬきの とちゅう。raw は のこした）を けして ② `--only data,emoji,render,smoke-offline,a11y` PASS（smoke 125/125・a11y 29）→ ③ `--only kana-ui,xbrowser,links,bundle` → kana-ui 55 画面 漢字 0 PASS、つぎの まえに 640 MB で とまった → **`node_modules/.prisma/client/query_engine-windows.dll.node.tmpNNNN`（prisma generate の 失敗した コピー 34 こ・687 MB）と `node_modules/@next/.swc-win32-x64-msvc-OpfmcQVb`（npm の のこり 148 MB）を けした**（`.tmp/qa257/rm-prisma-tmp.mjs`）→ 1.44 GB → ④ `--only xbrowser,links,bundle` PASS（xbrowser 14/14・links 4151 broken 0・bundle /lesson 230/230 kB）→ ⑤ `.next` を けして `--only e2e` **worlds 40/40・344 OK / 0 NG（35m24s）**。ぜんぶの ステップが 1 回ずつ PASS。レポート `docs/run10/report/latest.md`（`.tmp/qa257/join.mjs`）。`.next-e2e` は けした。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（パック 1484 ぜんぶ 本番と おなじ・わたしだけ 2・本番だけ 0・ちがう 15）→ `deploy:lean`（17 こ・8.3 分・dpl_8Pwm569NYJ2FraA3MNUg79p5p4Ub）。
+- **verify:prod 75/75 OK（601 秒）**。本番 = ループ 257。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 257。
+- **ディスク**: おわりで 約 1.7 GB（`.next`・`.next-e2e` なし）。prisma の のこり コピーは `prisma generate` が しっぱい する たびに ふえる → ループの はじめに `node_modules/.prisma/client` を 見る。
+- のこり（声が いる → 1月）: ループ 256 まで と おなじ ＋ 上の 9 区切りの 声の じゅんばん（黒板の 文が おはなしの とちゅう でなく さいごに よまれる）。
+- つぎの 候補（声 0）: wrap／goal の「Q ― A」黒板 区切り（`.tmp/qa257/dash.txt`・おてほん なので 多くは もんだい なし だが 字幕に ない セリフが ないか）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
