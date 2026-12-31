@@ -17,6 +17,10 @@ export const FILE_OPS = [];
 
 /** [lesson, path, from, to] */
 export const OPS = [
+  // ランダム 14（.tmp/qa252a/notes.md）: L700 s17「Make your own bingo question… Ask me!」→ じぶんの しつもん（ownAnswer・マイクの きまった こたえ なし）
+  [700, "teacher.segments.17.ownAnswer", null, true],
+  // L471 s16: 声と マイクは 黒板の「How about you?」で おわるのに 字幕に ない
+  [471, "teacher.segments.16.subtitleJa", "It was great! I played… I went to…", "It was great! I played… I went to… How about you?"],
   // 0.50->1.00 asked=Fern, girl, turn, birthday.
   [255, "teacher.segments.10.slide.items", null, ["girl","birthday"]],
   // 1.00->1.00 asked=Teacher, baker, swimmer, taller, played.
