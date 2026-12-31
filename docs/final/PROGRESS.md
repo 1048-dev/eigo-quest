@@ -7463,3 +7463,37 @@ owner-notes: あたらしい もの なし（さいごは 12/25・クレジッ�
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
+
+
+## 改善ループ 251（2026-12-31）— ループ 250 スキャンの のこり 204 区切り（L752〜L1200）→ 116 レッスン 148 区切り 175 か所（字幕だけ）＋ ランダム 14 → フォニックスの マイク 6 か所（黒板の ならび だけ）・声 0 → check:all PASS（2 つに わけて・E2E 344/0）→ deploy:lean → verify:prod 75/75 OK（613 秒）（本番 = ループ 251）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・クレジットの 件は すみ）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 1.4 GB。
+
+### QA と 上位 10（BACKLOG の ループ 251）
+- きまりは `.tmp/qa251-rules.md`（qa250 の コピー ＋ ループ 250 の スキャンの こと）。`.tmp/qa251/pick.mjs`（種 20270214・ループ 237〜250 と のこり 204 を のぞく）。サブエージェント 4 つ（前景・いっしょに・3〜5 分）。
+- A／B／C: `.tmp/qa250a/rest-ids.txt` の 204 区切りを 68 ずつ（`.tmp/qa251a|b|c/ids.txt`）`.tmp/qa250a/look.mts` で 1 つずつ 見た → 153 区切りで 字幕に ない おはなしの 文（A 58・B 56・C 61 ops）。のこり 51 は「OK!」「Sure!」「I'm playing ルル」など もう 字幕で つたわる（りゆうは 各 notes.md）。目だつ もの: L1095 s6（三つの ねがいの やくが なかった）・L1187 s6（リコへの といに 日本語 なし）。
+- D ランダム 14（L804・L807・L866・L991・L1013・L1019・L1052・L1090・L1097・L1098・L1109・L1132・L1171・L1172）: W37 の「Story pause! … Your turn! Stumble. Whoosh. …」で マイクの こたえ（黒板の はじめ 3 つ）が おはなしの 文 → いわれた とおり いうと「もう いちど」（0.24〜0.40）→ L1106〜L1110 s10 の 黒板の ならびを かえた（1.00）。L866 s10 も おなじ（0.58 → 0.85）。黒板の ことばは ぜんぶ say に ある ので listenFirst が たす 声は かわらない（`.tmp/qa251d/board.mts` で まえ・あと おなじ）。
+- **つぎの 候補**: フォニックスの Your turn 927 区切りの スキャン（`.tmp/qa251d/ph.mts`）で 87（多くは 日本語 ヒントの まちがい ヒット）。はっきり: L986〜989 s10・L1034・L1135・L1137〜1140・L891〜894・L851・L865・L760・L741〜744・L1195〜1200（1 つずつ・黒板が say に ない ものは 声が かわる）。
+
+### なおした こと（声 0）
+- `scripts/loop251-content.mjs`（181 ops: subtitleJa 175 ＋ slide.items 6・2かい うごかしても 0・`.tmp/gen251.mjs`）。
+- ふるい ループの op が「が ない」に なった 3 つを いまの 字幕に あわせた: loop205（L1002 s7）・loop206（L1146 s7）・loop197（L1092 s7〈vitest の loop197/198/199/207/209 が おちて 気づいた〉）。
+- `.tmp/miss211.ts` miss 70 の まま（声 かわらない）。
+- tests/loop251.test.ts（4）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）: 5 ファイルが ループ 197 の L1092 op で おちた → なおして その 5 ＋ loop251 を 走らせなおし PASS（ほかの 360 ファイルは いっかいで PASS）。
+- **check:all**: ① `--skip tsc,vitest,e2e`（`.tmp/checkall251.log`）: english-lint・build 102・data・emoji・render・smoke 125/125・a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151 broken 0・bundle /lesson 230/230 kB → **PASS（48m29s・いちばん ひくい あき 約 790 MB で とまらなかった）**。② `.next` を けして `--only e2e`（`.tmp/checkall251b.log`）: **worlds 40/40・344 OK / 0 NG PASS（34m44s）**。レポート `docs/run10/report/latest.md` は ① ＋ ②（`.tmp/qa251/join.mjs`）。おわってから `.next-e2e` を けした。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（おなじ 1484・ちがう 30・わたしだけ 2・本番だけ 0）→ `deploy:lean`（32 こ・8.9 分・dpl_4CUphCdgAWPcS6GfPwzV7D8Z4e3R）→ **verify:prod 75/75 OK（613 秒）**。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,309（予備を のぞくと 約 309）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 251。
+- **ディスク**: おわりで 約 0.9 GB（`.next`・`.next-e2e` なし・npm キャッシュも ほぼ ない）。
+- **つぎの 候補（声 0）**: 上の フォニックス Your turn 87 の なかの ほんもの（`.tmp/qa251d/notes.md` の A）。
+- のこり（声が いる → 1月）: L61／L66／L102／L104・L1110 s21・L1147 s9・黒板の ことばを エマ先生の 声で さいごに 読む かたち・`.tmp/qa249c/skipped-ops.mjs`・だぶり 557（scan2 で しなおす）・L800 ロールプレイ・L184 s18・`.tmp/qa240a|b`〜`qa248a|b` の skipped-ops・L1092／L1094 #14・L416 s18・L789 s10・W13 いこうの ～ の わく・L316・L991 s10 便の ばんごう。ほか bundle 230/230 kB・React #418（まれ）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
