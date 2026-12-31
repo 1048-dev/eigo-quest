@@ -7700,3 +7700,32 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
+
+## 改善ループ 258（2027-01-01）— ランダム 14（1〜4年）→ L599・L681 の 字幕 ＋ まとめ／めあての「Q ― A」黒板 462 区切りの スキャン → L1195 の 字幕（ぜんぶ subtitleJa・声 0）→ check:all PASS（2 つに わけて・E2E 344/0）→ deploy:lean → verify:prod 75/75 OK（603 秒）
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 1.7 GB（`node_modules/.prisma/client` の のこり コピー 0・`@next/.swc-*` の のこり なし）。
+
+### QA と 上位 10（BACKLOG の ループ 258）
+- ランダム 14（1〜4年・種 20270258・`.tmp/qa258/pick.mjs`・きまり `.tmp/qa258-rules.md`・サブエージェント 1 つ 前景・約 4 分）: L138 L141 L211 L215 L277 L319 L378 L496 L536 L554 L599 L661 L681 L696 → 本当の もんだい 3（`.tmp/qa258a/notes.md`）: **L599 s19**（クイズの こたえ）の 声の さいごの 先生の 文「…Many letters are flying around it.」が 字幕にも ほかの 区切りにも ない・**L681 s17** の「Seeds need water and warm air.」が 字幕に ない・**L536 s17** クイズの 黒板が 1 語（together／voice）で 声の さいごが「…Think! voice.」（声が いる → `.tmp/qa258a/skipped-ops.mjs`）。ほか 11 レッスンは もんだい なし（マイク: フォニックスの Your turn・L215・L319・L554・L696 の めあて OK）。
+- スキャン（ループ 257 の つぎの 候補・サブエージェント 1 つ 前景・約 3 分）: `.tmp/qa257/dash.txt` の wrap／goal 462 区切り → しぼりこみ（キーフレーズで ない 文・人の 名前・See you! の あと 49 ＋ Look!／Congratulations 44）→ 1 つずつ 見た（`.tmp/qa258b/notes.md`）→ 本当の すきま 1（**L1195 s20** セレストの「Shine on!」）。のこりは ほぼ ぜんぶ その 日の school.expressions（ワールドの さいごの できごとの 文も）で もんだい なし。
+
+### なおした こと（声 0）
+- `scripts/loop258-content.mjs`（OPS 3・ぜんぶ subtitleJa・2かい うごかしても 0）・tests/loop258.test.ts（3）・`stickers:index`・`phrasebook:doc`。1〜4年の 字幕は かなだけ。
+- `.tmp/dryall215.mjs` ふるい ループ 101 こ ぜんぶ 0。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）1 回で PASS（93×4 ファイル・6,387 テスト）。
+- **check:all**（ディスクの ため 2 つ）: ① `--skip tsc,vitest,e2e`（`.tmp/checkall258.log`）11 ステップ 1 回で PASS（english-lint・build 102・data・emoji・render・smoke 125/125・a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151 broken 0・bundle /lesson 230/230 kB・46m27s・ディスクは さいてい 約 1.3 GB）→ ② `.next` を けして `--only e2e`（`.tmp/checkall258b.log`）**worlds 40/40・344 OK / 0 NG（34m39s）**。レポート `docs/run10/report/latest.md`（`.tmp/qa258/join.mjs`）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（パック 1484 ぜんぶ 本番と おなじ・わたしだけ 2・本番だけ 0・ちがう 14）→ `deploy:lean`（16 こ・8.0 分・dpl_4QnGB4Yrib73eMFMwmUQFSJW9wGG）。
+- **verify:prod 75/75 OK（603 秒）**。本番 = ループ 258。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 258。
+- のこり（声が いる → 1月）: ループ 257 まで と おなじ ＋ L536 s17（クイズの 黒板を A／B の 文に）。
+- つぎの 候補（声 0）: クイズの 黒板が 1 語で、言って いない 語が 声の さいごに つく 区切りの スキャン（L536 と おなじ かたち・なおしは 声が いるので 数を はかって 1月へ）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
