@@ -1,4 +1,6 @@
-# check:all レポート（さいごの 実行）
+# check:all レポート（ループ 259・ディスクの ため 2 回に わけた。ぜんぶの ステップが 1 回ずつ PASS。tsc と vitest は べつに PASS）
+
+## ① --skip tsc,vitest,e2e
 
 - 日時: 2026-12-31T17:11:05.581Z
 - コミット: 5af9fec7 改善ループ 259: 先生の 声の さいごに よむ 黒板の 文が 字幕に ない 1 区切り（L1183 s8）・subtitleJa だけ・声（コミット前の 変更あり）
@@ -18,6 +20,21 @@
 | 9 | ちがう ブラウザ（WebKit・Firefox） | ✅ PASS | 14 scenarios・fail 0（webkit,firefox） | 11m11s |  |
 | 10 | 内部リンク | ✅ PASS | 4151 URLs（画面 32）・broken 0・crawl errors 0 | 2m49s |  |
 | 11 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 215/230 kB・/lesson/[lessonNo] 230/230 kB | 2s |  |
+
+## ② `.next` を けして --only e2e
+
+---
+
+# check:all レポート（さいごの 実行）
+
+- 日時: 2026-12-31T18:02:59.480Z
+- コミット: e25bf8d8 改善ループ 259: check:all ①（E2E の まえ・11 ステップ PASS）の レポート（コミット前の 変更あり）
+- コマンド: `npm run check:all -- --only e2e`
+- けっか: **PASS**（1 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 34m43s
+
+| # | name | result | count | time | note |
+|---|---|---|---|---|---|
+| 1 | E2E（本物の DB・Phase 4） | ✅ PASS | worlds 40/40・checks 344 OK / 0 NG・1908s | 34m40s |  |
 
 ## JS の 大きさ（First Load JS）
 
