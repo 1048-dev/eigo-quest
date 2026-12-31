@@ -7554,3 +7554,19 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### たしかめた こと
 - tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）PASS（92×4 ファイル・6,372 テスト）。
+- **check:all**（ディスクが 0.55〜1.4 GB で 700 MB の とめに かかり 5 つに わけた・`.tmp/checkall253〜253e.log`）: english-lint・build 102 → data・emoji・render・smoke 125/125 → a11y 29 → **声の パックを けして（`node scripts/deploy-prod.mjs --slim`・175 こ 336 MB・名簿に のせて から けす・deploy:lean が メモリで つくりなおす）** → kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151 broken 0・bundle /lesson 230/230 kB → `.next` を けして E2E **worlds 40/40・344 OK / 0 NG（34m55s）**。ぜんぶ PASS。レポート `docs/run10/report/latest.md`（`.tmp/qa253/join.mjs`）。`.next-e2e` は けした。
+- ほかに けした もの: npm の _npx の ふるい vercel（12/7・142 MB・12/31 の ものが ある）・`.tmp` の 3 日 より ふるい ログ／画像（28 MB）・`.tmp/review` の 12/6 の ワールド ダンプ（27 MB）。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（パック 1484 ぜんぶ 本番と おなじ・わたしだけ 2・本番だけ 0・ちがう 16）→ `deploy:lean`（18 こ・8.3 分・dpl_7psgrHL4aUukV7sefvMncUvxiwTN）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,309（予備を のぞくと 約 309）。
+- **verify:prod 75/75 OK（616 秒）**。本番 = ループ 253。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 253。
+- **ディスク**: おわりで 約 1.3 GB（`.next`・`.next-e2e` なし）。deploy:lean は あたらしい パックを tts-packs/ に 書く ので、ループの はじめに `node scripts/deploy-prod.mjs --slim` で けせる（つくりなおせる ものだけ）。
+- **つぎの 候補（声 0）**: フォニックスの のこり FAIL 17 の うち「Your turn! -ity.」（L1021・L1023・L1025）・L375 の ながい Your turn・L1034 の SUNFLOWERS（黒板に ない ことば）を 見る。ほかの 区切りの 種類（words・expressions）で 先生が「Say ○○!」と いう ところの マイクの めあて スキャン。
+- のこり（声が いる → 1月）: ループ 252 と おなじ ＋ L979 s17（`.tmp/qa253a/skipped-ops.mjs`）。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
