@@ -20,7 +20,7 @@ describe("ループ 270", () => {
     expect(seg(1124, 17).subtitleJa).toContain("たとえば「地図を いっしょに 見るのは どう？ ― いいね！」");
   });
   it("L778 s1 の「きみの ばんだよ！」は こたえまで", () => {
-    expect(seg(778, 1).subtitleJa).toContain("「きみの ばんだよ！ ― よし。」");
+    expect(seg(778, 1).subtitleJa).toContain("「きみの ばんだよ！ ― よし。ドラゴン！」"); // ループ 286: 声の「OK. Dragon!」まで
   });
   it("おなじ レッスンの 訳と おなじ ことば（L1079・L1109）", () => {
     expect(seg(1079, 17).subtitleJa).toContain("サンゴ図書館。オズウィンさんが");
