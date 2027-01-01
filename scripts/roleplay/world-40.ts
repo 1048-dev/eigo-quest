@@ -753,7 +753,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["Because I'll miss our adventures together.", "みんなとの ぼうけんが なつかしく なるから。", "Those adventures will always be part of you.", "あの ぼうけんは ずっと あなたの なかに あるわ。"],
       ["Because graduation is a big step.", "そつぎょうは おおきな いっぽ だから。", "A big step, and you're ready for it.", "おおきな いっぽ。でも あなたなら だいじょうぶ。"],
     ]),
-    T("Do you remember when we could only say hello?", "こんにちはしか いえなかった ころの こと、おぼえてる？", [
+    T("Do you remember when we could only say hello?", "あいさつ しか いえなかった ころ、おぼえてる？", [
       ["Of course! It feels like yesterday.", "もちろん！ きのうの ことみたい。", "Time flies, doesn't it?", "じかんが たつのは はやいわね。"],
       ["Yes! I was so shy back then.", "うん！ あの ころは すごく はずかしがりや だった。", "And look at you now!", "それが いまでは こんなに なって！"],
     ]),
@@ -763,7 +763,7 @@ export const WORLD_40: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're the teacher, and I'm the student. Ask me about tonight!", "こんどは こうたい！ あなたが せんせいで、わたしが せいと。こんやの ことを きいて！", [
       ["How are you feeling tonight?", "こんやは どんな きもち？", "A little sad, but excited, too!", "すこし さみしいけど、わくわくも してる！"],
-      ["Do you remember when we could only say hello?", "こんにちはしか いえなかった ころの こと、おぼえてる？", "Of course! It feels like yesterday.", "もちろん！ きのうの ことみたい。"],
+      ["Do you remember when we could only say hello?", "あいさつ しか いえなかった ころ、おぼえてる？", "Of course! It feels like yesterday.", "もちろん！ きのうの ことみたい。"],
     ]),
     T("Let's switch back! I'm your teacher again. Look, a shooting star! Make a wish!", "また こうたい！ わたしは また せんせい。みて、ながれぼし！ ねがいごとを して！", [
       ["My wish is to keep learning English with my friends.", "ともだちと ずっと えいごを まなびつづけられますように。", "What a beautiful wish.", "すてきな ねがいごとね。"],

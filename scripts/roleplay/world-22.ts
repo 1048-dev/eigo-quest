@@ -456,16 +456,16 @@ export const WORLD_22: LessonRolePlay[] = [
   ], ["What a magical story!", "まほうみたいな おはなし だね！"]),
 
   L(649, "haru", [
-    T("This book won't open! There's a lock on it. What can we do?", "この ほん、ひらかない！ かぎが かかってる。どう したら いい？", [
-      ["If we find the key, we can open the book.", "かぎを みつけたら、ほんを ひらけるよ。", "Yes! Let's look for it!", "そうだね！ さがそう！"],
+    T("This book won't open! There's a lock on it. What can we do?", "この ほん、あかない！ かぎが かかってる。どう したら いい？", [
+      ["If we find the key, we can open the book.", "もし かぎを みつけたら、ほんを あけられるよ。", "Yes! Let's look for it!", "そうだね！ さがそう！"],
       ["If we find the key, we can read it!", "かぎを みつけたら、よめるよ！", "Good idea! I want to read it!", "いい かんがえ！ よんで みたいな！"],
     ]),
     T("Look, there's a note. It says, \"The key is in a place full of feelings.\" What does that mean?", "みて、メモが ある。「かぎは きもちで いっぱいの ばしょに ある」って かいて ある。どういう いみ？", [
-      ["If we look carefully, we will find a clue.", "よく みれば、ヒントが みつかるよ。", "Good thinking!", "いい かんがえ！"],
+      ["If we look carefully, we will find a clue.", "よく みれば、てがかりが みつかるよ。", "Good thinking!", "いい かんがえ！"],
       ["If we ask Professor Quill, we will find out!", "クイルはかせに きけば、わかるよ！", "Good idea! He knows a lot!", "いい かんがえ！ はかせは ものしり だもんね！"],
     ]),
     T("Now you ask me something!", "こんどは きみが なにか きいて！", [
-      ["What will happen if we open it?", "もし ひらいたら、どう なるの？", "Maybe a story will come alive!", "おはなしが ほんとうに なるかも！"],
+      ["What will happen if we open it?", "あけたら どう なるのかな？", "Maybe a story will come alive!", "おはなしが ほんとうに なるかも！"],
       ["What will happen if we can't find the key?", "もし かぎが みつからなかったら、どう なるの？", "Then we'll look again tomorrow!", "そしたら あした また さがそう！"],
     ]),
     T("I think a dragon is inside the book! If a dragon comes out, what will you do?", "ほんの なかに ドラゴンが いると おもう！ もし ドラゴンが でて きたら、どう する？", [

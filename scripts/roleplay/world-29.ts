@@ -238,8 +238,8 @@ export const WORLD_29: LessonRolePlay[] = [
       ["I agree because 〇〇.", "〇〇 だから さんせい。", "I see! That's a good reason.", "なるほど！ いい りゆう だね。"],
     ]),
     T("Listen. Gus says summer, and Gale says winter. What can you say to them?", "きいて。ガスは なつ、ゲイルは ふゆって いってる。ふたりに なんて いえる？", [
-      ["Both ideas are good!", "どっちの かんがえも いいね！", "What kind words! They're smiling now.", "やさしい ことば！ ふたりとも にっこり してる。"],
-      ["Both ideas are good! Let's not fight.", "どっちの かんがえも いいね！ けんかは やめよう。", "Yes! Now they're laughing together.", "そう！ ふたりで わらってるよ。"],
+      ["Both ideas are good!", "どちらの いけんも いいね！", "What kind words! They're smiling now.", "やさしい ことば！ ふたりとも にっこり してる。"],
+      ["Both ideas are good! Let's not fight.", "どちらの いけんも いいね！ けんかは やめよう。", "Yes! Now they're laughing together.", "そう！ ふたりで わらってるよ。"],
     ]),
     T("Next sentence. Spring is the best season!", "つぎの ぶん。はるが いちばん いい きせつ！", [
       ["I agree because the flowers are pretty.", "はなが きれいだから さんせい。", "Pretty flowers! Good reason.", "きれいな はな！ いい りゆう。"],
@@ -656,8 +656,8 @@ export const WORLD_29: LessonRolePlay[] = [
 
   L(867, "kiko", [
     T("Let's pretend I'm Captain Pell. Today's topic is a class pet. Ask the big question!", "わたしが ペルせんちょうって ことに しよう。きょうの テーマは クラスの ペット。だいじな しつもんを してね！", [
-      ["Should our school have a class pet?", "がっこうに クラスの ペットが いた ほうが いい？", "That's a big question!", "だいじな しつもん だね！"],
-      ["OK! Should our school have a class pet?", "うん！ がっこうに クラスの ペットが いた ほうが いい？", "Good! Let's talk about it.", "いいね！ はなしあおう。"],
+      ["Should our school have a class pet?", "がっこうで クラスの ペットを かった ほうが いいかな？", "That's a big question!", "だいじな しつもん だね！"],
+      ["OK! Should our school have a class pet?", "うん！ がっこうで クラスの ペットを かった ほうが いいかな？", "Good! Let's talk about it.", "いいね！ はなしあおう。"],
     ]),
     T("Tell me your opinion first!", "まずは きみの いけんを おしえて！", [
       ["I think so. We can learn to be responsible.", "そう おもう。せきにんを もつ ことが まなべるよ。", "Responsible! That's a good point.", "せきにん！ いい ポイント だね。"],

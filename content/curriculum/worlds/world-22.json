@@ -11963,12 +11963,12 @@
             {
               "partner": {
                 "en": "This book won't open! There's a lock on it. What can we do?",
-                "ja": "この ほん、ひらかない！ かぎが かかってる。どう したら いい？"
+                "ja": "この ほん、あかない！ かぎが かかってる。どう したら いい？"
               },
               "answers": [
                 {
                   "en": "If we find the key, we can open the book.",
-                  "ja": "かぎを みつけたら、ほんを ひらけるよ。",
+                  "ja": "もし かぎを みつけたら、ほんを あけられるよ。",
                   "reply": {
                     "en": "Yes! Let's look for it!",
                     "ja": "そうだね！ さがそう！"
@@ -11992,7 +11992,7 @@
               "answers": [
                 {
                   "en": "If we look carefully, we will find a clue.",
-                  "ja": "よく みれば、ヒントが みつかるよ。",
+                  "ja": "よく みれば、てがかりが みつかるよ。",
                   "reply": {
                     "en": "Good thinking!",
                     "ja": "いい かんがえ！"
@@ -12016,7 +12016,7 @@
               "answers": [
                 {
                   "en": "What will happen if we open it?",
-                  "ja": "もし ひらいたら、どう なるの？",
+                  "ja": "あけたら どう なるのかな？",
                   "reply": {
                     "en": "Maybe a story will come alive!",
                     "ja": "おはなしが ほんとうに なるかも！"
@@ -12116,7 +12116,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Say what can happen with if. If we find the key, we can open the book.",
-            "subtitleJa": "きょうの ゴール。if で どんな ことが おこるか いおう。「もし かぎを みつけたら、ほんを あけられるよ。」 きょうの 文「それを あけたら どう なる？」",
+            "subtitleJa": "きょうの ゴール。if で どんな ことが おこるか いおう。「もし かぎを みつけたら、ほんを あけられるよ。」 きょうの 文「あけたら どう なるのかな？」",
             "subtitleEn": "Today's goal. Say what can happen with if. If we find the key, we can open the book.",
             "gesture": "point",
             "slide": {
@@ -12388,7 +12388,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! What's inside the book? Make a guess. If we open it, we will see...",
-            "subtitleJa": "あなたの ばん！ ほんの なかには なにが ある？ よそうして みて。If we open it, we will see…",
+            "subtitleJa": "あなたの ばん！ ほんの なかには なにが ある？ よそうして みて。If we open it, we will see…（もし あけたら、… が 見えるよ。）",
             "subtitleEn": "Your turn! What's inside the book? Make a guess. If we open it, we will see...",
             "gesture": "open_hands",
             "slide": {

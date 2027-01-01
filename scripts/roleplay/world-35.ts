@@ -409,8 +409,8 @@ export const WORLD_35: LessonRolePlay[] = [
       ["I think a map board is better because many people can see it at once.", "たくさんの ひとが いちどに みられるから、ちずの かんばんの ほうが いいと おもう。", "At once! That's a smart point.", "いちどに！ かしこい ポイント だね。"],
     ]),
     T("Now let's switch! You're Priya, and I'm on the council. I think a paper map is better because everyone can use it!", "こんどは こうたい！ きみが プリヤで、ぼくが ぎかいの メンバー。みんなが つかえるから、かみの ちずの ほうが いいと おもう！", [
-      ["I partly agree. A big map board is good, too.", "ぶぶんてきには さんせい。おおきな ちずの かんばんも いいよ。", "Then let's put both ideas on the board!", "じゃあ、りょうほうの アイデアを ボードに はろう！"],
-      ["I partly agree. Visitors can take it with them, but a map board is good, too.", "ぶぶんてきには さんせい。もって あるけるけど、ちずの かんばんも いいよ。", "You see both sides! Let's use both ideas.", "りょうほうの がわが みえてるね！ どちらの アイデアも つかおう。"],
+      ["I partly agree. A big map board is good, too.", "いちぶは さんせい。おおきな ちずの かんばんも いいよ。", "Then let's put both ideas on the board!", "じゃあ、りょうほうの アイデアを ボードに はろう！"],
+      ["I partly agree. Visitors can take it with them, but a map board is good, too.", "いちぶは さんせい。もって あるけるけど、ちずの かんばんも いいよ。", "You see both sides! Let's use both ideas.", "りょうほうの がわが みえてるね！ どちらの アイデアも つかおう。"],
     ]),
   ], ["What a great brainstorm! Our visitor map is coming together!", "すてきな ブレインストーミング だったね！ ちずが だんだん できて きたよ！"]),
 

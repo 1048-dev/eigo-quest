@@ -502,8 +502,8 @@ export const WORLD_30: LessonRolePlay[] = [
       ["I see your point, but robot games are fun, too.", "その かんがえも わかるけど、ロボットの ゲームも たのしいよ。", "Both are fun! Beep!", "どっちも たのしいね！ ピッ！"],
     ]),
     T("Now you're the host again. How do you finish the talk?", "また きみが しかいよ。トークを どう しめくくる？", [
-      ["Both sides have good reasons. Thank you, everyone!", "どちらの いけんにも いい りゆうが ありますね。みなさん、ありがとう！", "Beep! What a wonderful talk!", "ピッ！ すばらしい トーク だったね！"],
-      ["Both sides have good reasons. Let's use technology wisely!", "どちらの いけんにも いい りゆうが ありますね。テクノロジーを かしこく つかおう！", "Yes! Everyone is clapping!", "うん！ みんな はくしゅ してるよ！"],
+      ["Both sides have good reasons. Thank you, everyone!", "どちらの がわにも いい りゆうが ありますね。みなさん、ありがとう！", "Beep! What a wonderful talk!", "ピッ！ すばらしい トーク だったね！"],
+      ["Both sides have good reasons. Let's use technology wisely!", "どちらの がわにも いい りゆうが ありますね。テクノロジーを かしこく つかおう！", "Yes! Everyone is clapping!", "うん！ みんな はくしゅ してるよ！"],
     ]),
   ], ["That was a great Technology Talk! Beep!", "すてきな テクノロジー トーク だったね！ ピッ！"]),
 
@@ -696,8 +696,8 @@ export const WORLD_30: LessonRolePlay[] = [
       ["Because 〇〇.", "〇〇 だから。", "I see! That's a good reason.", "なるほど！ いい りゆう だね。"],
     ]),
     T("Every invention has a problem. Is there any problem with your pencil?", "どんな はつめいにも もんだいが あるの。きみの えんぴつに もんだいは ある？", [
-      ["One problem is that it might be expensive.", "もんだいは、ねだんが たかいかも しれない こと。", "Good thinking. Inventors always look for problems.", "よく かんがえたね。はつめいかは いつも もんだいを さがすの。"],
-      ["One problem is that it might break easily.", "もんだいは、こわれやすいかも しれない こと。", "Good point. We can use strong parts. But what about the price?", "いい ところに きが ついたね。じょうぶな ぶひんを つかえるよ。でも ねだんは どう かな？"],
+      ["One problem is that it might be expensive.", "もんだいの 1つは、ねだんが たかいかも しれない こと。", "Good thinking. Inventors always look for problems.", "よく かんがえたね。はつめいかは いつも もんだいを さがすの。"],
+      ["One problem is that it might break easily.", "もんだいの 1つは、こわれやすいかも しれない こと。", "Good point. We can use strong parts. But what about the price?", "いい ところに きが ついたね。じょうぶな ぶひんを つかえるよ。でも ねだんは どう かな？"],
     ]),
     T("How can we make it cheap?", "どう したら やすく できる？", [
       ["We can use cheap parts.", "やすい ぶひんを つかえば いいよ。", "Smart! Then every student can have one.", "かしこい！ それなら どの せいとも もてるね。"],
