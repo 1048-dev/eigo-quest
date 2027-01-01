@@ -278,7 +278,7 @@ export const WORLD_10: LessonRolePlay[] = [
       ["In Japan, Christmas is in winter.", "にほんでは クリスマスは ふゆ だよ。", "Right! Sometimes it snows!", "そのとおり！ ゆきが ふる ことも あるね！"],
       ["It's in December. It's cold!", "12がつ だよ。さむいよ！", "Yes! Cold and snowy!", "そう！ さむくて ゆきも ふるね！"],
     ]),
-    T("Ms. Emma's niece Lily lives in Australia. She goes to the beach at Christmas! What do you do at Christmas?", "エマせんせいの めいっこの リリーは オーストラリアに すんでいるよ。クリスマスには うみに いくんだって！ きみは クリスマスに なにを する？", [
+    T("Ms. Emma's niece Lily lives in Australia. She goes to the beach at Christmas! What do you do at Christmas?", "エマせんせいの めいっこの リリーは オーストラリアに すんでいるよ。クリスマスには ビーチに いくんだって！ きみは クリスマスに なにを する？", [
       ["I eat cake!", "ケーキを たべるよ！", "Yum! Cake is the best!", "おいしそう！ ケーキ さいこう！"],
       ["I get presents!", "プレゼントを もらうよ！", "Yay! Presents are fun!", "やった！ プレゼント、たのしいね！"],
       ["I sing songs.", "うたを うたうよ。", "Jingle bells! Nice!", "ジングルベル！ いいね！"],

@@ -40,7 +40,7 @@ export const OPS_LEFTOVER = [
   [241,"teacher.segments.8.subtitleJa","drawing、running、flying。「はしるのも とくい。」","「えを かくのが とくい。」「はしるのも とくい。」"],
   [325,"teacher.segments.8.say","And a reason with because.","And a reason with because. We did our best because you helped us."],
   [325,"teacher.segments.8.subtitleEn","And a reason with because.","And a reason with because. We did our best because you helped us."],
-  [325,"teacher.segments.8.subtitleJa","そして because で りゆう。","そして because で りゆう。「たすけて くれたから、がんばれました。」 "],
+  [325,"teacher.segments.8.subtitleJa","そして because で りゆう。","そして because で りゆう。「せんせいが たすけてくれたので がんばれました。」 "],
   [351,"teacher.segments.8.say","Asking about a person? Use who. Asking about a thing? Use what.","Asking about a person? Use who. Who is your hero? Asking about a thing? Use what. What is your favorite food?"],
   [351,"teacher.segments.8.subtitleEn","Asking about a person? Use who. Asking about a thing? Use what.","Asking about a person? Use who. Who is your hero? Asking about a thing? Use what. What is your favorite food?"],
   [351,"teacher.segments.8.subtitleJa","それなら who。ものの ことを きく？ それなら what。こたえは My hero is… や It's… で。","それなら who。Who is your hero?（ヒーローは だれ？） ものの ことを きく？ それなら what。What is your favorite food?（すきな たべものは なに？） こたえは My hero is my coach.（ヒーローは コーチ。）や It's pizza. で。"],
