@@ -8859,3 +8859,33 @@ owner-notes: あたらしい もの なし（さいごは 12/25・git fetch で 
 
 ### ほか
 - サーバー: たてて いない（vitest・tsc だけ）。
+
+## 改善ループ 298（2027-01-02）— 26 かいめの ランダム 24 レッスン → 字幕 36 op＋会話 ja 3（声 0）→ ディスク 不足で check:all・デプロイ しない（本番 = ループ 262 の まま）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・git fetch で たしかめた）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 0.15 GB。node_modules の .prisma tmp／@next/.swc-* の のこり なし → check:all と デプロイは しない。
+
+### QA と 上位 10（BACKLOG の ループ 298）
+- ランダム（`.tmp/qa298/pick.mjs`・ループ 270〜297 の notes に ない もの）24 レッスン → サブエージェント 2 つ 前景（`.tmp/qa298a|b/notes.md`・約 2.5 分）→ 39 op・声が いる もの 0。
+
+### なおした こと（声 0・字幕と 会話の ja だけ）
+- L1181: every weekend = まいしゅうまつ（school・s1／s17／s18）。L244: favorite = いちばん すきな（s7／s18・会話・ロールプレイ）。L311 s5: soccer player の やく。
+- L1162 s6 リコの ことばを「きょうの 文」と よばない・s8 しつもんと こたえを ひとつの「」に・ロールプレイ せかいの あちこちから。
+- レッスンの ほかと おなじ ことばに: L109 s1／s20・L130 s7／s19・L157 s20・L380 s1／s8／s20・L490 s19／s20・L706 s20・L853 s8／s20・L874 s19／s20・L917 s7／s15／s20・L1077 s1／s17／s18／s21・L1085 s19。
+- ロールプレイ → roleplay:merge 9／39。
+- もとの ループ 182／266／267／269／270 の op も なおした（`.tmp/qa298/oldfix.mjs`＋ loop267 の おなじ from 2つ は `.tmp/qa298/fix267.mjs`）。169〜298 の 関係 スクリプト どれも dry 0（`.tmp/qa298/dryall.mjs`）。
+- あたらしい 漢字 0（`.tmp/qa298/kanji.mts`）。scripts/loop298-content.mjs（2かい うごかしても 0）・tests/loop298.test.ts（3）。
+
+### たしかめた こと
+- tsc PASS（--incremental false）。vitest 4 shard（.tmp/vt233.mjs・.tmp/qa298/verify.mjs）1かいめで ぜんぶ PASS（413 ファイル・6,526 テスト）。
+- **check:all・デプロイ・verify:prod は していない**（ディスク 約 0.15 GB < 1.5 GB）。**本番 = ループ 262 の まま**（ループ 263〜298 の なおしは コミット 済み）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- **つぎの ループの はじめ**: あきが 1.5 GB いじょう あるか みる。あれば ループ 263〜298 を check:all（build から）→ デプロイ → verify:prod。
+- L789 s17（Say your own. に ownAnswer なし）は ブラウザで マイクを たしかめて から きめる。
+- のこり（声が いる → 1月）: ループ 281 まで と おなじ ＋ L8 s20 ＋ L645 s18 ボード。テンプレート: `.tmp/qa298/{pick,mk,oldfix,fix267,dryall,kanji,verify,docs}.mjs`。
+
+### ほか
+- サーバー: たてて いない（vitest・tsc だけ）。
