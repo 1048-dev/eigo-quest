@@ -233,7 +233,7 @@ export const WORLD_36: LessonRolePlay[] = [
       ["Here's our plan! First, we'll read books. Then, we'll interview a scientist.", "これが わたしたちの けいかく です！ まず、ほんを よみます。それから、かがくしゃに インタビュー します。", "Great! I can't wait for the interview.", "いいね！ インタビューが たのしみ だな。"],
     ]),
     T("Why do you want to read books first?", "どうして さいしょに ほんを よみたいの？", [
-      ["Because the books in the Coral Library are checked carefully.", "サンゴとしょかんの ほんは ちゃんと たしかめて ある から です。", "Good reason! Mr. Oswin checks them all.", "いい りゆう だね！ オズウィンさんが ぜんぶ たしかめて いるんだ。"],
+      ["Because the books in the Coral Library are checked carefully.", "サンゴとしょかんの ほんは ていねいに たしかめて ある から です。", "Good reason! Mr. Oswin checks them all.", "いい りゆう だね！ オズウィンさんが ぜんぶ たしかめて いるんだ。"],
       ["Because books give us good facts first. Then we can ask better questions.", "ほんで さきに ただしい ことを しれる から です。そうすれば もっと いい しつもんが できます。", "Smart! Good facts make good questions.", "かしこい！ ただしい ことを しると いい しつもんが できるね。"],
     ]),
     T("And what will you do after that?", "それで、その あとは なにを するの？", [
@@ -241,16 +241,16 @@ export const WORLD_36: LessonRolePlay[] = [
       ["After that, we'll check websites. Finally, we'll compare our sources and share what we found.", "その あと、ウェブサイトを しらべます。さいごに、じょうほうげんを くらべて、わかった ことを はっぴょう します。", "Great order! Websites after books.", "いい じゅんばん だね！ ほんの あとに ウェブサイト。"],
     ]),
     T("How long will it take?", "どのくらい かかる？", [
-      ["It will take about three weeks.", "やく 3しゅうかん かかります。", "Three weeks! That's a good plan.", "3しゅうかん！ いい けいかく だね。"],
-      ["It will take about three weeks, so we'll be ready for the Research Festival.", "やく 3しゅうかん かかるので、けんきゅう はっぴょうかいに まにあいます。", "Perfect timing for the festival!", "はっぴょうかいに ぴったり だね！"],
+      ["It will take about three weeks.", "だいたい 3しゅうかん かかります。", "Three weeks! That's a good plan.", "3しゅうかん！ いい けいかく だね。"],
+      ["It will take about three weeks, so we'll be ready for the Research Festival.", "だいたい 3しゅうかん かかるので、けんきゅう はっぴょうかいに まにあいます。", "Perfect timing for the festival!", "はっぴょうかいに ぴったり だね！"],
     ]),
     T("Now let's switch! I'm the team leader, and you're on my team. First, we'll read books. Then, we'll interview a scientist!", "こんどは こうたい！ ぼくが チームの リーダーで、きみは チームの なかま。まず、ほんを よもう。それから、かがくしゃに インタビュー しよう！", [
       ["What will we do after that?", "その あとは なにを するの？", "Finally, we'll compare our sources and share what we found!", "さいごに、じょうほうげんを くらべて、わかった ことを はっぴょう するよ！"],
       ["Sounds good! What will we do after that?", "いいね！ その あとは なにを するの？", "Finally, we'll compare our sources and share what we found. Easy!", "さいごに、じょうほうげんを くらべて、わかった ことを はっぴょう するよ。かんたん でしょ！"],
     ]),
     T("Do you have any other questions?", "ほかに しつもんは ある？", [
-      ["Yes. How long will it take?", "うん。どのくらい かかるの？", "It will take about three weeks.", "やく 3しゅうかん かかるよ。"],
-      ["Yes! How long will it take? Will we be ready for the festival?", "うん！ どのくらい かかるの？ はっぴょうかいに まにあう？", "Yes! It will take about three weeks, so we'll be ready.", "うん！ やく 3しゅうかん だから、まにあうよ。"],
+      ["Yes. How long will it take?", "うん。どのくらい かかるの？", "It will take about three weeks.", "だいたい 3しゅうかん かかるよ。"],
+      ["Yes! How long will it take? Will we be ready for the festival?", "うん！ どのくらい かかるの？ はっぴょうかいに まにあう？", "Yes! It will take about three weeks, so we'll be ready.", "うん！ だいたい 3しゅうかん だから、まにあうよ。"],
     ]),
   ], ["Look! The Lamp of Knowledge is glowing again! It's the second pearl!", "みて！ ちしきの ランプが また ひかってる！ 2つめの しんじゅ だよ！"]),
 
@@ -607,22 +607,22 @@ export const WORLD_36: LessonRolePlay[] = [
 
   L(1075, "kiko", [
     T("Let's pretend I'm Lumi. I just finished my talk about giant squid! You're the host. What do you say now?", "わたしは ルミって ことに しよう。ダイオウイカの はっぴょうが おわった ところ！ きみが しかいよ。なんて いう？", [
-      ["Thank you, Lumi! Does anyone have any questions?", "ルミ、ありがとう！ なにか しつもんは ありますか？", "Oh, look! Lots of hands are up!", "あっ、みて！ たくさん てが あがってる！"],
-      ["Does anyone have any questions?", "なにか しつもんは ありますか？", "Wow, so many hands!", "わあ、てが いっぱい！"],
+      ["Thank you, Lumi! Does anyone have any questions?", "ルミ、ありがとう！ しつもんが ある ひとは いますか？", "Oh, look! Lots of hands are up!", "あっ、みて！ たくさん てが あがってる！"],
+      ["Does anyone have any questions?", "しつもんが ある ひとは いますか？", "Wow, so many hands!", "わあ、てが いっぱい！"],
     ]),
     T("Now I'm Kiko again, in the audience. I'd like to ask something. Me, please!", "ここからは キコに もどって、きく がわね。ききたい ことが あるの。はい、わたし！", [
       ["Yes, Kiko. Go ahead.", "はい、キコ。どうぞ。", "Thank you. I have a question about the eyes.", "ありがとう。めに ついて しつもんが あります。"],
       ["OK, Kiko. Go ahead. What's your question?", "では、キコ。どうぞ。しつもんは なんですか？", "Thank you. Why are the eyes so big?", "ありがとう。どうして めは あんなに おおきいの？"],
     ]),
     T("The speaker answered my question. Big eyes catch tiny bits of light! What do you say next, host?", "はっぴょうした ひとが こたえて くれたわ。おおきな めは ちいさな ひかりを とらえるんだって！ しかいさん、つぎは なんて いう？", [
-      ["We have time for one more question.", "あと 1つ しつもんを うける じかんが あります。", "Me, please! I have one more!", "はい、わたし！ もう 1つ あるの！"],
-      ["Great answer! We have time for one more question.", "すてきな こたえ！ あと 1つ しつもんを うける じかんが あります。", "Me, please! Me!", "はい、わたし！ わたし！"],
+      ["We have time for one more question.", "あと 1つ しつもんの じかんが あります。", "Me, please! I have one more!", "はい、わたし！ もう 1つ あるの！"],
+      ["Great answer! We have time for one more question.", "すてきな こたえ！ あと 1つ しつもんの じかんが あります。", "Me, please! Me!", "はい、わたし！ わたし！"],
     ]),
     T("Let's pretend I'm Lumi again. Thank you for hosting! What did you think of my talk?", "また ルミって ことに しよう。しかいを して くれて ありがとう！ わたしの はっぴょう、どう だった？", [
       ["It was great because the facts were so surprising.", "じじつが すごく おどろく ことばかり だったから、すばらしかったよ。", "Thank you! I worked hard on those facts.", "ありがとう！ がんばって しらべたの。"],
       ["I loved it because I learned about the giant squid's eyes.", "ダイオウイカの めの ことが わかったから、だいすき だったよ。", "I'm so happy! The eyes are my favorite part, too.", "うれしい！ めの ところは わたしも いちばん すきなの。"],
     ]),
-    T("Now let's switch! You're in the audience, and I'm the host. We have time for one more question. Raise your hand!", "こんどは こうたい！ きみが きく がわで、わたしが しかい。あと 1つ しつもんを うける じかんが あります。てを あげてね！", [
+    T("Now let's switch! You're in the audience, and I'm the host. We have time for one more question. Raise your hand!", "こんどは こうたい！ きみが きく がわで、わたしが しかい。あと 1つ しつもんの じかんが あります。てを あげてね！", [
       ["Me, please!", "はい、わたし！", "I see your hand!", "てが みえたわ！"],
       ["Me, please! I'd like to ask something.", "はい、わたし！ ききたい ことが あります。", "OK! I see your hand!", "わかった！ てが みえたわ！"],
     ]),

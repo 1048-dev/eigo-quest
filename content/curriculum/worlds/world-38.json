@@ -9570,7 +9570,7 @@
               "answers": [
                 {
                   "en": "Calm down. Listen. Say how you feel. Find a solution.",
-                  "ja": "おちつく。きく。きもちを いう。かいけつほうを みつける。",
+                  "ja": "おちついて。きいて。きもちを つたえて。かいけつほうを みつけよう。",
                   "reply": {
                     "en": "Four steps! I like that.",
                     "ja": "4つの ステップ！ いいね。"
@@ -9677,7 +9677,7 @@
                   "ja": "3つめの ステップは なに？",
                   "reply": {
                     "en": "Say how you feel!",
-                    "ja": "きもちを いう！"
+                    "ja": "きもちを つたえる！"
                   }
                 }
               ]
@@ -14858,7 +14858,7 @@
                   "ja": "こどもの ころは どんな かんじ でしたか？",
                   "reply": {
                     "en": "I grew up on a farm right here, with sheep and an old pony.",
-                    "ja": "この のうかで そだったんだよ。ひつじと としとった ポニーと いっしょに。"
+                    "ja": "この のうじょうで そだったんだよ。ひつじと としとった ポニーと いっしょに。"
                   }
                 },
                 {
@@ -14866,7 +14866,7 @@
                   "ja": "どこで そだったん ですか？",
                   "reply": {
                     "en": "Right here on this farm, with sheep and an old pony!",
-                    "ja": "この のうかで だよ。ひつじと としとった ポニーと いっしょに！"
+                    "ja": "この のうじょうで だよ。ひつじと としとった ポニーと いっしょに！"
                   }
                 }
               ]
@@ -14887,7 +14887,7 @@
                 },
                 {
                   "en": "What was school like?",
-                  "ja": "がっこうは どんな かんじ でしたか？",
+                  "ja": "がっこうは どんな ところ でしたか？",
                   "reply": {
                     "en": "I walked over three hills every day!",
                     "ja": "まいにち おかを 3つ こえて あるいたんだよ！"
@@ -14946,12 +14946,12 @@
             {
               "partner": {
                 "en": "Thank you for sharing. What was school like?",
-                "ja": "おはなし して くれて うれしいです。がっこうは どんな かんじ でしたか？"
+                "ja": "おはなし して くれて うれしいです。がっこうは どんな ところ でしたか？"
               },
               "answers": [
                 {
                   "en": "It was far away, over three hills.",
-                  "ja": "とおかったよ。おかを 3つ こえた ところ。",
+                  "ja": "とおくて、おかを 3つ こえた ところに あったよ。",
                   "reply": {
                     "en": "Over three hills? Every day? Wow!",
                     "ja": "おかを 3つも？ まいにち？ すごい！"
@@ -15240,7 +15240,7 @@
           {
             "kind": "repeat",
             "say": "Did you have a dream back then? I wanted to be an animal doctor.",
-            "subtitleJa": "「その ころ、ゆめは ありましたか？」「どうぶつの お医者さんに なりたかったの。」",
+            "subtitleJa": "「その ころ、ゆめは ありましたか？ ― どうぶつの お医者さんに なりたかったの。」",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
@@ -15256,7 +15256,7 @@
           {
             "kind": "repeat",
             "say": "What was school like? It was far away, over three hills.",
-            "subtitleJa": "「学校は どんな ところ でしたか？」「とおくて、おかを 3 つ こえた ところに あったのよ。」",
+            "subtitleJa": "「学校は どんな ところ でしたか？ ― とおくて、おかを 3 つ こえた ところに あったのよ。」",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",

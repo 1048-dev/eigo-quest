@@ -570,7 +570,7 @@ export const WORLD_13: LessonRolePlay[] = [
       ["Oh, I got it! It's so cute!", "あ、わかった！ すごく かわいい！", "Yes! It's tiny!", "そう！ ちっちゃいね！"],
     ]),
     T("The hedgehog eats porridge from the fridge on the bridge!", "ハリネズミが はしの うえで れいぞうこの オートミールを たべてる！", [
-      ["Can you speak more slowly, please?", "もっと ゆっくり はなして くれる？", "Sure! The hedgehog eats porridge. Slowly!", "いいよ！ ハリネズミが オートミールを たべる。ゆっくりね！"],
+      ["Can you speak more slowly, please?", "もう すこし ゆっくり はなして くれる？", "Sure! The hedgehog eats porridge. Slowly!", "いいよ！ ハリネズミが オートミールを たべる。ゆっくりね！"],
       ["Sorry? Can you say that again?", "えっ？ もう いちど いって くれる？", "The hedgehog eats porridge!", "ハリネズミが オートミールを たべるの！"],
     ]),
     T("Porridge! From the fridge!", "オートミール！ れいぞうこから！", [
@@ -578,7 +578,7 @@ export const WORLD_13: LessonRolePlay[] = [
       ["Sorry? From the bridge?", "えっ？ はしから？", "No, from the fridge!", "ちがうよ、れいぞうこから！"],
     ]),
     T("Now the badger eats fudge on the bridge!", "こんどは アナグマが はしの うえで ファッジを たべてる！", [
-      ["Can you speak more slowly, please?", "もっと ゆっくり はなして くれる？", "OK! The badger eats fudge!", "いいよ！ アナグマが ファッジを たべる！"],
+      ["Can you speak more slowly, please?", "もう すこし ゆっくり はなして くれる？", "OK! The badger eats fudge!", "いいよ！ アナグマが ファッジを たべる！"],
       ["Ha ha! Fudge on the bridge!", "あはは！ はしの うえの ファッジ！", "Yes! Sweet fudge!", "そう！ あまい ファッジ！"],
     ]),
     T("The wind is so noisy again! Look at the waves!", "また かぜの おとが うるさい！ なみを みて！", [

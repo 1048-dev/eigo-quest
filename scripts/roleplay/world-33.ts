@@ -373,8 +373,8 @@ export const WORLD_33: LessonRolePlay[] = [
 
   L(976, "birimo", [
     T("Let's pretend I'm Ember. Ring, ring! The bell is ringing! Is this a drill?", "ぼくは エンバーって ことに しよう。リン、リン！ ベルが なってる！ これは くんれん？", [
-      ["Yes, this is a drill. Get under a desk and hold on.", "うん、これは くんれん だよ。つくえの したに はいって、しっかり つかまって。", "OK! Let me find a desk!", "わかった！ つくえを さがすね！"],
-      ["Yes! Get under a desk and hold on.", "うん！ つくえの したに はいって、しっかり つかまって。", "Got it! Where's a desk?", "わかった！ つくえは どこ？"],
+      ["Yes, this is a drill. Get under a desk and hold on.", "うん、これは くんれん だよ。つくえの したに もぐって、しっかり つかまって。", "OK! Let me find a desk!", "わかった！ つくえを さがすね！"],
+      ["Yes! Get under a desk and hold on.", "うん！ つくえの したに もぐって、しっかり つかまって。", "Got it! Where's a desk?", "わかった！ つくえは どこ？"],
     ]),
     T("Oh no! All the desks are taken! I don't know what to do!", "たいへん！ つくえが ぜんぶ ふさがってる！ どう すれば いいか わからない！", [
       ["Cover your head with your bag.", "かばんで あたまを まもって。", "Like this? OK, my head is safe!", "こう？ よし、あたまは だいじょうぶ！"],

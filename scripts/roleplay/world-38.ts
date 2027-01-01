@@ -369,7 +369,7 @@ export const WORLD_38: LessonRolePlay[] = [
 
   L(1125, "haru", [
     T("Let's pretend I'm a kid at the village school. I had a fight with my friend yesterday. What should I do?", "ぼくは むらの がっこうの こどもって ことに しよう。きのう ともだちと けんか しちゃった。どう したら いい？", [
-      ["Calm down. Listen. Say how you feel. Find a solution.", "おちつく。きく。きもちを いう。かいけつほうを みつける。", "Four steps! I like that.", "4つの ステップ！ いいね。"],
+      ["Calm down. Listen. Say how you feel. Find a solution.", "おちついて。きいて。きもちを つたえて。かいけつほうを みつけよう。", "Four steps! I like that.", "4つの ステップ！ いいね。"],
       ["First, calm down. Then talk to your friend.", "まず おちついて。それから ともだちと はなして。", "Calm down first. OK, I'll try.", "まず おちつく。うん、やって みる。"],
     ]),
     T("How can I calm down?", "どう やったら おちつける？", [
@@ -386,7 +386,7 @@ export const WORLD_38: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You give the quiz, and I'll answer. Ask me!", "こんどは こうたい！ きみが クイズを だして、ぼくが こたえる。きいて！", [
       ["What should you do first?", "さいしょに なにを すれば いい？", "Take three deep breaths and calm down!", "しんこきゅうを 3かい して、おちつく！"],
-      ["What's step three?", "3つめの ステップは なに？", "Say how you feel!", "きもちを いう！"],
+      ["What's step three?", "3つめの ステップは なに？", "Say how you feel!", "きもちを つたえる！"],
     ]),
     T("Let's switch back! I'm a village kid again. Guess what? My friend and I talked today, and we made up!", "また こうたい！ ぼくは また むらの こども。きいて！ きょう ともだちと はなして、なかなおり できたんだ！", [
       ["That's great! The steps worked!", "よかったね！ ステップが きいたんだ！", "Yes! Step three helped the most.", "うん！ 3つめの ステップが いちばん きいたよ。"],
@@ -580,12 +580,12 @@ export const WORLD_38: LessonRolePlay[] = [
 
   L(1133, "haru", [
     T("Let's pretend I'm Grandma Rowan. Ask me anything, dear!", "ぼくは ローワンおばあさんって ことに しよう。なんでも きいて おくれ！", [
-      ["What was your childhood like?", "こどもの ころは どんな かんじ でしたか？", "I grew up on a farm right here, with sheep and an old pony.", "この のうかで そだったんだよ。ひつじと としとった ポニーと いっしょに。"],
-      ["Where did you grow up?", "どこで そだったん ですか？", "Right here on this farm, with sheep and an old pony!", "この のうかで だよ。ひつじと としとった ポニーと いっしょに！"],
+      ["What was your childhood like?", "こどもの ころは どんな かんじ でしたか？", "I grew up on a farm right here, with sheep and an old pony.", "この のうじょうで そだったんだよ。ひつじと としとった ポニーと いっしょに。"],
+      ["Where did you grow up?", "どこで そだったん ですか？", "Right here on this farm, with sheep and an old pony!", "この のうじょうで だよ。ひつじと としとった ポニーと いっしょに！"],
     ]),
     T("Oh, those were happy days! What else would you like to know?", "ああ、たのしい まいにち だったよ！ ほかに なにを ききたい？", [
       ["Did you have a dream back then?", "その ころ ゆめは ありましたか？", "Yes. I wanted to help sick animals.", "あったよ。びょうきの どうぶつを たすけたかったんだ。"],
-      ["What was school like?", "がっこうは どんな かんじ でしたか？", "I walked over three hills every day!", "まいにち おかを 3つ こえて あるいたんだよ！"],
+      ["What was school like?", "がっこうは どんな ところ でしたか？", "I walked over three hills every day!", "まいにち おかを 3つ こえて あるいたんだよ！"],
     ]),
     T("Once, I failed a big exam. Ask me about it!", "いちど、だいじな しけんに おちた ことが あるんだよ。きいて ごらん！", [
       ["How did you feel at that moment?", "その とき、どんな きもち でしたか？", "Very disappointed. I cried all the way home.", "とても がっかり したよ。いえまで ずっと ないて いたんだ。"],
@@ -595,8 +595,8 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Yes. I wanted to be an animal doctor.", "あったよ。どうぶつの おいしゃさんに なりたかったんだ。", "An animal doctor! What a kind dream.", "どうぶつの おいしゃさん！ やさしい ゆめ ですね。"],
       ["Yes! I wanted to help sick sheep and ponies.", "あったよ！ びょうきの ひつじや ポニーを たすけたかったんだ。", "Sheep and ponies! What a kind dream.", "ひつじや ポニー！ やさしい ゆめ ですね。"],
     ]),
-    T("Thank you for sharing. What was school like?", "おはなし して くれて うれしいです。がっこうは どんな かんじ でしたか？", [
-      ["It was far away, over three hills.", "とおかったよ。おかを 3つ こえた ところ。", "Over three hills? Every day? Wow!", "おかを 3つも？ まいにち？ すごい！"],
+    T("Thank you for sharing. What was school like?", "おはなし して くれて うれしいです。がっこうは どんな ところ でしたか？", [
+      ["It was far away, over three hills.", "とおくて、おかを 3つ こえた ところに あったよ。", "Over three hills? Every day? Wow!", "おかを 3つも？ まいにち？ すごい！"],
       ["It was tiny. There were only ten kids!", "とても ちいさかったよ。こどもは 10にん だけ！", "Only ten kids! You all knew each other.", "10にん だけ！ みんな なかよし だったんですね。"],
     ]),
   ], ["Let's switch back! I'm Grandma Rowan again. It was fun to share my old stories with you, dear.", "また こうたい！ ぼくは また ローワンおばあさん。むかしの はなしを きいて もらえて たのしかったよ。"]),

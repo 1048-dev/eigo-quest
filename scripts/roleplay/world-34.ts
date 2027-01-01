@@ -274,11 +274,11 @@ export const WORLD_34: LessonRolePlay[] = [
 
   L(1002, "riko", [
     T("Let's pretend I'm Mr. Lee at the front desk. Ring, ring! Hello, front desk. How can I help you?", "わたしは フロントの リーさんって ことに しよう。リン、リン！ はい、フロント です。どう なさいましたか？", [
-      ["Hello. Could I have an extra pillow, please?", "もしもし。まくらを もう 1つ いただけますか？", "Of course. I'll bring one right away.", "もちろん。すぐに おもち します。"],
-      ["Hi! This is Room 512. Could I have an extra pillow, please?", "もしもし！ 512ごうしつ です。まくらを もう 1つ いただけますか？", "Room 512? Of course! I'll bring one right away.", "512ごうしつ ですね？ もちろん！ すぐに おもち します。"],
+      ["Hello. Could I have an extra pillow, please?", "もしもし。まくらを もう 1つ もらえますか？", "Of course. I'll bring one right away.", "もちろん。すぐに おもち します。"],
+      ["Hi! This is Room 512. Could I have an extra pillow, please?", "もしもし！ 512ごうしつ です。まくらを もう 1つ もらえますか？", "Room 512? Of course! I'll bring one right away.", "512ごうしつ ですね？ もちろん！ すぐに おもち します。"],
     ]),
     T("Is there anything else?", "ほかに なにか ありますか？", [
-      ["Yes. Could I have two more towels, please?", "はい。タオルを あと 2まい いただけますか？", "Sure! I'll bring them with the pillow.", "かしこまりました！ まくらと いっしょに おもち しますね。"],
+      ["Yes. Could I have two more towels, please?", "はい。タオルを あと 2まい もらえますか？", "Sure! I'll bring them with the pillow.", "かしこまりました！ まくらと いっしょに おもち しますね。"],
       ["No, thank you. That's all.", "いいえ、だいじょうぶ です。それだけ です。", "All right. I'll be there soon.", "かしこまりました。すぐに うかがいます。"],
     ]),
     T("Knock, knock! I'm here with your pillow. Is everything OK in your room?", "コン、コン！ まくらを おもち しました。おへやは だいじょうぶ ですか？", [

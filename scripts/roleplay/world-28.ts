@@ -41,10 +41,10 @@ export const WORLD_28: LessonRolePlay[] = [
       ["Moi, Aino! We take off our shoes at the front door.", "モイ、アイノ！ げんかんで くつを ぬぐんだよ。", "At the door? In my family, we take off our shoes, too!", "ドアの ところで？ ぼくの いえでも くつを ぬぐよ！"],
     ]),
     T("Let's compare our homes. Ask me a question!", "おたがいの いえを くらべよう。しつもん して！", [
-      ["Is it the same or different?", "おなじ？ それとも ちがう？", "Good question! In Finland, we take off our shoes, too!", "いい しつもん！ フィンランドでも くつを ぬぐよ！"],
+      ["Is it the same or different?", "おなじ？ ちがう？", "Good question! In Finland, we take off our shoes, too!", "いい しつもん！ フィンランドでも くつを ぬぐよ！"],
       ["So, is it the same or different in Finland?", "じゃあ、フィンランドでは おなじ？ ちがう？", "In Finland? We take off our shoes, too!", "フィンランドで？ ぼくたちも くつを ぬぐよ！"],
     ]),
-    T("We both take off our shoes at home. Is it the same or different?", "どっちも いえで くつを ぬぐね。おなじ？ それとも ちがう？", [
+    T("We both take off our shoes at home. Is it the same or different?", "どっちも いえで くつを ぬぐね。おなじ？ ちがう？", [
       ["It's the same!", "おなじだね！", "Yes! We're alike!", "そう！ にてるね！"],
       ["We do the same thing! That's fun.", "おなじ ことを してるね！ おもしろい。", "Yes! We're alike!", "そう！ にてるね！"],
     ]),
@@ -57,7 +57,7 @@ export const WORLD_28: LessonRolePlay[] = [
       ["It's different! But both are warm.", "ちがうね！ でも どっちも あったかい。", "Yes! Different, but both are nice.", "そう！ ちがうけど、どっちも いいね。"],
       ["It's the same! I wear socks at home, too.", "おなじ！ わたしも いえで くつしたを はくよ。", "Sock friends! Hooray!", "くつした なかま！ やったー！"],
     ]),
-  ], ["Every family is different. That's what makes it fun!", "どの かぞくも ちがう。だから たのしいんだね！"]),
+  ], ["Every family is different. That's what makes it fun!", "いえに よって ちがうんだね。だから たのしいんだ！"]),
 
   L(813, "haru", [
     T("Let's pretend I'm Amara. Jambo! I'm from Kenya. Tell me about schools in Japan!", "ぼくが アマラって ことに しよう。ジャンボ！ ケニアから きたよ。にほんの がっこうの こと、おしえて！", [
@@ -516,17 +516,17 @@ export const WORLD_28: LessonRolePlay[] = [
       ["It was a long trip! We saw so many things.", "ながい たび だったよ！ たくさんの ものを みたの。", "So many things! How exciting!", "たくさんの もの！ わくわく するね！"],
     ]),
     T("What places are on your map?", "ちずには どんな ばしょが ある？", [
-      ["We've been to a tower, a library, a laboratory, and a cave!", "とうと、としょかんと、けんきゅうじょと、どうくつに いったよ！", "A cave, too? What a journey!", "どうくつも？ すごい たびだね！"],
+      ["We've been to a tower, a library, a laboratory, and a cave!", "とう、としょかん、けんきゅうじょ、それに どうくつにも いったよ！", "A cave, too? What a journey!", "どうくつも？ すごい たびだね！"],
       ["We've been to a theater and a village, too.", "げきじょうと むらにも いったよ。", "A theater and a village? What a journey!", "げきじょうと むら？ すごい たびだね！"],
     ]),
     T("I fly around the world, too. Ask me something!", "わたしも せかいじゅうを とんで いるの。なにか きいて！", [
-      ["Which place was your favorite?", "どの ばしょが いちばん すきだった？", "I liked the snowy mountains the best!", "ゆきの やまが いちばん すきだった！"],
+      ["Which place was your favorite?", "どの ばしょが いちばん すきだった？", "I liked the snowy mountains the best!", "ゆきの やまが いちばん よかった！"],
       ["Where did you fly last week?", "せんしゅうは どこを とんだの？", "I flew over the big blue sea!", "おおきな あおい うみの うえを とんだよ！"],
     ]),
     T("Now I'll ask you. Which place was your favorite?", "こんどは わたしが きくね。どの ばしょが いちばん すきだった？", [
-      ["I liked the Theater of Echoes the best.", "ひびきの げきじょうが いちばん すきだった。", "The theater! I love plays.", "げきじょう！ わたし、げきが だいすき。"],
-      ["I liked the Village of Springs the best.", "いずみの さとが いちばん すきだった。", "The village! I love warm springs.", "さと！ あったかい いずみ、だいすき。"],
-      ["I liked 〇〇 the best.", "〇〇 が いちばん すきだった。", "That sounds wonderful!", "すてきだね！"],
+      ["I liked the Theater of Echoes the best.", "ひびきの げきじょうが いちばん よかった。", "The theater! I love plays.", "げきじょう！ わたし、げきが だいすき。"],
+      ["I liked the Village of Springs the best.", "いずみの さとが いちばん よかった。", "The village! I love warm springs.", "さと！ あったかい いずみ、だいすき。"],
+      ["I liked 〇〇 the best.", "〇〇 が いちばん よかった。", "That sounds wonderful!", "すてきだね！"],
     ]),
     T("What made it so special?", "どうして そんなに とくべつ だったの？", [
       ["I loved our play.", "みんなの げきが だいすき だった。", "A play with friends! How fun!", "ともだちと げき！ たのしいね！"],
