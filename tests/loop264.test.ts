@@ -31,7 +31,7 @@ describe("ループ 264", () => {
   });
   it("れい: L62 s16・L909 s17・L1200 s16", () => {
     expect(seg(62, 16).subtitleJa).toContain("たとえば「キコだよ。あなたは？」"); // ループ 299: How about you? の やくも
-    expect(seg(909, 17).subtitleJa).toContain("きょうの 文「この つぼは むかしの 人たちが つくった。」");
+    expect(seg(909, 17).subtitleJa).toContain("きょうの 文「この つぼは むかしの 人に よって つくられたんだ。」");
     expect(seg(1200, 16).subtitleJa).toContain("きょうの 文「これは おわりじゃ ない。あたらしい はじまりだ！」");
   });
 });
