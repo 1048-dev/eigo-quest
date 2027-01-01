@@ -5,6 +5,7 @@
  */
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
+// @ts-expect-error -- .mjs の スクリプト（型 なし）
 import { OPS } from "../scripts/loop274-content.mjs";
 
 const lesson = (n: number) => {
