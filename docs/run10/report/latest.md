@@ -1,4 +1,6 @@
-# check:all レポート（さいごの 実行）
+# check:all レポート（ループ 262・ディスクの ため 2 回に わけた。どちらも 1 回で PASS。tsc と vitest は べつに PASS）
+
+## ① --skip tsc,vitest,e2e
 
 - 日時: 2026-12-31T23:41:42.364Z
 - コミット: 6de59135 改善ループ 262: BACKLOG（上位 10）（コミット前の 変更あり）
@@ -18,6 +20,21 @@
 | 9 | ちがう ブラウザ（WebKit・Firefox） | ✅ PASS | 14 scenarios・fail 0（webkit,firefox） | 11m54s |  |
 | 10 | 内部リンク | ✅ PASS | 4151 URLs（画面 32）・broken 0・crawl errors 0 | 2m48s |  |
 | 11 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 215/230 kB・/lesson/[lessonNo] 230/230 kB | 2s |  |
+
+## ② `.next` を けして --only e2e
+
+---
+
+# check:all レポート（さいごの 実行）
+
+- 日時: 2027-01-01T00:29:48.476Z
+- コミット: 46a2e066 改善ループ 262: check:all ①（E2E の まえ・11 ステップ PASS）の レポート（コミット前の 変更あり）
+- コマンド: `npm run check:all -- --only e2e`
+- けっか: **PASS**（1 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 36m43s
+
+| # | name | result | count | time | note |
+|---|---|---|---|---|---|
+| 1 | E2E（本物の DB・Phase 4） | ✅ PASS | worlds 40/40・checks 344 OK / 0 NG・2032s | 36m40s |  |
 
 ## JS の 大きさ（First Load JS）
 
