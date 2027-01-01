@@ -83,7 +83,7 @@ export const WORLD_09: LessonRolePlay[] = [
   ], ["Nice to meet you! Let's be friends!", "よろしくね！ ともだちに なろう！"]),
 
   L(244, "birimo", [
-    T("Welcome to the sky market! My favorite season is spring. What's your favorite season?", "そらの いちばへ ようこそ！ ぼくの すきな きせつは はる。きみの いちばん すきな きせつは？", [
+    T("Welcome to the sky market! My favorite season is spring. What's your favorite season?", "そらの いちばへ ようこそ！ ぼくの いちばん すきな きせつは はる。きみの いちばん すきな きせつは？", [
       ["My favorite season is spring, too!", "わたしも はるが いちばん すき！", "Yay! Spring friends!", "やった！ はる なかま！"],
       ["My favorite season is summer.", "いちばん すきな きせつは なつ。", "Summer! Hot and sunny!", "なつ！ あつくて はれてるね！"],
       ["My favorite season is 〇〇.", "いちばん すきな きせつは 〇〇。", "Great season!", "いい きせつだね！"],

@@ -540,7 +540,7 @@ export const WORLD_39: LessonRolePlay[] = [
     ]),
     T("OK, the conference starts now. Say your opening words!", "では、かいぎを はじめます。かいかいの ことばを いって！", [
       ["Welcome, everyone. Today, we'll talk about food waste.", "みなさん、ようこそ。きょうは たべものの むだに ついて はなします。", "Wonderful! Everyone is listening.", "すばらしい！ みんな きいて いるわ。"],
-      ["Hello, everyone! Thank you for coming from every corner of the world.", "みなさん、こんにちは！ せかいの すみずみから きて くれて ありがとう。", "What a warm welcome! Today's topic is food waste.", "なんて あたたかい あいさつ！ きょうの テーマは たべものの むだ ね。"],
+      ["Hello, everyone! Thank you for coming from every corner of the world.", "みなさん、こんにちは！ せかいの あちこちから きて くれて ありがとう。", "What a warm welcome! Today's topic is food waste.", "なんて あたたかい あいさつ！ きょうの テーマは たべものの むだ ね。"],
     ]),
     T("Why is food waste an important topic?", "どうして たべものの むだは たいせつな テーマ なの？", [
       ["Because about one third of food is wasted.", "たべものの およそ 3ぶんの 1が むだに なって いる から。", "That's a big number. People will remember it.", "おおきな かずね。みんな おぼえて くれるわ。"],
@@ -550,7 +550,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Are you ready to begin?", "はじめる じゅんびは できた？", "Yes! My hands are shaking a bit, though.", "うん！ ちょっと てが ふるえて いるけどね。"],
       ["How are you feeling?", "いまの きもちは どう？", "A little nervous, but I'm OK.", "ちょっと きんちょう して いるけど、だいじょうぶ。"],
     ]),
-    T("Now you're a delegate, and I'm the host. I'll say, “Thank you for coming from every corner of the world.” How will you answer?", "こんどは きみが だいひょうで、わたしが しゅさいしゃ。わたしが「せかいの すみずみから きて くれて ありがとう」って いうわね。きみは なんて こたえる？", [
+    T("Now you're a delegate, and I'm the host. I'll say, “Thank you for coming from every corner of the world.” How will you answer?", "こんどは きみが だいひょうで、わたしが しゅさいしゃ。わたしが「せかいの あちこちから きて くれて ありがとう」って いうわね。きみは なんて こたえる？", [
       ["It's our pleasure.", "こちらこそ、こられて うれしいです。", "Wonderful! Have a seat, everyone.", "すてき！ みなさん、すわって ください。"],
       ["Thank you for having us!", "まねいて くれて ありがとう！", "You're very welcome!", "どう いたしまして！"],
     ]),

@@ -62,7 +62,7 @@ export const OPS = [
   ...A(482, 18, "It's A! I'm going to read a book. For a what question, answer with your plan. Perfect catch!", "こたえは A！「本を よむ つもりです。」 what の しつもんには、yes や no じゃ なくて よていで こたえるよ。ナイスキャッチ！", ["I'm going to read a book."]),
   ...A(487, 19, "It's B! It will rain in the afternoon. After will, no S. You're ready for TV!", "こたえは B！「ごごは 雨が ふるでしょう。」 will の あとは s なし。テレビに でられるね！", ["It will rain in the afternoon."]),
   ...A(489, 19, "It's A! I'll open the door. You decide right now, so say I'll. Next week is way too late! You're a hero!", "こたえは A！「ドアを あけるね。」 いま きめた ことだから I'll。らいしゅうじゃ おそすぎるね！ あなたは ヒーロー！", ["I'll open the door."]),
-  ...A(490, 19, "It's B! That's all for today's weather. Action starts the show, and That's all ends it. What a pro!", "こたえは B！「きょうの お天気は ここまでです。」 action で はじまって、That's all で おわるよ。まるで プロ！", ["That's all for today's weather."]),
+  ...A(490, 19, "It's B! That's all for today's weather. Action starts the show, and That's all ends it. What a pro!", "こたえは B！「きょうの てんきは いじょうです。」 action で はじまって、That's all で おわるよ。まるで プロ！", ["That's all for today's weather."]),
   ...A(491, 19, "It's B! The moon goes around the Earth. A fact is always true, so we say goes. You're a real space scientist!", "こたえは B！「月は ちきゅうの まわりを まわります。」 じじつは いつも ほんとう だから goes。ほんものの うちゅう はかせ だね！", ["The moon goes around the Earth."]),
   ...A(496, 19, "It's B! Someday I will go to space. After will, the plain word. You're ready for blast off!", "こたえは B！「いつか うちゅうに 行きます。」 will の あとは そのままの ことば。はっしゃ じゅんび OK だね！", ["Someday I will go to space."]),
   ...A(503, 19, "It's A! Please write back to us! Write back means send a message back. Space friends, we're waiting!", "こたえは A！「おへんじを ください！」 write back は「おへんじを かく」。うちゅうの ともだち、まってるよ！", ["Please write back to us!"]),
