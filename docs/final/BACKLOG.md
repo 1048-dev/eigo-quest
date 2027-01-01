@@ -2,6 +2,19 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 271（2027-01-01）— **あたらしい きりくち: 生成クイズ 16,400 問 ぜんぶ ＋ recap 3,600 行 → struct の 解説 1（src・声 0）**
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 0.47 GB（`node .tmp/qa261/sizes.mjs`）→ 1.5 GB に たりない ので check:all・デプロイ しない（ループ 263〜270 と おなじ）。`public/tts/audio` 92,094 ファイルは ぜんぶ `.data/tts` と ハードリンク 済み（`.tmp/qa271/links.mjs`・nlink ≥ 2）→ ここでも あけられない。
+- 生成クイズ: `.tmp/qa271/dumpq.mts`（本物の buildLessonFlow・1〜2年は かな）で quiz・speed 1 ラウンドめ・passage の 16,400 問 → `.tmp/qa271/chk.mjs`（1〜2年の 漢字・選択肢の かさなり・正解の かず・空・解説と 正解の ずれ・かっこ）→ 漢字 0・正解 ずれ 0。「ふくみあう 選択肢」42 ペア（`.tmp/qa271/pairs.mjs`）は kitten／ねこ・here／there などの わざと くらべる もの。
+- ランダム 40 レッスン（`.tmp/qa271/sample.mjs`・seed 271・1〜6年）の 生成クイズ 約 580 問を サブエージェント 1 つ 前景（約 2 分・`.tmp/qa271a/notes.md`）→ こたえ・選択肢・フォニックスの せつめい・漢字 ぜんぶ OK・もんだい 1。
+- recap の highlightsJa 3,600 行: 1〜2年の 漢字 0・英単語が その レッスンに ない もの 3（ture／igh の つづりの ラベル だけ・`.tmp/qa271/recap2.mjs`）→ もんだい なし。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | struct の 解説「reconstruction（もの・こと・たてなおし・ふっこう）」「instructions（もの（2つ いじょう）・せつめいしょ・しじ）」: ことばの しゅるいと いみが おなじ「・」で つながり、「もの・こと」も いみに 見える | L914 など struct の 問題（src/lib/curriculum/w31Phonics.ts structWhy） | 小 | なおした（「reconstruction（もの・こと：たてなおし・ふっこう）」・バイト数 おなじ・声 0・tests/loop271） |
+| 2 | tpr の 解説「「Say mmm!」は「「んー！」って いって。」」・expression_choose の 問い「「「たすけて！」と おとこの子は さけんだ。」は えいごで どれ？」: 「」が かさなる（47 問・tidyNestedParens は （（ だけ） | quiz・speed・passage | ごく小 | のこす（src の なおし。/lesson の バンドル 230/230 kB で ビルドが できない → 『』に する 案） |
+| 3 | ループ 263〜271 の なおし（字幕 2,450 ほど ＋ struct）が 本番に 入って いない | デプロイ | 中 | のこす（ディスク 0.47 GB < 1.5 GB） |
+
 ## ループ 270（2027-01-01）— **ループ 264 の「Your turn」スキャンが とばした「Q ― A」の 黒板（41 区切り）＋ ランダム 12 → 字幕 39・声 0**
 
 owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 0.37 GB（`node .tmp/qa261/sizes.mjs`・`%TEMP%/claude` 1.55 GB は ほかの セッション〈12/30 の 720 MB・1/1 の 557 MB・12/22 の 253 MB〉・DockerDesktopUpdates 217 MB は Docker の もの → さわらない）→ 1.5 GB に たりない ので check:all・デプロイ しない（ループ 263〜269 と おなじ）。
