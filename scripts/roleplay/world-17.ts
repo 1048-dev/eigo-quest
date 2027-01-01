@@ -201,7 +201,7 @@ export const WORLD_17: LessonRolePlay[] = [
   ], ["Thanks! I feel much better now!", "ありがとう！ すごく あんしん した！"]),
 
   L(489, "haru", [
-    T("We need to take the telescope to the roof. But this box is so heavy!", "ぼうえんきょうを おくじょうに はこばなきゃ。でも この はこ、すごく おもい！", [
+    T("We need to take the telescope to the roof. But this box is so heavy!", "ぼうえんきょうを やねに はこばなきゃ。でも この はこ、すごく おもい！", [
       ["I'll help you.", "てつだうよ。", "Thanks! Let's lift it together!", "ありがとう！ いっしょに もちあげよう！"],
       ["I'll carry it with you!", "いっしょに はこぶよ！", "Thanks! One, two, three, lift!", "ありがとう！ いち、に、さん、よいしょ！"],
     ]),
@@ -213,7 +213,7 @@ export const WORLD_17: LessonRolePlay[] = [
       ["I'll get a flashlight.", "かいちゅうでんとうを とって くるよ。", "Great idea! Now I can see!", "いい かんがえ！ これで みえる！"],
       ["Let's walk slowly.", "ゆっくり あるこう。", "Good idea! Step by step!", "いい かんがえ！ 1だんずつ！"],
     ]),
-    T("We made it to the roof! I'll help you with the blankets!", "おくじょうに ついた！ もうふは ぼくが てつだうよ！", [
+    T("We made it to the roof! I'll help you with the blankets!", "やねに ついた！ もうふは ぼくが てつだうよ！", [
       ["Thanks!", "ありがとう！", "You're welcome!", "どういたしまして！"],
       ["Thanks! I'll carry this one.", "ありがとう！ これは わたしが はこぶね。", "OK! You're a great helper!", "うん！ すごく たよりに なるよ！"],
     ]),

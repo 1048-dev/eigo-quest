@@ -406,8 +406,8 @@ export const WORLD_36: LessonRolePlay[] = [
       ["Let's start with the easiest one. Dark!", "いちばん かんたんな ものから はじめよう。くらい！", "Dark! Everyone can understand that.", "くらい！ それなら みんな わかるわね。"],
     ]),
     T("Now say all three points in order!", "では、3つの ポイントを じゅんばんに いって！", [
-      ["First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong.", "まず、しんかいは くらい。つぎに、つめたい。さいごに、すいあつが つよい。", "That's so easy to follow!", "とても わかりやすい！"],
-      ["OK! First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong.", "うん！ まず、しんかいは くらい。つぎに、つめたい。さいごに、すいあつが つよい。", "Wonderful order! Clear and simple.", "すばらしい じゅんばん！ わかりやすくて シンプル！"],
+      ["First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong.", "1つめに、しんかいは くらい。2つめに、つめたい。さいごに、すいあつが つよい。", "That's so easy to follow!", "とても わかりやすい！"],
+      ["OK! First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong.", "うん！ 1つめに、しんかいは くらい。2つめに、つめたい。さいごに、すいあつが つよい。", "Wonderful order! Clear and simple.", "すばらしい じゅんばん！ わかりやすくて シンプル！"],
     ]),
     T("Why did you put that point first?", "どうして その ポイントを さいしょに したの？", [
       ["Because it's the easiest one.", "いちばん かんたん だから。", "Smart! Easy points help listeners start.", "かしこい！ かんたんな ポイントだと きく ひとも はいりやすいわ。"],
