@@ -73,7 +73,7 @@ export const OPS = [
   [339, "teacher.segments.9.subtitleEn", null, "Count the parts! Pen, cil. Two. Fan, tas, tic. Three. Beau, ti, ful. Three. El, e, va, tor. Four!"],
   // 9. L902: used to の せつめいが「People walk.（いまも あるく）」と くいちがって いた（声 あり）
   ...sayEn(902, 8, "People walk. People used to walk.", "People walk to faraway towns? Not now. People used to walk to faraway towns."),
-  [902, "teacher.segments.8.subtitleJa", "People walk。People used to walk。", "いまも とおくの まちまで あるく？ いまは しないね。People used to walk to faraway towns。"],
+  [902, "teacher.segments.8.subtitleJa", "People walk。People used to walk。", "いまも とおくの まちまで あるく？ いまは しないね。People used to walk to faraway towns（むかしの 人は、とおくの まちまで あるいて いったんだ）。"],
 ];
 
 function main() {
