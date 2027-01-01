@@ -571,7 +571,7 @@ export const WORLD_24: LessonRolePlay[] = [
   ], ["Now I can get to the museum!", "これで はくぶつかんに いけるね！"]),
 
   L(714, "riko", [
-    T("I want to see five places today! The museum, the tower, the garden, the palace and the market!", "きょう 5かしょ いきたい！ はくぶつかんと タワーと にわと きゅうでんと いちば！", [
+    T("I want to see five places today! The museum, the tower, the garden, the palace and the market!", "きょう 5かしょ いきたい！ はくぶつかんと タワーと ガーデンと きゅうでんと マーケット！", [
       ["It's impossible to see everything in one day.", "1にちで ぜんぶ みるのは むりだよ。", "Oh no, you're right.", "あーあ、そのとおり だね。"],
       ["That's too many! We don't have time!", "おおすぎるよ！ じかんが ないよ！", "Oh no, you're right.", "あーあ、そのとおり だね。"],
     ]),
@@ -584,12 +584,12 @@ export const WORLD_24: LessonRolePlay[] = [
       ["I want to go to the Ice Palace the most.", "こおりの きゅうでんに いちばん いきたい。", "The Ice Palace! Good choice!", "こおりの きゅうでん！ いいね！"],
     ]),
     T("Why do you want to go there?", "どうして そこに いきたいの？", [
-      ["Because I love crystals!", "クリスタルが だいすき だから！", "Me too! They're so pretty!", "わたしも！ すごく きれい だよね！"],
+      ["Because I love crystals!", "すいしょうが だいすき だから！", "Me too! They're so pretty!", "わたしも！ すごく きれい だよね！"],
       ["Because it's made of ice!", "こおりで できて いる から！", "Wow! I want to see that, too!", "わあ！ わたしも みたい！"],
       ["Because 〇〇!", "〇〇 だから！", "That's a great reason!", "すてきな りゆう だね！"],
     ]),
-    T("OK! And for lunch? I want to go to the market!", "いいね！ それで おひるごはんは？ わたしは いちばに いきたい！", [
-      ["Good idea! Let's go to the market for lunch!", "いい かんがえ！ おひるは いちばに いこう！", "Yay! Our plan is ready!", "やったあ！ けいかくが できた！"],
+    T("OK! And for lunch? I want to go to the market!", "いいね！ それで おひるごはんは？ わたしは マーケットに いきたい！", [
+      ["Good idea! Let's go to the market for lunch!", "いい かんがえ！ おひるは マーケットに いこう！", "Yay! Our plan is ready!", "やったあ！ けいかくが できた！"],
       ["Sounds good! I want to eat noodles there.", "いいね！ そこで めんが たべたい。", "Yum! Our plan is ready!", "おいしそう！ けいかくが できた！"],
     ]),
   ], ["We can't see everything, but this will be fun!", "ぜんぶは みられない けど、きっと たのしいよ！"]),

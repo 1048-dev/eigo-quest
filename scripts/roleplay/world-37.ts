@@ -430,7 +430,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["Just then, she heard a voice behind her. Someone said, “Hello!”", "ちょうど そのとき、うしろから こえが きこえた。だれかが「こんにちは！」と いった。", "Whoa! Someone is there!", "わあ！ だれか いるのね！"],
     ]),
     T("Whose voice was it?", "だれの こえ だったの？", [
-      ["It was the youngest wind. It wanted a friend.", "いちばん わかい かぜ だった。ともだちが ほしかったの。", "That's a great twist!", "すてきな どんでんがえし！"],
+      ["It was the youngest wind. It wanted a friend.", "いちばん わかい かぜ だった。ともだちが ほしかったの。", "That's a great twist!", "すごい てんかい！"],
       ["It was a tiny breeze. It carried her away because it was lonely.", "ちいさな そよかぜ だった。さびしかったから、その こを はこんだの。", "Oh! So it wasn't a bad wind.", "まあ！ わるい かぜ じゃ なかったのね。"],
     ]),
     T("So, what changes at the turning point of your story?", "じゃあ、きみの おはなしの やまばで なにが かわるの？", [

@@ -2136,12 +2136,12 @@
             {
               "partner": {
                 "en": "Let's switch back! I'm Ember again. Volcanoes give us gifts, too. Can you name two?",
-                "ja": "もとに もどろう！ ぼくは また エンバー。かざんは おくりものも くれるんだ。2つ いえる？"
+                "ja": "もとに もどろう！ ぼくは また エンバー。かざんは プレゼントも くれるんだ。2つ いえる？"
               },
               "answers": [
                 {
                   "en": "Sure! Volcanoes make hot springs and new islands.",
-                  "ja": "いいよ！ かざんは おんせんと あたらしい しまを つくるんだ。",
+                  "ja": "いいよ！ かざんは おんせんや あたらしい しまを つくるんだ。",
                   "reply": {
                     "en": "That's right! Some islands were made by volcanoes!",
                     "ja": "そのとおり！ かざんが つくった しまも あるんだよ！"
@@ -2149,7 +2149,7 @@
                 },
                 {
                   "en": "Yes! Volcanoes make hot springs and new islands. Thank you, volcano!",
-                  "ja": "うん！ かざんは おんせんと あたらしい しまを つくるんだ。かざんさん、ありがとう！",
+                  "ja": "うん！ かざんは おんせんや あたらしい しまを つくるんだ。かざんさん、ありがとう！",
                   "reply": {
                     "en": "Ha ha! The volcano is happy now!",
                     "ja": "あはは！ かざんも よろこんでるよ！"
@@ -2184,7 +2184,7 @@
             {
               "partner": {
                 "en": "Volcanoes give us so many gifts. Which gift do you like best?",
-                "ja": "かざんは たくさんの おくりものを くれるね。どの おくりものが いちばん すき？"
+                "ja": "かざんは たくさんの プレゼントを くれるね。どの プレゼントが いちばん すき？"
               },
               "answers": [
                 {
@@ -2515,7 +2515,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! Say a result with so. It's sunny, so I go to the park.",
-            "subtitleJa": "あなたの ばん！ so を つかって けっかを いって みて。「はれて いる から、こうえんに いくよ。」 きょうの 文「ふるい はいが 土を ゆたかに する ので、やさいが よく そだつ。」",
+            "subtitleJa": "あなたの ばん！ so を つかって けっかを いって みて。「はれて いる から、こうえんに いくよ。」 きょうの 文「ふるい かざんばいが つちを ゆたかに するから、やさいが よく そだつんだ。」",
             "subtitleEn": "Your turn! Say a result with so. It's sunny, so I go to the park.",
             "gesture": "open_hands",
             "slide": {
@@ -2549,7 +2549,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A! It's heated deep underground. Thank you, volcano! Wonderful!",
-            "subtitleJa": "こたえは A！ ちかの ふかい ところで あたためられて いるんだ。ありがとう、かざん！ すてき！",
+            "subtitleJa": "こたえは A！ ちかの ふかい ところで あたためられて いるんだ。ありがとう、かざん！ すてき！ hot spring（おんせん）。",
             "subtitleEn": "It's A! It's heated deep underground. Thank you, volcano! Wonderful!",
             "gesture": "clap",
             "slide": {
@@ -2564,7 +2564,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Well done! You can talk about gifts from volcanoes, like hot springs, rich soil, and new islands. Next, go and talk with Birimo! See you!",
-            "subtitleJa": "よく できました！ おんせん、ゆたかな つち、あたらしい しま、かざんからの プレゼントに ついて はなせるね。このあと ビリモと おはなし してね！ バイバイ！ きょうの 文「火山は おんせんや あたらしい しまを つくる。」「ふるい はいが つちを ゆたかに するので、やさいが よく そだつ。」",
+            "subtitleJa": "よく できました！ おんせん、ゆたかな つち、あたらしい しま、かざんからの プレゼントに ついて はなせるね。このあと ビリモと おはなし してね！ バイバイ！ きょうの 文「かざんは おんせんや あたらしい しまを つくるんだ。」「ふるい かざんばいが つちを ゆたかに するから、やさいが よく そだつんだ。」",
             "subtitleEn": "Well done! You can talk about gifts from volcanoes, like hot springs, rich soil, and new islands. Next, go and talk with Birimo! See you!",
             "gesture": "clap",
             "slide": {
@@ -15526,7 +15526,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Wonderful listening! You can tell a story about rebuilding and say who helped. Next, go and talk with Birimo! See you!",
-            "subtitleJa": "すてきな ききかた でした！ たてなおしの おはなしを して、だれが たすけたかを いえるね。このあと ビリモと おはなし してね！ バイバイ！ きょうの 文「たくさんの いえが ボランティアの 人たちに よって たてなおされた。」「みんな はやめに ひなんじょへ 行ったので、ぜんいん ぶじだった。」「たいふうの あと、なにが あったの？ ― 日本じゅうから 人が たすけに きたよ。」",
+            "subtitleJa": "すてきな ききかた でした！ たてなおしの おはなしを して、だれが たすけたかを いえるね。このあと ビリモと おはなし してね！ バイバイ！ きょうの 文「たくさんの いえが ボランティアの 人たちに よって たてなおされた。」「みんな はやめに ひなんじょへ いったから、みんな ぶじだった。」「たいふうの あと、どう なったの？ ― 日本じゅうから 人が てつだいに きたのよ。」",
             "subtitleEn": "Wonderful listening! You can tell a story about rebuilding and say who helped. Next, go and talk with Birimo! See you!",
             "gesture": "clap",
             "slide": {

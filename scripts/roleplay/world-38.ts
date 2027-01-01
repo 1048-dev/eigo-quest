@@ -646,7 +646,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Thank you for coming, Grandma Rowan!", "きて くれて ありがとう、ローワンおばあさん！", "It was my pleasure, dear.", "こちらこそ、たのしかったよ。"],
     ]),
     T("Now let's switch! You're Grandma Rowan, and I'm the host. Tell us, what was it like on rainy days?", "こんどは こうたい！ きみが ローワンおばあさんで、わたしが しかいしゃ。おしえて ください。あめの ひは どう でしたか？", [
-      ["Wet! But I sang songs to keep going.", "びしょぬれ！ でも うたを うたって がんばったよ。", "Singing in the rain! How lovely.", "あめの なかで うた！ すてき ですね。"],
+      ["Wet! But I sang songs to keep going.", "びしょぬれ！ でも うたを うたって あるきつづけたよ。", "Singing in the rain! How lovely.", "あめの なかで うた！ すてき ですね。"],
       ["It was cold and muddy, but I loved the rain.", "さむくて どろどろ だったけど、あめは すき だったよ。", "You loved the rain? How wonderful.", "あめが すき だったんですか？ すてき ですね。"],
     ]),
     T("What a wonderful story! Please give our guest a big hand!", "すばらしい おはなし でした！ ゲストに おおきな はくしゅを おねがい します！", [
@@ -680,7 +680,7 @@ export const WORLD_38: LessonRolePlay[] = [
 
   L(1137, "haru", [
     T("Let's pretend I'm Puff. Here's some writing paper and an envelope. Who is your letter for?", "ぼくは パフって ことに しよう。びんせんと ふうとう だよ。だれに てがみを かくの？", [
-      ["My friend who moved away.", "ひっこした ともだち。", "Oh, you must miss your friend.", "ああ、その ともだちに あいたい だろうね。"],
+      ["My friend who moved away.", "ひっこして いった ともだち。", "Oh, you must miss your friend.", "ああ、その ともだちに あいたい だろうね。"],
       ["My grandma. She lives far away.", "おばあちゃん。とおくに すんでるの。", "Oh, you must miss her.", "ああ、あいたい だろうね。"],
     ]),
     T("Why is this person special to you?", "その ひとは どうして きみに とって とくべつ なの？", [
@@ -688,7 +688,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Because I can tell this person anything.", "なんでも はなせる ひと だから。", "That's a very special person.", "とても とくべつな ひと だね。"],
     ]),
     T("What do you want to say in your letter?", "てがみで なんて いいたい？", [
-      ["I wanted to tell you how much you mean to me.", "あなたが どれだけ たいせつか つたえたかったの。", "That's beautiful. Those words come from the heart.", "すてきだね。こころからの ことば だね。"],
+      ["I wanted to tell you how much you mean to me.", "あなたが わたしに とって どれだけ だいじか、つたえたかったの。", "That's beautiful. Those words come from the heart.", "すてきだね。こころからの ことば だね。"],
       ["I want to say thank you for everything.", "いろいろ ありがとうって いいたい。", "A thank-you letter! So sweet.", "ありがとうの てがみ！ すてきだね。"],
     ]),
     T("How do you want to end your letter?", "てがみの さいごは どう する？", [

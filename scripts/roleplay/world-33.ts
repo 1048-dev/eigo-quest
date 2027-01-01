@@ -86,15 +86,15 @@ export const WORLD_33: LessonRolePlay[] = [
       ["It's heated deep underground.", "ちかの ふかい ところで あたためられて いるんだよ。", "Underground? I see! Thank you, volcano!", "ちかで？ なるほど！ かざんさん、ありがとう！"],
       ["Because it's heated deep underground by the volcano.", "ちかの ふかい ところで、かざんに あたためられて いるからだよ。", "By the volcano? Volcanoes are amazing!", "かざんに？ かざんって すごい！"],
     ]),
-    T("Let's switch back! I'm Ember again. Volcanoes give us gifts, too. Can you name two?", "もとに もどろう！ ぼくは また エンバー。かざんは おくりものも くれるんだ。2つ いえる？", [
-      ["Sure! Volcanoes make hot springs and new islands.", "いいよ！ かざんは おんせんと あたらしい しまを つくるんだ。", "That's right! Some islands were made by volcanoes!", "そのとおり！ かざんが つくった しまも あるんだよ！"],
-      ["Yes! Volcanoes make hot springs and new islands. Thank you, volcano!", "うん！ かざんは おんせんと あたらしい しまを つくるんだ。かざんさん、ありがとう！", "Ha ha! The volcano is happy now!", "あはは！ かざんも よろこんでるよ！"],
+    T("Let's switch back! I'm Ember again. Volcanoes give us gifts, too. Can you name two?", "もとに もどろう！ ぼくは また エンバー。かざんは プレゼントも くれるんだ。2つ いえる？", [
+      ["Sure! Volcanoes make hot springs and new islands.", "いいよ！ かざんは おんせんや あたらしい しまを つくるんだ。", "That's right! Some islands were made by volcanoes!", "そのとおり！ かざんが つくった しまも あるんだよ！"],
+      ["Yes! Volcanoes make hot springs and new islands. Thank you, volcano!", "うん！ かざんは おんせんや あたらしい しまを つくるんだ。かざんさん、ありがとう！", "Ha ha! The volcano is happy now!", "あはは！ かざんも よろこんでるよ！"],
     ]),
     T("Look at those big vegetables in the field over there! Tell me about them!", "あそこの はたけの おおきな やさいを みて！ やさいの こと、おしえて！", [
       ["Old ash makes the soil rich, so vegetables grow well.", "ふるい かざんばいが つちを ゆたかに するから、やさいが よく そだつんだ。", "Yes! Big carrots and big cabbages!", "そう！ おおきな にんじんに おおきな キャベツ！"],
       ["I know! Old ash makes the soil rich, so vegetables grow well.", "しってる！ ふるい かざんばいが つちを ゆたかに するから、やさいが よく そだつんだ。", "You know a lot! The farmers love the volcano.", "よく しってるね！ のうかの ひとたちは かざんが だいすき なんだ。"],
     ]),
-    T("Volcanoes give us so many gifts. Which gift do you like best?", "かざんは たくさんの おくりものを くれるね。どの おくりものが いちばん すき？", [
+    T("Volcanoes give us so many gifts. Which gift do you like best?", "かざんは たくさんの プレゼントを くれるね。どの プレゼントが いちばん すき？", [
       ["I like the hot springs best. They're so relaxing.", "おんせんが いちばん すき。とても ほっと するから。", "Me too! Ahh, so warm.", "ぼくも！ ああ、あったかい。"],
       ["I like the big vegetables best. They look yummy!", "おおきな やさいが いちばん すき。おいしそう だから！", "Ha ha! Let's eat some for dinner!", "あはは！ ばんごはんに たべよう！"],
       ["I like 〇〇 best.", "〇〇 が いちばん すき。", "Good choice! Thank you, volcano!", "いいね！ かざんさん、ありがとう！"],

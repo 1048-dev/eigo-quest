@@ -40,7 +40,7 @@ export const OPS = [
   [1033,"teacher.segments.16.subtitleJa",null,"「子どもは まいにち いえの てつだいを するべき？ ― いちぶは さんせい。いそがしい 日は 小さな しごとで じゅうぶんだよ。」"],
   [1053,"teacher.segments.15.subtitleJa",null,"「日の ひかりは どこまで とどくの？ ― あかるい 日の ひかりが とどくのは、うえから 200 メートル までだけ。」"],
   [1053,"teacher.segments.16.subtitleJa",null,"「1,000 メートルより ふかい ところは どんな ようす？ ― まっくらで とても つめたいよ。」"],
-  [1056,"teacher.segments.15.subtitleJa",null,"「なにを しらべたい？ ― ダイオウイカが どこまで 大きく なるか しらべたい。」"],
+  [1056,"teacher.segments.15.subtitleJa",null,"「なにを しらべたい？ ― ダイオウイカが どのくらい 大きく なるか しらべたい。」"],
   [1056,"teacher.segments.16.subtitleJa",null,"「しんかいの いきものは ねむるの？ ― かがくしゃも まだ しらべて いる ところ！」"],
   [1072,"teacher.segments.15.subtitleJa",null,"「ドームの そとの 水は どのくらい つめたいの？ ― とても つめたいよ。2 から 4 どくらい。」"],
   [1075,"teacher.segments.16.subtitleJa",null,"「はい、キコさん。どうぞ。 ― ありがとう。目に ついて しつもんが あります。」"],

@@ -217,7 +217,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["No. I think spring is better.", "ううん。はるの ほうが いいと おもう。", "Spring? It's nice, too.", "はる？ それも いいね。"],
     ]),
     T("And summer has long days and lots of festivals!", "それに、なつは ひが ながくて、おまつりも たくさん ある！", [
-      ["That's true, but I don't like the bugs.", "それは そうだけど、むしが いやなの。", "Bugs? Oh, I see your point.", "むし？ ああ、いいたい ことは わかるよ。"],
+      ["That's true, but I don't like the bugs.", "それは そうだけど、むしが にがてなんだ。", "Bugs? Oh, I see your point.", "むし？ ああ、いいたい ことは わかるよ。"],
       ["That's true. I love summer festivals!", "そうだね。なつの おまつり だいすき！", "Me too! The fireworks are so pretty!", "ぼくも！ はなびが すごく きれい！"],
     ]),
     T("Lots of people don't like summer bugs. Why do you think that is?", "なつの むしが いやな ひとは おおいね。どうしてだと おもう？", [

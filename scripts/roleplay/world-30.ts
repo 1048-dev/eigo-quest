@@ -442,15 +442,15 @@ export const WORLD_30: LessonRolePlay[] = [
       ["No. Your house number is in the photo.", "だめ。しゃしんに いえの ばんごうが うつってる。", "Oops! You're right!", "しまった！ ほんとだ！"],
     ]),
     T("So, what's the rule?", "じゃあ、きまりは なに？", [
-      ["Don't share your address or school name online.", "ネットで じゅうしょや がっこうの なまえを のせないでね。", "Got it! No address and no school name.", "わかった！ じゅうしょも がっこうの なまえも だめ だね。"],
-      ["Don't share your house number online.", "ネットで いえの ばんごうを のせないでね。", "OK! I'll choose a different photo.", "わかった！ べつの しゃしんに するね。"],
+      ["Don't share your address or school name online.", "じゅうしょや がっこうの なまえを ネットで おしえないでね。", "Got it! No address and no school name.", "わかった！ じゅうしょも がっこうの なまえも だめ だね。"],
+      ["Don't share your house number online.", "いえの ばんごうを ネットで おしえないでね。", "OK! I'll choose a different photo.", "わかった！ べつの しゃしんに するね。"],
     ]),
     T("Why is it important?", "どうして それが たいせつ なの？", [
       ["Because strangers can see it.", "しらない ひとも みる ことが できる から。", "Oh! Then we need to be careful. Beep!", "そうか！ それは きを つけないとね。ピッ！"],
       ["Because we need to stay safe online.", "ネットでも あんぜんに して いないと いけない から。", "Yes! Safety comes first.", "うん！ あんぜんが いちばん だね。"],
     ]),
     T("What should I do if something online feels strange?", "ネットで なにか へんだなと おもったら、どう したら いい？", [
-      ["If something feels wrong, tell a grown-up.", "なにか おかしいと おもったら、おとなに いってね。", "OK! I'll tell a grown-up right away.", "わかった！ すぐ おとなに いうね。"],
+      ["If something feels wrong, tell a grown-up.", "なにか へんだと おもったら、おとなに つたえてね。", "OK! I'll tell a grown-up right away.", "わかった！ すぐ おとなに いうね。"],
       ["Stop and tell your teacher or your family.", "やめて、せんせいか おうちの ひとに いってね。", "OK! I'll stop and tell them.", "わかった！ やめて、つたえるね。"],
     ]),
   ], ["Now I'm safe and smart online! Beep!", "これで ネットでも あんぜんで かしこく なれたよ！ ピッ！"]),

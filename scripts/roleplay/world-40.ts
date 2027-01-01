@@ -537,7 +537,7 @@ export const WORLD_40: LessonRolePlay[] = [
 
   L(1191, "kiko", [
     T("Let's pretend I'm Celeste. Here's a jar for thank-you lights. Who helped you the most on your journey?", "わたしは セレストって ことに しよう。これは ありがとうの ひかりを いれる びんよ。たびで いちばん たすけて くれたのは だれ？", [
-      ["Riko did. She held my hand when I was nervous.", "リコだよ。きんちょう して いた とき、てを にぎって くれたの。", "How kind! Let's put a light in the jar for her.", "やさしいわね！ リコの ために びんに ひかりを いれましょう。"],
+      ["Riko did. She held my hand when I was nervous.", "リコだよ。ドキドキ して いた とき、てを にぎって くれたの。", "How kind! Let's put a light in the jar for her.", "やさしいわね！ リコの ために びんに ひかりを いれましょう。"],
       ["Ms. Emma did. She always cheered for me.", "エマせんせいだよ。いつも おうえん して くれたの。", "Let's put a light in the jar for her.", "エマせんせいの ために びんに ひかりを いれましょう。"],
     ]),
     T("Why do you want to thank her?", "どうして ありがとうを いいたいの？", [

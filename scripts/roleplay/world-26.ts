@@ -261,7 +261,7 @@ export const WORLD_26: LessonRolePlay[] = [
       ["Some pages are gone! There's no ending.", "ページが なくなってる！ おわりが ない。", "Yes. Nobody knows the ending.", "そう。だれも おわりを しらないんだ。"],
     ]),
     T("What can we do now?", "どう したら いいかな？", [
-      ["We decided to write our own play.", "わたしたちで げきを かく ことに したよ。", "Your own play? What a wonderful idea!", "じぶんたちの げき？ すばらしい アイデア！"],
+      ["We decided to write our own play.", "わたしたちは じぶんたちの げきを かく ことに したよ。", "Your own play? What a wonderful idea!", "じぶんたちの げき？ すばらしい アイデア！"],
       ["Let's write a new story!", "あたらしい おはなしを かこう！", "A new story? What a wonderful idea!", "あたらしい おはなし？ すばらしい アイデア！"],
     ]),
     T("I want to help. Ask me something!", "てつだいたいな。なにか きいて みて！", [

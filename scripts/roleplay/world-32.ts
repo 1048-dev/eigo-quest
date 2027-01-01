@@ -533,8 +533,8 @@ export const WORLD_32: LessonRolePlay[] = [
       ["Because of the heat, and because it hardly ever rained this year.", "あつさの せいと、ことしは あめが ほとんど ふらなかったから。", "Two reasons! Perfect notes.", "りゆうが 2つ！ かんぺきな ノート。"],
     ]),
     T("Look at the plants by the shore, too. What color are they?", "きしの そばの しょくぶつも みて。なにいろ？", [
-      ["Brown! Because of the dry weather, the plants turned brown.", "ちゃいろ！ かわいた てんきの せいで、しょくぶつが ちゃいろに なったんだ。", "That's right! They need rain.", "そのとおり！ しょくぶつには あめが ひつよう なの。"],
-      ["They're brown. Because of the dry weather, the plants turned brown.", "ちゃいろ だよ。かわいた てんきの せいで、しょくぶつが ちゃいろに なったんだね。", "Yes! Poor plants.", "そう！ かわいそうな しょくぶつ。"],
+      ["Brown! Because of the dry weather, the plants turned brown.", "ちゃいろ！ かんそうした てんきの せいで、しょくぶつが ちゃいろに なったんだ。", "That's right! They need rain.", "そのとおり！ しょくぶつには あめが ひつよう なの。"],
+      ["They're brown. Because of the dry weather, the plants turned brown.", "ちゃいろ だよ。かんそうした てんきの せいで、しょくぶつが ちゃいろに なったんだね。", "Yes! Poor plants.", "そう！ かわいそうな しょくぶつ。"],
     ]),
     T("Poor fish and birds, too! How do you feel?", "さかなや とりも かわいそう！ どんな きもち？", [
       ["I'm sad. I hope the rain comes back soon.", "かなしい。はやく あめが また ふると いいな。", "Me too. Let's keep checking the lake.", "わたしも。これからも みずうみを しらべつづけよう。"],

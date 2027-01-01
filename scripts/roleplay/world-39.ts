@@ -462,7 +462,7 @@ export const WORLD_39: LessonRolePlay[] = [
 
   L(1159, "kiko", [
     T("Let's pretend I'm Sam. My sharing fridge is the best idea! We don't need anything else. What do you think?", "わたしは サムって ことに しよう。わけあい れいぞうこが いちばんの アイデアよ！ ほかには なにも いらないわ。どう おもう？", [
-      ["Your fridge is great. Let's combine our ideas.", "れいぞうこは すてき。アイデアを あわせよう。", "Combine them? I'm listening.", "あわせる？ きかせて。"],
+      ["Your fridge is great. Let's combine our ideas.", "れいぞうこは すてき。わたしたちの アイデアを あわせよう。", "Combine them? I'm listening.", "あわせる？ きかせて。"],
       ["Why choose only one?", "どうして 1つ だけ えらぶの？", "Well, my fridge is the best!", "だって、わたしの れいぞうこが いちばん だもの！"],
       ["My poster idea is good, too!", "わたしの ポスターの アイデアも いいよ！", "Your poster? I'm not sure about that.", "きみの ポスター？ それは どうかしら。"],
     ]),
@@ -475,7 +475,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["The fridge saves food, and the poster brings people.", "れいぞうこが たべものの むだを へらして、ポスターが ひとを よぶんだよ。", "Oh, I see. Every idea gets a job!", "そっか。どの アイデアにも やくめが あるのね！"],
     ]),
     T("Now let's pretend you're my little brother. You made a robot that eats leftovers. Everyone else's idea has a job now. Is anything missing?", "こんどは きみが わたしの おとうとって ことに しよう。きみは のこりものを たべる ロボットを つくったの。ほかの みんなの アイデアには やくめが できたわ。なにか たりない ものは ある？", [
-      ["Yes! What about my robot?", "うん！ ロボットは どう なるの？", "Good question! Let's find a job for it.", "いい しつもん！ やくめを さがして あげよう。"],
+      ["Yes! What about my robot?", "うん！ ぼくの ロボットは？", "Good question! Let's find a job for it.", "いい しつもん！ やくめを さがして あげよう。"],
       ["Yes! My robot needs a job, too.", "うん！ ロボットにも やくめが ほしい。", "You're right. Let's think about it.", "そうね。かんがえて みよう。"],
     ]),
     T("Now you're you again. My brother keeps asking, What about my robot? What can we tell him?", "こんどは もとの きみに もどってね。おとうとが「ぼくの ロボットは？」って ずっと きいて くるの。なんて いって あげられる？", [
