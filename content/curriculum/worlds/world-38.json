@@ -4918,7 +4918,7 @@
               "answers": [
                 {
                   "en": "Oh no! Do you want advice, or do you just want me to listen?",
-                  "ja": "あらら！ アドバイスが ほしい？ それとも きいて ほしい だけ？",
+                  "ja": "あらら！ アドバイスが ほしい？ それとも、ただ きいて ほしい？",
                   "reply": {
                     "en": "Just listening would be nice.",
                     "ja": "きいて くれるだけで うれしいな。"
@@ -4942,7 +4942,7 @@
               "answers": [
                 {
                   "en": "Sure. I'm listening.",
-                  "ja": "いいよ。きいてるよ。",
+                  "ja": "うん。ちゃんと きいてるよ。",
                   "reply": {
                     "en": "Thanks. My yarn gets tangled every time.",
                     "ja": "ありがとう。けいとが まいかい からまるんだ。"
@@ -4990,7 +4990,7 @@
               "answers": [
                 {
                   "en": "I'm frustrated because my knitting keeps coming apart.",
-                  "ja": "あみものが なんども ほどけて くやしいの。",
+                  "ja": "あみものが ほどけて ばかりで、くやしいんだ。",
                   "reply": {
                     "en": "Oh no. That sounds hard.",
                     "ja": "そんな。それは たいへんだね。"
@@ -5009,12 +5009,12 @@
             {
               "partner": {
                 "en": "Do you want advice, or do you just want me to listen?",
-                "ja": "アドバイスが ほしい？ それとも きいて ほしい だけ？"
+                "ja": "アドバイスが ほしい？ それとも、ただ きいて ほしい？"
               },
               "answers": [
                 {
                   "en": "I just want you to listen, please.",
-                  "ja": "きいて ほしい だけ。おねがい。",
+                  "ja": "ただ きいて くれれば いいよ。",
                   "reply": {
                     "en": "OK. I'm right here. Tell me everything.",
                     "ja": "わかった。ここに いるよ。ぜんぶ はなして。"
@@ -5147,7 +5147,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Grandma Rowan is teaching Birimo to knit a scarf for Puff. But the yarn gets tangled. My scarf looks like a fishing net!",
-            "subtitleJa": "ローワンおばあさんが ビリモに、パフの ための マフラーの あみかたを おしえて いるよ。でも 毛糸が からまっちゃう。「ぼくの マフラー、さかなとりの あみ みたい！」 「ぼくの マフラー、また ばらばらに なっちゃった。」",
+            "subtitleJa": "ローワンおばあさんが ビリモに、パフの ための マフラーの あみかたを おしえて いるよ。でも 毛糸が からまっちゃう。「ぼくの マフラー、さかなとりの あみ みたい！」 「うわー！ マフラーが また ほどけた。さかなとりの あみ みたい！」",
             "subtitleEn": "Grandma Rowan is teaching Birimo to knit a scarf for Puff. But the yarn gets tangled. My scarf looks like a fishing net!",
             "gesture": "open_hands",
             "slide": {
@@ -5346,7 +5346,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! Something is hard for you. Say, I'm frustrated because, and then your reason.",
-            "subtitleJa": "あなたの ばん！ なにか うまく いかない ことが あるとき。「～で くやしいんだ」と、じぶんの りゆうを いって みよう。 きょうの 文「あみものが すぐ ほどけて しまって くやしいんだ。」",
+            "subtitleJa": "あなたの ばん！ なにか うまく いかない ことが あるとき。「～で くやしいんだ」と、じぶんの りゆうを いって みよう。 きょうの 文「あみものが ほどけて ばかりで、くやしいんだ。」",
             "subtitleEn": "Your turn! Something is hard for you. Say, I'm frustrated because, and then your reason.",
             "gesture": "open_hands",
             "slide": {
@@ -14586,7 +14586,7 @@
           {
             "kind": "repeat",
             "say": "Why did you decide to try again? Because my friends believed in me.",
-            "subtitleJa": "「どうして もう いちど やって みようと 思ったの？」「友だちが しんじて くれたから。」",
+            "subtitleJa": "「どうして もう いちど やって みようと 思ったの？ ― 友だちが しんじて くれたから。」",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
@@ -14602,7 +14602,7 @@
           {
             "kind": "repeat",
             "say": "What did you learn? I learned not to give up.",
-            "subtitleJa": "「なにを まなんだ？」「あきらめない ことを まなんだよ。」",
+            "subtitleJa": "「なにを まなんだ？ ― あきらめない ことを まなんだよ。」",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",

@@ -586,19 +586,19 @@ export const WORLD_39: LessonRolePlay[] = [
   L(1164, "birimo", [
     T("Let's pretend I'm Amina. I love your idea! But I have a question. Who will look after the shelf?", "ぼくは アミナって ことに しよう。きみたちの アイデア、だいすき！ でも しつもんが あるんだ。だれが たなの せわを するの？", [
       ["Students can take turns, with a teacher.", "せいとが せんせいと いっしょに じゅんばんに するよ。", "Taking turns. That sounds fair.", "じゅんばんに。こうへい だね。"],
-      ["Each week, there are new shelf helpers.", "まいしゅう、あたらしい たなの かかりが いるよ。", "New helpers every week! Nice.", "まいしゅう あたらしい かかり！ いいね。"],
+      ["Each week, there are new shelf helpers.", "まいしゅう、あたらしい たなの とうばんが いるよ。", "New helpers every week! Nice.", "まいしゅう あたらしい とうばん！ いいね。"],
     ]),
     T("Now let's switch! You're a delegate, and I'm on the shelf team. We'll put extra food on the shelf every day! What do you think?", "こんどは こうたい！ きみが だいひょうで、ぼくが たなの チーム。まいにち あまった たべものを たなに おくんだ！ どう おもう？", [
-      ["That's a great point. However, someone needs to look after the shelf.", "それは いい ポイント だね。でも、だれかが たなの せわを しないと。", "Thanks! Don't worry. Students and a teacher will help.", "ありがとう！ だいじょうぶ。せいとと せんせいが てつだうよ。"],
+      ["That's a great point. However, someone needs to look after the shelf.", "それは いい てんですね。でも、だれかが たなの せわを する ひつようが あります。", "Thanks! Don't worry. Students and a teacher will help.", "ありがとう！ だいじょうぶ。せいとと せんせいが てつだうよ。"],
       ["Who will look after the shelf?", "だれが たなの せわを するの？", "Good question! Students and teachers will help.", "いい しつもん！ せいとと せんせいが てつだうよ。"],
     ]),
     T("Do you have one more question for me?", "ぼくに もう 1つ しつもんは ある？", [
       ["Yes. What happens on Friday?", "うん。きんようびは どう なるの？", "Good question! The food can't stay all weekend.", "いい しつもん！ たべものを しゅうまつ ずっと おいて おけないもんね。"],
-      ["Yes. What if the helpers forget?", "うん。かかりが わすれたら どう するの？", "We'll put a helper chart next to the shelf!", "たなの となりに とうばんひょうを はるよ！"],
+      ["Yes. What if the helpers forget?", "うん。とうばんが わすれたら どう するの？", "We'll put a helper chart next to the shelf!", "たなの となりに とうばんひょうを はるよ！"],
     ]),
     T("Let's switch back! I'm Amina again. Now tell me, what happens to the food on Friday?", "また こうたい！ ぼくは また アミナ。じゃあ おしえて、きんようびに たべものは どう なるの？", [
-      ["The helpers give the food to the school kitchen.", "かかりが たべものを がっこうの きゅうしょくしつに わたすよ。", "So almost nothing goes to waste. Great!", "それなら ほとんど なにも むだに ならないね。すごい！"],
-      ["The helpers take the extra food to the community center.", "かかりが あまった たべものを こうみんかんに もって いくよ。", "Nice! Someone there can use it.", "いいね！ そこで だれかが つかえるね。"],
+      ["The helpers give the food to the school kitchen.", "とうばんが たべものを がっこうの きゅうしょくしつに わたすよ。", "So almost nothing goes to waste. Great!", "それなら ほとんど なにも むだに ならないね。すごい！"],
+      ["The helpers take the extra food to the community center.", "とうばんが あまった たべものを こうみんかんに もって いくよ。", "Nice! Someone there can use it.", "いいね！ そこで だれかが つかえるね。"],
     ]),
     T("Your plan sounds better and better! How do you feel about all these questions?", "きみたちの けいかく、どんどん よく なって いくね！ たくさん しつもんされて どんな きもち？", [
       ["I'm happy! Questions made our plan even better.", "うれしい！ しつもんの おかげで けいかくが もっと よく なったよ。", "That's true. Questions are like presents!", "そうだね。しつもんって プレゼント みたいだね！"],

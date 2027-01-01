@@ -451,7 +451,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Sure. For example, we can give them some fish.", "いいよ。たとえば、さかなを あげられるよ。", "Ha ha! They'll love that.", "あはは！ カモメたち、よろこぶね。"],
     ]),
     T("And Anchor helps, too. For example, he carries the lantern basket in his mouth!", "アンカーも てつだうよ。たとえば、ちょうちんの かごを くちに くわえて はこぶの！", [
-      ["That's a great example. Thank you!", "すごく いい れい だね。ありがとう！", "You're welcome! He never drops it.", "どういたしまして！ ぜったいに おとさないの。"],
+      ["That's a great example. Thank you!", "それは いい れいだね。ありがとう！", "You're welcome! He never drops it.", "どういたしまして！ ぜったいに おとさないの。"],
       ["Wow! Does he ever drop it?", "わあ！ おとす ことは ある？", "Never! He's very careful.", "いちども ない！ とても ていねい なの。"],
     ]),
   ], ["Every helper is special!", "てつだう ひとは みんな とくべつ！"]),

@@ -205,7 +205,7 @@ export const WORLD_36: LessonRolePlay[] = [
   ], ["You shared your sources so well! Now we can all check them.", "じょうほうげんを じょうずに つたえられたね！ これで みんなも たしかめられるよ。"]),
 
   L(1059, "kiko", [
-    T("Let's pretend I'm Lumi. Look at this website! It says anglerfish are as big as buses! Isn't that amazing?", "わたしは ルミって ことに しよう。この ウェブサイトを みて！ チョウチンアンコウは バスくらい おおきいんだって！ すごくない？", [
+    T("Let's pretend I'm Lumi. Look at this website! It says anglerfish are as big as buses! Isn't that amazing?", "わたしは ルミって ことに しよう。この ウェブサイトを みて！ アンコウは バスくらい おおきいんだって！ すごくない？", [
       ["Wait! Who wrote it? When was it written?", "まって！ だれが かいたの？ いつ かかれたの？", "Let me see. It doesn't say. There's no name and no date.", "えーと。かいて ないの。なまえも ひづけも ないわ。"],
       ["As big as buses? No way! Who wrote it? When was it written?", "バスくらい？ まさか！ だれが かいたの？ いつ かかれたの？", "Oh! It doesn't say. There's no name and no date.", "あれっ！ かいて ないの。なまえも ひづけも ないわ。"],
     ]),
@@ -694,10 +694,10 @@ export const WORLD_36: LessonRolePlay[] = [
     ]),
     T("Here's my next line. Lanternfish are very, very, very cute! What do you think?", "つぎの ぶんは これ。ハダカイワシは とっても とっても とっても かわいい！ どう おもう？", [
       ["Ha ha! That's not a fact. How can we make it better?", "あはは！ それは じじつ じゃ ないよ。どう すれば もっと よく なる？", "OK! Let's cut the extra words!", "よし！ よけいな ことばを けそう！"],
-      ["Let's cut the extra words and add a fact.", "よけいな ことばを けして、じじつを たそう。", "Good idea! But I really am cute!", "いい かんがえ！ でも わたし、ほんとうに かわいいのに！"],
+      ["Let's cut the extra words and add a fact.", "よけいな ことばを けずって、じじつを 1つ たそう。", "Good idea! But I really am cute!", "いい かんがえ！ でも わたし、ほんとうに かわいいのに！"],
     ]),
     T("OK! Here's a fact. Many lanternfish swim up toward the surface at night to eat!", "わかった！ じじつは これ。ハダカイワシの おおくは よるに えさを たべに うみの うえの ほうへ およいで いくの！", [
-      ["Great fact! Where did you find that?", "いい じじつ！ それ、どこで しったの？", "In Mr. Oswin's encyclopedia at the Coral Library.", "サンゴとしょかんの オズウィンさんの ひゃっかじてんで。"],
+      ["Great fact! Where did you find that?", "いい じじつ！ それ、どこで みつけたの？", "In Mr. Oswin's encyclopedia at the Coral Library.", "サンゴとしょかんの オズウィンさんの ひゃっかじてんで。"],
       ["I know that, too! I found it in a book at the Coral Library.", "わたしも しってる！ サンゴとしょかんの ほんで みつけたよ。", "A good source! Let's write it down.", "いい じょうほうげん！ かいて おこう。"],
     ]),
     T("How should we end the script?", "げんこうは どう やって おわる？", [

@@ -727,8 +727,8 @@ export const WORLD_32: LessonRolePlay[] = [
       ["I liked 〇〇.", "〇〇 が よかった。", "Me too! That was fun.", "ぼくも！ たのしかったね。"],
     ]),
     T("So, how was the festival? Tell me what you think!", "それで、フェスティバルは どう だった？ かんそうを きかせて！", [
-      ["Every place on Earth has its own amazing story.", "ちきゅうの どの ばしょにも、すてきな ものがたりが あるんだね。", "Yip, yip! That's beautiful!", "キャン、キャン！ すてきな ことば！"],
-      ["I think every place on Earth has its own amazing story.", "ちきゅうの どの ばしょにも、すてきな ものがたりが あると おもう。", "I think so, too!", "ぼくも そう おもう！"],
+      ["Every place on Earth has its own amazing story.", "ちきゅうの どの ばしょにも、その ばしょ だけの すばらしい ものがたりが あるんだね。", "Yip, yip! That's beautiful!", "キャン、キャン！ すてきな ことば！"],
+      ["I think every place on Earth has its own amazing story.", "ちきゅうの どの ばしょにも、その ばしょ だけの すばらしい ものがたりが あると おもう。", "I think so, too!", "ぼくも そう おもう！"],
     ]),
     T("Look at the Sun Compass! What do you see?", "たいようの コンパスを みて！ なにが みえる？", [
       ["Congratulations! All six sun crystals are shining!", "おめでとう！ 6つの たいようの クリスタルが ぜんぶ ひかってる！", "Congratulations to you, too! You found them all.", "きみも おめでとう！ ぜんぶ みつけたね。"],

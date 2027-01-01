@@ -119,7 +119,7 @@ export const OPS_LEFTOVER = [
   [1054,"teacher.segments.19.slide.items",null,["To catch tiny bits of light."]],
   [1059,"teacher.segments.18.say","It's B! No author","It's B! I don't think so. No author"],
   [1059,"teacher.segments.18.subtitleEn","It's B! No author","It's B! I don't think so. No author"],
-  [1059,"teacher.segments.18.subtitleJa","こたえは B！ かいた","こたえは B！「そうは おもわない。」 かいた"],
+  [1059,"teacher.segments.18.subtitleJa","こたえは B！ かいた","こたえは B！「できないと 思う。」 かいた"],
   [1103,"teacher.segments.19.say","It's B! Kind words first","It's B! I loved the part where the cat turned pink. Kind words first"],
   [1103,"teacher.segments.19.subtitleEn","It's B! Kind words first","It's B! I loved the part where the cat turned pink. Kind words first"],
   [1103,"teacher.segments.19.subtitleJa","こたえは B！ さきに","こたえは B！「ネコが ピンクに なった ところが 大すきだったよ。」 さきに"],

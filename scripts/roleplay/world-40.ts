@@ -161,7 +161,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["This is the 〇〇 I made.", "これは、わたしが つくった 〇〇 だよ。", "Wow, you made that yourself!", "わあ、じぶんで つくったんだね！"],
     ]),
     T("Why did you choose it?", "どうして それを えらんだの？", [
-      ["Because I worked really hard on it, and people loved it.", "すごく がんばって つくって、みんなが よろこんで くれたから。", "Hard work and happy people. That's perfect!", "がんばりと、よろこんで くれる ひと。かんぺきだね！"],
+      ["Because I worked really hard on it, and people loved it.", "すごく がんばって つくったし、みんなが きに いって くれたから。", "Hard work and happy people. That's perfect!", "がんばりと、よろこんで くれる ひと。かんぺきだね！"],
       ["Because it shows how much my English has grown.", "わたしの えいごが どれだけ のびたか わかるから。", "It really does. You've grown so much!", "ほんとうに そうだね。すごく のびたよ！"],
     ]),
     T("Now let's switch! You're Celeste, and I'm a traveler with a portfolio. Ask me about it!", "こんどは こうたい！ あなたが セレストで、ぼくが ポートフォリオを もった りょこうしゃ。きいて みて！", [

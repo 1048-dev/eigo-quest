@@ -55,7 +55,7 @@ export const OPS = [
   ...A(462, 19, "It's A! Yes, I was. With I, we say was. You weren't fooled by the ghost or the quiz. Fantastic!", "こたえは A！「うん、こわかった。」 I の ときは was。おばけにも クイズにも だまされなかったね。すばらしい！", ["Yes, I was."]),
   ...A(468, 19, "It's A! He wasn't lonely anymore. Anymore goes with not. You're a story star!", "こたえは A！「王さまは もう さびしく なかった。」 anymore は not と いっしょ。おはなしの スター だね！", ["He wasn't lonely anymore."]),
   ...A(469, 19, "It's B! How did he feel? After did, feel stays feel. I feel so proud of you!", "こたえは B！「かれは どんな きもち だった？」 did の あとは feel の まま。せんせい、とっても ほこらしい きもち！", ["How did he feel?"]),
-  ...A(471, 18, "It's B! It was great! I went to the beach. Summer is over, so we say was. Fantastic!", "こたえは B！「とても よかった！ うみに 行ったよ。」 なつは おわったから was。すばらしい！", ["It was great! I went to the beach."]),
+  ...A(471, 18, "It's B! It was great! I went to the beach. Summer is over, so we say was. Fantastic!", "こたえは B！「さいこう だった！ うみに いったよ。」 なつは おわったから was。すばらしい！", ["It was great! I went to the beach."]),
   ...A(472, 18, "It's B! How long did you stay? How long asks about time. Who asks about people. Did you hear it?", "こたえは B！「どのくらい いたの？」 How long は じかんを きくよ。Who は 人を きくよ。よく きけたかな？", ["How long did you stay?"]),
   ...A(474, 19, "It's B! My best day was my birthday. That day is over, so we say was. Fantastic!", "こたえは B！「いちばんの 日は たんじょうびでした。」 その 日は もう おわったから was。おみごと！", ["My best day was my birthday."]),
   ...A(478, 18, "It's B! Last Sunday, I went to the library. Sunday is over, so go becomes went. Excellent diary writer!", "こたえは B！「この前の 日ようび、としょかんに 行きました。」 もう おわったから、go は went に なるよ。すばらしい にっきの かきて！", ["Last Sunday, I went to the library."]),

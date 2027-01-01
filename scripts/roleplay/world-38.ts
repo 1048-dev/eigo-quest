@@ -191,11 +191,11 @@ export const WORLD_38: LessonRolePlay[] = [
 
   L(1118, "birimo", [
     T("Oh no! My scarf fell apart again. It looks like a fishing net!", "ああ、もう！ マフラーが また ほどけちゃった。さかなを とる あみ みたい！", [
-      ["Oh no! Do you want advice, or do you just want me to listen?", "あらら！ アドバイスが ほしい？ それとも きいて ほしい だけ？", "Just listening would be nice.", "きいて くれるだけで うれしいな。"],
+      ["Oh no! Do you want advice, or do you just want me to listen?", "あらら！ アドバイスが ほしい？ それとも、ただ きいて ほしい？", "Just listening would be nice.", "きいて くれるだけで うれしいな。"],
       ["Are you OK? What happened?", "だいじょうぶ？ なにが あったの？", "No! My yarn got all tangled again!", "だいじょうぶ じゃ ない！ けいとが また からまっちゃった！"],
     ]),
     T("Will you hear me out for a minute?", "ちょっとだけ ぼくの はなしを きいて くれる？", [
-      ["Sure. I'm listening.", "いいよ。きいてるよ。", "Thanks. My yarn gets tangled every time.", "ありがとう。けいとが まいかい からまるんだ。"],
+      ["Sure. I'm listening.", "うん。ちゃんと きいてるよ。", "Thanks. My yarn gets tangled every time.", "ありがとう。けいとが まいかい からまるんだ。"],
       ["Of course. Take your time.", "もちろん。ゆっくりで いいよ。", "Thanks. Every time I knit, the yarn gets tangled.", "ありがとう。あむ たびに けいとが からまるんだ。"],
     ]),
     T("Grandma Rowan makes it look so easy. But my stitches keep sliding off the needles!", "ローワンおばあさんは かんたんそうに あむのに。ぼくの あみめは ぼうから すべって おちちゃう！", [
@@ -203,11 +203,11 @@ export const WORLD_38: LessonRolePlay[] = [
       ["I see. Then what happened?", "そうなんだ。それから どう なったの？", "Then the whole scarf came apart!", "そうしたら マフラーが ぜんぶ ほどけちゃった！"],
     ]),
     T("Thanks for listening. I feel better already. Now let's switch! You're the knitter, and I'm your friend. Oh no! What's wrong?", "きいて くれて ありがとう。もう らくに なったよ。こんどは こうたい！ きみが あみものを する ひとで、ぼくが ともだち。あれ！ どう したの？", [
-      ["I'm frustrated because my knitting keeps coming apart.", "あみものが なんども ほどけて くやしいの。", "Oh no. That sounds hard.", "そんな。それは たいへんだね。"],
+      ["I'm frustrated because my knitting keeps coming apart.", "あみものが ほどけて ばかりで、くやしいんだ。", "Oh no. That sounds hard.", "そんな。それは たいへんだね。"],
       ["My scarf fell apart again! It looks like a net!", "マフラーが また ほどけちゃった！ あみ みたい！", "Oh dear. What a mess!", "あらら。たいへんな ことに なったね！"],
     ]),
-    T("Do you want advice, or do you just want me to listen?", "アドバイスが ほしい？ それとも きいて ほしい だけ？", [
-      ["I just want you to listen, please.", "きいて ほしい だけ。おねがい。", "OK. I'm right here. Tell me everything.", "わかった。ここに いるよ。ぜんぶ はなして。"],
+    T("Do you want advice, or do you just want me to listen?", "アドバイスが ほしい？ それとも、ただ きいて ほしい？", [
+      ["I just want you to listen, please.", "ただ きいて くれれば いいよ。", "OK. I'm right here. Tell me everything.", "わかった。ここに いるよ。ぜんぶ はなして。"],
       ["I'd like some advice, please.", "アドバイスが ほしいな。おねがい。", "OK! Try knitting more slowly, and count your stitches.", "いいよ！ もっと ゆっくり あんで、あみめを かぞえて みて。"],
     ]),
   ], ["Let's switch back! I'm Birimo again. Now I'd like some advice, too! Maybe Puff's scarf will be ready by winter.", "また こうたい！ ぼくは また ビリモ。こんどは ぼくも アドバイスが ほしいな！ ふゆまでに パフの マフラーが できるかも。"]),
