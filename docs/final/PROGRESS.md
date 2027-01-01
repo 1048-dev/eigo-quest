@@ -7825,3 +7825,34 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
+
+## 改善ループ 262（2027-01-01）— ランダム 14（1〜4年）→ もんだい 0 ＋ 2 人の 文（Q ― A）の 字幕 スキャン（L1118 の なかま）→ 字幕に ― を いれた 110 区切り（声 0）→ check:all PASS（2 つに わけて・E2E 344/0）→ deploy:lean → verify:prod 75/75 OK（605 秒）
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 1.1 GB（`%TEMP%/claude` の 約 700 MB は べつの プロジェクトの scratchpad なので さわらない）。
+
+### QA と 上位 10（BACKLOG の ループ 262）
+- ランダム 14（1〜4年・種 20270262・`.tmp/qa262/pick.mjs`・きまり `.tmp/qa262-rules.md`・サブエージェント 前景・約 3 分）: L73 L89 L228 L237 L282 L307 L309 L411 L467 L556 L624 L668 L693 L767 → 本当の もんだい 0（`.tmp/qa262a/notes.md`）。クイズの こたえ・マイク・ロールプレイ・1〜2年の 漢字 0 を たしかめた。
+  - メモ: **L767 s12** TPR「Now say it slowly. Hel… lo…」で ゆっくり「Hel… lo」と いうと マイクが「もういちど」（めいれい ぜんぶを いうと とおる）。ループ 261 の L1152 と おなじ なかま → src の かえ が いるが /lesson の バンドルが 230/230 kB で よゆう なし → のこす。
+- スキャン（ループ 261 の つぎの 候補・サブエージェント 前景・約 5 分・`.tmp/qa262b/`）: 1,200 レッスン 24,967 区切り → 目で 見た 約 313 → **本当 110**: 黒板は 2 人の 文（Q ― A）なのに 字幕が「Q？ A。」と 1 つの 「」に つながって、1 人が きいて こたえる ように よめる（例 L1129「いいえ、けっこうです。いいのよ。気に しないで！」・L1119・L1123・L1138 の ありがとう ― どういたしまして）。L369〜L380・L721〜L780・L1101〜L1180 に おおい。まえ／あと は `.tmp/qa262b/gen-out.txt`。
+
+### なおした こと（声 0）
+- `scripts/loop262-content.mjs`（OPS 110・ぜんぶ subtitleJa・「 ― 」を いれる だけで ことばは かえない・2かい うごかしても 0）・tests/loop262.test.ts（5: ― が ある・もとの かたちが ない・黒板にも ―〈L395/L404 は 黒板が 1 行の Q＋A〉・― を とれば もとと おなじ・1〜2年は 漢字 0）・`stickers:index`・`phrasebook:doc`。
+- `.tmp/dryall215.mjs` ふるい ループ 105 こ ぜんぶ 0。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）1 回で PASS（377 ファイル・6,402 テスト）。
+- **check:all**（ディスクの ため 2 つ）: ① `--skip tsc,vitest,e2e`（`.tmp/checkall262.log`）11 ステップ 1 回で PASS（build 102・smoke 125/125・a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14・links 4151 broken 0・bundle /lesson 230/230 kB・47m56s）→ `.next` を けし `npm cache clean --force` で 1.6 GB → ② `--only e2e`（`.tmp/checkall262b.log`）**worlds 40/40・344 OK / 0 NG（36m43s）**。E2E の あいだ あき さいてい 約 0.51 GB（`.next-e2e` 422 MB ＋ E2E の Chromium の 一時 フォルダ 約 490 MB）。レポート `docs/run10/report/latest.md`（`.tmp/qa262/join.mjs`）。`.next-e2e` は けした。
+- **デプロイ**: whoami → `deploy:lean -- --compare`（パック 1484 ぜんぶ 本番と おなじ・わたしだけ 2・本番だけ 0・ちがう 28）→ `deploy:lean`（30 こ・7.8 分・dpl_En6v2G8PX5MVXoYNHZtUrpygcPYY・aliases 2）。
+- **verify:prod 75/75 OK（605 秒）**。本番 = ループ 262。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- 本番 = ループ 262。
+- のこり（声が いる → 1月）: ループ 261 まで と おなじ。1年（L9・L15・L66・L75・L102・L104・L119・L192）は さいしょに 子どもが あう ので 声が もどったら さきに。
+- つぎの 候補（声 0）: 「Say it slowly」「Say your …」の TPR で マイクの めあてを 黒板の ことばにも する（L767・L1152 なかま）— /lesson の バンドルを へらして から。または expressions／goal の 字幕で 2 人の 文が つながる もの（こんかい repeat が 中心・expressions は 「」「」が おおく ほぼ だいじょうぶ）の のこり を もう一度。
+- **ディスク**: E2E の あいだ 約 0.51 GB まで へった（ループ 261 は 0.71）。つぎは ① の まえに あき 1.5 GB いじょう を めざす。
+
+### ほか
+- サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
