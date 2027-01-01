@@ -337,7 +337,7 @@ export const WORLD_28: LessonRolePlay[] = [
       ["I take the bus. It's faster!", "わたしは バスに のるよ。はやいもん！", "The bus? Yes, it's faster.", "バス？ うん、はやいね。"],
     ]),
     T("What's good about walking? Give me two reasons!", "あるくのは どこが いいの？ りゆうを 2つ いって！", [
-      ["First, it's fun. Second, it's good for our health.", "1つめ、たのしい。2つめ、けんこうに いい。", "Fun and healthy! Two great reasons!", "たのしくて けんこうに いい！ いい りゆうが 2つ！"],
+      ["First, it's fun. Second, it's good for our health.", "1つめ、たのしい。2つめ、からだに いい。", "Fun and healthy! Two great reasons!", "たのしくて けんこうに いい！ いい りゆうが 2つ！"],
       ["First, I can see nature. Second, it's good exercise.", "1つめ、しぜんが みられる。2つめ、いい うんどうに なる。", "Nature and exercise! Two great reasons!", "しぜんと うんどう！ いい りゆうが 2つ！"],
     ]),
     T("Do you have another reason?", "ほかにも りゆうは ある？", [

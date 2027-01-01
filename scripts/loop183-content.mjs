@@ -92,7 +92,7 @@ export const OPS_GRADE3 = [
   [580,"teacher.segments.19.slide.items",null,["My favorite festival is the color festival because it looks fun."]],
   [586,"teacher.segments.19.say",null,"It's B! If it rains, the food stands will move to the hall's kitchen. Yummy and dry. Did you get it?"],
   [586,"teacher.segments.19.subtitleEn",null,"It's B! If it rains, the food stands will move to the hall's kitchen. Yummy and dry. Did you get it?"],
-  [586,"teacher.segments.19.subtitleJa",null,"こたえは B！「雨が ふったら、やたいは こうみんかんの キッチンに うつります。」 おいしくて ぬれない。あたったかな？"],
+  [586,"teacher.segments.19.subtitleJa",null,"こたえは B！「あめが ふったら、やたいは こうみんかんの キッチンに うつります。」 おいしくて ぬれない。あたったかな？"],
   [586,"teacher.segments.19.slide.items",null,["If it rains, the food stands will move to the hall's kitchen."]],
   [587,"teacher.segments.19.say",null,"It's A! They can reuse old shirts. So they don't have to buy new cloth. Good for the Earth, too. Fantastic!"],
   [587,"teacher.segments.19.subtitleEn",null,"It's A! They can reuse old shirts. So they don't have to buy new cloth. Good for the Earth, too. Fantastic!"],

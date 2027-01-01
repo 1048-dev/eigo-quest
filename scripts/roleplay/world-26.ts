@@ -192,15 +192,15 @@ export const WORLD_26: LessonRolePlay[] = [
       ["That's a great idea!", "それは いい かんがえ！", "Thank you! The king can do it.", "ありがとう！ おうさまが やれば いいね。"],
       ["Sounds fun! Let's try it.", "たのしそう！ やって みよう。", "OK! The king can do it.", "わかった！ おうさまが やれば いいね。"],
     ]),
-    T("Now the king's scene has fun ideas and magic! How will the audience feel?", "これで おうさまの ばめんに たのしい アイデアと てじなが はいったね！ かんきゃくは どんな きもちに なるかな？", [
-      ["The audience will be amazed.", "かんきゃくは びっくり するよ。", "Yes! They'll love it.", "うん！ きっと よろこぶよ。"],
+    T("Now the king's scene has fun ideas and magic! How will the audience feel?", "これで おうさまの ばめんに たのしい アイデアと てじなが はいったね！ おきゃくさんは どんな きもちに なるかな？", [
+      ["The audience will be amazed.", "おきゃくさんは「すごい！」って おどろくよ。", "Yes! They'll love it.", "うん！ きっと よろこぶよ。"],
       ["They'll be so happy!", "すごく よろこぶよ！", "Yes! Everyone will smile.", "うん！ みんな にっこり するよ。"],
     ]),
     T("Let's practice the new scene. Are you still bored?", "あたらしい ばめんを れんしゅう しよう。まだ たいくつ？", [
       ["No! Now the scene is amazing!", "ううん！ いまは すばらしい ばめん だよ！", "I think so, too!", "わたしも そう おもう！"],
       ["No, not at all! It's so fun now.", "ううん、ぜんぜん！ いまは すごく たのしい。", "I'm glad!", "よかった！"],
     ]),
-  ], ["Let's show the audience our new scene!", "かんきゃくに あたらしい ばめんを みせましょう！"]),
+  ], ["Let's show the audience our new scene!", "おきゃくさんに あたらしい ばめんを みせましょう！"]),
 
   L(759, "kiko", [
     T("Practice is over! You worked hard today. Tell me how you feel now!", "れんしゅう おわり！ きょうは よく がんばったね。いまの きもちを おしえて！", [

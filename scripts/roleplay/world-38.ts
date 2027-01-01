@@ -235,7 +235,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["There was one tiny squeak, but everyone danced!", "ちいさく 1かい ピーッて なったけど、みんな おどったよ！", "A tiny squeak is nothing! Everyone must have loved it.", "ちいさな ピーッなんて へいき！ みんな よろこんで いたのね。"],
     ]),
     T("Next week you'll play again, right? You can do it! We're right here!", "らいしゅうも また ふくんでしょ？ きみなら できる！ わたしたちが そばに いるよ！", [
-      ["Thanks. That helps a lot.", "ありがとう。すごく たすかる。", "Anytime! We'll be in the front row.", "いつでも！ いちばん まえの せきに いるね。"],
+      ["Thanks. That helps a lot.", "ありがとう。すごく こころづよいよ。", "Anytime! We'll be in the front row.", "いつでも！ いちばん まえの せきに いるね。"],
       ["Thanks! I'll practice every day.", "ありがとう！ まいにち れんしゅう するね。", "That's the spirit!", "その ちょうし！"],
     ]),
   ], ["Let's switch back! I'm Kiko again. You cheered me up so much!", "また こうたい！ わたしは また キコ。きみの おかげで すごく げんきが でたわ！"]),

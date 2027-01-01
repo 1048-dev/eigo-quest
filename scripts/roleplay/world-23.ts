@@ -169,7 +169,7 @@ export const WORLD_23: LessonRolePlay[] = [
     ]),
     T("Oh no, Birimo is drinking his soda in the lab! What do we tell him?", "たいへん、ビリモが けんきゅうじょで じぶんの ソーダを のんでる！ なんて いう？", [
       ["No drinks in the lab!", "けんきゅうじょでは のみものは だめ！", "Right! He's putting it away.", "そうだね！ しまってるよ。"],
-      ["Stop! Never taste anything in the lab.", "やめて！ けんきゅうじょでは なにも なめちゃ だめ。", "Right! He's putting it away.", "そうだね！ しまってるよ。"],
+      ["Stop! Never taste anything in the lab.", "やめて！ けんきゅうじょでは なにも あじみしちゃ だめ。", "Right! He's putting it away.", "そうだね！ しまってるよ。"],
     ]),
   ], ["Let's write it all in our notebooks!", "ぜんぶ ノートに かいて おこう！"]),
 

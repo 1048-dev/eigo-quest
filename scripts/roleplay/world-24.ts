@@ -208,7 +208,7 @@ export const WORLD_24: LessonRolePlay[] = [
   ], ["Snacks on a train are the best!", "れっしゃの なかで たべる おやつって さいこう！"]),
 
   L(699, "kiko", [
-    T("The conductor has crossed the Cloud Bridge more than a thousand times! Have you ridden this train before?", "しゃしょうさんは くもの はしを 1000かい いじょう わたったんだって！ きみは この れっしゃに のった こと ある？", [
+    T("The conductor has crossed the Cloud Bridge more than a thousand times! Have you ridden this train before?", "しゃしょうさんは クラウド・ブリッジを 1000かい いじょう わたったんだって！ きみは この れっしゃに のった こと ある？", [
       ["Yes! I've ridden this train once. Today!", "うん！ この れっしゃには 1かい のった ことが あるよ。きょう！", "Ha ha! Me too! Just today!", "あはは！ わたしも！ きょう だけ！"],
       ["No! This is my first ride!", "ううん！ これが はじめて！", "Me too! My first ride!", "わたしも！ はじめて のったよ！"],
     ]),
@@ -410,7 +410,7 @@ export const WORLD_24: LessonRolePlay[] = [
       ["On the left! Look up there!", "ひだりだよ！ あの うえを みて！", "On the left? Oh, I see it now!", "ひだり？ あ、いま みえた！"],
     ]),
     T("What else? Tell me more!", "ほかには？ もっと おしえて！", [
-      ["Next to the castle, there's a big waterfall.", "おしろの よこに おおきな たきが あるよ。", "A big waterfall! So pretty!", "おおきな たき！ すごく きれい！"],
+      ["Next to the castle, there's a big waterfall.", "おしろの となりに、おおきな たきが あるよ。", "A big waterfall! So pretty!", "おおきな たき！ すごく きれい！"],
       ["There's a small rainbow under the waterfall.", "たきの したに ちいさな にじが あるよ。", "A rainbow! So pretty!", "にじ！ すごく きれい！"],
     ]),
     T("Is the castle big or small?", "おしろは おおきい？ ちいさい？", [

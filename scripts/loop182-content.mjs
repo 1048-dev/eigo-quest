@@ -64,7 +64,7 @@ export const OPS = [
   ...A(489, 19, "It's A! I'll open the door. You decide right now, so say I'll. Next week is way too late! You're a hero!", "こたえは A！「ドアを あけるね。」 いま きめた ことだから I'll。らいしゅうじゃ おそすぎるね！ あなたは ヒーロー！", ["I'll open the door."]),
   ...A(490, 19, "It's B! That's all for today's weather. Action starts the show, and That's all ends it. What a pro!", "こたえは B！「きょうの てんきは いじょうです。」 action で はじまって、That's all で おわるよ。まるで プロ！", ["That's all for today's weather."]),
   ...A(491, 19, "It's B! The moon goes around the Earth. A fact is always true, so we say goes. You're a real space scientist!", "こたえは B！「月は ちきゅうの まわりを まわります。」 じじつは いつも ほんとう だから goes。ほんものの うちゅう はかせ だね！", ["The moon goes around the Earth."]),
-  ...A(496, 19, "It's B! Someday I will go to space. After will, the plain word. You're ready for blast off!", "こたえは B！「いつか うちゅうに 行きます。」 will の あとは そのままの ことば。はっしゃ じゅんび OK だね！", ["Someday I will go to space."]),
+  ...A(496, 19, "It's B! Someday I will go to space. After will, the plain word. You're ready for blast off!", "こたえは B！「いつか うちゅうへ いきます。」 will の あとは そのままの ことば。はっしゃ じゅんび OK だね！", ["Someday I will go to space."]),
   ...A(503, 19, "It's A! Please write back to us! Write back means send a message back. Space friends, we're waiting!", "こたえは A！「おへんじを ください！」 write back は「おへんじを かく」。うちゅうの ともだち、まってるよ！", ["Please write back to us!"]),
   ...A(507, 19, "It's A! Why don't we go together? Why don't we is an invitation. Great idea, and great answer!", "こたえは A！「いっしょに 行かない？」 Why don't we は さそう ことば。いい かんがえ、いい こたえ！", ["Why don't we go together?"]),
   [474, "teacher.segments.19.lang", null, "en"], // say が 英語だけに なった
