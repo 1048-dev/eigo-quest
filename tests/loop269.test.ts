@@ -37,7 +37,7 @@ describe("ループ 269", () => {
   it("ループ 265／266 の しぼりで おちた 区切り: L662 s8・L701 s1・L716 s1", () => {
     expect(seg(662, 8).subtitleJa).toContain("「ゴーグルを つけて。」「ホットプレートに さわらないで。」");
     expect(seg(701, 1).subtitleJa).toContain("きょうの 文「まいごに なったら、おちついて えきいんさんに きこう。」");
-    expect(seg(716, 1).subtitleJa).toContain("きょうの 文「かおや がっこうめいは ネットに のせないでね。」");
+    expect(seg(716, 1).subtitleJa).toContain("きょうの 文「かおや がっこうの なまえは ネットに のせないでね。」");
     expect(seg(1163, 6).subtitleJa).toContain("食べきれない ものが あったら、たなに おけるよ。");
   });
   it("声は かわらない（subtitleJa・recap・ownAnswer だけ）・OPS は 562・1〜2年は かなだけ", () => {

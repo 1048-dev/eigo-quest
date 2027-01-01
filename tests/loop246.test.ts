@@ -24,7 +24,7 @@ describe("ループ 246: 字幕の なおし（声は かわらない）", () =>
     expect(seg(96, 15).say).toBe("It's a heart.");
     expect(seg(96, 15).subtitleJa).toContain("なんの かたち？ ― ハートだよ。");
     expect(seg(931, 16).subtitleJa).toContain("1ねんに 2、3かい くらいかな。");
-    expect(seg(1200, 15).subtitleJa).toContain("さいしょは どこへ いく？");
+    expect(seg(1200, 15).subtitleJa).toContain("さいしょは どこへ いこう？");
   });
   it("だれの ことばか わかる", () => {
     expect(seg(111, 6).subtitleJa).toMatch(/^キコちゃん「へびを みて！」 ハルくん「/);
