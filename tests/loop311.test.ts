@@ -23,7 +23,10 @@ describe("ループ 311", () => {
       expect(String(at(n, path)), `L${n} ${path}`).toContain(to);
     }
     for (const [, n, , to] of RP_OPS as [number, number, string, string][]) {
-      expect(all(n), `L${n} RP`).toContain(JSON.stringify(to).slice(1, -1));
+      // RP op の to が TS の "…", "…" を またぐ ときは 文ごとに みる
+      for (const piece of to.split(/",\s*"/).map((x) => x.replace(/^"|"$/g, ""))) {
+        expect(all(n), `L${n} RP`).toContain(JSON.stringify(piece).slice(1, -1));
+      }
     }
   });
 
