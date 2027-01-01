@@ -242,7 +242,7 @@ export const WORLD_38: LessonRolePlay[] = [
 
   L(1120, "birimo", [
     T("Oh, I'm so upset. Something happened to my painting!", "ああ、すごく おちこんでる。ぼくの えが たいへんな ことに なったんだ！", [
-      ["Oh no. Tell me what happened.", "そんな。なにが あったか おしえて。", "I painted the purple heather and left it outside to dry.", "むらさきの ヒースを かいて、そとで かわかして いたんだ。"],
+      ["Oh no. Tell me what happened.", "そんな。なにが あったか はなして。", "I painted the purple heather and left it outside to dry.", "むらさきの ヒースを かいて、そとで かわかして いたんだ。"],
       ["Oh no! Are you OK?", "えっ！ だいじょうぶ？", "Not really. I painted the purple heather and left it outside to dry.", "あんまり。むらさきの ヒースを かいて、そとで かわかして いたんだ。"],
     ]),
     T("Then guess what? Biscuit ran right across it!", "そうしたら なんと、ビスケットが その うえを はしって いったんだ！", [
@@ -257,12 +257,12 @@ export const WORLD_38: LessonRolePlay[] = [
       ["I think so, too! Now it's a painting by you and Biscuit.", "わたしも そう おもう！ きみと ビスケットの えに なったね。", "Ha ha! My first painting with a partner!", "あはは！ はじめての ふたりの さくひん だ！"],
       ["They look like little flowers on the hills!", "おかに さいた ちいさな はな みたい！", "Flowers! I love that idea.", "はな！ その かんがえ、だいすき。"],
     ]),
-    T("Now let's switch! You're the one with the problem, and I'm the listener. Oh no, you look upset. Tell me what happened!", "こんどは こうたい！ きみが こまって いる ひとで、ぼくが きく ひと。あれ、おちこんでる みたい。なにが あったか おしえて！", [
+    T("Now let's switch! You're the one with the problem, and I'm the listener. Oh no, you look upset. Tell me what happened!", "こんどは こうたい！ きみが こまって いる ひとで、ぼくが きく ひと。あれ、おちこんでる みたい。なにが あったか はなして！", [
       ["My painting got muddy.", "えが どろだらけに なっちゃったの。", "Oh no! That must be hard.", "そんな！ それは つらいね。"],
       ["I spilled juice on my homework!", "しゅくだいに ジュースを こぼしちゃった！", "Oh no! Sticky homework!", "ええっ！ べたべたの しゅくだい！"],
     ]),
     T("I'm right here, and I'm listening. Feeling any better?", "ぼくは ここに いるよ。ちゃんと きいてる。すこしは らくに なった？", [
-      ["I feel calmer. Thanks for listening.", "おちついて きたよ。きいて くれて ありがとう。", "Anytime. That's what friends are for.", "いつでも どうぞ。ともだち だもん。"],
+      ["I feel calmer. Thanks for listening.", "おちついたよ。きいて くれて ありがとう。", "Anytime. That's what friends are for.", "いつでも どうぞ。ともだち だもん。"],
       ["Yes, a little. You're a good listener.", "うん、すこし。きみは ききじょうず だね。", "Thanks! I didn't interrupt once!", "ありがとう！ いちども さえぎらなかったよ！"],
     ]),
   ], ["Let's switch back! I'm Birimo again. Hey, look at the rainbow! Orange returned to the rainbow!", "また こうたい！ ぼくは また ビリモ。ねえ、にじを みて！ にじに オレンジが もどったよ！"]),
@@ -308,7 +308,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Let's practice passing together after school.", "ほうかごに いっしょに パスの れんしゅうを しよう。", "Great idea! We'll be a great team.", "いい かんがえ！ いい チームに なれるね。"],
     ]),
     T("That sounds good. Feeling better now?", "いいね。すこしは らくに なった？", [
-      ["Better. We're getting there.", "だいぶ ましに なったよ。もう すこしだね。", "Me too. Little by little.", "わたしも。すこしずつ ね。"],
+      ["Better. We're getting there.", "さっきより いいよ。すこしずつね。", "Me too. Little by little.", "わたしも。すこしずつ ね。"],
       ["Yes, much better! Are you OK now?", "うん、ずっと らくに なった！ きみは もう だいじょうぶ？", "Yes! I'm happy we talked.", "うん！ はなせて よかった。"],
     ]),
   ], ["Thanks for saying sorry. Let's play soccer together again tomorrow!", "あやまって くれて ありがとう。あしたも いっしょに サッカー しよう！"]),

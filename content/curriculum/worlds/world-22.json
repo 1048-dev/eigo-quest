@@ -446,7 +446,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko asks nicely, Excuse me. Where can I find picture books? Hoo, hoo! An owl looks down from a high shelf. It's Professor Quill, the librarian!",
-            "subtitleJa": "キコちゃんが ていねいに きく。「すみません。えほんは どこに ありますか？」 ホー、ホー！ たかい たなから ふくろうが みおろす。としょかんいんの クイルはかせ！",
+            "subtitleJa": "キコちゃんが ていねいに きく。「すみません。えほんは どこに ありますか？」 ホー、ホー！ たかい たなから ふくろうが みおろす。としょかんいんの クイルはかせ！ わたし「クイルはかせに きいて みましょう。としょかんいんで、ふくろうなの！」",
             "subtitleEn": "Kiko asks nicely, Excuse me. Where can I find picture books? Hoo, hoo! An owl looks down from a high shelf. It's Professor Quill, the librarian!",
             "gesture": "open_hands",
             "slide": {
@@ -650,7 +650,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "What a start to World 22! You can talk about a library, and you can ask for books. Next, go and talk with Kiko! See you!",
-            "subtitleJa": "ワールド22、すてきな スタート！ としょかんの ようすを はなせるし、ほんの ばしょを きけるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「この としょかんには ほんが 100まんさつ ある。」「どの たなにも ふるい ほんが ある。」「えほんは どこに ありますか？」",
+            "subtitleJa": "ワールド22、すてきな スタート！ としょかんの ようすを はなせるし、ほんの ばしょを きけるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「この としょかんには 100まんさつの ほんが あるよ。」「どの たなにも ふるい ほんが あるね。」「すみません。えほんは どこに ありますか？」",
             "subtitleEn": "What a start to World 22! You can talk about a library, and you can ask for books. Next, go and talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {
@@ -7371,7 +7371,7 @@
           {
             "speaker": "Riko",
             "en": "In the middle, he met a little girl.",
-            "ja": "なかごろで、ちいさな おんなの子に であうの。"
+            "ja": "なかごろで、ちいさな おんなの子に であったの。"
           },
           {
             "speaker": "Birimo",
@@ -7419,7 +7419,7 @@
               "answers": [
                 {
                   "en": "In the middle, he met a little girl.",
-                  "ja": "なかごろで、ドラゴンは ちいさな おんなのこに あったの。",
+                  "ja": "なかごろで、ドラゴンは ちいさな おんなのこに であったの。",
                   "reply": {
                     "en": "A little girl! Her name is Lulu!",
                     "ja": "ちいさな おんなのこ！ なまえは ルル！"
@@ -7427,7 +7427,7 @@
                 },
                 {
                   "en": "In the middle, Ember met a girl named Lulu.",
-                  "ja": "なかごろで、エンバーは ルルって いう おんなのこに あったの。",
+                  "ja": "なかごろで、エンバーは ルルって いう おんなのこに であったの。",
                   "reply": {
                     "en": "Yes! Lulu is so cute!",
                     "ja": "そう！ ルルって すごく かわいいの！"
@@ -7656,7 +7656,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru asks, What happens in the middle? Riko says, In the middle, he met a little girl. Birimo asks, Who is she? Riko says, Her name is Lulu. One day, she got lost in the snow.",
-            "subtitleJa": "ハルくん「なかごろで なにが おこるの？」 リコちゃん「なかごろで、ちいさな おんなの子に であうの。」 ビリモ「その子は だれ？」 リコちゃん「なまえは ルル。ある日、ゆきの なかで まいごに なったの。」",
+            "subtitleJa": "ハルくん「なかごろで なにが おこるの？」 リコちゃん「なかごろで、ちいさな おんなの子に であったの。」 ビリモ「その子は だれ？」 リコちゃん「なまえは ルル。ある日、ゆきの なかで まいごに なったの。」",
             "subtitleEn": "Haru asks, What happens in the middle? Riko says, In the middle, he met a little girl. Birimo asks, Who is she? Riko says, Her name is Lulu. One day, she got lost in the snow.",
             "gesture": "open_hands",
             "slide": {
@@ -8073,7 +8073,7 @@
               "answers": [
                 {
                   "en": "Yes! At the end, they became friends.",
-                  "ja": "うん！ さいごに、ふたりは ともだちに なったね。",
+                  "ja": "うん！ おわりに、ふたりは ともだちに なったね。",
                   "reply": {
                     "en": "Yes! I was so happy!",
                     "ja": "うん！ すごく うれしかった！"
@@ -8105,7 +8105,7 @@
                 },
                 {
                   "en": "Yes, at first. But not at the end!",
-                  "ja": "うん、はじめはね。でも さいごは ちがったよ！",
+                  "ja": "うん、はじめはね。でも おわりには ちがったよ！",
                   "reply": {
                     "en": "Right! They became good friends!",
                     "ja": "そうだね！ なかよしに なったね！"
@@ -8145,7 +8145,7 @@
               "answers": [
                 {
                   "en": "No! The children cheered.",
-                  "ja": "ううん！ こどもたちが よろこんで さけんだの。",
+                  "ja": "ううん！ こどもたちが かんせいを あげたの。",
                   "reply": {
                     "en": "Hooray for Ember!",
                     "ja": "エンバー、ばんざい！"

@@ -738,5 +738,5 @@ export const WORLD_37: LessonRolePlay[] = [
       ["Look! A purple flower! There's a note with it!", "みて！ むらさきの はな！ てがみが ついてる！", "It says, “Come to the Highlands of the Heart!”", "「こころの こうげんへ おいで」って かいて あるわ！"],
       ["Look! A purple flower!", "みて！ むらさきの はな！", "So pretty! And there's a little note on it!", "きれい！ それに ちいさな てがみが ついてる！"],
     ]),
-  ], ["It says, “Come to the Highlands of the Heart!” That's the green hills from the round window! A new story is waiting for us there!", "「こころの こうげんへ おいで」って かいて ある！ まるい まどから みえた みどりの おかね！ そこで あたらしい おはなしが まって いるわ！"]),
+  ], ["It says, “Come to the Highlands of the Heart!” That's the green hills from the round window! A new story is waiting for us there!", "「こころの こうげんへ おいで」って かいて ある！ まるい まどから みえた みどりの おかだわ！ そこで あたらしい おはなしが まって いるわ！"]),
 ];

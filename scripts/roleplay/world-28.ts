@@ -88,7 +88,7 @@ export const WORLD_28: LessonRolePlay[] = [
       ["That's interesting! We do it differently.", "おもしろいね！ わたしたちは ちがう やりかたを するよ。", "Differently? Oh, tell me more!", "ちがう やりかた？ もっと おしえて！"],
     ]),
     T("How do you eat rice in Japan?", "にほんでは ごはんを どう やって たべるの？", [
-      ["That's interesting! We do it differently. We use chopsticks.", "おもしろいね！ わたしたちは ちがう やりかた。おはしを つかうよ。", "Chopsticks? They look so hard!", "おはし？ すごく むずかしそう！"],
+      ["That's interesting! We do it differently. We use chopsticks.", "おもしろいね！ わたしたちは ちがう やりかたを するよ。おはしを つかうよ。", "Chopsticks? They look so hard!", "おはし？ すごく むずかしそう！"],
       ["We use chopsticks. Here, try them!", "おはしを つかうよ。ほら、つかって みて！", "Thanks! Oh no, they look so hard!", "ありがとう！ わあ、すごく むずかしそう！"],
     ]),
     T("Let me try. Oops! My rice fell!", "やって みるね。あっ！ ごはんが おちちゃった！", [
@@ -308,13 +308,13 @@ export const WORLD_28: LessonRolePlay[] = [
   ], ["Thanks for sharing your school lunch with me!", "きゅうしょくを わけて くれて ありがとう！"]),
 
   L(823, "kiko", [
-    T("Let's pretend I'm Aino. Moi! I think snow is the best. Snowball fights are so fun! Do you agree?", "わたしが アイノって ことに しよう。モイ！ ゆきが いちばんだと おもう。ゆきがっせんは とても たのしいの！ そう おもう？", [
+    T("Let's pretend I'm Aino. Moi! I think snow is the best. Snowball fights are so fun! Do you agree?", "わたしが アイノって ことに しよう。モイ！ ゆきが いちばんだと おもう。ゆきがっせんは とても たのしいの！ さんせい？", [
       ["Yes, I agree. Snowball fights are fun!", "うん、さんせい。ゆきがっせんは たのしい！", "Hooray! Let's have a snowball fight!", "やったー！ ゆきがっせん しよう！"],
       ["I'm not sure. I like the sea more.", "どうかな。うみの ほうが すき。", "The sea? That's OK!", "うみ？ それでも いいよ！"],
     ]),
     T("Now you tell me your opinion. Then ask me!", "こんどは きみの いけんを いって。それから わたしに きいて！", [
-      ["I think summer is fun. Do you agree?", "なつは たのしいと おもう。そう おもう？", "I see your point, but I love snow!", "いいたい ことは わかるけど、わたしは ゆきが だいすき！"],
-      ["I think the sea is better than the snow. Do you agree?", "ゆきより うみの ほうが いいと おもう。そう おもう？", "I'm not sure. I like winter more!", "どうかな。わたしは ふゆの ほうが すき！"],
+      ["I think summer is fun. Do you agree?", "なつは たのしいと おもう。さんせい？", "I see your point, but I love snow!", "いいたい ことは わかるけど、わたしは ゆきが だいすき！"],
+      ["I think the sea is better than the snow. Do you agree?", "ゆきより うみの ほうが いいと おもう。さんせい？", "I'm not sure. I like winter more!", "どうかな。わたしは ふゆの ほうが すき！"],
     ]),
     T("Listen. Haru says, “The sea is better! Swimming is so much fun!” What do you say?", "きいて。ハルが「うみの ほうが いい！ およぐのは とても たのしい！」って。きみは なんて いう？", [
       ["Yes, I agree. Swimming is fun!", "うん、さんせい。およぐのは たのしい！", "Haru will be happy!", "ハルが よろこぶね！"],

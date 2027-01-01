@@ -559,24 +559,24 @@ export const WORLD_34: LessonRolePlay[] = [
 
   L(1014, "riko", [
     T("Let's pretend I work at the ticket office. Hello! Welcome to the City Museum! How many tickets would you like?", "わたしは チケット うりばの はくぶつかんの スタッフって ことに しよう。こんにちは！ シティ・ミュージアムへ ようこそ！ チケットは なんまい ですか？", [
-      ["One adult and four children, please. Is there a family discount?", "おとな 1まいと こども 4まい おねがいします。かぞくの わりびきは ありますか？", "Yes, there is. A family ticket is thirty dollars.", "はい、あります。かぞく チケットは 30ドル です。"],
-      ["One adult and four children, please.", "おとな 1まいと こども 4まい おねがいします。", "OK! We have a family ticket. It's thirty dollars.", "はい！ かぞく チケットが ありますよ。30ドル です。"],
+      ["One adult and four children, please. Is there a family discount?", "おとな 1まいと こども 4まい おねがいします。ファミリー わりびきは ありますか？", "Yes, there is. A family ticket is thirty dollars.", "はい、あります。ファミリー チケットは 30ドル です。"],
+      ["One adult and four children, please.", "おとな 1まいと こども 4まい おねがいします。", "OK! We have a family ticket. It's thirty dollars.", "はい！ ファミリー チケットが ありますよ。30ドル です。"],
     ]),
-    T("Is a family ticket OK for you?", "かぞく チケットで よろしい ですか？", [
+    T("Is a family ticket OK for you?", "ファミリー チケットで よろしい ですか？", [
       ["Yes, please! Here's thirty dollars.", "はい、おねがいします！ 30ドル です。", "Thank you! Here are your tickets.", "ありがとう ございます！ チケットを どうぞ。"],
       ["Yes! Here you are.", "はい！ どうぞ。", "Thank you! Here are your tickets. Have fun!", "ありがとう ございます！ チケットを どうぞ。たのしんで ください！"],
     ]),
     T("Do you have any questions?", "なにか しつもんは ありますか？", [
-      ["Yes. Where can we see the dinosaur?", "はい。きょうりゅうは どこで みられますか？", "It's in the Science Center, on the second floor.", "2かいの かがくセンター です。"],
+      ["Yes. Where can we see the dinosaur?", "はい。きょうりゅうは どこで みられますか？", "It's in the Science Center, on the second floor.", "2かいの サイエンス・センター です。"],
       ["Yes! Where can we see the paintings?", "はい！ えは どこで みられますか？", "They're in the Art Room, on the first floor.", "1かいの びじゅつの へや です。"],
     ]),
-    T("Now let's switch! You're the museum staff, and I'm a visitor. One adult and four children, please. Is there a family discount?", "こんどは こうたい！ きみが はくぶつかんの スタッフで、わたしが おきゃくさん。おとな 1まいと こども 4まい おねがいします。かぞくの わりびきは ありますか？", [
-      ["Yes, there is. A family ticket is thirty dollars.", "はい、あります。かぞく チケットは 30ドル です。", "Thirty dollars? That's perfect for us!", "30ドル？ わたしたちに ぴったり！"],
-      ["Yes, there is. A family ticket is thirty dollars. Have fun!", "はい、あります。かぞく チケットは 30ドル です。たのしんで ください！", "Thank you! We will!", "ありがとう！ たのしみます！"],
+    T("Now let's switch! You're the museum staff, and I'm a visitor. One adult and four children, please. Is there a family discount?", "こんどは こうたい！ きみが はくぶつかんの スタッフで、わたしが おきゃくさん。おとな 1まいと こども 4まい おねがいします。ファミリー わりびきは ありますか？", [
+      ["Yes, there is. A family ticket is thirty dollars.", "はい、あります。ファミリー チケットは 30ドル です。", "Thirty dollars? That's perfect for us!", "30ドル？ わたしたちに ぴったり！"],
+      ["Yes, there is. A family ticket is thirty dollars. Have fun!", "はい、あります。ファミリー チケットは 30ドル です。たのしんで ください！", "Thank you! We will!", "ありがとう！ たのしみます！"],
     ]),
     T("Thank you! Where can we see the dinosaur?", "ありがとう！ きょうりゅうは どこで みられますか？", [
-      ["It's in the Science Center, on the second floor.", "2かいの かがくセンター です。", "The second floor! Let's go!", "2かい ですね！ いこう！"],
-      ["It's in the Science Center, on the second floor. Enjoy!", "2かいの かがくセンター です。たのしんで ください！", "Thank you! I can't wait to see it!", "ありがとう！ みるのが まちきれない！"],
+      ["It's in the Science Center, on the second floor.", "2かいの サイエンス・センター です。", "The second floor! Let's go!", "2かい ですね！ いこう！"],
+      ["It's in the Science Center, on the second floor. Enjoy!", "2かいの サイエンス・センター です。たのしんで ください！", "Thank you! I can't wait to see it!", "ありがとう！ みるのが まちきれない！"],
     ]),
   ], ["Let's go see the dinosaur! Second floor, here we come!", "きょうりゅうを みに いこう！ 2かいへ しゅっぱつ！"]),
 

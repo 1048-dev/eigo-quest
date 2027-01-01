@@ -14768,10 +14768,10 @@
               "answers": [
                 {
                   "en": "One adult and four children, please. Is there a family discount?",
-                  "ja": "おとな 1まいと こども 4まい おねがいします。かぞくの わりびきは ありますか？",
+                  "ja": "おとな 1まいと こども 4まい おねがいします。ファミリー わりびきは ありますか？",
                   "reply": {
                     "en": "Yes, there is. A family ticket is thirty dollars.",
-                    "ja": "はい、あります。かぞく チケットは 30ドル です。"
+                    "ja": "はい、あります。ファミリー チケットは 30ドル です。"
                   }
                 },
                 {
@@ -14779,7 +14779,7 @@
                   "ja": "おとな 1まいと こども 4まい おねがいします。",
                   "reply": {
                     "en": "OK! We have a family ticket. It's thirty dollars.",
-                    "ja": "はい！ かぞく チケットが ありますよ。30ドル です。"
+                    "ja": "はい！ ファミリー チケットが ありますよ。30ドル です。"
                   }
                 }
               ]
@@ -14787,7 +14787,7 @@
             {
               "partner": {
                 "en": "Is a family ticket OK for you?",
-                "ja": "かぞく チケットで よろしい ですか？"
+                "ja": "ファミリー チケットで よろしい ですか？"
               },
               "answers": [
                 {
@@ -14819,7 +14819,7 @@
                   "ja": "はい。きょうりゅうは どこで みられますか？",
                   "reply": {
                     "en": "It's in the Science Center, on the second floor.",
-                    "ja": "2かいの かがくセンター です。"
+                    "ja": "2かいの サイエンス・センター です。"
                   }
                 },
                 {
@@ -14835,12 +14835,12 @@
             {
               "partner": {
                 "en": "Now let's switch! You're the museum staff, and I'm a visitor. One adult and four children, please. Is there a family discount?",
-                "ja": "こんどは こうたい！ きみが はくぶつかんの スタッフで、わたしが おきゃくさん。おとな 1まいと こども 4まい おねがいします。かぞくの わりびきは ありますか？"
+                "ja": "こんどは こうたい！ きみが はくぶつかんの スタッフで、わたしが おきゃくさん。おとな 1まいと こども 4まい おねがいします。ファミリー わりびきは ありますか？"
               },
               "answers": [
                 {
                   "en": "Yes, there is. A family ticket is thirty dollars.",
-                  "ja": "はい、あります。かぞく チケットは 30ドル です。",
+                  "ja": "はい、あります。ファミリー チケットは 30ドル です。",
                   "reply": {
                     "en": "Thirty dollars? That's perfect for us!",
                     "ja": "30ドル？ わたしたちに ぴったり！"
@@ -14848,7 +14848,7 @@
                 },
                 {
                   "en": "Yes, there is. A family ticket is thirty dollars. Have fun!",
-                  "ja": "はい、あります。かぞく チケットは 30ドル です。たのしんで ください！",
+                  "ja": "はい、あります。ファミリー チケットは 30ドル です。たのしんで ください！",
                   "reply": {
                     "en": "Thank you! We will!",
                     "ja": "ありがとう！ たのしみます！"
@@ -14864,7 +14864,7 @@
               "answers": [
                 {
                   "en": "It's in the Science Center, on the second floor.",
-                  "ja": "2かいの かがくセンター です。",
+                  "ja": "2かいの サイエンス・センター です。",
                   "reply": {
                     "en": "The second floor! Let's go!",
                     "ja": "2かい ですね！ いこう！"
@@ -14872,7 +14872,7 @@
                 },
                 {
                   "en": "It's in the Science Center, on the second floor. Enjoy!",
-                  "ja": "2かいの かがくセンター です。たのしんで ください！",
+                  "ja": "2かいの サイエンス・センター です。たのしんで ください！",
                   "reply": {
                     "en": "Thank you! I can't wait to see it!",
                     "ja": "ありがとう！ みるのが まちきれない！"
@@ -14916,7 +14916,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Buy tickets for our group. One adult and four children, please. Is there a family discount?",
-            "subtitleJa": "きょうの ゴール。グループの チケットを かおう。「おとな 1まいと こども 4まい ください。ファミリー わりびきは ありますか？」 きょうの 文「きょうりゅうは どこで 見られますか？ ― サイエンスセンターの 2かいです。」",
+            "subtitleJa": "きょうの ゴール。グループの チケットを かおう。「おとな 1まいと こども 4まい ください。ファミリー わりびきは ありますか？」 きょうの 文「きょうりゅうは どこで 見られますか？ ― 2かいの サイエンス・センターに あります。」",
             "subtitleEn": "Today's goal. Buy tickets for our group. One adult and four children, please. Is there a family discount?",
             "gesture": "point",
             "slide": {
@@ -15217,7 +15217,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Fantastic! You can buy tickets for a group, ask about a discount, and ask where to see things. Next, go and talk with Riko! See you!",
-            "subtitleJa": "さいこう！ グループの チケットを かって、わりびきを たずねて、どこで 見られるかも きけるね。このあと リコちゃんと おはなし してね！ バイバイ！ きょうの 文「おとな 1人と 子ども 4人、おねがい します。かぞく わりびきは ありますか？」「きょうりゅうは どこで 見られますか？ ― サイエンス・センターの 2かいです。」",
+            "subtitleJa": "さいこう！ グループの チケットを かって、わりびきを たずねて、どこで 見られるかも きけるね。このあと リコちゃんと おはなし してね！ バイバイ！ きょうの 文「おとな 1まいと こども 4まい ください。ファミリー わりびきは ありますか？」「きょうりゅうは どこで 見られますか？ ― 2かいの サイエンス・センターに あります。」",
             "subtitleEn": "Fantastic! You can buy tickets for a group, ask about a discount, and ask where to see things. Next, go and talk with Riko! See you!",
             "gesture": "clap",
             "slide": {

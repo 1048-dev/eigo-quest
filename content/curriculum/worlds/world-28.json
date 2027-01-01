@@ -2092,7 +2092,7 @@
           {
             "speaker": "Birimo",
             "en": "Chopsticks? Can you show me, too? Oops! My rice fell!",
-            "ja": "おはし？ ぼくにも おしえて！ あっ！ ごはんが おちちゃった！"
+            "ja": "おはし？ ぼくにも やって みせて くれる？ あっ！ ごはんが おちちゃった！"
           },
           {
             "speaker": "Riko",
@@ -2149,7 +2149,7 @@
               "answers": [
                 {
                   "en": "That's interesting! We do it differently. We use chopsticks.",
-                  "ja": "おもしろいね！ わたしたちは ちがう やりかた。おはしを つかうよ。",
+                  "ja": "おもしろいね！ わたしたちは ちがう やりかたを するよ。おはしを つかうよ。",
                   "reply": {
                     "en": "Chopsticks? They look so hard!",
                     "ja": "おはし？ すごく むずかしそう！"
@@ -2377,7 +2377,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Mateo tries chopsticks. Oops! My rice fell! Riko says kindly, Let's try it your way, Mateo! Hands are easy! I say, There are many good ways to eat.",
-            "subtitleJa": "マテオが おはしに チャレンジ。「あっ！ ごはんが おちちゃった！」 リコちゃんが やさしく「マテオの やりかたで やって みよう！ てなら かんたん！」 わたし「たべかたには いい やりかたが たくさん あるのね。」 きょうの 文「わたしにも やって みせて くれる？」",
+            "subtitleJa": "マテオが おはしに チャレンジ。「あっ！ ごはんが おちちゃった！」 リコちゃんが やさしく「マテオの やりかたで やって みよう！ てなら かんたん！」 わたし「すてきね。たべかたには いい やりかたが たくさん あるのね。」 マテオ「おはし？ ぼくにも やって みせて くれる？」",
             "subtitleEn": "Mateo tries chopsticks. Oops! My rice fell! Riko says kindly, Let's try it your way, Mateo! Hands are easy! I say, There are many good ways to eat.",
             "gesture": "open_hands",
             "slide": {
@@ -7995,7 +7995,7 @@
             {
               "partner": {
                 "en": "Let's pretend I'm Aino. Moi! I think snow is the best. Snowball fights are so fun! Do you agree?",
-                "ja": "わたしが アイノって ことに しよう。モイ！ ゆきが いちばんだと おもう。ゆきがっせんは とても たのしいの！ そう おもう？"
+                "ja": "わたしが アイノって ことに しよう。モイ！ ゆきが いちばんだと おもう。ゆきがっせんは とても たのしいの！ さんせい？"
               },
               "answers": [
                 {
@@ -8024,7 +8024,7 @@
               "answers": [
                 {
                   "en": "I think summer is fun. Do you agree?",
-                  "ja": "なつは たのしいと おもう。そう おもう？",
+                  "ja": "なつは たのしいと おもう。さんせい？",
                   "reply": {
                     "en": "I see your point, but I love snow!",
                     "ja": "いいたい ことは わかるけど、わたしは ゆきが だいすき！"
@@ -8032,7 +8032,7 @@
                 },
                 {
                   "en": "I think the sea is better than the snow. Do you agree?",
-                  "ja": "ゆきより うみの ほうが いいと おもう。そう おもう？",
+                  "ja": "ゆきより うみの ほうが いいと おもう。さんせい？",
                   "reply": {
                     "en": "I'm not sure. I like winter more!",
                     "ja": "どうかな。わたしは ふゆの ほうが すき！"
@@ -8439,7 +8439,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz time! Your friend likes summer. You like winter. Which answer is kind? A, No! Summer is bad! B, I see your point, but I like winter better. Think!",
-            "subtitleJa": "クイズ！ ともだちは なつが すき。あなたは ふゆが すき。やさしい こたえは どっち？ A、No! Summer is bad! B、I see your point, but I like winter better。かんがえて！",
+            "subtitleJa": "クイズ！ ともだちは なつが すき。あなたは ふゆが すき。やさしい こたえは どっち？ A「いや！ なつなんて だめ！」 B「いいたい ことは わかるけど、わたしは ふゆの ほうが すき。」かんがえて！",
             "subtitleEn": "Quiz time! Your friend likes summer. You like winter. Which answer is kind? A, No! Summer is bad! B, I see your point, but I like winter better. Think!",
             "gesture": "think",
             "slide": {
@@ -8456,7 +8456,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! I see your point, but I like winter better. Different, but kind. Beautiful!",
-            "subtitleJa": "こたえは B！「いいたい ことは わかるよ。でも、わたしは ふゆの ほうが すき。」 ちがう いけんでも やさしい。すてき！",
+            "subtitleJa": "こたえは B！「いいたい ことは わかるけど、わたしは ふゆの ほうが すき。」 ちがう いけんでも やさしい。すてき！",
             "subtitleEn": "It's B! I see your point, but I like winter better. Different, but kind. Beautiful!",
             "gesture": "clap",
             "slide": {
@@ -8471,7 +8471,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Fantastic! You can ask, Do you agree? You can say, Yes, I agree. And you can disagree kindly. Next, go and talk with Kiko! See you!",
-            "subtitleJa": "すばらしい！「さんせい？」と きけるね。「うん、さんせい。」と いえるね。ちがう いけんも やさしく いえるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「うん、さんせい。 ― わたしも！」「どうかな。いいたい ことは わかるけど、ぼくは ふゆの ほうが すき。」",
+            "subtitleJa": "すばらしい！「さんせい？」と きけるね。「うん、さんせい。」と いえるね。ちがう いけんも やさしく いえるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「うん、さんせい。 ― わたしも！」「どうかな。いいたい ことは わかるけど、わたしは ふゆの ほうが すき。」",
             "subtitleEn": "Fantastic! You can ask, Do you agree? You can say, Yes, I agree. And you can disagree kindly. Next, go and talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {

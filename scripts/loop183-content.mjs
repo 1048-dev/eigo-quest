@@ -200,7 +200,7 @@ export const OPS_GRADE4 = [
   [781,"teacher.segments.19.slide.items",null,["Can we put our hands in the water?"]],
   [788,"teacher.segments.19.say",null,"It's A! Washing your hands is important. Washing, with ing. Did you hear it, class?"],
   [788,"teacher.segments.19.subtitleEn",null,"It's A! Washing your hands is important. Washing, with ing. Did you hear it, class?"],
-  [788,"teacher.segments.19.subtitleJa",null,"こたえは A！「手を あらう ことは 大切です。」 ing の ついた washing。よく きけたかな、みんな？"],
+  [788,"teacher.segments.19.subtitleJa",null,"こたえは A！「てを あらうのは だいじだよ。」 ing の ついた washing。よく きけたかな、みんな？"],
   [788,"teacher.segments.19.slide.items",null,["Washing your hands is important."]],
   [789,"teacher.segments.19.say",null,"It's A! Rest your eyes. Look far away. Take a break, too. Smart choice!"],
   [789,"teacher.segments.19.subtitleEn",null,"It's A! Rest your eyes. Look far away. Take a break, too. Smart choice!"],

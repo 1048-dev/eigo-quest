@@ -287,8 +287,8 @@ export const WORLD_22: LessonRolePlay[] = [
 
   L(642, "riko", [
     T("Let's read the middle of The Shy Dragon! What happened in the middle?", "『はずかしがりの ドラゴン』の なかごろを よもう！ なかごろで なにが おこったの？", [
-      ["In the middle, he met a little girl.", "なかごろで、ドラゴンは ちいさな おんなのこに あったの。", "A little girl! Her name is Lulu!", "ちいさな おんなのこ！ なまえは ルル！"],
-      ["In the middle, Ember met a girl named Lulu.", "なかごろで、エンバーは ルルって いう おんなのこに あったの。", "Yes! Lulu is so cute!", "そう！ ルルって すごく かわいいの！"],
+      ["In the middle, he met a little girl.", "なかごろで、ドラゴンは ちいさな おんなのこに であったの。", "A little girl! Her name is Lulu!", "ちいさな おんなのこ！ なまえは ルル！"],
+      ["In the middle, Ember met a girl named Lulu.", "なかごろで、エンバーは ルルって いう おんなのこに であったの。", "Yes! Lulu is so cute!", "そう！ ルルって すごく かわいいの！"],
     ]),
     T("What happened to Lulu?", "ルルは どう なったの？", [
       ["One day, she got lost in the snow.", "あるひ、ゆきの なかで まいごに なったの。", "In the snow? She must be so cold!", "ゆきの なかで？ すごく さむい だろうね！"],
@@ -311,19 +311,19 @@ export const WORLD_22: LessonRolePlay[] = [
 
   L(643, "kiko", [
     T("I finished The Shy Dragon! Did you finish it, too?", "『はずかしがりの ドラゴン』、よみおわったよ！ きみも よみおわった？", [
-      ["Yes! At the end, they became friends.", "うん！ さいごに、ふたりは ともだちに なったね。", "Yes! I was so happy!", "うん！ すごく うれしかった！"],
+      ["Yes! At the end, they became friends.", "うん！ おわりに、ふたりは ともだちに なったね。", "Yes! I was so happy!", "うん！ すごく うれしかった！"],
       ["Yes! I finished it last night!", "うん！ きのうの よるに よみおわったよ！", "Great! Now we can talk about it!", "よかった！ これで いっしょに はなせるね！"],
     ]),
     T("Was Lulu scared of Ember?", "ルルは エンバーが こわかったの？", [
       ["A little. But finally, she liked him!", "ちょっとね。でも さいごには すきに なったの！", "Yes! Lulu has a big heart!", "うん！ ルルって こころが ひろいね！"],
-      ["Yes, at first. But not at the end!", "うん、はじめはね。でも さいごは ちがったよ！", "Right! They became good friends!", "そうだね！ なかよしに なったね！"],
+      ["Yes, at first. But not at the end!", "うん、はじめはね。でも おわりには ちがったよ！", "Right! They became good friends!", "そうだね！ なかよしに なったね！"],
     ]),
     T("How did Lulu get home?", "ルルは どうやって いえに かえったの？", [
       ["Finally, Ember took Lulu home on his back.", "さいごに、エンバーが ルルを せなかに のせて つれて かえったの。", "On his back! So fun!", "せなかに のって！ たのしそう！"],
       ["Ember flew her home!", "エンバーが とんで つれて かえったの！", "Yes! Flying on a dragon!", "そう！ ドラゴンに のって そらを とぶの！"],
     ]),
     T("Did the villagers run away?", "むらの ひとたちは にげたの？", [
-      ["No! The children cheered.", "ううん！ こどもたちが よろこんで さけんだの。", "Hooray for Ember!", "エンバー、ばんざい！"],
+      ["No! The children cheered.", "ううん！ こどもたちが かんせいを あげたの。", "Hooray for Ember!", "エンバー、ばんざい！"],
       ["No. Everyone was happy!", "ううん。みんな よろこんだの！", "Right! Nobody was scared!", "そう！ だれも こわがらなかったね！"],
     ]),
     T("What did you think of the ending?", "おわりかたは どう おもった？", [

@@ -144,10 +144,10 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Maybe food, because one third of food is wasted.", "たぶん たべもの かな。たべものの 3ぶんの 1が むだに なって いる から。", "Good point. That number surprised me, too.", "いい ところに きが ついたね。その かずには ぼくも びっくり したよ。"],
     ]),
     T("Wait, look! The first lantern is glowing! What's happening?", "まって、みて！ 1つめの ランタンが ひかって いる！ なにが おきて いるの？", [
-      ["The Lantern of Knowing lit up!", "しる ことの ランタンが ともったんだ！", "Yes! You know so much more about our world now.", "そう！ きみは せかいの ことを もっと たくさん しったんだね。"],
+      ["The Lantern of Knowing lit up!", "しる ランタンが ともったんだ！", "Yes! You know so much more about our world now.", "そう！ きみは せかいの ことを もっと たくさん しったんだね。"],
       ["We did it! The first lantern is shining!", "やった！ 1つめの ランタンが かがやいて いる！", "Well done! Five more lanterns to go.", "よく できたね！ ランタンは あと 5つ だよ。"],
     ]),
-  ], ["The Lantern of Knowing is shining! Let's keep learning about our world together!", "しる ことの ランタンが かがやいて いるよ！ これからも いっしょに せかいの ことを まなぼう！"]),
+  ], ["The Lantern of Knowing is shining! Let's keep learning about our world together!", "しる ランタンが かがやいて いるよ！ これからも いっしょに せかいの ことを まなぼう！"]),
 
   L(1146, "riko", [
     T("Let's pretend I'm Tiago's uncle. Welcome to my carrot field! Look at this one. It has two legs! What do you think of it?", "わたしは ティアゴの おじさんって ことに しよう。わたしの にんじんばたけへ ようこそ！ これを みて。あしが 2ほん あるんだ！ どう おもう？", [

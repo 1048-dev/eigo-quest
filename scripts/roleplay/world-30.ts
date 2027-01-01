@@ -465,7 +465,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["The AI Helper made a mistake!", "AIヘルパーが まちがえたんだ！", "Oh no! Silly AI Helper!", "あらら！ おっちょこちょいな AIヘルパー！"],
     ]),
     T("So, can we still use AI?", "それでも、AIは つかって いいの かな？", [
-      ["AI can help us, but we should check the answers.", "AIは やくに たつけど、こたえは たしかめた ほうが いいよ。", "That's right! Check, check, check!", "そのとおり！ たしかめる、たしかめる！"],
+      ["AI can help us, but we should check the answers.", "AIは たすけて くれるけど、こたえは たしかめた ほうが いいよ。", "That's right! Check, check, check!", "そのとおり！ たしかめる、たしかめる！"],
       ["Yes, but we should look at books, too.", "うん、でも ほんも みた ほうが いいね。", "Yes! Books are very helpful.", "うん！ ほんは とても やくに たつね。"],
     ]),
     T("For example, how can we check an answer?", "たとえば、どう やって こたえを たしかめる？", [

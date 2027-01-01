@@ -94,7 +94,7 @@ export const OPS = [
   ...A(822, 18, "It's A! In my opinion, school lunch is great. So polite. Wonderful!",
     "こたえは A！「わたしの いけんでは、きゅうしょくは すばらしいと おもう。」 in my opinion で とても ていねい。すばらしい！", null),
   ...A(823, 19, "It's B! I see your point, but I like winter better. Different, but kind. Beautiful!",
-    "こたえは B！「いいたい ことは わかるよ。でも、わたしは ふゆの ほうが すき。」 ちがう いけんでも やさしい。すてき！",
+    "こたえは B！「いいたい ことは わかるけど、わたしは ふゆの ほうが すき。」 ちがう いけんでも やさしい。すてき！",
     ["I see your point, but I like winter better."]),
   ...A(826, 19, "It's A! Sorry, could you say that again? Ask kindly. Super!",
     "こたえは A！「ごめんね、もう いちど いって くれる？」 やさしく きこう。すごい！", null),

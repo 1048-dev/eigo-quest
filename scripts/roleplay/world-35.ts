@@ -296,7 +296,7 @@ export const WORLD_35: LessonRolePlay[] = [
 
   L(1033, "haru", [
     T("Let's pretend I'm Priya. Let's talk about chores! What are you responsible for at home?", "ぼくは プリヤって ことに しよう。おてつだいの はなしを しよう！ きみは いえで なんの かかり？", [
-      ["I'm responsible for washing the dishes.", "わたしは おさらあらいの かかり。", "Washing the dishes! That's a big help.", "おさらあらい！ すごく たすかるね。"],
+      ["I'm responsible for washing the dishes.", "わたしは おさらを あらう かかり。", "Washing the dishes! That's a big help.", "おさらあらい！ すごく たすかるね。"],
       ["I'm responsible for folding the laundry.", "わたしは せんたくものを たたむ かかり。", "Folding the laundry! You must be good at it.", "せんたくものを たたむ！ きっと じょうず なんだね。"],
       ["I'm responsible for 〇〇.", "わたしは 〇〇 の かかり。", "That's an important job!", "たいせつな しごと だね！"],
     ]),
@@ -309,7 +309,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Priya, what are you responsible for at home?", "プリヤ、あなたは いえで なんの かかり？", "I feed the fish every day!", "まいにち さかなに えさを あげて いるよ！"],
     ]),
     T("Some people say children should help at home every day. What do you think?", "こどもは まいにち いえの おてつだいを するべきだと いう ひとも いるよ。きみは どう おもう？", [
-      ["I partly agree. Small jobs are enough on busy days.", "ぶぶんてきには さんせい。いそがしい ひは ちいさな しごとで じゅうぶん。", "Small jobs on busy days. That's fair.", "いそがしい ひは ちいさな しごと。こうへい だね。"],
+      ["I partly agree. Small jobs are enough on busy days.", "いちぶは さんせい。いそがしい ひは ちいさな しごとで じゅうぶん。", "Small jobs on busy days. That's fair.", "いそがしい ひは ちいさな しごと。こうへい だね。"],
       ["I agree. A family is a team, so everyone should help.", "さんせい。かぞくは チーム だから、みんなで てつだうべき だよ。", "Teamwork at home! Good thinking.", "いえでも チームワーク！ よく かんがえたね。"],
     ]),
     T("Now let's switch! You're Priya, and I'm a council member. Ask me a question!", "こんどは こうたい！ きみが プリヤで、ぼくが ぎかいの メンバー。しつもん して！", [
