@@ -49,7 +49,7 @@ export const OPS = [
   [1163,"teacher.segments.15.subtitleJa",null,"「どの 学校にも わけあい だなを おく ことを 提案します。食べものの むだを へらすのに 役立ちます。」"],
   [1164,"teacher.segments.14.subtitleJa","いい 点ですね。」","いい 点ですね。でも、だれかが たなの せわを する ひつようが あります。」"],
   [1184,"teacher.segments.16.subtitleJa",null,"「ええと。いい しつもんですね。わたしなら イルカを えらぶと 思います。」"],
-  [1187,"teacher.segments.16.subtitleJa",null,"「大きく なったら なにを したい？ ― 大学で うみの どうぶつを べんきょう したい。」"],
+  [1187,"teacher.segments.16.subtitleJa",null,"「大きく なったら なにを したい？ ― 大学で 海の 生きものを 研究したいな。」"],
   [1189,"teacher.segments.16.subtitleJa",null,"「いまも まいしゅうまつ およいでる？ ほんものの サンゴしょうは 見た？」"],
   [1195,"teacher.segments.16.subtitleJa",null,"「ほしに かえるの？ ― ううん。ぼくの いえは、友だちが いる ところ なんだ！」"],
   [1197,"teacher.segments.16.subtitleJa",null,"「物語は どう おわるの？ ― まだ おわって いないよ！」"],
