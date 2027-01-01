@@ -346,7 +346,7 @@ export const OPS = [
   [395,"teacher.segments.8.subtitleJa","ない ときは some！","ない ときは some！ たとえば「たまごが いくつかと、りんごが 2こ いるね。」 ビリモ「トマト、よし！ パン、よし！ ぼくたちの かち！」"],
   [400,"teacher.segments.1.subtitleJa"," are they?」。"," are they?」。 きょうの ぶん「はい、どうぞ！」"],
   [409,"teacher.segments.20.subtitleJa","はなし してね。またね！","はなし してね。またね！ さいごに「からい？」"],
-  [421,"teacher.segments.8.subtitleJa","s を わすれないでね。","s を わすれないでね。 たとえば「くさが うごいて いる。」"],
+  [421,"teacher.segments.8.subtitleJa","s を わすれないでね。","s を わすれないでね。 たとえば「くさが ゆれて いる。」"],
   [440,"teacher.segments.8.subtitleJa","と おもう」。かんたん！","と おもう」。かんたん！ たとえば「女の子が かさを もって いる。」"],
   [444,"teacher.segments.8.subtitleJa","むく なってくる こと。","むく なってくる こと。 たとえば「つきが おかの うえに のぼってくる。」「ねむく なってきた。おやすみなさい！」"],
   [452,"teacher.segments.8.subtitleJa"," fun? と きこう。"," fun? と きこう。 たとえば「きのうは なにを したの？」"],
