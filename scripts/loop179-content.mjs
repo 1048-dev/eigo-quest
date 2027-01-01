@@ -73,7 +73,7 @@ export const OPS = [
   B(930, 19, ["the 21st century", "the two thousands"]),
   // 3. 6年の こたえ: 黒板に こたえは あるのに 先生が いわない（声 あり）
   ...A(1004, 18, "It's A! Could you recommend a good restaurant? Opening a restaurant is a very big job! Excellent!",
-    "こたえは A！「いい レストランを おしえて もらえますか？」 レストランを ひらくのは とっても 大きな しごとだね！ さいこう！", null),
+    "こたえは A！「いい レストランを おすすめ して もらえますか？」 レストランを ひらくのは とっても 大きな しごとだね！ さいこう！", null),
   ...A(1012, 19, "It's A! Could we have the check, please? The check comes at the end of the meal. Super job!",
     "こたえは A！「おかんじょうを おねがい できますか？」 おかんじょうは しょくじの さいごに たのむよ。よく できました！", null),
   ...A(1042, 19, "It's A! I suggest that we bring our own bottles. It shares an idea for everyone. B just tells us a number. Great job!",

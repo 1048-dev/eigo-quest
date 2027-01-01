@@ -176,7 +176,7 @@ export const OPS_GRADE4 = [
   [729,"teacher.segments.19.slide.items",null,["It's definitely Mr. Mole's boot!"]],
   [754,"teacher.segments.19.say",null,"It's A! I'm good at roaring. Can I try? Good at, then ing. You're so good at quizzes!"],
   [754,"teacher.segments.19.subtitleEn",null,"It's A! I'm good at roaring. Can I try? Good at, then ing. You're so good at quizzes!"],
-  [754,"teacher.segments.19.subtitleJa",null,"こたえは A！「ほえるのが とくいです。やって いいですか？」 good at の あとは ing。クイズが とっても とくいだね！"],
+  [754,"teacher.segments.19.subtitleJa",null,"こたえは A！「ほえるのが とくいです。やって みても いいですか？」 good at の あとは ing。クイズが とっても とくいだね！"],
   [754,"teacher.segments.19.slide.items",null,["I'm good at roaring. Can I try?"]],
   [774,"teacher.segments.18.say",null,"It's B! The princess opened the gate. Add E D for the past. What a storyteller!"],
   [774,"teacher.segments.18.subtitleEn",null,"It's B! The princess opened the gate. Add E D for the past. What a storyteller!"],
