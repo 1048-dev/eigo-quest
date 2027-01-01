@@ -42,7 +42,7 @@ const SE = (n, i, from, to) => [n, `teacher.segments.${i}.subtitleEn`, from, to]
 /** [lesson, path, from, to]  from が null なら まるごと かえる */
 export const OPS = [
   // 1. 6年の こたえ: 先生が こたえの 文を いう（声 あり）
-  ...A(1006, 18, "It's A! It's big and blue. Look like asks about color and size. Great!", "こたえは A！「大きくて 青いです。」 look like は いろや 大きさを きいて いるんだね。すごい！", ["It's big and blue."]),
+  ...A(1006, 18, "It's A! It's big and blue. Look like asks about color and size. Great!", "こたえは A！「大きくて あおいです。」 look like は いろや 大きさを きいて いるんだね。すごい！", ["It's big and blue."]),
   ...A(1010, 18, "It's A! Thank you for finding my passport. Add, That's very kind of you. Wonderful!", "こたえは A！「パスポートを 見つけて くれて ありがとう。」 That's very kind of you も つけよう。すばらしい！", ["Thank you for finding my passport."]),
   ...A(1016, 19, "It's A! Dear Front Desk. A polite email starts with Dear. Super writing!", "こたえは A！「フロントの みなさまへ。」 ていねいな メールは Dear で はじまるよ。じょうずに かけたね！", ["Dear Front Desk."]),
   ...A(1027, 19, "It's B! How about taking turns? How about, plus ing. Wonderful!", "こたえは B！「こうたいで やるのは どう？」 How about の あとは ing。すばらしい！", ["How about taking turns?"]),
