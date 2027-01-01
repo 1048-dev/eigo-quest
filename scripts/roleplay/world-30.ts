@@ -235,7 +235,7 @@ export const WORLD_30: LessonRolePlay[] = [
   L(880, "birimo", [
     T("Let's pretend I'm Nova. Beep! Welcome to the Future Job Fair! Look at all these posters. Which one do you like?", "ぼくが ノバの つもりね。ピッ！ みらいの しごとフェアへ ようこそ！ ポスターが いっぱい あるよ。どれが すき？", [
       ["I like the ocean cleaner poster!", "うみを きれいに する ひとの ポスターが すき！", "Me too! A clean sea is so important.", "ぼくも！ きれいな うみって とても たいせつ。"],
-      ["I like the space farmer poster!", "うちゅうで やさいを そだてる ひとの ポスターが すき！", "Ooh! Farming in space! Beep!", "わあ！ うちゅうで のうぎょう！ ピッ！"],
+      ["I like the space farmer poster!", "うちゅうの のうかの ポスターが すき！", "Ooh! Farming in space! Beep!", "わあ！ うちゅうで のうぎょう！ ピッ！"],
     ]),
     T("In the future, there will be new jobs. What kind of jobs will there be?", "みらいには あたらしい しごとが できるよ。どんな しごとが あると おもう？", [
       ["In the future, there will be people who take care of robots.", "みらいには ロボットの せわを する ひとが いると おもう。", "Yes! Robots will need doctors, too!", "うん！ ロボットにも おいしゃさんが ひつように なるね！"],
@@ -252,7 +252,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["What's your dream job?", "ゆめの しごとは なに？", "A robot doctor! I want to help my robot friends!", "ロボットの おいしゃさん！ ロボットの ともだちを たすけたいんだ！"],
     ]),
     T("Now you tell me. What do you want to be?", "こんどは きみの ばん。なにに なりたい？", [
-      ["I want to be a space farmer because I like plants.", "しょくぶつが すきだから、うちゅうで やさいを そだてる ひとに なりたい。", "A space farmer! You can grow food on the moon!", "うちゅうの のうか！ つきで たべものを そだてられるね！"],
+      ["I want to be a space farmer because I like plants.", "しょくぶつが すきだから、うちゅうの のうかに なりたい。", "A space farmer! You can grow food on the moon!", "うちゅうの のうか！ つきで たべものを そだてられるね！"],
       ["I want to be an ocean cleaner. I want a clean sea.", "うみを きれいに する ひとに なりたい。きれいな うみが いいな。", "What a dream! The fish will be so happy.", "すてきな ゆめ！ さかなたちが とても よろこぶね。"],
       ["I want to be 〇〇 because it's exciting.", "わくわく するから、〇〇 に なりたい。", "That's a wonderful dream!", "すてきな ゆめ だね！"],
     ]),

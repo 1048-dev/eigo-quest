@@ -591,8 +591,8 @@ export const WORLD_25: LessonRolePlay[] = [
       ["First, we found wet footprints near the box.", "まず、はこの ちかくで ぬれた あしあとを みつけた。", "Wet footprints! They had three toes.", "ぬれた あしあと！ ゆびが 3ぼん だったね。"],
     ]),
     T("What did we find next?", "つぎに なにを みつけた？", [
-      ["Then, we found a blue feather.", "それから、あおい はねを みつけた。", "Yes! It was next to the glass box.", "うん！ ガラスの はこの よこに あったね。"],
-      ["Then, we found a blue feather by the glass box.", "それから、ガラスの はこの そばで あおい はねを みつけた。", "Yes! That was a big clue.", "うん！ おおきな てがかり だったね。"],
+      ["Then, we found a blue feather.", "つぎに、あおい はねを みつけた。", "Yes! It was next to the glass box.", "うん！ ガラスの はこの よこに あったね。"],
+      ["Then, we found a blue feather by the glass box.", "つぎに、ガラスの はこの そばで あおい はねを みつけた。", "Yes! That was a big clue.", "うん！ おおきな てがかり だったね。"],
     ]),
     T("Pip has blue feathers. Was it Pip?", "ピップは はねが あおいよ。ピップ だったの？", [
       ["No. It can't be Pip. He was singing by the waterfall.", "ちがう。ピップの はずが ない。たきの そばで うたってたもん。", "Right!", "そのとおり！"],
@@ -607,8 +607,8 @@ export const WORLD_25: LessonRolePlay[] = [
       ["It's the lamp light! It makes black look blue.", "ランプの ひかりの せい だよ！ くろが あおく みえるの。", "Yes! Mystery solved.", "そう！ なぞが とけた。"],
     ]),
     T("Everyone is listening. Say the report one more time!", "みんなが きいてるよ。もう いちど はっぴょうして！", [
-      ["First, we found wet footprints. Then, we found a blue feather.", "まず、ぬれた あしあとを みつけた。それから、あおい はねを みつけた。", "And so, the thief was the crow! The audience is clapping!", "だから、どろぼうは カラス！ みんなが はくしゅ してるよ！"],
-      ["First, wet footprints. Then, a blue feather. So, the thief was the crow.", "まず、ぬれた あしあと。それから、あおい はね。だから、どろぼうは カラス。", "The audience is clapping!", "みんなが はくしゅ してるよ！"],
+      ["First, we found wet footprints. Then, we found a blue feather.", "まず、ぬれた あしあとを みつけた。つぎに、あおい はねを みつけた。", "And so, the thief was the crow! The audience is clapping!", "だから、どろぼうは カラス！ みんなが はくしゅ してるよ！"],
+      ["First, wet footprints. Then, a blue feather. So, the thief was the crow.", "まず、ぬれた あしあと。つぎに、あおい はね。だから、どろぼうは カラス。", "The audience is clapping!", "みんなが はくしゅ してるよ！"],
     ]),
   ], ["Clear and easy to follow. That's how detectives explain!", "わかりやすくて ききやすい。たんていは そうやって せつめい するんだね！"]),
 

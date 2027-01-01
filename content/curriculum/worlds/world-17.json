@@ -317,7 +317,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Talk about plans. We're going to see the stars tonight. よていは going to. When you already made a plan, use going to.",
-            "subtitleJa": "きょうの ゴール。よていを はなそう。We're going to see the stars tonight。よていは going to。もう きまって いる よていには going to を つかうよ。",
+            "subtitleJa": "きょうの ゴール。よていを はなそう。We're going to see the stars tonight.（こんや、ほしを みる よていです。） よていは going to。もう きまって いる よていには going to を つかうよ。",
             "subtitleEn": "Today's goal. Talk about plans. We're going to see the stars tonight. When you already made a plan, use going to.",
             "gesture": "point",
             "slide": {
@@ -621,7 +621,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Fantastic work! You can talk about plans with We're going to and I'm going to. Next, talk with Riko! リコちゃん と おはなし してね. See you under the stars!",
-            "subtitleJa": "すばらしかったよ！ We're going to や I'm going to で よていが いえるね。このあと リコちゃんと おはなし してね。ほしぞらの したで またね！ きょうの 文「こんや、ほしを みに いくよ。」",
+            "subtitleJa": "すばらしかったよ！ We're going to や I'm going to で よていが いえるね。このあと リコちゃんと おはなし してね。ほしぞらの したで またね！ きょうの 文「こんや、ほしを みる よていだよ。」",
             "subtitleEn": "Fantastic work! You can talk about plans with We're going to and I'm going to. Next, talk with Riko! See you under the stars!",
             "gesture": "clap",
             "slide": {
@@ -2764,7 +2764,7 @@
                 },
                 {
                   "en": "Then, I'm going to go to the roof.",
-                  "ja": "それから、おくじょうに いくよ。",
+                  "ja": "それから、やねの うえに いくよ。",
                   "reply": {
                     "en": "Yes! The sky is so big there!",
                     "ja": "うん！ そこは そらが すごく ひろいよ！"
@@ -2788,7 +2788,7 @@
                 },
                 {
                   "en": "After that, I'm going to drink hot cocoa.",
-                  "ja": "その あと、あたたかい ココアを のむよ。",
+                  "ja": "その あと、ホットココアを のむよ。",
                   "reply": {
                     "en": "Yum! Hot and sweet!",
                     "ja": "おいしそう！ あつくて あまい！"
@@ -2880,7 +2880,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Tell a plan in order. First, we're going to eat. Then, we're going to watch the stars. じゅんばんに いうよ.",
-            "subtitleJa": "きょうの ゴール。けいかくを じゅんばんに いおう。First, we're going to eat。Then, we're going to watch the stars。じゅんばんに いうよ。 たとえば「さいごに、ねる よていです。」",
+            "subtitleJa": "きょうの ゴール。けいかくを じゅんばんに いおう。First, we're going to eat.（まず、たべます。） Then, we're going to watch the stars.（それから、ほしを みます。） じゅんばんに いうよ。 たとえば「さいごに、ねます。」",
             "subtitleEn": "Today's goal. Tell a plan in order. First, we're going to eat. Then, we're going to watch the stars.",
             "gesture": "point",
             "slide": {
@@ -3187,7 +3187,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! Finally, we're going to go to bed. Sweet dreams, and great job!",
-            "subtitleJa": "こたえは B！ Finally, we're going to go to bed。いい ゆめを。よく できました！",
+            "subtitleJa": "こたえは B！ Finally, we're going to go to bed.（さいごに、ねます。） いい ゆめを。よく できました！",
             "subtitleEn": "It's B! Finally, we're going to go to bed. Sweet dreams, and great job!",
             "gesture": "clap",
             "slide": {
@@ -4161,7 +4161,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Give a weather report. It will be sunny tomorrow. It will rain in the afternoon. will の あとは もとの かたち. No S!",
-            "subtitleJa": "きょうの ゴール。てんきよほうを しよう。It will be sunny tomorrow。It will rain in the afternoon。will の あとは もとの かたち。s は つけないよ！",
+            "subtitleJa": "きょうの ゴール。てんきよほうを しよう。It will be sunny tomorrow.（あしたは はれるでしょう。） It will rain in the afternoon.（ごごは あめが ふるでしょう。） will の あとは もとの かたち。s は つけないよ！",
             "subtitleEn": "Today's goal. Give a weather report. It will be sunny tomorrow. It will rain in the afternoon. No S!",
             "gesture": "point",
             "slide": {
@@ -4467,7 +4467,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! It will rain in the afternoon. After will, no S. You're ready for TV!",
-            "subtitleJa": "こたえは B！「ごごは 雨が ふるでしょう。」 will の あとは s なし。テレビに でられるね！",
+            "subtitleJa": "こたえは B！「ごごは あめが ふるでしょう。」 will の あとは s なし。テレビに でられるね！",
             "subtitleEn": "It's B! It will rain in the afternoon. After will, no S. You're ready for TV!",
             "gesture": "clap",
             "slide": {
@@ -4482,7 +4482,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Bravo, reporters! You can say It will be sunny and It will rain. Next, talk with Haru! ハルくん と おはなし してね. See you, rain or shine!",
-            "subtitleJa": "ブラボー、キャスターの みんな！ It will be sunny や It will rain が いえるね。このあと ハルくんと おはなし してね。はれでも あめでも、またね！ きょうの 文「あしたは はれるよ。」「ごごは あめが ふるよ。」「かさを わすれないでね！」",
+            "subtitleJa": "ブラボー、キャスターの みんな！ It will be sunny や It will rain が いえるね。このあと ハルくんと おはなし してね。はれでも あめでも、またね！ きょうの 文「あしたは はれるでしょう。」「ごごは あめが ふるでしょう。」「かさを わすれないでね！」",
             "subtitleEn": "Bravo, reporters! You can say It will be sunny and It will rain. Next, talk with Haru! See you, rain or shine!",
             "gesture": "clap",
             "slide": {

@@ -188,7 +188,7 @@ export const OPS_GRADE4 = [
   [775,"teacher.segments.18.slide.items",null,["Thank you! You were great, too."]],
   [776,"teacher.segments.18.say",null,"It's A! Next time, we should speak more slowly. Like a turtle. Smart thinking!"],
   [776,"teacher.segments.18.subtitleEn",null,"It's A! Next time, we should speak more slowly. Like a turtle. Smart thinking!"],
-  [776,"teacher.segments.18.subtitleJa",null,"こたえは A！「つぎは もっと ゆっくり 話そう。」 カメ みたいに。かしこいね！"],
+  [776,"teacher.segments.18.subtitleJa",null,"こたえは A！「つぎは もっと ゆっくり はなした ほうが いいね。」 カメ みたいに。かしこいね！"],
   [776,"teacher.segments.18.slide.items",null,["Next time, we should speak more slowly."]],
   [780,"teacher.segments.18.say",null,"It's A! Thank you for watching our play! Break a leg is before the show. After it, say thank you. Bravo!"],
   [780,"teacher.segments.18.subtitleEn",null,"It's A! Thank you for watching our play! Break a leg is before the show. After it, say thank you. Bravo!"],

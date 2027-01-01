@@ -36,7 +36,7 @@ const SE = (n, i, from, to) => [n, `teacher.segments.${i}.subtitleEn`, from, to]
 /** [lesson, path, from, to]  from が null なら まるごと かえる */
 export const OPS = [
   // 1. 3年の こたえ: 先生が こたえの 文を いう（L401〜507 の 31・声 あり。L474 は say に 日本語が まざって いた）
-  ...A(401, 19, "It's B! There are carrots. Lots of carrots, so we say are. Did you get it, soup detective?", "こたえは B！「にんじんが あります。」 たくさん あるから are。あたったかな、スープ たんていさん？", ["There are carrots."]),
+  ...A(401, 19, "It's B! There are carrots. Lots of carrots, so we say are. Did you get it, soup detective?", "こたえは B！「にんじんが はいっています。」 たくさん あるから are。あたったかな、スープ たんていさん？", ["There are carrots."]),
   ...A(402, 19, "It's A! First, cut the carrots. The action word comes right after First. You're a super chef!", "こたえは A！「さいしょに、にんじんを きります。」 First の すぐ あとに うごきの ことば。スーパー シェフだね！", ["First, cut the carrots."]),
   ...A(408, 19, "It's A! Does this cake have eggs in it? Asking is smart and safe. Great job!", "こたえは A！「この ケーキに たまごは 入って いますか？」 きくのは かしこくて あんぜん。よく できました！", ["Does this cake have eggs in it?"]),
   ...A(411, 18, "It's B! People in Italy eat a lot of pasta. People means many, so eat has no S. You're a world food expert!", "こたえは B！「イタリアの 人は パスタを たくさん たべます。」 people は おおぜい だから、eat に s は つかないよ。せかいの たべもの はかせ だね！", ["People in Italy eat a lot of pasta."]),
@@ -60,7 +60,7 @@ export const OPS = [
   ...A(474, 19, "It's B! My best day was my birthday. That day is over, so we say was. Fantastic!", "こたえは B！「いちばんの 日は たんじょうびでした。」 その 日は もう おわったから was。おみごと！", ["My best day was my birthday."]),
   ...A(478, 18, "It's B! Last Sunday, I went to the library. Sunday is over, so go becomes went. Excellent diary writer!", "こたえは B！「この前の 日ようび、としょかんに 行きました。」 もう おわったから、go は went に なるよ。すばらしい にっきの かきて！", ["Last Sunday, I went to the library."]),
   ...A(482, 18, "It's A! I'm going to read a book. For a what question, answer with your plan. Perfect catch!", "こたえは A！「本を よむ つもりです。」 what の しつもんには、yes や no じゃ なくて よていで こたえるよ。ナイスキャッチ！", ["I'm going to read a book."]),
-  ...A(487, 19, "It's B! It will rain in the afternoon. After will, no S. You're ready for TV!", "こたえは B！「ごごは 雨が ふるでしょう。」 will の あとは s なし。テレビに でられるね！", ["It will rain in the afternoon."]),
+  ...A(487, 19, "It's B! It will rain in the afternoon. After will, no S. You're ready for TV!", "こたえは B！「ごごは あめが ふるでしょう。」 will の あとは s なし。テレビに でられるね！", ["It will rain in the afternoon."]),
   ...A(489, 19, "It's A! I'll open the door. You decide right now, so say I'll. Next week is way too late! You're a hero!", "こたえは A！「ドアを あけるね。」 いま きめた ことだから I'll。らいしゅうじゃ おそすぎるね！ あなたは ヒーロー！", ["I'll open the door."]),
   ...A(490, 19, "It's B! That's all for today's weather. Action starts the show, and That's all ends it. What a pro!", "こたえは B！「きょうの てんきは いじょうです。」 action で はじまって、That's all で おわるよ。まるで プロ！", ["That's all for today's weather."]),
   ...A(491, 19, "It's B! The moon goes around the Earth. A fact is always true, so we say goes. You're a real space scientist!", "こたえは B！「月は ちきゅうの まわりを まわります。」 じじつは いつも ほんとう だから goes。ほんものの うちゅう はかせ だね！", ["The moon goes around the Earth."]),

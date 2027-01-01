@@ -115,11 +115,11 @@ export const WORLD_17: LessonRolePlay[] = [
     ]),
     T("And then?", "それから？", [
       ["Then, I'm going to put on my jacket.", "それから、ジャケットを きるよ。", "Good idea! It's cool at night.", "いい かんがえ！ よるは すずしいもんね。"],
-      ["Then, I'm going to go to the roof.", "それから、おくじょうに いくよ。", "Yes! The sky is so big there!", "うん！ そこは そらが すごく ひろいよ！"],
+      ["Then, I'm going to go to the roof.", "それから、やねの うえに いくよ。", "Yes! The sky is so big there!", "うん！ そこは そらが すごく ひろいよ！"],
     ]),
     T("What about after that?", "その あとは？", [
       ["After that, I'm going to watch the stars.", "その あと、ほしを みるよ。", "Wonderful! So many stars!", "すてき！ ほしが いっぱい！"],
-      ["After that, I'm going to drink hot cocoa.", "その あと、あたたかい ココアを のむよ。", "Yum! Hot and sweet!", "おいしそう！ あつくて あまい！"],
+      ["After that, I'm going to drink hot cocoa.", "その あと、ホットココアを のむよ。", "Yum! Hot and sweet!", "おいしそう！ あつくて あまい！"],
     ]),
     T("And finally?", "そして さいごは？", [
       ["Finally, I'm going to go to bed.", "さいごに、ねるよ。", "Yes! Sleep is important!", "そう！ ねるのは だいじ！"],
