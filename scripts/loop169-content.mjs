@@ -79,7 +79,7 @@ export const OPS = [
   [450, "teacher.segments.18.subtitleJa", "こたえは B！ ふたり", "こたえは B！ リコと キコが おどって いる。ふたり"],
   B(450, 18, ["Riko and Kiko are dancing."]),
   ...sayEn(1075, 20, "It's A! Fair and friendly.", "It's A! You first, and then you. Fair and friendly."),
-  [1075, "teacher.segments.20.subtitleJa", "こたえは A！ こうへいで", "こたえは A！「さきに きみ、その あとで きみ」。こうへいで"],
+  [1075, "teacher.segments.20.subtitleJa", "こたえは A！ こうへいで", "こたえは A！「あなたが さき、つぎは あなた。」こうへいで"],
   B(1075, 20, ["You first, and then you."]),
   // 6. Your turn の 黒板が 先生の いう れいぶんと ちがう
   B(85, 17, ["I like ～ and ～."]),
