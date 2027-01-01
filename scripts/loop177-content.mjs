@@ -79,7 +79,7 @@ export const OPS = [
   // 6. L333: Is he…? の すぐ あとに「ちがう ときは No, I'm not.」（テストで きく まちがいを おしえて いた）
   S(333, 8, "say", "Here's the point. Are you ready? Yes, I am. No, I'm not. Is he your brother? Yes, he is. No, he isn't. きかれた ことばで こたえるよ。"),
   S(333, 8, "subtitleEn", "Here's the point. Are you ready? Yes, I am. No, I'm not. Is he your brother? Yes, he is. No, he isn't."),
-  S(333, 8, "subtitleJa", "ポイント。Are you…? には I am / I'm not で こたえる。Is he…? には he is / he isn't で こたえる。きかれた ことばで こたえるよ。"),
+  S(333, 8, "subtitleJa", "ポイント。Are you…? には I am / I'm not で こたえる。Is he…? には he is / he isn't で こたえる。きかれた ことばで こたえるよ。 たとえば「うん、そうだよ。かれは せが たかいよ。」"),
   [247, "tpr.3.action", null, "ちずの うえの ほうを ゆびさす まね"],
   // 9. L247: Point north. Up, up!（きたは そら では ない）
   S(247, 12, "say", "Uh-oh, thunder! Hide from the storm. Crouch down! あたまを かかえて、しゃがんで！ Now, point north. On a map, north is up!"),
