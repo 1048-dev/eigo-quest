@@ -2834,15 +2834,15 @@
               "answers": [
                 {
                   "en": "Japan is where four plates meet, so it has many volcanoes.",
-                  "ja": "にほんは 4つの プレートが あつまる ところ なので、かざんが たくさん あります。",
+                  "ja": "にほんは 4つの プレートが であう ところ だから、かざんが たくさん あります。",
                   "reply": {
                     "en": "Four plates meet there? I didn't know that!",
-                    "ja": "4つの プレートが あつまるの？ しらなかった！"
+                    "ja": "4つの プレートが であうの？ しらなかった！"
                   }
                 },
                 {
                   "en": "Japan is where four plates meet, so it has many volcanoes and hot springs.",
-                  "ja": "にほんは 4つの プレートが あつまる ところ なので、かざんや おんせんが たくさん あります。",
+                  "ja": "にほんは 4つの プレートが であう ところ だから、かざんや おんせんが たくさん あります。",
                   "reply": {
                     "en": "Hot springs, too! Plates are so important.",
                     "ja": "おんせんも！ プレートって とても だいじ なんだね。"
@@ -3212,7 +3212,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! As fast as your fingernails grow. Very, very slowly. Only a few centimeters a year. Bravo!",
-            "subtitleJa": "こたえは B！ つめが のびる くらいの はやさ。とっても ゆっくり。1ねんに ほんの すうセンチ だけ。ブラボー！ さいごに「プレートは どれくらいの はやさで うごくの？ ― つめが のびる くらいの はやさだよ。」",
+            "subtitleJa": "こたえは B！ つめが のびる くらいの はやさ。とっても ゆっくり。1ねんに ほんの すうセンチ だけ。ブラボー！ きょうの 文「プレートは どの くらいの はやさで うごくの？ ― つめが のびる くらいの はやさだよ。」",
             "subtitleEn": "It's B! As fast as your fingernails grow. Very, very slowly. Only a few centimeters a year. Bravo!",
             "gesture": "clap",
             "slide": {
@@ -3227,7 +3227,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "What a show! You can talk about plates, layers, and volcanoes, and one lantern window is shining. Next, go and talk with Haru! See you!",
-            "subtitleJa": "すばらしい はっぴょうかい！ プレートや そうや かざんの ことを はなせるし、ランタンの まどが 1つ ひかったね。このあと ハルくんと おはなし してね！ またね！ きょうの 文「ちかくは ゆっくり うごいて いる。」「プレートは どれくらいの はやさで うごくの？ ― つめが のびる くらいの はやさだよ。」「日本は 4つの プレートが であう ところ だから、かざんが たくさん ある。」",
+            "subtitleJa": "すばらしい はっぴょうかい！ プレートや そうや かざんの ことを はなせるし、ランタンの まどが 1つ ひかったね。このあと ハルくんと おはなし してね！ またね！ きょうの 文「ちきゅうの『ちかく』は ゆっくり うごいて いるんだ。」「プレートは どの くらいの はやさで うごくの？ ― つめが のびる くらいの はやさだよ。」「日本は 4つの プレートが であう ところ だから、かざんが たくさん あるんだ。」",
             "subtitleEn": "What a show! You can talk about plates, layers, and volcanoes, and one lantern window is shining. Next, go and talk with Haru! See you!",
             "gesture": "clap",
             "slide": {
@@ -5984,7 +5984,7 @@
                   "ja": "うん！ じゅんび できたよ！",
                   "reply": {
                     "en": "Wonderful! Put your hand on the buzzer!",
-                    "ja": "すばらしい！ はやおし ボタンに てを おいて！"
+                    "ja": "すばらしい！ ブザーに てを おいて！"
                   }
                 },
                 {
@@ -5992,7 +5992,7 @@
                   "ja": "うん！ やろう！",
                   "reply": {
                     "en": "OK! Put your hand on the buzzer!",
-                    "ja": "よし！ はやおし ボタンに てを おいて！"
+                    "ja": "よし！ ブザーに てを おいて！"
                   }
                 }
               ]
@@ -6161,7 +6161,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Ask and answer safety questions. What should you do during a typhoon? You should stay inside.",
-            "subtitleJa": "きょうの ゴール。あんぜんの しつもんを して、こたえよう。「たいふうの とき、どう すれば いい？」「いえの なかに いよう。」 きょうの 文「いえの なかに いて、まどから はなれよう。」",
+            "subtitleJa": "きょうの ゴール。あんぜんの しつもんを して、こたえよう。「たいふうの とき、どう すれば いい？」「いえの なかに いよう。」 きょうの 文「いえの なかに いて、まどから はなれて いよう。」",
             "subtitleEn": "Today's goal. Ask and answer safety questions. What should you do during a typhoon? You should stay inside.",
             "gesture": "point",
             "slide": {
@@ -6477,7 +6477,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "What a quiz! You can ask and answer safety questions, and two lantern windows are shining. Next, go and talk with Riko! See you!",
-            "subtitleJa": "すばらしい クイズ たいかい！ あんぜんの しつもんを して こたえられるし、ランタンの まどが 2つ ひかったね。このあと リコちゃんと おはなし してね！ バイバイ！ きょうの 文「台風の とき、どう したら いい？」「いえの 中に いて、まどから はなれて いよう。」",
+            "subtitleJa": "すばらしい クイズ たいかい！ あんぜんの しつもんを して こたえられるし、ランタンの まどが 2つ ひかったね。このあと リコちゃんと おはなし してね！ バイバイ！ きょうの 文「たいふうの とき、どう すれば いい？」「いえの なかに いて、まどから はなれて いよう。」",
             "subtitleEn": "What a quiz! You can ask and answer safety questions, and two lantern windows are shining. Next, go and talk with Riko! See you!",
             "gesture": "clap",
             "slide": {

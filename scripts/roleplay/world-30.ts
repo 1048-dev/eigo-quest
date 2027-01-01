@@ -513,7 +513,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["Will there be flying cars everywhere in 2050?", "2050ねんには とぶ くるまが どこにでも あるの？", "Maybe! Let's think together.", "そうかも！ いっしょに かんがえよう。"],
     ]),
     T("Now you tell me. How will people live in 2050?", "じゃあ きみが おしえて。2050ねんに ひとは どんな くらしを して いるかな？", [
-      ["In 2050, people will probably live longer.", "2050ねんには、ひとは たぶん いまより ながいき して いるよ。", "Ooh! Interesting!", "わあ！ おもしろい！"],
+      ["In 2050, people will probably live longer.", "2050ねんには、ひとは たぶん もっと ながいき するよ。", "Ooh! Interesting!", "わあ！ おもしろい！"],
       ["In 2050, people will probably have robot friends.", "2050ねんには、ひとは たぶん ロボットの ともだちが いるよ。", "Robot friends? Like me! Beep!", "ロボットの ともだち？ わたし みたいに！ ピッ！"],
     ]),
     T("Why do you think so?", "どうして そう おもうの？", [

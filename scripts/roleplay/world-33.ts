@@ -119,8 +119,8 @@ export const WORLD_33: LessonRolePlay[] = [
       ["Look at your hands. About as fast as your fingernails grow.", "てを みて ください。つめが のびるのと おなじ くらいの はやさ です。", "My fingernails? Wow, that's very slow!", "ぼくの つめ？ わあ、とても ゆっくり だね！"],
     ]),
     T("And what about Japan?", "それで、にほんは どう なの？", [
-      ["Japan is where four plates meet, so it has many volcanoes.", "にほんは 4つの プレートが あつまる ところ なので、かざんが たくさん あります。", "Four plates meet there? I didn't know that!", "4つの プレートが あつまるの？ しらなかった！"],
-      ["Japan is where four plates meet, so it has many volcanoes and hot springs.", "にほんは 4つの プレートが あつまる ところ なので、かざんや おんせんが たくさん あります。", "Hot springs, too! Plates are so important.", "おんせんも！ プレートって とても だいじ なんだね。"],
+      ["Japan is where four plates meet, so it has many volcanoes.", "にほんは 4つの プレートが であう ところ だから、かざんが たくさん あります。", "Four plates meet there? I didn't know that!", "4つの プレートが であうの？ しらなかった！"],
+      ["Japan is where four plates meet, so it has many volcanoes and hot springs.", "にほんは 4つの プレートが であう ところ だから、かざんや おんせんが たくさん あります。", "Hot springs, too! Plates are so important.", "おんせんも！ プレートって とても だいじ なんだね。"],
     ]),
     T("Let's switch back! I'm Dr. Mori again. What a great presentation! How do you want to end it?", "もとに もどろう！ ぼくは また モリ はかせ。すてきな はっぴょう だったね！ さいごは どう しめくくる？", [
       ["Thank you for listening!", "きいて くれて ありがとう！", "Clap, clap! Look, the first window of the Safety Lantern is shining!", "パチパチ！ みて、セーフティ・ランタンの 1つめの まどが ひかってる！"],
@@ -223,8 +223,8 @@ export const WORLD_33: LessonRolePlay[] = [
 
   L(970, "riko", [
     T("Let's pretend I'm Dr. Mori. Welcome to the Disaster Science Quiz! Are you ready?", "わたしは モリ はかせって ことに しよう。ぼうさい サイエンス クイズへ ようこそ！ じゅんびは いい？", [
-      ["Yes! I'm ready!", "うん！ じゅんび できたよ！", "Wonderful! Put your hand on the buzzer!", "すばらしい！ はやおし ボタンに てを おいて！"],
-      ["Yes! Let's play!", "うん！ やろう！", "OK! Put your hand on the buzzer!", "よし！ はやおし ボタンに てを おいて！"],
+      ["Yes! I'm ready!", "うん！ じゅんび できたよ！", "Wonderful! Put your hand on the buzzer!", "すばらしい！ ブザーに てを おいて！"],
+      ["Yes! Let's play!", "うん！ やろう！", "OK! Put your hand on the buzzer!", "よし！ ブザーに てを おいて！"],
     ]),
     T("Question one! What should you do during a typhoon?", "だい 1もん！ たいふうの ときは どう すれば いい？", [
       ["Beep! You should stay inside and keep away from windows.", "ピッ！ いえの なかに いて、まどから はなれて いた ほうが いいです。", "Correct! One point!", "せいかい！ 1てん！"],

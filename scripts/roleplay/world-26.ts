@@ -19,16 +19,16 @@ export const WORLD_26: LessonRolePlay[] = [
       ["I can hear a small echo. It's very soft.", "ちいさな こだまが きこえる。とても ちいさい こえ。", "Yes. It was much louder before.", "そう。まえは もっと おおきかったんだよ。"],
     ]),
     T("The echoes are sleepy these days. Oh, the show begins in five minutes! Ask me about the seats!", "さいきん こだまが ねむそう なんだ。あ、あと 5ふんで ショーが はじまるよ！ せきの こと きいて みて！", [
-      ["Where do we sit?", "どこに すわれば いいの？", "Good question! The front seats are the best.", "いい しつもん！ まえの せきが いちばん いいよ。"],
+      ["Where do we sit?", "どこに すわるの？", "Good question! The front seats are the best.", "いい しつもん！ まえの せきが いちばん いいよ。"],
       ["Excuse me. Can we sit anywhere?", "すみません。どこに すわっても いいの？", "Yes! But the front seats are the best.", "うん！ でも まえの せきが いちばん いいよ。"],
     ]),
     T("Now let's switch! You're Mr. Hoot, and I'm a visitor. Hello! Is this the theater?", "こんどは こうたい しよう！ きみが フートさんで、わたしは おきゃくさん。こんにちは！ ここが げきじょうですか？", [
       ["Yes! Welcome to the theater! The show starts soon.", "はい！ げきじょうへ ようこそ！ もうすぐ ショーが はじまります。", "Oh, how exciting! I can't wait!", "わあ、わくわく する！ まちきれない！"],
       ["Yes, it is! Please come in.", "はい、そうです！ どうぞ はいって ください。", "Thank you! Wow, it's so big inside!", "ありがとう！ わあ、なかは すごく ひろい！"],
     ]),
-    T("Excuse me. Where do we sit?", "すみません。どこに すわれば いいですか？", [
-      ["Sit in the front row. It's close to the stage.", "まえの れつに すわって ください。ぶたいに ちかいですよ。", "Thanks! I can see the whole stage from here!", "ありがとう！ ここから ぶたいが ぜんぶ みえる！"],
-      ["Sit in the front row, please. The seats are soft!", "まえの れつに すわって ください。せきが ふかふか ですよ！", "Thanks! Oh, they really are soft!", "ありがとう！ わあ、ほんとに ふかふか！"],
+    T("Excuse me. Where do we sit?", "すみません。どこに すわるんですか？", [
+      ["Sit in the front row. It's close to the stage.", "いちばん まえの れつに すわって ください。ぶたいに ちかいですよ。", "Thanks! I can see the whole stage from here!", "ありがとう！ ここから ぶたいが ぜんぶ みえる！"],
+      ["Sit in the front row, please. The seats are soft!", "いちばん まえの れつに すわって ください。せきが ふかふか ですよ！", "Thanks! Oh, they really are soft!", "ありがとう！ わあ、ほんとに ふかふか！"],
     ]),
   ], ["Let's switch back! I'm Mr. Hoot again. Enjoy the show!", "やくを もどそう！ わたしは また フートさん。ショーを たのしんでね！"]),
 

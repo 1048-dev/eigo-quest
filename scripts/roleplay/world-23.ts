@@ -555,8 +555,8 @@ export const WORLD_23: LessonRolePlay[] = [
   ], ["I can't wait to see the butterfly!", "チョウを みるのが まちきれない！"]),
 
   L(684, "birimo", [
-    T("Let's look at our notes on the two bean plants. How was the plant by the window?", "2つの まめの しょくぶつの メモを みよう。まどの そばの しょくぶつは どう だった？", [
-      ["It was green and strong.", "みどりで げんき だったよ。", "Green and strong! Like me!", "みどりで げんき！ ぼくみたい！"],
+    T("Let's look at our notes on the two bean plants. How was the plant by the window?", "2つの まめの しょくぶつの きろくを みて みよう。まどの そばの しょくぶつは どう だった？", [
+      ["It was green and strong.", "みどりで じょうぶ だったよ。", "Green and strong! Like me!", "みどりで じょうぶ！ ぼくみたい！"],
       ["The plant by the window had big green leaves.", "まどの そばの しょくぶつは みどりの おおきな はっぱが あったよ。", "Big green leaves! So healthy!", "みどりの おおきな はっぱ！ げんきだね！"],
     ]),
     T("And the plant in the shade?", "じゃあ、ひかげの しょくぶつは？", [

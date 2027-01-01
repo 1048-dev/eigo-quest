@@ -290,12 +290,12 @@ export const WORLD_29: LessonRolePlay[] = [
       ["OK! Let's hear from everyone, one by one.", "うん！ みんなの いけんを ひとりずつ きこう。", "One by one! That's fair.", "ひとりずつ！ それなら こうへい だね。"],
     ]),
     T("What do you say next, chair?", "しかいさん、つぎは なんて いう？", [
-      ["Who wants to go first?", "だれから いきますか？", "Gus is waving his wing! He thinks fish sandwiches are the best.", "ガスが はねを ふってる！ さかなの サンドイッチが いちばんだって。"],
-      ["Who wants to go first? Raise your hand!", "だれから いきますか？ てを あげて！", "Gus raised his wing first! He wants fish sandwiches.", "ガスが さいしょに はねを あげた！ さかなの サンドイッチが いいって。"],
+      ["Who wants to go first?", "だれから はなしたい？", "Gus is waving his wing! He thinks fish sandwiches are the best.", "ガスが はねを ふってる！ さかなの サンドイッチが いちばんだって。"],
+      ["Who wants to go first? Raise your hand!", "だれから はなしたい？ てを あげて！", "Gus raised his wing first! He wants fish sandwiches.", "ガスが さいしょに はねを あげた！ さかなの サンドイッチが いいって。"],
     ]),
     T("Now Gale wants to talk. What do you say?", "こんどは ゲイルが はなしたいって。なんて いう？", [
-      ["Thank you, Gus. Next, Gale, please.", "ガス、ありがとう。つぎは ゲイル、どうぞ。", "Gale says rice balls are better because they're easy to carry.", "ゲイルは はこびやすいから おにぎりの ほうが いいって。"],
-      ["Thank you, Gus. Next, Gale, please. Go ahead!", "ガス、ありがとう。つぎは ゲイル、どうぞ。はなして！", "Gale thinks rice balls are better. They're easy to carry!", "ゲイルは おにぎりの ほうが いいって。はこびやすいから！"],
+      ["Thank you, Gus. Next, Gale, please.", "ありがとう、ガス。つぎは ゲイル、おねがい。", "Gale says rice balls are better because they're easy to carry.", "ゲイルは はこびやすいから おにぎりの ほうが いいって。"],
+      ["Thank you, Gus. Next, Gale, please. Go ahead!", "ありがとう、ガス。つぎは ゲイル、おねがい。はなして！", "Gale thinks rice balls are better. They're easy to carry!", "ゲイルは おにぎりの ほうが いいって。はこびやすいから！"],
     ]),
     T("Now I'll be the chair for a minute. Who wants to share an idea?", "こんどは ぼくが ちょっとだけ しかいを するね。アイデアを はなしたい ひとは？", [
       ["I do!", "はい！", "OK! Go ahead.", "よし！ どうぞ。"],

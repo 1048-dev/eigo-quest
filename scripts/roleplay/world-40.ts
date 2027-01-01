@@ -782,7 +782,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["My best memory is 〇〇, because it was so much fun.", "いちばんの おもいでは 〇〇。すごく たのしかったから。", "What a wonderful memory!", "すてきな おもいでだね！"],
     ]),
     T("Look! The sixth ray! All six rays are shining! And here's a new map for you, but it's completely blank. Why do you think it's blank?", "みて！ 6つめの ひかりの さき！ 6つ ぜんぶ かがやいてる！ それと、きみに あたらしい ちずを あげる。でも まっしろ なんだ。どうして まっしろだと おもう？", [
-      ["Because the places will appear as we keep learning.", "まなびつづけると、ばしょが うかんで くるから。", "Yes! Every new word draws a new place.", "そう！ あたらしい ことば 1つで、あたらしい ばしょが 1つ かかれるんだ。"],
+      ["Because the places will appear as we keep learning.", "まなびつづけると、ばしょが あらわれるから。", "Yes! Every new word draws a new place.", "そう！ あたらしい ことば 1つで、あたらしい ばしょが 1つ かかれるんだ。"],
       ["Because this is not the end. It's a new beginning!", "これは おわりじゃ ない。あたらしい はじまり だから！", "That's right! This map is waiting for your next journey.", "そのとおり！ この ちずは きみの つぎの たびを まって いるよ。"],
     ]),
     T("Now let's switch! You're Celeste, and I'm a graduate. Give me my certificate, please!", "こんどは こうたい！ きみが セレストで、ぼくが そつぎょうせい。ぼくに そつぎょうしょうしょを わたして ね！", [
@@ -794,7 +794,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["What will we find on this map?", "この ちずで なにが みつかるかな？", "New places, new friends and new words!", "あたらしい ばしょ、あたらしい ともだち、あたらしい ことば！"],
     ]),
     T("So, where should we go first?", "それで、さいしょに どこへ いく？", [
-      ["Wherever we go, we'll go together! Let's start right here.", "どこへ いっても、みんな いっしょ だよ！ ここから はじめよう。", "Together! That's the best plan.", "いっしょに！ それが いちばんの けいかくだね。"],
+      ["Wherever we go, we'll go together! Let's start right here.", "どこへ いっても、いっしょに いこう！ ここから はじめよう。", "Together! That's the best plan.", "いっしょに！ それが いちばんの けいかくだね。"],
       ["This is not the end. It's a new beginning! Let's go over there!", "これは おわりじゃ ない。あたらしい はじまり なんだ！ あっちへ いこう！", "Look, a new path is glowing on the map!", "みて、ちずに あたらしい みちが ひかって きたよ！"],
     ]),
   ], ["Wherever you go, keep learning and keep shining. Shine on, everyone!", "どこへ いっても、まなびつづけて、かがやきつづけてね。みんな、かがやきつづけて！"]),

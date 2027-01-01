@@ -329,8 +329,8 @@ export const WORLD_36: LessonRolePlay[] = [
       ["Yes, I have my notebook! But do I need to write every word?", "うん、ノートを もって きたよ！ でも ぜんぶの ことばを かかないと だめ？", "Not every word! Just the important ones.", "ぜんぶ じゃ なくて いいよ！ だいじな ことば だけ。"],
     ]),
     T("Listen! Some animals glow to find food in the dark. What will you write?", "きいて！ くらやみで えさを みつける ために ひかる いきものも いるんだ。なにを メモ する？", [
-      ["Take notes: glow, food, dark.", "メモ、ひかる、えさ、くらい。", "So fast! Those are good keywords.", "はやい！ いい キーワード だね。"],
-      ["Just the keywords. Take notes: glow, food, dark.", "キーワード だけ。メモ、ひかる、えさ、くらい。", "Perfect! Short and easy to read.", "ばっちり！ みじかくて よみやすいね。"],
+      ["Take notes: glow, food, dark.", "メモを とろう：ひかる、たべもの、くらい。", "So fast! Those are good keywords.", "はやい！ いい キーワード だね。"],
+      ["Just the keywords. Take notes: glow, food, dark.", "キーワード だけ。メモを とろう：ひかる、たべもの、くらい。", "Perfect! Short and easy to read.", "ばっちり！ みじかくて よみやすいね。"],
     ]),
     T("And some animals flash to scare enemies away. Flash! What does that mean?", "それに、てきを おいはらう ために ピカッと ひかる いきものも いるよ。ピカッ！ それは どういう いみ？", [
       ["A light can mean, “Go away!”", "ひかりが「あっちへ いけ！」って いみに なるんだ！", "Exactly! A light can be a warning.", "そのとおり！ ひかりは けいこくにも なるんだ。"],
@@ -342,7 +342,7 @@ export const WORLD_36: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're Dr. Vale, and I'm a student. Oh no, you talk so fast! Do I need to write every word?", "こんどは こうたい！ きみが ヴェイルはかせで、ぼくが せいと。わあ、はなすのが はやい！ ぜんぶの ことばを かかないと だめ？", [
       ["No, just the keywords.", "ううん、キーワード だけで いいよ。", "Just the keywords? That's so much faster!", "キーワード だけ？ それなら ずっと はやいね！"],
-      ["No, just the keywords. Like glow, food and dark.", "ううん、キーワード だけで いいよ。ひかる、えさ、くらい みたいに。", "Glow, food, dark. Got it! Thank you!", "ひかる、えさ、くらい。わかった！ ありがとう！"],
+      ["No, just the keywords. Like glow, food and dark.", "ううん、キーワード だけで いいよ。ひかる、たべもの、くらい みたいに。", "Glow, food, dark. Got it! Thank you!", "ひかる、たべもの、くらい。わかった！ ありがとう！"],
     ]),
   ], ["You're great at taking notes! Keywords make everything easier.", "メモを とるのが じょうずだね！ キーワードで ぜんぶ らくに なるよ。"]),
 

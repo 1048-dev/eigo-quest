@@ -135,7 +135,7 @@ export const WORLD_28: LessonRolePlay[] = [
 
   L(816, "birimo", [
     T("Let's pretend I'm Mateo. Hola! What's that in your hand?", "ぼくが マテオって ことに しよう。オラ！ てに もってる それ、なに？", [
-      ["It's onigiri. Onigiri is a kind of rice ball.", "おにぎりだよ。おにぎりは ごはんの ボールみたいな ものだよ。", "A rice ball? Cool!", "ごはんの ボール？ かっこいい！"],
+      ["It's onigiri. Onigiri is a kind of rice ball.", "おにぎりだよ。おにぎりは ごはんを まるめた たべものの いっしゅだよ。", "A rice ball? Cool!", "ごはんを まるめた たべもの？ かっこいい！"],
       ["It's my lunch! It's a Japanese rice ball.", "わたしの おひるごはん！ にほんの おにぎりだよ。", "A Japanese rice ball? Cool!", "にほんの おにぎり？ かっこいい！"],
     ]),
     T("Is there something inside?", "なかに なにか はいってるの？", [

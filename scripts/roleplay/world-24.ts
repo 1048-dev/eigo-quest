@@ -449,8 +449,8 @@ export const WORLD_24: LessonRolePlay[] = [
 
   L(709, "haru", [
     T("Let's pretend I'm the waiter in the dining car. Welcome! Are you ready to order?", "ぼくが しょくどうしゃの ウェイターって ことに しよう。いらっしゃいませ！ ごちゅうもんは おきまり ですか？", [
-      ["Yes. I'll have the sandwich set, please.", "はい。サンドイッチセットを ください。", "The sandwich set. Sure!", "サンドイッチセット ですね。かしこまりました！"],
-      ["Yes. I'll have the cloud curry, please.", "はい。クラウドカレーを ください。", "The cloud curry. Sure!", "クラウドカレー ですね。かしこまりました！"],
+      ["Yes. I'll have the sandwich set, please.", "はい。サンドイッチセットに します。", "The sandwich set. Sure!", "サンドイッチセット ですね。かしこまりました！"],
+      ["Yes. I'll have the cloud curry, please.", "はい。クラウドカレーに します。", "The cloud curry. Sure!", "クラウドカレー ですね。かしこまりました！"],
     ]),
     T("Would you like something to drink?", "なにか おのみものは いかが ですか？", [
       ["Yes! Orange juice, please.", "はい！ オレンジジュースを ください。", "Orange juice. OK!", "オレンジジュース ですね。わかりました！"],
@@ -466,7 +466,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're the waiter. I'm a hungry passenger!", "こんどは こうたい しよう！ きみが ウェイター。ぼくは おなかが すいた おきゃくさん！", [
       ["Welcome! Would you like something to drink?", "いらっしゃいませ！ なにか おのみものは いかが ですか？", "Yes! Milk, please.", "はい！ ミルクを ください。"],
-      ["Welcome! Are you ready to order?", "いらっしゃいませ！ ごちゅうもんは おきまり ですか？", "Yes! I'll have the curry and the noodles!", "はい！ カレーと めんを ください！"],
+      ["Welcome! Are you ready to order?", "いらっしゃいませ！ ごちゅうもんは おきまり ですか？", "Yes! I'll have the curry and the noodles!", "はい！ カレーと めんに します！"],
     ]),
     T("Let's switch back! I'm the waiter again. Would you like some dessert?", "また こうたい！ ぼくが ウェイターに もどるね。デザートは いかが ですか？", [
       ["Yes, please! Can I have some ice cream?", "はい、おねがいします！ アイスクリームを もらえますか？", "Sure! Here you are.", "もちろん！ どうぞ。"],
@@ -623,7 +623,7 @@ export const WORLD_24: LessonRolePlay[] = [
 
   L(716, "birimo", [
     T("Let's write a travel blog! How should we start?", "たびの ブログを かこう！ どうやって はじめる？", [
-      ["Day 1: I've arrived at Star Station!", "1にちめ：スター・ステーションに つきました！", "Great start! Let's add a photo of the glass roof!", "いい はじまり！ ガラスの やねの しゃしんを のせよう！"],
+      ["Day 1: I've arrived at Star Station!", "1にちめ：スター・ステーションに ついたよ！", "Great start! Let's add a photo of the glass roof!", "いい はじまり！ ガラスの やねの しゃしんを のせよう！"],
       ["Hello, everyone! We're at Star Station!", "みなさん、こんにちは！ スター・ステーションに います！", "Nice! Let's add a photo of the glass roof!", "いいね！ ガラスの やねの しゃしんを のせよう！"],
     ]),
     T("Can we put a photo of our faces on the blog, too?", "ぼくたちの かおの しゃしんも ブログに のせて いい？", [
@@ -631,8 +631,8 @@ export const WORLD_24: LessonRolePlay[] = [
       ["No. Let's ask our family first.", "だめ。まず おうちの ひとに きこう。", "Oh, OK! I'll ask first!", "そっか、わかった！ さきに きくね！"],
     ]),
     T("I'll post a photo of the stars instead. What did you do today?", "かわりに ほしの しゃしんを のせるね。きょうは なにを した？", [
-      ["Today, I visited the Crystal Museum.", "きょうは クリスタル・ミュージアムに いきました。", "The Crystal Museum! Cool!", "クリスタル・ミュージアム！ いいね！"],
-      ["Today, I visited the Ice Palace.", "きょうは こおりの きゅうでんに いきました。", "The Ice Palace! Cool!", "こおりの きゅうでん！ いいね！"],
+      ["Today, I visited the Crystal Museum.", "きょうは クリスタル ミュージアムに いったよ。", "The Crystal Museum! Cool!", "クリスタル・ミュージアム！ いいね！"],
+      ["Today, I visited the Ice Palace.", "きょうは こおりの きゅうでんに いったよ。", "The Ice Palace! Cool!", "こおりの きゅうでん！ いいね！"],
     ]),
     T("Now let's add something exciting! What's new for you on this trip?", "こんどは わくわく する ことを かこう！ この たびで はじめての ことは なに？", [
       ["I've never seen so many crystals!", "こんなに たくさんの クリスタルは みた ことが ない！", "Me neither! They were so shiny!", "ぼくも！ すごく ぴかぴか だった！"],

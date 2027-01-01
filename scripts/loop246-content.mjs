@@ -53,7 +53,7 @@ export const OPS = [
   [1189,"teacher.segments.16.subtitleJa",null,"「いまも まいしゅうまつ およいでる？ ほんものの サンゴしょうは 見た？」"],
   [1195,"teacher.segments.16.subtitleJa",null,"「ほしに かえるの？ ― ううん。ぼくの いえは、友だちが いる ところ なんだ！」"],
   [1197,"teacher.segments.16.subtitleJa",null,"「物語は どう おわるの？ ― まだ おわって いないよ！」"],
-  [1200,"teacher.segments.15.subtitleJa",null,"「さいしょは どこへ いく？ ― どこへ いっても、いっしょに いこう！」"],
+  [1200,"teacher.segments.15.subtitleJa",null,"「さいしょは どこへ いこう？ ― どこへ いっても、いっしょに いこう！」"],
   [111,"teacher.segments.6.subtitleJa","「へびを みて！」「ながいね。とても ながい！」","キコちゃん「へびを みて！」 ハルくん「ながいね。とても ながい！」"],
   [111,"teacher.segments.7.subtitleJa","「キリンを みて。くびが ながい！」「ぼくの しっぽを","リコちゃん「キリンを みて。くびが ながい！」 ビリモ「ぼくの しっぽを"],
   [112,"teacher.segments.6.subtitleJa","「みて！ ぞう！」「わあ！","リコちゃん「みて！ ぞう！」 ハルくん「わあ！"],

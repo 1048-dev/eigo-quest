@@ -206,7 +206,7 @@
               "answers": [
                 {
                   "en": "Where do we sit?",
-                  "ja": "どこに すわれば いいの？",
+                  "ja": "どこに すわるの？",
                   "reply": {
                     "en": "Good question! The front seats are the best.",
                     "ja": "いい しつもん！ まえの せきが いちばん いいよ。"
@@ -249,12 +249,12 @@
             {
               "partner": {
                 "en": "Excuse me. Where do we sit?",
-                "ja": "すみません。どこに すわれば いいですか？"
+                "ja": "すみません。どこに すわるんですか？"
               },
               "answers": [
                 {
                   "en": "Sit in the front row. It's close to the stage.",
-                  "ja": "まえの れつに すわって ください。ぶたいに ちかいですよ。",
+                  "ja": "いちばん まえの れつに すわって ください。ぶたいに ちかいですよ。",
                   "reply": {
                     "en": "Thanks! I can see the whole stage from here!",
                     "ja": "ありがとう！ ここから ぶたいが ぜんぶ みえる！"
@@ -262,7 +262,7 @@
                 },
                 {
                   "en": "Sit in the front row, please. The seats are soft!",
-                  "ja": "まえの れつに すわって ください。せきが ふかふか ですよ！",
+                  "ja": "いちばん まえの れつに すわって ください。せきが ふかふか ですよ！",
                   "reply": {
                     "en": "Thanks! Oh, they really are soft!",
                     "ja": "ありがとう！ わあ、ほんとに ふかふか！"
@@ -418,7 +418,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the point. Welcome to means, come in, we're happy you're here! Soon means, in a little while.",
-            "subtitleJa": "ポイント。Welcome to は「どうぞ はいって、きて くれて うれしい！」の いみ。soon は「もう すこしで」の いみ。 たとえば「げきじょうへ ようこそ！ もう すぐ はじまるよ。」「どこに すわるの？ ― いちばん まえの れつに すわってね。」",
+            "subtitleJa": "ポイント。Welcome to は「どうぞ はいって、きて くれて うれしい！」の いみ。soon は「もう すこしで」の いみ。 きょうの 文「げきじょうへ ようこそ！ もうすぐ ショーが はじまるよ。」「どこに すわるの？ ― いちばん まえの れつに すわって。」",
             "subtitleEn": "Here's the point. Welcome to means, come in, we're happy you're here! Soon means, in a little while.",
             "gesture": "nod",
             "slide": {
@@ -558,7 +558,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Where do we sit? Sit in the front row.",
-            "subtitleJa": "「どこに すわるの？」「いちばん まえの れつに すわって。」",
+            "subtitleJa": "「どこに すわるの？ ― いちばん まえの れつに すわって。」",
             "subtitleEn": "Where do we sit? Sit in the front row.",
             "gesture": "nod",
             "slide": {
@@ -574,7 +574,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! You're the theater helper. A friend comes in. Welcome your friend with a big, happy voice!",
-            "subtitleJa": "あなたの ばん！ あなたは げきじょうの おてつだいさん。ともだちが はいって きたよ。おおきな げんきな こえで むかえて あげて！ たとえば「げきじょうへ ようこそ！」「もうすぐ はじまるよ。」",
+            "subtitleJa": "あなたの ばん！ あなたは げきじょうの おてつだいさん。ともだちが はいって きたよ。おおきな げんきな こえで むかえて あげて！ たとえば「げきじょうへ ようこそ！ もうすぐ ショーが はじまるよ。」",
             "subtitleEn": "Your turn! You're the theater helper. A friend comes in. Welcome your friend with a big, happy voice!",
             "gesture": "open_hands",
             "slide": {
@@ -622,7 +622,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Wonderful work! You can welcome people to the theater, ask about the echo, and show feelings with your voice. Next, go and talk with Kiko! See you!",
-            "subtitleJa": "すばらしかったよ！ げきじょうで「ようこそ」と いえるね。こだまに ついて きけるね。こえで きもちを あらわせるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「もうすぐ ショーが はじまるよ。」「こだまが きこえる？」",
+            "subtitleJa": "すばらしかったよ！ げきじょうで「ようこそ」と いえるね。こだまに ついて きけるね。こえで きもちを あらわせるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「げきじょうへ ようこそ！ もうすぐ ショーが はじまるよ。」「きいて！ こだまが きこえる？」「ほんとうに？！」",
             "subtitleEn": "Wonderful work! You can welcome people to the theater, ask about the echo, and show feelings with your voice. Next, go and talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {
@@ -9743,7 +9743,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "You did it! You can tell a story in four steps. At the beginning, suddenly, luckily, in the end. And your story is amazing! Next, go and talk with Haru! See you!",
-            "subtitleJa": "できたね！ おはなしを 4つの ステップで いえるね。はじめに、とつぜん、よかった ことに、さいごに。あなたの おはなしは すばらしい！ このあと ハルくんと おはなし してね！ またね！ きょうの 文「おはなしには はじめ、もんだい、かいけつ、おわりが ある。」「はじめに、ドラゴンが オルゴールを とった。」「さいごに、みんな 友だちに なった。」",
+            "subtitleJa": "できたね！ おはなしを 4つの ステップで いえるね。はじめに、とつぜん、よかった ことに、さいごに。あなたの おはなしは すばらしい！ このあと ハルくんと おはなし してね！ またね！ きょうの 文「わたしたちの おはなしには、はじめ、じけん、かいけつ、おわりが あるよ。」「はじめに、ドラゴンが オルゴールを とった。」「さいごに、みんなは ともだちに なった。」",
             "subtitleEn": "You did it! You can tell a story in four steps. At the beginning, suddenly, luckily, in the end. And your story is amazing! Next, go and talk with Haru! See you!",
             "gesture": "clap",
             "slide": {

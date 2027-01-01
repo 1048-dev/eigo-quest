@@ -423,10 +423,10 @@ export const WORLD_38: LessonRolePlay[] = [
 
   L(1127, "kiko", [
     T("Let's pretend I'm your friend. I'm tired already. Let's take the shortcut!", "わたしは きみの ともだちって ことに しよう。もう つかれちゃった。ちかみちで いこう！", [
-      ["Let's take the long path along the ridge. Trust me. It'll be worth it.", "おねの ながい みちで いこう。しんじて。きっと いく かちが あるよ。", "The long path? Really?", "ながい みち？ ほんとうに？"],
+      ["Let's take the long path along the ridge. Trust me. It'll be worth it.", "おねの ながい みちで いこう。しんじて。それだけの ことは あるよ。", "The long path? Really?", "ながい みち？ ほんとうに？"],
       ["The ridge path has an amazing view. Trust me!", "おねの みちは けしきが すごいんだ。しんじて！", "An amazing view? Really?", "すごい けしき？ ほんとうに？"],
     ]),
-    T("Are you sure?", "それ、たしか なの？", [
+    T("Are you sure?", "ほんとうに？", [
       ["Yes. Grandma Rowan told me about it.", "うん。ローワンおばあさんが おしえて くれたの。", "Grandma Rowan? Then it must be special.", "ローワンおばあさんが？ それなら とくべつ なのね。"],
       ["Yes! You can see a sea of clouds from up there.", "うん！ そこから くもの うみが みえるんだよ。", "A sea of clouds? That sounds magical.", "くもの うみ？ まほう みたい。"],
     ]),
@@ -435,15 +435,15 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Because the view is magical. I'll walk with you.", "けしきが まほう みたい だから。いっしょに あるくよ。", "You'll walk with me? OK, I'll try.", "いっしょに あるいて くれるの？ じゃあ がんばる。"],
     ]),
     T("We made it! Wow, look down! The valleys are full of clouds! You were right. It was so worth it! Don't you think?", "ついた！ わあ、したを みて！ たにが くもで いっぱい！ きみの いう とおり だった。ほんとうに きて よかった！ そう おもわない？", [
-      ["Totally! I'm on cloud nine.", "もちろん！ さいこうの きぶん。", "Me too! The clouds are turning pink!", "わたしも！ くもが ピンクに なって きた！"],
+      ["Totally! I'm on cloud nine.", "もちろん！ てんにも のぼる きもち。", "Me too! The clouds are turning pink!", "わたしも！ くもが ピンクに なって きた！"],
       ["Yes! It really looks like a sea!", "うん！ ほんとうに うみ みたい！", "It does! The clouds are turning pink!", "ほんとうね！ くもが ピンクに なって きた！"],
     ]),
-    T("Now let's switch! You're the tired one, and I'll persuade you. Trust me. It'll be worth it!", "こんどは こうたい！ きみが つかれた ひとで、わたしが せっとく する。しんじて。きっと いく かちが あるよ！", [
-      ["Are you sure?", "それ、たしか なの？", "Yes! I saw it with my own eyes.", "うん！ じぶんの めで みたもの。"],
+    T("Now let's switch! You're the tired one, and I'll persuade you. Trust me. It'll be worth it!", "こんどは こうたい！ きみが つかれた ひとで、わたしが せっとく する。しんじて。それだけの ことは あるよ！", [
+      ["Are you sure?", "ほんとうに？", "Yes! I saw it with my own eyes.", "うん！ じぶんの めで みたもの。"],
       ["But I'm so tired. Is it far?", "でも すごく つかれてる。とおいの？", "Only twenty minutes more. You can do it!", "あと 20ぷん だけ。きみなら できる！"],
     ]),
     T("Let's switch back! I'm your tired friend again. Look at the pink clouds! Ask me about the walk!", "また こうたい！ わたしは また つかれた ともだち。ピンクの くもを みて！ みちの こと、きいて みて！", [
-      ["Was it worth it?", "いく かち、あった？", "Yes! I'm so glad you persuaded me.", "うん！ せっとく して くれて ほんとうに よかった。"],
+      ["Was it worth it?", "とおまわり した かいが あった？", "Yes! I'm so glad you persuaded me.", "うん！ せっとく して くれて ほんとうに よかった。"],
       ["Are you still tired?", "まだ つかれてる？", "Not at all! The view woke me up.", "ぜんぜん！ けしきで めが さめちゃった。"],
     ]),
   ], ["Thanks for persuading me, and for walking with me. What a view!", "せっとく して くれて、いっしょに あるいて くれて ありがとう。すごい けしき！"]),

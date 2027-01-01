@@ -142,8 +142,8 @@ export const WORLD_35: LessonRolePlay[] = [
       ["I partly agree. But they shouldn't take it every day.", "ぶぶんてきには さんせい。でも、まいにち とるのは よくないよ。", "Every day is too much. I agree.", "まいにちは やりすぎよね。さんせい。"],
     ]),
     T("Why do you think the older students keep the ball?", "うえの がくねんの こたちは どうして ボールを ずっと つかって いると おもう？", [
-      ["I think maybe they don't know that other children want to play.", "たぶん、ほかの こたちも あそびたいって しらないんだと おもう。", "Oh! Maybe nobody told them.", "あっ！ だれも つたえて いないのかも。"],
-      ["Maybe they don't know that other children want to play. I think we should tell them.", "たぶん、ほかの こたちも あそびたいって しらないんだよ。つたえた ほうが いいと おもう。", "Telling them kindly is a great first step.", "やさしく つたえるのは すてきな さいしょの いっぽね。"],
+      ["I think maybe they don't know that other children want to play.", "もしかしたら、ほかの こたちも あそびたいって しらないのかも しれないと おもう。", "Oh! Maybe nobody told them.", "あっ！ だれも つたえて いないのかも。"],
+      ["Maybe they don't know that other children want to play. I think we should tell them.", "もしかしたら、ほかの こたちも あそびたいって しらないのかも。つたえた ほうが いいと おもう。", "Telling them kindly is a great first step.", "やさしく つたえるのは すてきな さいしょの いっぽね。"],
     ]),
     T("Now let's switch! You're Amara. Tell me about the ball problem!", "こんどは こうたい！ きみが アマラ。ボールの もんだいを おしえて！", [
       ["Some older students take the ball every day. Is that fair?", "うえの がくねんの こたちが まいにち ボールを とって いくの。それって こうへい？", "No, I don't think so. Let's talk to them.", "ううん、そうは おもわない。はなしに いこう。"],
@@ -273,22 +273,22 @@ export const WORLD_35: LessonRolePlay[] = [
 
   L(1032, "birimo", [
     T("Let's pretend I'm Amara. This is Biscuit, my dog, and this is Pepper, my cat. What do pet owners need to do?", "ぼくは アマラって ことに しよう。これが いぬの ビスケットで、これが ねこの ペッパー。ペットの かいぬしは なにを しなきゃ いけない？", [
-      ["We are responsible for taking care of our pets.", "わたしたちには ペットの せわを する やくわりが ある。", "Yes! That's a big job.", "そう！ たいせつな しごと だよね。"],
-      ["We are responsible for taking care of our pets. They need food and water.", "わたしたちには ペットの せわを する やくわりが ある。ごはんと みずが ひつようだもの。", "Right! Food and water every day.", "そのとおり！ まいにち ごはんと みず。"],
+      ["We are responsible for taking care of our pets.", "わたしたちには ペットの おせわを する やくわりが ある。", "Yes! That's a big job.", "そう！ たいせつな しごと だよね。"],
+      ["We are responsible for taking care of our pets. They need food and water.", "わたしたちには ペットの おせわを する やくわりが ある。ごはんと みずが ひつようだもの。", "Right! Food and water every day.", "そのとおり！ まいにち ごはんと みず。"],
     ]),
     T("Look at my pet care chart. Ask me a question about it!", "ぼくの ペットの おせわひょうを みて。それに ついて しつもん して！", [
-      ["Who is responsible for feeding the cat?", "ねこに ごはんを あげる かかりは だれ？", "I am! I feed Pepper every evening.", "ぼく だよ！ まいばん ペッパーに ごはんを あげて いるんだ。"],
-      ["Who is responsible for walking the dog?", "いぬの さんぽの かかりは だれ？", "My dad and I! We walk Biscuit every morning.", "おとうさんと ぼく！ まいあさ ビスケットを さんぽに つれて いくよ。"],
+      ["Who is responsible for feeding the cat?", "ねこに ごはんを あげるのは だれの やくわり？", "I am! I feed Pepper every evening.", "ぼく だよ！ まいばん ペッパーに ごはんを あげて いるんだ。"],
+      ["Who is responsible for walking the dog?", "いぬの さんぽは だれの やくわり？", "My dad and I! We walk Biscuit every morning.", "おとうさんと ぼく！ まいあさ ビスケットを さんぽに つれて いくよ。"],
     ]),
     T("Now here's a council question. Should children walk the dog every day?", "こんどは ぎかいの しつもん。こどもは まいにち いぬの さんぽを するべき？", [
-      ["I think so, but an adult should come, too.", "そう おもう。でも、おとなも いっしょに くるべき だよ。", "An adult, too? Good idea. The roads can be busy.", "おとなも？ いい かんがえ。どうろは くるまが おおい ことが あるもんね。"],
+      ["I think so, but an adult should come, too.", "そう おもう。でも、おとなも いっしょに いく べき だよ。", "An adult, too? Good idea. The roads can be busy.", "おとなも？ いい かんがえ。どうろは くるまが おおい ことが あるもんね。"],
       ["Yes, I think so, because dogs need exercise.", "うん、そう おもう。いぬには うんどうが ひつよう だから。", "Exercise is important for dogs. Biscuit loves his walks!", "いぬに うんどうは たいせつ だね。ビスケットは さんぽが だいすき！"],
     ]),
     T("Now let's switch! You're Amara, and I'm a council member. Ask me the council question!", "こんどは こうたい！ きみが アマラで、ぼくが ぎかいの メンバー。ぎかいの しつもんを ぼくに して！", [
       ["Should children walk the dog every day?", "こどもは まいにち いぬの さんぽを するべき？", "Yes, I think so, because dogs need exercise!", "うん、そう おもう。いぬには うんどうが ひつよう だから！"],
       ["Here's the question. Should children walk the dog every day?", "しつもんは これ。こどもは まいにち いぬの さんぽを するべき？", "I think so. But I'll go with my mom. It's safer!", "そう おもう。でも おかあさんと いっしょに いくよ。その ほうが あんぜん！"],
     ]),
-    T("Now let's switch again! You're a council member, and I'm a new member. Look at Amara's chart. Who is responsible for feeding the cat?", "また こうたい！ きみが ぎかいの メンバーで、ぼくが あたらしい メンバー。アマラの おせわひょうを みて。ねこに ごはんを あげる かかりは だれ？", [
+    T("Now let's switch again! You're a council member, and I'm a new member. Look at Amara's chart. Who is responsible for feeding the cat?", "また こうたい！ きみが ぎかいの メンバーで、ぼくが あたらしい メンバー。アマラの おせわひょうを みて。ねこに ごはんを あげるのは だれの やくわり？", [
       ["Amara is. She feeds her every evening.", "アマラ だよ。まいばん ペッパーに ごはんを あげて いるの。", "Every evening! Amara is very responsible.", "まいばん！ アマラは とても せきにんかんが あるね。"],
       ["Amara is. She feeds Pepper every evening, and the water bowl is always full.", "アマラ だよ。まいばん ペッパーに ごはんを あげて いて、みずの おさらも いつも いっぱい なの。", "Wow! Pepper is a lucky cat.", "わあ！ ペッパーは しあわせな ねこ だね。"],
     ]),
