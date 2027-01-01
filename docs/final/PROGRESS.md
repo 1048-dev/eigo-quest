@@ -7856,3 +7856,39 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: check:all・E2E・verify の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
+
+## 改善ループ 263（2027-01-01）— ランダム 28（5〜6年 14 ＋ 1〜4年 14）→ L956 の 字幕 1（声 0）→ check:all は ディスク 不足で とちゅう まで（ぜんぶ PASS・links／bundle／E2E は していない）→ **デプロイ しない**（本番 = ループ 262 の まま）
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 0.93 GB → `npm cache clean --force` で 0.97 GB。
+
+### QA と 上位 10（BACKLOG の ループ 263）
+- ランダム 28（種 20270263・`.tmp/qa263/pick.mjs`・きまり `.tmp/qa263-rules.md`・サブエージェント 2 つ 前景・約 2〜3 分）:
+  - A（5〜6年）L814 L826 L868 L899 L956 L970 L973 L1005 L1036 L1047 L1083 L1089 L1099 L1111 → 本当の もんだい 1（`.tmp/qa263a/notes.md`）: **L956 s17** Your turn「Make up a story. It's the story of a cat who could fly.」の あと、声の さいごに 黒板の「Read the story of a girl who found water.」を よむのに 字幕は ねこの 文で おわる。黒板を ねこの 文に する なおしは 声が いる → `.tmp/qa263a/skipped-ops.mjs`。
+  - B（1〜4年）L65 L108 L276 L287 L332 L343 L382 L437 L541 L565 L633 L638 L729 L785 → もんだい 0（`.tmp/qa263b/notes.md`）。L729 s19 の「ブーツ」（ほかは ながぐつ）・L332 s7 は ごく小さい ので のこした。
+  - クイズの こたえ 28・「まえの レッスン」・事実（月の 満ち欠け・津波）・マイク（じぶんの こたえ）・1〜2年の 漢字 0 は たしかめた。
+
+### なおした こと（声 0）
+- `scripts/loop263-content.mjs`（OPS 1・subtitleJa・2かい うごかしても 0）: L956 s17 の 字幕の さいごに「きょうの 文「水を みつけた 女の子の おはなしを よんでね。」」。tests/loop263.test.ts（2）・`stickers:index`・`phrasebook:doc`。
+- `.tmp/dryall215.mjs` ふるい ループ 106 こ ぜんぶ 0。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）1 回で PASS（378 ファイル・6,404 テスト）。
+- **check:all**（ディスクの ため 3 つ・どれも ディスクの 700 MB の とめで とまった）:
+  ① `--skip tsc,vitest,e2e`（`.tmp/checkall263.log`）english-lint・**build 102 PASS** → データの まえに あき 440 MB で とまった → npx の キャッシュ（supabase・eslint・vercel。つかう とき また おちてくる）と `.tmp/check-all`・%TEMP% の tsx／node-compile-cache／ふるい playwright の プロファイルを けして 0.74 GB
+  ② `--only data,emoji,render,smoke-offline,a11y`（`.tmp/checkall263b.log`）**data・emoji・render・smoke 125/125 PASS** → a11y の まえに 657 MB で とまった → また けして 0.87 GB
+  ③ `--only a11y,kana-ui,xbrowser,links,bundle`（`.tmp/checkall263c.log`）**a11y 29・kana-ui 55 画面 漢字 0・xbrowser 14/14 PASS** → links の まえに **458 MB** で とまった。
+  - へった わけ: この ループの あいだに `%TEMP%/claude` が 1.08 → 1.35 GB に ふえた（べつの Claude の セッションの フォルダ〈25828ed93f1441ba〉・わたしの もの で ない ので さわらない）。`%TEMP%/scoped_dir1696_*`（Edge の プロファイル 510 MB・きょう つかわれて いる）・DockerDesktopUpdates（217 MB）も オーナーの もの として のこした。
+  - のこり **links・bundle・E2E は していない**。E2E は ループ 262 で あきを 約 1.1 GB つかった ので、いまの あき（`.next` を けして 0.89 GB）で うごかすと C: が 0 に なり オーナーの アプリにも わるい → とめた。
+  - `git sparse-checkout` で ふるい スクリーンショット（docs/night2/screens 193 MB・git に ある）を 手元から けす ことも ためしたが、ゆるしが でなかった → `git sparse-checkout disable` で もとに もどした（repo は ふつうの まま）。
+- **デプロイ しない**（PLAN: check:all が ぜんぶ PASS した とき だけ）。verify:prod も していない。**本番 = ループ 262 の まま**。`.next` は けした（あき 0.89 GB）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- **つぎの ループの はじめ**: あきが 1.5 GB いじょう あるか みる（`node .tmp/qa261/sizes.mjs`・`node .tmp/qa263/du.mjs C:/Users/EMICLE/AppData/Local/Temp`）。あれば この ループの なおし（L956 の 字幕 1・コミット 済み）を ふくめて check:all（build から）→ デプロイ。あきが たりなければ QA だけ して、デプロイは しない。
+- のこり（声が いる → 1月）: ループ 262 まで と おなじ ＋ L956 s17 の 黒板（`.tmp/qa263a/skipped-ops.mjs`）。1年（L9・L15・L66・L75・L102・L104・L119・L192）は さいしょに 子どもが あう ので 声が もどったら さきに。
+- つぎの 候補（声 0）: 声の さいごに よむ 黒板の 文に 字幕が ない Your turn の スキャン（L956 の なかま・ループ 250／251 の すきま）。
+
+### ほか
+- サーバー: check:all の サーバーと 確認用 DB は それぞれ じぶんで とまった。わたしが たてた サーバーは ほかに ない。
