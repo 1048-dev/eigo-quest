@@ -640,8 +640,8 @@ export const WORLD_33: LessonRolePlay[] = [
       ["OK! Let's practice. Read the instructions. What should you do first?", "うん！ れんしゅう しよう。てじゅんを よんで ください。さいしょに なにを しますか？", "Hmm, I think I should stay calm?", "うーん、おちつく ことかな？"],
     ]),
     T("Am I right? Can you read the first two steps for me?", "あってる？ さいしょの 2つの てじゅんを よんで くれる？", [
-      ["Yes! First, stay calm and listen. Then, follow the arrows.", "うん！ まず、おちついて きく。つぎに、やじるしに ついて いく。", "Follow the arrows! I see them on the floor plan.", "やじるしに ついて いく！ フロアの ちずに あるね。"],
-      ["Sure! First, stay calm and listen. Then, follow the arrows to the exit.", "いいよ！ まず、おちついて きく。つぎに、やじるしに ついて でぐちへ いく。", "To the exit! Thank you.", "でぐちへ！ ありがとう。"],
+      ["Yes! First, stay calm and listen. Then, follow the arrows.", "うん！ まず、おちついて きく。それから、やじるしに ついて いく。", "Follow the arrows! I see them on the floor plan.", "やじるしに ついて いく！ フロアの ちずに あるね。"],
+      ["Sure! First, stay calm and listen. Then, follow the arrows to the exit.", "いいよ！ まず、おちついて きく。それから、やじるしに ついて でぐちへ いく。", "To the exit! Thank you.", "でぐちへ！ ありがとう。"],
     ]),
     T("A guest asks me, do we use the stairs or the elevator? What should I say?", "おきゃくさんに「かいだんと エレベーター、どっちを つかうの？」って きかれたら、なんて いえば いい？", [
       ["The stairs. Never use the elevator during an evacuation.", "かいだん です。ひなんの ときは ぜったいに エレベーターを つかわないで。", "Never the elevator! Got it.", "エレベーターは ぜったい だめ！ わかった。"],

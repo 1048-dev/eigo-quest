@@ -18,7 +18,7 @@ export const WORLD_24: LessonRolePlay[] = [
       ["The first stop is Cloud Junction. It's on the ticket!", "さいしょの えきは クラウド・ジャンクション。きっぷに かいて あるよ！", "Oh, I see it on my ticket, too!", "あ、わたしの きっぷにも かいて ある！"],
     ]),
     T("Listen! The bell is ringing! What does the conductor say?", "きいて！ ベルが なってる！ しゃしょうさんは なんて いってる？", [
-      ["All aboard! The train is leaving.", "みなさん、のって ください！ れっしゃが でますよ。", "Oh! We have to get on now!", "あっ！ もう のらなくちゃ！"],
+      ["All aboard! The train is leaving.", "ごじょうしゃ ください！ れっしゃが でますよ。", "Oh! We have to get on now!", "あっ！ もう のらなくちゃ！"],
       ["The train is moving soon! Hurry up!", "れっしゃが もうすぐ うごくよ！ いそいで！", "OK! Let's jump on!", "うん！ とびのろう！"],
     ]),
     T("We're on the train! It's so crowded. What should we do now?", "れっしゃに のれた！ すごく こんでるね。これから どう する？", [

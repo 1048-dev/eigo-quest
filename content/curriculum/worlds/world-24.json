@@ -210,7 +210,7 @@
               "answers": [
                 {
                   "en": "All aboard! The train is leaving.",
-                  "ja": "みなさん、のって ください！ れっしゃが でますよ。",
+                  "ja": "ごじょうしゃ ください！ れっしゃが でますよ。",
                   "reply": {
                     "en": "Oh! We have to get on now!",
                     "ja": "あっ！ もう のらなくちゃ！"
@@ -318,7 +318,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Tell a friend, This train runs above the clouds! And call out like a conductor, All aboard! The train is leaving.",
-            "subtitleJa": "きょうの ゴール。ともだちに「この れっしゃは くもの上を はしるんだ！」と つたえよう。そして しゃしょうさんの ように「ごじょうしゃ ください！ れっしゃが でますよ。」と よびかけよう。 きょうの 文「せきを さがそう。」",
+            "subtitleJa": "きょうの ゴール。ともだちに「この れっしゃは くもの上を はしるんだ！」と つたえよう。そして しゃしょうさんの ように「ごじょうしゃ ください！ れっしゃが でますよ。」と よびかけよう。 きょうの 文「じぶんたちの せきを さがそう。」",
             "subtitleEn": "Today's goal. Tell a friend, This train runs above the clouds! And call out like a conductor, All aboard! The train is leaving.",
             "gesture": "point",
             "slide": {
@@ -639,7 +639,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Great start! You can say, This train runs above the clouds! You can call, All aboard! And you can clap the strong part of place names. Next, go and talk with Kiko! See you!",
-            "subtitleJa": "すてきな スタートだね！「この れっしゃは くもの上を はしるんだ！」と いえるね。「ごじょうしゃ！」と よびかけられるね。ちめいの つよい ところで てを たたけるね。このあと キコちゃんと おはなし してね！ またね！ さいごに「れっしゃが でますよ。」",
+            "subtitleJa": "すてきな スタートだね！「この れっしゃは くもの上を はしるんだ！」と いえるね。「ごじょうしゃ！」と よびかけられるね。ちめいの つよい ところで てを たたけるね。このあと キコちゃんと おはなし してね！ またね！ さいごに「ごじょうしゃ ください！ れっしゃが でますよ。」",
             "subtitleEn": "Great start! You can say, This train runs above the clouds! You can call, All aboard! And you can clap the strong part of place names. Next, go and talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {
@@ -8848,7 +8848,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "I ask, What does your bag look like, Kiko? Kiko says, It's a small blue bag with a star on it. Riko checks the list. Found in car four!",
-            "subtitleJa": "わたし「えきの ひとが あおい かばんを 2つ みつけたわ。キコ、あなたの かばんは どんな かばん？」 キコちゃん「ほしの マークが ついた ちいさな あおい かばんです。」 リコちゃんが リストを みる。「4ごうしゃで みつかったって！」",
+            "subtitleJa": "わたし「かかりの ひとが あおい かばんを 2つ みつけたわ。キコ、あなたの かばんは どんな かばん？」 キコちゃん「ほしの マークが ついた ちいさな あおい かばんです。」 リコちゃんが リストを みる。「4ごうしゃで みつかったって！」",
             "subtitleEn": "I ask, What does your bag look like, Kiko? Kiko says, It's a small blue bag with a star on it. Riko checks the list. Found in car four!",
             "gesture": "open_hands",
             "slide": {
@@ -8864,7 +8864,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru asks, What's inside your bag? Kiko says, My notebook and a camera. I hold up the bag. Is this your bag? Yes, it is! Thank you so much!",
-            "subtitleJa": "ハルくん「かばんの なかには なにが はいって いるの？」 キコちゃん「ノートと カメラ。」 わたしが かばんを みせる。「これは あなたの かばん？」「はい、そうです！ ほんとうに ありがとう！」",
+            "subtitleJa": "ハルくん「かばんの なかには なにが はいって いるの？」 キコちゃん「ノートと カメラ。」 わたしが かばんを みせる。「これは あなたの かばん？」 キコちゃん「はい、そうです！ ほんとうに ありがとう！」",
             "subtitleEn": "Haru asks, What's inside your bag? Kiko says, My notebook and a camera. I hold up the bag. Is this your bag? Yes, it is! Thank you so much!",
             "gesture": "open_hands",
             "slide": {
@@ -9022,7 +9022,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Is this your bag? Yes, it is! Thank you!",
-            "subtitleJa": "「これは あなたの かばん？」「はい、そうです！ ありがとう！」",
+            "subtitleJa": "「これは あなたの かばん？ ― はい、そうです！ ありがとう！」",
             "subtitleEn": "Is this your bag? Yes, it is! Thank you!",
             "gesture": "nod",
             "slide": {
@@ -9086,7 +9086,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Amazing job! You can say what something looks like. And you can ask, What's inside? Next, go and talk with Riko! See you!",
-            "subtitleJa": "よく できました！ ものの みためを いえるね。それに「なかに なにが はいって いるの？」と きけるね。このあと リコちゃんと おはなし してね！ バイバイ！ きょうの 文「ほしが ついた ちいさい あおい かばんです。」「なかに なにが はいって いるの？ ― ノートと カメラ。」「これ、あなたの かばん？ ― うん、そう！ ありがとう！」",
+            "subtitleJa": "よく できました！ ものの みためを いえるね。それに「なかに なにが はいって いるの？」と きけるね。このあと リコちゃんと おはなし してね！ バイバイ！ きょうの 文「ほしの マークが ついた ちいさな あおい かばんです。」「なかに なにが はいって いるの？ ― ノートと カメラ。」「これは あなたの かばん？ ― はい、そうです！ ありがとう！」",
             "subtitleEn": "Amazing job! You can say what something looks like. And you can ask, What's inside? Next, go and talk with Riko! See you!",
             "gesture": "clap",
             "slide": {

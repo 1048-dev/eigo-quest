@@ -58,7 +58,7 @@ export const OPS = [
   [689,"teacher.segments.8.subtitleJa","It's made of wood.","It's made of wood. そして ものおきで ほこりだらけの きの はこを みつけたのよ。"],
   [691,"teacher.segments.6.subtitleJa","くもの上を はしるのよ！」","くもの上を はしるのよ！ みんな、ぎんの きっぷを みせてね。」"],
   [703,"teacher.segments.7.subtitleJa","わたし「キコ、どの","わたし「かかりの ひとが れっしゃに れんらく してくれるわ。キコ、どの"],
-  [704,"teacher.segments.6.subtitleJa","わたし「キコ、あなたの","わたし「えきの ひとが あおい かばんを 2つ みつけたわ。キコ、あなたの"],
+  [704,"teacher.segments.6.subtitleJa","わたし「キコ、あなたの","わたし「かかりの ひとが あおい かばんを 2つ みつけたわ。キコ、あなたの"],
   [712,"teacher.segments.7.subtitleJa","わたし「キコは 2だんベッドの うえよ。」","わたし「キコは 2だんベッドの うえよ。リコは キコの した。でんきは 9じに きえるわ。」"],
   [713,"teacher.segments.6.subtitleJa","リコちゃん「はくぶつかんへは","リコちゃん「おはよう！ いまは クリスタル・シティに いるよ。はくぶつかんへは"],
   [713,"teacher.segments.6.subtitleJa","キコちゃん「ちかてつで いくんだよ。」","キコちゃん「ちかてつで いくんだよ。ちずは これ。」"],

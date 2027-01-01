@@ -198,7 +198,7 @@ export const WORLD_39: LessonRolePlay[] = [
 
   L(1148, "birimo", [
     T("Let's pretend I'm Liam. Here's my water bottle. It's plastic, and it's so light! What do you think about plastic?", "ぼくは リアムって ことに しよう。これが ぼくの すいとう。プラスチックで、すごく かるいんだ！ プラスチックに ついて どう おもう？", [
-      ["Plastic is useful. However, it can harm the sea.", "プラスチックは べんり。でも、うみを いためる ことも あるんだ。", "Good point. You talked about both sides!", "いい ところに きが ついたね。りょうほうの めんを はなせたね！"],
+      ["Plastic is useful. However, it can harm the sea.", "プラスチックは べんり。でも、うみを きずつける ことも あるんだ。", "Good point. You talked about both sides!", "いい ところに きが ついたね。りょうほうの めんを はなせたね！"],
       ["It's handy. It's light and cheap!", "べんりだよ。かるくて やすいもん！", "Yes! It keeps food fresh, too.", "そう！ たべものを しんせんに たもつ ことも できるよ。"],
     ]),
     T("Look at this photo of my beach. We're all wearing gloves! My class did a beach clean-up last Saturday. Ask me about it!", "ぼくの はまべの この しゃしんを みて。みんな てぶくろを して いるよ！ この まえの どようびに クラスで かいがん そうじを したんだ。それに ついて きいて みて！", [

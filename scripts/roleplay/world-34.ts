@@ -512,8 +512,8 @@ export const WORLD_34: LessonRolePlay[] = [
 
   L(1012, "birimo", [
     T("Let's pretend I'm the waiter. Hello! Welcome to the fish restaurant. Here's your table by the window!", "ぼくは ウェイターって ことに しよう。こんにちは！ おさかな レストランへ ようこそ。まどぎわの おせき です！", [
-      ["Thank you. Could we have the menu, please?", "ありがとう。メニューを もらえますか？", "Of course. Here you are.", "もちろん。どうぞ。"],
-      ["Wow, a river view! Could we have the menu, please?", "わあ、かわが みえる！ メニューを もらえますか？", "Sure! Here you are. Enjoy the view!", "はい！ どうぞ。けしきも たのしんで ください！"],
+      ["Thank you. Could we have the menu, please?", "ありがとう。メニューを いただけますか？", "Of course. Here you are.", "もちろん。どうぞ。"],
+      ["Wow, a river view! Could we have the menu, please?", "わあ、かわが みえる！ メニューを いただけますか？", "Sure! Here you are. Enjoy the view!", "はい！ どうぞ。けしきも たのしんで ください！"],
     ]),
     T("What would you like?", "なにに なさいますか？", [
       ["I'd like the fish and chips, please.", "フィッシュ・アンド・チップスを おねがいします。", "Great choice! Our fish and chips are nice and crispy.", "いい えらび！ うちの フィッシュ・アンド・チップスは カリカリ ですよ。"],
