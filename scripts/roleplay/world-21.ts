@@ -39,7 +39,7 @@ export const WORLD_21: LessonRolePlay[] = [
       ["Hi! This is 〇〇. How are you?", "こんにちは！ 〇〇 です。げんき？", "I'm great! It's nice to hear your voice!", "げんき だよ！ こえが きけて うれしい！"],
     ]),
     T("Who do you want to talk to?", "だれと はなしたい？", [
-      ["May I speak to Haru?", "ハルさんと はなせますか？", "Sure. Just a moment, please.", "はい。しょうしょう おまちください。"],
+      ["May I speak to Haru?", "ハルさんと はなせますか？", "Sure. Just a moment, please.", "はい。すこし おまちください。"],
       ["May I speak to Kiko, please?", "キコさんと はなせますか？", "Of course. Just a moment.", "もちろん。ちょっと まってね。"],
     ]),
     T("Oops! I pushed the red button. The call stopped. Sorry!", "おっと！ あかい ボタンを おしちゃった。でんわが きれちゃった。ごめんね！", [
@@ -47,7 +47,7 @@ export const WORLD_21: LessonRolePlay[] = [
       ["Don't worry. It happens.", "きに しないで。よく あるよ。", "Ha ha, thanks!", "あはは、ありがとう！"],
     ]),
     T("Now I'll call you. Ring, ring! Hi, it's me! May I speak to Haru?", "こんどは わたしが かけるね。リン、リン！ もしもし、わたし！ ハルさんと はなせますか？", [
-      ["Sure. Just a moment, please.", "はい。しょうしょう おまちください。", "Thanks!", "ありがとう！"],
+      ["Sure. Just a moment, please.", "はい。すこし おまちください。", "Thanks!", "ありがとう！"],
       ["Yes. Hold on, please.", "はい。すこし おまちください。", "OK. Thanks!", "うん、ありがとう！"],
     ]),
     T("That was fun! What do we say at the end of a call?", "たのしかった！ でんわの さいごには なんて いう？", [
@@ -743,8 +743,8 @@ export const WORLD_21: LessonRolePlay[] = [
       ["Hello! Can you hear me?", "もしもし！ きこえますか？", "Yes, loud and clear!", "はい、はっきり きこえます！"],
     ]),
     T("I had fun talking with you! OK, end the call like a real host!", "おはなし できて たのしかった！ さあ、ほんものの しかいしゃ みたいに でんわを おわらせて！", [
-      ["Thank you for calling. Talk to you soon!", "おでんわ ありがとう。また おはなし しましょう！", "Bye! That was great!", "バイバイ！ すごく よかった！"],
-      ["Thank you for calling. Talk to you soon! Bye!", "おでんわ ありがとう。また おはなし しましょう！ バイバイ！", "Ha ha! Bye!", "あはは！ バイバイ！"],
+      ["Thank you for calling. Talk to you soon!", "おでんわ ありがとう。また はなそうね！", "Bye! That was great!", "バイバイ！ すごく よかった！"],
+      ["Thank you for calling. Talk to you soon! Bye!", "おでんわ ありがとう。また はなそうね！ バイバイ！", "Ha ha! Bye!", "あはは！ バイバイ！"],
     ]),
   ], ["What a great radio show! You're a real star!", "すてきな ラジオばんぐみ だったね！ きみは ほんものの スター だよ！"]),
 ];

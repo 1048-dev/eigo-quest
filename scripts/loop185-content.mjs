@@ -122,7 +122,7 @@ export const OPS_LEFTOVER = [
   [1059,"teacher.segments.18.subtitleJa","こたえは B！ かいた","こたえは B！「そうは おもわない。」 かいた"],
   [1103,"teacher.segments.19.say","It's B! Kind words first","It's B! I loved the part where the cat turned pink. Kind words first"],
   [1103,"teacher.segments.19.subtitleEn","It's B! Kind words first","It's B! I loved the part where the cat turned pink. Kind words first"],
-  [1103,"teacher.segments.19.subtitleJa","こたえは B！ さきに","こたえは B！「ねこが ピンクに なる ところが 大すき。」 さきに"],
+  [1103,"teacher.segments.19.subtitleJa","こたえは B！ さきに","こたえは B！「ネコが ピンクに なった ところが 大すきだったよ。」 さきに"],
   [1122,"teacher.segments.18.say","It's A! Say sorry, and, I didn't mean to. Then ask","It's A! I'm sorry. I didn't mean to. Then ask"],
   [1122,"teacher.segments.18.subtitleEn","It's A! Say sorry, and, I didn't mean to. Then ask","It's A! I'm sorry. I didn't mean to. Then ask"],
   [1122,"teacher.segments.18.subtitleJa","こたえは A！ あやまって「わざとじゃ なかった」と いおう。","こたえは A！「ごめんね。わざとじゃ なかったの。」"],

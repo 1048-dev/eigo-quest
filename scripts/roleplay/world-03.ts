@@ -366,14 +366,14 @@ export const WORLD_03: LessonRolePlay[] = [
   ], ["Come back to my shop again!", "また ぼくの おみせに きてね！"]),
 
   L(81, "haru", [
-    T("Look at the playground! What sport do you like?", "こうていを みて！ どんな スポーツが すき？", [
+    T("Look at the playground! What sport do you like?", "こうていを みて！ なんの スポーツが すき？", [
       ["I like soccer.", "サッカーが すき。", "Me too! Kick!", "ぼくも！ キック！"],
       ["I like basketball.", "バスケットボールが すき。", "Cool! Shoot!", "かっこいい！ シュート！"],
       ["I like 〇〇.", "〇〇が すき。", "Oh, cool!", "かっこいいね！"],
     ]),
     T("Now you ask me!", "こんどは ぼくに きいてみて！", [
       ["What sport do you like?", "なんの スポーツが すき？", "I like soccer! It's so fun!", "サッカーが すき！ すごく たのしい！"],
-      ["What sport do you like, Haru?", "ハルは どんな スポーツが すき？", "Soccer! I like swimming, too!", "サッカー！ すいえいも すき！"],
+      ["What sport do you like, Haru?", "ハルは なんの スポーツが すき？", "Soccer! I like swimming, too!", "サッカー！ すいえいも すき！"],
     ]),
     T("Let's play together after school! OK?", "ほうかご いっしょに あそぼう！ いい？", [
       ["OK! Let's play!", "いいよ！ あそぼう！", "Yay! I'll bring my ball!", "やった！ ボールを もって くるね！"],
