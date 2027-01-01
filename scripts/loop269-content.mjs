@@ -301,7 +301,7 @@ export const OPS = [
   [97,"teacher.segments.7.subtitleJa"," しかくを ください。」"," しかくを ください。」 たとえば「あかい ハートを ふたつ ください。」"],
   [99,"teacher.segments.20.subtitleJa","し してみてね。またね！","し してみてね。またね！ さいごに「きに いった！」"],
   [100,"teacher.segments.8.subtitleJa","えると もっと すてき。","えると もっと すてき。 たとえば「ありがとうの カードだよ。」"],
-  [101,"teacher.segments.8.subtitleJa","know. で いいよ。","know. で いいよ。 たとえば「カニだよ。」"],
+  [101,"teacher.segments.8.subtitleJa","know. で いいよ。","know. で いいよ。 たとえば「かにだよ。」"],
   [104,"teacher.segments.7.subtitleJa","かったら I know!","かったら I know! たとえば「トラックだ。」"],
   [107,"teacher.segments.8.subtitleJa","og. と つけたそう。","og. と つけたそう。 たとえば「あなたは ねこ？」"],
   [141,"teacher.segments.8.subtitleJa","No, I don't.","No, I don't. たとえば「ペン もってる？」"],
