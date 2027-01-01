@@ -30,7 +30,7 @@ describe("ループ 265", () => {
     for (const [n, p] of OPS as Op[]) if (n <= 400) expect(seg(n, idx(p)).subtitleJa ?? "", `L${n}`).not.toMatch(/[\u4e00-\u9fff]/);
   });
   it("れい: L172 s8・L443 s8・L989 s1", () => {
-    expect(seg(172, 8).subtitleJa).toContain("たとえば「まず、にんじんを たべる。」「つぎに、ひるねを する。」");
+    expect(seg(172, 8).subtitleJa).toContain("たとえば「まず、にんじんを たべる。」「それから、ひるねを する。」"); // ループ 293: Then = それから（レッスンの ほかと おなじ）
     expect(seg(443, 8).subtitleJa).toContain("「ハチが はなに きているよ。」");
     expect(seg(989, 1).subtitleJa).toContain("きょうの 文「じめんが ゆれたら、つくえの 下に もぐろう。」");
   });
