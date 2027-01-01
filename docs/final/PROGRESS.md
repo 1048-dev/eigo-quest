@@ -8133,3 +8133,30 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 
 ### ほか
 - サーバー: たてて いない（vitest・tsc だけ）。
+
+## 改善ループ 272（2027-01-01）— ループ 271 の のこり「」の かさなり 151 問 → サーバー がわ だけで『』に（声 0）→ ディスク 不足で check:all・デプロイ しない（本番 = ループ 262 の まま）
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 0.43 GB（おわり 0.30 GB）。prisma の .tmp・.next は 0・`%TEMP%/claude` 1.4 GB は ほかの セッション → さわらない。1.5 GB に たりない ので check:all と デプロイは しない（ループ 263〜271 と おなじ きめ）。
+
+### QA と 上位 10（BACKLOG の ループ 272）
+- ループ 271 の #2「解説／問いで「」が かさなる」は /lesson の バンドル（230/230 kB）で できないと して いたが、生成クイズは サーバーで つくる（/api/lessons → buildLessonFlow・テスト → buildTestQuestions）→ サーバー がわで なおせば クライアントの はじめの JS は かわらない（passage.ts は クライアントから 型 だけ・offline/lesson は 動的 import）。
+- `.tmp/qa271/dumpq.mts` を もう一度 → 16,400 問で かさなり 0・かわった 151 問（`.tmp/qa272/cmp.mjs`: こたえ・選択肢・audioText・タイプの ちがい 0）。テスト 1,519 こ × ふつう／かな × アリーナ 4 モード × seed 2（60,768 問・`.tmp/qa272/tests.mts`）も 0。
+
+### なおした こと（声 0）
+- `src/lib/curriculum/nestQuotes.ts`（nestQuotesJa・nestQuotesQ）: 「」の 中の「」を『』に（3 だん めは また「」・かずが あわない 文は そのまま）。問い・解説・display だけ（こたえ・選択肢・声の 文は かえない → さいてん と 声の ファイルは おなじ）。
+- `questions.ts` の makeQuestion を 出口で つつむ（中身は makeQuestionRaw）・`passage.ts` の buildPassage の questions にも。例「「Say mmm!」は「『んー！』って いって。」」「「『ネコは よく ねる』は 事実だよ。」を えいごに すると？」。
+- tests/loop272.test.ts（4）。
+
+### たしかめた こと
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）ぜんぶ PASS → 387 ファイル・6,437 テスト。
+- **check:all・デプロイ・verify:prod は していない**（ディスク 約 0.30 GB < 1.5 GB）。**本番 = ループ 262 の まま**（ループ 263〜272 の なおしは コミット 済み）。バンドルは ビルド して いないが、クライアントの import は ふえて いない（nestQuotes は questions.ts・passage.ts だけ）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- **つぎの ループの はじめ**: あきが 1.5 GB いじょう あるか みる。あれば ループ 263〜272 を check:all（build から）→ デプロイ → verify:prod。
+- のこり（声が いる → 1月）: ループ 271 まで と おなじ。
+
+### ほか
+- サーバー: たてて いない（vitest・tsc だけ）。

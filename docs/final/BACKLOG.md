@@ -2,6 +2,19 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 272（2027-01-01）— **ループ 271 の のこり:「」の かさなり → サーバー がわ だけで『』に（151 問・声 0・/lesson の はじめの JS は かわらない）**
+
+owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 0.43 GB → おわりに 0.30 GB（`node .tmp/qa261/sizes.mjs`・prisma の .tmp も .next も 0・`%TEMP%/claude` 1.4 GB は ほかの セッション → さわらない）→ 1.5 GB に たりない ので check:all・デプロイ しない（ループ 263〜271 と おなじ）。
+- ループ 271 の #2 を なおす みちを みつけた: `tidyNestedParens` は クライアント（LessonSteps）で よぶ ので ふやすと /lesson の 230 kB を こえる かも → 生成クイズは サーバー（/api/lessons の buildLessonFlow・テストの buildTestQuestions）で つくる → `makeQuestion` と `buildPassage` の 出口で なおせば クライアントの はじめの JS は かわらない（passage.ts を クライアントは 型 だけ import・offline/lesson は 動的 import）。
+- `.tmp/qa271/dumpq.mts` を もう一度（`.tmp/qa272/q.jsonl`）→「」の かさなり 0・かわった 問題 151（問い・解説 だけ）。`.tmp/qa272/cmp.mjs`: こたえ・選択肢・声の 文（audioText）・タイプの ちがい 0。
+- テスト 1,519 こ（ふつう／かな・アリーナ 4 モード・seed 2 つ = 60,768 問・`.tmp/qa272/tests.mts`）も かさなり 0。WrongPractice の 解説は 送信の へんじ（いま つくった もの）なので これで なおる。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | 問い・解説で「」が かさなる（「Say mmm!」は「「んー！」って いって。」・「「ネコは よく ねる」は 事実だよ。」を えいごに すると？・ばめんは「「でんき」の とびらの おくで…」） | quiz・speed・passage・テスト（151 問） | ごく小 | なおした（src/lib/curriculum/nestQuotes.ts・makeQuestion と buildPassage の 出口・中の「」→『』・かずが あわない 文は そのまま・声 0・tests/loop272） |
+| 2 | ループ 263〜272 の なおし が 本番に 入って いない | デプロイ | 中 | のこす（ディスク 0.30 GB < 1.5 GB） |
+| 3 | L822 s16・L957 s17 の「～」が こわれた 黒板（ループ 270 #3） | L822・L957 | 小 | のこす（声が いる） |
+
 ## ループ 271（2027-01-01）— **あたらしい きりくち: 生成クイズ 16,400 問 ぜんぶ ＋ recap 3,600 行 → struct の 解説 1（src・声 0）**
 
 owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の あたらしい Update は なし。C: の あき 約 0.47 GB（`node .tmp/qa261/sizes.mjs`）→ 1.5 GB に たりない ので check:all・デプロイ しない（ループ 263〜270 と おなじ）。`public/tts/audio` 92,094 ファイルは ぜんぶ `.data/tts` と ハードリンク 済み（`.tmp/qa271/links.mjs`・nlink ≥ 2）→ ここでも あけられない。
