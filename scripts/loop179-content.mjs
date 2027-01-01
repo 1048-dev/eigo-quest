@@ -62,7 +62,7 @@ export const OPS = [
     "こたえは A！ transport は「むこうへ はこぶ」。trans は「むこうへ」。auto は「じぶんで」。わかったかな？",
     ["Transport means carry things across.", "trans-", "auto-"]),
   ...A(931, 19, "It's B! No, almost never. Hardly ever means almost never. Only two or three times a year. Fantastic!",
-    "こたえは B！「ううん、ほとんど ふらない。」 hardly ever は「ほとんど ～ない」。1ねんに たった 2、3かい。すばらしい！",
+    "こたえは B！「ううん、ほとんど ふらない。」 hardly ever は「ほとんど ～ない」。1ねんに たった 2、3かい。すばらしい！ きょうの 文「ここは ほとんど あめが ふらない。」",
     ["It hardly ever rains here.", "No, almost never."]),
   ...A(966, 19, "It's B! Under a strong table. Get under the table and protect your head. That's the safe way!",
     "こたえは B！「じょうぶな つくえの した。」 つくえの したに 入って あたまを まもろう。それが あんぜんな やりかただね！",

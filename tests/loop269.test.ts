@@ -34,10 +34,16 @@ describe("ループ 269", () => {
     expect(seg(92, 1).subtitleJa).toContain("きょうの ぶん「はい、どうぞ。 ― ありがとう。」");
     expect(seg(705, 1).subtitleJa).toContain("きょうの 文「いっしょに えきいんさんに きこう。」");
   });
-  it("声は かわらない（subtitleJa・recap・ownAnswer だけ）・OPS は 264・1〜2年は かなだけ", () => {
+  it("ループ 265／266 の しぼりで おちた 区切り: L662 s8・L701 s1・L716 s1", () => {
+    expect(seg(662, 8).subtitleJa).toContain("「ゴーグルを つけて。」「ホットプレートに さわらないで。」");
+    expect(seg(701, 1).subtitleJa).toContain("きょうの 文「まいごに なったら、おちついて えきいんさんに きこう。」");
+    expect(seg(716, 1).subtitleJa).toContain("きょうの 文「かおや がっこうめいは ネットに のせないでね。」");
+    expect(seg(1163, 6).subtitleJa).toContain("食べきれない ものが あったら、たなに おけるよ。");
+  });
+  it("声は かわらない（subtitleJa・recap・ownAnswer だけ）・OPS は 562・1〜2年は かなだけ", () => {
     const ok = (p: string) => p.endsWith(".subtitleJa") || p.startsWith("recap.highlightsJa") || p.endsWith(".ownAnswer");
     expect((OPS as Op[]).every(([, p]) => ok(p))).toBe(true);
-    expect((OPS as unknown[]).length).toBe(264);
+    expect((OPS as unknown[]).length).toBe(562);
     for (const [n, p] of OPS as Op[]) {
       if (n > 400 || !p.endsWith(".subtitleJa")) continue;
       const i = Number(p.split(".")[2]);

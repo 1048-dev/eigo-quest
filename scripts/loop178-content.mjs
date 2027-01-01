@@ -117,7 +117,7 @@ export const OPS = [
   // 2. L365: 「Add an S」の すぐ あとに has（have は has に かわる）
   S(365, 8, "say", "Here's the point. Two steps. Step one, This is Kiko. Step two, She likes fish. He or she? Add an S. But have becomes has! The town has a lighthouse!"),
   S(365, 8, "subtitleEn", "Here's the point. Two steps. Step one, This is Kiko. Step two, She likes fish. He or she? Add an S. But have becomes has! The town has a lighthouse!"),
-  S(365, 8, "subtitleJa", "ポイント。2ステップ。ステップ1「This is Kiko.」 ステップ2「She likes fish.」 he か she の あとは s を つけるよ。でも have は has に かわる！ The town has a lighthouse！"),
+  S(365, 8, "subtitleJa", "ポイント。2ステップ。ステップ1「This is Kiko.」 ステップ2「She likes fish.」 he か she の あとは s を つけるよ。でも have は has に かわる！ The town has a lighthouse！ たとえば「キコは さかなが すき。」「ハルは カメラを もって いるよ。」"),
   // 3. L693: キコは ムーン・レイク → リコは「たびは スター・ステーションで おわる」（いきさきが 2つ）
   [693, "conversation.lines.1.en", "Moon Lake, please.", "Star Station, please."],
   [693, "conversation.lines.1.ja", "ムーン・レイクまで おねがいします。", "スター・ステーションまで おねがいします。"],
