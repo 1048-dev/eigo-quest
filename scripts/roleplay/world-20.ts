@@ -611,9 +611,9 @@ export const WORLD_20: LessonRolePlay[] = [
       ["You should stay in one place.", "うごかないで、その ばしょで まって いた ほうが いいよ。", "OK! And wait for my friends.", "わかった！ ともだちを まつね。"],
       ["You have to find a festival helper.", "おまつりの スタッフを さがさなきゃ いけないよ。", "Good! Helpers are kind!", "いいね！ スタッフの ひとは やさしいもんね！"],
     ]),
-    T("What about trash?", "ゴミは どう する？", [
-      ["You must not leave trash on the beach.", "はまべに ゴミを おいて いっては いけないよ。", "Right! Keep the beach clean!", "そうだね！ はまべを きれいに しよう！"],
-      ["You have to take your trash home.", "ゴミは もって かえらなきゃ いけないよ。", "Yes! Or use a trash can!", "うん！ ゴミばこを つかっても いいね！"],
+    T("What about trash?", "ごみは どう する？", [
+      ["You must not leave trash on the beach.", "はまべに ごみを おいて いっては いけないよ。", "Right! Keep the beach clean!", "そうだね！ はまべを きれいに しよう！"],
+      ["You have to take your trash home.", "ごみは もって かえらなきゃ いけないよ。", "Yes! Or use a trash can!", "うん！ ごみばこを つかっても いいね！"],
     ]),
     T("Great rules! Now ask me one!", "いい きまり！ こんどは わたしに 1つ きいて！", [
       ["Do I have to stay with my group?", "グループと いっしょに いなきゃ いけない？", "Yes, you do! Always!", "うん、そうだよ！ いつもね！"],

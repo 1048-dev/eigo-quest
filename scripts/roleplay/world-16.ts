@@ -263,13 +263,13 @@ export const WORLD_16: LessonRolePlay[] = [
       ["I bought 〇〇.", "〇〇 を かったよ。", "Oh, nice!", "へえ、いいね！"],
     ]),
     T("Who is it for?", "だれに あげるの？", [
-      ["I bought it for my dad.", "パパに かったの。", "Your dad will love it!", "パパ、きっと よろこぶよ！"],
+      ["I bought it for my dad.", "おとうさんに かったの。", "Your dad will love it!", "おとうさん、きっと よろこぶよ！"],
       ["I bought it for my sister.", "おねえちゃんに かったの。", "How kind! She'll be happy!", "やさしい！ きっと よろこぶね！"],
       ["It's for me!", "じぶんの！", "Ha ha! Good choice!", "あはは！ いい えらびかた！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
-      ["What did you buy?", "なにを かったの？", "I bought a postcard for my mom! It has the tower on it.", "ママに えはがきを かったの！ とうの えが ついてるよ。"],
-      ["Riko, what did you buy?", "リコ、なにを かったの？", "I bought a postcard! It's for my mom.", "えはがきを かったの！ ママに あげるんだ。"],
+      ["What did you buy?", "なにを かったの？", "I bought a postcard for my mom! It has the tower on it.", "おかあさんに えはがきを かったの！ とうの えが ついてるよ。"],
+      ["Riko, what did you buy?", "リコ、なにを かったの？", "I bought a postcard! It's for my mom.", "えはがきを かったの！ おかあさんに あげるんだ。"],
     ]),
     T("Haru can't choose. What's a good present for him?", "ハルが えらべないんだって。ハルに なにが いいかな？", [
       ["A keychain! It's cute.", "キーホルダー！ かわいいよ。", "Good idea! Let's tell him!", "いい かんがえ！ おしえて あげよう！"],

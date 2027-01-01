@@ -303,7 +303,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["My idea is a bag that walks up the hill by itself.", "わたしの アイデアは、じぶんで さかを のぼる かばん。", "A walking bag? So fun!", "あるく かばん？ おもしろい！"],
     ]),
     T("I know! Let's add a little camera to it, so it can see Mr. Shell!", "そうだ！ ちいさな カメラを つけて、シェルさんが みえるように しよう！", [
-      ["That's a great idea! Let's draw it.", "それは いい アイデア！ えに かいて みよう。", "OK! I'll get some paper and pencils.", "うん！ かみと えんぴつを もって くるね。"],
+      ["That's a great idea! Let's draw it.", "それは すごい アイデア！ えに かいて みよう。", "OK! I'll get some paper and pencils.", "うん！ かみと えんぴつを もって くるね。"],
       ["Good idea! Let's make a model, too.", "いい かんがえ！ もけいも つくろう。", "Yes! I have some boxes and wheels.", "うん！ はこと タイヤが あるよ。"],
     ]),
   ], ["Small ideas can help a lot!", "ちいさな アイデアでも おおきな たすけに なるね！"]),
