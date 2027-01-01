@@ -99,7 +99,7 @@ export const OPS_LEFTOVER = [
   [956,"teacher.segments.19.subtitleJa","こたえは B！ しょくぶつ","こたえは B！ みどりの しょくぶつと 鳥を 見たから。しょくぶつ"],
   [958,"teacher.segments.20.say","It's B! The words","It's B! I think planting trees is a great idea. The words"],
   [958,"teacher.segments.20.subtitleEn","It's B! The words","It's B! I think planting trees is a great idea. The words"],
-  [958,"teacher.segments.20.subtitleJa","こたえは B！ I think","こたえは B！「木を うえるのは いい かんがえだと おもう。」 I think"],
+  [958,"teacher.segments.20.subtitleJa","こたえは B！ I think","こたえは B！「木を うえるのは すてきな アイデアだと おもう。」 I think"],
   [965,"teacher.segments.19.say","It's B! Very, very slowly.","It's B! As fast as your fingernails grow. Very, very slowly."],
   [965,"teacher.segments.19.subtitleEn","It's B! Very, very slowly.","It's B! As fast as your fingernails grow. Very, very slowly."],
   [965,"teacher.segments.19.subtitleJa","こたえは B！ とっても","こたえは B！ つめが のびる くらいの はやさ。とっても"],

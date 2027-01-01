@@ -679,18 +679,18 @@ export const WORLD_29: LessonRolePlay[] = [
 
   L(868, "birimo", [
     T("Let's pretend I'm Pip. I need opinion paragraphs for the last page! How do I write one?", "ぼくが ピップって ことに しよう。さいごの ページに のせる いけんぶんが ほしいんだ！ どう やって かくの？", [
-      ["First, write your opinion. Then, give two reasons.", "まず、じぶんの いけんを かいて。それから、りゆうを 2つ かいてね。", "Opinion, then two reasons. Got it!", "いけん、それから りゆう 2つ。わかった！"],
-      ["It's easy! First, write your opinion. Then, give two reasons.", "かんたんだよ！ まず、じぶんの いけんを かいて。それから、りゆうを 2つ かいてね。", "Easy? Great! I'll try.", "かんたん？ よかった！ やって みる。"],
+      ["First, write your opinion. Then, give two reasons.", "まず、じぶんの いけんを かいて。つぎに、りゆうを 2つ かいてね。", "Opinion, then two reasons. Got it!", "いけん、つぎに りゆう 2つ。わかった！"],
+      ["It's easy! First, write your opinion. Then, give two reasons.", "かんたんだよ！ まず、じぶんの いけんを かいて。つぎに、りゆうを 2つ かいてね。", "Easy? Great! I'll try.", "かんたん？ よかった！ やって みる。"],
     ]),
     T("Can you read me your paragraph?", "きみの いけんぶんを よんで くれる？", [
-      ["Sure! I think we should read every day. First, it's fun. Second, we learn new words. So, let's read together!", "いいよ！ まいにち よむと いいと おもう。まず、たのしい。つぎに、あたらしい ことばを おぼえる。だから、いっしょに よもう！", "Wonderful! That's a strong paragraph.", "すばらしい！ つよい いけんぶん だね。"],
-      ["Sure! I think we should play outside. First, it's fun. Second, it's healthy. So, let's play!", "いいよ！ そとで あそぶと いいと おもう。まず、たのしい。つぎに、けんこうに いい。だから、あそぼう！", "Wonderful! I want to play outside now.", "すばらしい！ いますぐ そとで あそびたく なった。"],
+      ["Sure! I think we should read every day. First, it's fun. Second, we learn new words. So, let's read together!", "いいよ！ まいにち よむと いいと おもう。1つめ、たのしい。2つめ、あたらしい ことばを おぼえる。だから、いっしょに よもう！", "Wonderful! That's a strong paragraph.", "すばらしい！ つよい いけんぶん だね。"],
+      ["Sure! I think we should play outside. First, it's fun. Second, it's healthy. So, let's play!", "いいよ！ そとで あそぶと いいと おもう。1つめ、たのしい。2つめ、けんこうに いい。だから、あそぼう！", "Wonderful! I want to play outside now.", "すばらしい！ いますぐ そとで あそびたく なった。"],
     ]),
-    T("Now here's mine. I think we should eat cake every day. First, it's sweet. Second, it's sweet!", "こんどは ぼくの。まいにち ケーキを たべると いいと おもう。まず、あまい。つぎに、あまい！", [
+    T("Now here's mine. I think we should eat cake every day. First, it's sweet. Second, it's sweet!", "こんどは ぼくの。まいにち ケーキを たべると いいと おもう。1つめ、あまい。2つめ、あまい！", [
       ["Ha ha! I partly agree. You need a different second reason.", "あはは！ いちぶは さんせい。2つめは ちがう りゆうが いるよ。", "Oops! Let me think again.", "おっと！ もう いちど かんがえるね。"],
       ["Cake is great, but you need a different reason.", "ケーキは いいけど、ちがう りゆうが いるよ。", "Oh, you're right! Let me think.", "あっ、そうだね！ かんがえて みる。"],
     ]),
-    T("OK! Second, it makes everyone smile! How should I end it?", "よし！ つぎに、みんなを えがおに する！ さいごは どう しめくくれば いい？", [
+    T("OK! Second, it makes everyone smile! How should I end it?", "よし！ 2つめ、みんなを えがおに する！ さいごは どう しめくくれば いい？", [
       ["Say your opinion again.", "もう いちど じぶんの いけんを いって。", "So, let's eat cake every day! Like that?", "だから、まいにち ケーキを たべよう！ こんな かんじ？"],
       ["Say your opinion again. It makes the paragraph strong.", "もう いちど じぶんの いけんを いって。いけんぶんが つよく なるよ。", "Strong like cake! I'll do it.", "ケーキ みたいに つよく！ そう するね。"],
     ]),

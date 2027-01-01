@@ -178,7 +178,7 @@ export const WORLD_17: LessonRolePlay[] = [
   ], ["Thank you for watching!", "みて くれて ありがとう！"]),
 
   L(488, "kiko", [
-    T("Will it be cold on the roof tonight? I'm a little worried.", "こんや おくじょうは さむいかな？ ちょっと しんぱい。", [
+    T("Will it be cold on the roof tonight? I'm a little worried.", "こんや やねの うえは さむいかな？ ちょっと しんぱい。", [
       ["It won't be cold. Don't worry.", "さむく ないよ。しんぱい しないで。", "Really? That's good!", "ほんとう？ よかった！"],
       ["Don't worry. It will be warm tonight.", "しんぱい しないで。こんやは あたたかいよ。", "Warm? Oh, good!", "あたたかい？ よかった！"],
     ]),
@@ -190,7 +190,7 @@ export const WORLD_17: LessonRolePlay[] = [
       ["No, it won't. The sky is clear.", "ううん、ふらないよ。そらが はれてるもん。", "Good! No clouds!", "よかった！ くもが ない！"],
       ["Don't worry. It won't rain.", "しんぱい しないで。あめは ふらないよ。", "OK! That's good news!", "うん！ いい しらせ だね！"],
     ]),
-    T("But it's dark on the roof. I'm a little scared!", "でも おくじょうは くらいよね。ちょっと こわい！", [
+    T("But it's dark on the roof. I'm a little scared!", "でも やねの うえは くらいよね。ちょっと こわい！", [
       ["Don't worry. I'll stay with you.", "しんぱい しないで。そばに いるよ。", "Thank you! You're so kind.", "ありがとう！ やさしいね。"],
       ["Don't worry. Let's bring a flashlight!", "しんぱい しないで。かいちゅうでんとうを もって いこう！", "Good idea! Then it won't be so dark.", "いい かんがえ！ それなら くらく ないね。"],
     ]),
