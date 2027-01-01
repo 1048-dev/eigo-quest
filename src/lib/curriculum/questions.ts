@@ -69,6 +69,7 @@ export interface Question {
 export type PublicQuestion = Omit<Question, "answer" | "explanationJa" | "itemId"> & { audioKey: string };
 // run20: hashSeed・audioKeyOf・toPublic は ./publicQuestion.ts（レッスン画面の JS を 小さく する ため）
 import { audioKeyOf, hashSeed, toPublic } from "./publicQuestion";
+import { nestQuotesQ } from "./nestQuotes";
 export { audioKeyOf, hashSeed, toPublic };
 
 // ---------------------------------------------------------------------------
@@ -870,7 +871,12 @@ function kanaSafeQuestion(item: LearningItemDef, type: QuestionType, pool: reado
     explanationJa: `せいかいは「${item.text}」。もういちど きいてみよう！` };
 }
 
+/** 改善ループ 272: 問い・解説の「」の 中の「」は『』（./nestQuotes.ts） */
 export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: readonly LearningItemDef[], rng: () => number, idx: number, ctx: MakeQuestionContext = {}): Question {
+  return nestQuotesQ(makeQuestionRaw(item, type, pool, rng, idx, ctx));
+}
+
+function makeQuestionRaw(item: LearningItemDef, type: QuestionType, pool: readonly LearningItemDef[], rng: () => number, idx: number, ctx: MakeQuestionContext = {}): Question {
   if (ctx.kana) return kanaSafeQuestion(item, type, pool, rng, idx, ctx);
   const band: GradeBand = gradeBand(ctx.lessonNo ?? item.lessonNo);
   const base = { id: `q${idx}`, itemId: item.id };

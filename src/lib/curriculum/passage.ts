@@ -12,6 +12,7 @@
 import type { LessonDef } from "@/lib/domain/types";
 import { shuffle } from "./shuffle";
 import { kanjiAllLearned } from "@/lib/kana/gradeKanji";
+import { nestQuotesQ } from "./nestQuotes";
 
 const hasKanji = (s: string) => !kanjiAllLearned(s, 0);
 
@@ -102,5 +103,6 @@ export function buildPassage(lesson: LessonDef, sceneOf: (lessonNo: number) => s
     questions.push({ id: "p3", promptJa: "この かいわは どんな ばめん？", ...c, explanationJa: `ばめんは「${scene}」。` });
   }
 
-  return { kind: "passage", minutes: 3, mode: lesson.lessonNo % 2 === 1 ? "listen" : "read", sceneJa: scene, lines, questions };
+  // 改善ループ 272: 問い・解説の「」の 中の「」は『』（ばめんは「『でんき』の とびらの おくで…」）
+  return { kind: "passage", minutes: 3, mode: lesson.lessonNo % 2 === 1 ? "listen" : "read", sceneJa: scene, lines, questions: questions.map(nestQuotesQ) };
 }
