@@ -617,19 +617,19 @@ export const WORLD_37: LessonRolePlay[] = [
   ], ["What a wonderful night. Every story was brave!", "すてきな よる だったね。どの おはなしも ゆうきが あったよ！"]),
 
   L(1106, "riko", [
-    T("Let's pretend I'm Nib. Here's a tale about a grumpy king and a girl named Tess. He made a rule: No singing! But at the end, he changed his mind. Do you have a question?", "わたしは ニブって ことに しよう。きげんの わるい おうさまと、テスと いう おんなのこの おはなしよ。おうさまは「うたっては いけない！」と いう きまりを つくったの。でも さいごに きが かわったの。なにか しつもんは ある？", [
+    T("Let's pretend I'm Nib. Here's a tale about a grumpy king and a girl named Tess. He made a rule: No singing! But at the end, he changed his mind. Do you have a question?", "わたしは ニブって ことに しよう。おこりんぼの おうさまと、テスと いう おんなのこの おはなしよ。おうさまは「うたっては いけない！」と いう きまりを つくったの。でも さいごに きが かわったの。なにか しつもんは ある？", [
       ["Yes. Why did he change his mind?", "うん。どうして きが かわったの？", "Good question! Read the tale and find out.", "いい しつもん！ おはなしを よんで たしかめてね。"],
       ["Yes! Why did he change his mind? Did someone sing?", "うん！ どうして きが かわったの？ だれかが うたったの？", "Ooh, good guess! Read the tale and find out.", "おっ、いい よそう！ おはなしを よんで たしかめてね。"],
     ]),
     T("Did you read it? So why did the king change his mind?", "よんだ？ じゃあ どうして おうさまは きが かわったの？", [
-      ["Because the song made him feel peaceful.", "うたを きいて おだやかな きもちに なったから。", "Yes! He hadn't felt like that for years.", "そう！ なんねんも そんな きもちに なって いなかったの。"],
+      ["Because the song made him feel peaceful.", "うたで こころが おだやかに なったから。", "Yes! He hadn't felt like that for years.", "そう！ なんねんも そんな きもちに なって いなかったの。"],
       ["Because Tess sang a gentle song to her goat.", "テスが ヤギに やさしい うたを うたったから。", "Right! The song was so gentle.", "そうね！ とても やさしい うた だったわ。"],
     ]),
     T("Well, I think he was just a mean king. What do you think?", "うーん。わたしは ただの いじわるな おうさま だったと おもうな。きみは どう おもう？", [
-      ["I see your point, but I think he was just tired.", "なるほど。でも、ただ つかれて いたんだと おもう。", "Tired? Oh, from all that noise!", "つかれて いた？ ああ、さわがしい おとの せいで！"],
+      ["I see your point, but I think he was just tired.", "いいたい ことは わかるけど、おうさまは ただ つかれて いたんだと おもう。", "Tired? Oh, from all that noise!", "つかれて いた？ ああ、さわがしい おとの せいで！"],
       ["I don't think so. He had headaches from all the noise.", "そうは おもわない。うるさくて ずつうが して いたんだよ。", "Oh, headaches! Poor king.", "ずつう！ かわいそうな おうさま。"],
     ]),
-    T("I see your point, but he stopped everyone from singing. That's a grumpy rule!", "なるほどね。でも みんなが うたうのを やめさせたのよ。きげんの わるい きまりだわ！", [
+    T("I see your point, but he stopped everyone from singing. That's a grumpy rule!", "いいたい ことは わかるけど、みんなが うたうのを やめさせたのよ。おこりんぼの きまりだわ！", [
       ["That's true, but I still think he was tired from all the noise.", "それは そうだけど、やっぱり さわがしくて つかれて いたんだと おもう。", "OK, you changed my mind a little!", "わかった、ちょっと きが かわったわ！"],
       ["I agree. But in the end, he let everyone sing again.", "そうだね。でも さいごには、また みんなに うたわせて あげたよ。", "That's true. He changed for the better.", "そうね。いい ほうに かわったのね。"],
     ]),

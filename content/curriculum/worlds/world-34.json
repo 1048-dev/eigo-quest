@@ -4031,7 +4031,7 @@
             {
               "partner": {
                 "en": "What's the purpose of your visit?",
-                "ja": "にゅうこくの もくてきは なんですか？"
+                "ja": "たびの もくてきは なんですか？"
               },
               "answers": [
                 {
@@ -4108,7 +4108,7 @@
               "answers": [
                 {
                   "en": "Thank you. What's the purpose of your visit? Sightseeing?",
-                  "ja": "ありがとう ございます。にゅうこくの もくてきは なんですか？ かんこう ですか？",
+                  "ja": "ありがとう ございます。たびの もくてきは なんですか？ かんこう ですか？",
                   "reply": {
                     "en": "Yes, sightseeing! I love old castles.",
                     "ja": "はい、かんこう です！ ふるい おしろが だいすき なんです。"
@@ -10982,7 +10982,7 @@
             {
               "partner": {
                 "en": "Would you like a room with a view of the Clock Tower?",
-                "ja": "とけいだいが みえる へやは いかがですか？"
+                "ja": "クロックタワーが みえる へやは いかがですか？"
               },
               "answers": [
                 {
@@ -10990,7 +10990,7 @@
                   "ja": "はい！ すてき です！",
                   "reply": {
                     "en": "Wonderful! The tower lights up in gold at night!",
-                    "ja": "よかった！ よるは とけいだいが きんいろに ひかるんですよ！"
+                    "ja": "よかった！ よるは クロックタワーが きんいろに ひかるんですよ！"
                   }
                 },
                 {
@@ -11035,7 +11035,7 @@
               "answers": [
                 {
                   "en": "Of course. Would you like a room with a view of the Clock Tower?",
-                  "ja": "もちろん。とけいだいが みえる へやは いかがですか？",
+                  "ja": "もちろん。クロックタワーが みえる へやは いかがですか？",
                   "reply": {
                     "en": "That sounds great! Thank you so much.",
                     "ja": "すてき！ ほんとうに ありがとう。"
@@ -11043,7 +11043,7 @@
                 },
                 {
                   "en": "Sure! Would you like a room with a view of the Clock Tower? It lights up at night.",
-                  "ja": "はい！ とけいだいが みえる へやは いかがですか？ よるは ひかるんですよ。",
+                  "ja": "はい！ クロックタワーが みえる へやは いかがですか？ よるは ひかるんですよ。",
                   "reply": {
                     "en": "Wow! That sounds great!",
                     "ja": "わあ！ すてき！"
@@ -11054,7 +11054,7 @@
           ],
           "closing": {
             "en": "Thank you for changing rooms so quickly! Let's watch the tower tonight!",
-            "ja": "すぐに へやを かえて くれて ありがとう！ こんやは とけいだいを ながめよう！"
+            "ja": "すぐに へやを かえて くれて ありがとう！ こんやは クロックタワーを ながめよう！"
           }
         }
       },
@@ -11087,7 +11087,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Ask for another plan. Could you give us a different room instead? Instead means in place of. Not this one, a new one!",
-            "subtitleJa": "きょうの ゴール。べつの あんを たのもう。「かわりに ちがう へやに して いただけますか？」 instead は「その かわりに」。これじゃ なくて、あたらしいのを！ きょうの 文「時計台が 見える へやは いかがですか？ ― それは いいですね！」",
+            "subtitleJa": "きょうの ゴール。べつの あんを たのもう。「かわりに ちがう へやに して いただけますか？」 instead は「その かわりに」。これじゃ なくて、あたらしいのを！ きょうの 文「クロックタワーが 見える へやは いかがですか？ ― すてき！」",
             "subtitleEn": "Today's goal. Ask for another plan. Could you give us a different room instead? Instead means in place of. Not this one, a new one!",
             "gesture": "point",
             "slide": {
@@ -11384,7 +11384,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Great job! You can ask for a new plan with instead, answer That sounds great, and make ize words. Next, go and talk with Birimo! See you!",
-            "subtitleJa": "よく できました！ instead で べつの あんを たのめるし、That sounds great で こたえられるし、ize の ことばも つくれるね。このあと ビリモと おはなし してね！ バイバイ！ きょうの 文「かわりに べつの へやに して もらえますか？」「もうしわけ ありませんが、あしたまで なおせません。」「時計台が 見える へやは いかがですか？ ― いいですね！」",
+            "subtitleJa": "よく できました！ instead で べつの あんを たのめるし、That sounds great で こたえられるし、ize の ことばも つくれるね。このあと ビリモと おはなし してね！ バイバイ！ きょうの 文「かわりに ちがう へやに して いただけますか？」「もうしわけ ありませんが、あしたまで なおせないんです。」「クロックタワーが 見える へやは いかがですか？ ― すてき！」",
             "subtitleEn": "Great job! You can ask for a new plan with instead, answer That sounds great, and make ize words. Next, go and talk with Birimo! See you!",
             "gesture": "clap",
             "slide": {

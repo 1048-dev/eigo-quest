@@ -120,7 +120,7 @@ export const OPS_GRADE4 = [
   [604,"teacher.segments.19.slide.items",null,["I'm sorry. I think you have the wrong number."]],
   [612,"teacher.segments.19.say",null,"It's A! Could you tell her to call me back? You ask with Could you. B is the helper's answer. You're a star!"],
   [612,"teacher.segments.19.subtitleEn",null,"It's A! Could you tell her to call me back? You ask with Could you. B is the helper's answer. You're a star!"],
-  [612,"teacher.segments.19.subtitleJa",null,"こたえは A！「おりかえし でんわするように つたえて くれる？」 Could you で たのむ。B は たのまれた 人の こたえ。すばらしい！"],
+  [612,"teacher.segments.19.subtitleJa",null,"こたえは A！「おりかえし でんわするように かのじょに つたえて もらえますか？」 Could you で たのむ。B は たのまれた 人の こたえ。すばらしい！"],
   [612,"teacher.segments.19.slide.items",null,["Could you tell her to call me back?"]],
   [624,"teacher.segments.19.say",null,"It's B! Keep it secret and tell an adult. Never share your password. You're a safety star!"],
   [624,"teacher.segments.19.subtitleEn",null,"It's B! Keep it secret and tell an adult. Never share your password. You're a safety star!"],

@@ -688,8 +688,8 @@ export const WORLD_33: LessonRolePlay[] = [
       ["I learned that volcanoes make hot springs and rich soil.", "かざんが おんせんと ゆたかな つちを つくるって まなんだよ。", "Right! Big vegetables grow in the rich soil.", "そのとおり！ ゆたかな つちで おおきな やさいが そだつんだ。"],
     ]),
     T("What did you learn about staying safe? Tell me three things!", "あんぜんに すごす ことでは なにを まなんだ？ 3つ おしえて！", [
-      ["When the ground shakes, get under a desk. If you hear a warning, go to high ground. Make sure your kit is ready.", "じめんが ゆれたら、つくえの したに はいる。けいほうが きこえたら、たかい ところへ いく。もちだし ぶくろの じゅんびを かならず して おく。", "Wonderful! You remembered everything.", "すばらしい！ ぜんぶ おぼえて いるね。"],
-      ["When the ground shakes, get under a desk. If you hear a warning, go to high ground.", "じめんが ゆれたら、つくえの したに はいる。けいほうが きこえたら、たかい ところへ いく。", "Great! And make sure your kit is ready, too.", "すばらしい！ それと、もちだし ぶくろの じゅんびも かならず してね。"],
+      ["When the ground shakes, get under a desk. If you hear a warning, go to high ground. Make sure your kit is ready.", "じめんが ゆれたら、つくえの したに もぐろう。けいほうが きこえたら、たかい ところへ いこう。もちだし ぶくろの じゅんびを かならず して おこう。", "Wonderful! You remembered everything.", "すばらしい！ ぜんぶ おぼえて いるね。"],
+      ["When the ground shakes, get under a desk. If you hear a warning, go to high ground.", "じめんが ゆれたら、つくえの したに もぐろう。けいほうが きこえたら、たかい ところへ いこう。", "Great! And make sure your kit is ready, too.", "すばらしい！ それと、もちだし ぶくろの じゅんびも かならず してね。"],
     ]),
     T("Now let's switch! You're Dr. Mori, and I'm a student. Ask me!", "こんどは こうたい！ きみが モリ はかせで、ぼくが せいと。ぼくに きいて！", [
       ["What did you learn on the island?", "しまで なにを まなんだ？", "I learned that the earth is made of layers!", "ちきゅうは そうで できて いるって まなんだよ！"],

@@ -101,7 +101,7 @@ export const OPS = [
     ["Could I have a blanket, please?"]),
   ...A(845, 19,
     "It's A! Opinion, reason, example. I think reading is fun. One reason is that books take us to new places. Five more lenses to go!",
-    "こたえは A！ いけん、りゆう、れい。「よむ ことは たのしい。りゆうは、本が あたらしい ばしょへ つれて いって くれる から。」 レンズは あと 5こ！",
+    "こたえは A！ いけん、りゆう、れい。「本を よむのは たのしいと おもう。りゆうの 1つは、本が あたらしい ばしょに つれて いって くれる こと。」 レンズは あと 5こ！",
     ["Opinion, reason, example.", "I think reading is fun. One reason is that books take us to new places."]),
   ...A(892, 19,
     "It's B! Maybe it will happen. Students might learn at home with robots. Might is a small maybe. You're kinda amazing!",

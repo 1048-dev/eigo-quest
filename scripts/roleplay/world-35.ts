@@ -706,7 +706,7 @@ export const WORLD_35: LessonRolePlay[] = [
   L(1050, "riko", [
     T("Let's pretend I'm Mayor Hart. Welcome to the Grand Finale! What did you learn at the Hall of Wisdom?", "わたしは ハート しちょうって ことに しよう。グランドフィナーレへ ようこそ！ ちえの ぎじどうで なにを まなびましたか？", [
       ["I learned that listening is very important.", "きく ことが とても たいせつだと まなびました。", "Listening! That's the heart of a council.", "きく こと！ それが ぎかいの いちばん たいせつな ところ ですね。"],
-      ["Every voice matters, and good listeners make good speakers!", "みんなの こえが たいせつ。そして、よく きく ひとは よく はなせる ひと！", "What a wonderful message!", "なんて すてきな メッセージ！"],
+      ["Every voice matters, and good listeners make good speakers!", "どの こえも たいせつ。そして よい ききては よい はなしてに なる！", "What a wonderful message!", "なんて すてきな メッセージ！"],
       ["I learned to 〇〇.", "〇〇 ことを まなびました。", "Thank you! That's a great thing to learn.", "ありがとう！ すてきな まなび ですね。"],
     ]),
     T("Can you give me an example?", "れいを あげて くれますか？", [

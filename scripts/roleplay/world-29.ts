@@ -559,7 +559,7 @@ export const WORLD_29: LessonRolePlay[] = [
   ], ["I'll count the votes later!", "あとで ひょうを かぞえるね！"]),
 
   L(863, "kiko", [
-    T("Let's pretend I'm Pip. Big news! There's a giant cake under the lighthouse!", "わたしが ピップって ことに しよう。ビッグニュース！ とうだいの したに おおきな ケーキが あるよ！", [
+    T("Let's pretend I'm Pip. Big news! There's a giant cake under the lighthouse!", "わたしが ピップって ことに しよう。大ニュース！ とうだいの したに おおきな ケーキが あるよ！", [
       ["Is that true? Where did you read that?", "それ ほんとう？ どこで よんだの？", "On a note at the harbor! Here it is.", "みなとの メモで！ これだよ。"],
       ["A giant cake? Is that true? Where did you read that?", "おおきな ケーキ？ それ ほんとう？ どこで よんだの？", "I read it on a note at the harbor. Look!", "みなとの メモで よんだの。みて！"],
     ]),
@@ -572,8 +572,8 @@ export const WORLD_29: LessonRolePlay[] = [
       ["I think a cake is better because I can eat it!", "たべられるから、ケーキの ほうが いいと おもう！", "Ha ha! I see your point.", "あはは！ いいたい ことは わかるよ。"],
     ]),
     T("Now let's switch! You tell me some news, and I'll check it!", "こんどは こうたい しよう！ きみが ニュースを はなして、わたしが たしかめるね！", [
-      ["Good idea! Big news! A whale is in the harbor!", "いい かんがえ！ ビッグニュース！ みなとに クジラが いるよ！", "A whale? Really?", "クジラ？ ほんとう？"],
-      ["Good idea! Big news! Anchor found a treasure box!", "いい かんがえ！ ビッグニュース！ アンカーが たからばこを みつけたよ！", "A treasure box? Really?", "たからばこ？ ほんとう？"],
+      ["Good idea! Big news! A whale is in the harbor!", "いい かんがえ！ 大ニュース！ みなとに クジラが いるよ！", "A whale? Really?", "クジラ？ ほんとう？"],
+      ["Good idea! Big news! Anchor found a treasure box!", "いい かんがえ！ 大ニュース！ アンカーが たからばこを みつけたよ！", "A treasure box? Really?", "たからばこ？ ほんとう？"],
     ]),
     T("Hmm. Where did you read that?", "うーん。どこで よんだの？", [
       ["I read it on a note at the harbor.", "みなとの メモで よんだよ。", "A note again? Let's go and look at it!", "また メモ？ みに いこう！"],

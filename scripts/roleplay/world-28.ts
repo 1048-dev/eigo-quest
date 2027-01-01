@@ -236,7 +236,7 @@ export const WORLD_28: LessonRolePlay[] = [
       ["Hi, everyone! This is our video about Japan!", "みなさん、こんにちは！ にほんの ビデオだよ！", "Nice smile! Let's go!", "いい えがお！ いこう！"],
     ]),
     T("Look, a big red gate! What's this?", "みて、おおきな あかい もん！ これは なに？", [
-      ["This is a shrine. You can make a wish here.", "これは じんじゃ。ここで ねがいごとが できるよ。", "A wish? I wish for snacks!", "ねがいごと？ おかしが ほしいって おねがい しよう！"],
+      ["This is a shrine. You can make a wish here.", "ここは じんじゃだよ。ここで おねがいごとが できるよ。", "A wish? I wish for snacks!", "ねがいごと？ おかしが ほしいって おねがい しよう！"],
       ["It's a shrine. People pray here.", "じんじゃだよ。みんな ここで おいのり するの。", "Let me pray, too. I wish for snacks!", "ぼくも おいのり しよう。おかしが ほしい！"],
     ]),
     T("Oops! The camera is upside down! Can you fix it?", "あっ！ カメラが さかさま！ なおして くれる？", [
@@ -436,20 +436,20 @@ export const WORLD_28: LessonRolePlay[] = [
       ["A blue thread! It's a clue!", "あおい いと！ てがかりだ！", "A clue! Let's follow it!", "てがかり！ たどって みよう！"],
       ["It's a blue thread from your scarf!", "きみの マフラーの あおい いとだよ！", "From my scarf? Let's follow it!", "ぼくの マフラーの？ たどって みよう！"],
     ]),
-    T("Listen! Peep, peep! What do you think it is?", "きいて！ ピーピー！ なんだと おもう？", [
-      ["It must be a bird!", "きっと とりだ！", "A bird? Let's go and see!", "とり？ みに いこう！"],
+    T("Listen! Peep, peep! What do you think it is?", "きいて！ ピヨ、ピヨ！ なんだと おもう？", [
+      ["It must be a bird!", "とりに ちがいない！", "A bird? Let's go and see!", "とり？ みに いこう！"],
       ["I think it's a little bird!", "ちいさな とりだと おもう！", "A little bird? Let's go and see!", "ちいさな とり？ みに いこう！"],
     ]),
     T("Look up in the tree! What can you see?", "きの うえを みて！ なにが みえる？", [
-      ["Your scarf is up there! Look! A baby bird is sleeping in it.", "きみの マフラーが あそこに ある！ みて！ ひなが その なかで ねてるよ。", "Oh, how cute! It's using my scarf as a bed.", "わあ、かわいい！ ぼくの マフラーを ベッドに してる。"],
+      ["Your scarf is up there! Look! A baby bird is sleeping in it.", "きみの マフラーが あそこに ある！ みて！ ひなどりが その なかで ねてるよ。", "Oh, how cute! It's using my scarf as a bed.", "わあ、かわいい！ ぼくの マフラーを ベッドに してる。"],
       ["There's your scarf! A little bird is in it.", "きみの マフラーが あった！ なかに ちいさな とりが いるよ。", "Oh, how cute! It's using my scarf as a bed.", "わあ、かわいい！ ぼくの マフラーを ベッドに してる。"],
     ]),
     T("Now let's switch! You're a reporter on TV, and I'm watching. Start the news!", "こんどは こうたい しよう！ きみは テレビの レポーターで、ぼくは みてる ひと。ニュースを はじめて！", [
-      ["Aino's scarf is gone! Where did it go?", "アイノの マフラーが きえた！ どこへ いったの？", "Oh no! What happened next?", "たいへん！ それから どう なったの？"],
+      ["Aino's scarf is gone! Where did it go?", "アイノの マフラーが ない！ どこへ いったの？", "Oh no! What happened next?", "たいへん！ それから どう なったの？"],
       ["Good evening! Today, there was a mystery on the bridge.", "こんばんは！ きょう、はしの うえで なぞの じけんが ありました。", "A mystery? What happened?", "なぞの じけん？ なにが あったの？"],
     ]),
     T("Tell the story. Use the words First and Suddenly!", "おはなしを して。First と Suddenly を つかってね！", [
-      ["First, we found a clue. Suddenly, we heard a noise. It must be a bird!", "まず、てがかりを みつけました。とつぜん、おとが きこえました。きっと とりです！", "What a great news story!", "すばらしい ニュース！"],
+      ["First, we found a clue. Suddenly, we heard a noise. It must be a bird!", "まず、てがかりを みつけました。すると とつぜん、おとが きこえました。ことりに ちがいありません！", "What a great news story!", "すばらしい ニュース！"],
       ["First, we found a blue thread. Suddenly, we heard a bird.", "まず、あおい いとを みつけました。とつぜん、とりの こえが きこえました。", "What a great news story!", "すばらしい ニュース！"],
     ]),
   ], ["Let's switch back! I'm Aino again. OK, little bird, you can keep my scarf!", "もとに もどるね！ ぼくは また アイノ。いいよ、ことりさん、マフラーは あげる！"]),

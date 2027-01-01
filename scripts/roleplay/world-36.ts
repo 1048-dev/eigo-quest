@@ -84,13 +84,13 @@ export const WORLD_36: LessonRolePlay[] = [
   ], ["You read the chart like a real scientist! The deep sea is full of secrets.", "ほんものの かがくしゃ みたいに ひょうが よめたね！ しんかいは ひみつで いっぱい だよ。"]),
 
   L(1054, "riko", [
-    T("Let's pretend I'm Dr. Vale. Here's my research card about pressure. What does pressure do?", "わたしは ヴェイルはかせって ことに しよう。これが すいあつの けんきゅう カードよ。すいあつって どう はたらくの？", [
+    T("Let's pretend I'm Dr. Vale. Here's my research card about pressure. What does pressure do?", "わたしは ヴェイルはかせって ことに しよう。これが すいあつの けんきゅう カードよ。すいあつって なにを するの？", [
       ["The water pushes harder and harder as you go deeper.", "ふかく もぐるほど、みずが どんどん つよく おすんです。", "Right! At 4,000 meters, it pushes about 400 times harder than at the surface.", "そのとおり！ 4000メートルでは、うみの ひょうめんより やく 400ばいも つよく おすの。"],
       ["It means the water pushes harder and harder as you go deeper.", "ふかく もぐるほど、みずが どんどん つよく おすって ことです。", "Exactly! It pushes about 400 times harder at 4,000 meters.", "そのとおり！ 4000メートルでは やく 400ばいよ。"],
     ]),
     T("So how do fish live out there?", "じゃあ、さかなは そとで どうやって くらして いるのかしら？", [
-      ["Deep-sea animals have special bodies.", "しんかいの いきものは とくべつな からだを して いるんです。", "That's right! Let's look at the card.", "そのとおり！ カードを みて みましょう。"],
-      ["I know! Deep-sea animals have special bodies.", "しってる！ しんかいの いきものは とくべつな からだを して いるんだ。", "Wonderful! You know a lot.", "すばらしい！ よく しってるわね。"],
+      ["Deep-sea animals have special bodies.", "しんかいの いきものは とくべつな からだを もって いるんです。", "That's right! Let's look at the card.", "そのとおり！ カードを みて みましょう。"],
+      ["I know! Deep-sea animals have special bodies.", "しってる！ しんかいの いきものは とくべつな からだを もって いるんだ。", "Wonderful! You know a lot.", "すばらしい！ よく しってるわね。"],
     ]),
     T("Why don't they get crushed?", "どうして つぶれないの？", [
       ["Because many of them have soft bodies and no air sacs.", "おおくは からだが やわらかくて、くうきの ふくろが ない から です。", "Excellent! So the pressure doesn't crush them.", "すばらしい！ だから すいあつで つぶれないのね。"],
@@ -101,7 +101,7 @@ export const WORLD_36: LessonRolePlay[] = [
       ["Because it's so dark down here.", "ここは とても くらい から。", "Yes! Big eyes catch tiny bits of light.", "そう！ おおきな めは ちいさな ひかりを とらえるの。"],
     ]),
     T("Now let's switch! You're Dr. Vale, and I'm your student. Give me a quiz!", "こんどは こうたい！ きみが ヴェイルはかせで、わたしが せいと。わたしに クイズを だして！", [
-      ["What does pressure do?", "すいあつって どう はたらくの？", "The water pushes harder and harder as you go deeper!", "ふかく もぐるほど、みずが どんどん つよく おすの！"],
+      ["What does pressure do?", "すいあつって なにを するの？", "The water pushes harder and harder as you go deeper!", "ふかく もぐるほど、みずが どんどん つよく おすの！"],
       ["Why don't they get crushed?", "どうして つぶれないの？", "Because many of them have soft bodies and no air sacs!", "おおくは からだが やわらかくて、くうきの ふくろが ない から！"],
     ]),
   ], ["What a great quiz! Now let's go see the dumbo octopus. Flap, flap!", "すてきな クイズ だった！ さあ、メンダコを みに いこう。パタパタ！"]),
@@ -448,8 +448,8 @@ export const WORLD_36: LessonRolePlay[] = [
       ["That light is very important in the dark. And that the deep sea is amazing.", "くらやみでは ひかりが とても たいせつ だって こと。それから、しんかいは すごい ところ だって こと。", "Two great ideas!", "すてきな かんがえが 2つ！"],
     ]),
     T("Do you have a question for me?", "ぼくに なにか しつもんは ある？", [
-      ["Yes. How should I end my talk?", "うん。はっぴょうは どう やって おわれば いい？", "Say your main point again and add a message.", "いちばん だいじな ことを もう いちど いって、メッセージを そえるんだよ。"],
-      ["Yes! How should I end my talk? I want a better ending.", "うん！ はっぴょうは どう やって おわれば いい？ もっと いい おわりかたに したいんだ。", "Easy! Say your main point again and add a message.", "かんたん！ いちばん だいじな ことを もう いちど いって、メッセージを そえるんだ。"],
+      ["Yes. How should I end my talk?", "うん。はっぴょうは どう やって おわれば いい？", "Say your main point again and add a message.", "いちばん たいせつな ことを もう いちど いって、メッセージを そえるんだよ。"],
+      ["Yes! How should I end my talk? I want a better ending.", "うん！ はっぴょうは どう やって おわれば いい？ もっと いい おわりかたに したいんだ。", "Easy! Say your main point again and add a message.", "かんたん！ いちばん たいせつな ことを もう いちど いって、メッセージを そえるんだ。"],
     ]),
     T("Try it now! How will you end your talk?", "いま やって みて！ どう やって おわる？", [
       ["In conclusion, the deep sea is full of surprises. Let's keep exploring!", "さいごに まとめると、しんかいは おどろきで いっぱい です。これからも たんけんを つづけよう！", "That's much better!", "ずっと よく なったね！"],
@@ -464,8 +464,8 @@ export const WORLD_36: LessonRolePlay[] = [
       ["Nice talk! What do you want your listeners to remember?", "いい はっぴょう だったね！ きく ひとに なにを おぼえて いて ほしい？", "Thanks! That the deep sea is full of surprises!", "ありがとう！ しんかいは おどろきで いっぱい だって こと！"],
     ]),
     T("But my ending was a bit sudden. How should I end my talk?", "でも おわりかたが ちょっと とつぜん だったんだ。はっぴょうは どう やって おわれば いい？", [
-      ["Say your main point again and add a message.", "いちばん だいじな ことを もう いちど いって、メッセージを そえてね。", "Got it! Main point, then a message.", "わかった！ だいじな こと、それから メッセージ だね。"],
-      ["Say your main point again and add a message. You can do it!", "いちばん だいじな ことを もう いちど いって、メッセージを そえてね。きみなら できるよ！", "Thanks! I'll try it right now.", "ありがとう！ いますぐ やって みるね。"],
+      ["Say your main point again and add a message.", "いちばん たいせつな ことを もう いちど いって、メッセージを そえてね。", "Got it! Main point, then a message.", "わかった！ たいせつな こと、それから メッセージ だね。"],
+      ["Say your main point again and add a message. You can do it!", "いちばん たいせつな ことを もう いちど いって、メッセージを そえてね。きみなら できるよ！", "Thanks! I'll try it right now.", "ありがとう！ いますぐ やって みるね。"],
     ]),
   ],["What a great ending! Your listeners will remember it.", "すてきな おわりかた！ きく ひとも きっと おぼえて いるよ。"]),
 

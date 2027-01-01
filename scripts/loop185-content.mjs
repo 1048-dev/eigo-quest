@@ -65,7 +65,7 @@ export const OPS_LEFTOVER = [
   [827,"teacher.segments.19.subtitleJa","こたえは A！ made of","こたえは A！「It's made of paper.」 made of"],
   [828,"teacher.segments.19.say","It's A! Scarves","It's A! It must be a bird! Scarves"],
   [828,"teacher.segments.19.subtitleEn","It's A! Scarves","It's A! It must be a bird! Scarves"],
-  [828,"teacher.segments.19.subtitleJa","こたえは A！ マフラー","こたえは A！「とりに ちがいない！」 マフラー"],
+  [828,"teacher.segments.19.subtitleJa","こたえは A！ マフラー","こたえは A！「ことりに ちがいない！」 マフラー"],
   [843,"teacher.segments.19.say","It's A! For example shows","It's A! For example, they wash their faces every day. For example shows"],
   [843,"teacher.segments.19.subtitleEn","It's A! For example shows","It's A! For example, they wash their faces every day. For example shows"],
   [843,"teacher.segments.19.subtitleJa","こたえは A！ For example","こたえは A！「たとえば、まいにち かおを あらうの。」 For example"],

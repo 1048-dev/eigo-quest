@@ -157,7 +157,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Here you are.", "はい、どうぞ。", "Thank you.", "ありがとう ございます。"],
       ["Here you are. We're traveling together.", "はい、どうぞ。みんなで いっしょに りょこう して います。", "Thank you. I see your group.", "ありがとう ございます。グループ ですね。"],
     ]),
-    T("What's the purpose of your visit?", "にゅうこくの もくてきは なんですか？", [
+    T("What's the purpose of your visit?", "たびの もくてきは なんですか？", [
       ["Sightseeing.", "かんこう です。", "Sightseeing. Nice!", "かんこう ですね。いいですね！"],
       ["Sightseeing. I want to see the Clock Tower.", "かんこう です。とけいとうが みたいです。", "The Clock Tower is beautiful!", "とけいとうは とても きれい ですよ！"],
     ]),
@@ -170,7 +170,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["We're staying at the Seagull Hotel in Brightwater.", "ブライトウォーターの シーガル・ホテルに とまります。", "Good choice! You can see the sea from there.", "いい ところ ですね！ そこから うみが みえますよ。"],
     ]),
     T("Now let's switch! You're the officer, and I'm the traveler. Here's my passport!", "こんどは こうたい！ きみが しんさかんで、ぼくが りょこうしゃ。はい、パスポート！", [
-      ["Thank you. What's the purpose of your visit? Sightseeing?", "ありがとう ございます。にゅうこくの もくてきは なんですか？ かんこう ですか？", "Yes, sightseeing! I love old castles.", "はい、かんこう です！ ふるい おしろが だいすき なんです。"],
+      ["Thank you. What's the purpose of your visit? Sightseeing?", "ありがとう ございます。たびの もくてきは なんですか？ かんこう ですか？", "Yes, sightseeing! I love old castles.", "はい、かんこう です！ ふるい おしろが だいすき なんです。"],
       ["Welcome! How long will you stay? Where are you staying?", "ようこそ！ どのくらい たいざい しますか？ どこに とまりますか？", "For five days, at the Seagull Hotel!", "いつかかん、シーガル・ホテルに とまります！"],
     ]),
   ], ["You were a great officer! Let's find our next flight!", "すてきな しんさかん だったよ！ つぎの ひこうきを さがそう！"]),
@@ -423,8 +423,8 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Could you give us a different room instead?", "かわりに ちがう へやに して もらえますか？", "Of course.", "もちろん です。"],
       ["The air conditioner is broken. Could you give us a different room instead?", "エアコンが こわれて いるんです。かわりに ちがう へやに して もらえますか？", "I'm so sorry about that. Of course!", "それは もうしわけ ありません。もちろん です！"],
     ]),
-    T("Would you like a room with a view of the Clock Tower?", "とけいだいが みえる へやは いかがですか？", [
-      ["Yes! That sounds great!", "はい！ すてき です！", "Wonderful! The tower lights up in gold at night!", "よかった！ よるは とけいだいが きんいろに ひかるんですよ！"],
+    T("Would you like a room with a view of the Clock Tower?", "クロックタワーが みえる へやは いかがですか？", [
+      ["Yes! That sounds great!", "はい！ すてき です！", "Wonderful! The tower lights up in gold at night!", "よかった！ よるは クロックタワーが きんいろに ひかるんですよ！"],
       ["Sure! Is it on a high floor?", "はい！ たかい かい ですか？", "Yes, it is! The view is amazing!", "はい、そうです！ ながめが すばらしい ですよ！"],
     ]),
     T("Now let's switch! You're Sam, and I'm the guest. Can you fix the air conditioner today?", "こんどは こうたい！ きみが サムで、ぼくが おきゃくさん。エアコンは きょう なおせますか？", [
@@ -432,10 +432,10 @@ export const WORLD_34: LessonRolePlay[] = [
       ["No, I'm sorry, but we can't fix it until tomorrow. It needs a new part.", "いいえ、もうしわけ ないけど、あしたまで なおせないんです。あたらしい ぶひんが いるんです。", "A new part? Oh no!", "あたらしい ぶひん？ そんなあ！"],
     ]),
     T("Now you're Mr. Lee! Could you give us a different room instead?", "こんどは きみが リーさん！ かわりに ちがう へやに して もらえますか？", [
-      ["Of course. Would you like a room with a view of the Clock Tower?", "もちろん。とけいだいが みえる へやは いかがですか？", "That sounds great! Thank you so much.", "すてき！ ほんとうに ありがとう。"],
-      ["Sure! Would you like a room with a view of the Clock Tower? It lights up at night.", "はい！ とけいだいが みえる へやは いかがですか？ よるは ひかるんですよ。", "Wow! That sounds great!", "わあ！ すてき！"],
+      ["Of course. Would you like a room with a view of the Clock Tower?", "もちろん。クロックタワーが みえる へやは いかがですか？", "That sounds great! Thank you so much.", "すてき！ ほんとうに ありがとう。"],
+      ["Sure! Would you like a room with a view of the Clock Tower? It lights up at night.", "はい！ クロックタワーが みえる へやは いかがですか？ よるは ひかるんですよ。", "Wow! That sounds great!", "わあ！ すてき！"],
     ]),
-  ], ["Thank you for changing rooms so quickly! Let's watch the tower tonight!", "すぐに へやを かえて くれて ありがとう！ こんやは とけいだいを ながめよう！"]),
+  ], ["Thank you for changing rooms so quickly! Let's watch the tower tonight!", "すぐに へやを かえて くれて ありがとう！ こんやは クロックタワーを ながめよう！"]),
 
   L(1009, "haru", [
     T("Let's pretend I'm Mr. Lee, and you're Ms. Emma. Oh, you look worried. What's wrong?", "ぼくは リーさんで、きみは エマせんせいって ことに しよう。あれ、しんぱい そうな かお ですね。どう しましたか？", [
