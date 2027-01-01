@@ -5970,7 +5970,7 @@
               "answers": [
                 {
                   "en": "Are you surprised?",
-                  "ja": "びっくり してる？",
+                  "ja": "びっくり してるの？",
                   "reply": {
                     "en": "Yes! I'm very surprised!",
                     "ja": "そう！ すごく びっくり してる！"
@@ -5994,7 +5994,7 @@
               "answers": [
                 {
                   "en": "You look bored.",
-                  "ja": "たいくつ そう だね。",
+                  "ja": "たいくつ そうだね。",
                   "reply": {
                     "en": "That's it! I'm so bored!",
                     "ja": "それ！ すごく たいくつ！"
@@ -6013,12 +6013,12 @@
             {
               "partner": {
                 "en": "Now you act, and I'll guess! Are you surprised?",
-                "ja": "こんどは きみが やって、ぼくが あてるよ！ びっくり してる？"
+                "ja": "こんどは きみが やって、ぼくが あてるよ！ びっくり してるの？"
               },
               "answers": [
                 {
                   "en": "No, I'm confused!",
-                  "ja": "ううん、こんらん してる！",
+                  "ja": "ちがうよ、こんらん してるの！",
                   "reply": {
                     "en": "Confused! Oh, that was hard!",
                     "ja": "こんらん！ うわあ、むずかしかった！"
@@ -6042,7 +6042,7 @@
               "answers": [
                 {
                   "en": "That's right! Your turn.",
-                  "ja": "あたり！ あなたの ばん。",
+                  "ja": "あたり！ つぎは あなたの ばん。",
                   "reply": {
                     "en": "Yay! OK, here's my last one.",
                     "ja": "やった！ じゃあ、さいごの もんだい だよ。"
@@ -6150,7 +6150,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Guess a friend's feeling. Are you surprised? You look bored. And answer, No, I'm confused!",
-            "subtitleJa": "きょうの ゴール。ともだちの きもちを あてよう。「びっくり してるの？」「たいくつ そうだね。」 こたえは「ちがうよ、こんらん してるの！」 きょうの 文「たいくつ そうだね。 ― あたり！」",
+            "subtitleJa": "きょうの ゴール。ともだちの きもちを あてよう。「びっくり してるの？」「たいくつ そうだね。」 こたえは「ちがうよ、こんらん してるの！」 きょうの 文「たいくつ そうだね。 ― あたり！ つぎは あなたの ばん。」",
             "subtitleEn": "Today's goal. Guess a friend's feeling. Are you surprised? You look bored. And answer, No, I'm confused!",
             "gesture": "point",
             "slide": {
@@ -6263,7 +6263,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the point. Use Are you to ask. Use You look when you see a face. A wrong guess? No problem! Just guess again.",
-            "subtitleJa": "ポイント。きく ときは Are you。かおを みて いう ときは You look。はずれても だいじょうぶ！ もう いちど あてて みよう。 たとえば「びっくり してる？」「たいくつ そうだね。 ― あたり！ つぎは あなたの ばん。」",
+            "subtitleJa": "ポイント。きく ときは Are you。かおを みて いう ときは You look。はずれても だいじょうぶ！ もう いちど あてて みよう。 たとえば「びっくり してるの？」「たいくつ そうだね。 ― あたり！ つぎは あなたの ばん。」",
             "subtitleEn": "Here's the point. Use Are you to ask. Use You look when you see a face. A wrong guess? No problem! Just guess again.",
             "gesture": "nod",
             "slide": {
@@ -6405,7 +6405,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "You look bored. That's right! Your turn.",
-            "subtitleJa": "「たいくつ そうだね。」「あたり！ つぎは きみの ばん。」",
+            "subtitleJa": "「たいくつ そうだね。 ― あたり！ つぎは あなたの ばん。」",
             "subtitleEn": "You look bored. That's right! Your turn.",
             "gesture": "nod",
             "slide": {
@@ -6469,7 +6469,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "What a fun game! You can guess feelings with Are you and You look, and act them with your whole body. Next, go and talk with Birimo! See you!",
-            "subtitleJa": "たのしい ゲーム だったね！ Are you と You look で きもちを あてられるね。からだ ぜんぶで きもちを えんじられるね。このあと ビリモと おはなし してね！ バイバイ！ きょうの 文「びっくり してる？」「ううん、わけが わからないの！」「たいくつ そうだね。 ― あたり！ つぎは あなたの ばん。」",
+            "subtitleJa": "たのしい ゲーム だったね！ Are you と You look で きもちを あてられるね。からだ ぜんぶで きもちを えんじられるね。このあと ビリモと おはなし してね！ バイバイ！ きょうの 文「びっくり してるの？」「ちがうよ、こんらん してるの！」「たいくつ そうだね。 ― あたり！ つぎは あなたの ばん。」",
             "subtitleEn": "What a fun game! You can guess feelings with Are you and You look, and act them with your whole body. Next, go and talk with Birimo! See you!",
             "gesture": "clap",
             "slide": {

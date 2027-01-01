@@ -105,7 +105,7 @@ export const OPS_LEFTOVER = [
   [965,"teacher.segments.19.subtitleJa","こたえは B！ とっても","こたえは B！ つめが のびる くらいの はやさ。とっても"],
   [973,"teacher.segments.19.say","It's B! It's the exact spot","It's B! By the big camphor tree at the gate. It's the exact spot"],
   [973,"teacher.segments.19.subtitleEn","It's B! It's the exact spot","It's B! By the big camphor tree at the gate. It's the exact spot"],
-  [973,"teacher.segments.19.subtitleJa","こたえは B！ ぴったり","こたえは B！ もんの そばの 大きな クスノキの ところ。ぴったり"],
+  [973,"teacher.segments.19.subtitleJa","こたえは B！ ぴったり","こたえは B！ もんの ところの 大きな クスノキの そば。ぴったり"],
   [973,"teacher.segments.19.slide.items",null,["By the big camphor tree at the gate."]],
   [1008,"teacher.segments.18.say","It's A! Instead means","It's A! Could I have a different soup instead? Instead means"],
   [1008,"teacher.segments.18.subtitleEn","It's A! Instead means","It's A! Could I have a different soup instead? Instead means"],

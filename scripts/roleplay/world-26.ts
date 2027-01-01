@@ -229,19 +229,19 @@ export const WORLD_26: LessonRolePlay[] = [
 
   L(760, "birimo", [
     T("Let's play feelings charades! My eyes are big, and my mouth is open! Guess my feeling!", "きもちの ジェスチャーゲームを しよう！ ぼくの めは まんまるで、くちが あいてるよ！ どんな きもちか あてて！", [
-      ["Are you surprised?", "びっくり してる？", "Yes! I'm very surprised!", "そう！ すごく びっくり してる！"],
+      ["Are you surprised?", "びっくり してるの？", "Yes! I'm very surprised!", "そう！ すごく びっくり してる！"],
       ["Are you scared?", "こわがってる？", "No! But close. I'm surprised!", "ちがう！ でも おしい。びっくり してるの！"],
     ]),
     T("Next one! I'm yawning, and I'm looking at the clock. Guess!", "つぎ！ ぼくは あくびを して、とけいを みてるよ。あてて！", [
-      ["You look bored.", "たいくつ そう だね。", "That's it! I'm so bored!", "それ！ すごく たいくつ！"],
+      ["You look bored.", "たいくつ そうだね。", "That's it! I'm so bored!", "それ！ すごく たいくつ！"],
       ["Are you sleepy?", "ねむいの？", "No! I'm bored. The clock is so slow.", "ちがう！ たいくつ なの。とけいが すごく おそいんだ。"],
     ]),
-    T("Now you act, and I'll guess! Are you surprised?", "こんどは きみが やって、ぼくが あてるよ！ びっくり してる？", [
-      ["No, I'm confused!", "ううん、こんらん してる！", "Confused! Oh, that was hard!", "こんらん！ うわあ、むずかしかった！"],
+    T("Now you act, and I'll guess! Are you surprised?", "こんどは きみが やって、ぼくが あてるよ！ びっくり してるの？", [
+      ["No, I'm confused!", "ちがうよ、こんらん してるの！", "Confused! Oh, that was hard!", "こんらん！ うわあ、むずかしかった！"],
       ["Yes! I'm surprised!", "うん！ びっくり してる！", "Yay! I got it!", "やった！ あたった！"],
     ]),
     T("Let me guess again. You look happy!", "もう いちど あてるね。うれしそう！", [
-      ["That's right! Your turn.", "あたり！ あなたの ばん。", "Yay! OK, here's my last one.", "やった！ じゃあ、さいごの もんだい だよ。"],
+      ["That's right! Your turn.", "あたり！ つぎは あなたの ばん。", "Yay! OK, here's my last one.", "やった！ じゃあ、さいごの もんだい だよ。"],
       ["No, I'm sleepy!", "ううん、ねむいの！", "Sleepy! Oh, I was wrong. OK, here's my last one.", "ねむい！ あれ、はずれた。じゃあ、さいごの もんだい だよ。"],
     ]),
     T("I'm smiling, and I'm jumping up and down. Guess!", "ぼくは にこにこ して、ぴょんぴょん はねてるよ。あてて！", [

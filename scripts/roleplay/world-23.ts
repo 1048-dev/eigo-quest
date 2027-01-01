@@ -82,7 +82,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["The water is 20 degrees.", "みずは 20どだよ。", "20 degrees! Not too cold!", "20ど！ つめたすぎないね！"],
       ["It's 20 degrees. Not hot!", "20どだよ。あつくないね！", "Right! Not too cold, either!", "そうだね！ つめたすぎも しないね！"],
     ]),
-    T("Now look at this long leaf. Use the ruler! How long is it?", "こんどは この ながい はっぱを みて。じょうぎを つかって！ ながさは どのくらい？", [
+    T("Now look at this long leaf. Use the ruler! How long is it?", "こんどは この ながい はっぱを みて。じょうぎを つかって！ どのくらいの ながさ？", [
       ["It's 15 centimeters long.", "15センチメートルだよ。", "Really? I got 16!", "ほんと？ ぼくは 16 だったよ！"],
       ["Let me see. 15 centimeters!", "ええと。15センチ！", "Really? I got 16!", "ほんと？ ぼくは 16 だったよ！"],
     ]),
@@ -91,8 +91,8 @@ export const WORLD_23: LessonRolePlay[] = [
       ["Let's start at zero this time.", "こんどは 0から はかろう。", "Oh, I see! It's 15! I started at one!", "そうか！ 15 だ！ ぼく 1から はかってた！"],
     ]),
     T("Now you measure something! Ask the question and say the answer, too!", "こんどは きみが なにか はかって！ しつもんも こたえも いってね！", [
-      ["How long is it? It's 12 centimeters long.", "ながさは どのくらい？ 12センチメートル。", "12 centimeters! You're fast!", "12センチ！ はやいね！"],
-      ["How long is it? It's 3 centimeters long. So short!", "ながさは どのくらい？ 3センチメートル。みじかい！", "3 centimeters! That's tiny!", "3センチ！ ちっちゃい！"],
+      ["How long is it? It's 12 centimeters long.", "どのくらいの ながさ？ 12センチメートルだよ。", "12 centimeters! You're fast!", "12センチ！ はやいね！"],
+      ["How long is it? It's 3 centimeters long. So short!", "どのくらいの ながさ？ 3センチメートルだよ。みじかい！", "3 centimeters! That's tiny!", "3センチ！ ちっちゃい！"],
     ]),
     T("Last one! The water is cooling down. Look at the thermometer again. How warm is it now?", "さいごだよ！ みずが ひえて きたよ。もう いちど おんどけいを みて。いまは なんど？", [
       ["The water is 18 degrees now.", "みずは いま 18どだよ。", "It's getting colder!", "だんだん つめたく なってるね！"],

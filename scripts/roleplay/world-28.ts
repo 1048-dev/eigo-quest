@@ -613,11 +613,11 @@ export const WORLD_28: LessonRolePlay[] = [
 
   L(835, "kiko", [
     T("Let's pretend I'm Mateo. Hola! I'm here for the festival!", "わたしが マテオって ことに しよう。オラ！ おまつりに きたよ！", [
-      ["Welcome to the friendship festival!", "ゆうじょう フェスティバルへ ようこそ！", "Thank you! Look at all the colors!", "ありがとう！ いろが いっぱい！"],
+      ["Welcome to the friendship festival!", "ゆうじょうフェスティバルへ ようこそ！", "Thank you! Look at all the colors!", "ありがとう！ いろが いっぱい！"],
       ["Hola! I'm so happy you came!", "オラ！ きて くれて とても うれしい！", "Me too! Look at all the colors!", "わたしも！ いろが いっぱい！"],
     ]),
     T("What can we do at the festival?", "フェスティバルでは なにが できるの？", [
-      ["Let's share our songs, games, and food!", "うたも ゲームも たべものも わけあおう！", "Sharing is the best!", "わけあうのが いちばん！"],
+      ["Let's share our songs, games, and food!", "うたと ゲームと たべものを わけあおう！", "Sharing is the best!", "わけあうのが いちばん！"],
       ["Let's dance and eat together!", "いっしょに おどって たべよう！", "Dancing and eating! Fun!", "おどって たべる！ たのしい！"],
     ]),
     T("I brought a piñata game! Do you want to play?", "ピニャータの ゲームを もって きたよ！ やりたい？", [
@@ -625,11 +625,11 @@ export const WORLD_28: LessonRolePlay[] = [
       ["Yes, I do! I'll hit it first!", "うん！ さいしょに たたくね！", "Go! Candy everywhere!", "いけー！ おかしが いっぱい！"],
     ]),
     T("Now let's switch! I'm a reporter. What was fun today?", "こんどは こうたい しよう！ わたしは レポーター。きょう なにが たのしかった？", [
-      ["Mateo's piñata game was so much fun!", "マテオの ピニャータ ゲームが とても たのしかった！", "The piñata game? It sounds exciting!", "ピニャータ ゲーム？ わくわく しそう！"],
-      ["The songs were so much fun!", "うたが とても たのしかった！", "The songs? It sounds exciting!", "うた？ わくわく しそう！"],
+      ["Mateo's piñata game was so much fun!", "マテオの ピニャータ ゲーム、すごく たのしかった！", "The piñata game? It sounds exciting!", "ピニャータ ゲーム？ わくわく しそう！"],
+      ["The songs were so much fun!", "うたが すごく たのしかった！", "The songs? It sounds exciting!", "うた？ わくわく しそう！"],
     ]),
     T("Anything else? Tell me about the dancing!", "ほかには？ おどりの こと、おしえて！", [
-      ["I loved Aino's dance.", "アイノの おどりが だいすき だった。", "Aino's dance! I want to see it.", "アイノの おどり！ みて みたい。"],
+      ["I loved Aino's dance.", "アイノの ダンスが だいすき だった。", "Aino's dance! I want to see it.", "アイノの ダンス！ みて みたい。"],
       ["Aino danced! Her dance was beautiful.", "アイノが おどったよ！ とても きれい だった。", "Beautiful! I want to see it.", "きれい！ みて みたい。"],
     ]),
     T("Let's switch back! I'm Mateo again. Look! The bridge is shining blue and indigo. How do you feel?", "もとに もどるね！ わたしは また マテオ。みて！ はしが あおと あいいろに ひかってる。どんな きもち？", [

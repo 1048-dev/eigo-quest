@@ -457,14 +457,14 @@ export const WORLD_29: LessonRolePlay[] = [
   ], ["Every helper is special!", "てつだう ひとは みんな とくべつ！"]),
 
   L(859, "kiko", [
-    T("Let's pretend I'm Captain Pell. Here's a card from the Question Box. What is the most important thing in a meeting?", "わたしが ペルせんちょうって ことに しよう。しつもんばこの カードだよ。かいぎで いちばん たいせつな ことは なに？", [
-      ["That's a good question. Let me think.", "いい しつもん だね。かんがえさせて。", "Sure. Take your time.", "うん。ゆっくりで いいよ。"],
+    T("Let's pretend I'm Captain Pell. Here's a card from the Question Box. What is the most important thing in a meeting?", "わたしが ペルせんちょうって ことに しよう。しつもんばこの カードだよ。かいぎで いちばん だいじな ことは なに？", [
+      ["That's a good question. Let me think.", "いい しつもん だね。ちょっと かんがえさせて。", "Sure. Take your time.", "うん。ゆっくりで いいよ。"],
       ["Hmm, give me a second.", "うーん、ちょっと まって。", "OK! I'll wait.", "いいよ！ まってるね。"],
     ]),
     T("So, what do you think?", "それで、どう おもう？", [
-      ["I'm not sure, but I think listening is the most important.", "わからないけど、きくことが いちばん たいせつだと おもう。", "Listening! That's a wise answer.", "きくこと！ かしこい こたえ だね。"],
-      ["I think being kind is the most important.", "やさしく する ことが いちばん たいせつだと おもう。", "Being kind! I like that answer.", "やさしく する こと！ その こたえ、すき。"],
-      ["I think 〇〇 is the most important.", "〇〇 が いちばん たいせつだと おもう。", "I see. That's an interesting answer.", "なるほど。おもしろい こたえ だね。"],
+      ["I'm not sure, but I think listening is the most important.", "よく わからないけど、きく ことが いちばん だいじだと おもう。", "Listening! That's a wise answer.", "きくこと！ かしこい こたえ だね。"],
+      ["I think being kind is the most important.", "やさしく する ことが いちばん だいじだと おもう。", "Being kind! I like that answer.", "やさしく する こと！ その こたえ、すき。"],
+      ["I think 〇〇 is the most important.", "〇〇 が いちばん だいじだと おもう。", "I see. That's an interesting answer.", "なるほど。おもしろい こたえ だね。"],
     ]),
     T("Why do you think so?", "どうして そう おもうの？", [
       ["Because then everyone can share ideas.", "そう すれば みんなが かんがえを わかちあえる から。", "Yes! That makes the light brighter.", "そう！ それで ひかりが あかるく なるね。"],
@@ -476,7 +476,7 @@ export const WORLD_29: LessonRolePlay[] = [
     ]),
     T("Last card! What makes a good friend?", "さいごの カード！ いい ともだちって どんな ひと？", [
       ["That's a good question. I think a good friend listens to you.", "いい しつもん だね。いい ともだちは はなしを きいて くれる ひとだと おもう。", "So true! Like you.", "ほんとに そうだね！ きみ みたいに。"],
-      ["I'm not sure, but I think a good friend is kind.", "わからないけど、いい ともだちは やさしい ひとだと おもう。", "Kind friends are the best!", "やさしい ともだちが いちばん！"],
+      ["I'm not sure, but I think a good friend is kind.", "よく わからないけど、いい ともだちは やさしい ひとだと おもう。", "Kind friends are the best!", "やさしい ともだちが いちばん！"],
     ]),
   ], ["Great answers! Hard questions are fun, too.", "すてきな こたえ！ むずかしい しつもんも たのしいね。"]),
 

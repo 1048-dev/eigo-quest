@@ -616,10 +616,10 @@ export const WORLD_35: LessonRolePlay[] = [
       ["I agree with Priya because rest is important, too.", "やすむ ことも たいせつだから、プリヤに さんせい。", "Rest is important? That's fair.", "やすむ ことも たいせつ？ それも そうだね。"],
     ]),
     T("So, what do you think about the two pieces?", "それで、2つの いけんぶんを どう おもう？", [
-      ["Both writers give good reasons.", "どちらの かいた ひとも いい りゆうを あげて いるね。", "That's true. We both thought hard.", "そうだね。ふたりとも よく かんがえたんだ。"],
-      ["Both writers give good reasons. Maybe the best answer is somewhere in the middle.", "どちらの かいた ひとも いい りゆうを あげて いるね。いちばん いい こたえは、その あいだの どこかに あるのかも。", "In the middle? Interesting idea!", "あいだ？ おもしろい かんがえ！"],
+      ["Both writers give good reasons.", "どちらの かきても いい りゆうを だして いるね。", "That's true. We both thought hard.", "そうだね。ふたりとも よく かんがえたんだ。"],
+      ["Both writers give good reasons. Maybe the best answer is somewhere in the middle.", "どちらの かきても いい りゆうを だして いるね。いちばん いい こたえは、その あいだの どこかに あるのかも。", "In the middle? Interesting idea!", "あいだ？ おもしろい かんがえ！"],
     ]),
-    T("Now let's switch! You're a reader, and I'm Priya. Which writer do you agree with?", "こんどは こうたい！ きみが よむ ひとで、わたしが プリヤ。どちらの かいた ひとに さんせい？", [
+    T("Now let's switch! You're a reader, and I'm Priya. Which writer do you agree with?", "こんどは こうたい！ きみが よむ ひとで、わたしが プリヤ。どちらの かきてに さんせい？", [
       ["I agree with Leo because practice helps us remember.", "れんしゅうすると おぼえられるから、レオに さんせい。", "Practice? Well, that's a fair point.", "れんしゅう？ うん、それも もっともね。"],
       ["I agree with you because rest is important, too.", "やすむ ことも たいせつだから、きみに さんせい。", "Thank you! On free evenings, I read science books.", "ありがとう！ じゆうな よるは かがくの ほんを よむの。"],
     ]),

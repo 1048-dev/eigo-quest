@@ -4508,7 +4508,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! What time do you usually go to bed? Tell me with your own time. I usually go to bed at nine.",
-            "subtitleJa": "あなたの ばん！ あなたは たいてい なんじに ねる？ おしえて。I usually go to bed at の あとに じかんを いってね。",
+            "subtitleJa": "あなたの ばん！ あなたは たいてい なんじに ねる？ おしえて。I usually go to bed at の あとに じかんを いってね。 たとえば「たいてい 9じに ねるよ。」",
             "subtitleEn": "Your turn! What time do you usually go to bed? Tell me with your own time. I usually go to bed at nine.",
             "gesture": "open_hands",
             "slide": {
@@ -4541,7 +4541,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A! About ten hours. Well done!",
-            "subtitleJa": "こたえは A！ だいたい 10じかん。よく できました！ たとえば「7じに おきる。」",
+            "subtitleJa": "こたえは A！ だいたい 10じかん。よく できました！ ハルくん「だいたい 10じかん。7じに おきるんだ。」",
             "subtitleEn": "It's A! About ten hours. Well done!",
             "gesture": "clap",
             "slide": {
@@ -10412,7 +10412,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A! You should drink more water. Small sips are best. You're a great helper!",
-            "subtitleJa": "こたえは A！「もっと 水を のんだ ほうが いいよ。」 すこしずつ のむのが いちばん。すてきな おてつだいさんだね！",
+            "subtitleJa": "こたえは A！「もっと みずを のんだ ほうが いいよ。」 すこしずつ のむのが いちばん。すてきな おてつだいさんだね！",
             "subtitleEn": "It's A! You should drink more water. Small sips are best. You're a great helper!",
             "gesture": "clap",
             "slide": {
@@ -10427,7 +10427,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Awesome! You can give advice with You should. You can help a friend on a hot day. Next, go and talk with Birimo! Remind him about his hat! See you!",
-            "subtitleJa": "すごい！ you should で アドバイス できるね。あつい ひに ともだちを たすけられるね。このあと ビリモと おはなし してね！ ぼうしの こと、おしえて あげてね！ またね！ きょうの 文「もっと 水を のんだ ほうが いいよ。」「きょうは あついね。」「ぼうしを かぶった ほうが いいよ。」「日かげで 少し やすんだ ほうが いいよ。」",
+            "subtitleJa": "すごい！ you should で アドバイス できるね。あつい ひに ともだちを たすけられるね。このあと ビリモと おはなし してね！ ぼうしの こと、おしえて あげてね！ またね！ きょうの 文「もっと みずを のんだ ほうが いいよ。」「きょうは あついね。ぼうしを かぶった ほうが いいよ。」「ひかげで すこし やすんだ ほうが いいよ。」",
             "subtitleEn": "Awesome! You can give advice with You should. You can help a friend on a hot day. Next, go and talk with Birimo! Remind him about his hat! See you!",
             "gesture": "clap",
             "slide": {
@@ -10673,7 +10673,7 @@
               "answers": [
                 {
                   "en": "No. You shouldn't stay up late.",
-                  "ja": "ううん。よふかし しちゃ だめだよ。",
+                  "ja": "ううん。よふかし しない ほうが いいよ。",
                   "reply": {
                     "en": "You're right. That's why I got up late.",
                     "ja": "そうだね。だから ねぼうしたんだ。"
@@ -13875,7 +13875,7 @@
             {
               "partner": {
                 "en": "Take a deep breath. Count to five. Ready?",
-                "ja": "しんこきゅう しよう。5まで かぞえてね。いい？"
+                "ja": "ふかく いきを すって。5まで かぞえてね。いい？"
               },
               "answers": [
                 {
@@ -13904,7 +13904,7 @@
               "answers": [
                 {
                   "en": "I feel calm now. Thank you.",
-                  "ja": "いまは おちついたよ。ありがとう。",
+                  "ja": "いま おちついた きもち。ありがとう。",
                   "reply": {
                     "en": "I'm so glad.",
                     "ja": "よかった。"
@@ -13928,7 +13928,7 @@
               "answers": [
                 {
                   "en": "Take a deep breath. Count to five.",
-                  "ja": "しんこきゅう して。5まで かぞえてね。",
+                  "ja": "ふかく いきを すって。5まで かぞえてね。",
                   "reply": {
                     "en": "OK. One, two, three, four, five.",
                     "ja": "うん。1、2、3、4、5。"
@@ -13979,7 +13979,7 @@
                   "ja": "ゆっくり いきを はいて。",
                   "reply": {
                     "en": "That feels nice. I feel calm now, too.",
-                    "ja": "きもちいい。わたしも おちついたよ。"
+                    "ja": "きもちいい。わたしも いま おちついた きもち。"
                   }
                 },
                 {
@@ -14346,7 +14346,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Wonderful! You can teach a friend to take deep breaths. And you can say, I feel calm now. Next, go and talk with Riko! See you!",
-            "subtitleJa": "すてき！ ともだちに しんこきゅうの しかたを おしえられるね。「いま おちついた きもち。」も いえるね。このあと リコちゃんと おはなし してね！ バイバイ！ きょうの 文「しんこきゅう しよう。5つ かぞえて。」「はなから すって。」「ゆっくり はいて。 ― いま おちついた きもち。」",
+            "subtitleJa": "すてき！ ともだちに しんこきゅうの しかたを おしえられるね。「いま おちついた きもち。」も いえるね。このあと リコちゃんと おはなし してね！ バイバイ！ きょうの 文「ふかく いきを すって。5まで かぞえて。」「はなから いきを すって。」「ゆっくり いきを はいて。 ― いま おちついた きもち。」",
             "subtitleEn": "Wonderful! You can teach a friend to take deep breaths. And you can say, I feel calm now. Next, go and talk with Riko! See you!",
             "gesture": "clap",
             "slide": {

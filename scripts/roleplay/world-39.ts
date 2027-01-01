@@ -233,7 +233,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["No, not everyone. Ten people said no.", "ううん、みんなでは ないよ。10にんが「いいえ」と こたえたもの。", "Right. We have to be careful with our words.", "そうだね。ことばには きを つけないとね。"],
     ]),
     T("Here's another result. Only twenty people turn off the water when they brush their teeth. Ask me something about it!", "べつの けっかも あるよ。はを みがく ときに みずを とめる ひとは 20にん だけ。それに ついて なにか きいて みて！", [
-      ["What does this result mean?", "この けっかは どういう いみ？", "Good question! Let's think about it together.", "いい しつもん！ いっしょに かんがえて みよう。"],
+      ["What does this result mean?", "この けっかは どういう こと？", "Good question! Let's think about it together.", "いい しつもん！ いっしょに かんがえて みよう。"],
       ["Is that a lot?", "それって おおいの？", "Not really. It's only half of the people.", "そうでも ないよ。ひとの はんぶん だけ なんだ。"],
     ]),
     T("Half of the people leave the water running. What do you think this result means?", "はんぶんの ひとが みずを だしっぱなしに して いるんだ。この けっかは どういう いみだと おもう？", [

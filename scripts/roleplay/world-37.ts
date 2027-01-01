@@ -91,7 +91,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["I like stories about 〇〇, because they're fun.", "〇〇 の おはなしが すき。たのしい から。", "Great choice! You can find stories like that everywhere.", "いいね！ そういう おはなしは どこにでも あるよ。"],
     ]),
     T("Look at these stories. The hero knocks on three doors and makes three wishes. What do you notice?", "この おはなしを みて。しゅじんこうは 3つの とびらを ノックして、ねがいごとを 3つ するんだ。なにか きが つく？", [
-      ["Things often happen three times in stories.", "おはなしでは よく なにかが 3かい おきるね。", "Yes! Three doors, three wishes, three tries!", "そう！ とびらも 3つ、ねがいも 3つ、ちょうせんも 3かい！"],
+      ["Things often happen three times in stories.", "おはなしでは よく 3かい おなじ ことが おこるね。", "Yes! Three doors, three wishes, three tries!", "そう！ とびらも 3つ、ねがいも 3つ、ちょうせんも 3かい！"],
       ["Everything happens three times! Like the three little pigs.", "ぜんぶ 3かい おきる！ 3びきの こぶた みたい。", "Ha ha! And the three bears, too!", "あはは！ 3びきの くまも そうだね！"],
     ]),
     T("But why three? Is the third time special?", "でも どうして 3かい なの？ 3かいめは とくべつ なのかな？", [
@@ -99,10 +99,10 @@ export const WORLD_37: LessonRolePlay[] = [
       ["Yes! The third time is special, because a surprise always comes.", "うん！ 3かいめは とくべつ。いつも びっくりが くるから。", "Exactly! The third door always has a surprise.", "そのとおり！ 3つめの とびらには いつも びっくりが あるんだ。"],
     ]),
     T("Now look at these pictures. A spoon, a hat and a pair of shoes! Ask me about them!", "こんどは この えを みて。スプーンと ぼうしと くつ！ ぼくに しつもん して みて！", [
-      ["What do these stories have in common?", "この おはなしの おなじ ところは なに？", "Good question! Look closely at the pictures.", "いい しつもん！ えを よく みて ごらん。"],
-      ["What do these stories have in common? Are the things all magic?", "この おはなしの おなじ ところは なに？ ぜんぶ まほうの どうぐ なの？", "Ooh, good guess! Look closely at the pictures.", "おっ、いい よそう！ えを よく みて ごらん。"],
+      ["What do these stories have in common?", "これらの おはなしの きょうつうてんは なに？", "Good question! Look closely at the pictures.", "いい しつもん！ えを よく みて ごらん。"],
+      ["What do these stories have in common? Are the things all magic?", "これらの おはなしの きょうつうてんは なに？ ぜんぶ まほうの どうぐ なの？", "Ooh, good guess! Look closely at the pictures.", "おっ、いい よそう！ えを よく みて ごらん。"],
     ]),
-    T("See? The spoon, the hat and the shoes all glow when the hero needs help. So, what do the stories have in common?", "ほらね？ スプーンも ぼうしも くつも、しゅじんこうが こまった ときに ひかるんだ。じゃあ、おはなしの おなじ ところは なに？", [
+    T("See? The spoon, the hat and the shoes all glow when the hero needs help. So, what do the stories have in common?", "ほらね？ スプーンも ぼうしも くつも、しゅじんこうが こまった ときに ひかるんだ。じゃあ、おはなしの きょうつうてんは なに？", [
       ["They all have a magic object.", "どれにも まほうの どうぐが でて くるね。", "That's right! A magic spoon, a magic hat and magic shoes!", "そのとおり！ まほうの スプーン、まほうの ぼうし、まほうの くつ！"],
       ["They all have a magic object, like a hat that makes you invisible!", "どれにも まほうの どうぐが でて くるね。すがたが きえる ぼうし みたいな！", "Ooh, I want that hat! You found the pattern!", "その ぼうし、ほしい！ パターンを みつけたね！"],
     ]),

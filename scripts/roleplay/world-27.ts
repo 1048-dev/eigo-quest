@@ -424,7 +424,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["No. Your brain needs energy, too!", "だめ。のうにも エネルギーが いるんだよ！", "I didn't know that!", "しらなかった！"],
     ]),
     T("Last night, I read my comic book until midnight. Was that OK?", "きのうの よる、まよなかまで まんがを よんで いたんだ。それって よかった？", [
-      ["No. You shouldn't stay up late.", "ううん。よふかし しちゃ だめだよ。", "You're right. That's why I got up late.", "そうだね。だから ねぼうしたんだ。"],
+      ["No. You shouldn't stay up late.", "ううん。よふかし しない ほうが いいよ。", "You're right. That's why I got up late.", "そうだね。だから ねぼうしたんだ。"],
       ["No! You need lots of sleep.", "だめ！ たくさん ねなきゃ。", "You're right. I didn't get enough sleep.", "そうだね。ねむりが たりなかったんだ。"],
     ]),
     T("So, what should I do tomorrow?", "じゃあ、あしたは どう したら いい？", [
@@ -537,16 +537,16 @@ export const WORLD_27: LessonRolePlay[] = [
       ["Yes. I'm nervous about my speech.", "うん。スピーチで きんちょう してる。", "That's OK. Everyone gets nervous.", "だいじょうぶ。だれでも きんちょう するよ。"],
       ["Yes, a little. My hands are shaking.", "うん、すこし。てが ふるえてる。", "That's OK. Let's calm down together.", "だいじょうぶ。いっしょに おちつこうね。"],
     ]),
-    T("Take a deep breath. Count to five. Ready?", "しんこきゅう しよう。5まで かぞえてね。いい？", [
+    T("Take a deep breath. Count to five. Ready?", "ふかく いきを すって。5まで かぞえてね。いい？", [
       ["OK! One, two, three, four, five.", "うん！ 1、2、3、4、5。", "Very good!", "とても いいね！"],
       ["Yes. Can we count together?", "うん。いっしょに かぞえて くれる？", "Sure! One, two, three, four, five.", "いいよ！ 1、2、3、4、5。"],
     ]),
     T("Now breathe out slowly, like a warm wind. Better?", "こんどは ゆっくり いきを はいて。あたたかい かぜ みたいに。らくに なった？", [
-      ["I feel calm now. Thank you.", "いまは おちついたよ。ありがとう。", "I'm so glad.", "よかった。"],
+      ["I feel calm now. Thank you.", "いま おちついた きもち。ありがとう。", "I'm so glad.", "よかった。"],
       ["Yes, much better. My heart is slow now.", "うん、ずっと らく。どきどきが おさまった。", "Wonderful!", "すばらしい！"],
     ]),
     T("Now let's switch! You're the teacher, and I'm nervous. Help me, please!", "こんどは こうたい しよう！ あなたが せんせいで、わたしが きんちょう してる ほう。たすけて！", [
-      ["Take a deep breath. Count to five.", "しんこきゅう して。5まで かぞえてね。", "OK. One, two, three, four, five.", "うん。1、2、3、4、5。"],
+      ["Take a deep breath. Count to five.", "ふかく いきを すって。5まで かぞえてね。", "OK. One, two, three, four, five.", "うん。1、2、3、4、5。"],
       ["Don't worry. Let's breathe together.", "しんぱい しないで。いっしょに いきを しよう。", "OK. I'll try.", "うん。やって みる。"],
     ]),
     T("What do I do next?", "つぎは どう するの？", [
@@ -554,7 +554,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["Close your eyes and breathe in slowly.", "めを とじて、ゆっくり いきを すって。", "Eyes closed. Like this?", "めを とじて。こんな かんじ？"],
     ]),
     T("I did it! And then?", "できた！ それから？", [
-      ["Breathe out slowly.", "ゆっくり いきを はいて。", "That feels nice. I feel calm now, too.", "きもちいい。わたしも おちついたよ。"],
+      ["Breathe out slowly.", "ゆっくり いきを はいて。", "That feels nice. I feel calm now, too.", "きもちいい。わたしも いま おちついた きもち。"],
       ["Now let the air out slowly, like a warm wind.", "こんどは あたたかい かぜ みたいに、ゆっくり いきを だして。", "Like a warm wind. My heart is calm now.", "あたたかい かぜ みたいに。むねが おちついたよ。"],
     ]),
   ], ["Thank you, teacher! Deep breaths really work.", "ありがとう、せんせい！ しんこきゅうって ほんとうに きくね。"]),

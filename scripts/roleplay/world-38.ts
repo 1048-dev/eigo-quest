@@ -144,11 +144,11 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Yes. You look sad. Are you OK?", "うん。かなしそう。だいじょうぶ？", "Not really. My flute keeps making strange sounds.", "あんまり。フルートが へんな おとを だして しまうの。"],
     ]),
     T("I practice every day, but the high notes still sound terrible!", "まいにち れんしゅう してるのに、たかい おとが まだ ひどいの！", [
-      ["That must be hard. I'm sorry to hear that.", "それは たいへんだね。それを きいて わたしも かなしいよ。", "Thanks. It really is hard.", "ありがとう。ほんとうに たいへん なの。"],
+      ["That must be hard. I'm sorry to hear that.", "それは たいへんだね。つらかったね。", "Thanks. It really is hard.", "ありがとう。ほんとうに たいへん なの。"],
       ["Oh no. That sounds really frustrating.", "そんな。それは すごく くやしいね。", "It is. I feel like crying.", "うん。なきたく なっちゃう。"],
     ]),
     T("I feel like I'm getting worse. Sometimes I want to give up!", "どんどん へたに なって いる きが するの。ときどき やめたく なっちゃう！", [
-      ["Do you want to talk about it?", "その こと、はなして みる？", "Yes. My fingers get stiff when I'm worried.", "うん。しんぱいに なると ゆびが かたく なっちゃうの。"],
+      ["Do you want to talk about it?", "その こと、はなしたい？", "Yes. My fingers get stiff when I'm worried.", "うん。しんぱいに なると ゆびが かたく なっちゃうの。"],
       ["I'm listening. Tell me more.", "きいてるよ。もっと おしえて。", "Thanks. My fingers get stiff when I'm nervous.", "ありがとう。きんちょう すると ゆびが かたく なるの。"],
     ]),
     T("And I have to play in front of the whole village. What should I do?", "それに むらの みんなの まえで ふかなきゃ いけないの。どう したら いい？", [
@@ -159,8 +159,8 @@ export const WORLD_38: LessonRolePlay[] = [
       ["My flute keeps squeaking.", "フルートが ピーッて なっちゃうの。", "Oh no. That must be hard.", "そんな。それは たいへんだね。"],
       ["The high notes on my flute sound terrible.", "フルートの たかい おとが ひどいの。", "Oh, I'm sorry. You practice so hard.", "ああ、つらいね。あんなに れんしゅう してるのに。"],
     ]),
-    T("Do you want to talk about it?", "その こと、はなして みる？", [
-      ["Yes, I'd like that.", "うん、はなしたい。", "OK. I'm right here. Take your time.", "うん。ここに いるよ。ゆっくりで いいからね。"],
+    T("Do you want to talk about it?", "その こと、はなしたい？", [
+      ["Yes, I'd like that.", "うん、はなしたいな。", "OK. I'm right here. Take your time.", "うん。ここに いるよ。ゆっくりで いいからね。"],
       ["Yes, please. I feel a little better already.", "うん、おねがい。もう すこし らくに なったよ。", "I'm glad. I'm all ears.", "よかった。しっかり きいてるよ。"],
     ]),
   ], ["Let's switch back! I'm Kiko again. Thanks for listening. Look, my rain cloud is getting lighter!", "また こうたい！ わたしは また キコ。きいて くれて ありがとう。みて、あまぐもが うすく なって きた！"]),
@@ -762,7 +762,7 @@ export const WORLD_38: LessonRolePlay[] = [
 
   L(1140, "birimo", [
     T("Let's pretend I'm Puff. Welcome to the Heart Festival on Heart Hill! Who wants to share what they learned?", "ぼくは パフって ことに しよう。ハートの おかの こころの フェスティバルへ ようこそ！ まなんだ ことを はなしたい ひとは？", [
-      ["I do! I learned to say sorry.", "はい！ わたしは あやまる ことを まなんだよ。", "Saying sorry takes courage.", "あやまるには ゆうきが いるよね。"],
+      ["I do! I learned to say sorry.", "はい！ わたしは ごめんねを いう ことを まなんだよ。", "Saying sorry takes courage.", "あやまるには ゆうきが いるよね。"],
       ["I do! I learned to listen first.", "はい！ わたしは まず きく ことを まなんだよ。", "Listening first is a gift.", "まず きくって すてきな ことだね。"],
     ]),
     T("Why is that important?", "どうして それが だいじ なの？", [
@@ -770,7 +770,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["I think it helps people feel understood.", "わかって もらえたって かんじられるから だと おもう。", "Feeling understood makes hearts warm.", "わかって もらえると こころが あたたかく なるね。"],
     ]),
     T("What's the most important thing you learned here?", "ここで まなんだ いちばん だいじな ことは なに？", [
-      ["Words can heal hearts.", "ことばは こころを いやせる。", "Yes! Kind words are like sunshine.", "そう！ やさしい ことばは おひさま みたいだね。"],
+      ["Words can heal hearts.", "ことばは こころを いやす ことが できるんだ。", "Yes! Kind words are like sunshine.", "そう！ やさしい ことばは おひさま みたいだね。"],
       ["I think listening is the most important.", "きく ことが いちばん だいじだと おもう。", "Good listeners make good friends.", "ききじょうずな ひとは いい ともだちに なれるね。"],
     ]),
     T("How are you really feeling right now?", "いま、ほんとうは どんな きもち？", [

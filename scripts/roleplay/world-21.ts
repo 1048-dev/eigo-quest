@@ -511,8 +511,8 @@ export const WORLD_21: LessonRolePlay[] = [
       ["We learned about phone calls!", "でんわの ことを ならったよ！", "Good! She'll be happy!", "いいね！ せんせい、よろこぶよ！"],
     ]),
     T("How should we end the email?", "メールの さいごは どう する？", [
-      ["Please write back soon.", "おへんじ まって います。", "Yes! Then she'll write to us!", "うん！ そうしたら、せんせいが かえして くれるね！"],
-      ["Please write back soon! From your students.", "おへんじ まって います！ せいとより。", "Nice ending!", "すてきな おわりかた！"],
+      ["Please write back soon.", "また おへんじ ください。", "Yes! Then she'll write to us!", "うん！ そうしたら、せんせいが かえして くれるね！"],
+      ["Please write back soon! From your students.", "また おへんじ ください！ せいとより。", "Nice ending!", "すてきな おわりかた！"],
     ]),
     T("Don't forget the subject! What should it be?", "けんめいを わすれないで！ なんに する？", [
       ["How about Snow at the Tower?", "「とうの ゆき」は どう？", "Great subject! Now let's press send!", "いい けんめい！ じゃあ、そうしんを おそう！"],
@@ -669,8 +669,8 @@ export const WORLD_21: LessonRolePlay[] = [
 
   L(628, "birimo", [
     T("Let's write letters to our families! How do you start?", "かぞくに てがみを かこう！ どうやって はじめる？", [
-      ["Dear Mom and Dad, I'm writing this letter from the top of the tower.", "おかあさん、おとうさんへ。この てがみは とうの てっぺんから かいて います。", "What a great start!", "すてきな はじまり！"],
-      ["Dear Grandma, I'm writing this letter from the tower.", "おばあちゃんへ。この てがみは とうから かいて います。", "She'll love it!", "きっと よろこぶよ！"],
+      ["Dear Mom and Dad, I'm writing this letter from the top of the tower.", "おかあさん、おとうさんへ。とうの てっぺんから この てがみを かいて います。", "What a great start!", "すてきな はじまり！"],
+      ["Dear Grandma, I'm writing this letter from the tower.", "おばあちゃんへ。とうから この てがみを かいて います。", "She'll love it!", "きっと よろこぶよ！"],
     ]),
     T("What do you want to tell your family?", "かぞくに なにを つたえたい？", [
       ["I miss you, but I'm having a great time.", "あいたいけど、とても たのしく すごして いるよ。", "That's sweet!", "やさしいね！"],
