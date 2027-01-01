@@ -24,7 +24,8 @@ describe("ループ 266", () => {
     for (const [n, p, from, to] of OPS as Op[]) {
       const ja = seg(n, idx(p)).subtitleJa ?? "";
       expect(ja, `L${n} ${p}`).toContain(to);
-      if (from) expect(to.startsWith(from), `L${n} ${p}`).toBe(true);
+      // L798 s1 だけ 「」の 中に こたえを たす（「…？ ― それは いい かんがえ。」）
+      if (from) expect(to.startsWith(n === 798 && p.endsWith(".1.subtitleJa") ? from.slice(0, -1) : from), `L${n} ${p}`).toBe(true);
     }
   });
   it("1〜2年（L1〜400）の 字幕は 漢字 0・日にちは かな", () => {

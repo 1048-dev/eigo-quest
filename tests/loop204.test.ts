@@ -65,6 +65,6 @@ describe("ループ 204: ないよう", () => {
     expect(s7.subtitleEn).toBe(s7.say);
     expect(s7.subtitleJa).toContain("ハルくん「かいだん");
     expect(lesson(324).teacher!.segments[9].subtitleJa).toContain("could・would・should の L は よまない");
-    expect(lesson(1020).teacher!.segments[19].subtitleJa).toMatch(/つぎは ワールド35.*またね！$/);
+    expect(lesson(1020).teacher!.segments[19].subtitleJa).toMatch(/つぎは ワールド35.*またね！/); // ループ 266: さいごに 黒板の 文の 字幕が つづく
   });
 });
