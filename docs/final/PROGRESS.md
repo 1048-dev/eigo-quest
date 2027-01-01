@@ -8269,3 +8269,31 @@ owner-notes: あたらしい もの なし（さいごは 12/25・git fetch は 
 
 ### ほか
 - サーバー: たてて いない（vitest・tsc だけ）。
+
+## 改善ループ 277（2027-01-01）— 5 かいめの ランダム 24 レッスン → マイク 4（ボード）・字幕 5（声 0）→ ディスク 不足で check:all・デプロイ しない（本番 = ループ 262 の まま）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・git fetch は 許可が いる ので ローカルの origin/owner-notes を よんだ）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 0.3 GB。`.tmp` 166 MB・node_modules の .prisma tmp／@next/.swc-* の のこり なし → check:all と デプロイは しない。
+
+### QA と 上位 10（BACKLOG の ループ 277）
+- ランダム（`.tmp/qa277/pick.mjs`・ループ 270〜276 の notes に ない もの）24 レッスン → サブエージェント 2 つ 前景（`.tmp/qa277a|b/notes.md`）→ マイク 4・字幕 5・声が いる もの 3（`.tmp/qa277b/skipped-ops.mjs`）。
+
+### なおした こと（声 0）
+- L375 s10: はつおんの「Your turn! He gets. She washes. He studies. She goes.」で マイクが「goes」1語 だけ を まって いた → ボード 4つめを「she goes」に。4つの 文 ぜんぶ でも「She goes.」でも OK。
+- L224／L229／L284 s10: 先生が いわせる じゅんばんと ボードの じゅんばんが ぎゃく → ボードを いれかえ。いわれた とおり いうと OK。
+- どれも timeline を つくりなおして 先生の 声（say）が かわらない ことを たしかめた（`.tmp/qa277a/sim.mts`・tests/loop277）。
+- 字幕: L625 s6 に 話し手「リコちゃん」・L688 s20「たしかとは いえない／ためす ひつようが ある」・L826 s20「はっきり きこえる」・L1126 s16「早く 出た」・L456 s1「ミルク」（レッスンの ほかと おなじ ことば）。もとの ループ 250／264／265／266／267 の op と tests/loop266 も なおした（dry 0）。
+- scripts/loop277-content.mjs（2かい うごかしても 0）・tests/loop277.test.ts（8）。
+
+### たしかめた こと
+- tsc PASS（--incremental false）。vitest 4 shard（.tmp/vt233.mjs）ぜんぶ PASS → 392 ファイル・6,458 テスト。
+- **check:all・デプロイ・verify:prod は していない**（ディスク 約 0.3 GB < 1.5 GB）。**本番 = ループ 262 の まま**（ループ 263〜277 の なおしは コミット 済み）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- **つぎの ループの はじめ**: あきが 1.5 GB いじょう あるか みる。あれば ループ 263〜277 を check:all（build から）→ デプロイ → verify:prod。
+- のこり（声が いる → 1月）: ループ 276 まで と おなじ ＋ `.tmp/qa277b/skipped-ops.mjs`（L1068／L625／L1113 s6）。
+
+### ほか
+- サーバー: たてて いない（vitest・tsc だけ）。

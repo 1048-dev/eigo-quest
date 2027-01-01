@@ -2,6 +2,28 @@
 
 PLAN の「After the list」改善ループ。ループごとに QA（サンプル ＋ ランダム 60 レッスン ＋ 全画面）→ 上位 10 を ここに → なおす → check:all → デプロイ。
 
+## ループ 277（2027-01-01）— **5 かいめの ランダム 24 レッスン（ループ 270〜276 の notes に ない もの）→ マイク 4（ボード）・字幕 5（声 0）**
+
+owner-notes: あたらしい もの なし（さいごは 12/25・git fetch は 許可が いる ので ローカルの origin/owner-notes を よんだ）。PLAN の あたらしい Update は なし。C: の あき 約 0.3 GB（`.tmp` 166 MB・node_modules の .prisma tmp／@next/.swc-* の のこり なし）→ 1.5 GB に たりない ので check:all・デプロイ しない（ループ 263〜276 と おなじ）。
+- ランダム: `.tmp/qa277/pick.mjs`（種 20270277）a = L17 L64 L88 L112 L121 L194 L197 L271 L345 L346 L375 L398 ／ b = L435 L456 L544 L625 L688 L826 L1068 L1089 L1092 L1113 L1126 L1153 → サブエージェント 2 つ 前景（約 4〜5 分・きまり `.tmp/qa277-rules.md`・`.tmp/qa277a|b/notes.md`）。
+
+| # | もんだい | どこ | 重さ | じょうたい |
+|---|---|---|---|---|
+| 1 | L375 s10: 「Your turn! He gets. She washes. He studies. She goes.」なのに マイクは ボードの「goes」1語 だけ を まつ → いわれた とおり 4つ いうと「もう いちど」 | L375 s10 slide.items | 中 | なおした（ボード「she goes」・声 おなじ を timeline で たしかめた） |
+| 2 | L224 s10: 「Crowd, growl, howl, power!」と いわせる のに ボードは howl → growl の じゅん → いわれた とおり いうと「もう いちど」 | L224 s10 slide.items | 中 | なおした（ボード いれかえ・声 おなじ） |
+| 3 | L229 s10: おなじ（Soy, oyster, cowboy, annoy! ／ ボード cowboy → oyster） | L229 s10 slide.items | 中 | なおした（声 おなじ） |
+| 4 | L284 s10: おなじ（Dry, shy, lady, pony. ／ ボード pony → dry） | L284 s10 slide.items | 中 | なおした（声 おなじ） |
+| 5 | L625 s6: リコちゃんの「なんて かいて あったの？」に 話し手が なく、ハルくんが ひとりで きいて いる ように よめる | L625 s6 subtitleJa・scripts/loop250-content.mjs | 小 | なおした（声 0） |
+| 6 | L688 s20: きょうの 文「We need to try again.」が「もう いちど やって みよう」（＝ためして みよう）・ほかは「ためす ひつようが ある」／「はっきり」→「たしかとは」 | L688 s20・scripts/loop266-content.mjs・tests/loop266 | 小 | なおした（声 0） |
+| 7 | L826 s20: loud and clear が「よく きこえる」・ほかは「はっきり きこえる」 | L826 s20・scripts/loop267-content.mjs | 小 | なおした（声 0） |
+| 8 | L1126 s16: きょうの 文が「早めに 出た」・ほかは「早く 出た」 | L1126 s16・scripts/loop264-content.mjs | 小 | なおした（声 0） |
+| 9 | L456 s1: hot milk が「ぎゅうにゅう」・ほかは「ミルク」 | L456 s1・scripts/loop265-content.mjs | 小 | なおした（声 0・tests/loop277） |
+| 10 | L1068 s6・L625 s6・L1113 s6: 先生の 声に ない ボードの 行が さいごに よまれ、じゅんばんが へん（声が いる） | `.tmp/qa277b/skipped-ops.mjs` | 小 | のこす（声 → 1月） |
+| — | ループ 263〜277 の なおし が 本番に 入って いない | デプロイ | 中 | のこす（ディスク 約 0.3 GB < 1.5 GB） |
+
+のこした（スタイル・まえから しって いる もの）: L64 s8 の 字幕が「Let's hug!」を はぶく（みじかい だけ）・L345 の phonics tip「My name is Riko」（ふりかえりで よまれる → 声が いる）・L1092 s10（ループ 247 の #14）・L1068 s17／L1126 s16 の 自分の こたえ（ownAnswer なしでも ふつうの こたえは とおる）。
+ねもと: phonics の「Your turn!」で いわせる じゅんばんと ボードの じゅんばんが ちがうと とおらない（askedTurnTarget）。src で なおすと /lesson の バンドルが いっぱい（230/230 kB）なので ボードで なおした。`.tmp/qa277a/scanph.mts` で 1,200 レッスンを しらべて ほんものは この 4つ だけ。
+
 ## ループ 276（2027-01-01）— **4 かいめの ランダム 24 レッスン（ループ 270〜275 の notes に ない もの）→ 字幕 4（声 0）**
 
 owner-notes: あたらしい もの なし（さいごは 12/25・ローカルの origin/owner-notes を よんだ）。PLAN の あたらしい Update は なし。C: の あき 約 0.21 GB（`.tmp` 166 MB・%TEMP% 2.5 GB は ほかの アプリ／セッションの もの で けさない）→ 1.5 GB に たりない ので check:all・デプロイ しない（ループ 263〜275 と おなじ）。
