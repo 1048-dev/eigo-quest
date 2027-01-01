@@ -290,7 +290,7 @@ export const OPS = [
   [18,"teacher.segments.6.subtitleJa","うん）。どっちも OK。","うん）。どっちも OK。 たとえば「バナナは すき？」"],
   [32,"teacher.segments.6.subtitleJa"," つけて「こちらこそ」。"," つけて「こちらこそ」。 たとえば「こちらは ともだちの リコです。」"],
   [37,"teacher.segments.6.subtitleJa","ら Thank you!","ら Thank you! たとえば「ジュースを ください。」"],
-  [43,"teacher.segments.6.subtitleJa","「すごく ちいさい！」。","「すごく ちいさい！」。 たとえば「てんとうむしが みえるよ。」"],
+  [43,"teacher.segments.6.subtitleJa","「すごく ちいさい！」。","「すごく ちいさい！」。 たとえば「テントウムシが みえるよ。」"],
   [47,"teacher.segments.6.subtitleJa","。てで やって みよう。","。てで やって みよう。 たとえば「ベッドの うえだよ。」「はこの なかだよ。」"],
   [49,"teacher.segments.6.subtitleJa","たら All done!","たら All done! たとえば「おもちゃを はこに いれて。」"],
   [60,"teacher.segments.6.subtitleJa","を つなげて はなそう。","を つなげて はなそう。 たとえば「なつが すき。」「アイスクリームが ほしい。」"],
