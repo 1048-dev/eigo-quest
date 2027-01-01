@@ -10763,7 +10763,7 @@
               "answers": [
                 {
                   "en": "Yes! How much screen time is OK?",
-                  "ja": "うん！ がめんは どれくらい みて いいの？",
+                  "ja": "うん！ がめんを みる じかんは どのくらいなら いいの？",
                   "reply": {
                     "en": "It's different for every family. Make a plan with your family! And every twenty minutes, look far away. Beep!",
                     "ja": "おうちに よって ちがうよ。おうちの ひとと きまりを つくってね！ それから 20ぷん ごとに とおくを みてね。ピッ！"
@@ -11166,7 +11166,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Wonderful! You can say, Screens are useful, but we need breaks, and read units like kilometers. Next, go and talk with Kiko! See you!",
-            "subtitleJa": "すばらしい！「がめんは べんりだけど、やすみが ひつよう」と いえて、kilometers みたいな たんいも よめるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「がめんは どのくらいなら いい？」「とおくを 見て 目を やすめよう。」",
+            "subtitleJa": "すばらしい！「がめんは べんりだけど、やすみが ひつよう」と いえて、kilometers みたいな たんいも よめるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「がめんを 見る じかんは どのくらいなら いいの？」「とおくを 見て、めを やすめよう。」",
             "subtitleEn": "Wonderful! You can say, Screens are useful, but we need breaks, and read units like kilometers. Next, go and talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {
@@ -15424,7 +15424,7 @@
               "answers": [
                 {
                   "en": "We'll need less power.",
-                  "ja": "でんきが すこしで すむよ。",
+                  "ja": "つかう でんきが へるよ。",
                   "reply": {
                     "en": "Right! So please turn off that light!",
                     "ja": "せいかい！ じゃあ、あの でんきを けしてね！"
@@ -15435,7 +15435,7 @@
                   "ja": "おかねも せつやく できるよ！",
                   "reply": {
                     "en": "Yes! And we'll need less power.",
-                    "ja": "そう！ それに でんきも すこしで すむの。"
+                    "ja": "そう！ それに つかう でんきも へるの。"
                   }
                 }
               ]
@@ -15724,7 +15724,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "What will happen if we save energy? We'll need less power.",
-            "subtitleJa": "「エネルギーを せつやく したら どう なる？」「つかう でんきが へるよ。」",
+            "subtitleJa": "「エネルギーを せつやく したら どう なる？ ― つかう でんきが へるよ。」",
             "subtitleEn": "What will happen if we save energy? We'll need less power.",
             "gesture": "nod",
             "slide": {
@@ -15788,7 +15788,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Well done, energy savers! You can say what will happen with if, and where clean energy comes from. You can hear dunno and outta, too. Next, go and talk with Riko! See you!",
-            "subtitleJa": "よく できたね、エネルギーを たいせつに する みんな！ if で どう なるかを いって、きれいな エネルギーが どこから くるかも いえるね。dunno と outta も ききとれるよ。このあと リコちゃんと おはなし してね！ バイバイ！ きょうの 文「きれいな エネルギーを つかえば、空気が もっと きれいに なる。」「きれいな エネルギーは たいようや 風や 水から くる。」",
+            "subtitleJa": "よく できたね、エネルギーを たいせつに する みんな！ if で どう なるかを いって、きれいな エネルギーが どこから くるかも いえるね。dunno と outta も ききとれるよ。このあと リコちゃんと おはなし してね！ バイバイ！ きょうの 文「きれいな エネルギーを つかえば、くうきは もっと きれいに なる。」「きれいな エネルギーは、たいよう・かぜ・みずから うまれる。」",
             "subtitleEn": "Well done, energy savers! You can say what will happen with if, and where clean energy comes from. You can hear dunno and outta, too. Next, go and talk with Riko! See you!",
             "gesture": "clap",
             "slide": {
@@ -18570,7 +18570,7 @@
               "answers": [
                 {
                   "en": "This is a robot that waters flowers. One good point is that it saves water.",
-                  "ja": "これは はなに みずを やる ロボットだよ。いい ところは、みずを せつやく できる こと。",
+                  "ja": "これは はなに みずを やる ロボットだよ。いい ところの 1つは、みずを せつやく できる こと。",
                   "reply": {
                     "en": "Yes! It gives each flower just the right amount of water.",
                     "ja": "そう！ どの はなにも ちょうど いい りょうの みずを あげるの。"
@@ -18666,7 +18666,7 @@
               "answers": [
                 {
                   "en": "I'm not sure. It has a big clock on it.",
-                  "ja": "わからない。とびらに おおきな とけいが ついてるね。",
+                  "ja": "よく わからない。とびらに おおきな とけいが ついてるね。",
                   "reply": {
                     "en": "A clock door! How mysterious!",
                     "ja": "とけいの とびら！ ふしぎだね！"
@@ -18750,7 +18750,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Describe things with that, and people with who. This is a robot that waters flowers. Ms. Lin is a person who designs games.",
-            "subtitleJa": "きょうの ゴール。ものは that、ひとは who で せつめい しよう。「これは 花に みずを やる ロボット。」「リンさんは ゲームを つくる ひと。」 たとえば「いい ところは、みずの せつやくに なる こと。」「テスは ロボットを はつめいする 女の子。」",
+            "subtitleJa": "きょうの ゴール。ものは that、ひとは who で せつめい しよう。「これは 花に みずを やる ロボット。」「リンさんは ゲームを つくる ひと。」 きょうの 文「いい ところの 1つは、みずを せつやく できる こと。」「テスは ロボットを はつめいする おんなのこ。」",
             "subtitleEn": "Today's goal. Describe things with that, and people with who. This is a robot that waters flowers. Ms. Lin is a person who designs games.",
             "gesture": "point",
             "slide": {
@@ -19052,7 +19052,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A, who! Ms. Lin is a person, so we use who. Perfect!",
-            "subtitleJa": "こたえは A、who！ リンさんは ひとだから who を つかうよ。かんぺき！ きょうの 文「リンさんは ゲームを デザインする 人。」「テスは ロボットを はつめいする 女の子。」",
+            "subtitleJa": "こたえは A、who！ リンさんは ひとだから who を つかうよ。かんぺき！ きょうの 文「リンさんは ゲームを つくる ひと。テスは ロボットを はつめいする おんなのこ。」",
             "subtitleEn": "It's A, who! Ms. Lin is a person, so we use who. Perfect!",
             "gesture": "clap",
             "slide": {
@@ -19067,7 +19067,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Great tour! You can describe things with that, people with who, and say one good point. Next, go and talk with Kiko! See you!",
-            "subtitleJa": "すてきな ツアー だったね！ ものは that、ひとは who で せつめいして、いい ところも いえるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「これは 花に 水を やる ロボット。」「いい ところは、水の せつやくに なる こと。」「リンさんは ゲームを デザインする 人。」「テスは ロボットを はつめいする 女の子。」",
+            "subtitleJa": "すてきな ツアー だったね！ ものは that、ひとは who で せつめいして、いい ところも いえるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「これは 花に みずを やる ロボット。いい ところの 1つは、みずを せつやく できる こと。」「リンさんは ゲームを つくる ひと。テスは ロボットを はつめいする おんなのこ。」 clock（とけい）",
             "subtitleEn": "Great tour! You can describe things with that, people with who, and say one good point. Next, go and talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {
@@ -19337,7 +19337,7 @@
               "answers": [
                 {
                   "en": "The future is something that we create together. I learned that here.",
-                  "ja": "みらいは みんなで いっしょに つくる もの。ここで それを まなんだよ。",
+                  "ja": "みらいは、わたしたちが いっしょに つくる もの。ここで それを まなんだよ。",
                   "reply": {
                     "en": "Beep! That's a big lesson!",
                     "ja": "ピッ！ それは おおきな まなび だね！"
@@ -19401,7 +19401,7 @@
               "answers": [
                 {
                   "en": "Look! The clock door is opening!",
-                  "ja": "みて！ とけいの とびらが ひらいて いく！",
+                  "ja": "みて！ とけいの とびらが ひらいて いる！",
                   "reply": {
                     "en": "Wow! I see a long, shiny hallway!",
                     "ja": "わあ！ ながくて ぴかぴかの ろうかが みえる！"
@@ -19766,7 +19766,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Nine hundred lessons! You can share inventions, give good points and problems, and make predictions. Next, go and talk with Birimo! Then it's on to World thirty-one, the Corridor of Time! See you!",
-            "subtitleJa": "900かいの レッスン！ はつめいを しょうかいして、いい ところと もんだいを いって、よそうも できるね。このあと ビリモと おはなし してね！ それから ワールド31、ときの かいろうへ！ バイバイ！ さいごに「みらいは わたしたちが いっしょに つくる もの。」「ときの かいろうだ！」「行こう！」",
+            "subtitleJa": "900かいの レッスン！ はつめいを しょうかいして、いい ところと もんだいを いって、よそうも できるね。このあと ビリモと おはなし してね！ それから ワールド31、ときの かいろうへ！ バイバイ！ さいごに「みらいは、わたしたちが いっしょに つくる もの。」「900かいの レッスン、おめでとう！」「ときの かいろうだ！ 行こう！」",
             "subtitleEn": "Nine hundred lessons! You can share inventions, give good points and problems, and make predictions. Next, go and talk with Birimo! Then it's on to World thirty-one, the Corridor of Time! See you!",
             "gesture": "clap",
             "slide": {

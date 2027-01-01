@@ -747,8 +747,8 @@ export const WORLD_22: LessonRolePlay[] = [
       ["It's a secret! You should read it!", "ひみつ！ よんで みてね！", "Ha ha! Now everyone wants to read it!", "あはは！ みんな よみたく なったよ！"],
     ]),
     T("Wonderful! Now finish your talk with a great last line!", "すばらしい！ さいごの ひとことで しめくくって！", [
-      ["This story is about courage. I loved it!", "これは ゆうきの おはなしです。だいすきです！", "Everyone is clapping! Great talk!", "みんな はくしゅ してるよ！ すてきな はっぴょう！"],
-      ["This story is about friendship. I loved it!", "これは ゆうじょうの おはなしです。だいすきです！", "What a great talk! Everyone loved it!", "すてきな はっぴょう！ みんな だいすき だって！"],
+      ["This story is about courage. I loved it!", "これは ゆうきの おはなしです。すごく よかったです！", "Everyone is clapping! Great talk!", "みんな はくしゅ してるよ！ すてきな はっぴょう！"],
+      ["This story is about friendship. I loved it!", "これは ゆうじょうの おはなしです。すごく よかったです！", "What a great talk! Everyone loved it!", "すてきな はっぴょう！ みんな だいすき だって！"],
     ]),
   ], ["Thank you for coming to the Book Festival!", "ブックフェスティバルに きて くれて ありがとう！"]),
 ];

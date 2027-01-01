@@ -174,7 +174,7 @@
               "answers": [
                 {
                   "en": "Hello! Who are you?",
-                  "ja": "こんにちは！ あなたは だれ？",
+                  "ja": "こんにちは！ きみは だれ？",
                   "reply": {
                     "en": "Squeak! I'm Nib. I guide travelers here. Welcome!",
                     "ja": "チュー！ ぼくは ニブ。ここで りょこうしゃを あんない して いるんだ。ようこそ！"
@@ -182,7 +182,7 @@
                 },
                 {
                   "en": "Wow, a mouse in a cape! Who are you?",
-                  "ja": "わあ、マントの ネズミだ！ あなたは だれ？",
+                  "ja": "わあ、マントの ネズミだ！ きみは だれ？",
                   "reply": {
                     "en": "Squeak! I'm Nib, and this maze is my home. Welcome!",
                     "ja": "チュー！ ぼくは ニブ。この めいろが ぼくの いえ なんだ。ようこそ！"
@@ -198,7 +198,7 @@
               "answers": [
                 {
                   "en": "Yes! Every path in this maze tells a story.",
-                  "ja": "うん！ この めいろの みちは どれも おはなしを かたるんだ。",
+                  "ja": "うん！ この めいろの どの みちも、ものがたりを かたって いるんだ。",
                   "reply": {
                     "en": "That's right! Each path is a different tale.",
                     "ja": "そのとおり！ みちごとに ちがう おはなしが あるんだ。"
@@ -225,7 +225,7 @@
                   "ja": "うん。どうして さいごの 6ページは まっしろ なの？",
                   "reply": {
                     "en": "They're waiting for the secrets of stories. Will you help me find them?",
-                    "ja": "おはなしの ひみつを まって いるんだ。いっしょに さがして くれる？"
+                    "ja": "ものがたりの ひみつを まって いるんだ。いっしょに さがして くれる？"
                   }
                 },
                 {
@@ -233,7 +233,7 @@
                   "ja": "うん！ どうして さいごの 6ページは まっしろ なの？ からっぽ なの？",
                   "reply": {
                     "en": "Yes, for now! We'll fill them with the secrets of stories.",
-                    "ja": "いまは ね！ おはなしの ひみつで うめて いくんだ。"
+                    "ja": "いまは ね！ ものがたりの ひみつで うめて いくんだ。"
                   }
                 }
               ]
@@ -297,12 +297,12 @@
             {
               "partner": {
                 "en": "Now let's switch! You're Nib, and I'm a new traveler. Hello, little mouse! Who are you? And why are the last pages of your book blank?",
-                "ja": "こんどは こうたい！ きみが ニブで、ぼくが あたらしい りょこうしゃ。こんにちは、ちいさな ネズミさん！ あなたは だれ？ それに、どうして ほんの さいごの ページは まっしろ なの？"
+                "ja": "こんどは こうたい！ きみが ニブで、ぼくが あたらしい りょこうしゃ。こんにちは、ちいさな ネズミさん！ きみは だれ？ それに、どうして ほんの さいごの ページは まっしろ なの？"
               },
               "answers": [
                 {
                   "en": "I'm Nib, the guide of this maze. They're waiting for the secrets of stories.",
-                  "ja": "ぼくは ニブ。この めいろの あんないやく だよ。ページは おはなしの ひみつを まって いるんだ。",
+                  "ja": "ぼくは ニブ。この めいろの あんないがかり だよ。ページは ものがたりの ひみつを まって いるんだ。",
                   "reply": {
                     "en": "Nice to meet you, Nib! Can I help you find them?",
                     "ja": "よろしくね、ニブ！ さがすのを てつだっても いい？"
@@ -310,7 +310,7 @@
                 },
                 {
                   "en": "I'm Nib! They're waiting for the secrets of stories. Every path in this maze tells a story.",
-                  "ja": "ぼくは ニブ！ ページは おはなしの ひみつを まって いるんだ。この めいろの みちは どれも おはなしを かたるんだよ。",
+                  "ja": "ぼくは ニブ！ ページは ものがたりの ひみつを まって いるんだ。この めいろの どの みちも、ものがたりを かたって いるんだよ。",
                   "reply": {
                     "en": "Wow! Then I want to walk every path!",
                     "ja": "わあ！ じゃあ ぜんぶの みちを あるきたいな！"
@@ -630,7 +630,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "What a wonderful start! You can talk about the Labyrinth of Tales, ask Who are you, and use whisper, glimmer and tremble. Next, go and talk with Haru! See you!",
-            "subtitleJa": "すばらしい スタート！ おとぎの めいきゅうの ことを はなせるし、「きみは だれ？」と きけるし、whisper・glimmer・tremble も つかえるね。このあと ハルくんと おはなし してね！ バイバイ！ きょうの 文「この めいきゅうの どの 道も、お話を かたって いる。」「きみは だれ？ ― ぼくは ニブ。この めいきゅうの あんないやくだよ。」「どうして さいごの 6ページは まっしろなの？ ― お話の ひみつを まって いるんだよ。」",
+            "subtitleJa": "すばらしい スタート！ おとぎの めいきゅうの ことを はなせるし、「きみは だれ？」と きけるし、whisper・glimmer・tremble も つかえるね。このあと ハルくんと おはなし してね！ バイバイ！ きょうの 文「この めいろの どの みちも、ものがたりを かたって いる。」「きみは だれ？ ― ぼくは ニブ。この めいろの あんないがかりだよ。」「どうして さいごの 6 ページは まっしろなの？ ― ものがたりの ひみつを まって いるんだよ。」",
             "subtitleEn": "What a wonderful start! You can talk about the Labyrinth of Tales, ask Who are you, and use whisper, glimmer and tremble. Next, go and talk with Haru! See you!",
             "gesture": "clap",
             "slide": {
@@ -8649,7 +8649,7 @@
               "answers": [
                 {
                   "en": "I think she felt excited because everything was new.",
-                  "ja": "なにもかも はじめて だったから、わくわく したと おもう。",
+                  "ja": "ぜんぶ はじめて だったから、わくわく したと おもう。",
                   "reply": {
                     "en": "Oh, I see your point! Everything was new to her.",
                     "ja": "なるほど！ ぜんぶ はじめて だったものね。"
@@ -8805,7 +8805,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Pell lived in a mountain village. Grandma held a seashell to her ear. That's the sea! One day, a wagon took them down. Pell climbed a sandy hill and gasped.",
-            "subtitleJa": "ペルは 山の むらに すんで いたの。おばあちゃんが かいがらを 耳に あてて「これが 海よ！」 ある日、馬車で 山を おりたの。ペルは すなの おかを のぼって、はっと したよ。 「すてきな お話だった。」「かのじょは それまで 海を 見た ことが なかったんだ。」",
+            "subtitleJa": "ペルは 山の むらに すんで いたの。おばあちゃんが かいがらを 耳に あてて「これが 海よ！」 ある日、馬車で 山を おりたの。ペルは すなの おかを のぼって、はっと したよ。 キコちゃん「すてきな お話だった。ペルは それまで いちども 海を 見た ことが なかったんだね。」",
             "subtitleEn": "Pell lived in a mountain village. Grandma held a seashell to her ear. That's the sea! One day, a wagon took them down. Pell climbed a sandy hill and gasped.",
             "gesture": "open_hands",
             "slide": {
@@ -8852,7 +8852,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! Pause before the big moment. Small and slow, then big! And now … it was right in front of her!",
-            "subtitleJa": "おとの じかん！ 大切な ところの まえで ひと休み。小さく ゆっくり、そして 大きく！ 「そして いま … 海が 目の まえに あった！」 「かのじょは 海を 見た ことが なかった。そして いま、海が 目の まえに あった。」",
+            "subtitleJa": "おとの じかん！ 大切な ところの まえで ひと休み。小さく ゆっくり、そして 大きく！ 「そして いま … 海が 目の まえに あった！」 「その子は それまで 海を 見た ことが なかった。そして いま、海が 目の まえに あった。」",
             "subtitleEn": "Sound time! Pause before the big moment. Small and slow, then big! And now … it was right in front of her!",
             "gesture": "point",
             "slide": {
@@ -8973,7 +8973,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "How did Pell feel? I think she felt excited because everything was new.",
-            "subtitleJa": "「ペルは どんな 気もちだった？」 「ぜんぶ はじめてだから、わくわく したと 思う。」",
+            "subtitleJa": "「ペルは どんな 気もちだった？ ― ぜんぶ はじめてだったから、わくわく したと 思う。」",
             "subtitleEn": "How did Pell feel? I think she felt excited because everything was new.",
             "gesture": "nod",
             "slide": {
@@ -9022,7 +9022,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! Not even once. So she gasped. Did you hear it?",
-            "subtitleJa": "こたえは B！ いちども ない。だから はっと したんだね。よく きけたかな？ きょうの 文「かのじょは それまで いちども 海を 見た ことが なかった。」",
+            "subtitleJa": "こたえは B！ いちども ない。だから はっと したんだね。よく きけたかな？ きょうの 文「その子は それまで いちども 海を 見た ことが なかった。」",
             "subtitleEn": "It's B! Not even once. So she gasped. Did you hear it?",
             "gesture": "clap",
             "slide": {
@@ -9037,7 +9037,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Beautiful work! You can use had never, talk about a hero's feelings, and pause before the big moment. Next, go and talk with Riko! See you!",
-            "subtitleJa": "すてきだったよ！ had never が つかえるし、主人公の 気もちを 話せるし、大切な ところの まえで ひと休みも できるね。このあと リコちゃんと おはなし してね！ バイバイ！ きょうの 文「かのじょは それまで 海を 見た ことが なかった。」「ペルは どんな 気もちだった？ ― ぜんぶ はじめてだったから、わくわく したと 思う。」「その日まで、かのじょは ほんものの なみの 音を きいた ことが なかった。」",
+            "subtitleJa": "すてきだったよ！ had never が つかえるし、主人公の 気もちを 話せるし、大切な ところの まえで ひと休みも できるね。このあと リコちゃんと おはなし してね！ バイバイ！ きょうの 文「その子は それまで いちども 海を 見た ことが なかった。」「ペルは どんな 気もちだった？ ― ぜんぶ はじめてだったから、わくわく したと 思う。」「その日まで、ペルは ほんものの なみの 音を きいた ことが なかった。」",
             "subtitleEn": "Beautiful work! You can use had never, talk about a hero's feelings, and pause before the big moment. Next, go and talk with Riko! See you!",
             "gesture": "clap",
             "slide": {
@@ -17256,7 +17256,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the wolf's story. A little lamb was stuck in a bush. The wolf pulled the branches apart carefully. But the lamb screamed. Big teeth!",
-            "subtitleJa": "これが オオカミの お話。小さな 子ヒツジが しげみに ひっかかって いました。オオカミは えだを そっと ひらいて あげたの。でも 子ヒツジは さけんだ。大きな 歯！ 「もし オオカミが お話を したら？」",
+            "subtitleJa": "これが オオカミの お話。小さな 子ヒツジが しげみに ひっかかって いました。オオカミは えだを そっと ひらいて あげたの。でも 子ヒツジは さけんだ。大きな 歯！ きょうの 文「もし その お話を オオカミが 語ったら どう なる？」",
             "subtitleEn": "Here's the wolf's story. A little lamb was stuck in a bush. The wolf pulled the branches apart carefully. But the lamb screamed. Big teeth!",
             "gesture": "open_hands",
             "slide": {
@@ -17286,7 +17286,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko says, It was a misunderstanding. Haru says, From the wolf's point of view, he was a hero. Here's the point. Change the storyteller, and the story changes!",
-            "subtitleJa": "キコちゃん「ごかい だったんだよ。」 ハルくん「オオカミの 目から 見ると、オオカミは ヒーローだったんだ。」 ポイント。語り手を かえると、お話が かわるよ！",
+            "subtitleJa": "キコちゃん「ごかい だったんだよ。」 ハルくん「オオカミの 目から 見ると、オオカミは ヒーローだったんだ。」 ポイント。語り手を かえると、お話が かわるよ！ わたし「そのとおり。語り手を かえると、お話 ぜんぶが かわる ことも あるのよ。」",
             "subtitleEn": "Kiko says, It was a misunderstanding. Haru says, From the wolf's point of view, he was a hero. Here's the point. Change the storyteller, and the story changes!",
             "gesture": "nod",
             "slide": {
@@ -17441,7 +17441,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! Pick a character from another story. Say, What if the story were told by, and your character.",
-            "subtitleJa": "あなたの ばん！ ほかの お話から 登場人物を ひとり えらんでね。「もし その お話を ～が 語ったら？」と、えらんだ キャラで いって みよう。 きょうの 文「もし その お話を オオカミが 語ったら？」",
+            "subtitleJa": "あなたの ばん！ ほかの お話から 登場人物を ひとり えらんでね。「もし その お話を ～が 語ったら？」と、えらんだ キャラで いって みよう。 きょうの 文「もし その お話を オオカミが 語ったら どう なる？」",
             "subtitleEn": "Your turn! Pick a character from another story. Say, What if the story were told by, and your character.",
             "gesture": "open_hands",
             "slide": {

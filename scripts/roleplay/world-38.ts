@@ -28,8 +28,8 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Yes. What happened to the colors?", "うん。いろは どう なったの？", "They faded away. People here stopped talking about their feelings.", "きえて しまったの。ここの ひとたちが きもちを はなさなく なったから。"],
     ]),
     T("Now let's switch! You're Puff, and I'm a new traveler. Hello, little cloud! Who are you? And why is the rainbow white?", "こんどは こうたい！ きみが パフで、わたしが あたらしい りょこうしゃ。こんにちは、ちいさな くもさん！ あなたは だれ？ それに、どうして にじは しろいの？", [
-      ["I'm Puff, a little cloud. Because people stopped sharing their feelings.", "わたしは パフ、ちいさな くもだよ。みんなが きもちを わけあわなく なったからなの。", "Oh, that's so sad. Then let's share ours!", "まあ、かなしいわね。じゃあ わたしたちの きもちを はなそう！"],
-      ["Hello! I'm Puff, a little cloud. People stopped sharing their feelings, so the colors faded.", "こんにちは！ わたしは パフ、ちいさな くもだよ。みんなが きもちを わけあわなく なって、いろが きえたの。", "Oh no! Then I'll tell you how I feel right now.", "たいへん！ じゃあ いまの わたしの きもちを はなすね。"],
+      ["I'm Puff, a little cloud. Because people stopped sharing their feelings.", "わたしは パフ、ちいさな くもだよ。みんなが きもちを はなさなく なったからなの。", "Oh, that's so sad. Then let's share ours!", "まあ、かなしいわね。じゃあ わたしたちの きもちを はなそう！"],
+      ["Hello! I'm Puff, a little cloud. People stopped sharing their feelings, so the colors faded.", "こんにちは！ わたしは パフ、ちいさな くもだよ。みんなが きもちを はなさなく なって、いろが きえたの。", "Oh no! Then I'll tell you how I feel right now.", "たいへん！ じゃあ いまの わたしの きもちを はなすね。"],
     ]),
     T("Let's switch back! I'm Puff again. Will you help me bring the colors back?", "また こうたい！ わたしは また パフ。いろを とりもどすのを てつだって くれる？", [
       ["Yes! Let's share our feelings and bring the colors back.", "うん！ きもちを はなして、いろを とりもどそう。", "Hooray! I can feel the sun getting warmer.", "やった！ おひさまが あたたかく なって きたわ。"],

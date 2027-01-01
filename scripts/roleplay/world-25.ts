@@ -113,8 +113,8 @@ export const WORLD_25: LessonRolePlay[] = [
       ["Take the left one!", "ひだりの ほうに すすんで！", "The left one. OK!", "ひだりの ほう だね。よし！"],
     ]),
     T("Then how do we get to the lake?", "それから、みずうみには どう いけば いい？", [
-      ["Go straight, and turn left at the big rock.", "まっすぐ すすんで、おおきな いわの ところで ひだりに まがって。", "Straight, then left at the big rock. OK!", "まっすぐ、それから おおきな いわで ひだり。わかった！"],
-      ["Go straight. Then turn left at the big rock.", "まっすぐ すすんで。それから おおきな いわの ところで ひだりに まがって。", "Left at the big rock. Got it!", "おおきな いわで ひだり だね。わかった！"],
+      ["Go straight, and turn left at the big rock.", "まっすぐ いって、おおきな いわの ところを ひだりに まがって。", "Straight, then left at the big rock. OK!", "まっすぐ、それから おおきな いわで ひだり。わかった！"],
+      ["Go straight. Then turn left at the big rock.", "まっすぐ いって。それから おおきな いわの ところを ひだりに まがって。", "Left at the big rock. Got it!", "おおきな いわで ひだり だね。わかった！"],
     ]),
     T("What's at the end of the tunnel?", "トンネルの おわりには なにが ある？", [
       ["At the end of the tunnel, there's a lake.", "トンネルの おわりに みずうみが あるよ。", "A lake! Let me draw it.", "みずうみ！ かいて おくね。"],
@@ -126,7 +126,7 @@ export const WORLD_25: LessonRolePlay[] = [
     ]),
     T("Look at our map! Now tell me the way from the entrance to the lake!","ぼくたちの ちずを みて！ いりぐちから みずうみまでの いきかたを おしえて。", [
       ["Take the left tunnel. At the end of the tunnel, there's a lake.", "ひだりの トンネルに すすんで。トンネルの おわりに みずうみが あるよ。", "Perfect! Now anyone can find the way.", "かんぺき！ これで だれでも みちが わかるね。"],
-      ["Go straight, and turn left at the big rock. Then you see the lake!", "まっすぐ すすんで、おおきな いわで ひだりに まがって。そうしたら みずうみが みえるよ！", "Perfect! Now anyone can find the way.", "かんぺき！ これで だれでも みちが わかるね。"],
+      ["Go straight, and turn left at the big rock. Then you see the lake!", "まっすぐ いって、おおきな いわの ところを ひだりに まがって。そうしたら みずうみが みえるよ！", "Perfect! Now anyone can find the way.", "かんぺき！ これで だれでも みちが わかるね。"],
     ]),
   ], ["What a great map! Let's show it to everyone.", "すてきな ちずが できたね！ みんなに みせよう。"]),
 

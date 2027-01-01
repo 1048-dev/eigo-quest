@@ -159,11 +159,11 @@ export const WORLD_31: LessonRolePlay[] = [
       ["Wow, so bright! Who was it invented by?", "わあ、すごく あかるい！ それは だれが はつめい したの？", "Good question! It wasn't just one person.", "いい しつもん！ ひとりじゃ なかったの。"],
     ]),
     T("Read this card. What does it say about the light bulb?", "この カードを よんで。でんきゅうに ついて なんて かいて ある？", [
-      ["The light bulb was improved by many inventors.", "でんきゅうは たくさんの はつめいかが もっと よく したんだって。", "That's right! Lots of people made it better.", "そのとおり！ たくさんの ひとが もっと よく したの。"],
-      ["It says the light bulb was improved by many inventors.", "でんきゅうは たくさんの はつめいかが もっと よく したって かいて あるよ。", "Yes! They worked on it for many years.", "そう！ なんねんも かけて とりくんだの。"],
+      ["The light bulb was improved by many inventors.", "でんきゅうは たくさんの はつめいかに よって もっと よく されたんだって。", "That's right! Lots of people made it better.", "そのとおり！ たくさんの ひとが もっと よく したの。"],
+      ["It says the light bulb was improved by many inventors.", "でんきゅうは たくさんの はつめいかに よって もっと よく されたって かいて あるよ。", "Yes! They worked on it for many years.", "そう！ なんねんも かけて とりくんだの。"],
     ]),
     T("Now I'll ask you. Look at this old phone. Who was it invented by?", "こんどは わたしが きくね。この ふるい でんわを みて。だれが はつめい したの？", [
-      ["I'm not sure. Let's read the card.", "よく わからない。カードを よもう。", "Good idea! Reading is the best way to learn.", "いい かんがえ！ よむのが いちばん いい まなびかた だね。"],
+      ["I'm not sure. Let's read the card.", "わからない。カードを よんで みよう。", "Good idea! Reading is the best way to learn.", "いい かんがえ！ よむのが いちばん いい まなびかた だね。"],
       ["I think it was Alexander Graham Bell!", "アレクサンダー・グラハム・ベル だと おもう！", "Maybe! Let's check.", "そうかも！ たしかめよう。"],
     ]),
     T("Here's the card. Can you read it out loud?", "これが カードだよ。こえに だして よんで くれる？", [

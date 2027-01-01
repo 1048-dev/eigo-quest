@@ -423,7 +423,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["I think we need breaks because 〇〇.", "〇〇 だから、やすみが ひつようだと おもう。", "I see! Good reason.", "なるほど！ いい りゆう だね。"],
     ]),
     T("Do you have a question for me? I know a lot about screens!", "わたしに しつもんは ある？ がめんの こと、よく しってるよ！", [
-      ["Yes! How much screen time is OK?", "うん！ がめんは どれくらい みて いいの？", "It's different for every family. Make a plan with your family! And every twenty minutes, look far away. Beep!", "おうちに よって ちがうよ。おうちの ひとと きまりを つくってね！ それから 20ぷん ごとに とおくを みてね。ピッ！"],
+      ["Yes! How much screen time is OK?", "うん！ がめんを みる じかんは どのくらいなら いいの？", "It's different for every family. Make a plan with your family! And every twenty minutes, look far away. Beep!", "おうちに よって ちがうよ。おうちの ひとと きまりを つくってね！ それから 20ぷん ごとに とおくを みてね。ピッ！"],
       ["Yes! Are screens bad for sleep?", "うん！ がめんは ねむりに よくないの？", "A little. Turn them off before bed. Beep!", "すこしね。ねる まえには けしてね。ピッ！"],
     ]),
     T("We've looked at screens for a long time. What should we do now?", "ずっと がめんを みてたね。いまから なにを したら いい？", [
@@ -601,8 +601,8 @@ export const WORLD_30: LessonRolePlay[] = [
       ["Which energy is the best?", "どの エネルギーが いちばん いいの？", "I like all of them! Beep!", "ぜんぶ すき！ ピッ！"],
     ]),
     T("Quiz time! What will happen if we turn off the lights we don't use?", "クイズの じかん！ つかって いない でんきを けしたら どう なる？", [
-      ["We'll need less power.", "でんきが すこしで すむよ。", "Right! So please turn off that light!", "せいかい！ じゃあ、あの でんきを けしてね！"],
-      ["We'll save money, too!", "おかねも せつやく できるよ！", "Yes! And we'll need less power.", "そう！ それに でんきも すこしで すむの。"],
+      ["We'll need less power.", "つかう でんきが へるよ。", "Right! So please turn off that light!", "せいかい！ じゃあ、あの でんきを けしてね！"],
+      ["We'll save money, too!", "おかねも せつやく できるよ！", "Yes! And we'll need less power.", "そう！ それに つかう でんきも へるの。"],
     ]),
   ], ["Clean energy keeps our planet happy! Beep!", "きれいな エネルギーで ちきゅうも にっこり！ ピッ！"]),
 
@@ -707,7 +707,7 @@ export const WORLD_30: LessonRolePlay[] = [
 
   L(899, "kiko", [
     T("Let's pretend I'm Nova. Beep! This is our goodbye tour. Look at this little green robot in the park! What is it?", "わたしが ノバの つもりね。ピッ！ これは さよなら ツアーよ。こうえんの この ちいさな みどりの ロボットを みて！ これは なに？", [
-      ["This is a robot that waters flowers. One good point is that it saves water.", "これは はなに みずを やる ロボットだよ。いい ところは、みずを せつやく できる こと。", "Yes! It gives each flower just the right amount of water.", "そう！ どの はなにも ちょうど いい りょうの みずを あげるの。"],
+      ["This is a robot that waters flowers. One good point is that it saves water.", "これは はなに みずを やる ロボットだよ。いい ところの 1つは、みずを せつやく できる こと。", "Yes! It gives each flower just the right amount of water.", "そう！ どの はなにも ちょうど いい りょうの みずを あげるの。"],
       ["It's a robot that waters flowers!", "はなに みずを やる ロボットだよ！", "That's right! It works every morning.", "そのとおり！ まいあさ はたらいて いるの。"],
     ]),
     T("Do you like watering flowers yourself?", "きみは じぶんで はなに みずを やるのは すき？", [
@@ -723,7 +723,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["Wow! It looks very old!", "わあ！ すごく ふるそう！", "It's older than the city! Beep!", "まちより ふるいのよ！ ピッ！"],
     ]),
     T("Let's go closer. What do you think is behind it?", "ちかくに いって みよう。むこうには なにが あると おもう？", [
-      ["I'm not sure. It has a big clock on it.", "わからない。とびらに おおきな とけいが ついてるね。", "A clock door! How mysterious!", "とけいの とびら！ ふしぎだね！"],
+      ["I'm not sure. It has a big clock on it.", "よく わからない。とびらに おおきな とけいが ついてるね。", "A clock door! How mysterious!", "とけいの とびら！ ふしぎだね！"],
       ["I think it's a secret room!", "ひみつの へやだと おもう！", "A secret room? How exciting!", "ひみつの へや？ わくわく する！"],
       ["I think 〇〇 is behind it.", "むこうには 〇〇 が あると おもう。", "Ooh! Maybe! Beep!", "わあ！ そうかも！ ピッ！"],
     ]),
@@ -748,7 +748,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["That's amazing! Let's clap for everyone!", "すごい！ みんなに はくしゅ しよう！", "Clap, clap! Everyone is smiling!", "パチパチ！ みんな にこにこ してる！"],
     ]),
     T("What did you learn in the City of Tomorrow?", "みらいの まちで なにを まなんだ？", [
-      ["The future is something that we create together. I learned that here.", "みらいは みんなで いっしょに つくる もの。ここで それを まなんだよ。", "Beep! That's a big lesson!", "ピッ！ それは おおきな まなび だね！"],
+      ["The future is something that we create together. I learned that here.", "みらいは、わたしたちが いっしょに つくる もの。ここで それを まなんだよ。", "Beep! That's a big lesson!", "ピッ！ それは おおきな まなび だね！"],
       ["I learned that mistakes help us make things better.", "しっぱいが ものを よく して くれるって まなんだよ。", "Yes! Like the bag and the cat!", "そう！ かばんと ネコの ときみたいに！"],
       ["I learned that 〇〇.", "〇〇 って まなんだよ。", "That's a great thing to learn!", "それは すてきな まなび だね！"],
     ]),
@@ -758,7 +758,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["Because 〇〇.", "〇〇 だから。", "I see! Good reason.", "なるほど！ いい りゆう だね。"],
     ]),
     T("Beep! Listen! Tick, tock, tick, tock!", "ピッ！ きいて！ チクタク、チクタク！", [
-      ["Look! The clock door is opening!", "みて！ とけいの とびらが ひらいて いく！", "Wow! I see a long, shiny hallway!", "わあ！ ながくて ぴかぴかの ろうかが みえる！"],
+      ["Look! The clock door is opening!", "みて！ とけいの とびらが ひらいて いる！", "Wow! I see a long, shiny hallway!", "わあ！ ながくて ぴかぴかの ろうかが みえる！"],
       ["The door is open! It's the Corridor of Time!", "とびらが ひらいた！ ときの かいろうだ！", "The Corridor of Time! Beep!", "ときの かいろう！ ピッ！"],
     ]),
   ], ["Let's go in together!", "いっしょに はいろう！"]),

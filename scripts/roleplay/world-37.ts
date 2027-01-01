@@ -11,16 +11,16 @@ import { L, T, type LessonRolePlay } from "./helpers";
 export const WORLD_37: LessonRolePlay[] = [
   L(1081, "haru", [
     T("Let's pretend I'm Nib, a little mouse in a red cape. I'm waving at you. Hi there!", "ぼくは あかい マントの ちいさな ネズミ、ニブって ことに しよう。きみに てを ふってるよ。やあ！", [
-      ["Hello! Who are you?", "こんにちは！ あなたは だれ？", "Squeak! I'm Nib. I guide travelers here. Welcome!", "チュー！ ぼくは ニブ。ここで りょこうしゃを あんない して いるんだ。ようこそ！"],
-      ["Wow, a mouse in a cape! Who are you?", "わあ、マントの ネズミだ！ あなたは だれ？", "Squeak! I'm Nib, and this maze is my home. Welcome!", "チュー！ ぼくは ニブ。この めいろが ぼくの いえ なんだ。ようこそ！"],
+      ["Hello! Who are you?", "こんにちは！ きみは だれ？", "Squeak! I'm Nib. I guide travelers here. Welcome!", "チュー！ ぼくは ニブ。ここで りょこうしゃを あんない して いるんだ。ようこそ！"],
+      ["Wow, a mouse in a cape! Who are you?", "わあ、マントの ネズミだ！ きみは だれ？", "Squeak! I'm Nib, and this maze is my home. Welcome!", "チュー！ ぼくは ニブ。この めいろが ぼくの いえ なんだ。ようこそ！"],
     ]),
     T("Look around. The walls are bookshelves, and the hedges have paper leaves! Do you know why this maze is special?", "まわりを みて。かべは ほんだなで、いけがきには かみの はっぱが ついてる！ この めいろが どうして とくべつか しってる？", [
-      ["Yes! Every path in this maze tells a story.", "うん！ この めいろの みちは どれも おはなしを かたるんだ。", "That's right! Each path is a different tale.", "そのとおり！ みちごとに ちがう おはなしが あるんだ。"],
+      ["Yes! Every path in this maze tells a story.", "うん！ この めいろの どの みちも、ものがたりを かたって いるんだ。", "That's right! Each path is a different tale.", "そのとおり！ みちごとに ちがう おはなしが あるんだ。"],
       ["Yes! I think the paths are made of stories!", "うん！ みちが おはなしで できて いるんだと おもう！", "Almost! Each path tells a different tale.", "おしい！ みちごとに ちがう おはなしを かたるんだよ。"],
     ]),
     T("Here's my Storybook. Look at the end. Do you have a question?", "これが ぼくの ものがたりの ほん。さいごの ほうを みて。なにか しつもんは ある？", [
-      ["Yes. Why are the last six pages blank?", "うん。どうして さいごの 6ページは まっしろ なの？", "They're waiting for the secrets of stories. Will you help me find them?", "おはなしの ひみつを まって いるんだ。いっしょに さがして くれる？"],
-      ["Yes! Why are the last six pages blank? Are they empty?", "うん！ どうして さいごの 6ページは まっしろ なの？ からっぽ なの？", "Yes, for now! We'll fill them with the secrets of stories.", "いまは ね！ おはなしの ひみつで うめて いくんだ。"],
+      ["Yes. Why are the last six pages blank?", "うん。どうして さいごの 6ページは まっしろ なの？", "They're waiting for the secrets of stories. Will you help me find them?", "ものがたりの ひみつを まって いるんだ。いっしょに さがして くれる？"],
+      ["Yes! Why are the last six pages blank? Are they empty?", "うん！ どうして さいごの 6ページは まっしろ なの？ からっぽ なの？", "Yes, for now! We'll fill them with the secrets of stories.", "いまは ね！ ものがたりの ひみつで うめて いくんだ。"],
     ]),
     T("There are so many paths. Which path do you want to take first? Why?", "みちが たくさん あるね。さいしょに どの みちへ いきたい？ どうして？", [
       ["I want to take the lantern path, because the lanterns lead to the middle.", "ランタンの みちへ いきたい。ランタンが まんなかへ つれて いって くれるから。", "Good thinking! Let's follow the lanterns.", "よく かんがえたね！ ランタンに ついて いこう。"],
@@ -31,9 +31,9 @@ export const WORLD_37: LessonRolePlay[] = [
       ["We saw a room full of shining books!", "ひかる ほんで いっぱいの へやが あったの！", "Shining books! I want to read them all!", "ひかる ほん！ ぜんぶ よみたいな！"],
       ["Then 〇〇 came out and said hello!", "そうしたら 〇〇 が でて きて、こんにちはって いったの！", "What a surprise! That's a great start to a story.", "びっくり！ おはなしの すてきな はじまりだね。"],
     ]),
-    T("Now let's switch! You're Nib, and I'm a new traveler. Hello, little mouse! Who are you? And why are the last pages of your book blank?", "こんどは こうたい！ きみが ニブで、ぼくが あたらしい りょこうしゃ。こんにちは、ちいさな ネズミさん！ あなたは だれ？ それに、どうして ほんの さいごの ページは まっしろ なの？", [
-      ["I'm Nib, the guide of this maze. They're waiting for the secrets of stories.", "ぼくは ニブ。この めいろの あんないやく だよ。ページは おはなしの ひみつを まって いるんだ。", "Nice to meet you, Nib! Can I help you find them?", "よろしくね、ニブ！ さがすのを てつだっても いい？"],
-      ["I'm Nib! They're waiting for the secrets of stories. Every path in this maze tells a story.", "ぼくは ニブ！ ページは おはなしの ひみつを まって いるんだ。この めいろの みちは どれも おはなしを かたるんだよ。", "Wow! Then I want to walk every path!", "わあ！ じゃあ ぜんぶの みちを あるきたいな！"],
+    T("Now let's switch! You're Nib, and I'm a new traveler. Hello, little mouse! Who are you? And why are the last pages of your book blank?", "こんどは こうたい！ きみが ニブで、ぼくが あたらしい りょこうしゃ。こんにちは、ちいさな ネズミさん！ きみは だれ？ それに、どうして ほんの さいごの ページは まっしろ なの？", [
+      ["I'm Nib, the guide of this maze. They're waiting for the secrets of stories.", "ぼくは ニブ。この めいろの あんないがかり だよ。ページは ものがたりの ひみつを まって いるんだ。", "Nice to meet you, Nib! Can I help you find them?", "よろしくね、ニブ！ さがすのを てつだっても いい？"],
+      ["I'm Nib! They're waiting for the secrets of stories. Every path in this maze tells a story.", "ぼくは ニブ！ ページは ものがたりの ひみつを まって いるんだ。この めいろの どの みちも、ものがたりを かたって いるんだよ。", "Wow! Then I want to walk every path!", "わあ！ じゃあ ぜんぶの みちを あるきたいな！"],
     ]),
   ], ["Let's switch back! I'm Nib again. Stay close, and let's follow the lanterns together!", "また こうたい！ ぼくは また ニブ。はなれないでね。いっしょに ランタンに ついて いこう！"]),
 
@@ -341,7 +341,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["How did Pell feel when she saw the sea?", "ペルは うみを みた とき、どんな きもち だった？", "I think she felt a little scared!", "ちょっと こわかったと おもうわ！"],
     ]),
     T("What do you think? How did she feel?", "きみは どう おもう？ ペルは どんな きもち だった？", [
-      ["I think she felt excited because everything was new.", "なにもかも はじめて だったから、わくわく したと おもう。", "Oh, I see your point! Everything was new to her.", "なるほど！ ぜんぶ はじめて だったものね。"],
+      ["I think she felt excited because everything was new.", "ぜんぶ はじめて だったから、わくわく したと おもう。", "Oh, I see your point! Everything was new to her.", "なるほど！ ぜんぶ はじめて だったものね。"],
       ["I think she felt brave because she held up the shell right away.", "すぐに かいがらを かかげたから、ゆうきが あったと おもう。", "Good point! That was a brave thing to do.", "いい ところに きが ついたね！ ゆうきの いる ことだわ。"],
     ]),
     T("Let's switch back! I'm Pell again. Grandma, look! My shell sang the same song as the sea! Why do you think it sang the same song?", "また こうたい！ わたしは また ペル。おばあちゃん、みて！ かいがらが うみと おなじ うたを うたったの！ どうして おなじ うたを うたったと おもう？", [

@@ -65,7 +65,7 @@ export const OPS = [
   [1076,"teacher.segments.7.slide.items.0",null,"Which one is right?"],
   [1076,"teacher.segments.16.say",null,"What does source C say? It says scientists are still finding out."],
   [1076,"teacher.segments.16.subtitleEn",null,"What does source C say? It says scientists are still finding out."],
-  [1076,"teacher.segments.16.subtitleJa",null,"「しりょう C は なんて いってる？」「かがくしゃたちは まだ しらべて いる ところ だって。」"],
+  [1076,"teacher.segments.16.subtitleJa",null,"「しりょう C は なんて いってる？ ― かがくしゃたちは まだ しらべて いる ところ だって。」"],
   [1076,"teacher.segments.16.pauseMs",null,4000],
   [1076,"teacher.segments.10.slide.items.2",null,"−2 degrees"],
   [1076,"teacher.segments.10.say","Your turn! Ecologist. Minus two degrees.","Your turn! Ecologist. Every night... they swim up to find food. Minus two degrees."],

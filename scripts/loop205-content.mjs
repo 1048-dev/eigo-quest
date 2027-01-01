@@ -67,7 +67,7 @@ export const OPS_RANDOM = [
   [1093,"teacher.segments.6.subtitleJa","リコちゃん「ひみつの にわの ドアを あけるわ。」 「どうして？」 「ずっと","リコちゃん「もし まほうの かぎを 見つけたら、ひみつの にわの ドアを あけるわ。」 キコちゃん「どうして そう するの？」 リコちゃん「ずっと"],
   [894,"teacher.segments.16.say",null,"What will happen if we save energy? We'll need less power."],
   [894,"teacher.segments.16.subtitleEn",null,"What will happen if we save energy? We'll need less power."],
-  [894,"teacher.segments.16.subtitleJa",null,"「エネルギーを せつやく したら どう なる？」「つかう でんきが へるよ。」"],
+  [894,"teacher.segments.16.subtitleJa",null,"「エネルギーを せつやく したら どう なる？ ― つかう でんきが へるよ。」"],
   [894,"teacher.segments.7.say","Nova says, We'll","Birimo says, We'll"],
   [894,"teacher.segments.7.subtitleEn","Nova says, We'll","Birimo says, We'll"],
   [894,"teacher.segments.7.subtitleJa","ノバ「つかう","ビリモ「つかう"],

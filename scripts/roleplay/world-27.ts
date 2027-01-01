@@ -145,12 +145,12 @@ export const WORLD_27: LessonRolePlay[] = [
       ["Do you exercise every day?", "まいにち うんどう するの？", "Yes! Every day, rain or shine.", "うん！ あめでも はれでも まいにち！"],
     ]),
     T("How about you? How often do you exercise?", "きみは？ どのくらい うんどう する？", [
-      ["Three times a week.", "1しゅうかんに 3かい。", "Three times! That's great.", "3かい！ すごいね。"],
+      ["Three times a week.", "しゅうに 3かい。", "Three times! That's great.", "3かい！ すごいね。"],
       ["Every day! I walk to school.", "まいにち！ がっこうまで あるいて いくの。", "Walking every day is great!", "まいにち あるくのは すごいね！"],
     ]),
     T("What kind of exercise do you do?", "どんな うんどうを するの？", [
       ["I play soccer after school.", "ほうかごに サッカーを するよ。", "Soccer! You must run a lot.", "サッカー！ たくさん はしるんだね。"],
-      ["I stretch every morning.", "まいあさ ストレッチを するよ。", "Me too! It feels great.", "わたしも！ きもちいいよね。"],
+      ["I stretch every morning.", "まいあさ ストレッチ するよ。", "Me too! It feels great.", "わたしも！ きもちいいよね。"],
       ["I do 〇〇.", "〇〇 を するよ。", "That sounds fun!", "たのしそう！"],
     ]),
     T("Exercise is more fun with friends. Will you come again tomorrow?", "うんどうは ともだちと いっしょだと もっと たのしいね。あしたも きて くれる？", [
