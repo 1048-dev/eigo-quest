@@ -8175,7 +8175,7 @@ owner-notes: あたらしい もの なし（さいごは 12/25）。PLAN の �
 - tests/loop273.test.ts（2: ぜんぶの 字幕に「「 なし・L521）。tests/loop77 は『ちかく』も みとめる 形に。scripts/loop267-content.mjs の L940 の op も『てきおう』に（tests/loop267 が op の 文を さがす ため）。
 
 ### たしかめた こと
-- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）: 1〜3 PASS・4 は loop267 が 1 FAIL（上の op）→ なおして loop267／loop273／loop77 PASS → shard 4 を もう一度（けっかは 下）。
+- tsc PASS（`--incremental false`）。vitest 4 shard（`.tmp/vt233.mjs`）: 1〜3 PASS・4 は loop267 が 1 FAIL（上の op）→ なおして loop267／loop273／loop77 PASS → shard 4 を もう一度 → 97／97 PASS。ぜんぶで 388 ファイル・6,439 テスト PASS。
 - **check:all・デプロイ・verify:prod は していない**（ディスク 約 0.30 GB < 1.5 GB）。**本番 = ループ 262 の まま**（ループ 263〜273 の なおしは コミット 済み）。
 
 ### 声
