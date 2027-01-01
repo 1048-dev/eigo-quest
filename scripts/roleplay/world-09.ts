@@ -29,10 +29,10 @@ export const WORLD_09: LessonRolePlay[] = [
       ["I'm good at cooking.", "りょうりが とくいだよ。", "Wow! You're a chef!", "わあ！ シェフだね！"],
       ["I'm good at 〇〇, too.", "〇〇 も とくいだよ。", "You're good at so many things!", "とくいな こと、いっぱいだね！"],
     ]),
-  ], ["Your This Is Me card is awesome!", "きみの じこしょうかいカード、すごく いいね！"]),
+  ], ["Your This Is Me card is awesome!", "きみの「これが わたし」カード、すごく いいね！"]),
 
   L(242, "riko", [
-    T("Welcome to the sky garden! My favorite food is curry. What's your favorite food?", "そらの にわへ ようこそ！ わたしの すきな たべものは カレー。きみの いちばん すきな たべものは？", [
+    T("Welcome to the sky garden! My favorite food is curry. What's your favorite food?", "そらの にわへ ようこそ！ わたしの いちばん すきな たべものは カレー。きみの いちばん すきな たべものは？", [
       ["My favorite food is sushi.", "いちばん すきな たべものは すし。", "Sushi! Yum!", "すし！ おいしいよね！"],
       ["My favorite food is curry, too!", "わたしも カレーが いちばん すき！", "Curry friends! High five!", "カレー なかま！ ハイタッチ！"],
       ["My favorite food is 〇〇.", "いちばん すきな たべものは 〇〇。", "Sounds yummy!", "おいしそう！"],

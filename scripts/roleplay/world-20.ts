@@ -114,7 +114,7 @@ export const WORLD_20: LessonRolePlay[] = [
     ]),
     T("What time does it start?", "なんじに はじまるの？", [
       ["It starts at five o'clock.", "5じに はじまるよ。", "Five o'clock! I'll write that.", "5じ！ かいて おくね。"],
-      ["At five o'clock in the evening!", "ゆうがたの 5じ！", "Evening! The lanterns will be pretty!", "ゆうがた！ ランタンが きれい だね！"],
+      ["At five o'clock in the evening!", "ゆうがたの 5じ！", "Evening! The lanterns will be pretty!", "ゆうがた！ ちょうちんが きれい だね！"],
     ]),
     T("Where is it exactly? People need to know!", "ばしょは どこ？ みんな しりたいよね！", [
       ["It's at the beach, by the big rock.", "はまべの、おおきな いわの そばだよ。", "Good! Everyone knows that rock!", "いいね！ みんな あの いわを しってる！"],

@@ -30,7 +30,7 @@ export const OPS = [
   [710,"teacher.segments.15.subtitleJa",null,"「うみへ いく ところです。 ― たのしそう！ よい たびを！」"],
   [882,"teacher.segments.15.subtitleJa","アイデアは ある？」","アイデアは ある？ ― ロボットの うでは どう？」"],
   [883,"teacher.segments.14.subtitleJa","うごくの？」","うごくの？ ― ちいさな カメラと 4つの タイヤが ついて いるよ。」"],
-  [884,"teacher.segments.15.subtitleJa","いけなかったの？」","いけなかったの？ ― ねこに ついて いっちゃった！」"],
+  [884,"teacher.segments.15.subtitleJa","いけなかったの？」","いけなかったの？ ― ネコに ついて いっちゃった！」"],
   [886,"teacher.segments.14.subtitleJa","いい ところは なに？」","いい ところは なに？ ― たいへんな しごとを かわりに して くれるよ。」"],
   [886,"teacher.segments.15.subtitleJa",null,"「いい ところは なに？ ― たいへんな しごとを かわりに して くれるよ。」"],
   [892,"teacher.segments.16.subtitleJa",null,"「みらいの 学校は どんな ふうに なるかな？ ― じゅぎょうは そとで あるかも。」"],
