@@ -64,7 +64,7 @@ export const OPS = [
   ja(1120, 19, "こたえは B！ そして", "こたえは B！ さいごまで きこう。そして"),
   B(1120, 19, ["Let them finish.", "We learned to listen with our hearts."]),
   ...sayEn(1150, 18, "It's A! And look!", "It's A! Moreover adds another strong point. And look!"),
-  ja(1150, 18, "こたえは A！ それに", "こたえは A！ moreover は つよい りゆうを もう 1つ たす ことば。それに"),
+  ja(1150, 18, "こたえは A！ それに", "こたえは A！ moreover は つよい 点を もう 1 つ たす ことば。それに"),
   B(1150, 18, ["Moreover adds another strong point.", "The Lantern of Many Views lit up!"]),
   ...sayEn(1178, 19, "It's B! Little by little", "It's B! Her friends practiced with her every day. Little by little"),
   ja(1178, 19, "こたえは B！ すこしずつ", "こたえは B！ 友だちが まいにち いっしょに れんしゅう したんだ。すこしずつ"),
