@@ -37,6 +37,6 @@ describe("ループ 266", () => {
   it("れい: L132 s20・L212 s20・L688 s20", () => {
     expect(seg(132, 20).subtitleJa).toContain("さいごに「1しゅうかんは なのか。」");
     expect(seg(212, 20).subtitleJa).toContain("きょうの ぶん「かどを みぎに まがって。」「ぎんこうを ひだりに まがって。」");
-    expect(seg(688, 20).subtitleJa).toContain("「まだ はっきり いえない。」「もう いちど やって みよう。」");
+    expect(seg(688, 20).subtitleJa).toContain("「まだ たしかとは いえない。」「もう いちど ためす ひつようが ある。」");
   });
 });

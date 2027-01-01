@@ -44,7 +44,7 @@ export const OPS = [
   [613,"teacher.segments.7.subtitleJa","キコちゃん「いそがしいって","キコちゃん「きいて みたの。いそがしいって"],
   [621,"teacher.segments.7.subtitleJa","リコちゃん「けんめいを わすれないで！」","リコちゃん「けんめいを わすれないで！ Snow at the Tower（とうの ゆき）は どう？」"],
   [623,"teacher.segments.6.subtitleJa","リコちゃん「さいごは どう しよう？」","リコちゃん「エマ先生への メールが かけたよ。さいごは どう しよう？」"],
-  [625,"teacher.segments.6.subtitleJa","きたよ！ やまの","きたよ！ みてみて！」「なんて かいて あったの？」 ハルくん「やまの"],
+  [625,"teacher.segments.6.subtitleJa","きたよ！ やまの","きたよ！ みてみて！」 リコちゃん「なんて かいて あったの？」 ハルくん「やまの"],
   [629,"teacher.segments.6.subtitleJa","キコちゃん「すこし おまちください。","キコちゃん「すこし おまちください。よんで きますね。"],
   [630,"teacher.segments.7.subtitleJa","ビリモ「バナナを たべてたよ！」","ビリモ「バナナを たべてたよ！ この とうが だいすき。みんな、ありがとう！」"],
   [647,"teacher.segments.7.subtitleJa","こわかったから にげたんだね。」","こわかったから にげたんだね。かなしいね。」"],
