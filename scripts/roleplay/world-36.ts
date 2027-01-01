@@ -107,29 +107,29 @@ export const WORLD_36: LessonRolePlay[] = [
   ], ["What a great quiz! Now let's go see the dumbo octopus. Flap, flap!", "すてきな クイズ だった！ さあ、メンダコを みに いこう。パタパタ！"]),
 
   L(1055, "kiko", [
-    T("Let's pretend I'm Lumi. Welcome to the Deep Sea Wonder Talk in the garden dome! Do you have an amazing fact for me?", "わたしは ルミって ことに しよう。にわの ドームの しんかい ふしぎ トークへ ようこそ！ わたしに おどろきの はなしを おしえて くれる？", [
-      ["Yes! One amazing fact is that giant squid have eyes as big as plates.", "うん！ おどろきの はなしの 1つは、ダイオウイカの めが おさらくらい おおきい ことだよ。", "As big as plates? Wow!", "おさらくらい？ わあ！"],
-      ["Yes! One amazing fact is that giant squid have eyes as big as plates. They're about 27 centimeters across!", "うん！ おどろきの はなしの 1つは、ダイオウイカの めが おさらくらい おおきい ことだよ。やく 27センチも あるんだ！", "Twenty-seven centimeters? That's bigger than my whole body!", "27センチ？ わたしの からだ ぜんぶより おおきい！"],
+    T("Let's pretend I'm Lumi. Welcome to the Deep Sea Wonder Talk in the garden dome! Do you have an amazing fact for me?", "わたしは ルミって ことに しよう。にわの ドームの しんかい ふしぎ トークへ ようこそ！ わたしに おどろきの じじつを おしえて くれる？", [
+      ["Yes! One amazing fact is that giant squid have eyes as big as plates.", "うん！ ひとつ おどろきの じじつは、ダイオウイカの めが おさらくらい おおきい ことだよ。", "As big as plates? Wow!", "おさらくらい？ わあ！"],
+      ["Yes! One amazing fact is that giant squid have eyes as big as plates. They're about 27 centimeters across!", "うん！ ひとつ おどろきの じじつは、ダイオウイカの めが おさらくらい おおきい ことだよ。やく 27センチも あるんだ！", "Twenty-seven centimeters? That's bigger than my whole body!", "27センチ？ わたしの からだ ぜんぶより おおきい！"],
     ]),
-    T("Where did you find that?", "それ、どこで しったの？", [
+    T("Where did you find that?", "それ、どこで みつけたの？", [
       ["I read it on a sign in the aquarium hall.", "すいぞくかんの ホールの かんばんで よんだんだ。", "The aquarium hall! My cousins live there.", "すいぞくかんの ホール！ わたしの いとこたちが すんで いるの。"],
       ["I read it on a sign in the aquarium hall. It had a picture, too.", "すいぞくかんの ホールの かんばんで よんだんだ。えも あったよ。", "A picture! Then it's easy to remember.", "えが あったの！ それなら おぼえやすいね。"],
     ]),
-    T("Do you have another fact?", "ほかにも はなしは ある？", [
-      ["Yes! Another amazing fact is that some fish make their own light.", "うん！ もう 1つの おどろきの はなしは、じぶんで ひかりを つくる さかなが いる ことだよ。", "Just like me! Blink, blink!", "わたしと おなじ！ ピカッ、ピカッ！"],
-      ["Sure! Another amazing fact is that some fish make their own light, like you!", "いいよ！ もう 1つの おどろきの はなしは、きみ みたいに じぶんで ひかりを つくる さかなが いる ことだよ！", "Ha ha! Yes, my blue spots make light.", "あはは！ そう、わたしの あおい てんは ひかるのよ。"],
+    T("Do you have another fact?", "ほかにも おどろきの じじつは ある？", [
+      ["Yes! Another amazing fact is that some fish make their own light.", "うん！ もう ひとつ おどろきの じじつは、じぶんで ひかりを つくる さかなが いる ことだよ。", "Just like me! Blink, blink!", "わたしと おなじ！ ピカッ、ピカッ！"],
+      ["Sure! Another amazing fact is that some fish make their own light, like you!", "いいよ！ もう ひとつ おどろきの じじつは、きみ みたいに じぶんで ひかりを つくる さかなが いる ことだよ！", "Ha ha! Yes, my blue spots make light.", "あはは！ そう、わたしの あおい てんは ひかるのよ。"],
     ]),
-    T("Now let's switch! You're Lumi, and I'll share a fact. Another amazing fact is that tube worms live near hot springs on the seafloor!", "こんどは こうたい！ きみが ルミで、わたしが はなしを する ばん。もう 1つの おどろきの はなしは、チューブワームが うみの そこの おんせんの ちかくに すんで いる ことよ！", [
-      ["That's so cool!", "すごく かっこいい！", "Right? They live without any sunlight!", "でしょ？ ひの ひかりが まったく なくても いきて いるの！"],
-      ["That's so cool! Where did you find that?", "すごく かっこいい！ それ、どこで しったの？", "I saw it on a poster in the Research Center.", "けんきゅう センターの ポスターで みたの。"],
+    T("Now let's switch! You're Lumi, and I'll share a fact. Another amazing fact is that tube worms live near hot springs on the seafloor!", "こんどは こうたい！ きみが ルミで、わたしが じじつを しょうかい する ばん。もう ひとつ おどろきの じじつは、チューブワームが うみの そこの おんせんの ちかくに すんで いる ことよ！", [
+      ["That's so cool!", "すっごーい！", "Right? They live without any sunlight!", "でしょ？ ひの ひかりが まったく なくても いきて いるの！"],
+      ["That's so cool! Where did you find that?", "すっごーい！ それ、どこで みつけたの？", "I saw it on a poster in the Research Center.", "けんきゅう センターの ポスターで みたの。"],
     ]),
     T("Here's one more! Vampire squid have a scary name, but they eat marine snow, not blood!", "もう 1つ！ コウモリダコは なまえは こわそう だけど、ちじゃ なくて マリンスノーを たべるの！", [
-      ["No way! Where did you find that?", "ええっ！ それ、どこで しったの？", "I read it on a sign in the aquarium hall!", "すいぞくかんの ホールの かんばんで よんだの！"],
-      ["Ha ha! So they're not real vampires! Where did you find that?", "あはは！ ほんものの きゅうけつき じゃ ないんだ！ それ、どこで しったの？", "I read it on a sign in the garden dome!", "にわの ドームの かんばんで よんだの！"],
+      ["No way! Where did you find that?", "ええっ！ それ、どこで みつけたの？", "I read it on a sign in the aquarium hall!", "すいぞくかんの ホールの かんばんで よんだの！"],
+      ["Ha ha! So they're not real vampires! Where did you find that?", "あはは！ ほんものの きゅうけつき じゃ ないんだ！ それ、どこで みつけたの？", "I read it on a sign in the garden dome!", "にわの ドームの かんばんで よんだの！"],
     ]),
     T("Let's switch back! I'm Lumi again. Oh, look at the Lamp of Knowledge! What can you see?", "また こうたい！ わたしが ルミに もどるね。あっ、ちしきの ランプを みて！ なにが みえる？", [
       ["A glowing pearl!", "ひかる しんじゅ！", "Yes! It's your first pearl!", "そう！ きみたちの さいしょの しんじゅよ！"],
-      ["Wow! A glowing pearl! It's our first pearl!", "わあ！ ひかる しんじゅ！ わたしたちの さいしょの しんじゅ だ！", "Your amazing facts made it glow!", "きみたちの おどろきの はなしで ひかったのよ！"],
+      ["Wow! A glowing pearl! It's our first pearl!", "わあ！ ひかる しんじゅ！ わたしたちの さいしょの しんじゅ だ！", "Your amazing facts made it glow!", "きみたちの おどろきの じじつで ひかったのよ！"],
     ]),
   ], ["What a wonderful Wonder Talk! The deep sea is full of amazing facts!", "すてきな ふしぎ トーク だったね！ しんかいは おどろきで いっぱい！"]),
 

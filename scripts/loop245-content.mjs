@@ -19,7 +19,7 @@ export const FILE_OPS = [];
 /** [lesson, path, from, to] */
 export const OPS = [
   [310,"teacher.segments.9.subtitleEn","Read them fast.","Say them fast."],
-  [1198,"teacher.segments.16.subtitleJa",null,"「どうして そう おもうの？ ― たべものを わけあうと、お話も わけあえるから。」"],
+  [1198,"teacher.segments.16.subtitleJa",null,"「どうして そう 思うの？ ― 食べものを わけあうと、お話も わけあう からだよ。」"],
   [1015,"teacher.segments.7.subtitleJa","「その あと なにを したの？」 リコちゃん","ビリモ「その あと なにを したの？」 リコちゃん"],
   [858,"teacher.segments.6.subtitleJa","」「いいよ。たとえば","」 ビリモ「いいよ。たとえば"],
   [1064,"teacher.segments.6.subtitleJa","リコちゃん「キーワードだけで いいの。","リコちゃん「ぜんぶ かかなくちゃ だめ？ ううん、キーワードだけで いいの。"],

@@ -101,8 +101,8 @@ export const WORLD_38: LessonRolePlay[] = [
       ["I was so embarrassed, but then I felt relieved.", "すごく はずかしかったけど、そのあと ほっと したよ。", "Relieved! Look, the sun is coming out again.", "ほっと した！ みて、また おひさまが でて きたよ。"],
       ["I was so embarrassed! My face turned pink.", "すごく はずかしかった！ かおが ピンクに なったよ。", "That's why the mist was pink!", "だから もやが ピンク だったんだね！"],
     ]),
-    T("Have you ever felt nervous about something new? What happened?", "あたらしい ことで どきどき した ことは ある？ どう なった？", [
-      ["At first I was nervous, but then I had fun.", "さいしょは どきどき したけど、そのあと たのしく なったよ。", "That happens a lot with new things!", "あたらしい ことって よく そう なるよね！"],
+    T("Have you ever felt nervous about something new? What happened?", "あたらしい ことで きんちょう した ことは ある？ どう なった？", [
+      ["At first I was nervous, but then I had fun.", "さいしょは きんちょう したけど、そのあと たのしく なったよ。", "That happens a lot with new things!", "あたらしい ことって よく そう なるよね！"],
       ["At my first swimming lesson, I was scared. But I made a friend.", "はじめての すいえいの レッスンで こわかった。でも ともだちが できたよ。", "A new friend! That's a happy ending.", "あたらしい ともだち！ しあわせな おわりかた だね。"],
     ]),
     T("Now let's switch! You're Puff, and I just slipped in the mud. Everyone laughed. Ask me about it!", "こんどは こうたい！ きみが パフで、ぼくが どろで すべった ところ。みんなが わらったよ。きいて みて！", [

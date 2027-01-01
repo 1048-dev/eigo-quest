@@ -242,7 +242,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["Because it makes English fun and easy to remember.", "えいごが たのしく なって、おぼえやすく なるから。", "Fun and easy? I like that!", "たのしくて かんたん？ それ、いいね！"],
     ]),
     T("But I make so many mistakes. What should I do?", "でも わたし、まちがいが すごく おおいの。どう したら いい？", [
-      ["Don't be afraid of mistakes. Everyone makes them.", "まちがいを こわがらないで。だれでも まちがえるよ。", "Even you? Wow, I feel better now.", "あなたも？ わあ、げんきが でて きた。"],
+      ["Don't be afraid of mistakes. Everyone makes them.", "まちがいを こわがらないで。みんな まちがえるよ。", "Even you? Wow, I feel better now.", "あなたも？ わあ、げんきが でて きた。"],
       ["It's OK! Mistakes help you learn.", "だいじょうぶ！ まちがいから まなべるよ。", "Really? Then I'll try my best.", "ほんとう？ じゃあ がんばって みる。"],
     ]),
     T("Thank you so much! Can you write an advice card for my whole class?", "ほんとうに ありがとう！ クラスの みんなに アドバイスカードを かいて くれる？", [

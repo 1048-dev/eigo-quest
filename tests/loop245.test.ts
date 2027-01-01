@@ -17,8 +17,9 @@ describe("ループ 245: QA の なおし（字幕だけ）", () => {
   it("L1198 s16 字幕に とい と こたえ（say は とい だけの まま）", () => {
     const s = seg(1198, 16);
     expect(s.say).toBe("Why do you think so?");
-    expect(s.subtitleJa).toContain("どうして そう おもうの？");
-    expect(s.subtitleJa).toContain("わけあえるから");
+    // ループ 315: レッスンの ほか（school／CONV）と おなじ ことばに
+    expect(s.subtitleJa).toContain("どうして そう 思うの？");
+    expect(s.subtitleJa).toContain("わけあう からだよ");
   });
   it("だれの ことばか わかる", () => {
     expect(seg(1015, 7).subtitleJa).toMatch(/^ビリモ「その あと/);

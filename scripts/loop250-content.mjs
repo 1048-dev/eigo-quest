@@ -55,7 +55,7 @@ export const OPS = [
   [677,"teacher.segments.7.subtitleJa","ハルくん「ガラスも すなから つくられるんだよ。」","ハルくん「ガラスも すなから つくられるんだよ。すなって すごく かわるね！」"],
   [677,"teacher.segments.7.subtitleJa","すごく うるさい！」","すごく うるさい！ なにを してるの？」"],
   [678,"teacher.segments.7.subtitleJa","そだてられて いるわ。」","そだてられて いるわ。あなたの いえの ちかくでは、どんな たべものが そだてられて いる？」"],
-  [689,"teacher.segments.8.subtitleJa","It's made of wood.","It's made of wood. そして ものおきで ほこりだらけの きの はこを みつけたのよ。"],
+  [689,"teacher.segments.8.subtitleJa","It's made of wood.","It's made of wood. リコちゃん「それに ざいりょうこで ほこりだらけの はこを みつけたね。きで できて いる！」"],
   [691,"teacher.segments.6.subtitleJa","くもの上を はしるのよ！」","くもの上を はしるのよ！ みんな、ぎんの きっぷを みせてね。」"],
   [703,"teacher.segments.7.subtitleJa","わたし「キコ、どの","わたし「かかりの ひとが れっしゃに れんらく してくれるわ。キコ、どの"],
   [704,"teacher.segments.6.subtitleJa","わたし「キコ、あなたの","わたし「かかりの ひとが あおい かばんを 2つ みつけたわ。キコ、あなたの"],

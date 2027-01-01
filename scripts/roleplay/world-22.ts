@@ -557,7 +557,7 @@ export const WORLD_22: LessonRolePlay[] = [
       ["Yes! I'm ready!", "うん！ じゅんび できた！", "OK! First one!", "よし！ 1つめ！"],
     ]),
     T("Here's a sad page. Lulu lost her mom in the snow. How do we read it?", "これは かなしい ページ。ルルは ゆきの なかで ママと はぐれちゃったの。どう よむ？", [
-      ["\"Oh no!\" she cried sadly.", "「どうしよう！」と ルルは かなしそうに いった。", "Wow! I feel so sad now!", "わあ！ すごく かなしく なった！"],
+      ["\"Oh no!\" she cried sadly.", "「ああ、どうしよう！」と かのじょは かなしそうに さけんだ。", "Wow! I feel so sad now!", "わあ！ すごく かなしく なった！"],
       ["Oh no! Where's my mom?", "どうしよう！ ママは どこ？", "So sad! You sound just like Lulu!", "かなしい！ ほんとうに ルル みたい！"],
     ]),
     T("Lulu sees Ember in this picture. Ask me about her!", "この えでは、ルルが エンバーを みてるよ。ルルの こと、きいてみて！", [
@@ -568,9 +568,9 @@ export const WORLD_22: LessonRolePlay[] = [
       ["Oh no! A dragon is at the door!", "ええっ！ ドアの ところに ドラゴンが いる！", "Ha ha! You sound so surprised!", "あはは！ すごく びっくり してるみたい！"],
       ["Oh no! Run, run!", "うわっ！ にげて、にげて！", "Ha ha! Same words, but so different!", "あはは！ おなじ ことばなのに ぜんぜん ちがう！"],
     ]),
-    T("Last one! Say it happily. \"Hooray! We fixed the robot!\"", "さいご！ うれしい きもちで いって。「やったー！ ロボットが なおった！」", [
-      ["Hooray! We fixed the robot!", "やったー！ ロボットが なおった！", "Yes! You sound so happy!", "うん！ すごく うれしそう！"],
-      ["Hooray! The robot works again!", "やったー！ ロボットが また うごいた！", "I can hear your big smile!", "きみの えがおが きこえるよ！"],
+    T("Last one! Say it happily. \"Hooray! We fixed the robot!\"", "さいご！ うれしい きもちで いって。「ばんざい！ ロボットを なおしたよ！」", [
+      ["Hooray! We fixed the robot!", "ばんざい！ ロボットを なおしたよ！", "Yes! You sound so happy!", "うん！ すごく うれしそう！"],
+      ["Hooray! The robot works again!", "ばんざい！ ロボットが また うごいた！", "I can hear your big smile!", "きみの えがおが きこえるよ！"],
     ]),
   ], ["Reading with feeling is so much fun!", "きもちを こめて よむのって すごく たのしいね！"]),
 

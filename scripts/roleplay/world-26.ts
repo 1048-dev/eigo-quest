@@ -695,10 +695,10 @@ export const WORLD_26: LessonRolePlay[] = [
   ], ["What a silly story! Let's play again!", "へんてこな おはなし！ また あそぼう！"]),
 
   L(779, "kiko", [
-    T("This is our goodbye show at the theater! What do you enjoy here?", "げきじょうでの さよなら こうえん だね！ ここで なにを するのが すき？", [
-      ["I enjoy singing on the stage.", "ステージで うたうのが すき。", "Me too! The echoes sing with us!", "わたしも！ こだまも いっしょに うたって くれる！"],
-      ["I enjoy acting on the stage.", "ステージで えんじるのが すき。", "Me too! It's like magic!", "わたしも！ まほう みたい！"],
-      ["I enjoy 〇〇.", "〇〇 が すき。", "That sounds fun!", "たのしそう！"],
+    T("This is our goodbye show at the theater! What do you enjoy here?", "げきじょうでの さよなら こうえん だね！ ここで なにを するのが たのしい？", [
+      ["I enjoy singing on the stage.", "ステージで うたうのが たのしい。", "Me too! The echoes sing with us!", "わたしも！ こだまも いっしょに うたって くれる！"],
+      ["I enjoy acting on the stage.", "ステージで えんじるのが たのしい。", "Me too! It's like magic!", "わたしも！ まほう みたい！"],
+      ["I enjoy 〇〇.", "〇〇 が たのしい。", "That sounds fun!", "たのしそう！"],
     ]),
     T("Think about the whole play. What did you enjoy?", "げき ぜんぶを おもいだして。なにが たのしかった？", [
       ["I enjoyed acting with my friends.", "ともだちと えんじるのが たのしかった。", "Me too! We were a great team.", "わたしも！ いい チーム だったね。"],

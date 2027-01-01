@@ -62,8 +62,8 @@ export const WORLD_21: LessonRolePlay[] = [
       ["Yes, this is the front desk. Who's calling, please?", "はい、うけつけ です。どちらさま ですか？", "Hello! This is Kiko. I'm in the music room.", "こんにちは！ キコです。いま おんがくしつに いるの。"],
     ]),
     T("May I speak to Haru, please?", "ハルさんと はなせますか？", [
-      ["Sure. Hold on, please. I'll get him.", "はい。すこし おまちください。よんで きますね。", "Thank you!", "ありがとう！"],
-      ["OK! Hold on, please.", "はい！ すこし おまちください。", "OK. I'll wait.", "うん。まってるね。"],
+      ["Sure. Hold on, please. I'll get him.", "はい。すこし まってね。よんでくるね。", "Thank you!", "ありがとう！"],
+      ["OK! Hold on, please.", "はい！ すこし まってね。", "OK. I'll wait.", "うん。まってるね。"],
     ]),
     T("Oh, and can you tell him it's about the bird show?", "あ、それと、とりの ショーの ことだって つたえて くれる？", [
       ["Sure! I'll get him now.", "いいよ！ いま よんで くるね。", "Thank you so much!", "ほんとうに ありがとう！"],
@@ -74,8 +74,8 @@ export const WORLD_21: LessonRolePlay[] = [
       ["Hi! May I speak to Birimo?", "こんにちは！ ビリモさんと はなせますか？", "OK!", "いいですよ！"],
     ]),
     T("Who's calling, please?", "どちらさま ですか？", [
-      ["This is 〇〇.", "〇〇 です。", "Thank you. Hold on, please!", "ありがとう。すこし おまちください！"],
-      ["It's your friend from the tower!", "とうの ともだち だよ！", "Ha ha! OK, hold on, please!", "あはは！ わかった、すこし おまちください！"],
+      ["This is 〇〇.", "〇〇 です。", "Thank you. Hold on, please!", "ありがとう。すこし まってね！"],
+      ["It's your friend from the tower!", "とうの ともだち だよ！", "Ha ha! OK, hold on, please!", "あはは！ わかった、すこし まってね！"],
     ]),
   ], ["You're a great front desk helper!", "きみは すてきな うけつけさん だね！"]),
 
