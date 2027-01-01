@@ -188,7 +188,8 @@ export function structDisplay(q: StructQuestion): string {
 }
 
 export function structWhy(q: StructQuestion): string {
-  return `${q.answer}（${q.pos}・${q.meaning}）。struct は「たてる・くみたてる」と いう いみの パーツ。おなじ struct の 家族でも、文の なかの はたらき（うごき・もの・人・ようす）で つかう かたちが かわるよ。`;
+  // loop 271: 「reconstruction（もの・こと・たてなおし）」だと「もの・こと」も いみに 見える → 「しゅるい：いみ」（バイト数は おなじ）
+  return `${q.answer}（${q.pos}：${q.meaning}）。struct は「たてる・くみたてる」と いう いみの パーツ。おなじ struct の 家族でも、文の なかの はたらき（うごき・もの・人・ようす）で つかう かたちが かわるよ。`;
 }
 
 // ---------------------------------------------------------------------------
