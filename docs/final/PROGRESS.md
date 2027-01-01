@@ -8682,3 +8682,33 @@ owner-notes: あたらしい もの なし（さいごは 12/25・git fetch で 
 
 ### ほか
 - サーバー: たてて いない（vitest・tsc だけ）。
+
+## 改善ループ 292（2027-01-01）— 20 かいめの ランダム 24 レッスン → 字幕 25 op ＋ マイク ownAnswer 1 op（声 0）→ ディスク 不足で check:all・デプロイ しない（本番 = ループ 262 の まま）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・git fetch で たしかめた）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 0.23 GB（232 MB）。node_modules の .prisma tmp／@next/.swc-* の のこり なし → check:all と デプロイは しない。
+
+### QA と 上位 10（BACKLOG の ループ 292）
+- ランダム（`.tmp/qa292/pick.mjs`・ループ 270〜291 の notes に ない もの）24 レッスン → サブエージェント 2 つ 前景（`.tmp/qa292a|b/notes.md`・約 3 分）→ 字幕 25 op・ownAnswer 1 op・声が いる もの 0。
+
+### なおした こと（声 0・字幕と ownAnswer だけ）
+- L1187: めあての 3 文を 題・school・s21・CONV・RP の やくに そろえた（s1／s6／s7／s15「20 さいに なる ころには…なりたいな」・s8／s16「海の 生きものを 研究したい」・s17「せが のびて いるけど、音楽は いまも すき」）。
+- L39 s15: 「あなたの ばん」（じぶんが たべた ものの あじ）の マイクを ownAnswer: true に（sour／spicy も とおる）。
+- 声で いう 文の やくを たす: L117 s19・L615 s20（エマせんせいから でんわ）・L80 s17・L114 s19。
+- レッスンの ほかと おなじ ことばに: L103 s1 せいかい・L243 s20 ハルと・L299 s8／s20 たいせつに・L340 s6 たいけん ウィーク・L743 s20・L759 s8／s17 おぼえて いたよ・L763 s20・L811 s1 かけはし・L817 s20・L897 s1／s19・L927 s20。
+- もとの ループ 246／250／251／264／265／266／267／269 の op も なおした（`.tmp/qa292/oldfix.mjs`・loop269 の L1187 s17 は from と to の 2 か所に あるので 手で to だけ）。169／170／185／246／250／251／262／264〜270／280〜292 どれも dry 0（`.tmp/qa292/dryall.mjs`）。
+- src/lib/kana/readings.json に「研究したいんだって」を たした（L1187 s8・3年の 漢字 → 小3 1学期の 子には かな。tests/loop146 が 1かいめ FAIL で 気づいた。`.tmp/qa292/kanji.mts` で のこり 0）。
+- scripts/loop292-content.mjs（2かい うごかしても 0）・tests/loop292.test.ts（4）。
+
+### たしかめた こと
+- tsc PASS（--incremental false）。vitest 4 shard（.tmp/vt233.mjs）→ 1かいめ shard 1 で loop146 が 1 FAIL（研究したいんだって の よみ なし）→ readings.json に たして shard 1 を やりなおし PASS。407 ファイル・6,505 テスト ぜんぶ PASS。
+- **check:all・デプロイ・verify:prod は していない**（ディスク 約 0.23 GB < 1.5 GB）。**本番 = ループ 262 の まま**（ループ 263〜292 の なおしは コミット 済み）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- **つぎの ループの はじめ**: あきが 1.5 GB いじょう あるか みる。あれば ループ 263〜292 を check:all（build から）→ デプロイ → verify:prod。
+- のこり（声が いる → 1月）: ループ 281 まで と おなじ ＋ L8 s20 ＋ L645 s18 ボード。テンプレート: `.tmp/qa292/{pick,mk,oldfix,dryall,docs}.mjs`（RP_OPS が でたら .tmp/qa291/mk.mjs の やりかたで いれる）。
+
+### ほか
+- サーバー: たてて いない（vitest・tsc だけ）。
