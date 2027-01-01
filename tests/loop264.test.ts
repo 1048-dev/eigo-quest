@@ -30,7 +30,7 @@ describe("ループ 264", () => {
     for (const [n, p] of OPS as Op[]) if (n <= 400) expect(seg(n, idx(p)).subtitleJa ?? "", `L${n}`).not.toMatch(/[\u4e00-\u9fff]/);
   });
   it("れい: L62 s16・L909 s17・L1200 s16", () => {
-    expect(seg(62, 16).subtitleJa).toContain("たとえば「キコです。」");
+    expect(seg(62, 16).subtitleJa).toContain("たとえば「キコだよ。あなたは？」"); // ループ 299: How about you? の やくも
     expect(seg(909, 17).subtitleJa).toContain("きょうの 文「この つぼは むかしの 人たちが つくった。」");
     expect(seg(1200, 16).subtitleJa).toContain("きょうの 文「これは おわりじゃ ない。あたらしい はじまりだ！」");
   });
