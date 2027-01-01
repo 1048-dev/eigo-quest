@@ -50,8 +50,8 @@ export const WORLD_32: LessonRolePlay[] = [
       ["Brr! Why is it so cold at night?", "ブルブル！ どうして よるは こんなに さむいの？", "Dry air can't hold the heat. And there are no clouds!", "かわいた くうきは ねつを ためられないの。それに くもも ないんだ！"],
     ]),
     T("Now let's switch! You're Fen, and I'm a camper. Why is it so cold at night?", "こんどは こうたい！ きみが フェンで、ぼくが キャンプの おきゃくさん。どうして よるは こんなに さむいの？", [
-      ["Because the dry air doesn't keep the heat in.", "かわいた くうきは ねつを ためて おけないから だよ。", "Oh, I see! No wonder I'm shivering.", "なるほど！ だから こんなに ふるえちゃうんだね。"],
-      ["Because the dry air doesn't keep the heat in. There are no clouds, either.", "かわいた くうきは ねつを ためて おけないから。くもも ないしね。", "No clouds? That's why we can see so many stars!", "くもが ないの？ だから ほしが こんなに みえるんだね！"],
+      ["Because the dry air doesn't keep the heat in.", "かわいた くうきは あつさを とじこめて おけないから だよ。", "Oh, I see! No wonder I'm shivering.", "なるほど！ だから こんなに ふるえちゃうんだね。"],
+      ["Because the dry air doesn't keep the heat in. There are no clouds, either.", "かわいた くうきは あつさを とじこめて おけないから。くもも ないしね。", "No clouds? That's why we can see so many stars!", "くもが ないの？ だから ほしが こんなに みえるんだね！"],
     ]),
   ], ["Look at all those stars! Let's watch them under our blankets.", "ほしが いっぱい！ もうふに くるまって ながめよう。"]),
 

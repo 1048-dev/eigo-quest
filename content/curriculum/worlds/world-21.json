@@ -2125,7 +2125,7 @@
               "answers": [
                 {
                   "en": "I'm sorry. I think you have the wrong number.",
-                  "ja": "ごめんなさい。ばんごうを まちがえて いると おもいます。",
+                  "ja": "すみません、ばんごうを おまちがえだと おもいます。",
                   "reply": {
                     "en": "Oh, sorry to bother you.",
                     "ja": "あっ、おじゃま しました。"
@@ -2149,7 +2149,7 @@
               "answers": [
                 {
                   "en": "No, it isn't. I think you have the wrong number.",
-                  "ja": "いいえ、ちがいます。ばんごうを まちがえて いると おもいます。",
+                  "ja": "いいえ、ちがいます。ばんごうを おまちがえだと おもいます。",
                   "reply": {
                     "en": "Oops!",
                     "ja": "おっと！"
@@ -2200,7 +2200,7 @@
                   "ja": "もしもし、トムさんと はなせますか？",
                   "reply": {
                     "en": "I'm sorry. I think you have the wrong number.",
-                    "ja": "ごめんなさい。ばんごうを まちがえて いると おもいます。"
+                    "ja": "すみません、ばんごうを おまちがえだと おもいます。"
                   }
                 },
                 {
@@ -2208,7 +2208,7 @@
                   "ja": "こんにちは！ ピザやさん ですか？",
                   "reply": {
                     "en": "No, it isn't. I think you have the wrong number.",
-                    "ja": "いいえ、ちがいます。ばんごうを まちがえて いると おもいます。"
+                    "ja": "いいえ、ちがいます。ばんごうを おまちがえだと おもいます。"
                   }
                 }
               ]
@@ -2273,7 +2273,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "It's a wrong number! Today's goal. Answer kindly. Say, I'm sorry. I think you have the wrong number.",
-            "subtitleJa": "ばんごう ちがいだ！ きょうの ゴール。やさしく こたえよう。「すみません、ばんごうを おまちがえだと おもいます。」 きょうの 文「あ、おじゃまして ごめんなさい。」",
+            "subtitleJa": "ばんごう ちがいだ！ きょうの ゴール。やさしく こたえよう。「すみません、ばんごうを おまちがえだと おもいます。」 きょうの 文「あ、おじゃまして すみません。」",
             "subtitleEn": "It's a wrong number! Today's goal. Answer kindly. Say, I'm sorry. I think you have the wrong number.",
             "gesture": "point",
             "slide": {
@@ -2386,7 +2386,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the point. Adding, I think, makes your words soft and kind. One more rule. A stranger asks your name, or where you live? Don't tell. Say, Please wait, and get a grown-up.",
-            "subtitleJa": "ポイント。I think を つけると やわらかく やさしく きこえるよ。もう ひとつ。しらない ひとに なまえや すんでいる ところを きかれたら？ いわないで。「まってください」と いって、おとなを よんでね。 たとえば「でんわばんごうが ちがうと おもいます。」「ここに トムと いう ひとは いません。」「だいじょうぶですよ。」",
+            "subtitleJa": "ポイント。I think を つけると やわらかく やさしく きこえるよ。もう ひとつ。しらない ひとに なまえや すんでいる ところを きかれたら？ いわないで。「まってください」と いって、おとなを よんでね。 たとえば「ばんごうを おまちがえだと おもいます。」「ここに トムと いう ひとは いません。」「だいじょうぶですよ。」",
             "subtitleEn": "Here's the point. Adding, I think, makes your words soft and kind. One more rule. A stranger asks your name, or where you live? Don't tell. Say, Please wait, and get a grown-up.",
             "gesture": "nod",
             "slide": {
@@ -2543,7 +2543,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! Ring, ring. Someone wants one big pizza! But you're not a pizza shop. Answer kindly. I'm sorry. I think...",
-            "subtitleJa": "あなたの ばん！ リンリン。「おおきい ピザを ひとつ！」 でも ここは ピザやさんじゃ ない。やさしく こたえて。I'm sorry. I think… たとえば「まちがい でんわだと おもいます。」",
+            "subtitleJa": "あなたの ばん！ リンリン。「おおきい ピザを ひとつ！」 でも ここは ピザやさんじゃ ない。やさしく こたえて。I'm sorry. I think… たとえば「ばんごうを おまちがえだと おもいます。」",
             "subtitleEn": "Your turn! Ring, ring. Someone wants one big pizza! But you're not a pizza shop. Answer kindly. I'm sorry. I think...",
             "gesture": "open_hands",
             "slide": {
@@ -2577,7 +2577,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! I'm sorry. I think you have the wrong number. I'm sorry and I think make it soft. So polite, like Birimo!",
-            "subtitleJa": "こたえは B！「ごめんなさい。ばんごうが ちがうと 思います。」 I'm sorry と I think で やわらかく なるね。ビリモみたいに とても ていねい！",
+            "subtitleJa": "こたえは B！「すみません、ばんごうを おまちがえだと おもいます。」 I'm sorry と I think で やわらかく なるね。ビリモみたいに とても ていねい！",
             "subtitleEn": "It's B! I'm sorry. I think you have the wrong number. I'm sorry and I think make it soft. So polite, like Birimo!",
             "gesture": "clap",
             "slide": {
@@ -2592,7 +2592,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Well done! You can answer a wrong number politely. You can say, Sorry to bother you. And you keep your name safe from strangers. Next, go and talk with Birimo! See you!",
-            "subtitleJa": "よく できました！ まちがい でんわに ていねいに こたえられるね。Sorry to bother you. と いえるね。しらない ひとには なまえを いわないね。このあと ビリモと おはなし してね！ ばいばい！ きょうの 文「すみません。」「でんわばんごうが ちがうと おもいます。」「あ、おじゃま して すみません。」「だいじょうぶですよ。」",
+            "subtitleJa": "よく できました！ まちがい でんわに ていねいに こたえられるね。Sorry to bother you. と いえるね。しらない ひとには なまえを いわないね。このあと ビリモと おはなし してね！ ばいばい！ きょうの 文「すみません、ばんごうを おまちがえだと おもいます。」「あ、おじゃま して すみません。」「だいじょうぶですよ。」",
             "subtitleEn": "Well done! You can answer a wrong number politely. You can say, Sorry to bother you. And you keep your name safe from strangers. Next, go and talk with Birimo! See you!",
             "gesture": "clap",
             "slide": {

@@ -714,7 +714,7 @@ export const WORLD_28: LessonRolePlay[] = [
 
   L(839, "kiko", [
     T("Let's pretend I'm Iris. Hello! What's that in the box?", "わたしが イリスって ことに しよう。こんにちは！ はこの なかの それは なに？", [
-      ["It's mochi. Mochi is a kind of rice cake. I think you'll love it because it's soft and chewy.", "おもちだよ。おもちは おこめで つくる たべものの 1しゅるい。やわらかくて もちもち だから、きっと きにいるよ。", "Soft and chewy? Yum!", "やわらかくて もちもち？ おいしそう！"],
+      ["It's mochi. Mochi is a kind of rice cake. I think you'll love it because it's soft and chewy.", "おもちだよ。おもちは おこめで つくる たべものの 1しゅるい。やわらかくて もちもち だから、きっと だいすきに なるよ。", "Soft and chewy? Yum!", "やわらかくて もちもち？ おいしそう！"],
       ["It's a gift for you! It's Japanese mochi.", "あなたへの プレゼント！ にほんの おもちだよ。", "A gift for me? Thank you!", "わたしに プレゼント？ ありがとう！"],
     ]),
     T("When do people eat mochi?", "おもちは いつ たべるの？", [
@@ -722,8 +722,8 @@ export const WORLD_28: LessonRolePlay[] = [
       ["We eat it at New Year with soup.", "おしょうがつに おぞうにに いれて たべるよ。", "In soup! How special.", "スープに！ とくべつだね。"],
     ]),
     T("It's so soft! Tell me about another Japanese food!", "とても やわらかい！ ほかの にほんの たべものも おしえて！", [
-      ["Onigiri is a kind of rice ball.", "おにぎりは ごはんの ボールみたいな もの。", "A rice ball! I want to try one.", "ごはんの ボール！ たべて みたい。"],
-      ["Tempura is a kind of fried food.", "てんぷらは あげものの いっしゅ。", "Fried food! I want to try it.", "あげもの！ たべて みたい。"],
+      ["Onigiri is a kind of rice ball.", "おにぎりは ごはんの ボールの 1しゅるい。", "A rice ball! I want to try one.", "ごはんの ボール！ たべて みたい。"],
+      ["Tempura is a kind of fried food.", "てんぷらは あげものの 1しゅるい。", "Fried food! I want to try it.", "あげもの！ たべて みたい。"],
       ["I like 〇〇. It's delicious!", "〇〇 が すき。とても おいしいよ！", "I want to try it!", "たべて みたい！"],
     ]),
     T("Oh, look over there! Ask me about it!", "あっ、あっちを みて！ きいて みて！", [

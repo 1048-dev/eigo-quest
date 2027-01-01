@@ -81,11 +81,11 @@ export const WORLD_21: LessonRolePlay[] = [
 
   L(604, "birimo", [
     T("Ring, ring! Hello! May I speak to Tom, please?", "リン、リン！ もしもし！ トムさんと はなせますか？", [
-      ["I'm sorry. I think you have the wrong number.", "ごめんなさい。ばんごうを まちがえて いると おもいます。", "Oh, sorry to bother you.", "あっ、おじゃま しました。"],
+      ["I'm sorry. I think you have the wrong number.", "すみません、ばんごうを おまちがえだと おもいます。", "Oh, sorry to bother you.", "あっ、おじゃま しました。"],
       ["Tom? I'm sorry. There's no Tom here.", "トム？ ごめんなさい。ここに トムは いないよ。", "Oh no! Sorry about that!", "あらら！ ごめんね！"],
     ]),
     T("Wait, is this the pizza shop?", "まって、ここは ピザやさん ですか？", [
-      ["No, it isn't. I think you have the wrong number.", "いいえ、ちがいます。ばんごうを まちがえて いると おもいます。", "Oops!", "おっと！"],
+      ["No, it isn't. I think you have the wrong number.", "いいえ、ちがいます。ばんごうを おまちがえだと おもいます。", "Oops!", "おっと！"],
       ["No. This is the Tower of Messages.", "いいえ。ここは ことづての とう です。", "Oh! The tower?", "えっ！ とう？"],
     ]),
     T("I'm so sorry. I'm not good at phone numbers!", "ほんとうに ごめんね。でんわばんごうが にがて なんだ！", [
@@ -93,8 +93,8 @@ export const WORLD_21: LessonRolePlay[] = [
       ["It's OK. Everyone makes mistakes.", "いいよ。だれでも まちがえるよ。", "Thanks! I feel better.", "ありがとう！ ほっと した。"],
     ]),
     T("Let's switch! You call me. Ring, ring! Hello?", "こうたい しよう！ きみが ぼくに かけて。リン、リン！ もしもし？", [
-      ["Hello, may I speak to Tom, please?", "もしもし、トムさんと はなせますか？", "I'm sorry. I think you have the wrong number.", "ごめんなさい。ばんごうを まちがえて いると おもいます。"],
-      ["Hi! Is this the pizza shop?", "こんにちは！ ピザやさん ですか？", "No, it isn't. I think you have the wrong number.", "いいえ、ちがいます。ばんごうを まちがえて いると おもいます。"],
+      ["Hello, may I speak to Tom, please?", "もしもし、トムさんと はなせますか？", "I'm sorry. I think you have the wrong number.", "すみません、ばんごうを おまちがえだと おもいます。"],
+      ["Hi! Is this the pizza shop?", "こんにちは！ ピザやさん ですか？", "No, it isn't. I think you have the wrong number.", "いいえ、ちがいます。ばんごうを おまちがえだと おもいます。"],
     ]),
     T("This is a robot's house! Ha ha!", "ここは ロボットの いえ だよ！ あはは！", [
       ["Oh, I'm sorry. Wrong number!", "あ、ごめんなさい。ばんごう ちがい だね！", "No problem! Ha ha!", "いいよ！ あはは！"],

@@ -475,7 +475,7 @@ export const WORLD_36: LessonRolePlay[] = [
       ["Speak slowly. Pause after each point. Then everyone can follow me.", "ゆっくり はなす。ポイントごとに ひと やすみ する。そうすれば みんな ついて こられる。", "Wise words! Slow and steady wins.", "かしこい ことばじゃ！ ゆっくり じっくりが いちばん。"],
     ]),
     T("Good. Now give the start of your talk!", "よろしい。では、はっぴょうの はじめを やって ごらん！", [
-      ["First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong.", "まず、しんかいは くらい。つぎに、つめたい。さいごに、すいあつが つよい。", "Nice and slow! Much better.", "ゆっくりで いいね！ ずっと よく なった。"],
+      ["First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong.", "1つめに、しんかいは くらい。2つめに、つめたい。さいごに、すいあつが つよい。", "Nice and slow! Much better.", "ゆっくりで いいね！ ずっと よく なった。"],
       ["Today, I'd like to talk about the deep sea. It's dark and cold.", "きょうは しんかいに ついて はなしたいと おもいます。くらくて つめたい ところ です。", "Good pauses! I can follow you.", "いい ま じゃ！ よく わかるよ。"],
     ]),
     T("Now look at the audience and smile!", "では、きいて いる ひとを みて、にっこり わらって ごらん！", [

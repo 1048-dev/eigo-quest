@@ -40,7 +40,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["Let's stay away from it!", "ちかづかないで おこう！", "OK. I'll stay back.", "わかった。はなれて いるね。"],
     ]),
     T("I want to use these scissors. What should I do first?", "この はさみを つかいたいな。まず なにを すれば いい？", [
-      ["Always ask an adult first.", "いつも まず おとなに きいてね。", "OK! I'll ask an adult.", "わかった！ おとなに きくね。"],
+      ["Always ask an adult first.", "かならず さきに おとなに きいてね。", "OK! I'll ask an adult.", "わかった！ おとなに きくね。"],
       ["Ask our teacher first!", "まず せんせいに きいてね！", "OK! I'll ask our teacher.", "わかった！ せんせいに きくね。"],
     ]),
     T("Oh no! Birimo wants to taste the blue water! What do we tell him?", "たいへん！ ビリモが あおい みずを なめたがってる！ なんて いう？", [

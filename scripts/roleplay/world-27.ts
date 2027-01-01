@@ -35,8 +35,8 @@ export const WORLD_27: LessonRolePlay[] = [
 
   L(782, "riko", [
     T("Let's pretend I'm Granny Capy. Welcome back, dear! Oh, you look pale. What's wrong?", "わたしが カピーおばあちゃんって ことに しよう。おかえり！ あら、かおいろが わるいわね。どう したの？", [
-      ["I have a headache.", "あたまが いたいの。", "Oh, that's too bad! Sit down here.", "まあ、たいへん！ ここに すわって。"],
-      ["I'm tired. I need some rest.", "つかれたよ。ちょっと やすみたい。", "Of course. The mountain path was long.", "そうよね。やまみちが ながかったものね。"],
+      ["I have a headache.", "あたまが いたいの。", "Oh, that's too bad! Sit down here.", "まあ、それは たいへんね！ ここに すわって。"],
+      ["I'm tired. I need some rest.", "つかれたよ。すこし やすみたい。", "Of course. The mountain path was long.", "そうよね。やまみちが ながかったものね。"],
     ]),
     T("Here's some warm herbal tea for you. How do you feel now?", "はい、あたたかい ハーブティーよ。いまは どう？", [
       ["I'm a little better. Thank you.", "すこし よく なったよ。ありがとう。", "Good! Drink it slowly.", "よかった！ ゆっくり のんでね。"],
@@ -47,8 +47,8 @@ export const WORLD_27: LessonRolePlay[] = [
       ["Are you feeling sick?", "ぐあいが わるいの？", "Yes. I have a headache. I made soup all day.", "ええ。あたまが いたいの。1にちじゅう スープを つくって いたから。"],
     ]),
     T("Ouch, my head! What can you say to me?", "いたた、あたまが！ わたしに なんて いって くれる？", [
-      ["That's too bad. Please sit down.", "たいへんだね。すわって。", "Thank you, dear. You're very kind.", "ありがとう。やさしいのね。"],
-      ["Oh, that's too bad. Here's some tea.", "わあ、たいへんだね。おちゃを どうぞ。", "Tea for me? How nice!", "わたしに おちゃ？ うれしいわ！"],
+      ["That's too bad. Please sit down.", "それは たいへんだね。すわって。", "Thank you, dear. You're very kind.", "ありがとう。やさしいのね。"],
+      ["Oh, that's too bad. Here's some tea.", "ああ、それは たいへんだね。おちゃを どうぞ。", "Tea for me? How nice!", "わたしに おちゃ？ うれしいわ！"],
     ]),
     T("I feel a little better. What should I do now?", "すこし よく なったわ。これから どう したら いい？", [
       ["You should rest in your room.", "へやで やすんだ ほうが いいよ。", "Yes, I'll lie down for a while.", "そうね、しばらく よこに なるわ。"],
@@ -108,8 +108,8 @@ export const WORLD_27: LessonRolePlay[] = [
 
   L(785, "kiko", [
     T("Haru is sick in bed. Let's make a get-well card for him! What should we write?", "ハルが ねこんでるの。おみまいの カードを つくろう！ なんて かこうか？", [
-      ["Get well soon!", "はやく よく なってね！", "Perfect! I'll write it big.", "ぴったり！ おおきく かくね。"],
-      ["I hope you feel better soon.", "はやく げんきに なると いいね。", "So kind! Let's write that.", "やさしい！ それを かこう。"],
+      ["Get well soon!", "はやく げんきに なってね！", "Perfect! I'll write it big.", "ぴったり！ おおきく かくね。"],
+      ["I hope you feel better soon.", "はやく よく なると いいね。", "So kind! Let's write that.", "やさしい！ それを かこう。"],
     ]),
     T("Now let's draw a picture. What should we draw?", "つぎは えを かこう。なにを かこうか？", [
       ["Let's draw a big rice ball!", "おおきな おにぎりを かこう！", "Ha ha! Food makes everyone happy!", "あはは！ たべものは みんなを しあわせに するもんね。"],
@@ -117,20 +117,20 @@ export const WORLD_27: LessonRolePlay[] = [
       ["Let's draw 〇〇!", "〇〇 を かこう！", "Nice idea! Let's draw it.", "いい アイデア！ かこう。"],
     ]),
     T("Let's add one more message at the bottom. What else can we write?", "したに もう 1つ メッセージを たそう。ほかに なんて かける？", [
-      ["Take care of yourself.", "からだを たいせつに してね。", "Good! That's a kind message.", "いいね！ やさしい メッセージ。"],
+      ["Take care of yourself.", "からだを たいせつにね。", "Good! That's a kind message.", "いいね！ やさしい メッセージ。"],
       ["We miss you! Come and play soon!", "さびしいよ！ また すぐ あそぼうね！", "He'll be so happy to read that!", "それを よんだら すごく よろこぶよ！"],
     ]),
     T("The card is ready! Let's take it to his room. Knock quietly! What do you say when he opens the door?", "カードが できた！ へやに もって いこう。そっと ノックしてね！ ドアが あいたら なんて いう？", [
-      ["This is for you. I hope you feel better soon.", "これ、どうぞ。はやく げんきに なると いいね。", "Look, he's smiling!", "みて、わらってる！"],
-      ["Hi! We made a card for you. Get well soon!", "やあ！ カードを つくったよ。はやく よく なってね！", "Look, he's holding it close!", "みて、カードを だいじそうに もってる！"],
+      ["This is for you. I hope you feel better soon.", "これ、どうぞ。はやく よく なると いいね。", "Look, he's smiling!", "みて、わらってる！"],
+      ["Hi! We made a card for you. Get well soon!", "やあ！ カードを つくったよ。はやく げんきに なってね！", "Look, he's holding it close!", "みて、カードを だいじそうに もってる！"],
     ]),
     T("He says he feels better already. What do you say before we leave?", "もう げんきに なって きたって。かえる まえに なんて いう？", [
       ["Take care of yourself. See you tomorrow!", "からだを たいせつにね。また あしたね！", "He's waving! See you tomorrow!", "てを ふってる！ また あした！"],
       ["Rest well, and drink lots of water!", "よく やすんで、みずを たくさん のんでね！", "Good advice! He's nodding.", "いい アドバイス！ うなずいてる。"],
     ]),
     T("That was fun. Let's make cards for other sick friends, too. What will you write next time?", "たのしかったね。ほかの ぐあいの わるい ともだちにも カードを つくろう。つぎは なんて かく？", [
-      ["I hope you feel better soon!", "はやく げんきに なると いいね！", "That's a perfect message for anyone.", "だれにでも ぴったりの メッセージだね。"],
-      ["Get well soon! I'm thinking of you.", "はやく よく なってね！ きみの こと おもってるよ。", "Lovely! That will make them smile.", "すてき！ きっと にっこり するよ。"],
+      ["I hope you feel better soon!", "はやく よく なると いいね！", "That's a perfect message for anyone.", "だれにでも ぴったりの メッセージだね。"],
+      ["Get well soon! I'm thinking of you.", "はやく げんきに なってね！ きみの こと おもってるよ。", "Lovely! That will make them smile.", "すてき！ きっと にっこり するよ。"],
       ["I'll write 〇〇.", "〇〇 って かくよ。", "Nice! I'm sure they'll love it.", "いいね！ きっと よろこぶよ。"],
     ]),
   ], ["Kind words are the best medicine!", "やさしい ことばは いちばんの くすりだね！"]),

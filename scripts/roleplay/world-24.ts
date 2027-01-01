@@ -511,11 +511,11 @@ export const WORLD_24: LessonRolePlay[] = [
       ["About two hours, I think.", "だいたい 2じかん だと おもう。", "Two hours? That's a long time!", "2じかん？ ながいね！"],
     ]),
     T("We're leaving at four. What time will we arrive?", "4じに でるよ。なんじに つく？", [
-      ["It takes two hours. We'll arrive at Moon Lake at six.", "2じかん かかるから、ムーン・レイクには 6じに つくよ。", "Six! Just in time for dinner!", "6じ！ ちょうど ばんごはんの じかん！"],
+      ["It takes two hours. We'll arrive at Moon Lake at six.", "2じかん かかるよ。ムーン・レイクには 6じに つくよ。", "Six! Just in time for dinner!", "6じ！ ちょうど ばんごはんの じかん！"],
       ["We'll arrive at six o'clock.", "6じに つくよ。", "Six! Just in time for dinner!", "6じ！ ちょうど ばんごはんの じかん！"],
     ]),
-    T("Then we'll take the overnight train to Crystal City. From there, how long does it take to Star Station?", "それから しんだい れっしゃで クリスタル・シティへ。そこから スター・ステーションまで どのくらい かかる？", [
-      ["It takes about thirty minutes by subway.", "ちかてつで だいたい 30ぷん かかるよ。", "Only thirty minutes! That's short!", "たった 30ぷん！ みじかいね！"],
+    T("Then we'll take the overnight train to Crystal City. From there, how long does it take to Star Station?", "それから よるの れっしゃで クリスタル・シティへ。そこから スター・ステーションまで どのくらい かかる？", [
+      ["It takes about thirty minutes by subway.", "ちかてつで 30ぷん くらい かかるよ。", "Only thirty minutes! That's short!", "たった 30ぷん！ みじかいね！"],
       ["About thirty minutes by subway, I think.", "ちかてつで だいたい 30ぷん だと おもう。", "Only thirty minutes! That's short!", "たった 30ぷん！ みじかいね！"],
     ]),
     T("Now you ask me! Pick a place on the map!", "こんどは きみが きいて！ ちずで ばしょを えらんでね！", [

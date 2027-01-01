@@ -810,12 +810,12 @@
                   "ja": "あたまが いたいの。",
                   "reply": {
                     "en": "Oh, that's too bad! Sit down here.",
-                    "ja": "まあ、たいへん！ ここに すわって。"
+                    "ja": "まあ、それは たいへんね！ ここに すわって。"
                   }
                 },
                 {
                   "en": "I'm tired. I need some rest.",
-                  "ja": "つかれたよ。ちょっと やすみたい。",
+                  "ja": "つかれたよ。すこし やすみたい。",
                   "reply": {
                     "en": "Of course. The mountain path was long.",
                     "ja": "そうよね。やまみちが ながかったものね。"
@@ -879,7 +879,7 @@
               "answers": [
                 {
                   "en": "That's too bad. Please sit down.",
-                  "ja": "たいへんだね。すわって。",
+                  "ja": "それは たいへんだね。すわって。",
                   "reply": {
                     "en": "Thank you, dear. You're very kind.",
                     "ja": "ありがとう。やさしいのね。"
@@ -887,7 +887,7 @@
                 },
                 {
                   "en": "Oh, that's too bad. Here's some tea.",
-                  "ja": "わあ、たいへんだね。おちゃを どうぞ。",
+                  "ja": "ああ、それは たいへんだね。おちゃを どうぞ。",
                   "reply": {
                     "en": "Tea for me? How nice!",
                     "ja": "わたしに おちゃ？ うれしいわ！"
@@ -1258,7 +1258,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A! What's wrong? Lunch can wait. You're a caring friend!",
-            "subtitleJa": "こたえは A！ What's wrong? ひるごはんは あとで いいね。あなたは おもいやりの ある ともだち！",
+            "subtitleJa": "こたえは A！ What's wrong?「どう したの？」 ひるごはんは あとで いいね。あなたは おもいやりの ある ともだち！",
             "subtitleEn": "It's A! What's wrong? Lunch can wait. You're a caring friend!",
             "gesture": "clap",
             "slide": {
@@ -2746,7 +2746,7 @@
               "answers": [
                 {
                   "en": "Get well soon!",
-                  "ja": "はやく よく なってね！",
+                  "ja": "はやく げんきに なってね！",
                   "reply": {
                     "en": "Perfect! I'll write it big.",
                     "ja": "ぴったり！ おおきく かくね。"
@@ -2754,7 +2754,7 @@
                 },
                 {
                   "en": "I hope you feel better soon.",
-                  "ja": "はやく げんきに なると いいね。",
+                  "ja": "はやく よく なると いいね。",
                   "reply": {
                     "en": "So kind! Let's write that.",
                     "ja": "やさしい！ それを かこう。"
@@ -2802,7 +2802,7 @@
               "answers": [
                 {
                   "en": "Take care of yourself.",
-                  "ja": "からだを たいせつに してね。",
+                  "ja": "からだを たいせつにね。",
                   "reply": {
                     "en": "Good! That's a kind message.",
                     "ja": "いいね！ やさしい メッセージ。"
@@ -2826,7 +2826,7 @@
               "answers": [
                 {
                   "en": "This is for you. I hope you feel better soon.",
-                  "ja": "これ、どうぞ。はやく げんきに なると いいね。",
+                  "ja": "これ、どうぞ。はやく よく なると いいね。",
                   "reply": {
                     "en": "Look, he's smiling!",
                     "ja": "みて、わらってる！"
@@ -2834,7 +2834,7 @@
                 },
                 {
                   "en": "Hi! We made a card for you. Get well soon!",
-                  "ja": "やあ！ カードを つくったよ。はやく よく なってね！",
+                  "ja": "やあ！ カードを つくったよ。はやく げんきに なってね！",
                   "reply": {
                     "en": "Look, he's holding it close!",
                     "ja": "みて、カードを だいじそうに もってる！"
@@ -2874,7 +2874,7 @@
               "answers": [
                 {
                   "en": "I hope you feel better soon!",
-                  "ja": "はやく げんきに なると いいね！",
+                  "ja": "はやく よく なると いいね！",
                   "reply": {
                     "en": "That's a perfect message for anyone.",
                     "ja": "だれにでも ぴったりの メッセージだね。"
@@ -2882,7 +2882,7 @@
                 },
                 {
                   "en": "Get well soon! I'm thinking of you.",
-                  "ja": "はやく よく なってね！ きみの こと おもってるよ。",
+                  "ja": "はやく げんきに なってね！ きみの こと おもってるよ。",
                   "reply": {
                     "en": "Lovely! That will make them smile.",
                     "ja": "すてき！ きっと にっこり するよ。"
@@ -3049,7 +3049,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the point. I hope, then the good thing you want. I hope you feel better. I hope it's sunny tomorrow. Kind words can help a friend feel better.",
-            "subtitleJa": "ポイント。I hope の あとに ねがう いい ことを いおう。I hope you feel better. I hope it's sunny tomorrow. やさしい ことばは ともだちを げんきに できるよ。",
+            "subtitleJa": "ポイント。I hope の あとに ねがう いい ことを いおう。I hope you feel better.「よく なると いいね。」 I hope it's sunny tomorrow.「あした はれると いいな。」 やさしい ことばは ともだちを げんきに できるよ。 きょうの 文「はやく よく なると いいね。」",
             "subtitleEn": "Here's the point. I hope, then the good thing you want. I hope you feel better. I hope it's sunny tomorrow. Kind words can help a friend feel better.",
             "gesture": "nod",
             "slide": {
@@ -3203,7 +3203,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! Think of someone you love. Make your own card message. Start with, I hope you... Then add a happy wish. I hope you have a great day!",
-            "subtitleJa": "あなたの ばん！ だいすきな ひとを おもいうかべて。じぶんの カードの メッセージを つくろう。I hope you の あとに しあわせな ねがいを！ たとえば「はやく よく なりますように。」",
+            "subtitleJa": "あなたの ばん！ だいすきな ひとを おもいうかべて。じぶんの カードの メッセージを つくろう。I hope you の あとに しあわせな ねがいを！ たとえば「すてきな 1日に なると いいね！」 きょうの 文「はやく よく なると いいね。」",
             "subtitleEn": "Your turn! Think of someone you love. Make your own card message. Start with, I hope you... Then add a happy wish. I hope you have a great day!",
             "gesture": "open_hands",
             "slide": {
@@ -3236,7 +3236,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A! Get well soon! What a sweet message!",
-            "subtitleJa": "こたえは A！ Get well soon! なんて すてきな メッセージ！",
+            "subtitleJa": "こたえは A！ Get well soon!「はやく げんきに なってね！」 なんて すてきな メッセージ！",
             "subtitleEn": "It's A! Get well soon! What a sweet message!",
             "gesture": "clap",
             "slide": {
@@ -3251,7 +3251,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Beautiful work! You can say, I hope you feel better soon. You can write, Get well soon! You have a kind heart. Next, go and talk with Kiko! See you!",
-            "subtitleJa": "すてきな できばえ！「はやく よく なると いいね。」と いえるね。「はやく げんきに なってね！」と かけるね。やさしい こころを もって いるね。このあと キコちゃんと おはなし してね！ またね！ さいごに「からだに きを つけてね。」",
+            "subtitleJa": "すてきな できばえ！「はやく よく なると いいね。」と いえるね。「はやく げんきに なってね！」と かけるね。やさしい こころを もって いるね。このあと キコちゃんと おはなし してね！ またね！ さいごに「からだを たいせつにね。」",
             "subtitleEn": "Beautiful work! You can say, I hope you feel better soon. You can write, Get well soon! You have a kind heart. Next, go and talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {

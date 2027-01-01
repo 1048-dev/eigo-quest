@@ -156,9 +156,9 @@ export const WORLD_39: LessonRolePlay[] = [
     ]),
     T("But some shops only want straight carrots. So carrots like this are hard to sell. Do you have a question?", "でも まっすぐな にんじんしか ほしがらない おみせも あるんだ。だから こういう にんじんは うりにくいんだよ。なにか しつもんは ある？", [
       ["Yes. How long does it take to grow a carrot?", "うん。にんじんを そだてるのに どのくらい かかるの？", "Good question! Farming takes a lot of patience.", "いい しつもんだ！ のうぎょうには とても にんたいが いるんだよ。"],
-      ["Yes. Do funny-shaped carrots taste different?", "うん。へんな かたちの にんじんは あじが ちがうの？", "Good question! Many people ask me that.", "いい しつもんだ！ たくさんの ひとに きかれるよ。"],
+      ["Yes. Do funny-shaped carrots taste different?", "うん。かたちの おもしろい にんじんは あじが ちがうの？", "Good question! Many people ask me that.", "いい しつもんだ！ たくさんの ひとに きかれるよ。"],
     ]),
-    T("Now let's switch! You're the farmer, and I'm a visitor. How long does it take to grow a carrot? And do funny-shaped carrots taste different?", "こんどは こうたい！ きみが のうかの ひとで、わたしが おきゃくさん。にんじんを そだてるのに どのくらい かかるの？ それに、へんな かたちの にんじんは あじが ちがうの？", [
+    T("Now let's switch! You're the farmer, and I'm a visitor. How long does it take to grow a carrot? And do funny-shaped carrots taste different?", "こんどは こうたい！ きみが のうかの ひとで、わたしが おきゃくさん。にんじんを そだてるのに どのくらい かかるの？ それに、かたちの おもしろい にんじんは あじが ちがうの？", [
       ["About three months. No, they taste just as sweet.", "だいたい 3かげつ。ううん、おなじ くらい あまいよ。", "Just as sweet? Then I want to try one!", "おなじ くらい あまいの？ じゃあ 1ぽん たべて みたい！"],
       ["About three months! And no, the taste is the same.", "だいたい 3かげつ！ それに、あじは おなじ だよ。", "Three months? That's a lot of work!", "3かげつも？ たいへんな しごと なんだね！"],
     ]),
@@ -166,7 +166,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["From the farmer's point of view, every carrot is precious.", "のうかの ひとの たちばから みると、どの にんじんも たいせつ なんだ。", "Yes! Every carrot took so much work.", "そう！ どの にんじんも とても てまが かかって いるんだ。"],
       ["They look like treasure, because you worked so hard.", "たからもの みたいに みえるよ。おじさんが すごく がんばった から。", "Treasure! That's just how I feel.", "たからもの！ まさに そんな きもち なんだ。"],
     ]),
-    T("What would you do with funny-shaped carrots? Why?", "きみなら へんな かたちの にんじんを どう する？ どうして？", [
+    T("What would you do with funny-shaped carrots? Why?", "きみなら かたちの おもしろい にんじんを どう する？ どうして？", [
       ["I'd make carrot soup, because the shape doesn't matter in soup.", "にんじんスープを つくる。スープなら かたちは かんけい ない から。", "Smart! Nobody can see the shape in soup.", "かしこい！ スープなら かたちは だれにも みえないね。"],
       ["I'd sell them at a lower price, because people love a good deal.", "やすい ねだんで うる。みんな おとくなのが すき だから。", "Good idea! Then they won't go to waste.", "いい かんがえ！ それなら むだに ならないね。"],
       ["I'd give them funny names, because kids would want to eat them.", "おもしろい なまえを つける。こどもが たべたく なる から。", "Ha ha! The Dancing Carrot! I love it.", "あはは！ おどる にんじん！ いいね。"],
@@ -734,7 +734,7 @@ export const WORLD_39: LessonRolePlay[] = [
 
   L(1170, "riko", [
     T("Let's pretend I'm Orbit. Welcome to the closing ceremony! What's your hope for the future?", "わたしは オービットって ことに しよう。へいかいしきへ ようこそ！ きみの みらいへの ねがいは なに？", [
-      ["I hope every child can go to school.", "どの こどもも がっこうに いけると いいな。", "What a wonderful hope.", "なんて すてきな ねがい。"],
+      ["I hope every child can go to school.", "すべての こどもが がっこうに いけると いいな。", "What a wonderful hope.", "なんて すてきな ねがい。"],
       ["I hope every school will have a sharing shelf.", "どの がっこうにも わけあい だなが あると いいな。", "Then no food will go to waste!", "そう したら たべものが むだに ならないわね！"],
       ["I hope for clean seas and bright stars.", "きれいな うみと かがやく ほしを ねがって いるよ。", "Beautiful! The turtles and owls would agree.", "すてき！ カメも フクロウも さんせい するわね。"],
     ]),
@@ -752,7 +752,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["What will you do when you go home?", "いえに かえったら なにを する？", "I'll share extra food with my neighbors!", "あまった たべものを ごきんじょさんと わけるわ！"],
     ]),
     T("Let's switch back! I'm Orbit again. Let's say our big message all together. Ready?", "また こうたい！ わたしは また オービット。みんなで だいじな メッセージを いいましょう。じゅんびは いい？", [
-      ["Together, we can make the world a better place.", "いっしょなら、せかいを もっと いい ばしょに できる。", "Yes! Oh, wait! Something is happening!", "そう！ あっ、まって！ なにか おきて いるわ！"],
+      ["Together, we can make the world a better place.", "いっしょなら、せかいを もっと よい ところに できる。", "Yes! Oh, wait! Something is happening!", "そう！ あっ、まって！ なにか おきて いるわ！"],
       ["Every voice counts, and every action helps.", "みんなの こえが たいせつで、どの こうどうも やくに たつ。", "So true! Oh, wait! Something is happening!", "ほんとうに そう！ あっ、まって！ なにか おきて いるわ！"],
     ]),
     T("The round table is full of light! What do you see?", "えんたくが ひかりで いっぱい！ なにが みえる？", [

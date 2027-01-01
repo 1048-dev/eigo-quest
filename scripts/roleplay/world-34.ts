@@ -10,8 +10,8 @@ import { L, T, type LessonRolePlay } from "./helpers";
 export const WORLD_34: LessonRolePlay[] = [
   L(991, "kiko", [
     T("Let's pretend I'm Skye. Hello, friends! Welcome to the Airport of Wings!", "わたしは スカイって ことに しよう。こんにちは、みんな！ つばさの くうこうへ ようこそ！", [
-      ["Thank you! It's beautiful!", "ありがとう！ すごく きれい！", "I'm so glad you like it!", "きに いって くれて うれしいわ！"],
-      ["Thank you! It's beautiful! Look at the roof!", "ありがとう！ すごく きれい！ やねを みて！", "Yes! The roof looks like two big wings!", "そう！ やねが 2まいの おおきな つばさ みたいでしょ！"],
+      ["Thank you! It's beautiful!", "ありがとう！ すてきな ところだね！", "I'm so glad you like it!", "きに いって くれて うれしいわ！"],
+      ["Thank you! It's beautiful! Look at the roof!", "ありがとう！ すてきな ところだね！ やねを みて！", "Yes! The roof looks like two big wings!", "そう！ やねが 2まいの おおきな つばさ みたいでしょ！"],
     ]),
     T("Look at the big board. Planes go to so many places! Can you read the sign?", "おおきな あんないばんを みて。ひこうきは いろんな ところへ いくの！ かんばんを よめる？", [
       ["Sure! Planes leave for every corner of the world.", "いいよ！ ひこうきは せかいの すみずみまで とびたつんだって。", "That's right! North, south, east, and west!", "そのとおり！ きたへも みなみへも、ひがしへも にしへも！"],
@@ -27,7 +27,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["No. What's this?", "ううん。これ なあに？", "It's the Wing Stamp Book! It has six empty pages.", "ウィング・スタンプ帳よ！ からっぽの ページが 6まい あるの。"],
     ]),
     T("Now let's switch! You're Skye, and I'm a new traveler. Hello! I just arrived!", "こんどは こうたい！ きみが スカイで、わたしが あたらしい りょこうしゃ。こんにちは！ いま ついたの！", [
-      ["Welcome to the Airport of Wings!", "つばさの くうこうへ ようこそ！", "Thank you! It's beautiful!", "ありがとう！ すごく きれい！"],
+      ["Welcome to the Airport of Wings!", "つばさの くうこうへ ようこそ！", "Thank you! It's beautiful!", "ありがとう！ すてきな ところだね！"],
       ["Hello! Welcome to the Airport of Wings!", "こんにちは！ つばさの くうこうへ ようこそ！", "Hello! What a friendly welcome!", "こんにちは！ やさしい おむかえ ありがとう！"],
     ]),
   ], ["Let's fill the Wing Stamp Book together! Our plane is waiting!", "いっしょに ウィング・スタンプ帳を うめようね！ ひこうきが まってるわ！"]),
@@ -346,9 +346,9 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Hello! It's raining. I'd like to borrow an umbrella. Could you lend me one?", "こんにちは！ あめが ふって います。かさを かりたいです。1ぽん かして もらえますか？", "Sure! Let me look.", "かしこまりました！ さがして みますね。"],
       ["Yes! I'd like to borrow an umbrella. Could you lend me one?", "はい！ かさを かりたいです。1ぽん かして もらえますか？", "Of course! Let me look in the back.", "もちろん！ おくを さがして みますね。"],
     ]),
-    T("Would you mind waiting a moment?", "すこし おまち いただけますか？", [
-      ["No, not at all.", "はい、だいじょうぶ です。", "Thank you!", "ありがとう ございます！"],
-      ["No, not at all. Take your time.", "はい、だいじょうぶ です。ごゆっくり。", "Thank you! I'll be right back.", "ありがとう ございます！ すぐ もどりますね。"],
+    T("Would you mind waiting a moment?", "すこし まって いただけますか？", [
+      ["No, not at all.", "ぜんぜん かまいませんよ。", "Thank you!", "ありがとう ございます！"],
+      ["No, not at all. Take your time.", "ぜんぜん かまいませんよ。ごゆっくり。", "Thank you! I'll be right back.", "ありがとう ございます！ すぐ もどりますね。"],
     ]),
     T("Here you are, a yellow one. Please bring it back before you check out.", "はい、きいろい かさ です。チェックアウトの まえに かえして くださいね。", [
       ["Thank you! I'll bring it back.", "ありがとう！ ちゃんと かえします。", "Thank you. Stay dry!", "ありがとう ございます。ぬれないように ね！"],
@@ -360,7 +360,7 @@ export const WORLD_34: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're Mr. Lee, and I'm the guest. I'd like to borrow an umbrella. Could you lend me one?", "こんどは こうたい！ きみが リーさんで、ぼくが おきゃくさん。かさを かりたいです。1ぽん かして もらえますか？", [
       ["Of course. Please bring it back before you check out.", "もちろん。チェックアウトの まえに かえして くださいね。", "I will! Thank you!", "はい！ ありがとう！"],
-      ["Sure! Would you mind waiting a moment?", "はい！ すこし おまち いただけますか？", "No, not at all. I'll wait here.", "はい、だいじょうぶ です。ここで まって いますね。"],
+      ["Sure! Would you mind waiting a moment?", "はい！ すこし まって いただけますか？", "No, not at all. I'll wait here.", "ぜんぜん かまいませんよ。ここで まって いますね。"],
     ]),
     T("Look! Skye is here with the Wing Stamp Book! What do you say?", "みて！ スカイが ウィング・スタンプ帳を もって きたよ！ なんて いう？", [
       ["Wow! Our third stamp! Hooray!", "わあ！ 3つめの スタンプ！ やったあ！", "Stamp! It's a little yellow umbrella!", "ポン！ ちいさな きいろい かさの スタンプだ！"],

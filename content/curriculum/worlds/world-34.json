@@ -168,7 +168,7 @@
               "answers": [
                 {
                   "en": "Thank you! It's beautiful!",
-                  "ja": "ありがとう！ すごく きれい！",
+                  "ja": "ありがとう！ すてきな ところだね！",
                   "reply": {
                     "en": "I'm so glad you like it!",
                     "ja": "きに いって くれて うれしいわ！"
@@ -176,7 +176,7 @@
                 },
                 {
                   "en": "Thank you! It's beautiful! Look at the roof!",
-                  "ja": "ありがとう！ すごく きれい！ やねを みて！",
+                  "ja": "ありがとう！ すてきな ところだね！ やねを みて！",
                   "reply": {
                     "en": "Yes! The roof looks like two big wings!",
                     "ja": "そう！ やねが 2まいの おおきな つばさ みたいでしょ！"
@@ -275,7 +275,7 @@
                   "ja": "つばさの くうこうへ ようこそ！",
                   "reply": {
                     "en": "Thank you! It's beautiful!",
-                    "ja": "ありがとう！ すごく きれい！"
+                    "ja": "ありがとう！ すてきな ところだね！"
                   }
                 },
                 {
@@ -640,7 +640,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Fantastic! You can say where planes go, answer a warm welcome, and read flight numbers. Next, go and talk with Kiko! See you!",
-            "subtitleJa": "すばらしい！ ひこうきが どこへ いくか いえるし、ようこその あいさつに こたえられるし、びんめいも よめるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「ひこうきは せかいじゅうへ とびたつ。」「つばさの くうこうへ ようこそ！ ― ありがとう！ きれいだね！」",
+            "subtitleJa": "すばらしい！ ひこうきが どこへ いくか いえるし、ようこその あいさつに こたえられるし、びんめいも よめるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「ひこうきは せかいの すみずみへ とびたつ。」「つばさの くうこうへ ようこそ！ ― ありがとう！ すてきな ところだね！」",
             "subtitleEn": "Fantastic! You can say where planes go, answer a warm welcome, and read flight numbers. Next, go and talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {
@@ -9070,12 +9070,12 @@
             {
               "partner": {
                 "en": "Would you mind waiting a moment?",
-                "ja": "すこし おまち いただけますか？"
+                "ja": "すこし まって いただけますか？"
               },
               "answers": [
                 {
                   "en": "No, not at all.",
-                  "ja": "はい、だいじょうぶ です。",
+                  "ja": "ぜんぜん かまいませんよ。",
                   "reply": {
                     "en": "Thank you!",
                     "ja": "ありがとう ございます！"
@@ -9083,7 +9083,7 @@
                 },
                 {
                   "en": "No, not at all. Take your time.",
-                  "ja": "はい、だいじょうぶ です。ごゆっくり。",
+                  "ja": "ぜんぜん かまいませんよ。ごゆっくり。",
                   "reply": {
                     "en": "Thank you! I'll be right back.",
                     "ja": "ありがとう ございます！ すぐ もどりますね。"
@@ -9155,10 +9155,10 @@
                 },
                 {
                   "en": "Sure! Would you mind waiting a moment?",
-                  "ja": "はい！ すこし おまち いただけますか？",
+                  "ja": "はい！ すこし まって いただけますか？",
                   "reply": {
                     "en": "No, not at all. I'll wait here.",
-                    "ja": "はい、だいじょうぶ です。ここで まって いますね。"
+                    "ja": "ぜんぜん かまいませんよ。ここで まって いますね。"
                   }
                 }
               ]
@@ -9223,7 +9223,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Borrow something politely. I'd like to borrow an umbrella. Could you lend me one?",
-            "subtitleJa": "きょうの ゴール。ていねいに ものを かりよう。「かさを かりたいです。1本 かして もらえますか？」 きょうの 文「すこし まって いただけますか？ ― ぜんぜん いいですよ。」",
+            "subtitleJa": "きょうの ゴール。ていねいに ものを かりよう。「かさを かりたいです。1本 かして もらえますか？」 きょうの 文「すこし まって いただけますか？ ― ぜんぜん かまいませんよ。」",
             "subtitleEn": "Today's goal. Borrow something politely. I'd like to borrow an umbrella. Could you lend me one?",
             "gesture": "point",
             "slide": {
@@ -9476,7 +9476,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! What do you need? I'd like to borrow a pen. Could you lend me one?",
-            "subtitleJa": "あなたの ばん！ なにが ひつよう？「ペンを かりたいです。1本 かして もらえますか？」 きょうの 文「かさを かりたいです。」",
+            "subtitleJa": "あなたの ばん！ なにが ひつよう？「ペンを かりたいです。1本 かして もらえますか？」 きょうの 文「かさを かりたいです。1本 かして もらえますか？」",
             "subtitleEn": "Your turn! What do you need? I'd like to borrow a pen. Could you lend me one?",
             "gesture": "open_hands",
             "slide": {
@@ -9525,7 +9525,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Our third stamp! You can borrow things politely, use borrow and lend, and read gate numbers. Next, go and talk with Haru! See you!",
-            "subtitleJa": "3つめの スタンプ！ ていねいに ものを かりられるし、borrow と lend も つかいわけ られるし、ゲートの ばんごうも よめるね。このあと ハルくんと おはなし してね！ またね！ きょうの 文「かさを かりたいのですが。かして もらえますか？」「少し まって いただけますか？ ― いいですよ。」",
+            "subtitleJa": "3つめの スタンプ！ ていねいに ものを かりられるし、borrow と lend も つかいわけ られるし、ゲートの ばんごうも よめるね。このあと ハルくんと おはなし してね！ またね！ きょうの 文「かさを かりたいです。1本 かして もらえますか？」「すこし まって いただけますか？ ― ぜんぜん かまいませんよ。」",
             "subtitleEn": "Our third stamp! You can borrow things politely, use borrow and lend, and read gate numbers. Next, go and talk with Haru! See you!",
             "gesture": "clap",
             "slide": {

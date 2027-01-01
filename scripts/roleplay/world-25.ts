@@ -326,23 +326,23 @@ export const WORLD_25: LessonRolePlay[] = [
 
   L(734, "riko", [
     T("Let's pretend I'm Pip the bluebird. Hello, detective! Do you have a question for me?", "わたしが あおい とりの ピップって ことに しよう。こんにちは、たんていさん！ わたしに なにか しつもん ある？", [
-      ["Yes. The crown is gone. Do you know who took it?", "うん。おうかんが なくなったの。だれが とったか しってる？", "Sorry, I don't know.", "ごめんね、しらないの。"],
-      ["Yes! Do you know who took the crown?", "うん！ だれが おうかんを とったか しってる？", "Sorry, I don't know.", "ごめんね、しらないの。"],
+      ["Yes. The crown is gone. Do you know who took it?", "うん。おうかんが なくなったの。だれが とったか しってる？", "Sorry, I don't know.", "ごめん、わからない。"],
+      ["Yes! Do you know who took the crown?", "うん！ だれが おうかんを とったか しってる？", "Sorry, I don't know.", "ごめん、わからない。"],
     ]),
     T("But I saw something strange near the lake! Ask me about it!", "でも みずうみの ちかくで へんな ものを みたよ！ きいて みて！", [
       ["What did you see?", "なにを みたの？", "A black bird! It had something shiny.", "くろい とり！ なにか ぴかぴかの ものを もってた。"],
       ["Really? What was it?", "ほんと？ なんだったの？", "A black bird! It had something shiny.", "くろい とり！ なにか ぴかぴかの ものを もってた。"],
     ]),
     T("That black bird might be a crow! Ask me one more question!", "その くろい とりは カラス かもしれないね！ もう 1つ しつもんして！", [
-      ["Do you know where Cora is?", "コーラが どこに いるか しってる？", "Sorry, I don't know. Maybe she's by the lake.", "ごめんね、しらないの。みずうみの そばかも。"],
-      ["Do you know where the crow is?", "その カラスが どこに いるか しってる？", "Sorry, I don't know. Maybe she's by the lake.", "ごめんね、しらないの。みずうみの そばかも。"],
+      ["Do you know where Cora is?", "コーラが どこに いるか しってる？", "Sorry, I don't know. Maybe she's by the lake.", "ごめん、わからない。みずうみの そばかも。"],
+      ["Do you know where the crow is?", "その カラスが どこに いるか しってる？", "Sorry, I don't know. Maybe she's by the lake.", "ごめん、わからない。みずうみの そばかも。"],
     ]),
     T("Now let's switch! You're Pip, and I'm the detective. What did you see?", "こんどは こうたい！ きみが ピップで、わたしが たんてい。なにを みたの？", [
       ["I saw a black bird near the lake.", "みずうみの ちかくで くろい とりを みたよ。", "Near the lake? That's a big clue!", "みずうみの ちかく？ おおきな てがかりだね！"],
       ["I saw a black bird. It had something shiny!", "くろい とりを みたよ。なにか ぴかぴかの ものを もってた！", "Something shiny? That's a big clue!", "ぴかぴかの もの？ おおきな てがかりだね！"],
     ]),
     T("One more question. Do you know where the crown is?", "もう 1つ しつもん。おうかんが どこに あるか しってる？", [
-      ["No. Sorry, I don't know.", "ううん。ごめんね、しらないの。", "OK. Thank you for your help!", "わかった。てつだって くれて ありがとう！"],
+      ["No. Sorry, I don't know.", "ううん。ごめん、わからない。", "OK. Thank you for your help!", "わかった。てつだって くれて ありがとう！"],
       ["No, I don't. Maybe it's in a nest!", "ううん、しらない。すの なかに あるのかも！", "In a nest? Interesting!", "すの なか？ おもしろいね！"],
     ]),
   ], ["Let's switch back! I'm Riko again. Let's go to the lake and look!", "やくを もどそう！ わたしは リコに もどるね。みずうみに さがしに いこう！"]),
