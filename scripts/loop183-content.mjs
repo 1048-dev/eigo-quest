@@ -40,7 +40,7 @@ export const OPS_GRADE3 = [
   [531,"teacher.segments.18.slide.items",null,["A kangaroo can jump higher than a car."]],
   [541,"teacher.segments.19.say",null,"It's B! This machine makes toys. One machine, so makes with an S. Tick, tock, perfect!"],
   [541,"teacher.segments.19.subtitleEn",null,"It's B! This machine makes toys. One machine, so makes with an S. Tick, tock, perfect!"],
-  [541,"teacher.segments.19.subtitleJa",null,"こたえは B！「この きかいは おもちゃを 作ります。」 きかいが 1だい だから s の ついた makes。チク、タク、かんぺき！"],
+  [541,"teacher.segments.19.subtitleJa",null,"こたえは B！「この きかいは おもちゃを つくる。」 きかいが 1だい だから s の ついた makes。チク、タク、かんぺき！"],
   [541,"teacher.segments.19.slide.items",null,["This machine makes toys."]],
   [542,"teacher.segments.19.say",null,"It's A! It's used for hitting nails. Tap, tap, tap. You're a tool expert!"],
   [542,"teacher.segments.19.subtitleEn",null,"It's A! It's used for hitting nails. Tap, tap, tap. You're a tool expert!"],
