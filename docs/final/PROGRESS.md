@@ -9431,3 +9431,34 @@ owner-notes: あたらしい もの なし（さいごは 12/25・git fetch で 
 ### ほか
 - ディスク: vitest shard 1 が ENOSPC（あき 0）で 92 ファイル おちた → %TEMP% の ふるい vitest ssr フォルダ 3 つ（12/24〜12/29・約 94 MB）を けし、git repack -d（ばらばらの 153 MB → 1.5 MB）→ あき 0.29 GB → shard 1 だけ やりなおして ぜんぶ PASS。
 - サーバー: たてて いない（vitest・tsc だけ）。
+
+## 改善ループ 317（2027-01-02）— 45 かいめの ランダム 22 レッスン → 字幕 52 op ＋ ロールプレイ 日本語 45 op（声 0）→ ディスク 不足で check:all・デプロイ しない（本番 = ループ 262 の まま）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・git fetch で たしかめた）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 0.28 GB → check:all と デプロイは しない。
+
+### QA と 上位 10（BACKLOG の ループ 317）
+- ランダム（`.tmp/qa317/pick.mjs`・ループ 270〜316 の notes に ない もの・のこり 132、ぜんぶ L601-1200）22 レッスン → サブエージェント 2 つ 前景（`.tmp/qa317a|b/notes.md`・約 3〜5 分）→ 52 op ＋ ロールプレイ 45 op・声が いる もの 0。
+
+### なおした こと（声 0・字幕 ＋ ロールプレイ 日本語）
+- いみの まちがい: L785 ロールプレイ 6 行（Get well soon! ／ I hope you feel better soon の 日本語が いれかわり）＋ s8／s17／s19／s20。L729 s19 ブーツ → ながぐつ、L700 s20 のうじょう → ぼくじょう。
+- 話す 人: L1190 s8（ビリモ）・L1194 s7（キコちゃん）、しつもん ― こたえ を 1つの「」に: L1190 s16／s17・L1194 s16。
+- きょうの 文を レッスンの ほかと おなじに: L604（4 とおり → ばんごうを おまちがえだと おもいます）・L839・L919・L1005・L662・L711・L1170・L1190・L780・L829・L932・L942・L991・L1102・L1146・L1194。
+- ロールプレイ 日本語: L604（21）・L662（23）・L711（24）・L734（25・5 行）・L782／L785（27）・L839（28）・L932（32）・L991／L1005（34）・L1070（36）・L1102（37）・L1146／L1170（39）→ `roleplay-merge` 21／23／24／25／27／28／32／34／36／37／39。
+- もとの ループ 183／264／265／266／267／269 の op も なおした（`.tmp/qa317/oldfix.mjs`）。loop267 の L1190 s1 と loop264 の L785 s17（たす op）は 手で あたらしい 字幕に あわせた（`.tmp/qa317/fix2.mjs`）。160〜317 の スクリプト どれも dry 0（`.tmp/qa300/dryall.mjs`）。
+- あたらしい 漢字 0（`.tmp/qa317/kanji.mts`）。scripts/loop317-content.mjs（2かい うごかしても 0）・tests/loop317.test.ts（3）。
+
+### たしかめた こと
+- tsc PASS（--incremental false）・vitest 4 shard（.tmp/vt233.mjs・.tmp/qa317/verify.mjs）432 ファイル・6,594 テスト ぜんぶ PASS
+- **check:all・デプロイ・verify:prod は していない**（ディスク 約 0.26 GB < 1.5 GB）。**本番 = ループ 262 の まま**（ループ 263〜317 の なおしは コミット 済み）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- **つぎの ループの はじめ**: あきが 1.5 GB いじょう あるか みる。あれば ループ 263〜317 を check:all（build から）→ デプロイ → verify:prod。
+- ランダムの のこり 約 110（L601-1200 だけ）。L1198 しんじて います／つながると 思います・L954 s7（声）・L415 けんこう／からだ・L789 s17 ownAnswer・L1018 ロールプレイ「いちば」・L813／L837 アマラの ぼく／わたし・L491 年／月 は のこす。
+- テンプレート: `.tmp/qa317/{cp,setup,pick,mk,oldfix,fix2,merge,kanji,verify,docs}.mjs`（dryall は `.tmp/qa300/dryall.mjs`・cp.mjs で 316 → 317 を コピー ＋ pick の 正規表現 1[0-6]、setup.mjs が qa317a|b に check／dump／grep／app を コピーして レッスン リストを かえ、rules の ずれも なおす、mk の せいきひょうげん は const [SJC] に なおした（C の 行が 2かい でて いた）、merge.mjs が roleplay-merge を ワールド ごとに、mk の あたまと kanji.mts の レッスン リストは 手で かえる、docs.mjs は 書きなおす）。
+- QA の プロンプト: 「.tmp/qa317-rules.md を ぜんぶ よむ・フォルダ .tmp/qa317a・11 レッスン・ops.mjs／skipped-ops.mjs／notes.md・check.mjs で OK」を 前景で 2 つ。
+
+### ほか
+- サーバー: たてて いない（vitest・tsc だけ）。
