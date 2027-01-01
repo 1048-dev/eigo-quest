@@ -33,6 +33,6 @@ describe("ループ 273", () => {
   it("L521 の は（歯）は よめる 形", () => {
     const t = readFileSync(`${dir}/world-18.json`, "utf8");
     expect(t).not.toContain("その は は");
-    expect(t.split("その はの ながさは バナナと おなじくらい").length - 1).toBe(3);
+    expect(t.split("その はの ながさは バナナと おなじくらい").length - 1).toBe(4); // ループ 304: s20 の「はは バナナくらい」も おなじ 形に
   });
 });
