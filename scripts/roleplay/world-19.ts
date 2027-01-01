@@ -141,10 +141,10 @@ export const WORLD_19: LessonRolePlay[] = [
     ]),
     T("Then, I fold the wings. Like this?", "それから、つばさを おるね。こんな かんじ？", [
       ["Yes, that's right!", "うん、あってるよ！", "Yay! My plane is ready!", "やった！ ひこうきが できた！"],
-      ["Yes! Nice wings!", "うん！ いい はね！", "Thanks! It's ready!", "ありがとう！ できたよ！"],
+      ["Yes! Nice wings!", "うん！ いい つばさ！", "Thanks! It's ready!", "ありがとう！ できたよ！"],
     ]),
     T("How do I throw it?", "どうやって なげるの？", [
-      ["Throw it gently.", "やさしく なげてね。", "OK! Gently... It's flying!", "よし！ やさしく… とんでる！"],
+      ["Throw it gently.", "そっと なげてね。", "OK! Gently... It's flying!", "よし！ そっと… とんでる！"],
       ["Hold it here and throw it gently.", "ここを もって、そっと なげてね。", "OK! Whoosh! It's flying!", "よし！ ビューン！ とんでる！"],
     ]),
     T("It flew to the window! Let's make one more. What color paper do you want?", "まどまで とんだよ！ もう 1つ つくろう。なにいろの かみが いい？", [

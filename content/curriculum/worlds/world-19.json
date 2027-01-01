@@ -3492,7 +3492,7 @@
                 },
                 {
                   "en": "Yes! Nice wings!",
-                  "ja": "うん！ いい はね！",
+                  "ja": "うん！ いい つばさ！",
                   "reply": {
                     "en": "Thanks! It's ready!",
                     "ja": "ありがとう！ できたよ！"
@@ -3508,10 +3508,10 @@
               "answers": [
                 {
                   "en": "Throw it gently.",
-                  "ja": "やさしく なげてね。",
+                  "ja": "そっと なげてね。",
                   "reply": {
                     "en": "OK! Gently... It's flying!",
-                    "ja": "よし！ やさしく… とんでる！"
+                    "ja": "よし！ そっと… とんでる！"
                   }
                 },
                 {
@@ -3584,7 +3584,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Tell the steps in order. First, fold the paper in half. Then, fold the corners down. First は まず.",
-            "subtitleJa": "きょうの ゴール。てじゅんを じゅんばんに いおう。First, fold the paper in half。Then, fold the corners down。First は「まず」。",
+            "subtitleJa": "きょうの ゴール。てじゅんを じゅんばんに いおう。First, fold the paper in half.（まず、かみを はんぶんに おって。） Then, fold the corners down.（それから、かどを したに おって。） First は「まず」。",
             "subtitleEn": "Today's goal. Tell the steps in order. First, fold the paper in half. Then, fold the corners down.",
             "gesture": "point",
             "slide": {
@@ -3699,7 +3699,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the point. Step one starts with First. The next steps start with Then. First, fold. Then, fold again. Then, throw. Like a recipe!",
-            "subtitleJa": "ポイント。さいしょの ステップは First で はじめる。つぎの ステップは Then。First, fold。Then, もう いちど fold。Then, throw。りょうりの レシピ みたい！ たとえば「まず、かみを はんぶんに おる。」「それから、かどを おりさげる。」「ここを もって、そっと なげる。」",
+            "subtitleJa": "ポイント。さいしょの ステップは First で はじめる。つぎの ステップは Then。First, fold。Then, もう いちど fold。Then, throw。りょうりの レシピ みたい！ たとえば「まず、かみを はんぶんに おる。」「それから、かどを したに おる。」「ここを もって、そっと なげる。」",
             "subtitleEn": "Here's the point. Step one starts with First. The next steps start with Then. First, fold. Then, fold again. Then, throw. Like a recipe!",
             "gesture": "nod",
             "slide": {
@@ -3857,7 +3857,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! Teach me something easy. A paper cup? A rice ball? First... Then...",
-            "subtitleJa": "あなたの ばん！ かんたんな ものの つくりかたを おしえて。かみコップ？ おにぎり？ First… Then… たとえば「まず、かみを はんぶんに おる。」「つぎに、かどを したに おる。」",
+            "subtitleJa": "あなたの ばん！ かんたんな ものの つくりかたを おしえて。かみコップ？ おにぎり？ First… Then… たとえば「まず、かみを はんぶんに おる。」「それから、かどを したに おる。」",
             "subtitleEn": "Your turn! Teach me something easy. A paper cup? A rice ball? First... Then...",
             "gesture": "open_hands",
             "slide": {
@@ -3907,7 +3907,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Super pilots! You can tell steps with First and Then, and make a paper plane. Next, talk with Riko! リコちゃん と おはなし してね. Bye-bye!",
-            "subtitleJa": "すごい パイロットたち！ First と Then で てじゅんが いえるし、かみひこうきも つくれるね。このあと リコちゃんと おはなし してね。ばいばい！ きょうの 文「まず、かみを はんぶんに おって。」「それから、かどを おって。」",
+            "subtitleJa": "すごい パイロットたち！ First と Then で てじゅんが いえるし、かみひこうきも つくれるね。このあと リコちゃんと おはなし してね。ばいばい！ きょうの 文「まず、かみを はんぶんに おって。」「それから、かどを したに おって。」",
             "subtitleEn": "Super pilots! You can tell steps with First and Then, and make a paper plane. Next, talk with Riko! Bye-bye!",
             "gesture": "clap",
             "slide": {
@@ -6206,7 +6206,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Show how to make something in four steps. First, cut. Next, fold. Then, glue. Finally, play! じゅんばんは First, Next, Then, Finally.",
-            "subtitleJa": "きょうの ゴール。4つの ステップで つくりかたを はっぴょうしよう。First, cut。Next, fold。Then, glue。Finally, play! じゅんばんは First、Next、Then、Finally。",
+            "subtitleJa": "きょうの ゴール。4つの ステップで つくりかたを はっぴょうしよう。First, cut. Next, fold. Then, glue. Finally, play!（まず きる。つぎに おる。それから はる。さいごに あそぶ！） じゅんばんは First、Next、Then、Finally。",
             "subtitleEn": "Today's goal. Show how to make something in four steps. First, cut. Next, fold. Then, glue. Finally, play! First, Next, Then, Finally.",
             "gesture": "point",
             "slide": {
@@ -6509,7 +6509,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "What a show! You can give a how-to show in four steps, from First to Finally. Next, talk with Riko! リコちゃん と おはなし してね. Thank you for watching! Bye-bye!",
-            "subtitleJa": "すばらしい はっぴょう！ First から Finally まで、4つの ステップで つくりかたを はっぴょう できるね。このあと リコちゃんと おはなし してね。みてくれて ありがとう！ ばいばい！ きょうの 文「きょうは かざぐるまの つくりかたを おみせ します。」",
+            "subtitleJa": "すばらしい はっぴょう！ First から Finally まで、4つの ステップで つくりかたを はっぴょう できるね。このあと リコちゃんと おはなし してね。みてくれて ありがとう！ ばいばい！ きょうの 文「きょうは かざぐるまの つくりかたを みせます。」「まず きる。つぎに おる。それから はる。さいごに あそぶ！」",
             "subtitleEn": "What a show! You can give a how-to show in four steps, from First to Finally. Next, talk with Riko! Thank you for watching! Bye-bye!",
             "gesture": "clap",
             "slide": {
@@ -9450,7 +9450,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Make three rules. We must clean up. We have to share tools. We should help each other. should は したほうが いい.",
-            "subtitleJa": "きょうの ゴール。きまりを 3つ つくろう。We must clean up。We have to share tools。We should help each other。should は「したほうが いい」。",
+            "subtitleJa": "きょうの ゴール。きまりを 3つ つくろう。We must clean up.（かたづけを しなければ いけない。） We have to share tools.（どうぐは みんなで つかわなければ ならない。） We should help each other.（おたがいに たすけあった ほうが いい。） should は「したほうが いい」。",
             "subtitleEn": "Today's goal. Make three rules. We must clean up. We have to share tools. We should help each other.",
             "gesture": "point",
             "slide": {
@@ -9772,7 +9772,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "What a great poster! You can make rules with must, have to and should, and read all the silent letters. Next, talk with Kiko! キコちゃん と おはなし してね. Bye-bye!",
-            "subtitleJa": "すてきな ポスター！ must、have to、should で きまりが いえて、よまない もじも ぜんぶ よめたね。このあと キコちゃんと おはなし してね。ばいばい！ きょうの 文「きまり 1：ゴーグルを つけなければ ならない。」「かたづけを しなければ ならない。」「どうぐは みんなで つかわないと いけない。」「たすけあった ほうが いい。」",
+            "subtitleJa": "すてきな ポスター！ must、have to、should で きまりが いえて、よまない もじも ぜんぶ よめたね。このあと キコちゃんと おはなし してね。ばいばい！ きょうの 文「きまり 1：ゴーグルを つけなければ ならない。」「かたづけを しなければ いけない。どうぐは みんなで つかわなければ ならない。」「おたがいに たすけあった ほうが いい。」",
             "subtitleEn": "What a great poster! You can make rules with must, have to and should, and read all the silent letters. Next, talk with Kiko! Bye-bye!",
             "gesture": "clap",
             "slide": {
