@@ -510,12 +510,12 @@ export const WORLD_23: LessonRolePlay[] = [
 
   L(682, "riko", [
     T("Look at my bean! It's growing. How does a bean grow? Tell me from the start!", "わたしの まめを みて！ そだってるよ。まめは どう やって そだつの？ はじめから おしえて！", [
-      ["First, a root grows. Then, a stem grows.", "まず、ねが のびる。それから、くきが のびる。", "Yes! Mine has a little stem now!", "そう！ わたしのは もう ちいさな くきが あるよ！"],
+      ["First, a root grows. Then, a stem grows.", "まず、ねが のびる。つぎに、くきが のびる。", "Yes! Mine has a little stem now!", "そう！ わたしのは もう ちいさな くきが あるよ！"],
       ["First, a little root grows.", "まず、ちいさな ねが のびる。", "Yes! And mine has a little stem now!", "そう！ わたしのは もう ちいさな くきも あるよ！"],
     ]),
     T("What happens next?", "つぎは どう なるの？", [
-      ["Next, two small leaves open.", "つぎに、ちいさな はっぱが 2まい ひらく。", "They look like little hands!", "ちいさな て みたいだね！"],
-      ["Next, two leaves come out. They look like hands!", "つぎに、はっぱが 2まい でて くる。て みたい！", "Yes! Little green hands!", "うん！ ちいさな みどりの て！"],
+      ["Next, two small leaves open.", "それから、ちいさな はっぱが 2まい ひらく。", "They look like little hands!", "ちいさな て みたいだね！"],
+      ["Next, two leaves come out. They look like hands!", "それから、はっぱが 2まい でて くる。て みたい！", "Yes! Little green hands!", "うん！ ちいさな みどりの て！"],
     ]),
     T("Kiko turned her seed upside down. Which way does the root grow?", "キコは たねを さかさまに したの。ねは どっちに のびる？", [
       ["The root grows down, and the stem grows up.", "ねは したに、くきは うえに のびるよ。", "Even upside down! Cool!", "さかさまでも！ すごい！"],

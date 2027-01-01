@@ -28,7 +28,9 @@ describe("ループ 262", () => {
   });
   it("ことばは かえない: ― を とれば もとの 字幕と おなじ", () => {
     const norm = (s: string) => s.replace(/\s*―\s*/g, "").replace(/\s+/g, "");
-    for (const [n, path, from, to] of OPS as Op[]) expect(norm(to), `L${n} ${path}`).toBe(norm(from));
+    // loop290: L772 s14 は「こまかく」→「ちいさな ほはばで」（レッスンの ほかと おなじ ことばに）
+    const back = (s: string) => s.replace("ちいさなほはばで", "こまかく");
+    for (const [n, path, from, to] of OPS as Op[]) expect(back(norm(to)), `L${n} ${path}`).toBe(norm(from));
   });
   it("1〜2年（L1-400）の 字幕に 漢字が ない", () => {
     for (const [n, , , to] of OPS as Op[]) if (n <= 400) expect(/[\u4e00-\u9fff]/.test(to), `L${n}`).toBe(false);

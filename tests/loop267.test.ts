@@ -36,7 +36,7 @@ describe("ループ 267", () => {
   });
   it("れい: L63 s1・L472 s1・L333 s8", () => {
     expect(seg(63, 1).subtitleJa).toContain("たとえば「これが わたしの なまえカード。」");
-    expect(seg(472, 1).subtitleJa).toContain("たとえば「どのくらい とまったの？ ― みっかかん。」");
+    expect(seg(472, 1).subtitleJa).toContain("たとえば「どのくらい いたの？ ― 3日かん。」"); // loop290: レッスンの ほかと おなじ ことばに
     expect(seg(333, 8).subtitleJa).toContain("きかれた ことばで こたえるよ。 たとえば「うん、そうだよ。かれは せが たかいよ。」");
   });
 });
