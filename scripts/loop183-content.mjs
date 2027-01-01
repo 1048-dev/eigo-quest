@@ -184,7 +184,7 @@ export const OPS_GRADE4 = [
   [774,"teacher.segments.18.slide.items",null,["The princess opened the gate."]],
   [775,"teacher.segments.18.say",null,"It's A! Thank you! You were great, too. Say thanks, then praise them back. You're a star!"],
   [775,"teacher.segments.18.subtitleEn",null,"It's A! Thank you! You were great, too. Say thanks, then praise them back. You're a star!"],
-  [775,"teacher.segments.18.subtitleJa",null,"こたえは A！「ありがとう！ あなたも すごかったよ。」 ありがとうと いって、あいても ほめかえそう。あなたは スター！"],
+  [775,"teacher.segments.18.subtitleJa",null,"こたえは A！「ありがとう！ きみも すてき だったよ。」 ありがとうと いって、あいても ほめかえそう。あなたは スター！"],
   [775,"teacher.segments.18.slide.items",null,["Thank you! You were great, too."]],
   [776,"teacher.segments.18.say",null,"It's A! Next time, we should speak more slowly. Like a turtle. Smart thinking!"],
   [776,"teacher.segments.18.subtitleEn",null,"It's A! Next time, we should speak more slowly. Like a turtle. Smart thinking!"],
