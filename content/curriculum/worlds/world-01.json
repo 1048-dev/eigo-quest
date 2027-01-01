@@ -2714,7 +2714,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "さいごは See you, Riko! Bye-bye! で おわかれ。あいさつ、なまえ、きもち、おわかれ。ぜんぶ つながると、ちゃんとした かいわに なるね。キコちゃんなら、こう いうよ。Hello. I'm Kiko. I'm happy.",
-            "subtitleJa": "「またね、リコ！」「バイバイ！」 あいさつ・なまえ・きもち・おわかれが つながったね。",
+            "subtitleJa": "「またね、リコ！」「バイバイ！」 あいさつ・なまえ・きもち・おわかれが つながったね。 キコちゃんなら「こんにちは。キコです。うれしいな。」 きょうの ぶん「げんき？ ― げんきだよ。」",
             "subtitleEn": "See you, Riko! / Bye-bye! / Hello. I'm Kiko. I'm happy.",
             "gesture": "nod",
             "slide": {
@@ -2900,7 +2900,8 @@
               ],
               "emoji": "🎤"
             },
-            "pauseMs": 5000
+            "pauseMs": 5000,
+            "ownAnswer": true
           },
           {
             "kind": "repeat",
