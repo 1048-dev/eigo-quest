@@ -36,7 +36,7 @@ export const OPS_LEFTOVER = [
   [455,"teacher.segments.19.subtitleJa","こたえは B、weren't！","こたえは B！「くらかったけど、わたしたちは こわく なかった。」"],
   [501,"teacher.segments.19.say","It's B! Long ago is the past","It's B! Long ago, people saw pictures in the stars. Long ago is the past"],
   [501,"teacher.segments.19.subtitleEn","It's B! Long ago is the past","It's B! Long ago, people saw pictures in the stars. Long ago is the past"],
-  [501,"teacher.segments.19.subtitleJa","こたえは B！ long ago","こたえは B！「むかしの ひとは、ほしぞらに えを みたんだ。」 long ago"],
+  [501,"teacher.segments.19.subtitleJa","こたえは B！ long ago","こたえは B！「むかし、ひとびとは ほしの なかに えを みました。」 long ago"],
   [539,"teacher.segments.18.say","It's B! As blue as","It's B! The lake is as blue as the sky. As blue as"],
   [539,"teacher.segments.18.subtitleEn","It's B! As blue as","It's B! The lake is as blue as the sky. As blue as"],
   [539,"teacher.segments.18.subtitleJa","こたえは B！ as blue as","こたえは B！「みずうみは そらと おなじくらい あおい。」 as blue as"],

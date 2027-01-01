@@ -37,7 +37,7 @@ const SE = (n, i, from, to) => [n, `teacher.segments.${i}.subtitleEn`, from, to]
 export const OPS = [
   // 1. 3年の こたえ: 先生が こたえの 文を いう（L401〜507 の 31・声 あり。L474 は say に 日本語が まざって いた）
   ...A(401, 19, "It's B! There are carrots. Lots of carrots, so we say are. Did you get it, soup detective?", "こたえは B！「にんじんが あります。」 たくさん あるから are。あたったかな、スープ たんていさん？", ["There are carrots."]),
-  ...A(402, 19, "It's A! First, cut the carrots. The action word comes right after First. You're a super chef!", "こたえは A！「まず、にんじんを きります。」 First の すぐ あとに うごきの ことば。スーパー シェフだね！", ["First, cut the carrots."]),
+  ...A(402, 19, "It's A! First, cut the carrots. The action word comes right after First. You're a super chef!", "こたえは A！「さいしょに、にんじんを きります。」 First の すぐ あとに うごきの ことば。スーパー シェフだね！", ["First, cut the carrots."]),
   ...A(408, 19, "It's A! Does this cake have eggs in it? Asking is smart and safe. Great job!", "こたえは A！「この ケーキに たまごは 入って いますか？」 きくのは かしこくて あんぜん。よく できました！", ["Does this cake have eggs in it?"]),
   ...A(411, 18, "It's B! People in Italy eat a lot of pasta. People means many, so eat has no S. You're a world food expert!", "こたえは B！「イタリアの 人は パスタを たくさん たべます。」 people は おおぜい だから、eat に s は つかないよ。せかいの たべもの はかせ だね！", ["People in Italy eat a lot of pasta."]),
   ...A(414, 19, "It's B! Rice gives you energy. We don't count rice, so gives. A gold star and a big piece of broccoli for you!", "こたえは B！「ごはんは げんきの もとに なります。」 かぞえない ことば だから gives。きんの ほしと おおきな ブロッコリーを プレゼント！", ["Rice gives you energy."]),
