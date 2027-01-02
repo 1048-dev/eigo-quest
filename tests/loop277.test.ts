@@ -45,7 +45,7 @@ describe("ループ 277", () => {
     expect(lesson(688).teacher.segments[20].subtitleJa).toContain("「まだ たしかとは いえない。」「もう いちど ためす ひつようが ある。」");
     expect(lesson(826).teacher.segments[20].subtitleJa).toContain("うん、はっきり きこえるよ！");
     expect(lesson(1126).teacher.segments[16].subtitleJa).toContain("きょうの 文「早く 出た ほうが よくない？」");
-    expect(lesson(456).teacher.segments[1].subtitleJa).toContain("あたたかい ミルクを のんだよ。");
+    expect(lesson(456).teacher.segments[1].subtitleJa).toContain("あたたかい ミルクを のみました。");
   });
 
   it("スクリプトは 字幕 と ボードだけ（声 0）", () => {

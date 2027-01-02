@@ -32,7 +32,7 @@ describe("ループ 294", () => {
   it("ことばは レッスンの ほかと おなじ", () => {
     for (const si of [8, 20]) expect(sub(339, si), `s${si}`).toContain("「びじゅつが すき。」");
     expect(sub(332, 20)).toContain("「かれらは わたしの クラスメートです。」");
-    expect(sub(332, 8)).toContain("「かれは わたしの ともだち。」");
+    expect(sub(332, 8)).toContain("「かれは わたしの ともだちです。」");
     expect(sub(223, 20)).toContain("「7がつに たなばたが あります。」");
     expect(sub(399, 1)).toContain("「よい いちにちを！」");
     expect(sub(312, 6)).toContain("ビリモ「パンが すきだから！」");

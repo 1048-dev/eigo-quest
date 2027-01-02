@@ -10190,3 +10190,33 @@ owner-notes: あたらしい もの なし（さいごは 12/25・git fetch で 
 
 ### ほか
 - サーバー: たてて いない（vitest・tsc だけ）。
+
+## 改善ループ 341（2027-01-02）— 2 しゅうめ ランダム 22 レッスン → 字幕 39 op ＋ ロールプレイ 日本語 22 op（声 0）→ ディスク 不足で check:all・デプロイ しない（本番 = ループ 262 の まま）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・git fetch で たしかめた）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 0.09 GB → check:all と デプロイは しない。
+
+### QA と 上位 10（BACKLOG の ループ 341）
+- 2 しゅうめ ランダム（`.tmp/qa341/pick.mjs`・種 20270343・ループ 300〜340 の notes に ない もの・プール 240）22 レッスン → サブエージェント 2 つ 前景（`.tmp/qa341a|b/notes.md`・約 2〜3 分）→ 39 op ＋ ロールプレイ 22 op・声が いる もの 1（L456 ロールプレイ リコ And I drank hot milk. ↔ レッスンでは ハル・のこす）。L24／L50／L392／L605／L706／L1161／L1166 は なおす もの なし。
+
+### なおした こと（声 0・字幕 ＋ ロールプレイ 日本語）
+- はなす 人の なまえ・声が よむ 英語の 日本語: L146 s7／s8・L1066 s8・L1020 s1。L146 s19 クイズの 字幕を 声と おなじに。
+- きょうの 文・字幕を レッスンの ことばに: L146 s9／s21・L262 s8／s20・L304 s20・L332 s8・L364 s8／s20・L418 s20・L456 s1／s6／s20・L578 s20・L638・L659 s1／s20・L668 s1／s8／s19／s20・L992 s20・L1020 s19・L1066（深海・s1／s15〜s20）・L1089。
+- ロールプレイ 日本語 22: L304（ワールド 11）・L418（14）・L638／L659（22）・L668（23）・L992／L1020（34）・L1089（37）→ `roleplay-merge` 6 ワールド。
+- もとの ループ 183／265／266／267／269 の op は `.tmp/qa341/oldfix.mjs` で（git diff で from は かわって いない）。dryall の エラー 3（loop264 L1066 s17・loop277 L456 s1・loop294 L332 s8）と dry 1（loop265 L1066 s8）は `.tmp/qa341/fix3.mjs` ほか 手で（op の to を 今の 文の 一部に）。160〜341 の スクリプト どれも dry 0（`.tmp/qa300/dryall.mjs`）。ふるい テストの ピン 3（loop264 は op の to が from で はじまる・loop277 L456 s1・loop294 L332 s8）を 今の 文に。
+- あたらしい 漢字 0（`.tmp/qa341/kanji.mts`）。scripts/loop341-content.mjs（2かい うごかして 2かいめ 0）・tests/loop341.test.ts（3）。
+
+### たしかめた こと
+- tsc PASS（--incremental false）・vitest 4 shard（.tmp/qa341/verify.mjs）456 ファイル・6,666 テスト（さいしょ ふるい ピン 3 FAIL → なおして その 4 ファイル 19 テスト PASS）
+- **check:all・デプロイ・verify:prod は していない**（ディスク 約 0.09 GB < 1.5 GB）。**本番 = ループ 262 の まま**（ループ 263〜341 の なおしは コミット 済み）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- **つぎの ループの はじめ**: あきが 1.5 GB いじょう あるか みる。あれば ループ 263〜341 を check:all（build から）→ デプロイ → verify:prod。
+- 2 しゅうめ つづき: node `.tmp/cp342.mjs` で qa341 → qa342 に コピー（cp342 は N だけの 汎用・種 20270344・正規表現も N から つくる・プール のこり 約 218）。L28 s18 z の ブーン（声）・L1175 s7 2 かい よむ（声）・L1072 −2°C（声）・L654／L835 Think!（声）・L694 s20／L816 s20（声）・L1198・L954 s7（声）・L119 s17（声）・L1136 s17 ownAnswer・L186 ロールプレイ リコ July（声）・L669 s7 こたえの あとに しつもん（声）・L999 s15 黒板 2 かい（声）・L419 s18 クイズ 黒板（声）・L16 ロールプレイ キコ dogs／cats（声）・L456 ロールプレイ リコ hot milk（声）は のこす。
+- テンプレート: `.tmp/qa341/{pick,setup,ed,mk,oldfix,merge,kanji,verify,body,fixdocs,docs}.mjs` ＋ `.tmp/cp342.mjs`（t.mjs は ふるい → tests/loop341.test.ts を コピーして 手で）。コピー のあと setup.mjs の レッスン リスト、ed.mjs（mk の あたま・merge の ワールド・kanji の レッスン リスト）を 手で、dryall の dry 1 は 手で、docs.mjs は 書きなおす（docs.mjs の 数・アンカー「ループ 342（」と body.mjs を 書きなおす）。**mk の あと 2 かい うごかして 2 かいめ 0**・**oldfix は 1 かいだけ（その あと git diff で from が かわって いないか みる）**・dryall の 「dry: 1」や エラーは 手で（その スクリプトを --dry で うごかして op の to を 今の 文に ある 部分に する）。
+- QA の プロンプト: 「.tmp/qa342-rules.md を ぜんぶ よむ・フォルダ .tmp/qa342a・11 レッスン・ops.mjs／skipped-ops.mjs／notes.md・check.mjs で OK」を 前景で 2 つ。
+
+### ほか
+- サーバー: たてて いない（vitest・tsc だけ）。
