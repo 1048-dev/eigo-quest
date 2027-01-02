@@ -439,8 +439,8 @@ export const WORLD_34: LessonRolePlay[] = [
 
   L(1009, "haru", [
     T("Let's pretend I'm Mr. Lee, and you're Ms. Emma. Oh, you look worried. What's wrong?", "ぼくは リーさんで、きみは エマせんせいって ことに しよう。あれ、しんぱい そうな かお ですね。どう しましたか？", [
-      ["Excuse me, Mr. Lee. I lost my passport. What should I do?", "すみません、リーさん。パスポートを なくしました。どう したら いいですか？", "Don't worry. We'll find it together.", "しんぱい いりませんよ。いっしょに さがしましょう。"],
-      ["I lost my passport. What should I do?", "パスポートを なくしました。どう したら いいですか？", "Oh no! Don't worry. I'll help you.", "それは たいへん！ しんぱい いりません。おてつだい しますね。"],
+      ["Excuse me, Mr. Lee. I lost my passport. What should I do?", "すみません、リーさん。パスポートを なくしました。どう すれば いいですか？", "Don't worry. We'll find it together.", "しんぱい いりませんよ。いっしょに さがしましょう。"],
+      ["I lost my passport. What should I do?", "パスポートを なくしました。どう すれば いいですか？", "Oh no! Don't worry. I'll help you.", "それは たいへん！ しんぱい いりません。おてつだい しますね。"],
     ]),
     T("First, did you check your bags?", "まず、かばんは しらべましたか？", [
       ["No, not yet. Let's stay calm and check our bags.", "いいえ、まだ です。おちついて、かばんを しらべましょう。", "Good idea. Take your time.", "いい かんがえ です。ゆっくりで いいですよ。"],
@@ -451,8 +451,8 @@ export const WORLD_34: LessonRolePlay[] = [
       ["I think it was at the airport.", "くうこう だったと おもいます。", "At the airport. Maybe they have it!", "くうこう ですね。むこうに あるかも しれません！"],
     ]),
     T("What would you like me to do?", "わたしは なにを しましょうか？", [
-      ["Could you call the airport for us, please?", "くうこうに でんわして もらえますか？", "Certainly. Let me call now.", "かしこまりました。いま でんわ しますね。"],
-      ["Could you call the Baggage Service desk for us, please?", "てにもつ サービスの まどぐちに でんわして もらえますか？", "Certainly. I'll call them right now.", "かしこまりました。すぐ でんわ しますね。"],
+      ["Could you call the airport for us, please?", "くうこうに でんわして いただけますか？", "Certainly. Let me call now.", "かしこまりました。いま でんわ しますね。"],
+      ["Could you call the Baggage Service desk for us, please?", "てにもつ サービスの まどぐちに でんわして いただけますか？", "Certainly. I'll call them right now.", "かしこまりました。すぐ でんわ しますね。"],
     ]),
     T("Now let's switch! You're Mr. Lee, and I'm the guest. My passport is lost. Please call the airport for me!", "こんどは こうたい！ きみが リーさんで、ぼくが おきゃくさん。パスポートが ないんです。くうこうに でんわして ください！", [
       ["Certainly. Let me call them now.", "かしこまりました。いま でんわ しますね。", "Thank you so much!", "ほんとうに ありがとう！"],

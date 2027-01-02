@@ -351,10 +351,10 @@ export const WORLD_37: LessonRolePlay[] = [
   ], ["Thank you for telling my story so well!", "わたしの おはなしを じょうずに かたって くれて ありがとう！"]),
 
   L(1095, "kiko", [
-    T("Let's pretend I'm Saffron. Welcome back, little travelers! If you had three wishes, what would you ask for?", "わたしは サフランって ことに しよう。おかえり、ちいさな りょこうしゃたち！ もし ねがいが 3つ かなうと したら、なにを ねがう？", [
-      ["If I had three wishes, I would ask for a flying bike, a library in my room and a sunny day for everyone.", "もし ねがいが 3つ かなうなら、そらとぶ じてんしゃと、じぶんの へやの としょかんと、みんなの ための はれの ひを ねがうよ。", "What wonderful wishes!", "なんて すてきな ねがいなの！"],
-      ["If I had three wishes, I would ask for a puppy, a big cake and a rainbow every day.", "もし ねがいが 3つ かなうなら、こいぬと、おおきな ケーキと、まいにちの にじを ねがうよ。", "A puppy, a cake and a rainbow! How fun!", "こいぬに ケーキに にじ！ たのしそう！"],
-      ["If I had three wishes, I would ask for 〇〇.", "もし ねがいが 3つ かなうなら、〇〇 を ねがうよ。", "Lovely wishes, little one!", "すてきな ねがいね！"],
+    T("Let's pretend I'm Saffron. Welcome back, little travelers! If you had three wishes, what would you ask for?", "わたしは サフランって ことに しよう。おかえり、ちいさな りょこうしゃたち！ もし ねがいが 3つ あったら、なにを ねがう？", [
+      ["If I had three wishes, I would ask for a flying bike, a library in my room and a sunny day for everyone.", "もし ねがいが 3つ あったら、そらとぶ じてんしゃと、じぶんの へやの としょかんと、みんなの ための はれの ひを ねがうよ。", "What wonderful wishes!", "なんて すてきな ねがいなの！"],
+      ["If I had three wishes, I would ask for a puppy, a big cake and a rainbow every day.", "もし ねがいが 3つ あったら、こいぬと、おおきな ケーキと、まいにちの にじを ねがうよ。", "A puppy, a cake and a rainbow! How fun!", "こいぬに ケーキに にじ！ たのしそう！"],
+      ["If I had three wishes, I would ask for 〇〇.", "もし ねがいが 3つ あったら、〇〇 を ねがうよ。", "Lovely wishes, little one!", "すてきな ねがいね！"],
     ]),
     T("Now let's switch! You're Saffron, and I'm a traveler. Here's my wish list. A flying bike, a library in my room and a sunny day for everyone!", "こんどは こうたい！ きみが サフランで、わたしが りょこうしゃ。これが わたしの ねがいの リスト。そらとぶ じてんしゃ、じぶんの へやの としょかん、そして みんなの ための はれの ひ！", [
       ["Which wish helps other people?", "どの ねがいが ほかの ひとを たすけるの？", "Good question! Let me look at my list again.", "いい しつもんね！ もう いちど リストを みて みるわ。"],

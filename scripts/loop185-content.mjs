@@ -112,7 +112,7 @@ export const OPS_LEFTOVER = [
   [1008,"teacher.segments.18.subtitleJa","こたえは A！ instead","こたえは A！「かわりに ちがう スープを もらえますか？」 instead"],
   [1038,"teacher.segments.19.say","It's B! Both sides","It's B! A garden and a small playground. Both sides"],
   [1038,"teacher.segments.19.subtitleEn","It's B! Both sides","It's B! A garden and a small playground. Both sides"],
-  [1038,"teacher.segments.19.subtitleJa","こたえは B！ どちらも","こたえは B！ 花だんと 小さな あそびば。どちらも"],
+  [1038,"teacher.segments.19.subtitleJa","こたえは B！ どちらも","こたえは B！ 花だんと 小さな あそび場。どちらも"],
   [1054,"teacher.segments.19.say","It's A! Big eyes","It's A! To catch tiny bits of light. Big eyes"],
   [1054,"teacher.segments.19.subtitleEn","It's A! Big eyes","It's A! To catch tiny bits of light. Big eyes"],
   [1054,"teacher.segments.19.subtitleJa","こたえは A！ 大きな","こたえは A！ 小さな ひかりを とらえる ため。大きな"],

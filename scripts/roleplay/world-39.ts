@@ -390,20 +390,20 @@ export const WORLD_39: LessonRolePlay[] = [
 
   L(1156, "birimo", [
     T("Let's pretend I'm Sam. Food waste is a big problem. Do you have a question for me?", "ぼくは サムって ことに しよう。たべものの むだは おおきな もんだい なんだ。ぼくに なにか しつもんは ある？", [
-      ["Yes. What can we do about it?", "うん。わたしたちに なにが できる？", "Good question! Let's think of solutions together.", "いい しつもん！ いっしょに かいけつさくを かんがえよう。"],
+      ["Yes. What can we do about it?", "うん。どう したら いい？", "Good question! Let's think of solutions together.", "いい しつもん！ いっしょに かいけつさくを かんがえよう。"],
       ["Yes. How much food is wasted?", "うん。どのくらいの たべものが むだに なって いるの？", "About one third! So we need solutions.", "およそ 3ぶんの 1！ だから かいけつさくが ひつよう なんだ。"],
     ]),
-    T("So, what can we do about food waste?", "それで、たべものの むだに ついて なにが できる？", [
+    T("So, what can we do about food waste?", "それで、たべものの むだは どう したら いい？", [
       ["We can share extra food with people who need it.", "あまった たべものを ひつような ひとと わけあえるよ。", "Yes! That's why I started my sharing fridge.", "そう！ だから ぼくは わけあい れいぞうこを はじめたんだ。"],
-      ["One solution is to share extra food.", "1つの かいけつさくは、あまった たべものを わけあう こと だよ。", "Great! Anyone can take food from my sharing fridge.", "いいね！ ぼくの わけあい れいぞうこからは だれでも たべものを もらえるよ。"],
+      ["One solution is to share extra food.", "1つの かいけつさくは、あまった たべものを わける こと だよ。", "Great! Anyone can take food from my sharing fridge.", "いいね！ ぼくの わけあい れいぞうこからは だれでも たべものを もらえるよ。"],
       ["We can take smaller servings.", "すくなめに とる ことが できるよ。", "Good idea! Less on the plate means less in the trash.", "いい かんがえ！ おさらの りょうが へれば、すてる りょうも へるね。"],
     ]),
-    T("My sharing fridge is at the community center. But some people have a worry. What if the food goes bad?", "ぼくの わけあい れいぞうこは こうみんかんに あるんだ。でも しんぱいして いる ひとも いるよ。たべものが わるく なったら どう する？", [
+    T("My sharing fridge is at the community center. But some people have a worry. What if the food goes bad?", "ぼくの わけあい れいぞうこは こうみんかんに あるんだ。でも しんぱいして いる ひとも いるよ。たべものが いたんだら どう するの？", [
       ["Grown-ups can check it every day.", "おとなが まいにち チェック できるよ。", "That's what we do! It keeps everyone safe.", "ぼくたちも そう して いるよ！ それで みんな あんしん なんだ。"],
       ["We can write the date on all the food.", "ぜんぶの たべものに ひづけを かけば いいよ。", "Good idea! Then everyone knows how old it is.", "いい かんがえ！ それなら いつの ものか みんな わかるね。"],
     ]),
     T("Now let's pretend you're a visitor at my fridge. Do you have a worry?", "こんどは きみが ぼくの れいぞうこに きた おきゃくさんって ことに しよう。なにか しんぱいな ことは ある？", [
-      ["Yes. What if the food goes bad?", "うん。たべものが わるく なったら どう するの？", "Don't worry! Grown-ups look at the food every morning.", "だいじょうぶ！ まいあさ おとなが たべものを みて いるよ。"],
+      ["Yes. What if the food goes bad?", "うん。たべものが いたんだら どう するの？", "Don't worry! Grown-ups look at the food every morning.", "だいじょうぶ！ まいあさ おとなが たべものを みて いるよ。"],
       ["Yes. What if someone takes too much?", "うん。だれかが とりすぎたら どう するの？", "Take what you need, and leave some for others. That's our rule!", "ひつような ぶんだけ とって、ほかの ひとの ぶんを のこす。それが ルール なんだ！"],
     ]),
     T("Great questions! So, what's your idea for our school?", "いい しつもん だったね！ それで、がっこうの ための きみの アイデアは？", [

@@ -74,7 +74,7 @@ export const OPS = [
   // L1188 s1: first quote repeats a sentence the say already speaks (and words it differently from the subtitle just before)  owner: loop267:617
   [1188, "teacher.segments.1.subtitleJa", " きょうの 文「英語を つかって、せかいじゅうで ともだちを つくりたいな。」「英語を どんなふうに", " きょうの 文「英語を どんなふうに"],
   // L1188 s17: question and answer split over two 「」 (loop 299 shape)
-  [1188, "teacher.segments.17.subtitleJa", "「どんな しごとが したい？」「ほんやくかに なりたい。」", "「どんな しごとが したい？ ― ほんやくかに なりたい。」"],
+  [1188, "teacher.segments.17.subtitleJa", "「どんな しごとが したい？」「ほんやくかに なりたい。」", "「どんな しごとを したい？ ― ほんやくかに なりたいな。」"],
   // L1188 s18: えいご in kana vs 英語 in s15 and the rest of the lesson  owner: loop264:167
   [1188, "teacher.segments.18.subtitleJa", "「えいごを つかって せかいじゅうに 友だちを つくりたい。」", "「英語を つかって、せかいじゅうに 友だちを つくりたい。」"],
 ];
