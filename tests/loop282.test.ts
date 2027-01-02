@@ -16,7 +16,7 @@ const sub = (n: number, si: number) => lesson(n).teacher.segments[si].subtitleJa
 describe("ループ 282", () => {
   it("声で よむ 文に 字幕が ある", () => {
     expect(sub(297, 8)).toContain("「この チョコレートは どこから きた？」");
-    expect(sub(881, 6)).toContain("キコ「シェルさんを 見て。また とまって いるよ。」");
+    expect(sub(881, 6)).toContain("キコちゃん「シェルさんを 見て。また とまって いるよ。」");
   });
 
   it("ことばは レッスン・ワールドの ほかと おなじ", () => {
