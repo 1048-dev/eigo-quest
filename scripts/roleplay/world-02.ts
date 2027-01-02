@@ -411,15 +411,15 @@ export const WORLD_02: LessonRolePlay[] = [
 
   L(53, "haru", [
     T("Look! The light is red!", "みて！ しんごうが あか！", [
-      ["Stop!", "とまれ！", "OK! Let's wait.", "うん！ まとう。"],
-      ["Stop! It's red.", "とまれ！ あかだよ。", "Right! Wait, wait.", "そうだね！ まって、まって。"],
+      ["Stop!", "とまって！", "OK! Let's wait.", "うん！ まとう。"],
+      ["Stop! It's red.", "とまって！ あかだよ。", "Right! Wait, wait.", "そうだね！ まって、まって。"],
     ]),
     T("Now it's green! What do we do?", "みどりに なった！ どうする？", [
       ["Look left and right.", "ひだりと みぎを みて。", "Left... right... no cars!", "ひだり… みぎ… くるま、こない！"],
-      ["Go! It's green.", "すすめ！ みどりだよ。", "Wait! Look left and right first!", "まって！ さきに ひだりと みぎを みて！"],
+      ["Go! It's green.", "すすんで！ みどりだよ。", "Wait! Look left and right first!", "まって！ さきに ひだりと みぎを みて！"],
     ]),
     T("No cars! Can we go now?", "くるまは ないね！ もう いい？", [
-      ["Yes! Go!", "うん！ すすめ！", "Let's walk!", "あるこう！"],
+      ["Yes! Go!", "うん！ すすんで！", "Let's walk!", "あるこう！"],
       ["Yes! Let's walk.", "うん！ あるこう。", "OK! Hold my hand!", "うん！ てを つなごう！"],
     ]),
   ], ["We did it! Safe and sound!", "できた！ あんぜんに わたれたね！"]),

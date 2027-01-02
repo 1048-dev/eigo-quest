@@ -452,7 +452,7 @@ export const WORLD_10: LessonRolePlay[] = [
       ["I recommend the mountains. You can climb.", "やまが おすすめ。のぼれるよ。", "Wow! Good exercise!", "わあ！ いい うんどうに なるね！"],
     ]),
     T("Why do you recommend it?", "どうして おすすめなの？", [
-      ["It's fun for children.", "こどもに とって たのしいから。", "Great reason!", "いい りゆう！"],
+      ["It's fun for children.", "こどもが たのしめるから。", "Great reason!", "いい りゆう！"],
       ["Because it's big and fun!", "ひろくて たのしいから！", "Sounds great!", "よさそう！"],
       ["Because it's beautiful!", "きれいだから！", "Sounds pretty!", "きれいそう！"],
     ]),

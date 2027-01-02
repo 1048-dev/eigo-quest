@@ -583,7 +583,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["I went with my friends.", "ともだちと いったよ。", "How fun!", "たのしそう！"],
     ]),
     T("What else did you enjoy?", "ほかに なにを たのしんだ？", [
-      ["We enjoyed a barbecue.", "バーベキューを たのしんだよ。", "Barbecue! Yum!", "バーベキュー！ おいしそう！"],
+      ["We enjoyed a barbecue.", "わたしたちは バーベキューを たのしんだよ。", "Barbecue! Yum!", "バーベキュー！ おいしそう！"],
       ["I enjoyed reading books.", "ほんを よむのを たのしんだよ。", "Books are great!", "ほんって いいよね！"],
       ["I enjoyed camping.", "キャンプを たのしんだよ。", "Camping under the stars!", "ほしの したで キャンプ！"],
     ]),

@@ -622,22 +622,22 @@ export const WORLD_17: LessonRolePlay[] = [
   ], ["What a great Future Fair!", "すてきな みらい フェア だったね！"]),
 
   L(506, "haru", [
-    T("Let's play bingo! I'll ask first. What are you going to eat tonight?", "ビンゴを しよう！ ぼくから きくね。こんや なにを たべるの？", [
-      ["I'm going to eat curry and rice.", "カレーライスを たべるよ。", "Curry! I'll mark this box!", "カレー！ この ますに しるしを つけるね！"],
-      ["I'm going to eat pizza.", "ピザを たべるよ。", "Pizza! Yum! That's on my card!", "ピザ！ おいしそう！ ぼくの カードに あるよ！"],
-      ["I'm going to eat 〇〇.", "〇〇 を たべるよ。", "Yum! Let me check my card!", "おいしそう！ カードを みて みるね！"],
+    T("Let's play bingo! I'll ask first. What are you going to eat tonight?", "ビンゴを しよう！ ぼくから きくね。こんや なにを たべる よてい？", [
+      ["I'm going to eat curry and rice.", "カレーライスを たべる よていだよ。", "Curry! I'll mark this box!", "カレー！ この ますに しるしを つけるね！"],
+      ["I'm going to eat pizza.", "ピザを たべる よていだよ。", "Pizza! Yum! That's on my card!", "ピザ！ おいしそう！ ぼくの カードに あるよ！"],
+      ["I'm going to eat 〇〇.", "〇〇 を たべる よていだよ。", "Yum! Let me check my card!", "おいしそう！ カードを みて みるね！"],
     ]),
     T("Now you ask me! Look at your card!", "こんどは きみが きいて！ カードを みてね！", [
-      ["What are you going to do after dinner?", "ばんごはんの あと なにを するの？", "I'm going to watch the stars!", "ほしを みるよ！"],
+      ["What are you going to do after dinner?", "ばんごはんの あと なにを する よてい？", "I'm going to watch the stars!", "ほしを みる よてい！"],
       ["Are you going to take a bath tonight?", "こんや おふろに はいる？", "Yes, I am! A nice warm bath!", "うん、はいるよ！ あたたかい おふろ！"],
     ]),
     T("Are you going to watch TV tonight?", "こんや テレビを みる？", [
       ["Yes, I am.", "うん、みるよ。", "OK! I'll mark it!", "よし！ しるしを つけるね！"],
-      ["No, I'm not. I'm going to read.", "ううん、みない。ほんを よむよ。", "Reading! That's on my card, too!", "どくしょ！ それも カードに ある！"],
+      ["No, I'm not. I'm going to read.", "ううん、みない。ほんを よむ よていだよ。", "Reading! That's on my card, too!", "どくしょ！ それも カードに ある！"],
     ]),
     T("Now ask me one more!", "もう 1つ きいて！", [
-      ["Are you going to go to bed early?", "はやく ねる？", "No, I'm not! I'm going to look at the moon!", "ううん、ねない！ つきを みるんだ！"],
-      ["What are you going to do tomorrow?", "あしたは なにを するの？", "I'm going to go hiking!", "ハイキングに いくよ！"],
+      ["Are you going to go to bed early?", "はやく ねる？", "No, I'm not! I'm going to look at the moon!", "ううん、ねない！ つきを みる よていだよ！"],
+      ["What are you going to do tomorrow?", "あしたは なにを する よてい？", "I'm going to go hiking!", "ハイキングに いく よていだよ！"],
     ]),
     T("Look at your card! Do you have a line?", "カードを みて！ 1れつ そろった？", [
       ["Yes! Bingo!", "うん！ ビンゴ！", "Wow, you got a line!", "すごい！ 1れつ そろったね！"],

@@ -282,7 +282,7 @@ export const WORLD_08: LessonRolePlay[] = [
     T("Let's make a poster! I want to visit Japan. What can I do there?", "ポスターを つくろう！ ぼく、にほんに いきたいな。にほんでは なにが できる？", [
       ["You can see Mount Fuji.", "ふじさんが みられるよ。", "Mount Fuji! Let's draw it!", "ふじさん！ かこう！"],
       ["You can eat ramen.", "ラーメンが たべられるよ。", "Ramen! Yum, yum!", "ラーメン！ おいしそう！"],
-      ["You can visit old temples.", "ふるい おてらに いけるよ。", "Old temples! Cool!", "ふるい おてら！ すてき！"],
+      ["You can visit old temples.", "ふるい おてらを たずねられるよ。", "Old temples! Cool!", "ふるい おてら！ すてき！"],
     ]),
     T("What can I eat in Japan?", "にほんでは なにが たべられる？", [
       ["You can eat sushi.", "すしが たべられるよ。", "Sushi! I'll draw a big one!", "すし！ おおきく かくね！"],

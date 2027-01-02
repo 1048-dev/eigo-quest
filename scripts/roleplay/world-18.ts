@@ -178,7 +178,7 @@ export const WORLD_18: LessonRolePlay[] = [
   L(518, "riko", [
     T("Look at all this fruit! Which do you like better, apples or oranges?", "くだものが いっぱい！ りんごと オレンジ、どっちが すき？", [
       ["I like apples better than oranges.", "オレンジより りんごの ほうが すき。", "Me too! Apples are crunchy!", "わたしも！ りんごは シャキシャキ！"],
-      ["I like oranges better. They're juicy!", "オレンジの ほうが すき。みずみずしいもん！", "Juicy oranges are so good!", "みずみずしい オレンジ、おいしいよね！"],
+      ["I like oranges better. They're juicy!", "オレンジの ほうが すき。ジューシーだもん！", "Juicy oranges are so good!", "ジューシーな オレンジ、おいしいよね！"],
     ]),
     T("There are grapes and peaches, too. Which fruit do you like the best?", "ぶどうと ももも あるよ。どの くだものが いちばん すき？", [
       ["I like peaches the best!", "ももが いちばん すき！", "Peaches! So soft and sweet!", "もも！ やわらかくて あまいよね！"],

@@ -12,7 +12,7 @@ const RP = (n) => `scripts/roleplay/world-${String(n).padStart(2, "0")}.ts`;
 export const RP_OPS = [
   [22,646,"\"Look at this picture. Kai is crying. Ask me about it!\"","\"Remember The Magic Stone? Kai is crying. Ask me about it!\""],
   [22,646,"\"この えを みて。カイが ないてるの。きいてみて！\"","\"『まほうの いし』、おぼえてる？ カイが ないてるの。きいてみて！\""],
-  [13,370,"T(\"Tell me about your dad! What does he do at home?\", \"パパの ことを おしえて！ いえで なにを する？\"","T(\"Tell me about a dad! Real or pretend is OK. What does he do at home?\", \"パパの ことを おしえて！ ほんとうでも ごっこでも いいよ。いえで なにを する？\""],
+  [13,370,"T(\"Tell me about your dad! What does he do at home?\", \"パパの ことを おしえて！ いえで なにを する？\"","T(\"Tell me about a dad! Real or pretend is OK. What does he do at home?\", \"おとうさんの ことを おしえて！ ほんとうでも ごっこでも いいよ。いえで なにを する？\""],
   [13,370,"T(\"Now tell me about your mom! What doesn't she like?\"","T(\"Now tell me about a mom! What doesn't she like?\""],
 ];
 
@@ -83,7 +83,7 @@ export const OPS_RANDOM = [
 /** あたらしい みかた: 子どもに ふさわしい か（家族の かたち・ほかの 国の たべもの） */
 export const OPS_KIND = [
   [370,"conversation.rolePlay.turns.1.partner.en","Tell me about your dad! What does he do at home?","Tell me about a dad! Real or pretend is OK. What does he do at home?"],
-  [370,"conversation.rolePlay.turns.1.partner.ja","パパの ことを おしえて！ いえで なにを する？","パパの ことを おしえて！ ほんとうでも ごっこでも いいよ。いえで なにを する？"],
+  [370,"conversation.rolePlay.turns.1.partner.ja","おとうさんの ことを おしえて！ いえで なにを する？","おとうさんの ことを おしえて！ ほんとうでも ごっこでも いいよ。いえで なにを する？"],
   [370,"conversation.rolePlay.turns.2.partner.en","Now tell me about your mom! What doesn't she like?","Now tell me about a mom! What doesn't she like?"],
   [281,"conversation.lines.3.en","They look funny and yummy!","They look crunchy and yummy!"],
   [281,"conversation.lines.3.ja","おもしろい かたちで おいしそう！","パリパリで おいしそう！"],

@@ -619,7 +619,7 @@ export const WORLD_14: LessonRolePlay[] = [
   ], ["Everyone wins! Your lunch box is great!", "みんな ゆうしょう！ きみの おべんとう、すてき！"]),
 
   L(416, "kiko", [
-    T("Welcome to the riddle contest! It's red and round. You eat it in summer. Guess!", "なぞなぞ コンテストへ ようこそ！ あかくて まるい。なつに たべるよ。あててみて！", [
+    T("Welcome to the riddle contest! It's red and round. You eat it in summer. Guess!", "なぞなぞたいかいへ ようこそ！ あかくて まるい。なつに たべるよ。あててみて！", [
       ["Is it a watermelon?", "すいか？", "No! A watermelon is green outside. It's a tomato!", "ちがう！ すいかの そとは みどりだよ。こたえは トマト！"],
       ["Is it a tomato?", "トマト？", "Yes! You got it!", "あたり！ よく わかったね！"],
       ["Is it a cherry?", "さくらんぼ？", "Almost! But it's bigger. It's a tomato!", "おしい！ もっと おおきいよ。こたえは トマト！"],
@@ -632,7 +632,7 @@ export const WORLD_14: LessonRolePlay[] = [
       ["It's yellow and sour. What is it?", "きいろくて すっぱい。なーんだ？", "I know! It's a lemon!", "わかった！ レモン！"],
       ["It's white and round. You eat it with soy sauce.", "しろくて まるい。おしょうゆで たべるよ。", "An egg! I know it!", "たまご！ わかったよ！"],
     ]),
-    T("Good one! One more! It's orange and long. Rabbits love it. Guess!", "いい なぞなぞ！ もう 1つ！ オレンジいろで ながい。ウサギが だいすき。あててみて！", [
+    T("Good one! One more! It's orange and long. Rabbits love it. Guess!", "いい なぞなぞ！ もう 1つ！ オレンジいろで ながい。うさぎが だいすき。あててみて！", [
       ["Is it a carrot?", "にんじん？", "Yes! Good guess!", "うん！ よく わかったね！"],
       ["It's a carrot!", "にんじんだ！", "Yes! You're so good!", "そう！ すごいね！"],
     ]),

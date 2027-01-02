@@ -334,7 +334,7 @@ export const OPS = [
   [349,"teacher.segments.20.subtitleJa","し してみてね。またね！","し してみてね。またね！ さいごに「がくえんさいは どうだった？」"],
   [363,"teacher.segments.20.subtitleJa","なし してね。ばいばい！","なし してね。ばいばい！ さいごに「ハルは うみが すき。」「リコは イルカが だいすき。」「わたしも うみが すき。」"],
   [364,"teacher.segments.8.subtitleJa","t?（みても いい？）」","t?（みても いい？）」 たとえば「かのじょは まいにち たびの ことを かきます。」「ハルも ノートを ほしがって います。」"],
-  [365,"teacher.segments.8.subtitleJa"," lighthouse！"," lighthouse！ たとえば「キコは さかなが すき。」「ハルは カメラを もって いるよ。」"],
+  [365,"teacher.segments.8.subtitleJa"," lighthouse!（まちには とうだいが あるよ）"," lighthouse!（まちには とうだいが あるよ） たとえば「キコは さかなが すき。」「ハルは カメラを もって いるよ。」"],
   [366,"teacher.segments.20.subtitleJa","なし してね。ばいばい！","なし してね。ばいばい！ さいごに「おにいちゃんは ギターを ひくよ。」"],
   [373,"teacher.segments.8.subtitleJa","arly!」と いおう。","arly!」と いおう。 たとえば「かのじょは あさ 4じに おきるよ。」"],
   [374,"teacher.segments.1.subtitleJa","udies に なるよ。","udies に なるよ。 きょうの ぶん「かれは ほうかごに なにを するの？」"],

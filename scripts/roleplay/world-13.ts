@@ -225,23 +225,23 @@ export const WORLD_13: LessonRolePlay[] = [
 
   L(370, "kiko", [
     T("Poster time! Who is on your poster?", "ポスターの じかん！ きみの ポスターには だれが いる？", [
-      ["This is my dad.", "これは わたしの パパ。", "He looks fun!", "たのしそうな ひと！"],
-      ["This is my mom.", "これは わたしの ママ。", "She has a nice smile!", "すてきな えがお！"],
+      ["This is my dad.", "これは わたしの おとうさん。", "He looks fun!", "たのしそうな ひと！"],
+      ["This is my mom.", "これは わたしの おかあさん。", "She has a nice smile!", "すてきな えがお！"],
       ["This is my 〇〇.", "これは わたしの 〇〇。", "Oh, nice!", "いいね！"],
     ]),
-    T("Tell me about a dad! Real or pretend is OK. What does he do at home?", "パパの ことを おしえて！ ほんとうでも ごっこでも いいよ。いえで なにを する？", [
+    T("Tell me about a dad! Real or pretend is OK. What does he do at home?", "おとうさんの ことを おしえて！ ほんとうでも ごっこでも いいよ。いえで なにを する？", [
       ["He cooks dinner.", "ばんごはんを つくるよ。", "Yum! I love dinner time!", "おいしそう！ ばんごはんの じかん だいすき！"],
       ["He cooks curry on Sundays.", "にちようびに カレーを つくるよ。", "Curry! My favorite!", "カレー！ だいすき！"],
-      ["He washes the dishes.", "おさらを あらうよ。", "What a nice dad!", "すてきな パパ！"],
+      ["He washes the dishes.", "おさらを あらうよ。", "What a nice dad!", "すてきな おとうさん！"],
     ]),
-    T("Now tell me about a mom! What doesn't she like?", "こんどは ママの ことを おしえて！ ママの にがてな ものは？", [
+    T("Now tell me about a mom! What doesn't she like?", "こんどは おかあさんの ことを おしえて！ おかあさんの にがてな ものは？", [
       ["She doesn't like tomatoes.", "トマトが すきじゃないの。", "Ha ha! Lots of kids don't!", "あはは！ こどもにも おおいよね！"],
       ["She doesn't like spiders.", "クモが すきじゃないの。", "Me neither! Spiders are scary!", "わたしも！ クモって こわい！"],
       ["She doesn't like rainy days.", "あめの ひが すきじゃないの。", "Oh, I see!", "そうなんだ！"],
     ]),
-    T("Does your dad cook every day?", "パパは まいにち りょうりを する？", [
+    T("Does your dad cook every day?", "おとうさんは まいにち りょうりを する？", [
       ["Yes, he does.", "うん、するよ。", "Wow! He's a great cook!", "わあ！ りょうりの めいじんだね！"],
-      ["No, he doesn't. Mom cooks, too.", "ううん、しないよ。ママも つくるよ。", "Oh, they take turns!", "そっか、こうたいで つくるんだね！"],
+      ["No, he doesn't. Mom cooks, too.", "ううん、しないよ。おかあさんも つくるよ。", "Oh, they take turns!", "そっか、こうたいで つくるんだね！"],
     ]),
     T("My poster is about my grandma! Now you ask me!", "わたしの ポスターは おばあちゃんの こと！ こんどは きみが きいてみて！", [
       ["What does she cook?", "おばあちゃんは なにを つくるの？", "She cooks fish soup. Yum!", "さかなの スープを つくるの。おいしいよ！"],
