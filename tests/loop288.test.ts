@@ -29,7 +29,7 @@ describe("ループ 288", () => {
     expect(sub(975, 20)).toContain("げんかんの そばに あります。");
     expect(sub(975, 20)).not.toContain("げんかの");
     expect(sub(1016, 20)).toContain("おしえて いただけますか？");
-    expect(sub(1079, 19)).toContain("「かんたんに いうと、");
+    expect(sub(1079, 19)).toContain("「つまり、"); // ループ 333: ロールプレイと そろえて つまり
     expect(lesson(933).conversation?.lines[5].ja).toContain("おくりものだよ！");
   });
 
