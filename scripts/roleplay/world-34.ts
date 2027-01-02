@@ -489,19 +489,19 @@ export const WORLD_34: LessonRolePlay[] = [
 
   L(1011, "kiko", [
     T("Let's pretend I'm a tourist in Clock Tower Square. What a beautiful day! Oh, do you need help?", "わたしは とけいだいの ひろばに いる かんこうきゃくって ことに しよう。いい おてんき！ あら、なにか おこまり？", [
-      ["Yes. Excuse me. Could you take our picture?", "はい。すみません。しゃしんを とって もらえますか？", "Sure! I'd love to.", "いいわよ！ よろこんで。"],
-      ["Yes, please! Excuse me. Could you take our picture with the Clock Tower?", "はい、おねがいします！ すみません。とけいだいと いっしょに しゃしんを とって もらえますか？", "Of course! The tower looks great today.", "もちろん！ きょうの とけいだいは とても すてきね。"],
+      ["Yes. Excuse me. Could you take our picture?", "はい。すみません。わたしたちの しゃしんを とって いただけますか？", "Sure! I'd love to.", "いいわよ！ よろこんで。"],
+      ["Yes, please! Excuse me. Could you take our picture with the Clock Tower?", "はい、おねがいします！ すみません。とけいだいと いっしょに わたしたちの しゃしんを とって いただけますか？", "Of course! The tower looks great today.", "もちろん！ きょうの とけいだいは とても すてきね。"],
     ]),
     T("Which button do I press?", "どの ボタンを おせば いいの？", [
-      ["Just press this button, please.", "この ボタンを おす だけ です。", "OK! Everyone, say cheese! Click!", "わかった！ みんな、はい チーズ！ カシャ！"],
-      ["Just press this button, please. It's the big one.", "この ボタンを おす だけ です。おおきい ボタン です。", "The big one. Got it! Say cheese! Click!", "おおきい ボタンね。わかった！ はい チーズ！ カシャ！"],
+      ["Just press this button, please.", "この ボタンを おして ください。", "OK! Everyone, say cheese! Click!", "わかった！ みんな、はい チーズ！ カシャ！"],
+      ["Just press this button, please. It's the big one.", "この ボタンを おして ください。おおきい ボタン です。", "The big one. Got it! Say cheese! Click!", "おおきい ボタンね。わかった！ はい チーズ！ カシャ！"],
     ]),
     T("Here's your camera. How does it look?", "はい、カメラ。どう かしら？", [
-      ["Thank you so much! Could you take one more, please?", "ほんとうに ありがとう！ もう 1まい とって もらえますか？", "Of course! Say cheese! Click!", "もちろん！ はい チーズ！ カシャ！"],
+      ["Thank you so much! Could you take one more, please?", "ありがとう ございます！ もう 1まい おねがい できますか？", "Of course! Say cheese! Click!", "もちろん！ はい チーズ！ カシャ！"],
       ["It looks great! Thank you so much!", "すごく いい かんじ！ ほんとうに ありがとう！", "You're welcome! You all look so happy.", "どういたしまして！ みんな とても たのしそう。"],
     ]),
-    T("Now let's switch! You take the picture, and I'm the traveler. Excuse me. Could you take our picture?", "こんどは こうたい！ きみが しゃしんを とる 人で、わたしが りょこうしゃ。すみません。しゃしんを とって もらえますか？", [
-      ["Sure. Which button do I press?", "いいですよ。どの ボタンを おせば いいですか？", "Just press this button, please.", "この ボタンを おす だけ です。"],
+    T("Now let's switch! You take the picture, and I'm the traveler. Excuse me. Could you take our picture?", "こんどは こうたい！ きみが しゃしんを とる 人で、わたしが りょこうしゃ。すみません。わたしたちの しゃしんを とって いただけますか？", [
+      ["Sure. Which button do I press?", "いいですよ。どの ボタンを おせば いいですか？", "Just press this button, please.", "この ボタンを おして ください。"],
       ["Sure! Which button do I press? This one?", "いいですよ！ どの ボタンを おせば いいですか？ これ？", "Yes, that one. Thank you!", "はい、それ です。ありがとう！"],
     ]),
     T("Ready? We're all smiling!", "じゅんび できた？ みんな にっこり してるよ！", [
@@ -610,8 +610,8 @@ export const WORLD_34: LessonRolePlay[] = [
 
   L(1016, "birimo", [
     T("Let's pretend I'm Mr. Lee at the front desk. Ding! A new email! Can you read it to me?", "ぼくは フロントの リーさんって ことに しよう。ピロン！ あたらしい メールだ！ よんで くれる？", [
-      ["Sure! Dear Front Desk, I'm writing to ask about the airport bus.", "いいよ！ フロントの みなさまへ。くうこうバスに ついて おききしたくて メールを かいて います。", "The airport bus. I see!", "くうこうバス ですね。なるほど！"],
-      ["OK! Dear Mr. Lee, I'm writing to ask about the airport bus.", "うん！ リーさまへ。くうこうバスに ついて おききしたくて メールを かいて います。", "Oh, it's for me! The airport bus. I see.", "あっ、ぼくあて だね！ くうこうバス ですね。なるほど。"],
+      ["Sure! Dear Front Desk, I'm writing to ask about the airport bus.", "いいよ！ フロントの みなさまへ。くうこうバスに ついて おたずね したくて メールを かいて います。", "The airport bus. I see!", "くうこうバス ですね。なるほど！"],
+      ["OK! Dear Mr. Lee, I'm writing to ask about the airport bus.", "うん！ リーさまへ。くうこうバスに ついて おたずね したくて メールを かいて います。", "Oh, it's for me! The airport bus. I see.", "あっ、ぼくあて だね！ くうこうバス ですね。なるほど。"],
     ]),
     T("What would you like to know about the bus?", "バスの なにが しりたい ですか？", [
       ["Could you tell me what time the bus leaves?", "バスが なんじに でるか おしえて いただけますか？", "Good question! Let me check the schedule.", "いい しつもん！ じこくひょうを みて みますね。"],

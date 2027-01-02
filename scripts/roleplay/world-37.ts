@@ -691,7 +691,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["The Hearth Room, because Granny Willa made me feel brave.", "だんろの へや。ウィラおばあさんが ゆうきを くれたから。", "Granny Willa is so kind. Her stories are the best!", "ウィラおばあさんは やさしいよね。おはなしも さいこう！"],
     ]),
     T("Granny Willa asked me to ask you something. If you could be anything at all, what would you be?", "ウィラおばあさんに たのまれた しつもんが あるんだ。もし なんにでも なれるなら、なにに なる？", [
-      ["If I were a storyteller, I would tell stories as bright as the stars.", "もし わたしが かたりて だったら、ほしの ように かがやく おはなしを かたるよ。", "That's beautiful!", "すてきだね！"],
+      ["If I were a storyteller, I would tell stories as bright as the stars.", "もし わたしが かたりべ だったら、ほしの ように かがやく おはなしを かたるよ。", "That's beautiful!", "すてきだね！"],
       ["If I were a dragon, I would fly over the whole labyrinth.", "もし わたしが りゅう だったら、めいきゅうの うえを ぜんぶ とんで まわるよ。", "Wow! You could see every path!", "わあ！ ぜんぶの みちが みえるね！"],
     ]),
     T("Why would you do that?", "どうして そう するの？", [

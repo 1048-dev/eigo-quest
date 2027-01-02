@@ -687,11 +687,11 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Yes. Who will read our message?", "うん。だれが わたしたちの メッセージを よむの？", "Children and grown-ups everywhere!", "せかいじゅうの こどもと おとな だよ！"],
     ]),
     T("So, how should we start?", "それで、どう はじめれば いい？", [
-      ["Let's start with Dear world.", "「せかいへ」で はじめよう。", "Dear world! I love it.", "「せかいへ」！ いいね。"],
+      ["Let's start with Dear world.", "「せかいの みなさんへ」で はじめよう。", "Dear world! I love it.", "「せかいの みなさんへ」！ いいね。"],
       ["Let's start with a big hello to everyone.", "みんなへの おおきな あいさつで はじめよう。", "A big hello sounds friendly!", "おおきな あいさつ、したしみやすいね！"],
     ]),
-    T("Let's use Dear world. Now, what do we children want? Say the first sentence!", "「せかいへ」を つかおう。じゃあ、ぼくたち こどもは なにを のぞんで いる？ さいしょの ぶんを いって！", [
-      ["Dear world, we children want a cleaner and kinder planet.", "せかいへ。わたしたち こどもは、もっと きれいで やさしい ちきゅうを のぞんで います。", "It's short, and everyone can understand it!", "みじかくて、だれにでも わかるね！"],
+    T("Let's use Dear world. Now, what do we children want? Say the first sentence!", "「せかいの みなさんへ」を つかおう。じゃあ、ぼくたち こどもは なにを のぞんで いる？ さいしょの ぶんを いって！", [
+      ["Dear world, we children want a cleaner and kinder planet.", "せかいの みなさんへ。わたしたち こどもは、もっと きれいで もっと やさしい ちきゅうを のぞんで います。", "It's short, and everyone can understand it!", "みじかくて、だれにでも わかるね！"],
       ["We want clean water and books for every child.", "どの こどもにも きれいな みずと ほんが あって ほしい。", "Good! That's what we learned here.", "いいね！ ここで まなんだ ことだね。"],
     ]),
     T("Our message has a wish now. Ask me a question about it!", "メッセージに ねがいが はいったね。それに ついて しつもん して みて！", [

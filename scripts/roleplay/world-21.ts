@@ -163,7 +163,7 @@ export const WORLD_21: LessonRolePlay[] = [
       ["Look at the bottom. Click the microphone.", "したの ほうを みて。マイクを クリックして。", "The bottom. Click! There!", "したの ほう。カチッ！ できた！"],
     ]),
     T("Can you hear me now?", "これで きこえる？", [
-      ["Yes! Now I can hear you!", "うん！ いま きこえるよ！", "Yay! Thank you!", "やった！ ありがとう！"],
+      ["Yes! Now I can hear you!", "うん！ これで きこえるよ！", "Yay! Thank you!", "やった！ ありがとう！"],
       ["Yes, loud and clear!", "うん、はっきり きこえる！", "Great! Thanks!", "よかった！ ありがとう！"],
     ]),
     T("But nobody can see me. Why?", "でも だれも わたしが みえないの。どうして？", [
@@ -171,7 +171,7 @@ export const WORLD_21: LessonRolePlay[] = [
       ["It's because your camera is off.", "カメラが きれてる からだよ。", "Oops! I'll turn it on.", "おっと！ つけるね。"],
     ]),
     T("There! Can you see me now?", "これで どう？ わたしが みえる？", [
-      ["Yes! Now I can see you!", "うん！ いま みえるよ！", "Yay! Hello, everyone!", "やった！ みんな、こんにちは！"],
+      ["Yes! Now I can see you!", "うん！ これで みえるよ！", "Yay! Hello, everyone!", "やった！ みんな、こんにちは！"],
       ["Yes! Hi! Nice to see you!", "うん！ やあ！ あえて うれしい！", "Nice to see you, too!", "わたしも あえて うれしい！"],
     ]),
   ], ["Thanks for helping me! Video calls are easy now!", "たすけて くれて ありがとう！ これで ビデオつうわも かんたん！"]),
@@ -333,7 +333,7 @@ export const WORLD_21: LessonRolePlay[] = [
       ["Pass it on, please!", "つぎに まわしてね！", "Yes! Nice and clear!", "そう！ はっきり いえたね！"],
     ]),
     T("Oh no! Listen. At the end, Birimo said, the bananas leave at night!", "たいへん！ きいて。さいごに ビリモが、バナナは よるに でるって いったの！", [
-      ["Ha ha! Did you hear the message right?", "あはは！ でんごん、ちゃんと きこえた？", "I did! But Birimo heard it wrong!", "わたしは きこえたよ！ でも ビリモが ききまちがえたの！"],
+      ["Ha ha! Did you hear the message right?", "あはは！ でんごんを ただしく きけた？", "I did! But Birimo heard it wrong!", "わたしは ただしく きけたよ！ でも ビリモが ききまちがえたの！"],
       ["That's not right! The bus leaves at nine.", "ちがうよ！ バスは 9じに でるんだよ。", "Yes! That's the message!", "そう！ それが でんごん だよ！"],
     ]),
     T("Your turn! Make a new message for me!", "きみの ばん！ あたらしい でんごんを つくって！", [

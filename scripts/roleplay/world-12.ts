@@ -79,9 +79,9 @@ export const WORLD_12: LessonRolePlay[] = [
   ], ["Here comes the teacher! Let's sit down!", "せんせいが きたよ！ すわろう！"]),
 
   L(334, "riko", [
-    T("Let's make a friend poster! Look! This is my friend Kiko. She can sing well. Who is on your poster?", "ともだち ポスターを つくろう！ みて！ これは わたしの ともだちの キコ。うたが じょうずなの。きみの ポスターには だれが いる？", [
-      ["This is my friend. He likes soccer.", "これは わたしの ともだち。サッカーが すきなの。", "Cool! Let's draw a ball!", "いいね！ ボールを かこう！"],
-      ["This is my friend. She can swim fast.", "これは わたしの ともだち。はやく およげるの。", "Wow! Let's draw the pool!", "すごい！ プールを かこう！"],
+    T("Let's make a friend poster! Look! This is my friend Kiko. She can sing well. Who is on your poster?", "ともだち ポスターを つくろう！ みて！ こちらは わたしの ともだちの キコ。うたが じょうずなの。きみの ポスターには だれが いる？", [
+      ["This is my friend. He likes soccer.", "こちらは わたしの ともだち。サッカーが すきなの。", "Cool! Let's draw a ball!", "いいね！ ボールを かこう！"],
+      ["This is my friend. She can swim fast.", "こちらは わたしの ともだち。はやく およげるの。", "Wow! Let's draw the pool!", "すごい！ プールを かこう！"],
     ]),
     T("Nice! What does your friend like?", "いいね！ その ともだちは なにが すき？", [
       ["He likes music.", "おんがくが すきだよ。", "Cool! I'll write it!", "いいね！ かいて おくね！"],
@@ -98,8 +98,8 @@ export const WORLD_12: LessonRolePlay[] = [
       ["He likes curry and rice!", "カレーライスが すきだよ！", "Ha ha! Yes, he eats a lot!", "あはは！ そう、たくさん たべるの！"],
     ]),
     T("Our poster is almost done! Tell me about your friend!", "ポスターが もうすぐ できるよ！ ともだちの こと、おしえて！", [
-      ["This is my friend. She likes books.", "これは わたしの ともだち。ほんが すきなの。", "Perfect! Nice and clear!", "かんぺき！ はっきり いえたね！"],
-      ["This is my friend. He can run fast.", "これは わたしの ともだち。はやく はしれるの。", "Great! Big voice!", "いいね！ おおきな こえ！"],
+      ["This is my friend. She likes books.", "こちらは わたしの ともだち。ほんが すきなの。", "Perfect! Nice and clear!", "かんぺき！ はっきり いえたね！"],
+      ["This is my friend. He can run fast.", "こちらは わたしの ともだち。はやく はしれるの。", "Great! Big voice!", "いいね！ おおきな こえ！"],
     ]),
   ], ["What a great poster! Let's put it on the wall!", "すてきな ポスター！ かべに はろう！"]),
 

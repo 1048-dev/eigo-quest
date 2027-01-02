@@ -265,8 +265,8 @@ export const WORLD_20: LessonRolePlay[] = [
       ["Thank you! Relax and have fun!", "ありがとう！ ゆっくり たのしんでね！", "Thanks! I like it here!", "ありがとう！ ここ、すきだな！"],
     ]),
     T("Where can I sit?", "どこに すわれば いい？", [
-      ["Please sit down here.", "ここに すわってね。", "Thanks! This cushion is so soft!", "ありがとう！ この クッション、ふわふわ！"],
-      ["Please sit on this cushion.", "この クッションに すわってね。", "Thank you! It's so soft!", "ありがとう！ ふわふわ だね！"],
+      ["Please sit down here.", "ここに すわってね。", "Thanks! This cushion is so soft!", "ありがとう！ この ざぶとん、ふわふわ！"],
+      ["Please sit on this cushion.", "この ざぶとんに すわってね。", "Thank you! It's so soft!", "ありがとう！ ふわふわ だね！"],
     ]),
     T("I brought a present for you. Here you are!", "きみに プレゼントを もって きたよ。はい、どうぞ！", [
       ["Thank you! What is it?", "ありがとう！ なに かな？", "It's a little drum! Try it!", "ちいさな たいこ だよ！ たたいて みて！"],

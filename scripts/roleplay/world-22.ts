@@ -370,9 +370,9 @@ export const WORLD_22: LessonRolePlay[] = [
       ["First, the dragon was alone. Then, he met a girl in the snow.", "まず、ドラゴンは ひとりぼっち だった。それから、ゆきの なかで おんなのこに あったの。", "Good! Keep going!", "いいね！ つづけて！"],
       ["First, Ember lived on a mountain. Then, he met Lulu.", "まず、エンバーは やまに すんで いた。それから、ルルに あったの。", "Nice! Keep going!", "いいよ！ つづけて！"],
     ]),
-    T("And at the end?", "それで、さいごは？", [
-      ["At the end, they became friends.", "さいごに、ふたりは ともだちに なったの。", "Done! Twenty-five seconds!", "おわり！ 25びょう！"],
-      ["At the end, Ember took Lulu home.", "さいごに、エンバーが ルルを いえに つれて かえったの。", "Done! Twenty-eight seconds!", "おわり！ 28びょう！"],
+    T("And at the end?", "それで、おわりは？", [
+      ["At the end, they became friends.", "おわりに、ふたりは ともだちに なったの。", "Done! Twenty-five seconds!", "おわり！ 25びょう！"],
+      ["At the end, Ember took Lulu home.", "おわりに、エンバーが ルルを いえに つれて かえったの。", "Done! Twenty-eight seconds!", "おわり！ 28びょう！"],
     ]),
     T("That was fast! Was it easy?", "はやかったね！ かんたん だった？", [
       ["Yes! It was easy!", "うん！ かんたん だった！", "You're a great storyteller!", "きみって おはなしが じょうずだね！"],
