@@ -84,7 +84,7 @@ export const OPS = [
   // s17 owner: loop264 line 136
   [1103, "teacher.segments.17.subtitleJa",
     "「ドラゴンが くしゃみを した ところが 大すき。」「おしろの ことも もっと 話して くれると いいな。」",
-    "「りゅうが くしゃみを した ところが 大すきだったよ。」「お城の ことを もっと おしえて くれても いいかも。」"],
+    "「りゅうが くしゃみを した ところが 大すきだったよ。お城の ことを もっと おしえて くれても いいかも。」"],
   // s19 owner: loop185 line 125 (board/s18 say "turned pink" = なった; s18 subtitle: ネコが ピンクに なった ところが 大すきだったよ)
   [1103, "teacher.segments.19.subtitleJa",
     "「ねこが ピンクに なる ところが 大すき。」",
@@ -92,7 +92,7 @@ export const OPS = [
   // s20 owner: loop266 line 487 (board: "Thanks! That's a great idea. I'll try it.")
   [1103, "teacher.segments.20.subtitleJa",
     "「ドラゴンが くしゃみを した ところが すきだった。」「おしろの ことを もっと 話して くれても いいかも。」「それは いい アイデアだね。」「やって みる。」",
-    "「りゅうが くしゃみを した ところが 大すきだったよ。」「お城の ことを もっと おしえて くれても いいかも。」「ありがとう！ いい アイデアだね。」「やって みるよ。」"],
+    "「りゅうが くしゃみを した ところが 大すきだったよ。お城の ことを もっと おしえて くれても いいかも。」「ありがとう！ いい アイデアだね。やって みるよ。」"],
   // L1197: "They followed the map from world to world." = 「地図を たどって ワールドから ワールドへ 旅したよ。」 in school/s1/s20,
   // but 「みんなは ちずに そって…すすみました」 in s8/s15 (owner: loop269 lines 286/287)
   [1197, "teacher.segments.8.subtitleJa",

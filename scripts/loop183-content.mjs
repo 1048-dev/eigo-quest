@@ -144,7 +144,7 @@ export const OPS_GRADE4 = [
   [651,"teacher.segments.18.slide.items",null,["Thank you, whispered the boy."]],
   [657,"teacher.segments.19.say",null,"It's A! A friendly giant carries him home. That's Birimo's ending. The other one is Kiko's idea. So many great endings!"],
   [657,"teacher.segments.19.subtitleEn",null,"It's A! A friendly giant carries him home. That's Birimo's ending. The other one is Kiko's idea. So many great endings!"],
-  [657,"teacher.segments.19.subtitleJa",null,"こたえは A！「やさしい きょじんが 家まで はこんで くれる。」 それが ビリモの おわりかた。もう 1つは キコちゃんの アイデア。すてきな おわりかたが いっぱい！"],
+  [657,"teacher.segments.19.subtitleJa",null,"こたえは A！「やさしい きょじんが いえまで はこんで くれる。」 それが ビリモの おわりかた。もう 1つは キコちゃんの アイデア。すてきな おわりかたが いっぱい！"],
   [657,"teacher.segments.19.slide.items",null,["A friendly giant carries him home."]],
   [658,"teacher.segments.19.say",null,"It's A! You should read it because it's exciting. Because gives the reason. Now your friend wants to read it, too! Great job!"],
   [658,"teacher.segments.19.subtitleEn",null,"It's A! You should read it because it's exciting. Because gives the reason. Now your friend wants to read it, too! Great job!"],

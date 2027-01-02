@@ -226,10 +226,10 @@ export const WORLD_21: LessonRolePlay[] = [
 
   L(610, "riko", [
     T("Let's pretend I'm your friend far away. Hello from far away! Can you hear me?", "わたしは とおくに すむ ともだちって ことに しよう。とおくから こんにちは！ きこえる？", [
-      ["Yes, loud and clear! What time is it there?", "うん、はっきり きこえるよ！ そっちは なんじ？", "It's nine at night here. It's dark!", "こっちは よるの 9じ。まっくら だよ！"],
-      ["Yes! Hi! What time is it there?", "うん！ やあ！ そっちは なんじ？", "It's nine at night. The stars are out!", "よるの 9じ。ほしが でてるよ！"],
+      ["Yes, loud and clear! What time is it there?", "うん、はっきり きこえるよ！ そっちは いま なんじ？", "It's nine at night here. It's dark!", "こっちは よるの 9じ。まっくら だよ！"],
+      ["Yes! Hi! What time is it there?", "うん！ やあ！ そっちは いま なんじ？", "It's nine at night. The stars are out!", "よるの 9じ。ほしが でてるよ！"],
     ]),
-    T("What time is it there?", "そっちは なんじ？", [
+    T("What time is it there?", "そっちは いま なんじ？", [
       ["Really? It's nine in the morning here.", "ほんと？ こっちは あさの 9じ だよ。", "Wow! Good morning to you!", "わあ！ きみには おはよう だね！"],
       ["It's nine in the morning here. The sun is bright!", "こっちは あさの 9じ。おひさまが まぶしいよ！", "Good morning! It's so different!", "おはよう！ ぜんぜん ちがうね！"],
     ]),

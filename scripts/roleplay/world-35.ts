@@ -56,20 +56,20 @@ export const WORLD_35: LessonRolePlay[] = [
 
   L(1023, "kiko", [
     T("Let's pretend I'm Amara. Our recess is only ten minutes. What do you think?", "わたしは アマラって ことに しよう。わたしたちの やすみじかんは たった 10ぷん なの。きみは どう おもう？", [
-      ["I think we should have longer breaks because we need time to relax.", "のんびり する じかんが ひつよう だから、やすみじかんを ながく するべきだと おもう。", "Time to relax! I agree with that.", "のんびり する じかん！ それは さんせい。"],
+      ["I think we should have longer breaks because we need time to relax.", "やすみじかんを もっと ながく するべきだと おもう。だって リラックス する じかんが ひつよう だから。", "Time to relax! I agree with that.", "リラックス する じかん！ それは さんせい。"],
       ["Ten minutes is too short! I think we need longer breaks.", "10ぷんは みじかすぎる！ やすみじかんは もっと ながい ほうが いいと おもう。", "Too short? I think so, too!", "みじかすぎる？ わたしも そう おもう！"],
     ]),
     T("Can you give me an example?", "れいを あげて くれる？", [
       ["Sure. For example, we can play outside and talk with our friends.", "うん。たとえば、そとで あそんだり、ともだちと はなしたり できるよ。", "Playing outside is the best!", "そとで あそぶのって さいこう！"],
-      ["Sure. For example, we can read books in the library.", "うん。たとえば、としょしつで ほんを よめるよ。", "Reading is a great way to relax.", "どくしょは のんびり するのに ぴったりね。"],
+      ["Sure. For example, we can read books in the library.", "うん。たとえば、としょしつで ほんを よめるよ。", "Reading is a great way to relax.", "どくしょは リラックス するのに ぴったりね。"],
     ]),
-    T("Why is relaxing important?", "どうして のんびり するのが たいせつ なの？", [
+    T("Why is relaxing important?", "どうして リラックス するのが たいせつ なの？", [
       ["Because we can concentrate better after a break.", "やすんだ あとの ほうが しゅうちゅう できるから。", "That's true! A rest helps our brains.", "ほんとうね！ やすむと あたまが すっきり するもの。"],
       ["I think a tired brain can't learn well.", "つかれた あたまでは よく まなべないと おもう。", "Good point! I feel that way, too.", "いい ところに きが ついたね！ わたしも そう かんじる。"],
     ]),
     T("Now let's switch! You're Amara, and I'm a student. I think we should have a very long break, like one hour!", "こんどは こうたい！ きみが アマラで、わたしが せいと。やすみじかんは すごく ながく、1じかん くらいに するべきだと おもう！", [
-      ["I partly agree. But then school will finish later.", "ぶぶんてきには さんせい。でも、それだと がっこうが おわるのが おそく なるよ。", "Oh no! I have piano lessons after school.", "あらら！ わたし、ほうかごに ピアノの レッスンが あるの。"],
-      ["I partly agree. But then school will finish later. That's a problem!", "ぶぶんてきには さんせい。でも、それだと がっこうが おわるのが おそく なるよ。それは こまる！", "You're right. I didn't think about that.", "たしかに。それは かんがえて いなかったわ。"],
+      ["I partly agree. But then school will finish later.", "いちぶは さんせい。でも そう すると がっこうが おわるのが おそく なるよ。", "Oh no! I have piano lessons after school.", "あらら！ わたし、ほうかごに ピアノの レッスンが あるの。"],
+      ["I partly agree. But then school will finish later. That's a problem!", "いちぶは さんせい。でも そう すると がっこうが おわるのが おそく なるよ。それは こまる！", "You're right. I didn't think about that.", "たしかに。それは かんがえて いなかったわ。"],
     ]),
     T("I see. So what can we do?", "なるほど。じゃあ どう すれば いい？", [
       ["Why don't we make the lunch break longer?", "おひるやすみを ながく するのは どう？", "Only the lunch break? That's a smart idea!", "おひるやすみ だけ？ かしこい アイデア！"],

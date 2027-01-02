@@ -355,7 +355,7 @@ export const WORLD_24: LessonRolePlay[] = [
       ["Excuse me. Are you all right?", "すみません。だいじょうぶ ですか？", "No! I lost my ticket! My train leaves soon!", "だいじょうぶ じゃない！ きっぷを なくしたんだ！ もうすぐ れっしゃが でちゃう！"],
     ]),
     T("What should I do?", "どう したら いい？", [
-      ["Don't worry. I'll help you.", "しんぱい しないで。わたしが てつだうよ。", "Thank you! You're so kind.", "ありがとう！ やさしいね。"],
+      ["Don't worry. I'll help you.", "しんぱい しないで。てつだうよ。", "Thank you! You're so kind.", "ありがとう！ やさしいね。"],
       ["Don't worry. Let's look for it together.", "しんぱい しないで。いっしょに さがそう。", "Thank you! You're so kind.", "ありがとう！ やさしいね。"],
     ]),
     T("Where did I put it? I can't find it anywhere!", "どこに いれたかな？ どこにも ない！", [

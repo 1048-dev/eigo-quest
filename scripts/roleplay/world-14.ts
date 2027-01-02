@@ -70,7 +70,7 @@ export const WORLD_14: LessonRolePlay[] = [
       ["No, thank you.", "ううん、だいじょうぶ。", "OK! It's yummy just like that!", "わかった！ そのままでも おいしいよ！"],
       ["Yes! Can I have some jam, too?", "うん！ ジャムも もらえる？", "Sure! Strawberry jam!", "いいよ！ いちごジャム！"],
     ]),
-    T("Now you're the baker! I'm hungry. Can I have some bread, please?", "こんどは きみが パンやさん！ ぼく、おなかが すいた。パンを ください。", [
+    T("Now you're the baker! I'm hungry. Can I have some bread, please?", "こんどは きみが パンやさん！ ぼく、おなかが すいた。パンを もらえますか？", [
       ["Sure! Here you go.", "いいよ！ はい、どうぞ。", "Thank you! Yum!", "ありがとう！ おいしい！"],
       ["Here you go. It's warm!", "はい、どうぞ。あたたかいよ！", "Thank you! It's so soft!", "ありがとう！ ふわふわ！"],
     ]),

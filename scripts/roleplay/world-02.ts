@@ -67,7 +67,7 @@ export const WORLD_02: LessonRolePlay[] = [
   ], ["Free time is so fun!", "やすみじかん、たのしいね！"]),
 
   L(34, "haru", [
-    T("Look at this animal book! What animal do you like?", "この どうぶつの ほん みて！ どんな どうぶつが すき？", [
+    T("Look at this animal book! What animal do you like?", "この どうぶつの ほん みて！ どの どうぶつが すき？", [
       ["I like pandas.", "パンダが すき。", "Pandas are so cute!", "パンダ、すごく かわいいね！"],
       ["I like dolphins.", "イルカが すき。", "Dolphins can jump high!", "イルカは たかく ジャンプ できるね！"],
       ["I like 〇〇.", "〇〇が すき。", "Cool animal!", "いい どうぶつだね！"],
@@ -147,9 +147,9 @@ export const WORLD_02: LessonRolePlay[] = [
       ["Vanilla, please.", "バニラを ください。", "Vanilla! Yummy!", "バニラ！ おいしいよ！"],
       ["Melon, please.", "メロンを ください。", "Melon! Nice!", "メロン！ いいね！"],
     ]),
-    T("One or two?", "1つ？ 2つ？", [
-      ["Two, please.", "2つ ください。", "Two! Wow, so big!", "2つ！ わあ、おおきい！"],
-      ["One, please.", "1つ ください。", "OK! One!", "はい！ 1つね！"],
+    T("One or two?", "ひとつ？ ふたつ？", [
+      ["Two, please.", "ふたつ ください。", "Two! Wow, so big!", "ふたつ！ わあ、おおきい！"],
+      ["One, please.", "ひとつ ください。", "OK! One!", "はい！ ひとつね！"],
     ]),
     T("A cup or a cone?", "カップ？ コーン？", [
       ["A cone, please.", "コーンで おねがい。", "OK! A crunchy cone!", "はい！ サクサクの コーン！"],

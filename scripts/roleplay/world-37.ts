@@ -544,17 +544,17 @@ export const WORLD_37: LessonRolePlay[] = [
   ], ["You're a wonderful storyteller, my dear. Your listeners will love you!", "おまえさんは すばらしい かたりて だよ。きく ひとは みんな だいすきに なるよ！"]),
 
   L(1103, "kiko", [
-    T("Let's pretend I'm Nib. Here's my short story. A little dragon sneezed glitter all over the castle. Achoo! Even the cat turned pink! The end. What do you think? Be honest!", "わたしは ニブって ことに しよう。わたしの みじかい おはなしよ。ちいさな ドラゴンが おしろじゅうに キラキラを くしゃみで まきちらしたの。ハクション！ ねこまで ピンクに なっちゃった！ おしまい。どう おもう？ しょうじきに いってね！", [
-      ["I loved the part where the dragon sneezed. Maybe you could tell us more about the castle.", "ドラゴンが くしゃみを した ところが だいすき。おしろの ことを もっと おしえて くれても いいかも。", "Ooh, the castle! I'll think about it.", "おしろ！ かんがえて みるわ。"],
+    T("Let's pretend I'm Nib. Here's my short story. A little dragon sneezed glitter all over the castle. Achoo! Even the cat turned pink! The end. What do you think? Be honest!", "わたしは ニブって ことに しよう。わたしの みじかい おはなしよ。ちいさな りゅうが おしろじゅうに キラキラを くしゃみで まきちらしたの。ハクション！ ネコまで ピンクに なっちゃった！ おしまい。どう おもう？ しょうじきに いってね！", [
+      ["I loved the part where the dragon sneezed. Maybe you could tell us more about the castle.", "りゅうが くしゃみを した ところが だいすきだったよ。おしろの ことを もっと おしえて くれても いいかも。", "Ooh, the castle! I'll think about it.", "おしろ！ かんがえて みるわ。"],
       ["I loved it! The glitter was so funny!", "だいすき！ キラキラが すごく おもしろかった！", "Ha ha! Glitter everywhere!", "あはは！ どこもかしこも キラキラ！"],
     ]),
     T("What was your favorite part?", "どこが いちばん すきだった？", [
-      ["The part where the cat turned pink!", "ねこが ピンクに なった ところ！", "Ha ha! I love that part, too!", "あはは！ わたしも そこ だいすき！"],
-      ["The part where the cat turned pink! I think it's the funniest part.", "ねこが ピンクに なった ところ！ いちばん おもしろい ところだと おもう。", "I'm so glad you laughed!", "わらって くれて うれしいわ！"],
+      ["The part where the cat turned pink!", "ネコが ピンクに なった ところ！", "Ha ha! I love that part, too!", "あはは！ わたしも そこ だいすき！"],
+      ["The part where the cat turned pink! I think it's the funniest part.", "ネコが ピンクに なった ところ！ いちばん おもしろい ところだと おもう。", "I'm so glad you laughed!", "わらって くれて うれしいわ！"],
     ]),
     T("Why is that part so funny?", "どうして そこが そんなに おもしろいの？", [
-      ["Because the cat looks so surprised!", "ねこが すごく びっくり して いるから！", "Ha ha! Her eyes are so big!", "あはは！ めが まんまる だもんね！"],
-      ["Because cats don't usually turn pink!", "ねこは ふつう ピンクに ならないから！", "That's true! It's a big surprise.", "そうね！ おおきな びっくりだわ。"],
+      ["Because the cat looks so surprised!", "ネコが すごく びっくり して いるから！", "Ha ha! Her eyes are so big!", "あはは！ めが まんまる だもんね！"],
+      ["Because cats don't usually turn pink!", "ネコは ふつう ピンクに ならないから！", "That's true! It's a big surprise.", "そうね！ おおきな びっくりだわ。"],
     ]),
     T("Now let's switch! You're the writer, and I'm the listener. I just heard your story about Aria. I loved the part where the wind knocked! Maybe you could add a sound word, like whoosh!", "こんどは こうたい！ きみが かきてで、わたしが きく ひと。わたしは きみの アリアの おはなしを きいたの。かぜが ノック した ところが だいすき！ ビューッ！ みたいな おとの ことばを たしても いいかも！", [
       ["Thanks! That's a great idea. I'll try it.", "ありがとう！ いい アイデア だね。やって みる。", "You're welcome! I can't wait to hear it.", "どういたしまして！ きくのが たのしみ。"],

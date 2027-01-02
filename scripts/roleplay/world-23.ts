@@ -294,18 +294,18 @@ export const WORLD_23: LessonRolePlay[] = [
 
   L(673, "haru", [
     T("Look at these colors! Blue, yellow and red. Ask me a question about them!", "この いろを みて！ あお、きいろ、あか。いろに ついて しつもん して！", [
-      ["What happens if we mix blue and yellow?", "あおと きいろを まぜると どう なる？", "Let's try it and see!", "やって みよう！"],
+      ["What happens if we mix blue and yellow?", "あおと きいろを まぜたら どう なる？", "Let's try it and see!", "やって みよう！"],
       ["Can we mix blue and yellow?", "あおと きいろを まぜても いい？", "Sure! Let's try it!", "いいよ！ やって みよう！"],
     ]),
     T("One drop of blue, one drop of yellow. Look! What happens?", "あおを 1てき、きいろを 1てき。みて！ どう なる？", [
       ["It turns green!", "みどりに なる！", "Yes! Like a leaf!", "そう！ はっぱ みたい！"],
       ["Wow! Green, like a leaf!", "わあ！ はっぱ みたいな みどり！", "Yes! Leaf green!", "そう！ はっぱの みどり！"],
     ]),
-    T("Now a quiz for you. What happens if you mix red and yellow?", "こんどは きみに クイズ。あかと きいろを まぜると どう なる？", [
+    T("Now a quiz for you. What happens if you mix red and yellow?", "こんどは きみに クイズ。あかと きいろを まぜたら どう なる？", [
       ["If you mix red and yellow, you get orange.", "あかと きいろを まぜると、オレンジいろに なるよ。", "Right! Look, orange!", "せいかい！ みて、オレンジいろ！"],
       ["You get orange! Like a carrot.", "オレンジいろに なる！ にんじん みたい。", "Right! Carrot orange!", "せいかい！ にんじんの オレンジ！"],
     ]),
-    T("One more! What happens if we mix red and blue?", "もう 1もん！ あかと あおを まぜると どう なる？", [
+    T("One more! What happens if we mix red and blue?", "もう 1もん！ あかと あおを まぜたら どう なる？", [
       ["It turns purple!", "むらさきに なる！", "Yes! Like grapes!", "そう！ ぶどう みたい！"],
       ["If you mix red and blue, you get purple.", "あかと あおを まぜると、むらさきに なるよ。", "Yes! Grape purple!", "そう！ ぶどうの むらさき！"],
     ]),

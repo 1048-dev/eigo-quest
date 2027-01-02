@@ -6040,7 +6040,7 @@
               "answers": [
                 {
                   "en": "Yes, loud and clear! What time is it there?",
-                  "ja": "うん、はっきり きこえるよ！ そっちは なんじ？",
+                  "ja": "うん、はっきり きこえるよ！ そっちは いま なんじ？",
                   "reply": {
                     "en": "It's nine at night here. It's dark!",
                     "ja": "こっちは よるの 9じ。まっくら だよ！"
@@ -6048,7 +6048,7 @@
                 },
                 {
                   "en": "Yes! Hi! What time is it there?",
-                  "ja": "うん！ やあ！ そっちは なんじ？",
+                  "ja": "うん！ やあ！ そっちは いま なんじ？",
                   "reply": {
                     "en": "It's nine at night. The stars are out!",
                     "ja": "よるの 9じ。ほしが でてるよ！"
@@ -6059,7 +6059,7 @@
             {
               "partner": {
                 "en": "What time is it there?",
-                "ja": "そっちは なんじ？"
+                "ja": "そっちは いま なんじ？"
               },
               "answers": [
                 {
@@ -6493,7 +6493,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! Look at a clock. Tell your faraway friend the time. It's... here.",
-            "subtitleJa": "あなたの ばん！ とけいを みて。とおくの ともだちに じかんを つたえてね。It's… here.",
+            "subtitleJa": "あなたの ばん！ とけいを みて。とおくの ともだちに じかんを つたえてね。It's… here. Really?（ほんと？）",
             "subtitleEn": "Your turn! Look at a clock. Tell your faraway friend the time. It's... here.",
             "gesture": "open_hands",
             "slide": {
@@ -6543,7 +6543,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Good morning and good night! You can ask, What time is it there? You can say, It's nine in the morning here. Next, go and talk with Riko! See you!",
-            "subtitleJa": "おはようと おやすみ！ What time is it there? と きけるね。It's nine in the morning here. と いえるね。このあと リコちゃんと おはなし してね！ ばいばい！",
+            "subtitleJa": "おはようと おやすみ！ What time is it there? と きけるね。It's nine in the morning here. と いえるね。このあと リコちゃんと おはなし してね！ ばいばい！ きょうの 文「ほんと？」",
             "subtitleEn": "Good morning and good night! You can ask, What time is it there? You can say, It's nine in the morning here. Next, go and talk with Riko! See you!",
             "gesture": "clap",
             "slide": {

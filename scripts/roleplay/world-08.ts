@@ -212,7 +212,7 @@ export const WORLD_08: LessonRolePlay[] = [
     ]),
     T("Now you're the cashier! I'd like this cake, please!", "こんどは きみが レジの ひと！ この ケーキを ください！", [
       ["Sure! Here you are.", "いいよ！ はい、どうぞ。", "Thank you! It looks yummy!", "ありがとう！ おいしそう！"],
-      ["Here you are. Anything else?", "はい、どうぞ。ほかに なにか ありますか？", "That's all, thank you!", "それで ぜんぶです、ありがとう！"],
+      ["Here you are. Anything else?", "はい、どうぞ。ほかに なにか ありますか？", "That's all, thank you!", "いじょうです、ありがとう！"],
     ]),
     T("How much is it?", "いくらですか？", [
       ["It's 500 yen.", "500えんです。", "Here you are. 500 yen!", "はい、どうぞ。500えん！"],

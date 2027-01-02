@@ -1860,7 +1860,7 @@
             {
               "partner": {
                 "en": "Look at this animal book! What animal do you like?",
-                "ja": "この どうぶつの ほん みて！ どんな どうぶつが すき？"
+                "ja": "この どうぶつの ほん みて！ どの どうぶつが すき？"
               },
               "answers": [
                 {
@@ -4153,23 +4153,23 @@
             {
               "partner": {
                 "en": "One or two?",
-                "ja": "1つ？ 2つ？"
+                "ja": "ひとつ？ ふたつ？"
               },
               "answers": [
                 {
                   "en": "Two, please.",
-                  "ja": "2つ ください。",
+                  "ja": "ふたつ ください。",
                   "reply": {
                     "en": "Two! Wow, so big!",
-                    "ja": "2つ！ わあ、おおきい！"
+                    "ja": "ふたつ！ わあ、おおきい！"
                   }
                 },
                 {
                   "en": "One, please.",
-                  "ja": "1つ ください。",
+                  "ja": "ひとつ ください。",
                   "reply": {
                     "en": "OK! One!",
-                    "ja": "はい！ 1つね！"
+                    "ja": "はい！ ひとつね！"
                   }
                 }
               ]
@@ -6192,7 +6192,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "こんどは あなたの ばん。とぶ いきものを ひとつ えらんで、きいて みよう。たとえば ハチなら、A bee! Can it fly? すきな いきものに かえてね。",
-            "subtitleJa": "すきな とぶ いきものを えらんで「それは とべる？」と きいて みよう。",
+            "subtitleJa": "すきな とぶ いきものを えらんで「それは とべる？」と きいて みよう。たとえば「ハチ！ それは とべる？」",
             "subtitleEn": "A bee! Can it fly?",
             "gesture": "open_hands",
             "slide": {
