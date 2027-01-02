@@ -696,7 +696,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["Long ago, some friends met in the Forest of Beginnings and found a map.", "むかし、ともだちが はじまりの もりで であって、ちずを みつけました。", "The forest and a map! What a great beginning.", "もりと ちず！ すてきな はじまりだね。"],
     ]),
     T("What happened next?", "それから どう なったの？", [
-      ["They followed the map from world to world.", "みんなは ちずに したがって、ワールドから ワールドへ たびを しました。", "From world to world! What an adventure.", "ワールドから ワールドへ！ なんて ぼうけん だろう。"],
+      ["They followed the map from world to world.", "みんなは ちずを たどって、ワールドから ワールドへ たびを しました。", "From world to world! What an adventure.", "ワールドから ワールドへ！ なんて ぼうけん だろう。"],
       ["They met new friends and learned new words.", "あたらしい ともだちに あって、あたらしい ことばを おぼえました。", "Friends and words. The best treasures!", "ともだちと ことば。いちばんの たからものだね！"],
     ]),
     T("Every good story has a hard part. What was the hard part in your story?", "いい ものがたりには かならず むずかしい ところが あるよね。きみたちの ものがたりでは なに だった？", [
@@ -712,7 +712,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["They found a shining star, but the adventure goes on!", "かがやく ほしを みつけたけど、ぼうけんは まだ つづくよ！", "The adventure goes on! I love that.", "ぼうけんは つづく！ いいね。"],
     ]),
     T("Now let's switch! You're Celeste, and I'm the storyteller. Once upon a time, four friends found a map. Ask me about it!", "こんどは こうたい！ きみが セレストで、ぼくが かたりて。むかし むかし、4にんの ともだちが ちずを みつけました。きいて みて！", [
-      ["What happened next?", "それから どう なったの？", "They followed the map from world to world!", "みんなは ちずに したがって、ワールドから ワールドへ たびを したんだ！"],
+      ["What happened next?", "それから どう なったの？", "They followed the map from world to world!", "みんなは ちずを たどって、ワールドから ワールドへ たびを したんだ！"],
       ["How does the story end?", "ものがたりは どう おわるの？", "It isn't finished yet!", "まだ おわって いないよ！"],
     ]),
   ], ["Let's switch back! I'm Celeste again. What a story! And the best part is, there's more to come.", "また こうたい！ ぼくは また セレスト。すてきな ものがたり！ いちばん いいのは、まだ つづきが ある ことだね。"]),

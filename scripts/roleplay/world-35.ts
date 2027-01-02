@@ -10,8 +10,8 @@ import { L, T, type LessonRolePlay } from "./helpers";
 export const WORLD_35: LessonRolePlay[] = [
   L(1021, "haru", [
     T("Let's pretend I'm Olive, the chairperson. Ding! Welcome to the Hall of Wisdom!", "ぼくは ぎちょうの オリーブって ことに しよう。チリン！ ちえの ぎじどうへ ようこそ！", [
-      ["Thank you for inviting us!", "まねいて くれて ありがとう！", "You're very welcome! Come on in.", "どういたしまして！ さあ、はいって。"],
-      ["Thank you for inviting us! What a big round hall!", "まねいて くれて ありがとう！ おおきくて まるい ホール だね！", "Yes! This is our meeting hall.", "そう！ ここが かいぎの ホールだよ。"],
+      ["Thank you for inviting us!", "しょうたい して くれて ありがとう！", "You're very welcome! Come on in.", "どういたしまして！ さあ、はいって。"],
+      ["Thank you for inviting us! What a big round hall!", "しょうたい して くれて ありがとう！ おおきくて まるい ホール だね！", "Yes! This is our meeting hall.", "そう！ ここが かいぎの ホールだよ。"],
     ]),
     T("Look at the seats. Why do you think they're in a circle?", "せきを みて。どうして まるく ならんで いると おもう？", [
       ["I think everyone can see each other.", "みんなが おたがいの かおを みられるから だと おもう。", "That's right! Nobody is hiding.", "そのとおり！ だれも かくれて いないんだ。"],
@@ -26,8 +26,8 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Welcome to the Hall of Wisdom! Children from many places meet here to talk.", "ちえの ぎじどうへ ようこそ！ いろんな ところの こどもたちが ここに あつまって はなしあうの。", "Wow! I want to join the talk, too!", "わあ！ ぼくも はなしあいに くわわりたいな！"],
     ]),
     T("But I'm a little nervous about speaking. What should I do?", "でも、はなすのが ちょっと ドキドキ するんだ。どう すれば いい？", [
-      ["Every voice matters! Raise your hand when you want to speak.", "みんなの こえが たいせつ！ はなしたい ときは てを あげてね。", "Raise my hand? OK, I'll try!", "てを あげれば いいんだね？ よし、やって みる！"],
-      ["Take a deep breath. Every voice matters! Raise your hand when you want to speak.", "しんこきゅう してね。みんなの こえが たいせつ！ はなしたい ときは てを あげてね。", "A deep breath. OK! I feel better now.", "しんこきゅう。よし！ おちついて きた。"],
+      ["Every voice matters! Raise your hand when you want to speak.", "どの こえも たいせつ！ はなしたい ときは てを あげてね。", "Raise my hand? OK, I'll try!", "てを あげれば いいんだね？ よし、やって みる！"],
+      ["Take a deep breath. Every voice matters! Raise your hand when you want to speak.", "しんこきゅう してね。どの こえも たいせつ！ はなしたい ときは てを あげてね。", "A deep breath. OK! I feel better now.", "しんこきゅう。よし！ おちついて きた。"],
     ]),
   ], ["You were a great Olive! Let's start our first meeting!", "すてきな オリーブ だったよ！ さいしょの かいぎを はじめよう！"]),
 
@@ -558,8 +558,8 @@ export const WORLD_35: LessonRolePlay[] = [
 
   L(1044, "birimo", [
     T("Let's pretend I'm Olive. Ding! Look at this bar graph on the big screen. What does it show?", "ぼくは オリーブって ことに しよう。チリン！ おおきな スクリーンの ぼうグラフを みて。なにが わかる？", [
-      ["The graph shows that our class used less plastic this month.", "グラフを みると、こんげつは クラスで つかった プラスチックが へった ことが わかるよ。", "That's right! Great news!", "そのとおり！ うれしい ニュースだね！"],
-      ["The graph shows that our class used less plastic this month. Hooray!", "グラフを みると、こんげつは クラスで つかった プラスチックが へった ことが わかるよ。やったあ！", "Hooray! Everyone worked hard.", "やったあ！ みんな がんばったね。"],
+      ["The graph shows that our class used less plastic this month.", "グラフから、わたしたちの クラスが こんげつ プラスチックを へらした ことが わかるよ。", "That's right! Great news!", "そのとおり！ うれしい ニュースだね！"],
+      ["The graph shows that our class used less plastic this month. Hooray!", "グラフから、わたしたちの クラスが こんげつ プラスチックを へらした ことが わかるよ。やったあ！", "Hooray! Everyone worked hard.", "やったあ！ みんな がんばったね。"],
     ]),
     T("How many bottles did the class use?", "クラスで ペットボトルを なんぼん つかった？", [
       ["It went down from one hundred twenty to forty.", "120ぽんから 40ぽんに へったよ。", "Only forty now? Wow!", "いまは たった 40ぽん？ すごい！"],

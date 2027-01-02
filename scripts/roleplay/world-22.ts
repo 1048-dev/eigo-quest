@@ -421,13 +421,13 @@ export const WORLD_22: LessonRolePlay[] = [
       ["He made a fire because she was cold.", "ルルが さむかったから、ひを おこしたの。", "Right! He was so kind to her!", "そのとおり！ ルルに とても やさしかったね！"],
     ]),
     T("Now tell me about you! When you're hungry, what do you do?", "こんどは きみの こと おしえて！ おなかが すいた とき、どう する？", [
-      ["I'm hungry, so I eat a snack!", "おなかが すいたから、おやつを たべるよ！", "Me too! I love snacks!", "わたしも！ おやつ だいすき！"],
-      ["I'm hungry, so I eat a big rice ball!", "おなかが すいたから、おおきな おにぎりを たべるよ！", "Yum! Rice balls are the best!", "おいしそう！ おにぎりって さいこう！"],
+      ["I'm hungry, so I eat a snack!", "おなかが すいた。だから おやつを たべるよ！", "Me too! I love snacks!", "わたしも！ おやつ だいすき！"],
+      ["I'm hungry, so I eat a big rice ball!", "おなかが すいた。だから おおきな おにぎりを たべるよ！", "Yum! Rice balls are the best!", "おいしそう！ おにぎりって さいこう！"],
     ]),
     T("And when you're happy, what do you do?", "じゃあ、うれしい とき、どう する？", [
-      ["I'm happy, so I sing a song!", "うれしいから、うたを うたうよ！", "Ha ha! I want to sing with you!", "あはは！ いっしょに うたいたいな！"],
-      ["I'm happy, so I dance!", "うれしいから、おどるよ！", "I want to see your dance!", "きみの ダンス、みて みたいな！"],
-      ["I'm happy, so I 〇〇.", "うれしいから、〇〇。", "That sounds fun!", "たのしそう！"],
+      ["I'm happy, so I sing a song!", "うれしい。だから うたを うたうよ！", "Ha ha! I want to sing with you!", "あはは！ いっしょに うたいたいな！"],
+      ["I'm happy, so I dance!", "うれしい。だから おどるよ！", "I want to see your dance!", "きみの ダンス、みて みたいな！"],
+      ["I'm happy, so I 〇〇.", "うれしい。だから 〇〇。", "That sounds fun!", "たのしそう！"],
     ]),
   ], ["Now I understand Ember better! Thanks!", "エンバーの きもちが よく わかったよ！ ありがとう！"]),
 

@@ -126,7 +126,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["Nib, which lesson do you like best?", "ニブ、どの おしえが いちばん すき？", "Don't give up! It helps me when my map is hard to draw.", "「あきらめないで」！ ちずを かくのが むずかしい ときに たすけて くれるんだ。"],
     ]),
     T("Now it's your turn. Which one do you like best? Why?", "こんどは きみの ばん。きみは どれが いちばん すき？ どうして？", [
-      ["Be kind to strangers, because anyone might need help.", "しらない ひとにも やさしく。だれでも たすけが いるかも しれないから。", "I see your point. Like the kind woman at the third door!", "なるほど。3つめの とびらの やさしい おんなの ひと みたいに！"],
+      ["Be kind to strangers, because anyone might need help.", "しらない ひとにも やさしく。だれだって たすけが ひつような ときが あるから。", "I see your point. Like the kind woman at the third door!", "なるほど。3つめの とびらの やさしい おんなの ひと みたいに！"],
       ["Brains beat strength, because you don't have to be big.", "ちえは ちからに かつ。おおきく なくても いいから。", "I see your point. Small heroes can win, too!", "なるほど。ちいさな ヒーローも かてるんだね！"],
       ["Don't give up, because it helps me when my homework is hard.", "あきらめないで。しゅくだいが むずかしい ときに たすけて くれるから。", "Same here! We both like that one.", "ぼくも おなじ！ ふたりとも それが すきだね。"],
     ]),

@@ -678,10 +678,10 @@ export const WORLD_26: LessonRolePlay[] = [
       ["Once upon a time.", "むかし むかし。", "Yes! That's a perfect start.", "そう！ ぴったりの はじまり。"],
       ["A long time ago.", "ずっと むかし。", "Nice! That works, too.", "いいね！ それも いいね。"],
     ]),
-    T("I'll add some words. There was a little what? Now it's your turn!", "わたしが つづけるね。ある ところに いたのは、ちいさな なに？ こんどは あなたの ばん！", [
-      ["OK. Dragon!", "うん。ドラゴン！", "A little dragon! Then the dragon ate a huge what?", "ちいさな ドラゴン！ それで その ドラゴンが たべたのは、とても おおきな なに？"],
-      ["OK. Princess!", "うん。おひめさま！", "A little princess! Then the princess ate a huge what?", "ちいさな おひめさま！ それで その おひめさまが たべたのは、とても おおきな なに？"],
-      ["OK. 〇〇!", "うん。〇〇！", "Ha ha! Then it ate a huge what?", "あはは！ それで それが たべたのは、とても おおきな なに？"],
+    T("I'll add some words. There was a little what? Now it's your turn!", "わたしが つづけるね。ある ところに いたのは、ちいさな なに？ こんどは きみの ばん！", [
+      ["OK. Dragon!", "よし。ドラゴン！", "A little dragon! Then the dragon ate a huge what?", "ちいさな ドラゴン！ それで その ドラゴンが たべたのは、とても おおきな なに？"],
+      ["OK. Princess!", "よし。おひめさま！", "A little princess! Then the princess ate a huge what?", "ちいさな おひめさま！ それで その おひめさまが たべたのは、とても おおきな なに？"],
+      ["OK. 〇〇!", "よし。〇〇！", "Ha ha! Then it ate a huge what?", "あはは！ それで それが たべたのは、とても おおきな なに？"],
     ]),
     T("Say the next word!", "つぎの ことばを いって！", [
       ["Banana!", "バナナ！", "A huge banana? That's silly!", "バナナ？ へんてこ！"],
@@ -689,7 +689,7 @@ export const WORLD_26: LessonRolePlay[] = [
       ["Pizza!", "ピザ！", "A pizza? Ha ha! That's silly!", "ピザ？ あはは！ へんてこ！"],
     ]),
     T("Let's keep going! Who goes next?", "つづけよう！ つぎは だれ？", [
-      ["It's your turn!", "あなたの ばん だよ！", "OK! The end!", "わかった！ おしまい！"],
+      ["It's your turn!", "きみの ばんだよ！", "OK! The end!", "わかった！ おしまい！"],
       ["You go next, please!", "つぎは あなた だよ！", "OK! The end!", "わかった！ おしまい！"],
     ]),
   ], ["What a silly story! Let's play again!", "へんてこな おはなし！ また あそぼう！"]),

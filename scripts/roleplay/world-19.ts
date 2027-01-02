@@ -385,8 +385,8 @@ export const WORLD_19: LessonRolePlay[] = [
       ["You shouldn't stay up late.", "よふかし しない ほうが いいよ。", "OK. I'll finish it tomorrow.", "わかった。あした しあげるね。"],
     ]),
     T("My throat is dry, too!", "のども からからだよ！", [
-      ["You should drink some water.", "みずを のんだ ほうが いいよ。", "Thanks! The water is so cold!", "ありがとう！ みず、すごく つめたい！"],
-      ["Here's some water. Drink it slowly.", "はい、みず。ゆっくり のんでね。", "Thanks! That's much better!", "ありがとう！ ずっと らくに なった！"],
+      ["You should drink some water.", "おみずを のんだ ほうが いいよ。", "Thanks! The water is so cold!", "ありがとう！ おみず、すごく つめたい！"],
+      ["Here's some water. Drink it slowly.", "はい、おみず。ゆっくり のんでね。", "Thanks! That's much better!", "ありがとう！ ずっと らくに なった！"],
     ]),
     T("I feel a little better. Can I play a game now?", "すこし よく なったよ。いま ゲームを しても いい？", [
       ["You should rest first.", "まず やすんだ ほうが いいよ。", "OK, OK! I'll go to bed.", "わかった、わかった！ ねるね。"],

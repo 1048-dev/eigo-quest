@@ -373,7 +373,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["Let's go to Kenya! You can see lions there.", "ケニアに いきましょう！ そこでは ライオンが みられます。", "Lions! Big and strong!", "ライオン！ おおきくて つよい！"],
     ]),
     T("I want to see big mountains, too. Any ideas?", "おおきな やまも みたいな。いい ところ ある？", [
-      ["How about Canada? You can see beautiful mountains.", "カナダは どうですか？ うつくしい やまが みられます。", "That sounds fun!", "たのしそう！"],
+      ["How about Canada? You can see beautiful mountains.", "カナダは どうですか？ きれいな やまが みられますよ。", "That sounds fun!", "たのしそう！"],
       ["Let's go to Switzerland! You can ski there.", "スイスに いきましょう！ そこで スキーが できます。", "Skiing! Wow!", "スキー！ わあ！"],
     ]),
     T("Great! How do I get there?", "いいね！ どうやって いくの？", [

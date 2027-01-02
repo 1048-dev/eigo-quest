@@ -55,7 +55,7 @@ export const OPS = [
     "こたえは B！「リサイクル する 人が ふえて いる みたい。」 10 人は いいえ だったから、「みんな」とは いわないね。ていねいで ただしい。よく できました！"),
   ...A(1152, 18,
     "It's B! We believe that schools should have gardens. Short, clear and kind. The reasons come next time. Great job!",
-    "こたえは B！「わたしたちは、学校に はたけが あるべきだと 考えます。」 みじかく、はっきり、やさしく。りゆうは つぎの かいに いうよ。すばらしい！"),
+    "こたえは B！「わたしたちは、学校に 畑が あるべきだと 考えます。」 みじかく、はっきり、やさしく。りゆうは つぎの かいに いうよ。すばらしい！"),
   ...A(1191, 18,
     "It's B! I couldn't have done it without you. That's a big, warm thank-you full of gratitude. Wonderful!",
     "こたえは B！「きみが いなかったら、できなかったよ。」 かんしゃの きもちが いっぱいの、大きくて あたたかい ありがとうだね。すばらしい！"),
