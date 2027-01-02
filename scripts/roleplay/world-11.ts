@@ -235,7 +235,7 @@ export const WORLD_11: LessonRolePlay[] = [
       ["We had sports day last week!", "せんしゅう うんどうかいが あったよ！", "Yes! That's our big news!", "そう！ それが いちばんの ニュース！"],
     ]),
     T("Who came to watch?", "だれが みに きた？", [
-      ["There were many families.", "かぞくが たくさん きてたよ。", "Yes! My grandma was there, too!", "そう！ わたしの おばあちゃんも いたの！"],
+      ["There were many families.", "かぞくが たくさん いたよ。", "Yes! My grandma was there, too!", "そう！ わたしの おばあちゃんも いたの！"],
       ["There were many people.", "ひとが たくさん いたよ。", "Yes! It was so busy!", "そう！ すごく にぎやか だったね！"],
     ]),
     T("What did our teacher say?", "せんせいは なんて いった？", [
@@ -251,7 +251,7 @@ export const WORLD_11: LessonRolePlay[] = [
       ["I like the dance photo.", "ダンスの しゃしんが すき。", "Nice! Everyone is smiling!", "いいね！ みんな わらってる！"],
     ]),
     T("Let's say our news together! Ready?", "いっしょに ニュースを いおう！ いい？", [
-      ["We had sports day. There were many families.", "うんどうかいが あったよ。かぞくが たくさん きてたよ。", "Great news! Let's put it on the wall!", "すてきな ニュース！ かべに はろう！"],
+      ["We had sports day. There were many families.", "うんどうかいが あったよ。かぞくが たくさん いたよ。", "Great news! Let's put it on the wall!", "すてきな ニュース！ かべに はろう！"],
       ["It was exciting. Everyone did their best!", "わくわく した。みんな がんばったよ！", "Perfect! Let's put it up!", "かんぺき！ はりだそう！"],
     ]),
   ], ["Our class newspaper is done! Everyone will read it!", "かべしんぶんの できあがり！ みんなが よんで くれるね！"]),

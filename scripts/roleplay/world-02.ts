@@ -183,7 +183,7 @@ export const WORLD_02: LessonRolePlay[] = [
 
   L(40, "kiko", [
     T("Welcome to my snack shop! What do you want?", "わたしの おやつやさんへ ようこそ！ なにが ほしい？", [
-      ["I want two cookies, please.", "クッキーを 2つ ください。", "Two cookies! OK!", "クッキー 2つ！ はい！"],
+      ["I want two cookies, please.", "クッキーを ふたつ ください。", "Two cookies! OK!", "クッキー ふたつ！ はい！"],
       ["I want a donut, please.", "ドーナツを ください。", "A donut! OK!", "ドーナツ！ はい！"],
       ["I want candy, please.", "あめを ください。", "Candy! OK!", "あめ！ はい！"],
     ]),

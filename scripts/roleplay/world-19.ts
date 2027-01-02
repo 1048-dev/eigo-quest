@@ -103,26 +103,26 @@ export const WORLD_19: LessonRolePlay[] = [
   ], ["Great teamwork! Our car is fixed!", "すてきな チームワーク！ くるまが なおったね！"]),
 
   L(545, "haru", [
-    T("Let's play a tool quiz! Here's my hint. It's used for opening cans. What is it?", "どうぐ あてクイズを しよう！ ヒントだよ。かんを あけるのに つかうよ。なーんだ？", [
+    T("Let's play a tool quiz! Here's my hint. It's used for opening cans. What is it?", "どうぐ あてクイズを しよう！ ヒントだよ。かんを あける ために つかうよ。なーんだ？", [
       ["A can opener!", "かんきり！", "That's right! You're quick!", "せいかい！ はやいね！"],
       ["It's a can opener!", "かんきり だよ！", "Yes! Great guess!", "そう！ よく わかったね！"],
     ]),
     T("Now you give me a quiz! Give me a hint.", "こんどは きみが クイズを だして！ ヒントを ちょうだい。", [
-      ["It's used for cutting paper.", "かみを きるのに つかうよ。", "Easy! It's scissors!", "かんたん！ はさみ だね！"],
-      ["It's used for drawing lines.", "せんを ひくのに つかうよ。", "I know! It's a ruler!", "わかった！ じょうぎ だね！"],
+      ["It's used for cutting paper.", "かみを きる ために つかうよ。", "Easy! It's scissors!", "かんたん！ はさみ だね！"],
+      ["It's used for drawing lines.", "せんを ひく ために つかうよ。", "I know! It's a ruler!", "わかった！ じょうぎ だね！"],
       ["It's used for 〇〇.", "〇〇 に つかうよ。", "Oh! That's a tricky one!", "わあ！ むずかしいな！"],
     ]),
     T("Here's my next quiz. It's long and thin. Ask me a question!", "つぎの クイズだよ。ながくて ほそいよ。しつもんして みて！", [
-      ["Is it used for cutting?", "きるのに つかうの？", "No, it isn't! Here's another hint. It's used for writing.", "ううん、ちがうよ！ もう 1つ ヒント。かくのに つかうよ。"],
-      ["Is it used for writing?", "かくのに つかうの？", "Yes, it is! It's yellow, too!", "うん、そうだよ！ きいろいよ！"],
+      ["Is it used for cutting?", "きる ために つかうの？", "No, it isn't! Here's another hint. It's used for writing.", "ううん、ちがうよ！ もう 1つ ヒント。かく ために つかうよ。"],
+      ["Is it used for writing?", "かく ために つかうの？", "Yes, it is! It's yellow, too!", "うん、そうだよ！ きいろいよ！"],
     ]),
     T("So, what's my tool? Guess!", "じゃあ、ぼくの どうぐは なに？ あてて！", [
       ["It's a pencil!", "えんぴつ だよ！", "Right! You're a quiz master!", "せいかい！ クイズ めいじん だね！"],
       ["A pencil!", "えんぴつ！", "That's right! Well done!", "せいかい！ よく できたね！"],
     ]),
     T("Your turn again! Give me a really hard one!", "また きみの ばん！ すごく むずかしいのを ちょうだい！", [
-      ["It's used for cooking eggs.", "たまごを りょうりするのに つかうよ。", "Easy! A frying pan!", "かんたん！ フライパン！"],
-      ["It's used for washing dishes.", "おさらを あらうのに つかうよ。", "A sponge! I use it at home!", "スポンジ！ いえで つかってるよ！"],
+      ["It's used for cooking eggs.", "たまごを りょうりする ために つかうよ。", "Easy! A frying pan!", "かんたん！ フライパン！"],
+      ["It's used for washing dishes.", "おさらを あらう ために つかうよ。", "A sponge! I use it at home!", "スポンジ！ いえで つかってるよ！"],
     ]),
     T("That was fun! Do you want to play again?", "たのしかった！ もう いちど やりたい？", [
       ["Yes! One more time!", "うん！ もう 1かい！", "Great! Let's play after lunch!", "いいね！ おひるの あとに やろう！"],

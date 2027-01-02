@@ -227,17 +227,17 @@ export const WORLD_14: LessonRolePlay[] = [
       ["Welcome! What would you like?", "いらっしゃいませ！ なにに しますか？", "Everything looks yummy!", "ぜんぶ おいしそう！"],
       ["Hi! We have fruit and cookies!", "こんにちは！ くだものと クッキーが あります！", "Wow! Everything looks yummy!", "わあ！ ぜんぶ おいしそう！"],
     ]),
-    T("Can I have two peaches, please?", "もも 2こ ください。", [
+    T("Can I have two peaches, please?", "ももを ふたつ もらえますか？", [
       ["Sure! Here you go!", "いいよ！ はい、どうぞ！", "Thank you! They smell sweet!", "ありがとう！ あまい におい！"],
-      ["Of course! Here you go! Two peaches!", "もちろん！ はい、どうぞ！ もも 2こ！", "Thanks! They look great!", "ありがとう！ おいしそう！"],
+      ["Of course! Here you go! Two peaches!", "もちろん！ はい、どうぞ！ もも ふたつ！", "Thanks! They look great!", "ありがとう！ おいしそう！"],
     ]),
     T("How much are they?", "いくらですか？", [
       ["That's two hundred yen.", "200えんです。", "OK! Here's two hundred yen!", "わかった！ はい、200えん！"],
       ["Two hundred yen, please.", "200えん おねがいします。", "OK! Here you are.", "わかった！ はい、どうぞ。"],
     ]),
     T("Now I'm the seller! Welcome! What would you like?", "こんどは わたしが おみせの ひと！ いらっしゃいませ！ なにに しますか？", [
-      ["Can I have some cookies, please?", "クッキーを ください。", "Sure! Here you go!", "いいよ！ はい、どうぞ！"],
-      ["Can I have some cherries?", "さくらんぼを ください。", "Of course! They're the best in the market!", "もちろん！ いちばで いちばん おいしいよ！"],
+      ["Can I have some cookies, please?", "クッキーを もらえますか？", "Sure! Here you go!", "いいよ！ はい、どうぞ！"],
+      ["Can I have some cherries?", "さくらんぼを もらえますか？", "Of course! They're the best in the market!", "もちろん！ いちばで いちばん おいしいよ！"],
     ]),
     T("Now ask me the price!", "じゃあ、ねだんを きいて！", [
       ["How much are they?", "いくらですか？", "They're only a hundred yen!", "たった 100えん！"],

@@ -51,14 +51,14 @@ export const WORLD_07: LessonRolePlay[] = [
       ["I like music.", "おんがくが すき。", "Music is fun!", "おんがく たのしいね！"],
       ["I like 〇〇.", "〇〇 が すき。", "Oh, nice!", "いいね！"],
     ]),
-    T("I don't like spiders. Your turn!", "わたしは クモが にがて。きみの ばん！", [
-      ["I don't like snakes.", "ヘビが にがて。", "Oh! Snakes are scary!", "そうか！ ヘビ こわいよね！"],
-      ["I don't like bugs.", "むしが にがて。", "Really? I like ladybugs!", "そうなの？ わたしは てんとうむしが すき！"],
-      ["I don't like 〇〇.", "〇〇 が にがて。", "Oh, I see!", "そうなんだ！"],
+    T("I don't like spiders. Your turn!", "わたしは クモが すきじゃない。きみの ばん！", [
+      ["I don't like snakes.", "ヘビは すきじゃない。", "Oh! Snakes are scary!", "そうか！ ヘビ こわいよね！"],
+      ["I don't like bugs.", "むしは すきじゃない。", "Really? I like ladybugs!", "そうなの？ わたしは てんとうむしが すき！"],
+      ["I don't like 〇〇.", "〇〇 は すきじゃない。", "Oh, I see!", "そうなんだ！"],
     ]),
     T("Do you like carrots?", "にんじんは すき？", [
       ["Yes, I do. I like carrots!", "うん、すき。にんじん すき！", "Wow! Crunch, crunch!", "わあ！ ポリ ポリ！"],
-      ["No, I don't. I don't like carrots.", "ううん。にんじんは にがて。", "That's OK! I love them!", "いいよ！ わたしは だいすき！"],
+      ["No, I don't. I don't like carrots.", "ううん。にんじんは すきじゃない。", "That's OK! I love them!", "いいよ！ わたしは だいすき！"],
     ]),
     T("Let's play soccer on the terrace! Ready?", "テラスで サッカーしよう！ いい？", [
       ["Ready! Let's play!", "いいよ！ あそぼう！", "Here's the ball! Kick!", "ボールだよ！ けって！"],

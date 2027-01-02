@@ -1373,12 +1373,12 @@
             {
               "partner": {
                 "en": "I don't like spiders. Your turn!",
-                "ja": "わたしは クモが にがて。きみの ばん！"
+                "ja": "わたしは クモが すきじゃない。きみの ばん！"
               },
               "answers": [
                 {
                   "en": "I don't like snakes.",
-                  "ja": "ヘビが にがて。",
+                  "ja": "ヘビは すきじゃない。",
                   "reply": {
                     "en": "Oh! Snakes are scary!",
                     "ja": "そうか！ ヘビ こわいよね！"
@@ -1386,7 +1386,7 @@
                 },
                 {
                   "en": "I don't like bugs.",
-                  "ja": "むしが にがて。",
+                  "ja": "むしは すきじゃない。",
                   "reply": {
                     "en": "Really? I like ladybugs!",
                     "ja": "そうなの？ わたしは てんとうむしが すき！"
@@ -1394,7 +1394,7 @@
                 },
                 {
                   "en": "I don't like 〇〇.",
-                  "ja": "〇〇 が にがて。",
+                  "ja": "〇〇 は すきじゃない。",
                   "reply": {
                     "en": "Oh, I see!",
                     "ja": "そうなんだ！"
@@ -1418,7 +1418,7 @@
                 },
                 {
                   "en": "No, I don't. I don't like carrots.",
-                  "ja": "ううん。にんじんは にがて。",
+                  "ja": "ううん。にんじんは すきじゃない。",
                   "reply": {
                     "en": "That's OK! I love them!",
                     "ja": "いいよ！ わたしは だいすき！"
@@ -13433,7 +13433,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Yummy lesson! You can say a job and what someone can do well. And you can read low, row, blow, glow. Next, talk with Riko! このあと リコちゃんと おはなし してみてね。Bye-bye!",
-            "subtitleJa": "おいしい レッスン だったね！ しごとと じょうずに できる ことが いえるよ。low・row・blow・glow も よめたね。このあと リコちゃんと おはなし してみてね。バイバイ！ きょうの ぶん「かのじょは パンやさん。」「パンを じょうずに つくれる。」",
+            "subtitleJa": "おいしい レッスン だったね！ しごとと じょうずに できる ことが いえるよ。low・row・blow・glow も よめたね。このあと リコちゃんと おはなし してみてね。バイバイ！ きょうの ぶん「かのじょは パンやさんです。」「かのじょは パンを つくるのが じょうず。」",
             "subtitleEn": "Yummy lesson! You can say a job and what someone can do well. And you can read low, row, blow, glow. Next, talk with Riko! Bye-bye!",
             "gesture": "clap",
             "slide": {
@@ -14052,7 +14052,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Our town map is done! You can say where people work, and read window, yellow, pillow, and shadow. Next, talk with Kiko! このあと キコちゃんと おはなし してみてね。See you soon!",
-            "subtitleJa": "まちの ちずが できたね！ ひとが はたらく ばしょが いえて、window・yellow・pillow・shadow も よめたよ。このあと キコちゃんと おはなし してみてね。またね！ きょうの ぶん「かのじょは びょういんで はたらく。」「かれは しょうぼうしょで はたらく。」",
+            "subtitleJa": "まちの ちずが できたね！ ひとが はたらく ばしょが いえて、window・yellow・pillow・shadow も よめたよ。このあと キコちゃんと おはなし してみてね。またね！ きょうの ぶん「かのじょは びょういんで はたらいている。」「かれは しょうぼうしょで はたらいている。」",
             "subtitleEn": "Our town map is done! You can say where people work, and read window, yellow, pillow, and shadow. Next, talk with Kiko! See you soon!",
             "gesture": "clap",
             "slide": {

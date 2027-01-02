@@ -544,9 +544,9 @@ export const WORLD_10: LessonRolePlay[] = [
   ], ["Let's save water every day!", "まいにち みずを たいせつに しようね！"]),
 
   L(293, "haru", [
-    T("Welcome to the recycling center! Reduce, reuse, recycle! What can we do?", "リサイクルセンターへ ようこそ！ へらす、くりかえし つかう、リサイクル！ ぼくたちに なにが できる？", [
+    T("Welcome to the recycling center! Reduce, reuse, recycle! What can we do?", "リサイクルセンターへ ようこそ！ へらす、もう いちど つかう、リサイクル！ ぼくたちに なにが できる？", [
       ["We can use our own bags.", "じぶんの ふくろを つかえるよ。", "Yes! Reusable bags are great!", "そう！ エコバッグ、いいね！"],
-      ["Let's recycle cans and bottles.", "かんと ボトルを リサイクルしよう。", "Yes! They can become new things!", "そう！ あたらしい ものに なれるよ！"],
+      ["Let's recycle cans and bottles.", "かんや びんを リサイクルしよう。", "Yes! They can become new things!", "そう！ あたらしい ものに なれるよ！"],
     ]),
     T("Look at this can. Where does it go?", "この かんを みて。どこに いれる？", [
       ["It goes in the blue box.", "あおい はこに いれるよ。", "That's right!", "そのとおり！"],
@@ -564,7 +564,7 @@ export const WORLD_10: LessonRolePlay[] = [
       ["Yes! I use it for shopping.", "うん！ かいものに つかうよ。", "Great! Me too!", "いいね！ ぼくも！"],
       ["No. Let's make one!", "ううん。つくろう！", "Good idea! We can use an old shirt!", "いい かんがえ！ ふるい シャツで つくれるよ！"],
     ]),
-  ], ["Reduce, reuse, recycle! We can do it!", "へらす、くりかえし つかう、リサイクル！ ぼくたちなら できる！"]),
+  ], ["Reduce, reuse, recycle! We can do it!", "へらす、もう いちど つかう、リサイクル！ ぼくたちなら できる！"]),
 
   L(294, "riko", [
     T("Nobody is in this room. But the lights are on!", "この へやには だれも いない。でも でんきが ついてる！", [
