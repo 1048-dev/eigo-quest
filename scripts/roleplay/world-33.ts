@@ -516,7 +516,7 @@ export const WORLD_33: LessonRolePlay[] = [
 
   L(982, "riko", [
     T("Let's pretend I'm an old man on a bench in Harbor Town. Oh dear, oh dear!", "わたしは ハーバータウンの ベンチに すわって いる おじいさんって ことに しよう。やれやれ、こまったなあ！", [
-      ["Good morning! Are you OK? Do you need anything?", "おはよう ございます！ だいじょうぶ ですか？ なにか ひつような ものは ありますか？", "I'm fine, but this bag of oranges is a little heavy.", "げんき だけど、この オレンジの ふくろが ちょっと おもくてね。"],
+      ["Good morning! Are you OK? Do you need anything?", "おはよう ございます！ だいじょうぶ ですか？ なにか ひつような ものは ありますか？", "I'm fine, but this bag of oranges is a little heavy.", "だいじょうぶ だけど、この オレンジの ふくろが ちょっと おもくてね。"],
       ["Are you OK? Do you need anything?", "だいじょうぶ ですか？ なにか ひつような ものは ありますか？", "Thank you for asking. This bag of oranges is a little heavy.", "きいて くれて ありがとう。この オレンジの ふくろが ちょっと おもくてね。"],
     ]),
     T("I live just up the hill. Hmm, how can I carry these oranges?", "すぐ そこの さかの うえに すんで いるんだ。うーん、この オレンジ、どう やって はこぼうかな？", [

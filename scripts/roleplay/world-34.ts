@@ -104,8 +104,8 @@ export const WORLD_34: LessonRolePlay[] = [
 
   L(995, "kiko", [
     T("Let's pretend I'm a staff member at the airport. Hello! Can I help you?", "わたしは くうこうの スタッフって ことに しよう。こんにちは！ なにか おこまり ですか？", [
-      ["Excuse me. Do you know where gate 23B is?", "すみません。23Bばん ゲートが どこか しって いますか？", "Yes! Go up the stairs and turn left.", "はい！ かいだんを あがって、ひだりに まがって ください。"],
-      ["Hello! Excuse me. Do you know where gate 23B is?", "こんにちは！ すみません。23Bばん ゲートが どこか しって いますか？", "Of course! Go up the stairs and turn left.", "もちろん！ かいだんを あがって、ひだりに まがって ください。"],
+      ["Excuse me. Do you know where gate 23B is?", "すみません。23Bばん ゲートが どこか ごぞんじ ですか？", "Yes! Go up the stairs and turn left.", "はい！ かいだんを あがって、ひだりに まがって ください。"],
+      ["Hello! Excuse me. Do you know where gate 23B is?", "こんにちは！ すみません。23Bばん ゲートが どこか ごぞんじ ですか？", "Of course! Go up the stairs and turn left.", "もちろん！ かいだんを あがって、ひだりに まがって ください。"],
     ]),
     T("Can you say it back to me?", "もう いちど いって みて くれる？", [
       ["Sure. Go up the stairs and turn left.", "うん。かいだんを あがって、ひだりに まがる。", "That's right! You listened well.", "そのとおり！ よく きいて いたね。"],
@@ -115,7 +115,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Yes! It's this one. It says Stairs.", "うん！ これだよ。かいだんって かいて ある。", "Great eyes! Up you go!", "よく みつけたね！ さあ、あがって！"],
       ["Yes! There it is, on the left.", "うん！ あった、ひだりがわに。", "Yes, that's it! Up you go!", "そう、それよ！ さあ、あがって！"],
     ]),
-    T("Now let's switch! You're the staff member, and I'm a traveler. Excuse me. Do you know where gate 23B is?", "こんどは こうたい！ きみが スタッフで、わたしが りょこうしゃ。すみません。23Bばん ゲートが どこか しって いますか？", [
+    T("Now let's switch! You're the staff member, and I'm a traveler. Excuse me. Do you know where gate 23B is?", "こんどは こうたい！ きみが スタッフで、わたしが りょこうしゃ。すみません。23Bばん ゲートが どこか ごぞんじ ですか？", [
       ["Yes! Go up the stairs and turn left.", "はい！ かいだんを あがって、ひだりに まがって ください。", "Thank you so much! Up the stairs, then left.", "ほんとうに ありがとう！ かいだんを あがって、ひだりね。"],
       ["Sure! Go up the stairs and turn left. You can't miss it!", "はい！ かいだんを あがって、ひだりに まがって ください。すぐ わかりますよ！", "Thank you so much! You're very kind.", "ほんとうに ありがとう！ とても しんせつね。"],
     ]),
