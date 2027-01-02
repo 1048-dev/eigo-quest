@@ -458,13 +458,13 @@ export const WORLD_05: LessonRolePlay[] = [
   ], ["Showing pencil cases is fun!", "ふでばこ みせっこ、たのしいね！"]),
 
   L(144, "birimo", [
-    T("Let's draw pumpkins! How many pencils do you have?", "かぼちゃを かこう！ えんぴつは なんぼん ある？", [
-      ["I have three pencils.", "えんぴつが 3ぼん あるよ。", "Three! Great!", "3ぼん！ いいね！"],
-      ["I have one pencil.", "えんぴつが 1ぽん あるよ。", "Me too! Mine is in my pocket!", "ぼくも！ ポケットに あるよ！"],
+    T("Let's draw pumpkins! How many pencils do you have?", "かぼちゃを かこう！ えんぴつは なんぼん もってる？", [
+      ["I have three pencils.", "えんぴつを 3ぼん もってるよ。", "Three! Great!", "3ぼん！ いいね！"],
+      ["I have one pencil.", "えんぴつを 1ぽん もってるよ。", "Me too! Mine is in my pocket!", "ぼくも！ ポケットに あるよ！"],
     ]),
     T("Now you ask me about crayons!", "こんどは クレヨンの こと きいてみて！", [
       ["How many crayons?", "クレヨンは なんぼん？", "Twelve! Orange, yellow, green...", "12ほん！ オレンジ、きいろ、みどり…"],
-      ["How many crayons do you have?", "クレヨンは なんぼん ある？", "I have twelve crayons!", "クレヨンは 12ほん あるよ！"],
+      ["How many crayons do you have?", "クレヨンは なんぼん もってる？", "I have twelve crayons!", "クレヨンを 12ほん もってるよ！"],
     ]),
     T("Let's draw! How many pumpkins do you have?", "かこう！ かぼちゃは いくつ ある？", [
       ["I have two pumpkins.", "かぼちゃが 2こ。", "Two! Color them orange!", "2こ！ オレンジに ぬろう！"],

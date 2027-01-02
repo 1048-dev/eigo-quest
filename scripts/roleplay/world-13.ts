@@ -589,7 +589,7 @@ export const WORLD_13: LessonRolePlay[] = [
 
   L(385, "haru", [
     T("Let's pretend. I'm a kid from this town. Guess what? I have a pet!", "ごっこあそびを しよう。ぼくは この まちの こ。ねえ きいて！ ぼく、ペットを かってるんだ！", [
-      ["That's cool! What kind?", "いいね！ どんな ペット？", "A lizard! He's green!", "トカゲ！ みどりいろなんだ！"],
+      ["That's cool! What kind?", "かっこいい！ どんなの？", "A lizard! He's green!", "トカゲ！ みどりいろなんだ！"],
       ["Really? What kind of pet?", "ほんとう？ どんな ペット？", "A lizard! He's so cute!", "トカゲ！ すごく かわいいんだ！"],
     ]),
     T("His name is Rocky. He eats bugs!", "なまえは ロッキー。むしを たべるんだ！", [
@@ -607,7 +607,7 @@ export const WORLD_13: LessonRolePlay[] = [
     ]),
     T("I love summer festivals! Look at the lanterns!", "ぼく、なつまつりが だいすき！ ちょうちんを みて！", [
       ["Really? Me too!", "ほんとう？ わたしも！", "Let's go together tomorrow!", "あした いっしょに いこう！"],
-      ["That's cool! The lanterns are pretty!", "すてき！ ちょうちんが きれい！", "Yes! Red and yellow!", "うん！ あかと きいろ！"],
+      ["That's cool! The lanterns are pretty!", "かっこいい！ ちょうちんが きれい！", "Yes! Red and yellow!", "うん！ あかと きいろ！"],
     ]),
     T("Rocky likes lanterns, too. He's in my pocket!", "ロッキーも ちょうちんが すきなんだ。ぼくの ポケットに いるよ！", [
       ["Sorry? Can you say that again?", "えっ？ もう いちど いって くれる？", "Rocky is in my pocket! Ha ha!", "ロッキーが ポケットに いるの！ あはは！"],

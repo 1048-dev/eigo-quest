@@ -1801,7 +1801,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "Quiz time! ごはんを ください、って おねがい したい。どっち？ Rice, please? Or I like rice?",
-            "subtitleJa": "クイズ！ 「ごはん ください」と おねがい したい ときは どっち？",
+            "subtitleJa": "クイズ！ 「ごはん ください」と おねがい したい ときは どっち？ Rice, please? それとも I like rice?",
             "subtitleEn": "Quiz time! Rice, please? Or I like rice?",
             "gesture": "think",
             "slide": {
@@ -14077,12 +14077,12 @@
             {
               "partner": {
                 "en": "Let's draw pumpkins! How many pencils do you have?",
-                "ja": "かぼちゃを かこう！ えんぴつは なんぼん ある？"
+                "ja": "かぼちゃを かこう！ えんぴつは なんぼん もってる？"
               },
               "answers": [
                 {
                   "en": "I have three pencils.",
-                  "ja": "えんぴつが 3ぼん あるよ。",
+                  "ja": "えんぴつを 3ぼん もってるよ。",
                   "reply": {
                     "en": "Three! Great!",
                     "ja": "3ぼん！ いいね！"
@@ -14090,7 +14090,7 @@
                 },
                 {
                   "en": "I have one pencil.",
-                  "ja": "えんぴつが 1ぽん あるよ。",
+                  "ja": "えんぴつを 1ぽん もってるよ。",
                   "reply": {
                     "en": "Me too! Mine is in my pocket!",
                     "ja": "ぼくも！ ポケットに あるよ！"
@@ -14114,10 +14114,10 @@
                 },
                 {
                   "en": "How many crayons do you have?",
-                  "ja": "クレヨンは なんぼん ある？",
+                  "ja": "クレヨンは なんぼん もってる？",
                   "reply": {
                     "en": "I have twelve crayons!",
-                    "ja": "クレヨンは 12ほん あるよ！"
+                    "ja": "クレヨンを 12ほん もってるよ！"
                   }
                 }
               ]

@@ -47,7 +47,7 @@ export const OPS = [
   ...A(443, 19, "It's B! The sunflowers are growing tall. Many flowers, so are. You're growing, too, my friends. Did you get it?", "こたえは B！「ひまわりが おおきく そだっています。」 はなが たくさん だから are。みんなも ぐんぐん そだってるね。あたったかな？", ["The sunflowers are growing tall."]),
   ...A(445, 19, "It's B! Today, I'm writing my diary. I am plus ing. Your diary is going to be wonderful!", "こたえは B！「きょう、わたしは にっきを かいています。」 I am ＋ ing だね。あなたの にっき、きっと すてきに なるよ！", ["Today, I'm writing my diary."]),
   ...A(447, 19, "It's B! He's holding a balloon. In your hands, holding. On your body, wearing. Super detective!", "こたえは B！「ふうせんを もって います。」 てに もつのは holding。からだに つけるのは wearing。すごい たんてい！", ["He's holding a balloon."]),
-  ...A(451, 19, "It's B! People lived here long ago. Long ago is the past, so we add D. You're a real ruins expert!", "こたえは B！「むかし、人びとが ここに すんで いました。」 long ago は すぎた ことだから d を つけるよ。ほんものの いせき はかせ！", ["People lived here long ago."]),
+  ...A(451, 19, "It's B! People lived here long ago. Long ago is the past, so we add D. You're a real ruins expert!", "こたえは B！「むかし ここに 人が すんでいました。」 long ago は すぎた ことだから d を つけるよ。ほんものの いせき はかせ！", ["People lived here long ago."]),
   ...A(454, 19, "It's B! Did you see that? After did, the action word stays plain. See, not saw. Did you get it?", "こたえは B！「いまの、見た？」 did の あとは うごきの ことばは そのまま。saw じゃ なくて see。あたったかな？", ["Did you see that?"]),
   ...A(458, 19, "It's B! I didn't know. After didn't, say know. Rumble, rumble. The door opens for you!", "こたえは B！「しらなかった。」 didn't の あとは know。ゴゴゴゴ。とびらが あいたよ！", ["I didn't know."]),
   ...A(460, 19, "It's A! What did you do there? He went last weekend, so we use did. Nice catch!", "こたえは A！「そこで なにを したの？」 せんしゅうまつの ことだから did を つかうよ。ナイス キャッチ！", ["What did you do there?"]),

@@ -47,7 +47,7 @@ export const OPS = [
   // L966 wrap: "plates push against each other" = プレートどうしが おしあう (s6, s15, school); wrap drops どうし
   [966, "teacher.segments.20.subtitleJa", "「どうして じしんは おきるの？ ― プレートが おしあう から。」", "「どうして じしんは おきるの？ ― プレートどうしが おしあう からだよ。」"],
   // L585 s6: the voice appends Haru's board line "We're going to cook together? It will be fun!" but the subtitle has only たのしく なりそう
-  [585, "teacher.segments.6.subtitleJa", "ハルくん「たのしく なりそう！」", "ハルくん「たのしく なりそう！」 きょうの 文「いっしょに りょうり？ たのしく なりそう！」"],
+  [585, "teacher.segments.6.subtitleJa", "ハルくん「たのしく なりそう！」", "ハルくん「いっしょに りょうり？ たのしく なりそう！」"],
 ];
 
 function main() {
