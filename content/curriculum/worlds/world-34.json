@@ -5255,7 +5255,7 @@
               "answers": [
                 {
                   "en": "Hello. I'd like to change some yen, please.",
-                  "ja": "こんにちは。えんを りょうがえ したいです。",
+                  "ja": "こんにちは。えんを りょうがえ したいのですが。",
                   "reply": {
                     "en": "Sure. Here are your dollars.",
                     "ja": "かしこまりました。はい、ドル です。"
@@ -5263,7 +5263,7 @@
                 },
                 {
                   "en": "I'd like to change some yen to dollars, please.",
-                  "ja": "えんを ドルに りょうがえ したいです。",
+                  "ja": "えんを ドルに りょうがえ したいのですが。",
                   "reply": {
                     "en": "Sure! Here are your dollars.",
                     "ja": "かしこまりました！ はい、ドル です。"
@@ -5279,7 +5279,7 @@
               "answers": [
                 {
                   "en": "Yes. Could we have some coins, too?",
-                  "ja": "はい。コインも もらえますか？",
+                  "ja": "はい。コインも いただけますか？",
                   "reply": {
                     "en": "Certainly. Here you are.",
                     "ja": "かしこまりました。どうぞ。"
@@ -5287,7 +5287,7 @@
                 },
                 {
                   "en": "Could we have some coins, too? They're good for the bus.",
-                  "ja": "コインも もらえますか？ バスに のる とき べんり だから。",
+                  "ja": "コインも いただけますか？ バスに のる とき べんり だから。",
                   "reply": {
                     "en": "Good idea! Here are some coins.",
                     "ja": "いい かんがえ ですね！ はい、コイン です。"
@@ -5322,7 +5322,7 @@
             {
               "partner": {
                 "en": "Now let's switch! You're the clerk, and I'm the traveler. I'd like to change some yen, please!",
-                "ja": "こんどは こうたい！ きみが かかりの ひとで、わたしが りょこうしゃ。えんを りょうがえ したいです！"
+                "ja": "こんどは こうたい！ きみが かかりの ひとで、わたしが りょこうしゃ。えんを りょうがえ したいのですが。"
               },
               "answers": [
                 {
@@ -5635,7 +5635,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Let's count it together. Ten, twenty, thirty!",
-            "subtitleJa": "「いっしょに かぞえよう。 ― 10、20、30！」",
+            "subtitleJa": "「いっしょに かぞえよう。 ― 10、20、30！」 きょうの 文「ありがとう。いっしょに かぞえよう。」",
             "subtitleEn": "Let's count it together. Ten, twenty, thirty!",
             "gesture": "nod",
             "slide": {
@@ -15579,7 +15579,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Tell your day in order. First, then, after that, finally. Four steps, like a ladder!",
-            "subtitleJa": "きょうの ゴール。1日の ことを じゅんばんに はなそう。first、then、after that、finally。はしごみたいに 4だんだよ！ きょうの 文「時計台に いった。」「それから、川で ボートに のった。」「さいごに、まちの はくぶつかんに いった。」「すばらしい 1日だった！」",
+            "subtitleJa": "きょうの ゴール。1日の ことを じゅんばんに はなそう。first、then、after that、finally。はしごみたいに 4だんだよ！ きょうの 文「とけいだいに いったよ。それから、川で ボートに のったよ。」「さいごに はくぶつかんへ いったよ。すてきな 1日だった！」",
             "subtitleEn": "Today's goal. Tell your day in order. First, then, after that, finally. Four steps, like a ladder!",
             "gesture": "point",
             "slide": {
@@ -15862,7 +15862,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B, finally! Finally means the last thing. Amazing!",
-            "subtitleJa": "こたえは B、finally！ finally は「さいごに」と いう いみ。すごい！ きょうの 文「さいごに、まちの はくぶつかんに いった。」「すばらしい 1日だった！」",
+            "subtitleJa": "こたえは B、finally！ finally は「さいごに」と いう いみ。すごい！ きょうの 文「さいごに はくぶつかんへ いったよ。すてきな 1日だった！」",
             "subtitleEn": "It's B, finally! Finally means the last thing. Amazing!",
             "gesture": "clap",
             "slide": {
@@ -15877,7 +15877,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Five stamps! You can tell your day in order and ask, What did you do after that? Next, go and talk with Kiko! See you!",
-            "subtitleJa": "スタンプ 5つ！ 1日の ことを じゅんばんに はなせるし、「その あと なにを したの？」と きけるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「時計台に 行った。それから、川で ボートに のった。」「その あと なにを したの？ ― その あと、川の そばで おひるごはんを 食べた。」「さいごに、まちの はくぶつかんへ 行った。すばらしい 一日だった！」",
+            "subtitleJa": "スタンプ 5つ！ 1日の ことを じゅんばんに はなせるし、「その あと なにを したの？」と きけるね。このあと キコちゃんと おはなし してね！ またね！ きょうの 文「とけいだいに いったよ。それから、川で ボートに のったよ。」「その あと なにを したの？ ― その あと、川の そばで おひるごはんを たべたよ。」「さいごに はくぶつかんへ いったよ。すてきな 1日だった！」",
             "subtitleEn": "Five stamps! You can tell your day in order and ask, What did you do after that? Next, go and talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {

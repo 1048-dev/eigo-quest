@@ -4642,12 +4642,12 @@
             {
               "partner": {
                 "en": "Whoooo! What's that? I'm scared! Is it a ghost?",
-                "ja": "ヒューー！ あれ なに？ こわいよ！ おばけ？"
+                "ja": "ウゥゥー！ あれ なに？ こわいよ！ おばけ？"
               },
               "answers": [
                 {
                   "en": "No! It can't be a ghost. Ghosts aren't real!",
-                  "ja": "ちがうよ！ おばけの はずが ない。おばけは ほんとは いないよ！",
+                  "ja": "ちがうよ！ おばけの はずが ないよ。おばけは ほんとうは いないもの！",
                   "reply": {
                     "en": "Really? But I'm still scared!",
                     "ja": "ほんと？ でも まだ こわいよ！"
@@ -4655,7 +4655,7 @@
                 },
                 {
                   "en": "No, it isn't. Ghosts aren't real!",
-                  "ja": "ちがうよ。おばけは ほんとは いないよ！",
+                  "ja": "ちがうよ。おばけは ほんとうは いないもの！",
                   "reply": {
                     "en": "Really? But I'm still scared!",
                     "ja": "ほんと？ でも まだ こわいよ！"
@@ -4666,7 +4666,7 @@
             {
               "partner": {
                 "en": "Listen! Whoooo! It's coming from the tunnel. What is it?",
-                "ja": "きいて！ ヒューー！ トンネルから きこえる。なに？"
+                "ja": "きいて！ ウゥゥー！ トンネルから きこえる。なに？"
               },
               "answers": [
                 {
@@ -5095,7 +5095,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! It can't be a ghost. It's only the wind. Nothing to be scared of!",
-            "subtitleJa": "こたえは B！「おばけの はずが ないよ。」 ただの かぜだね。こわく ないね！ さいごに「おばけは ほんとうは いないよ！」",
+            "subtitleJa": "こたえは B！「おばけの はずが ないよ。」 ただの かぜだね。こわく ないね！ さいごに「おばけは ほんとうは いないもの！」",
             "subtitleEn": "It's B! It can't be a ghost. It's only the wind. Nothing to be scared of!",
             "gesture": "clap",
             "slide": {
@@ -7232,7 +7232,7 @@
               "answers": [
                 {
                   "en": "The crown was here yesterday. Now it's gone.",
-                  "ja": "きのうは ここに おうかんが あったのに。いまは なくなってる。",
+                  "ja": "おうかんは きのう ここに あったのに。いまは ない。",
                   "reply": {
                     "en": "Oh no! Luma loves that crown!",
                     "ja": "たいへん！ ルーマは あの おうかんが だいすき なのに！"
@@ -7304,7 +7304,7 @@
               "answers": [
                 {
                   "en": "Yes! It must be somewhere in the cave.",
-                  "ja": "うん！ きっと どうくつの どこかに あるよ。",
+                  "ja": "うん！ どうくつの どこかに ある はずだよ。",
                   "reply": {
                     "en": "In the cave? Let's look everywhere!",
                     "ja": "どうくつの なか？ あちこち さがそう！"

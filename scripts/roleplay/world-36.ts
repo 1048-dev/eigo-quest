@@ -364,8 +364,8 @@ export const WORLD_36: LessonRolePlay[] = [
       ["Giant squid! Are you ready?", "ダイオウイカ！ じゅんびは いい？", "Ready! Turn over the sand timer!", "じゅんび オーケー！ すなどけいを ひっくりかえして！"],
     ]),
     T("The main point is that giant squid are really big. The biggest ones are about 12 to 13 meters long!", "いちばん だいじな ことは、ダイオウイカが とても おおきい ことです。いちばん おおきい ものは 12から 13メートルくらい！", [
-      ["Time's up! That was a great summary.", "しゅうりょう！ すばらしい まとめ だったよ。", "Thank you! I did it in time!", "ありがとう！ まにあった！"],
-      ["Time's up! That was a great summary. Where did you find that?", "しゅうりょう！ すばらしい まとめ だったよ。それ、どこで しったの？", "Thanks! I found it in Mr. Oswin's book.", "ありがとう！ オズウィンさんの ほんで みつけたんだ。"],
+      ["Time's up! That was a great summary.", "じかん ぎれ！ すばらしい まとめ だったよ。", "Thank you! I did it in time!", "ありがとう！ まにあった！"],
+      ["Time's up! That was a great summary. Where did you find that?", "じかん ぎれ！ すばらしい まとめ だったよ。それ、どこで しったの？", "Thanks! I found it in Mr. Oswin's book.", "ありがとう！ オズウィンさんの ほんで みつけたんだ。"],
     ]),
     T("Let's switch back! I'm Lumi again. Look, the Lamp of Knowledge is glowing! What do you see?", "また こうたい！ ぼくが ルミに もどるね。みて、ちしきの ランプが ひかってる！ なにが みえる？", [
       ["A third pearl!", "3つめの しんじゅ！", "Yes! Your summaries made it glow!", "そう！ きみたちの まとめで ひかったんだ！"],

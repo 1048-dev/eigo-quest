@@ -200,18 +200,18 @@ export const WORLD_34: LessonRolePlay[] = [
 
   L(999, "kiko", [
     T("Let's pretend I'm the clerk at the currency exchange. Hello! How can I help you?", "わたしは りょうがえじょの かかりの ひとって ことに しよう。こんにちは！ ごようけんを どうぞ。", [
-      ["Hello. I'd like to change some yen, please.", "こんにちは。えんを りょうがえ したいです。", "Sure. Here are your dollars.", "かしこまりました。はい、ドル です。"],
-      ["I'd like to change some yen to dollars, please.", "えんを ドルに りょうがえ したいです。", "Sure! Here are your dollars.", "かしこまりました！ はい、ドル です。"],
+      ["Hello. I'd like to change some yen, please.", "こんにちは。えんを りょうがえ したいのですが。", "Sure. Here are your dollars.", "かしこまりました。はい、ドル です。"],
+      ["I'd like to change some yen to dollars, please.", "えんを ドルに りょうがえ したいのですが。", "Sure! Here are your dollars.", "かしこまりました！ はい、ドル です。"],
     ]),
     T("Is there anything else?", "ほかに なにか ありますか？", [
-      ["Yes. Could we have some coins, too?", "はい。コインも もらえますか？", "Certainly. Here you are.", "かしこまりました。どうぞ。"],
-      ["Could we have some coins, too? They're good for the bus.", "コインも もらえますか？ バスに のる とき べんり だから。", "Good idea! Here are some coins.", "いい かんがえ ですね！ はい、コイン です。"],
+      ["Yes. Could we have some coins, too?", "はい。コインも いただけますか？", "Certainly. Here you are.", "かしこまりました。どうぞ。"],
+      ["Could we have some coins, too? They're good for the bus.", "コインも いただけますか？ バスに のる とき べんり だから。", "Good idea! Here are some coins.", "いい かんがえ ですね！ はい、コイン です。"],
     ]),
     T("Here's your money. Let's count it together!", "はい、おかね です。いっしょに かぞえましょう！", [
       ["Ten, twenty, thirty dollars!", "10、20、30ドル！", "Perfect counting!", "かんぺきな かぞえかた！"],
       ["OK! Ten, twenty, thirty dollars! It's all here.", "うん！ 10、20、30ドル！ ぜんぶ ある。", "That's right! It's all here.", "そのとおり！ ぜんぶ ありますね。"],
     ]),
-    T("Now let's switch! You're the clerk, and I'm the traveler. I'd like to change some yen, please!", "こんどは こうたい！ きみが かかりの ひとで、わたしが りょこうしゃ。えんを りょうがえ したいです！", [
+    T("Now let's switch! You're the clerk, and I'm the traveler. I'd like to change some yen, please!", "こんどは こうたい！ きみが かかりの ひとで、わたしが りょこうしゃ。えんを りょうがえ したいのですが。", [
       ["Certainly. Here you are.", "かしこまりました。どうぞ。", "Thank you!", "ありがとう！"],
       ["Certainly. Here you are. Here are your dollars.", "かしこまりました。どうぞ。はい、ドル です。", "Thank you! Dollars, at last!", "ありがとう！ やっと ドルだ！"],
     ]),

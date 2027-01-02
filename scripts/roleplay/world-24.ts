@@ -549,16 +549,16 @@ export const WORLD_24: LessonRolePlay[] = [
 
   L(713, "haru", [
     T("Good morning! We're in Crystal City. I want to go to the museum. How do I get there?", "おはよう！ クリスタル・シティに ついたよ。はくぶつかんに いきたいな。どうやって いけば いい？", [
-      ["Take the underground line to the museum.", "ちかてつで はくぶつかんへ いこう。", "The underground line! OK!", "ちかてつ だね！ わかった！"],
+      ["Take the underground line to the museum.", "ちかてつで はくぶつかんへ いってね。", "The underground line! OK!", "ちかてつ だね！ わかった！"],
       ["Take the subway. Here's the map!", "ちかてつに のって。はい、ちず だよ！", "The subway! OK!", "ちかてつ だね！ わかった！"],
     ]),
     T("Which line do I take first?", "さいしょに どの せんに のれば いい？", [
-      ["First, take the Blue Line.", "まず、ブルーラインに のって。", "The Blue Line. Got it!", "ブルーライン だね。わかった！"],
-      ["The Blue Line. It's over there!", "ブルーライン。あそこだよ！", "I see it! Got it!", "みえた！ わかった！"],
+      ["First, take the Blue Line.", "まず、ブルー・ラインに のって。", "The Blue Line. Got it!", "ブルー・ライン だね。わかった！"],
+      ["The Blue Line. It's over there!", "ブルー・ライン。あそこだよ！", "I see it! Got it!", "みえた！ わかった！"],
     ]),
     T("Then what?", "それから？", [
       ["Change trains at Crystal Square.", "クリスタル・スクエアで のりかえて。", "Crystal Square. OK!", "クリスタル・スクエア だね。わかった！"],
-      ["Then, take the Green Line.", "それから、グリーンラインに のって。", "The Green Line. OK!", "グリーンライン だね。わかった！"],
+      ["Then, take the Green Line.", "それから、グリーン・ラインに のって。", "The Green Line. OK!", "グリーン・ライン だね。わかった！"],
     ]),
     T("Where do I get off?", "どこで おりれば いい？", [
       ["Get off at the second stop.", "2つめの えきで おりて。", "The second stop. Easy!", "2つめの えき。かんたん だね！"],

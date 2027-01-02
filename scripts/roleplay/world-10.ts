@@ -491,8 +491,8 @@ export const WORLD_10: LessonRolePlay[] = [
       ["I recommend cookies. You can make them at home.", "クッキーが おすすめ。いえで つくれるよ。", "Fun! Let's bake some!", "たのしそう！ やいて みよう！"],
     ]),
     T("Our book is done! What do we say to everyone?", "ずかんが できたね！ みんなに なんて いう？", [
-      ["Please read our book!", "わたしたちの ほんを よんでね！", "Yes! I hope everyone reads it!", "そう！ みんなが よんで くれると いいね！"],
-      ["Our book is fun! Read it, everyone!", "たのしい ほんだよ！ みんな よんでね！", "Yes! Read it, everyone!", "そう！ みんな、よんでね！"],
+      ["Please read our book!", "わたしたちの ずかんを よんでね！", "Yes! I hope everyone reads it!", "そう！ みんなが よんで くれると いいね！"],
+      ["Our book is fun! Read it, everyone!", "たのしい ずかんだよ！ みんな よんでね！", "Yes! Read it, everyone!", "そう！ みんな、よんでね！"],
     ]),
   ], ["What a wonderful book!", "すてきな ずかんだね！"]),
 

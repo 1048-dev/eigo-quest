@@ -371,7 +371,7 @@ export const WORLD_21: LessonRolePlay[] = [
       ["I'm so happy!", "すごく うれしい！", "Me too! What a busy day!", "わたしも！ いそがしい 1にち だったね！"],
       ["I feel great! Thank you!", "さいこうの きもち！ ありがとう！", "Yay! We worked so hard!", "やった！ すごく がんばったね！"],
     ]),
-  ], ["Messages connect people! Thanks for your help!", "メッセージは ひとと ひとを つなぐね！ てつだって くれて ありがとう！"]),
+  ], ["Messages connect people! Thanks for your help!", "でんごんは ひとと ひとを つなぐね！ てつだって くれて ありがとう！"]),
 
   L(616, "birimo", [
     T("I'm the detective today! The pie is missing! What were you doing at seven?", "きょうは ぼくが たんてい！ パイが きえちゃった！ 7じに なにを してた？", [

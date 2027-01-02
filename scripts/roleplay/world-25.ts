@@ -177,11 +177,11 @@ export const WORLD_25: LessonRolePlay[] = [
   ], ["Great detective thinking today! Let's go and try the key.", "きょうは すごい たんていの かんがえだったね！ かぎを ためしに いこう。"]),
 
   L(728, "birimo", [
-    T("Whoooo! What's that? I'm scared! Is it a ghost?", "ヒューー！ あれ なに？ こわいよ！ おばけ？", [
-      ["No! It can't be a ghost. Ghosts aren't real!", "ちがうよ！ おばけの はずが ない。おばけは ほんとは いないよ！", "Really? But I'm still scared!", "ほんと？ でも まだ こわいよ！"],
-      ["No, it isn't. Ghosts aren't real!", "ちがうよ。おばけは ほんとは いないよ！", "Really? But I'm still scared!", "ほんと？ でも まだ こわいよ！"],
+    T("Whoooo! What's that? I'm scared! Is it a ghost?", "ウゥゥー！ あれ なに？ こわいよ！ おばけ？", [
+      ["No! It can't be a ghost. Ghosts aren't real!", "ちがうよ！ おばけの はずが ないよ。おばけは ほんとうは いないもの！", "Really? But I'm still scared!", "ほんと？ でも まだ こわいよ！"],
+      ["No, it isn't. Ghosts aren't real!", "ちがうよ。おばけは ほんとうは いないもの！", "Really? But I'm still scared!", "ほんと？ でも まだ こわいよ！"],
     ]),
-    T("Listen! Whoooo! It's coming from the tunnel. What is it?", "きいて！ ヒューー！ トンネルから きこえる。なに？", [
+    T("Listen! Whoooo! It's coming from the tunnel. What is it?", "きいて！ ウゥゥー！ トンネルから きこえる。なに？", [
       ["Don't worry. It's only the wind.", "しんぱい しないで。ただの かぜだよ。", "Only the wind? Oh, OK.", "ただの かぜ？ そっか。"],
       ["It's the wind in the tunnel.", "トンネルの なかの かぜ だよ。", "The wind? Oh, OK.", "かぜ？ そっか。"],
     ]),
@@ -275,7 +275,7 @@ export const WORLD_25: LessonRolePlay[] = [
 
   L(732, "birimo", [
     T("Look! The glass box is empty! What was in it?", "みて！ ガラスの はこが からっぽ だよ！ なにが はいってたっけ？", [
-      ["The crown was here yesterday. Now it's gone.", "きのうは ここに おうかんが あったのに。いまは なくなってる。", "Oh no! Luma loves that crown!", "たいへん！ ルーマは あの おうかんが だいすき なのに！"],
+      ["The crown was here yesterday. Now it's gone.", "おうかんは きのう ここに あったのに。いまは ない。", "Oh no! Luma loves that crown!", "たいへん！ ルーマは あの おうかんが だいすき なのに！"],
       ["A crystal crown! Oh no!", "クリスタルの おうかん！ たいへん！", "Oh no! Luma loves that crown!", "たいへん！ ルーマは あの おうかんが だいすき なのに！"],
     ]),
     T("Luma is coming. She looks sad. What can we ask her?", "ルーマが くるよ。かなしそう。なにを きいたら いいかな？", [
@@ -287,7 +287,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["Nobody knows. It's a mystery!", "だれも しらないんだ。なぞ だよ！", "Oh no! Poor Luma.", "そんな！ ルーマ、かわいそう。"],
     ]),
     T("Where can the crown be? Do you have an idea?", "おうかんは どこに あるのかな？ なにか アイデア ある？", [
-      ["Yes! It must be somewhere in the cave.", "うん！ きっと どうくつの どこかに あるよ。", "In the cave? Let's look everywhere!", "どうくつの なか？ あちこち さがそう！"],
+      ["Yes! It must be somewhere in the cave.", "うん！ どうくつの どこかに ある はずだよ。", "In the cave? Let's look everywhere!", "どうくつの なか？ あちこち さがそう！"],
       ["Yes! Maybe it's under the bridge.", "うん！ はしの したに あるかも。", "Under the bridge? Let's look there!", "はしの した？ そこを さがそう！"],
     ]),
     T("Wait! I want to touch the glass box. Is that OK?", "まって！ ガラスの はこを さわりたいな。いい？", [

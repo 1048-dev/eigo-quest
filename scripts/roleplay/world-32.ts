@@ -158,8 +158,8 @@ export const WORLD_32: LessonRolePlay[] = [
       ["Wow, your ears are huge! Why are they so big?", "わあ、みみが すごく おおきい！ どうして そんなに おおきいの？", "To stay cool! Big ears let the heat out.", "すずしく いる ため！ おおきな みみは ねつを にがすんだ。"],
     ]),
     T("Can you explain my ears to the other kids?", "ほかの こたちに ぼくの みみの こと、せつめい して くれる？", [
-      ["Sure! Desert foxes have big ears so that they can stay cool.", "いいよ！ さばくの キツネは すずしく いられる ように、おおきな みみを して いるんだよ。", "Perfect! They all understand now.", "ばっちり！ みんな わかったって。"],
-      ["OK! Desert foxes have big ears so that they can stay cool. Their ears let heat out.", "うん！ さばくの キツネは すずしく いられる ように、おおきな みみを して いるんだよ。みみから ねつを にがすの。", "Great explaining! You sound like a scientist.", "せつめいが じょうず！ かがくしゃ みたい。"],
+      ["Sure! Desert foxes have big ears so that they can stay cool.", "いいよ！ さばくの キツネは、すずしく いられるように おおきな みみを もって いるんだよ。", "Perfect! They all understand now.", "ばっちり！ みんな わかったって。"],
+      ["OK! Desert foxes have big ears so that they can stay cool. Their ears let heat out.", "うん！ さばくの キツネは、すずしく いられるように おおきな みみを もって いるんだよ。みみから ねつを にがすの。", "Great explaining! You sound like a scientist.", "せつめいが じょうず！ かがくしゃ みたい。"],
     ]),
     T("Now look at my feet. They're furry! Ask me about them!", "こんどは ぼくの あしを みて。けが ふさふさ でしょ！ あしの こと、きいて みて！", [
       ["Why do fennec foxes have furry feet?", "どうして フェネックの あしは ふさふさ なの？", "So that they can walk on hot sand. No burned toes!", "あつい すなの うえを あるける ように だよ。やけどしないんだ！"],
@@ -190,12 +190,12 @@ export const WORLD_32: LessonRolePlay[] = [
       ["They're so sharp! Why does a cactus have spines?", "すごく するどい！ どうして サボテンには トゲが あるの？", "They save water and keep animals away. Ouch!", "みずを へらさないし、どうぶつも ちかづけないの。いたっ！"],
     ]),
     T("Now let's switch! You're the guide, and I'm a visitor. Ouch! I touched a spine! What are these spines for?", "こんどは こうたい！ きみが ガイドで、わたしが おきゃくさん。いたっ！ トゲを さわっちゃった！ この トゲは なんの ため？", [
-      ["To lose less water and to keep animals away.", "みずを へらさない ためと、どうぶつを ちかづけない ため です。", "Oh! So they keep me away, too. Ha ha!", "そっか！ だから わたしも ちかづけないんだ。あはは！"],
-      ["Are you OK? They're there to lose less water and to keep animals away.", "だいじょうぶ？ みずを へらさない ためと、どうぶつを ちかづけない ために あるんです。", "I'm OK! Now I know why.", "だいじょうぶ！ これで わけが わかったよ。"],
+      ["To lose less water and to keep animals away.", "みずを にがさない ためと、どうぶつを ちかづけない ため です。", "Oh! So they keep me away, too. Ha ha!", "そっか！ だから わたしも ちかづけないんだ。あはは！"],
+      ["Are you OK? They're there to lose less water and to keep animals away.", "だいじょうぶ？ みずを にがさない ためと、どうぶつを ちかづけない ために あるんです。", "I'm OK! Now I know why.", "だいじょうぶ！ これで わけが わかったよ。"],
     ]),
-    T("I have one more question. Why is the stem so thick?", "もう 1つ しつもん。どうして くきは こんなに ふといの？", [
-      ["Because a cactus stores water in its thick stem.", "サボテンは ふとい くきに みずを ためて いるから です。", "I see! Like a water bottle with spines!", "なるほど！ トゲの ついた すいとう みたい！"],
-      ["A cactus stores water in its thick stem. It's like a water bottle!", "サボテンは ふとい くきに みずを ためて いるんです。すいとう みたい でしょ！", "Ha ha! A water bottle with spines!", "あはは！ トゲの ついた すいとう だね！"],
+    T("I have one more question. Why is the stem so thick?", "もう 1つ しつもん。どうして くきは こんなに ぶあついの？", [
+      ["Because a cactus stores water in its thick stem.", "サボテンは ぶあつい くきに みずを ためて いるから です。", "I see! Like a water bottle with spines!", "なるほど！ トゲの ついた すいとう みたい！"],
+      ["A cactus stores water in its thick stem. It's like a water bottle!", "サボテンは ぶあつい くきに みずを ためて いるんです。すいとう みたい でしょ！", "Ha ha! A water bottle with spines!", "あはは！ トゲの ついた すいとう だね！"],
     ]),
   ], ["Thank you for the great tour, guide!", "すてきな あんないを ありがとう、ガイドさん！"]),
 
