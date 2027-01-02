@@ -474,8 +474,8 @@ export const WORLD_33: LessonRolePlay[] = [
       ["This is a drill. Please listen carefully.", "これは くんれん です。よく きいて ください。", "Great! Everyone is quiet now.", "いいね！ みんな しずかに なったよ。"],
     ]),
     T("Now tell everyone the steps!", "こんどは みんなに てじゅんを つたえて！", [
-      ["First, get under your desk. As soon as the shaking stops, line up at the door.", "まず、つくえの したに はいって ください。ゆれが おさまったら すぐに、ドアの ところに ならんで ください。", "Look! Everyone is under the desks.", "みて！ みんな つくえの したに いるよ。"],
-      ["OK! First, get under your desk. As soon as the shaking stops, line up at the door.", "はい！ まず、つくえの したに はいって ください。ゆれが おさまったら すぐに、ドアの ところに ならんで ください。", "Everyone is hiding! You sound like a real host.", "みんな かくれてる！ ほんものの しかい みたい。"],
+      ["First, get under your desk. As soon as the shaking stops, line up at the door.", "まず、つくえの したに もぐって ください。ゆれが おさまったら すぐに、ドアの まえに ならんで ください。", "Look! Everyone is under the desks.", "みて！ みんな つくえの したに いるよ。"],
+      ["OK! First, get under your desk. As soon as the shaking stops, line up at the door.", "はい！ まず、つくえの したに もぐって ください。ゆれが おさまったら すぐに、ドアの まえに ならんで ください。", "Everyone is hiding! You sound like a real host.", "みんな かくれてる！ ほんものの しかい みたい。"],
     ]),
     T("The shaking stopped. Some kids look worried. Do we walk or run?", "ゆれが おさまったよ。しんぱい そうな こも いる。あるく？ それとも はしる？", [
       ["We walk! Stay calm, everybody.", "あるくよ！ みんな、おちついて。", "I'm a slow, quiet turtle!", "ぼくは ゆっくり しずかな カメ だよ！"],

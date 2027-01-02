@@ -595,15 +595,15 @@ export const WORLD_26: LessonRolePlay[] = [
 
   L(775, "kiko", [
     T("The show is over! How was my bird song?", "ショーが おわった！ わたしの ことりの うた、どうだった？", [
-      ["Your song was beautiful.", "あなたの うた、きれい だった。", "Really? Thank you so much!", "ほんと？ ほんとうに ありがとう！"],
-      ["You were amazing! I loved the ending.", "すごかったよ！ おわりの ところ、だいすき。", "Thank you! I'm so happy!", "ありがとう！ とても うれしい！"],
+      ["Your song was beautiful.", "きみの うた、きれい だった。", "Really? Thank you so much!", "ほんと？ ほんとうに ありがとう！"],
+      ["You were amazing! I loved the ending.", "すごかったよ！ さいごの ところが だいすき。", "Thank you! I'm so happy!", "ありがとう！ とても うれしい！"],
     ]),
     T("And your acting was so good!", "それに、きみの えんぎも すごく よかったよ！", [
-      ["Thank you! You were great, too.", "ありがとう！ あなたも すばらしかったよ。", "Ha ha! We're a great team!", "あはは！ わたしたち、いい チーム だね！"],
+      ["Thank you! You were great, too.", "ありがとう！ きみも すてき だったよ。", "Ha ha! We're a great team!", "あはは！ わたしたち、いい チーム だね！"],
       ["Thanks! I was a little nervous.", "ありがとう！ ちょっと きんちょう してたの。", "I couldn't tell at all!", "ぜんぜん わからなかったよ！"],
     ]),
     T("Which part did you like best?", "どこが いちばん よかった？", [
-      ["My favorite part was the dark scene.", "いちばん すきな ところは まっくらな ばめん。", "Me too! It was so exciting!", "わたしも！ すごく どきどき した！"],
+      ["My favorite part was the dark scene.", "いちばん すきな ところは くらやみの ばめん。", "Me too! It was so exciting!", "わたしも！ すごく どきどき した！"],
       ["My favorite part was the music at the end.", "いちばん すきな ところは さいごの おんがく。", "Me too! It was so beautiful!", "わたしも！ すごく きれい だった！"],
       ["My favorite part was 〇〇.", "いちばん すきな ところは 〇〇。", "Oh, that was a good part!", "わあ、そこ よかったよね！"],
     ]),
