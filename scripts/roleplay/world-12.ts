@@ -574,7 +574,7 @@ export const WORLD_12: LessonRolePlay[] = [
   L(354, "riko", [
     T("It's the final round! You go first. Ask me a question!", "けっしょうよ！ きみが さきに どうぞ。しつもんして！", [
       ["Where do you want to go?", "どこに いきたい？", "I want to go to Egypt!", "エジプトに いきたい！"],
-      ["How was your year?", "ことしは どうだった？", "It was great! I read fifty books!", "すごく よかった！ ほんを 50さつ よんだの！"],
+      ["How was your year?", "1ねんは どうだった？", "It was great! I read fifty books!", "さいこう！ ほんを 50さつ よんだの！"],
     ]),
     T("Now I'll ask you. Where do you want to go?", "こんどは わたしが きくね。どこに いきたい？", [
       ["I want to go to Brazil. I can watch soccer there.", "ブラジルに いきたい。そこで サッカーが みられるよ。", "Wow! Brazil loves soccer!", "わあ！ ブラジルは サッカーが だいすきな くにね！"],
@@ -586,7 +586,7 @@ export const WORLD_12: LessonRolePlay[] = [
     ]),
     T("Good question! How was your summer vacation?", "いい しつもん！ なつやすみは どうだった？", [
       ["It was fun! I went to the sea.", "たのしかった！ うみに いったよ。", "The sea! Lucky you!", "うみ！ いいなあ！"],
-      ["It was great!", "すごく よかった！", "I'm happy for you!", "よかったね！"],
+      ["It was great!", "さいこう！", "I'm happy for you!", "よかったね！"],
     ]),
     T("Last one! Now you ask me!", "さいごよ！ こんどは きみが きいてみて！", [
       ["How was the interview?", "インタビューは どうだった？", "It was so fun! Thank you!", "とても たのしかった！ ありがとう！"],
