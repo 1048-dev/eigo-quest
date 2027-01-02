@@ -29,7 +29,7 @@ export const OPS = [
   [488,"teacher.segments.6.subtitleJa","ハルくん「15ど だよ。」","ハルくん「おんどを しらべよう。15ど だよ。」"],
   [495,"teacher.segments.6.subtitleJa","わたし「だい1もん。","わたし「うちゅう クイズナイトへ ようこそ！ だい1もん。"],
   [497,"teacher.segments.6.subtitleJa","わたし「なにに なっているかしら？」","わたし「目を とじて。いまから 20ねん ご。なにに なっているかしら？」"],
-  [508,"teacher.segments.6.subtitleJa","きいてね。わたし「さいしょに","きいてね。わたし「みらいの じぶんに てがみを かこう。さいしょに"],
+  [508,"teacher.segments.6.subtitleJa","きいてね。わたし「さいしょに","きいてね。わたし「みらいの じぶんへ メモを かきましょう。さいしょに"],
   [510,"teacher.segments.7.subtitleJa","あ、こえが かえってきた！」","あ、こえが かえってきた！」「あれが つぎの いきさき？」"],
   [561,"teacher.segments.7.subtitleJa","ハルくん「ぼくも つくりたい！」","ハルくん「はつめいって すごい！ ぼくも つくりたい！」"],
   [569,"teacher.segments.6.subtitleJa","わたし「まず なにを する？」","わたし「きょうが ここで さいごの 日。まず なにを する？」"],

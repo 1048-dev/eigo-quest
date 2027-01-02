@@ -585,7 +585,7 @@ export const WORLD_07: LessonRolePlay[] = [
       ["Who is this?", "これは だれ？", "She is a teacher. She is good at cooking!", "せんせいだよ。りょうりが とくい！"],
       ["Who is this? Hint, please!", "これは だれ？ ヒントを ちょうだい！", "OK! She is a teacher!", "いいよ！ せんせいだよ！"],
     ]),
-    T("Her birthday is October 10th. Guess!", "たんじょうびは 10がつ とおか。あててね！", [
+    T("Her birthday is October 10th. Guess!", "かのじょの たんじょうびは 10がつ とおか。あててね！", [
       ["It's Ms. Emma!", "エマせんせいだ！", "That's right!", "あたり！"],
       ["Is it Ms. Emma?", "エマせんせい かな？", "Yes! It's Ms. Emma!", "そう！ エマせんせいだよ！"],
     ]),

@@ -28,7 +28,7 @@ export const OPS = [
   [1193, "teacher.segments.6.subtitleJa", "「セレステが、", "「セレストが、"],
   [750, "teacher.segments.20.subtitleJa", "さいごに「すばらしい たんていだったね！」「なぞなぞショーに", "さいごに「みごとな たんていの しごと！」「なぞときショーに"],
   [750, "teacher.segments.1.subtitleJa", "きょうの 文「なぞなぞショーに", "きょうの 文「なぞときショーに"],
-  [591, "teacher.segments.20.subtitleJa", "かのじょは ドラムを たたくよ。」「かれは クモが", "かのじょは たいこを たたくよ。」「かれは くもが"],
+  [591, "teacher.segments.20.subtitleJa", "かのじょは ドラムを たたくよ。」「かれは クモが", "たいこを たたくよ。」「かれは くもが"],
 ];
 
 function main() {
