@@ -103,7 +103,7 @@ export const OPS = [
   ...E(593, 6, "learn the drums. Riko says,", "learn the drums. I want to play like Grandpa Toma. Riko says,"),
   ...E(593, 6, "a book about our trip.", "a book about our trip. I think it will be long!"),
   J(593, 6, "たいこを ならう つもり。」", "たいこを ならう つもり。トマおじいさんみたいに たたきたいんだ。」"),
-  J(593, 6, "たびの ほんを かく つもり。」", "たびの ほんを かく つもり。ながく なりそう！」"),
+  J(593, 6, "たびの ほんを かく つもり。」", "たびの ほんを かく つもり。ながく なると おもう！」"),
   ...E(593, 7, "Kiko says, I think", "Kiko says, I'm going to practice swimming every week. I think"),
   J(593, 7, "キコちゃん「もっと", "キコちゃん「まいしゅう およぐ れんしゅうを する つもり。もっと"),
   ...E(433, 7, "And Riko crosses it. She did it!", "And Riko crosses it. She did it! Riko, you did it! We're proud of you!"),

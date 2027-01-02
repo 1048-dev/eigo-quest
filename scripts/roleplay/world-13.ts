@@ -177,7 +177,7 @@ export const WORLD_13: LessonRolePlay[] = [
 
   L(368, "birimo", [
     T("Help! There's a spider on the wall!", "たすけて！ かべに クモが いる！", [
-      ["Don't worry. It's small.", "しんぱい しないで。ちいさいよ。", "Really? But it has eight legs!", "ほんとう？ でも あしが 8ほんも あるよ！"],
+      ["Don't worry. It's small.", "だいじょうぶ。ちいさいよ。", "Really? But it has eight legs!", "ほんとう？ でも あしが 8ほんも あるよ！"],
       ["Don't worry! I'll help.", "だいじょうぶ！ たすけるよ。", "Thank you! You're brave!", "ありがとう！ ゆうきが あるね！"],
     ]),
     T("I'm under the blanket! Do you like spiders?", "ぼく、もうふの なかに いるよ！ きみは クモ すき？", [

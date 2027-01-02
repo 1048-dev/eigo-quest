@@ -594,9 +594,9 @@ export const WORLD_17: LessonRolePlay[] = [
 
   L(505, "riko", [
     T("Welcome to the Future Fair! Can you start?", "みらい フェアへ ようこそ！ さきに はっぴょう して くれる？", [
-      ["Sure! In the future, I'm going to be a vet.", "いいよ！ しょうらい、じゅういさんに なります。", "A vet! Nice!", "じゅういさん！ いいね！"],
-      ["OK! In the future, I'm going to be a baker.", "いいよ！ しょうらい、パンやさんに なります。", "A baker! Yum!", "パンやさん！ おいしそう！"],
-      ["Sure! In the future, I'm going to be a 〇〇.", "いいよ！ しょうらい、〇〇 に なります。", "Wonderful!", "すてき！"],
+      ["Sure! In the future, I'm going to be a vet.", "いいよ！ しょうらい、じゅういさんに なる つもりです。", "A vet! Nice!", "じゅういさん！ いいね！"],
+      ["OK! In the future, I'm going to be a baker.", "いいよ！ しょうらい、パンやさんに なる つもりです。", "A baker! Yum!", "パンやさん！ おいしそう！"],
+      ["Sure! In the future, I'm going to be a 〇〇.", "いいよ！ しょうらい、〇〇 に なる つもりです。", "Wonderful!", "すてき！"],
     ]),
     T("Why?", "どうして？", [
       ["Because it's my dream!", "それが ゆめ だから！", "What a nice reason!", "すてきな りゆう！"],
@@ -611,13 +611,13 @@ export const WORLD_17: LessonRolePlay[] = [
       ["Any questions?", "しつもんは ありますか？", "Yes! I have one!", "はい！ 1つ あります！"],
       ["Ask me anything!", "なんでも きいてね！", "OK! I have one!", "うん！ 1つ あるよ！"],
     ]),
-    T("Where are you going to work?", "どこで はたらくの？", [
-      ["I'm going to work in a big city.", "おおきな まちで はたらきます。", "A big city! Exciting!", "おおきな まち！ わくわく するね！"],
-      ["I'm going to work near my home.", "いえの ちかくで はたらきます。", "Near your home! How nice!", "いえの ちかく！ すてき！"],
+    T("Where are you going to work?", "どこで はたらく よてい？", [
+      ["I'm going to work in a big city.", "おおきな まちで はたらく つもりです。", "A big city! Exciting!", "おおきな まち！ わくわく するね！"],
+      ["I'm going to work near my home.", "いえの ちかくで はたらく つもりです。", "Near your home! How nice!", "いえの ちかく！ すてき！"],
     ]),
     T("Thank you! Now it's my turn. Ask me a question!", "ありがとう！ こんどは わたしの ばん。わたしに しつもん して！", [
-      ["What are you going to be?", "なにに なるの？", "I'm going to be a scientist because the stars are beautiful!", "かがくしゃに なるの。ほしが きれい だから！"],
-      ["Riko, what's your dream?", "リコ、ゆめは なに？", "I'm going to study the stars! They're so beautiful!", "ほしの けんきゅうを するの！ とても きれい だから！"],
+      ["What are you going to be?", "なにに なる つもり？", "I'm going to be a scientist because the stars are beautiful!", "かがくしゃに なる つもりなの。ほしが きれい だから！"],
+      ["Riko, what's your dream?", "リコ、ゆめは なに？", "I'm going to study the stars! They're so beautiful!", "ほしの けんきゅうを する つもりなの！ とても きれい だから！"],
     ]),
   ], ["What a great Future Fair!", "すてきな みらい フェア だったね！"]),
 

@@ -169,7 +169,7 @@ export const WORLD_04: LessonRolePlay[] = [
       ["Thank you, Kiko!", "ありがとう、キコ！", "You're welcome!", "どういたしまして！"],
     ]),
     T("Can I have a card, too?", "わたしにも カード くれる？", [
-      ["This is for you.", "これ、どうぞ。", "Wow! I like it!", "わあ！ すき！"],
+      ["This is for you.", "これ、どうぞ。", "Wow! I like it!", "わあ！ きにいった！"],
       ["This is for you, Kiko!", "キコ、これ どうぞ！", "For me? Wow!", "わたしに？ わあ！"],
     ]),
     T("Thank you so much!", "ほんとうに ありがとう！", [
