@@ -480,8 +480,8 @@ export const WORLD_37: LessonRolePlay[] = [
       ["Let's cut the cake! Can I have a big piece?", "ケーキを きろう！ おおきい のを もらって いい？", "Sure! Here's a big piece with a candle on it.", "もちろん！ ろうそくが のった おおきい のを どうぞ。"],
     ]),
     T("Yum, delicious! Now, what's the best thing to do at a story party?", "うーん、おいしい！ さて、おはなしの パーティーで いちばん いい ことって なに？", [
-      ["Let's share our story ideas!", "おはなしの アイデアを みんなで はなそう！", "Yes! You go first!", "いいね！ きみから どうぞ！"],
-      ["Drink lemonade! And let's share our story ideas!", "レモネードを のむ こと！ それから おはなしの アイデアを みんなで はなそう！", "Ha ha! Good plan! You go first!", "あはは！ いい けいかく！ きみから どうぞ！"],
+      ["Let's share our story ideas!", "ものがたりの アイデアを みせあおう！", "Yes! You go first!", "いいね！ きみから どうぞ！"],
+      ["Drink lemonade! And let's share our story ideas!", "レモネードを のむ こと！ それから ものがたりの アイデアを みせあおう！", "Ha ha! Good plan! You go first!", "あはは！ いい けいかく！ きみから どうぞ！"],
     ]),
     T("Tell me your idea. Who's your hero, and what's her problem?", "きみの アイデアを おしえて。しゅじんこうは だれで、どんな もんだいが あるの？", [
       ["My hero is Aria. The youngest wind carries her far away.", "しゅじんこうは アリア。いちばん わかい かぜが その こを とおくへ はこぶの。", "Ooh, I remember! She's so brave.", "わあ、おぼえてる！ とても ゆうかんな こ だよね。"],

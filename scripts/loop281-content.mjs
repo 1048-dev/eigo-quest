@@ -39,7 +39,7 @@ export const OPS = [
   [719, "teacher.segments.6.subtitleJa", "ハルくん「スター・ステーションまで", "ハルくん「きっぷうりば、おぼえてる？ スター・ステーションまで"],
   [719, "teacher.segments.6.subtitleJa", " きょうの 文「きっぷうりばを おぼえてる？」", ""],
   // L879: That's right! = せいかい！ everywhere else in the lesson
-  [879, "teacher.segments.7.subtitleJa", "きょうの 文「そのとおり！」", "きょうの 文「せいかい！」"],
+  [879, "teacher.segments.7.subtitleJa", "きょうの 文「そのとおり！」", "ビリモ「せいかい！」"],
   [879, "teacher.segments.20.subtitleJa",
     "「わたしは よるに はたらいて、みんなを まもる 人。」「けいさつかん ですか？ ― あたり！」",
     "「わたしは よるに はたらいて、みんなを まもる ひとです。」「けいさつかんですか？ ― せいかい！」"],

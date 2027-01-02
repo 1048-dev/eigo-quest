@@ -32,26 +32,26 @@ export const WORLD_17: LessonRolePlay[] = [
   ], ["Tonight is going to be amazing!", "こんやは すごい よるに なるね！"]),
 
   L(482, "haru", [
-    T("This cafeteria is nice! What are you going to do this weekend?", "この しょくどう、いいね！ しゅうまつは なにを するの？", [
-      ["I'm going to play soccer.", "サッカーを するよ。", "Soccer! That sounds fun!", "サッカー！ たのしそう！"],
-      ["I'm going to read a book.", "ほんを よむよ。", "Nice! Books are great!", "いいね！ ほんって いいよね！"],
-      ["I'm going to 〇〇.", "〇〇 を するよ。", "Oh, that sounds nice!", "へえ、いいね！"],
+    T("This cafeteria is nice! What are you going to do this weekend?", "この しょくどう、いいね！ こんしゅうまつは なにを する よてい？", [
+      ["I'm going to play soccer.", "サッカーを する よていだよ。", "Soccer! That sounds fun!", "サッカー！ たのしそう！"],
+      ["I'm going to read a book.", "ほんを よむ よていだよ。", "Nice! Books are great!", "いいね！ ほんって いいよね！"],
+      ["I'm going to 〇〇.", "〇〇 を する よていだよ。", "Oh, that sounds nice!", "へえ、いいね！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
-      ["What are you going to do this weekend?", "しゅうまつは なにを するの？", "I'm going to clean the big telescope!", "おおきな ぼうえんきょうを そうじ するんだ！"],
+      ["What are you going to do this weekend?", "こんしゅうまつは なにを する よてい？", "I'm going to clean the big telescope!", "おおきな ぼうえんきょうを そうじ するんだ！"],
       ["How about you?", "きみは？", "Me? I'm going to help the staff here!", "ぼく？ ここの スタッフさんを てつだうんだ！"],
     ]),
     T("Kiko is going to draw the dome. Do you like drawing?", "キコは ドームの えを かくんだって。きみは えを かくの すき？", [
-      ["Yes, I do! I'm going to draw, too!", "うん、すき！ わたしも かくよ！", "Cool! Let's draw with Kiko!", "いいね！ キコと いっしょに かこう！"],
+      ["Yes, I do! I'm going to draw, too!", "うん、すき！ わたしも かく よていだよ！", "Cool! Let's draw with Kiko!", "いいね！ キコと いっしょに かこう！"],
       ["No, I don't. I like sports.", "ううん。スポーツが すき。", "OK! Sports are fun, too!", "そっか！ スポーツも たのしいよね！"],
     ]),
     T("Birimo is going to bake star cookies! Do you want one?", "ビリモが ほしの クッキーを やくんだって！ ひとつ ほしい？", [
       ["Yes, please! I love cookies!", "うん、ちょうだい！ クッキー だいすき！", "Me too! Let's ask him for two!", "ぼくも！ 2まい たのもう！"],
       ["No, thank you. I'm full.", "ううん、だいじょうぶ。おなか いっぱい。", "OK! More for me, then!", "そっか！ じゃあ ぼくが たくさん もらうね！"],
     ]),
-    T("What are you going to do tomorrow morning?", "あしたの あさは なにを するの？", [
-      ["I'm going to get up early.", "はやく おきるよ。", "Me too! Let's eat breakfast together!", "ぼくも！ いっしょに あさごはんを たべよう！"],
-      ["I'm going to see the sunrise. How about you?", "ひのでを みるよ。きみは？", "I'm going to sleep a lot! Ha ha!", "ぼくは たくさん ねるよ！ あはは！"],
+    T("What are you going to do tomorrow morning?", "あしたの あさは なにを する よてい？", [
+      ["I'm going to get up early.", "はやく おきる よていだよ。", "Me too! Let's eat breakfast together!", "ぼくも！ いっしょに あさごはんを たべよう！"],
+      ["I'm going to see the sunrise. How about you?", "ひのでを みる よていだよ。きみは？", "I'm going to sleep a lot! Ha ha!", "ぼくは たくさん ねるよ！ あはは！"],
     ]),
   ], ["This weekend is going to be fun!", "こんどの しゅうまつは たのしく なるね！"]),
 

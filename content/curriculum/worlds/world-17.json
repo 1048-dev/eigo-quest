@@ -791,12 +791,12 @@
             {
               "partner": {
                 "en": "This cafeteria is nice! What are you going to do this weekend?",
-                "ja": "この しょくどう、いいね！ しゅうまつは なにを するの？"
+                "ja": "この しょくどう、いいね！ こんしゅうまつは なにを する よてい？"
               },
               "answers": [
                 {
                   "en": "I'm going to play soccer.",
-                  "ja": "サッカーを するよ。",
+                  "ja": "サッカーを する よていだよ。",
                   "reply": {
                     "en": "Soccer! That sounds fun!",
                     "ja": "サッカー！ たのしそう！"
@@ -804,7 +804,7 @@
                 },
                 {
                   "en": "I'm going to read a book.",
-                  "ja": "ほんを よむよ。",
+                  "ja": "ほんを よむ よていだよ。",
                   "reply": {
                     "en": "Nice! Books are great!",
                     "ja": "いいね！ ほんって いいよね！"
@@ -812,7 +812,7 @@
                 },
                 {
                   "en": "I'm going to 〇〇.",
-                  "ja": "〇〇 を するよ。",
+                  "ja": "〇〇 を する よていだよ。",
                   "reply": {
                     "en": "Oh, that sounds nice!",
                     "ja": "へえ、いいね！"
@@ -828,7 +828,7 @@
               "answers": [
                 {
                   "en": "What are you going to do this weekend?",
-                  "ja": "しゅうまつは なにを するの？",
+                  "ja": "こんしゅうまつは なにを する よてい？",
                   "reply": {
                     "en": "I'm going to clean the big telescope!",
                     "ja": "おおきな ぼうえんきょうを そうじ するんだ！"
@@ -852,7 +852,7 @@
               "answers": [
                 {
                   "en": "Yes, I do! I'm going to draw, too!",
-                  "ja": "うん、すき！ わたしも かくよ！",
+                  "ja": "うん、すき！ わたしも かく よていだよ！",
                   "reply": {
                     "en": "Cool! Let's draw with Kiko!",
                     "ja": "いいね！ キコと いっしょに かこう！"
@@ -895,12 +895,12 @@
             {
               "partner": {
                 "en": "What are you going to do tomorrow morning?",
-                "ja": "あしたの あさは なにを するの？"
+                "ja": "あしたの あさは なにを する よてい？"
               },
               "answers": [
                 {
                   "en": "I'm going to get up early.",
-                  "ja": "はやく おきるよ。",
+                  "ja": "はやく おきる よていだよ。",
                   "reply": {
                     "en": "Me too! Let's eat breakfast together!",
                     "ja": "ぼくも！ いっしょに あさごはんを たべよう！"
@@ -908,7 +908,7 @@
                 },
                 {
                   "en": "I'm going to see the sunrise. How about you?",
-                  "ja": "ひのでを みるよ。きみは？",
+                  "ja": "ひのでを みる よていだよ。きみは？",
                   "reply": {
                     "en": "I'm going to sleep a lot! Ha ha!",
                     "ja": "ぼくは たくさん ねるよ！ あはは！"
@@ -952,7 +952,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Ask about plans and answer. What are you going to do this weekend? I'm going to clean my room. ききかえす ときは How about you?",
-            "subtitleJa": "きょうの ゴール。よていを きいて こたえよう。What are you going to do this weekend? I'm going to clean my room。ききかえす ときは How about you?",
+            "subtitleJa": "きょうの ゴール。よていを きいて こたえよう。What are you going to do this weekend?（こんしゅうまつ、なにを する よてい？） I'm going to clean my room.（へやを そうじする よていだよ。） ききかえす ときは How about you?（あなたは？）",
             "subtitleEn": "Today's goal. Ask about plans and answer. What are you going to do this weekend? I'm going to clean my room. How about you?",
             "gesture": "point",
             "slide": {
@@ -1241,7 +1241,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A! I'm going to read a book. For a what question, answer with your plan. Perfect catch!",
-            "subtitleJa": "こたえは A！「本を よむ つもりです。」 what の しつもんには、yes や no じゃ なくて よていで こたえるよ。ナイスキャッチ！",
+            "subtitleJa": "こたえは A！「ほんを よむ よていだよ。」 what の しつもんには、yes や no じゃ なくて よていで こたえるよ。ナイスキャッチ！",
             "subtitleEn": "It's A! I'm going to read a book. For a what question, answer with your plan. Perfect catch!",
             "gesture": "clap",
             "slide": {
@@ -1256,7 +1256,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Great job! You can ask about weekend plans, answer with I'm going to, and ask How about you. Next, talk with Haru! ハルくん と おはなし してね. Bye-bye!",
-            "subtitleJa": "よく できました！ しゅうまつの よていを きいて、I'm going to で こたえて、How about you? と ききかえせるね。このあと ハルくんと おはなし してね。ばいばい！ きょうの 文「こんどの しゅうまつ、なにを するの？」",
+            "subtitleJa": "よく できました！ しゅうまつの よていを きいて、I'm going to で こたえて、How about you? と ききかえせるね。このあと ハルくんと おはなし してね。ばいばい！ きょうの 文「こんしゅうまつ、なにを する よてい？」",
             "subtitleEn": "Great job! You can ask about weekend plans, answer with I'm going to, and ask How about you. Next, talk with Haru! Bye-bye!",
             "gesture": "clap",
             "slide": {

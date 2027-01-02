@@ -10,7 +10,7 @@ const RP = (n) => `scripts/roleplay/world-${String(n).padStart(2, "0")}.ts`;
 
 /** ロールプレイ: [world, lesson, from, to] */
 export const RP_OPS = [
-  [12,341,"\"I get up at six! I walk my dog.\", \"6じに おきるよ！","\"I get up at six thirty! I walk my dog.\", \"6じはんに おきるよ！"],
+  [12,341,"\"I get up at six! I walk my dog.\", \"6じに おきるよ！","\"I get up at six thirty! I walk my dog.\", \"6じ30ぷんに おきるよ！"],
   [13,377,"That was fun! Look at the baker's apron. Now you ask me!\", \"たのしかった！ パンやさんの エプロンを みて。","That was fun! Look at that lady in the apron. Now you ask me!\", \"たのしかった！ あの エプロンの おんなの ひとを みて。"],
   [14,415,"Let's play contest! I'm the judge today.","Let's have our own contest! I'm the judge today."],
   [14,415,"T(\"What does it look like?\", \"どんな みため？\"","T(\"What's it like?\", \"どんな おべんとう？\""],

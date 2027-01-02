@@ -253,7 +253,7 @@ export const WORLD_12: LessonRolePlay[] = [
 
   L(341, "haru", [
     T("Junior high kids are busy! What time do you get up?", "ちゅうがくせいは いそがしいんだ！ きみは なんじに おきる？", [
-      ["I get up at six thirty.", "6じはんに おきるよ。", "Wow, early!", "わあ、はやいね！"],
+      ["I get up at six thirty.", "6じ30ぷんに おきるよ。", "Wow, early!", "わあ、はやいね！"],
       ["I get up at seven.", "7じに おきるよ。", "That's a nice time!", "ちょうど いい じかんだね！"],
     ]),
     T("What time do you eat breakfast?", "なんじに あさごはんを たべる？", [
@@ -261,8 +261,8 @@ export const WORLD_12: LessonRolePlay[] = [
       ["At seven fifteen.", "7じ15ふん。", "OK! Not too late!", "そっか！ おそくないね！"],
     ]),
     T("My mornings are busy, too! Now you ask me!", "ぼくの あさも いそがしいよ！ こんどは きみが きいてみて！", [
-      ["What time do you get up?", "なんじに おきる？", "I get up at six thirty! I walk my dog.", "6じはんに おきるよ！ イヌの さんぽを するんだ。"],
-      ["What time do you go to school?", "なんじに がっこうへ いく？", "I go to school at seven thirty.", "7じはんに がっこうへ いくよ。"],
+      ["What time do you get up?", "なんじに おきる？", "I get up at six thirty! I walk my dog.", "6じ30ぷんに おきるよ！ イヌの さんぽを するんだ。"],
+      ["What time do you go to school?", "なんじに がっこうへ いく？", "I go to school at seven thirty.", "7じ30ぷんに がっこうへ いくよ。"],
     ]),
     T("What time do you go to school?", "きみは なんじに がっこうへ いく？", [
       ["I go to school at eight.", "8じに がっこうへ いくよ。", "OK! Don't be late!", "そっか！ ちこく しないでね！"],

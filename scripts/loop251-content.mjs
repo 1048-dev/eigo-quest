@@ -49,7 +49,7 @@ export const OPS = [
   [831,"teacher.segments.7.subtitleJa","いちばん よかった。」","いちばん よかった。わたしたちの げき、だいすき だった。」"],
   [833,"teacher.segments.6.subtitleJa","リコちゃん「きいて くれる？」","リコちゃん「ゆうじょうの スピーチを かいて いるの。きいて くれる？」"],
   [838,"teacher.segments.6.subtitleJa","リコちゃんが かくよ。「日本には","リコちゃん「日本の ことを かくね。」 そして かくよ。「日本には"],
-  [838,"teacher.segments.7.subtitleJa","ハルくん「日本の ひとは","「ごはんの ことも かこう。」 ハルくん「日本の ひとは"],
+  [838,"teacher.segments.7.subtitleJa","ハルくん「日本の ひとは","ハルくん「ごはんの ことも かこう。日本の ひとは"],
   [843,"teacher.segments.8.subtitleJa","まいにち かおを あらうの。」","まいにち かおを あらうの。」「いい れいだね！」"],
   [847,"teacher.segments.8.subtitleJa","ちがう かんがえでも だいじょうぶ！","ちがう かんがえでも だいじょうぶ！ おたがいの はなしを きこう。"],
   [850,"teacher.segments.8.subtitleJa","やさしい ことばが ひかりを かがやかせるよ。","やさしい ことばが ひかりを かがやかせるよ。どちらの いけんも いいね！"],

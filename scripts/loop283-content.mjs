@@ -23,7 +23,7 @@ export const OPS = [
   // L149 s8: appended board = the 3 lesson sentences; subtitle cut them short ("8じ。" without いこう！) and words differ from s14-s16 (set by loop265 line 51)
   [149, "teacher.segments.8.subtitleJa", "たとえば「げつようび。」「しゅくだいは もった？」「えんぴつと じょうぎが あるよ。」「8じ。」", "たとえば「げつようびだよ。しゅくだい もった？」「えんぴつと じょうぎを もってる。」「8じだ。いこう！」"],
   // L217 s8: question wording differs from the rest of the lesson (のみものは なにに しますか？ / ほかには？) (set by loop267 line 76)
-  [217, "teacher.segments.8.subtitleJa", "たとえば「なにを のみますか？ ― オレンジジュースを ください。」「ほかに なにか？ ― いいえ、だいじょうぶです。」", "たとえば「のみものは なにに しますか？ ― オレンジジュースを ください。」「ほかには？ ― いいえ、だいじょうぶです。」"],
+  [217, "teacher.segments.8.subtitleJa", "たとえば「なにを のみますか？ ― オレンジジュースを ください。」「ほかに なにか？ ― いいえ、だいじょうぶです。」", "たとえば「のみものは なにに しますか？ ― オレンジジュース。」「ほかには？ ― いいえ、だいじょうぶです。」"],
   // L217 s20: today's sentence differs from s14/s16 and drops "That's all." (いじょうです) that the voice reads (set by loop266 line 89)
   [217, "teacher.segments.20.subtitleJa", "きょうの ぶん「スパゲッティを ください。」「のみものは なにに しますか？」「オレンジジュースを ください。」", "きょうの ぶん「スパゲッティを おねがいします。」「のみものは なにに しますか？」「オレンジジュース。いじょうです。」"],
   // L647 wrap: today's sentence worded differently from s1/s14/s22 and the school expression
