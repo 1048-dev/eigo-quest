@@ -97,7 +97,7 @@ export const OPS = [
     "こたえは B！「いいたい ことは わかるけど、わたしは ふゆの ほうが すき。」 ちがう いけんでも やさしい。すてき！",
     ["I see your point, but I like winter better."]),
   ...A(826, 19, "It's A! Sorry, could you say that again? Ask kindly. Super!",
-    "こたえは A！「ごめんね、もう いちど いって くれる？」 やさしく きこう。すごい！", null),
+    "こたえは A！「ごめん、もう いちど いって くれる？」 やさしく きこう。すごい！", null),
   ...A(829, 19, "It's B! I've never seen snow. Never means not even once. Did you hear it?",
     "こたえは B！「ゆきを みた ことが ない。」 never は「1かいも ない」。よく きけたかな？",
     ["I've never seen snow."]),

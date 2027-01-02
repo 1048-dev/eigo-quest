@@ -545,8 +545,8 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Because it looks bright and cheerful.", "あかるくて げんきに みえる から。", "Cheerful! I like that.", "げんき！ いいね。"],
     ]),
     T("Hmm, I think red is the best color. It's so strong!", "うーん、わたしは あかが いちばん いい いろだと おもう。すごく つよい かんじ！", [
-      ["I respect your opinion. I like blue.", "あなたの いけんを たいせつに するよ。わたしは あおが すき。", "Blue is nice, too. Like the sea!", "あおも いいね。うみ みたい！"],
-      ["I respect your opinion. Red is nice, too.", "あなたの いけんも たいせつに するよ。あかも いいね。", "Thank you! You're very kind.", "ありがとう！ やさしいね。"],
+      ["I respect your opinion. I like blue.", "あなたの いけんを だいじに するよ。わたしは あおが すき。", "Blue is nice, too. Like the sea!", "あおも いいね。うみ みたい！"],
+      ["I respect your opinion. Red is nice, too.", "あなたの いけんも だいじに するよ。あかも いいね。", "Thank you! You're very kind.", "ありがとう！ やさしいね。"],
     ]),
     T("Birimo says, “Brown is the best color, because it looks like chocolate cake!”", "ビリモが「ちゃいろが いちばん いい いろ。チョコレートケーキ みたい だから！」だって。", [
       ["Is that a fact?", "それって じじつ？", "Ha ha! Birimo says, “No, it's just for fun!”", "あはは！ ビリモは「ちがうよ、ただ たのしいから いっただけ！」だって。"],
@@ -730,7 +730,7 @@ export const WORLD_29: LessonRolePlay[] = [
 
   L(870, "riko", [
     T("Let's pretend I'm Captain Pell. Welcome back to my lighthouse! What did you learn here?", "わたしが ペルせんちょうって ことに しよう。わたしの とうだいへ おかえり！ ここで なにを まなんだ？", [
-      ["Sharing ideas makes the light brighter!", "かんがえを わかちあうと ひかりが あかるく なる！", "Yes! That's the secret of this lighthouse.", "そう！ それが この とうだいの ひみつ。"],
+      ["Sharing ideas makes the light brighter!", "かんがえを わけあうと、ひかりが もっと あかるく なる！", "Yes! That's the secret of this lighthouse.", "そう！ それが この とうだいの ひみつ。"],
       ["We learned to listen to each other.", "おたがいの はなしを きく ことを まなんだよ。", "Listening is so important!", "きく ことは とても たいせつ！"],
     ]),
     T("What was the most fun for you? Tell me with a reason.", "きみは なにが いちばん たのしかった？ りゆうも おしえて。", [
@@ -752,8 +752,8 @@ export const WORLD_29: LessonRolePlay[] = [
       ["I think it's the City of Tomorrow!", "みらい都市だと おもう！", "The City of Tomorrow! It looks so bright!", "みらい都市！ とても あかるく みえるね！"],
     ]),
     T("Then this is goodbye, my friend. Anchor is wagging his tail!", "じゃあ、これで おわかれ だね。アンカーが しっぽを ふってるよ！", [
-      ["Thank you, Captain Pell! Thank you, Anchor!", "ありがとう、ペルせんちょう！ ありがとう、アンカー！", "You're welcome! Keep sharing your ideas!", "どういたしまして！ これからも かんがえを わかちあってね！"],
-      ["Thank you, Captain Pell! Thank you, Anchor! I'll miss you.", "ありがとう、ペルせんちょう！ ありがとう、アンカー！ さびしく なるよ。", "We'll miss you, too! Keep sharing your ideas!", "わたしたちも さびしいよ！ これからも かんがえを わかちあってね！"],
+      ["Thank you, Captain Pell! Thank you, Anchor!", "ありがとう、ペルせんちょう！ ありがとう、アンカー！", "You're welcome! Keep sharing your ideas!", "どういたしまして！ これからも かんがえを わけあってね！"],
+      ["Thank you, Captain Pell! Thank you, Anchor! I'll miss you.", "ありがとう、ペルせんちょう！ ありがとう、アンカー！ さびしく なるよ。", "We'll miss you, too! Keep sharing your ideas!", "わたしたちも さびしいよ！ これからも かんがえを わけあってね！"],
     ]),
-  ], ["Sharing ideas makes the light brighter. Never forget it!", "かんがえを わかちあうと ひかりが あかるく なる。わすれないでね！"]),
+  ], ["Sharing ideas makes the light brighter. Never forget it!", "かんがえを わけあうと、ひかりが もっと あかるく なる。わすれないでね！"]),
 ];

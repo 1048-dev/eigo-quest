@@ -259,7 +259,7 @@ export const OPS_RANDOM = [
   [1153,"teacher.segments.18.subtitleJa","子どもが 豆を そだてて、あたらしい 野菜を たべて みる。」","子どもが 豆を そだてて いる。」"],
   [190,"teacher.segments.8.say","Here's a bonus. Riko's birthday is June 2nd.","Here's a bonus. Ask Riko, When is your birthday? My birthday is June 2nd."],
   [190,"teacher.segments.8.subtitleEn","Here's a bonus. Riko's birthday is June 2nd.","Here's a bonus. Ask Riko, When is your birthday? My birthday is June 2nd."],
-  [190,"teacher.segments.8.subtitleJa","おまけの ポイント：リコちゃんの たんじょうびは 6がつ ふつか。","おまけの ポイント：リコちゃんに きこう。「たんじょうびは いつ？」「たんじょうびは 6がつ ふつか。」"],
+  [190,"teacher.segments.8.subtitleJa","おまけの ポイント：リコちゃんの たんじょうびは 6がつ ふつか。","おまけの ポイント：リコちゃんに きこう。「たんじょうびは いつ？ ― たんじょうびは 6がつ ふつか。」"],
   [779,"teacher.segments.6.say","Haru says, I enjoyed acting with my friends.","Haru says, I enjoyed acting with my friends. Being the knight was fun."],
   [779,"teacher.segments.6.subtitleEn","Haru says, I enjoyed acting with my friends.","Haru says, I enjoyed acting with my friends. Being the knight was fun."],
   [779,"teacher.segments.6.subtitleJa","ハルくん「ともだちと えんじるのが たのしかった。」","ハルくん「ともだちと えんじるのが たのしかった。きしの やくは おもしろかったよ。」"],

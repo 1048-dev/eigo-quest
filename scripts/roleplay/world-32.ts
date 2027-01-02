@@ -131,16 +131,16 @@ export const WORLD_32: LessonRolePlay[] = [
 
   L(936, "birimo", [
     T("Let's pretend I'm Humphrey, a camel in the caravan. Hop on my back! We've walked for hours. Ask me something!", "ぼくは キャラバンの ラクダ、ハンフリーって ことに しよう。せなかに のって！ もう なんじかんも あるいたよ。なにか きいて！", [
-      ["Aren't you thirsty?", "のどは かわいて ないの？", "Not yet! Camels can go many days without water.", "まだ だいじょうぶ！ ラクダは みずが なくても なんにちも すごせるんだ。"],
+      ["Aren't you thirsty?", "のどは かわいて ないの？", "Not yet! Camels can go many days without water.", "まだ だいじょうぶ！ ラクダは みずを のまずに なんにちも すごせるんだ。"],
       ["You walked so far! Aren't you thirsty?", "すごく とおくまで あるいたね！ のどは かわいて ないの？", "Not yet. I can walk for days without a drink!", "まだ だいじょうぶ。ぼくは なにも のまなくても なんにちも あるけるんだ！"],
     ]),
     T("The other riders are surprised. Why am I not thirsty? Tell them!", "ほかの のって いる ひとたちが びっくり してるよ。どうして ぼくは のどが かわかないの？ おしえて あげて！", [
-      ["Because camels can go many days without water.", "ラクダは みずが なくても なんにちも すごせるから だよ。", "That's right! I'm a strong camel.", "そのとおり！ ぼくは つよい ラクダ なんだ。"],
-      ["Because camels can go many days without water. Amazing!", "ラクダは みずが なくても なんにちも すごせるから だよ。すごいよね！", "Ha ha! Thank you!", "あはは！ ありがとう！"],
+      ["Because camels can go many days without water.", "ラクダは みずを のまずに なんにちも すごせるから だよ。", "That's right! I'm a strong camel.", "そのとおり！ ぼくは つよい ラクダ なんだ。"],
+      ["Because camels can go many days without water. Amazing!", "ラクダは みずを のまずに なんにちも すごせるから だよ。すごいよね！", "Ha ha! Thank you!", "あはは！ ありがとう！"],
     ]),
     T("Look at my big hump! What do you think is inside?", "ぼくの おおきな こぶを みて！ なかに なにが はいって いると おもう？", [
-      ["I read about camels! Their humps store fat, not water.", "ラクダの ほんを よんだよ！ こぶには みずじゃ なくて、しぼうが はいって いるんだ。", "That's right! You read a good book.", "そのとおり！ いい ほんを よんだね。"],
-      ["I know! Their humps store fat, not water.", "しってる！ こぶには みずじゃ なくて、しぼうが はいって いるんだよね。", "Yes! Many people think it's water. That's a common mistake!", "そう！ みずだと おもう ひとが おおいんだ。よく ある まちがい だよ！"],
+      ["I read about camels! Their humps store fat, not water.", "ラクダの ほんを よんだよ！ こぶに ためて いるのは、みずじゃ なくて しぼうなんだ。", "That's right! You read a good book.", "そのとおり！ いい ほんを よんだね。"],
+      ["I know! Their humps store fat, not water.", "しってる！ こぶに ためて いるのは、みずじゃ なくて しぼうなんだよね。", "Yes! Many people think it's water. That's a common mistake!", "そう！ みずだと おもう ひとが おおいんだ。よく ある まちがい だよ！"],
     ]),
     T("Here's the oasis! I'm thirsty now. Ask me a question!", "オアシスに ついた！ こんどは のどが かわいたよ。しつもん して！", [
       ["How much water can a camel drink?", "ラクダは どのくらい みずを のめるの？", "Watch me and see! Gulp, gulp, gulp!", "みてて！ ゴクゴク ゴクゴク！"],

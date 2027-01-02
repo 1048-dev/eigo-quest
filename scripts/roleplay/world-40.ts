@@ -288,8 +288,8 @@ export const WORLD_40: LessonRolePlay[] = [
       ["I love animals. I have a dog, and I walk him every morning.", "どうぶつが だいすき です。いぬを かって いて、まいあさ さんぽに つれて いきます。", "Thank you. Your dog must be happy.", "ありがとう ございます。いぬも きっと よろこんで いますね。"],
       ["I love 〇〇. I enjoy it with my friends every week.", "〇〇 が だいすき です。まいしゅう ともだちと たのしんで います。", "Thank you. That sounds fun.", "ありがとう ございます。たのしそう ですね。"],
     ]),
-    T("What do you like doing in your free time?", "じゆうな じかんには なにを するのが すき ですか？", [
-      ["I like swimming. I go to the pool every weekend.", "すいえいが すき です。まいしゅうまつ プールに いきます。", "Every weekend! You must be a strong swimmer.", "まいしゅうまつ！ きっと およぐのが じょうず なんですね。"],
+    T("What do you like doing in your free time?", "ひまな ときは なにを するのが すき ですか？", [
+      ["I like swimming. I go to the pool every weekend.", "およぐのが すき です。まいしゅうまつ プールに いきます。", "Every weekend! You must be a strong swimmer.", "まいしゅうまつ！ きっと およぐのが じょうず なんですね。"],
       ["I like reading stories, because they take me to new places.", "おはなしを よむのが すき です。あたらしい ばしょに つれて いって くれるから です。", "What a nice reason.", "すてきな りゆう ですね。"],
     ]),
     T("Please tell me more.", "もう すこし くわしく おしえて ください。", [
@@ -301,7 +301,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["Good morning. Please tell me about yourself.", "おはよう ございます。あなたの ことを おしえて ください。", "Good morning. I love reading, and I write stories, too.", "おはよう ございます。よむのが だいすきで、おはなしも かきます。"],
     ]),
     T("I'm ready for the next question!", "つぎの しつもんも だいじょうぶ です！", [
-      ["What do you like doing in your free time?", "じゆうな じかんには なにを するのが すき ですか？", "I like singing gentle songs, because they make me feel calm.", "やさしい うたを うたうのが すき です。きもちが おちつくから です。"],
+      ["What do you like doing in your free time?", "ひまな ときは なにを するのが すき ですか？", "I like singing gentle songs, because they make me feel calm.", "やさしい うたを うたうのが すき です。きもちが おちつくから です。"],
       ["Can you tell me more?", "もう すこし くわしく おしえて くれますか？", "Sure! I enjoy it with my friends every week.", "はい！ まいしゅう ともだちと たのしんで います。"],
     ]),
   ], ["Let's switch back! I'm the examiner again. That's the end of our practice. You smiled and gave reasons. Well done!", "また こうたい！ わたしは また めんせつかん。れんしゅうは これで おしまい です。にっこり して、りゆうも いえましたね。よく できました！"]),

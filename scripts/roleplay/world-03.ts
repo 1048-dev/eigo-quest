@@ -382,14 +382,14 @@ export const WORLD_03: LessonRolePlay[] = [
   ], ["See you on the playground!", "こうていで またね！"]),
 
   L(82, "riko", [
-    T("Yummy lunch! What food do you like?", "おいしい きゅうしょく！ どんな たべものが すき？", [
+    T("Yummy lunch! What food do you like?", "おいしい きゅうしょく！ なんの たべものが すき？", [
       ["I like curry and rice.", "カレーライスが すき。", "Me too! Yummy!", "わたしも！ おいしいよね！"],
       ["I like sushi.", "おすしが すき。", "Sushi is great!", "おすし、いいね！"],
       ["I like 〇〇.", "〇〇が すき。", "Oh, yummy!", "おいしそう！"],
     ]),
     T("Now you ask me!", "こんどは わたしに きいてみて！", [
       ["What food do you like?", "なんの たべものが すき？", "I like sushi! Yummy!", "おすしが すき！ おいしいよ！"],
-      ["What food do you like, Riko?", "リコは どんな たべものが すき？", "I like sushi! I like pizza, too!", "おすしが すき！ ピザも すき！"],
+      ["What food do you like, Riko?", "リコは なんの たべものが すき？", "I like sushi! I like pizza, too!", "おすしが すき！ ピザも すき！"],
     ]),
     T("Do you like noodles?", "めんは すき？", [
       ["Yes, I do!", "うん、すき！", "Yay! Noodle friends!", "やった！ めん なかま！"],
@@ -441,12 +441,12 @@ export const WORLD_03: LessonRolePlay[] = [
   ], ["Let's play sports together!", "いっしょに スポーツ しようね！"]),
 
   L(85, "haru", [
-    T("Survey time! What sport do you like?", "アンケートの じかん！ どんな スポーツが すき？", [
+    T("Survey time! What sport do you like?", "アンケートの じかん！ なんの スポーツが すき？", [
       ["I like soccer.", "サッカーが すき。", "Soccer! OK!", "サッカー！ わかった！"],
       ["I like baseball.", "やきゅうが すき。", "Baseball! OK!", "やきゅう！ わかった！"],
       ["I like 〇〇.", "〇〇が すき。", "OK! Got it!", "わかった！"],
     ]),
-    T("Next question! What food do you like?", "つぎの しつもん！ どんな たべものが すき？", [
+    T("Next question! What food do you like?", "つぎの しつもん！ なんの たべものが すき？", [
       ["I like pizza.", "ピザが すき。", "Pizza! Yummy!", "ピザ！ おいしいよね！"],
       ["I like sushi.", "おすしが すき。", "Sushi! Yummy!", "おすし！ おいしいよね！"],
       ["I like 〇〇.", "〇〇が すき。", "OK! Got it!", "わかった！"],
@@ -458,7 +458,7 @@ export const WORLD_03: LessonRolePlay[] = [
     ]),
     T("Thanks! Now you ask me!", "ありがとう！ こんどは ぼくに きいてみて！", [
       ["What food do you like?", "なんの たべものが すき？", "I like pizza! Yummy!", "ピザが すき！ おいしいよね！"],
-      ["What food do you like, Haru?", "ハルは どんな たべものが すき？", "I like pizza! Yummy!", "ピザが すき！ おいしいよね！"],
+      ["What food do you like, Haru?", "ハルは なんの たべものが すき？", "I like pizza! Yummy!", "ピザが すき！ おいしいよね！"],
     ]),
   ], ["Our survey is done! Thank you!", "アンケート できた！ ありがとう！"]),
 

@@ -41,16 +41,16 @@ export const WORLD_31: LessonRolePlay[] = [
       ["Wow, a horse! Did people ride horses?", "わあ、うま！ むかしの ひとは うまに のったの？", "Only some people did. Horses cost a lot of money.", "のった ひとは いちぶ だけ。うまは とても おかねが かかったの。"],
     ]),
     T("My last trip to a faraway town was very long. How long did it take, do you think?", "この まえの とおい まちへの たびは とても ながかったの。どのくらい かかったと おもう？", [
-      ["It took many days to get there.", "そこへ いくのに なんにちも かかったんだね。", "That's right! Ten days on foot!", "そのとおり！ あるいて とおか！"],
-      ["I think it took many days to get there.", "そこへ いくのに なんにちも かかったと おもう。", "You're right! My legs were so tired!", "あたり！ あしが すごく つかれたよ！"],
+      ["It took many days to get there.", "そこに つくまで なんにちも かかったんだね。", "That's right! Ten days on foot!", "そのとおり！ あるいて とおか！"],
+      ["I think it took many days to get there.", "そこに つくまで なんにちも かかったと おもう。", "You're right! My legs were so tired!", "あたり！ あしが すごく つかれたよ！"],
     ]),
     T("Now let's switch! I'm a kid from your time. Did people ride horses long ago?", "こんどは こうたい！ わたしは きみの じだいの こども。むかしの ひとは うまに のったの？", [
       ["Some people did, but most people walked.", "のった ひとも いたけど、ほとんどの ひとは あるいたよ。", "Most people walked? That's a lot of walking!", "ほとんどの ひとが あるいたの？ すごく たくさん あるいたんだね！"],
       ["Some people did, but most people walked. Horses were expensive.", "のった ひとも いたけど、ほとんどの ひとは あるいたよ。うまは たかかったの。", "Expensive? Then I would walk, too!", "たかかったの？ それなら わたしも あるくな！"],
     ]),
     T("So, what did people do long ago? Tell me in one sentence!", "じゃあ、むかしの ひとは なにを して いたの？ 1つの ぶんで おしえて！", [
-      ["People used to walk to faraway towns.", "むかしの ひとは とおくの まちまで あるいて いたんだよ。", "Wow! And they saw mountains and rivers every day.", "わあ！ それに まいにち やまや かわを みて いたんだね。"],
-      ["People used to walk to faraway towns. It was slow!", "むかしの ひとは とおくの まちまで あるいて いたんだよ。ゆっくり だったの！", "Slow, but they saw beautiful rivers on the way!", "ゆっくり だけど、とちゅうで きれいな かわを みられたね！"],
+      ["People used to walk to faraway towns.", "むかしの ひとは、とおくの まちまで あるいて いったんだよ。", "Wow! And they saw mountains and rivers every day.", "わあ！ それに まいにち やまや かわを みて いたんだね。"],
+      ["People used to walk to faraway towns. It was slow!", "むかしの ひとは、とおくの まちまで あるいて いったんだよ。ゆっくり だったの！", "Slow, but they saw beautiful rivers on the way!", "ゆっくり だけど、とちゅうで きれいな かわを みられたね！"],
       ["People used to 〇〇.", "むかしの ひとは 〇〇 して いたんだよ。", "Interesting! Life was so different then.", "おもしろい！ むかしの くらしは ぜんぜん ちがったんだね。"],
     ]),
   ], ["Walking was slow, but it had good points, too!", "あるくのは ゆっくり だったけど、いい ところも あったんだね！"]),

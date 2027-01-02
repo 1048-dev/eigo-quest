@@ -383,8 +383,8 @@ export const WORLD_28: LessonRolePlay[] = [
 
   L(826, "haru", [
     T("Let's pretend I'm Leo. Hi! Our video call is working!", "ぼくが レオって ことに しよう。やあ！ ビデオつうわが つながったよ！", [
-      ["Hi, Leo! It's nice to finally see you!", "やあ、レオ！ やっと あえたね！", "It's nice to see you, too!", "ぼくも あえて うれしいよ！"],
-      ["Yes! It's nice to finally see you!", "うん！ やっと あえたね！", "Me too! I'm so happy!", "ぼくも！ とても うれしい！"],
+      ["Hi, Leo! It's nice to finally see you!", "やあ、レオ！ やっと かおを みて はなせて うれしいよ！", "It's nice to see you, too!", "ぼくも あえて うれしいよ！"],
+      ["Yes! It's nice to finally see you!", "うん！ やっと かおを みて はなせて うれしいよ！", "Me too! I'm so happy!", "ぼくも！ とても うれしい！"],
     ]),
     T("I can't hear you well. Is your microphone on?", "きみの こえが よく きこえないな。きみの マイク、ついてる？", [
       ["Yes, it's on. Can you hear me?", "うん、ついてるよ。きこえる？", "Oh, now I can! Your voice is clear.", "あ、いま きこえた！ こえが はっきり してる。"],

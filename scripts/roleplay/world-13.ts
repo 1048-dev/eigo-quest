@@ -662,7 +662,7 @@ export const WORLD_13: LessonRolePlay[] = [
   ], ["Our friends have fun days!", "ともだちの 1にちって たのしいね！"]),
 
   L(388, "riko", [
-    T("Let's write postcards! I'm writing to my mom. What does this town have?", "えはがきを かこう！ わたしは ママに かくの。この まちには なにが ある？", [
+    T("Let's write postcards! I'm writing to my mom. What does this town have?", "えはがきを かこう！ わたしは おかあさんに かくの。この まちには なにが ある？", [
       ["This town has a big lighthouse.", "この まちには おおきな とうだいが あるよ。", "Yes! I'll write that!", "そう！ それを かくね！"],
       ["This town has a fish market.", "この まちには さかないちばが あるよ。", "Good! The fish is so fresh!", "いいね！ さかなが とても しんせん！"],
     ]),

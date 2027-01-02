@@ -6970,12 +6970,12 @@
             {
               "partner": {
                 "en": "What do you like doing in your free time?",
-                "ja": "じゆうな じかんには なにを するのが すき ですか？"
+                "ja": "ひまな ときは なにを するのが すき ですか？"
               },
               "answers": [
                 {
                   "en": "I like swimming. I go to the pool every weekend.",
-                  "ja": "すいえいが すき です。まいしゅうまつ プールに いきます。",
+                  "ja": "およぐのが すき です。まいしゅうまつ プールに いきます。",
                   "reply": {
                     "en": "Every weekend! You must be a strong swimmer.",
                     "ja": "まいしゅうまつ！ きっと およぐのが じょうず なんですね。"
@@ -7047,7 +7047,7 @@
               "answers": [
                 {
                   "en": "What do you like doing in your free time?",
-                  "ja": "じゆうな じかんには なにを するのが すき ですか？",
+                  "ja": "ひまな ときは なにを するのが すき ですか？",
                   "reply": {
                     "en": "I like singing gentle songs, because they make me feel calm.",
                     "ja": "やさしい うたを うたうのが すき です。きもちが おちつくから です。"
@@ -7346,7 +7346,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Please sit down. Thank you.",
-            "subtitleJa": "「どうぞ すわって ください。」「ありがとう ございます。」",
+            "subtitleJa": "「どうぞ すわって ください。 ― ありがとう ございます。」",
             "subtitleEn": "Please sit down. Thank you.",
             "gesture": "nod",
             "slide": {
@@ -7362,7 +7362,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "What do you like doing in your free time? I like swimming.",
-            "subtitleJa": "「ひまな ときは なにを するのが すき？」「およぐのが すき。」 きょうの 文「まいしゅうまつ プールに いくよ。」",
+            "subtitleJa": "「ひまな ときは なにを するのが すき？ ― およぐのが すき。」 きょうの 文「ひまな ときは なにを するのが すき？ ― およぐのが すき。まいしゅうまつ プールに いくよ。」",
             "subtitleEn": "What do you like doing in your free time? I like swimming.",
             "gesture": "nod",
             "slide": {

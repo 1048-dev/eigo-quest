@@ -211,15 +211,15 @@ export const WORLD_27: LessonRolePlay[] = [
 
   L(789, "haru", [
     T("Let's pretend I'm Toto. It's raining today, so I'm inside with my tablet. Ask me about it!", "ぼくが トトって ことに しよう。きょうは あめだから、いえの なかで タブレットを つかってるんだ。それに ついて きいて！", [
-      ["How much screen time do you have?", "どのくらい がめんを みてるの？", "About one hour a day.", "1にち だいたい 1じかん だよ。"],
+      ["How much screen time do you have?", "がめんを みる じかんは どのくらい？", "About one hour a day.", "1にち だいたい 1じかん だよ。"],
       ["What do you watch on your tablet?", "タブレットで なにを みてるの？", "Funny animal videos!", "おもしろい どうぶつの どうが！"],
     ]),
-    T("How about you? How much screen time do you have?", "きみは？ どのくらい がめんを みる？", [
+    T("How about you? How much screen time do you have?", "きみは？ がめんを みる じかんは どのくらい？", [
       ["I play video games for one hour a day.", "1にち 1じかん テレビゲームを するよ。", "One hour. I have about one hour a day, too!", "1じかん。ぼくも 1にち だいたい 1じかん だよ！"],
       ["I watch videos for one hour on Sundays.", "にちようびに 1じかん どうがを みるよ。", "Only on Sundays? Not bad!", "にちようび だけ？ いいね！"],
     ]),
     T("What do you do after that?", "その あとは なにを するの？", [
-      ["After one hour, I take a break and go outside.", "1じかん たったら、きゅうけいして そとに でるよ。", "Me too! Fresh air is the best.", "ぼくも！ そとの くうきは さいこう。"],
+      ["After one hour, I take a break and go outside.", "1じかん たったら、きゅうけいして そとに いくよ。", "Me too! Fresh air is the best.", "ぼくも！ そとの くうきは さいこう。"],
       ["I take a break and stretch.", "きゅうけいして ストレッチ するよ。", "Stretching is good for your body!", "ストレッチは からだに いいね！"],
     ]),
     T("But it's raining today, so we can't go outside. What can we do instead?", "でも きょうは あめで そとに いけないね。かわりに なにが できるかな？", [

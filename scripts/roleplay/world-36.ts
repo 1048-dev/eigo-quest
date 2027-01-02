@@ -660,7 +660,7 @@ export const WORLD_36: LessonRolePlay[] = [
   ], ["You checked your sources like true researchers! Mr. Oswin would be proud.", "ほんものの けんきゅうしゃ みたいに しりょうを たしかめたね！ オズウィンさんも きっと よろこぶよ。"]),
 
   L(1077, "haru", [
-    T("Let's pretend I'm Dr. Vale. Look at this photo. There's a plastic bag at the bottom of the trench! What do you think?", "ぼくは ヴェイルはかせって ことに しよう。この しゃしんを みて。かいこうの そこに ビニールぶくろが あるの！ どう おもう？", [
+    T("Let's pretend I'm Dr. Vale. Look at this photo. There's a plastic bag at the bottom of the trench! What do you think?", "ぼくは ヴェイルはかせって ことに しよう。この しゃしんを みて。かいこうの そこに プラスチックの ふくろが あるの！ どう おもう？", [
       ["That's so sad. We need to protect the places where these animals live.", "すごく かなしい。この いきものたちが すむ ばしょを まもらなきゃ。", "I agree. The deep sea is their home.", "そうね。しんかいは いきものたちの いえ だもの。"],
       ["No way! We need to protect the places where these animals live.", "うそ！ この いきものたちが すむ ばしょを まもらなきゃ。", "Yes. Plastic can travel a long way in the ocean.", "ええ。プラスチックは うみの なかを とおくまで ながれて いくのよ。"],
     ]),
@@ -678,8 +678,8 @@ export const WORLD_36: LessonRolePlay[] = [
       ["We can 〇〇.", "〇〇 が できるよ。", "Great idea! Every little thing helps.", "いい かんがえ！ ちいさな ことが みんな やくに たつわ。"],
     ]),
     T("Now let's switch! You're Dr. Vale, and I'm a student. The deep sea is so far away. What can kids do?", "こんどは こうたい！ きみが ヴェイルはかせで、ぼくが せいと。しんかいは とても とおいよね。こどもには なにが できる？", [
-      ["We can use less plastic and bring our own bottles.", "プラスチックを へらして、じぶんの すいとうを もって いけるよ。", "OK! I'll take my water bottle to school.", "わかった！ がっこうに すいとうを もって いくね。"],
-      ["We can bring our own bottles. For example, I always take my water bottle on trips.", "じぶんの すいとうを もって いけるよ。たとえば、わたしは りょこうに いつも すいとうを もって いくんだ。", "Me too! I'll bring mine on trips.", "ぼくも！ りょこうに もって いくよ。"],
+      ["We can use less plastic and bring our own bottles.", "プラスチックを へらして、じぶんの ボトルを もって いけるよ。", "OK! I'll take my water bottle to school.", "わかった！ がっこうに すいとうを もって いくね。"],
+      ["We can bring our own bottles. For example, I always take my water bottle on trips.", "じぶんの ボトルを もって いけるよ。たとえば、わたしは りょこうに いつも すいとうを もって いくんだ。", "Me too! I'll bring mine on trips.", "ぼくも！ りょこうに もって いくよ。"],
     ]),
     T("So let's start at home. Let's share what we learned with our families!", "じゃあ、まずは おうちから。まなんだ ことを かぞくに つたえよう！", [
       ["That's a great idea!", "それは すてきな かんがえ だね！", "Thanks! I'll tell my family tonight.", "ありがとう！ こんや かぞくに はなすよ。"],
