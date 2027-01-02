@@ -39,7 +39,7 @@ export const OPS = [
   // L740 s20: differs from s1/s8/s15/s16 (そう、そのとおり！ / ちいさな ヒントだよ。) (owned by loop267)
   [740, "teacher.segments.20.subtitleJa", "「あなたは とけい？ ― そうだよ！」「ちいさな ヒント。あさ わたしを みるよ。」", "「あなたは とけい？ ― そう、そのとおり！」「ちいさな ヒントだよ。あさ わたしを みるよ。」"],
   // L1079 s19: In short = まとめると here, but かんたんに いうと in s1/s20 for the same today's sentence (owned by loop265)
-  [1079, "teacher.segments.19.subtitleJa", "「まとめると、しらべかた、まとめかた、発表の しかたを まなんだ。」", "「かんたんに いうと、しらべて、まとめて、発表する ことを 学んだ。」"],
+  [1079, "teacher.segments.19.subtitleJa", "「まとめると、しらべかた、まとめかた、発表の しかたを まなんだ。」", "「つまり、調べて、まとめて、発表する 方法を 学んだんだ。」"],
   // L933 conversation: "Every drop is a gift!" = おくりもの everywhere else (s7, role-play); conversation says たからもの
   [933, "conversation.lines.5.ja", "たからものだよ！", "おくりものだよ！"],
 ];

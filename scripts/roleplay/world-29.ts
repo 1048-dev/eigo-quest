@@ -134,21 +134,21 @@ export const WORLD_29: LessonRolePlay[] = [
 
   L(846, "riko", [
     T("Let's pretend I'm Captain Pell. Welcome to my library! I think reading is fun!", "わたしが ペルせんちょうって ことに しよう。わたしの としょしつへ ようこそ！ よむのは たのしいと おもうの！", [
-      ["I agree with you. Reading is fun.", "わたしも そう おもう。よむのは たのしいね。", "I'm glad you agree!", "おなじ かんがえで うれしい！"],
-      ["I agree with you. I read every night.", "わたしも そう おもう。まいばん よんでるよ。", "Every night? Wonderful!", "まいばん？ すてき！"],
+      ["I agree with you. Reading is fun.", "あなたに さんせい。よむのは たのしいね。", "I'm glad you agree!", "おなじ かんがえで うれしい！"],
+      ["I agree with you. I read every night.", "あなたに さんせい。まいばん よんでるよ。", "Every night? Wonderful!", "まいばん？ すてき！"],
     ]),
     T("Why do you think so?", "どうして そう おもうの？", [
       ["Because I can learn about the sea.", "うみの ことが まなべる から。", "The sea! I love sea books, too.", "うみ！ わたしも うみの ほんが すき。"],
       ["Because books take me to new places.", "ほんが あたらしい ばしょに つれて いって くれる から。", "Yes! Books are like ships.", "そう！ ほんって ふね みたいだね。"],
       ["Because 〇〇.", "〇〇 だから。", "That's a nice reason!", "すてきな りゆう だね！"],
     ]),
-    T("I think books are better at night. Do you agree with me?", "ほんは よるの ほうが いいと おもうの。きみも そう おもう？", [
-      ["Yes, I do. Books are cozy at night.", "うん、おもうよ。よるの ほんは ほっと するね。", "Cozy! With a warm blanket, too.", "ほっと する！ あったかい もうふも あるとね。"],
-      ["Yes, I do. Books and snacks are better at night!", "うん、おもうよ。ほんも おやつも よるの ほうが いいね！", "Ha ha! Snacks make it even better.", "あはは！ おやつが あると もっと いいね。"],
+    T("I think books are better at night. Do you agree with me?", "ほんは よるの ほうが いいと おもうの。わたしに さんせい？", [
+      ["Yes, I do. Books are cozy at night.", "うん、さんせい。よるの ほんは ほっと するね。", "Cozy! With a warm blanket, too.", "ほっと する！ あったかい もうふも あるとね。"],
+      ["Yes, I do. Books and snacks are better at night!", "うん、さんせい。ほんも おやつも よるの ほうが いいね！", "Ha ha! Snacks make it even better.", "あはは！ おやつが あると もっと いいね。"],
     ]),
     T("Now you tell me an opinion. Then ask me!", "こんどは きみが いけんを いって。それから わたしに きいて！", [
-      ["I think stories are exciting. Do you agree with me?", "おはなしは わくわく すると おもう。あなたも そう おもう？", "Yes, I do! Stories make my heart jump.", "うん、おもう！ おはなしで むねが どきどき するの。"],
-      ["I think the library is cozy. Do you agree with me?", "この としょしつは いごこちが いいと おもう。あなたも そう おもう？", "Yes, I do! I can sit here all day.", "うん、おもう！ 1にちじゅう ここに いられるよ。"],
+      ["I think stories are exciting. Do you agree with me?", "おはなしは わくわく すると おもう。わたしに さんせい？", "Yes, I do! Stories make my heart jump.", "うん、さんせい！ おはなしで むねが どきどき するの。"],
+      ["I think the library is cozy. Do you agree with me?", "この としょしつは いごこちが いいと おもう。わたしに さんせい？", "Yes, I do! I can sit here all day.", "うん、さんせい！ 1にちじゅう ここに いられるよ。"],
     ]),
     T("I love stories about the sea. They're full of ships and whales!", "わたしは うみの おはなしが だいすき。ふねや クジラが いっぱい でて くるの！", [
       ["Me too! I love stories about the sea.", "わたしも！ うみの おはなしが だいすき。", "We agree again!", "また おなじ かんがえ だね！"],

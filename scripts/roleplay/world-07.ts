@@ -208,14 +208,14 @@ export const WORLD_07: LessonRolePlay[] = [
   ], ["Time to put it on the wall!", "かべに はる じかんだよ！"]),
 
   L(191, "kiko", [
-    T("Look at the schedule! What subject do you like?", "じかんわりを みて！ どの きょうかが すき？", [
+    T("Look at the schedule! What subject do you like?", "じかんわりを みて！ なんの きょうかが すき？", [
       ["I like math.", "さんすうが すき。", "Math is fun!", "さんすう、たのしいね！"],
       ["I like P.E.", "たいいくが すき。", "P.E.! Let's run!", "たいいく！ はしろう！"],
       ["I like 〇〇.", "〇〇 が すき。", "Oh, nice!", "いいね！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
-      ["What subject do you like?", "どの きょうかが すき？", "I like math and English!", "さんすうと えいごが すき！"],
-      ["What subject do you like, Kiko?", "キコ、どの きょうかが すき？", "I like math and English! Two subjects!", "さんすうと えいごが すき！ ふたつ！"],
+      ["What subject do you like?", "なんの きょうかが すき？", "I like math and English!", "さんすうと えいごが すき！"],
+      ["What subject do you like, Kiko?", "キコ、なんの きょうかが すき？", "I like math and English! Two subjects!", "さんすうと えいごが すき！ ふたつ！"],
     ]),
     T("Do you like music?", "おんがくは すき？", [
       ["Yes, I do! I like singing.", "うん、すき！ うたうのが すき。", "Me too! La, la, la!", "わたしも！ ラ ラ ラ！"],

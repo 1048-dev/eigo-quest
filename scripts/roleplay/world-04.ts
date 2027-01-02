@@ -26,7 +26,7 @@ export const WORLD_04: LessonRolePlay[] = [
   ], ["You know your letters! Let's climb!", "もじ、よく しってるね！ のぼろう！"]),
 
   L(92, "riko", [
-    T("I have letter cards! N, Q and Z. What do you want?", "もじカードが あるよ！ N と Q と Z。どれが ほしい？", [
+    T("I have letter cards! N, Q and Z. What do you want?", "もじカードが あるよ！ N と Q と Z。なにが ほしい？", [
       ["N, please.", "N を ください。", "OK! N is for nest!", "はい！ N は nest の N！"],
       ["Q, please.", "Q を ください。", "OK! Q is for queen!", "はい！ Q は queen の Q！"],
       ["Z, please.", "Z を ください。", "OK! Z is for zebra!", "はい！ Z は zebra の Z！"],

@@ -712,8 +712,8 @@ export const WORLD_36: LessonRolePlay[] = [
 
   L(1079, "kiko", [
     T("Let's pretend I'm Lumi. This is your last tour of Deep Sea City. What did you learn here?", "わたしは ルミって ことに しよう。しんかいの みやこの さいごの ツアーね。ここで なにを まなんだ？", [
-      ["In short, we learned how to research, summarize and present.", "ひとことで いうと、しらべかた、まとめかた、はっぴょうの しかたを まなんだよ。", "That's a lot! You worked so hard.", "たくさんね！ ほんとうに がんばったね。"],
-      ["We learned so much! In short, we learned how to research, summarize and present.", "たくさん まなんだよ！ ひとことで いうと、しらべかた、まとめかた、はっぴょうの しかたを まなんだ。", "Wow! You're real researchers now.", "わあ！ もう ほんものの けんきゅうしゃ だね。"],
+      ["In short, we learned how to research, summarize and present.", "つまり、しらべかた、まとめかた、はっぴょうの しかたを まなんだよ。", "That's a lot! You worked so hard.", "たくさんね！ ほんとうに がんばったね。"],
+      ["We learned so much! In short, we learned how to research, summarize and present.", "たくさん まなんだよ！ つまり、しらべかた、まとめかた、はっぴょうの しかたを まなんだ。", "Wow! You're real researchers now.", "わあ！ もう ほんものの けんきゅうしゃ だね。"],
     ]),
     T("What was your favorite place?", "いちばん すきな ばしょは どこ だった？", [
       ["I loved the Coral Library because Mr. Oswin helped us.", "サンゴとしょかんが だいすき だった。オズウィンさんが たすけて くれた から。", "He's so wise! He'll miss you.", "オズウィンさんは かしこい もんね！ きっと さみしがるわ。"],
