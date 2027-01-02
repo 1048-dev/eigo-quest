@@ -644,13 +644,13 @@ export const WORLD_30: LessonRolePlay[] = [
       ["Sure! \"I'm gonna try it!\" means \"I'm going to try it.\"", "いいよ！「アイム ゴナ トライ イット」は「アイム ゴーイング トゥ トライ イット」って いう いみだよ。", "Perfect! You got it!", "ばっちり！ わかってるね！"],
       ["OK! Gonna means going to.", "うん！ ゴナは ゴーイング トゥの こと。", "Yes, that's right!", "そう、そのとおり！"],
     ]),
-    T("I'm done testing my robot arm! Do you wanna play a robot game?", "ロボットアームの テスト おわり！ ドゥ ユー ワナ プレイ ア ロボット ゲーム？", [
-      ["Sure! I'm gonna win!", "いいよ！ アイム ゴナ ウィン！", "Ha ha! We'll see!", "あはは！ どうかな！"],
+    T("I'm done testing my robot arm! Do you wanna play a robot game?", "ロボットアームの テスト おわり！ ロボットの ゲーム、あそびたい？", [
+      ["Sure! I'm gonna win!", "もちろん！ ぜったい かつよ！", "Ha ha! We'll see!", "あはは！ どうかな！"],
       ["Yes! Wanna means want to, right?", "うん！ ワナは ワント トゥの こと だよね？", "Right! Do you want to play? Same thing!", "そう！ あそびたい？ って いう いみ！"],
     ]),
     T("Your turn! Ask me to play in a casual way!", "きみの ばん！ くだけた いいかたで、あそぼうって さそって！", [
-      ["Do you wanna play?", "ドゥ ユー ワナ プレイ？", "Yeah! I'm gonna win this time!", "うん！ こんどは わたしが かつよ！"],
-      ["Do you wanna build a robot?", "ドゥ ユー ワナ ビルド ア ロボット？", "Yeah! I'm gonna make a big one!", "うん！ おおきいのを つくるよ！"],
+      ["Do you wanna play?", "あそびたい？", "Yeah! I'm gonna win this time!", "うん！ こんどは わたしが かつよ！"],
+      ["Do you wanna build a robot?", "ロボット、つくりたい？", "Yeah! I'm gonna make a big one!", "うん！ おおきいのを つくるよ！"],
     ]),
     T("Should you write gonna in your report?", "レポートに ゴナって かいても いいの かな？", [
       ["No. We say gonna with friends, but we write going to.", "ううん。ともだちとは ゴナって いうけど、かく ときは ゴーイング トゥって かくよ。", "Exactly! You're a word expert!", "そのとおり！ ことばの はかせ だね！"],

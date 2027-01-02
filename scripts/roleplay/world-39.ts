@@ -490,7 +490,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["We want to open a sharing fridge in our town.", "わたしたちの まちに わけあい れいぞうこを ひらきたいの。", "That's wonderful! I'm ready to hear your plan.", "すてき！ けいかくを きく じゅんびは できてるよ。"],
     ]),
     T("So, what's step one?", "じゃあ、ステップ1は なに？", [
-      ["We'll ask the community center.", "こうみんかんに たのむよ。", "Smart! They might have an old fridge.", "かしこい！ ふるい れいぞうこが あるかも しれないね。"],
+      ["We'll ask the community center.", "こうみんかんに きいて みるよ。", "Smart! They might have an old fridge.", "かしこい！ ふるい れいぞうこが あるかも しれないね。"],
       ["First, we'll find a good place for the fridge.", "まず、れいぞうこを おく いい ばしょを さがすよ。", "A good place is important.", "いい ばしょは たいせつ だね。"],
     ]),
     T("And what are steps two and three?", "それじゃあ、ステップ2と 3は？", [

@@ -498,7 +498,7 @@ export const WORLD_36: LessonRolePlay[] = [
 
   L(1071, "kiko", [
     T("Let's pretend I'm Lumi. I listened to your talk! I have a question. Why is it so dark here?", "わたしは ルミって ことに しよう。はっぴょう きいたよ！ しつもんが あるの。ここは どうして こんなに くらいの？", [
-      ["That's a great question. Let me explain. That's because sunlight only reaches about 200 meters.", "いい しつもん だね。せつめい するね。ひの ひかりは 200メートルくらい までしか とどかない から だよ。", "Only 200 meters? Wow, we're much deeper than that!", "200メートル だけ？ わあ、ここは もっと ずっと ふかいね！"],
+      ["That's a great question. Let me explain. That's because sunlight only reaches about 200 meters.", "いい しつもん だね。せつめい させて。ひの ひかりは 200メートルくらい までしか とどかない から だよ。", "Only 200 meters? Wow, we're much deeper than that!", "200メートル だけ？ わあ、ここは もっと ずっと ふかいね！"],
       ["That's because sunlight only reaches about 200 meters.", "ひの ひかりは 200メートルくらい までしか とどかない から だよ。", "I see! That's not very deep.", "なるほど！ それって あまり ふかく ないね。"],
     ]),
     T("How deep are we now?", "いま どのくらいの ふかさに いるの？", [
@@ -510,14 +510,14 @@ export const WORLD_36: LessonRolePlay[] = [
       ["In a book at the Coral Library.", "サンゴとしょかんの ほんで。", "Good! You remembered your source.", "いいね！ じょうほうげんを おぼえて いたね。"],
     ]),
     T("So is there no sunlight at all down here?", "じゃあ、ここには ひの ひかりが ぜんぜん ないの？", [
-      ["No, there isn't. Below about 1,000 meters, it's completely dark. Does that answer your question?", "うん、ないよ。1000メートルより ふかい ところは まっくら なんだ。いまので しつもんの こたえに なった？", "Yes, thank you! That's why I glow.", "うん、ありがとう！ だから わたしは ひかるのね。"],
+      ["No, there isn't. Below about 1,000 meters, it's completely dark. Does that answer your question?", "うん、ないよ。1000メートルより ふかい ところは まっくら なんだ。これで こたえに なってる？", "Yes, thank you! That's why I glow.", "うん、ありがとう！ だから わたしは ひかるのね。"],
       ["No, none at all. That's why many animals here make their own light.", "うん、ぜんぜん ない。だから ここの いきものの おおくは じぶんで ひかりを つくるんだ。", "Like me! My blue spots are my own light.", "わたし みたいに！ わたしの あおい てんは じぶんの ひかり なの。"],
     ]),
     T("Now let's switch! You're Lumi, and I'm the speaker. Does anyone have a question?", "こんどは こうたい！ きみが ルミで、わたしが はっぴょうする ひと。だれか しつもんは ありますか？", [
       ["Yes! Why is it so dark here?", "はい！ ここは どうして こんなに くらいの？", "That's a great question. Most sunlight stops at about 200 meters.", "いい しつもんね。ひの ひかりは ほとんど 200メートルくらいで とまって しまうの。"],
-      ["Yes, me! I can't see anything outside. Why is it so dark here?", "はい、わたし！ そとが なにも みえないよ。ここは どうして こんなに くらいの？", "That's a great question. Let me explain. Sunlight can't reach this deep.", "いい しつもんね。せつめい するわ。ひの ひかりは こんなに ふかくまで とどかないの。"],
+      ["Yes, me! I can't see anything outside. Why is it so dark here?", "はい、わたし！ そとが なにも みえないよ。ここは どうして こんなに くらいの？", "That's a great question. Let me explain. Sunlight can't reach this deep.", "いい しつもんね。せつめい させて。ひの ひかりは こんなに ふかくまで とどかないの。"],
     ]),
-    T("Does that answer your question?", "いまので しつもんの こたえに なった？", [
+    T("Does that answer your question?", "これで こたえに なってる？", [
       ["Yes, thank you!", "うん、ありがとう！", "You're welcome! Thanks for asking.", "どういたしまして！ しつもん して くれて ありがとう。"],
       ["Yes, thank you! That was a really clear answer.", "うん、ありがとう！ とても わかりやすい こたえ だったよ。", "I'm glad! Questions help everyone learn.", "よかった！ しつもんは みんなの まなびに なるね。"],
     ]),

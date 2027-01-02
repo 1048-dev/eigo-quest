@@ -37,7 +37,7 @@ const tpr = (n, i, key, from, to) => [n, `tpr.${i}.${key}`, from, to];
 /** [lesson, path, from, to]  from が null なら まるごと かえる */
 export const OPS = [
   // 2. ループ 173 の のこり: 先生が こたえを いわない・黒板が べつの 文（声 あり）
-  ...ans(1160, 18, "B", "Ask people why, and change our plan.", "りゆうを きいて、けいかくを かえる。", ["Ask people why, and change our plan."], "A good"),
+  ...ans(1160, 18, "B", "Ask people why, and change our plan.", "りゆうを きいて、計画を かえる。", ["Ask people why, and change our plan."], "A good"),
   ...ans(1028, 19, "B", "Calmly say, Stop it, and tell a teacher.", "おちついて「やめて」と いって、先生に しらせる。", ["calmly say, Stop it, and tell a teacher"], "Calm words"),
   ...ans(1068, 19, "B", "Stand to the side of the screen.", "スクリーンの よこに 立とう。", ["to the side of the screen"], "Then"),
   ...ans(1151, 18, "B", "I see your point, but here's my reason.", "「いいたい ことは わかるよ。でも わたしの りゆうは こうだよ。」", ["I see your point, but here's my reason."], "Kind"),

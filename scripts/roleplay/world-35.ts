@@ -180,16 +180,16 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Stop it. That's not kind. Let's be nice.", "やめて。それは やさしく ないよ。なかよく しよう。", "Calm words are strong words!", "おちついた ことばは つよい ことば なんだ！"],
     ]),
     T("The boy looks sad. What can you say to him?", "おとこの こは かなしそう。その こに なんて いえる？", [
-      ["Are you OK? I'll stay with you.", "だいじょうぶ？ そばに いるよ。", "That will help him feel better.", "それで きっと きもちが らくに なるよ。"],
-      ["Are you OK? I'll stay with you. You're not alone.", "だいじょうぶ？ そばに いるよ。ひとりじゃ ないよ。", "What warm words!", "なんて あたたかい ことば！"],
+      ["Are you OK? I'll stay with you.", "だいじょうぶ？ そばに いるからね。", "That will help him feel better.", "それで きっと きもちが らくに なるよ。"],
+      ["Are you OK? I'll stay with you. You're not alone.", "だいじょうぶ？ そばに いるからね。ひとりじゃ ないよ。", "What warm words!", "なんて あたたかい ことば！"],
     ]),
     T("Why is it important to stay with him?", "どうして そばに いる ことが たいせつ なの？", [
       ["Because he won't feel scared.", "こわい おもいを しなくて すむから。", "Yes. A friend makes you feel safe.", "そう。ともだちが いると あんしん できるね。"],
       ["I think he will feel safe with a friend.", "ともだちが いれば あんしん できると おもう。", "I think so, too. Being there really helps.", "ぼくも そう おもう。そばに いるだけで ほんとうに たすかるんだ。"],
     ]),
     T("What else can you do?", "ほかに なにが できる？", [
-      ["Let's tell a teacher right away.", "すぐに せんせいに つたえよう。", "Yes! Adults can really help.", "そう！ おとなは ほんとうに たすけて くれるよ。"],
-      ["Let's tell a teacher right away, together.", "すぐに、いっしょに せんせいに つたえよう。", "Together is even better!", "いっしょなら もっと いいね！"],
+      ["Let's tell a teacher right away.", "すぐに せんせいに しらせよう。", "Yes! Adults can really help.", "そう！ おとなは ほんとうに たすけて くれるよ。"],
+      ["Let's tell a teacher right away, together.", "いっしょに すぐ せんせいに しらせよう。", "Together is even better!", "いっしょなら もっと いいね！"],
     ]),
     T("Should you fight the kids who are teasing?", "からかって いる こたちと けんか するべき？", [
       ["No. We should never fight.", "ううん。ぜったいに けんかは しない。", "That's right. Never fight.", "そのとおり。けんかは ぜったいに しない。"],

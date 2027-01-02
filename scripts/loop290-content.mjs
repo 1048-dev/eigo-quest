@@ -27,7 +27,7 @@ export const OPS = [
   // L3 s21: voice appends "Clap your hands. Jump. Turn around." but subtitle quotes only the first (loop269 line 34)
   [3, "teacher.segments.21.subtitleJa", "きょうの ぶん「てを たたいて。」", "きょうの ぶん「てを たたいて。」「ジャンプして。」「くるっと まわって。」"],
   // L2 s21: voice appends "Wave your hand." with no Japanese in the subtitle
-  [2, "teacher.segments.21.subtitleJa", "さようなら、またね！", "さようなら、またね！ きょうの ぶん「てを ふって。」"],
+  [2, "teacher.segments.21.subtitleJa", "さようなら、またね！", "さようなら、またね！ さいごに「てを ふって。」"],
   // L107 s1: example answer differs from the rest of the lesson (ううん、ちがう。いぬだよ。) and drops the voiced "Yes, I am." (loop267 line 32)
   [107, "teacher.segments.1.subtitleJa", "「あなたは ねこ？ ― ちがうよ。いぬだよ。」", "「あなたは ねこ？ ― うん、そうだよ。／ううん、ちがう。いぬだよ。」"],
   // L171 s8 / s20: Then = それから everywhere else in the lesson (s1, s15, school.expressions); only these say つぎに (loop265 line 55, loop266 line 62)

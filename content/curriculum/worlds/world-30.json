@@ -16692,12 +16692,12 @@
             {
               "partner": {
                 "en": "I'm done testing my robot arm! Do you wanna play a robot game?",
-                "ja": "ロボットアームの テスト おわり！ ドゥ ユー ワナ プレイ ア ロボット ゲーム？"
+                "ja": "ロボットアームの テスト おわり！ ロボットの ゲーム、あそびたい？"
               },
               "answers": [
                 {
                   "en": "Sure! I'm gonna win!",
-                  "ja": "いいよ！ アイム ゴナ ウィン！",
+                  "ja": "もちろん！ ぜったい かつよ！",
                   "reply": {
                     "en": "Ha ha! We'll see!",
                     "ja": "あはは！ どうかな！"
@@ -16721,7 +16721,7 @@
               "answers": [
                 {
                   "en": "Do you wanna play?",
-                  "ja": "ドゥ ユー ワナ プレイ？",
+                  "ja": "あそびたい？",
                   "reply": {
                     "en": "Yeah! I'm gonna win this time!",
                     "ja": "うん！ こんどは わたしが かつよ！"
@@ -16729,7 +16729,7 @@
                 },
                 {
                   "en": "Do you wanna build a robot?",
-                  "ja": "ドゥ ユー ワナ ビルド ア ロボット？",
+                  "ja": "ロボット、つくりたい？",
                   "reply": {
                     "en": "Yeah! I'm gonna make a big one!",
                     "ja": "うん！ おおきいのを つくるよ！"

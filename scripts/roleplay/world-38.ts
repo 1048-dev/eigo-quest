@@ -362,7 +362,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Are you OK? Here, take my hand!", "だいじょうぶ？ ほら、てを つかまって！", "Thanks! Ha ha, now my bottom is wet.", "ありがとう！ あはは、おしりが びしょびしょ。"],
     ]),
     T("Uh-oh! Now you slipped, too! Does your knee hurt?", "あらら！ こんどは きみも すべった！ ひざは いたい？", [
-      ["Just a little. I'm fine!", "ちょっとだけ。へいき！", "Ha ha! We're both wet now!", "あはは！ ふたりとも びしょびしょ だね！"],
+      ["Just a little. I'm fine!", "ちょっとだけ。だいじょうぶ！", "Ha ha! We're both wet now!", "あはは！ ふたりとも びしょびしょ だね！"],
       ["No, but my shoes are all wet!", "ううん、でも くつが びしょびしょ！", "Ha ha! We match now!", "あはは！ ぼくたち おそろい だね！"],
     ]),
   ], ["Look, the fog is lifting! The best way to end a fight is laughing together.", "みて、きりが はれて きた！ けんかの いちばんの おわりかたは、いっしょに わらう こと だね。"]),
