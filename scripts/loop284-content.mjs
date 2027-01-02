@@ -35,9 +35,9 @@ export const OPS = [
   // L395 s8: voice ends "...Tomatoes, check! Bread, check! We win!"; "We win!" never translated (ending set by loop269 line 346)
   [395, "teacher.segments.8.subtitleJa", "たとえば「たまごが いくつかと、りんごが 2こ いるね。」", "たとえば「たまごが いくつかと、りんごが 2こ いるね。」 ビリモ「トマト、よし！ パン、よし！ ぼくたちの かち！」"],
   // L1189 s1 goal: "every weekend" glossed 毎週 (every week); the lesson says まいしゅうまつ (s16, school, RP)
-  [1189, "teacher.segments.1.subtitleJa", "「いまも 毎週 およいでいる？」", "「いまも まいしゅうまつ およいで いる？」"],
+  [1189, "teacher.segments.1.subtitleJa", "「いまも 毎週 およいでいる？」", "「いまも まいしゅうまつ およいで いる？"],
   // L1189 s18 Your turn: same sentence glossed まいしゅう (every week); also 本もの -> ほんもの as in s16/s21
-  [1189, "teacher.segments.18.subtitleJa", "「いまも まいしゅう およいで いる？」「本ものの サンゴしょうを 見た？」", "「いまも まいしゅうまつ およいで いる？」「ほんものの サンゴしょうを 見た？」"],
+  [1189, "teacher.segments.18.subtitleJa", "「いまも まいしゅう およいで いる？」「本ものの サンゴしょうを 見た？」", "「いまも まいしゅうまつ およいで いる？"],
   // L1040 wrap: today's sentences worded differently from s1/s6/s7/s14-16 (かんこうきゃく, なるほど instead of the lesson's 言いたい ことは わかりますが = I see your point)
   [1040, "teacher.segments.20.subtitleJa", "きょうの 文「わたしたちの ていあんは、かんこうきゃく むけの 地図を つくる ことです。みんなが 道に まよわなく なります。」「どうして かんこうきゃくに 地図が いると おもうの？ ― えきで 道に まよう 人が 多いから。」「かわりに スマホを つかえば？ ― なるほど。でも みんなが スマホを もって いる わけじゃ ない。」", "きょうの 文「わたしたちの 提案は、まちに くる 人の ための 地図を つくる ことです。みんなが みちを 見つけやすく なります。」「どうして まちに くる 人に 地図が いると おもうの？ ― 駅で まよう 人が おおいからです。」「かわりに スマホを つかえば いいのでは？ ― 言いたい ことは わかりますが、みんなが スマホを もって いる わけでは ありません。」"],
   // L1022 wrap: today's sentences worded differently from s1/s6/s14-16 and school ja

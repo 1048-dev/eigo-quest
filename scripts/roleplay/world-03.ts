@@ -133,7 +133,7 @@ export const WORLD_03: LessonRolePlay[] = [
   L(68, "birimo", [
     T("Look! I have a new hat! Are you happy today?", "みて！ あたらしい ぼうし！ きょうは うれしい？", [
       ["Yes, I am.", "うん、うれしい。", "Yay! Me too!", "わーい！ ぼくも！"],
-      ["No, I'm not. I'm hungry.", "ううん。おなかが すいた。", "Oh! Let's eat a snack soon!", "そっか！ もうすぐ おやつに しよう！"],
+      ["No, I'm not. I'm hungry.", "ううん。おなかが すいてるの。", "Oh! Let's eat a snack soon!", "そっか！ もうすぐ おやつに しよう！"],
       ["No, I'm not. I'm sleepy.", "ううん。ねむいの。", "Oh! Big yawn!", "あっ！ おおきな あくび！"],
     ]),
     T("Now you ask me!", "こんどは ぼくに きいてみて！", [

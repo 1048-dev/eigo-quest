@@ -527,7 +527,7 @@ export const WORLD_26: LessonRolePlay[] = [
   L(772, "birimo", [
     T("Here we are on the big stage! What do you think of your costume?", "おおきな ステージに ついたよ！ きみの いしょう、どう？", [
       ["It's fun to act in costumes!", "いしょうを きて えんじるのは たのしい！", "Yes! I really feel like a dragon!", "うん！ ほんとうに ドラゴンに なった きぶん！"],
-      ["It's hard to walk in this dress.", "この ドレスだと あるきにくい。", "Oh no! Be careful!", "たいへん！ きを つけてね！"],
+      ["It's hard to walk in this dress.", "この ドレスで あるくのは むずかしい。", "Oh no! Be careful!", "たいへん！ きを つけてね！"],
     ]),
     T("My wings are so big. Oops! I hit the door! What should I do?", "ぼくの はね、すごく おおきいんだ。おっと！ ドアに ぶつけた！ どう したら いい？", [
       ["Take small steps.", "ちいさな ほはばで あるいて。", "Small steps. OK, that's better!", "ちいさな ほはば。うん、よく なった！"],
@@ -538,7 +538,7 @@ export const WORLD_26: LessonRolePlay[] = [
       ["Are we all ready to start?", "みんな はじめる じゅんび できた？", "Yes, I'm ready!", "うん、ぼくは できてる！"],
     ]),
     T("Now I'll ask, too. Is everyone ready?", "こんどは ぼくも きくね。みんな、じゅんび できた？", [
-      ["Yes, let's start from the top!", "うん、さいしょから はじめよう！", "OK! Lights on!", "よし！ ライト、オン！"],
+      ["Yes, let's start from the top!", "うん、はじめから やろう！", "OK! Lights on!", "よし！ ライト、オン！"],
       ["Not yet! Wait a minute, please.", "まだ！ ちょっと まって。", "OK! Tell me when you're ready.", "わかった！ できたら おしえてね。"],
     ]),
     T("That was a great rehearsal! Was it fun?", "すてきな リハーサル だったね！ たのしかった？", [

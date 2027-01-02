@@ -51,7 +51,7 @@ export const OPS = [
   [1184,"teacher.segments.16.subtitleJa",null,"「ええと。いい しつもんですね。わたしなら イルカを えらぶと 思います。」"],
   [1187,"teacher.segments.16.subtitleJa",null,"「大きく なったら なにを したい？ ― 大学で 海の 生きものを 研究したいな。」"],
   [1189,"teacher.segments.16.subtitleJa",null,"「いまも まいしゅうまつ およいでる？ ほんものの サンゴしょうは 見た？」"],
-  [1195,"teacher.segments.16.subtitleJa",null,"「ほしに かえるの？ ― ううん。ぼくの いえは、友だちが いる ところ なんだ！」"],
+  [1195,"teacher.segments.16.subtitleJa",null,"「星に かえるの？ ― ううん。ともだちが いる ところが ぼくの いえだよ！」"],
   [1197,"teacher.segments.16.subtitleJa",null,"「物語は どう おわるの？ ― まだ おわって いないよ！」"],
   [1200,"teacher.segments.15.subtitleJa",null,"「さいしょは どこへ いこう？ ― どこへ いっても、いっしょに いこう！」"],
   [111,"teacher.segments.6.subtitleJa","「へびを みて！」「ながいね。とても ながい！」","キコちゃん「へびを みて！」 ハルくん「ながいね。とても ながい！」"],

@@ -437,7 +437,7 @@ export const WORLD_39: LessonRolePlay[] = [
 
   L(1158, "riko", [
     T("Let's pretend I'm Liam. There are so many problems in the world. Sometimes I feel worried. Do you ever feel like that?", "わたしは リアムって ことに しよう。せかいには もんだいが たくさん あるよね。ときどき しんぱいに なるんだ。きみも そう かんじる こと ある？", [
-      ["Yes, sometimes. But small actions can make a big difference.", "うん、ときどき。でも ちいさな こうどうが おおきな へんかに なるよ。", "You're right. That makes me feel better.", "そうだね。それを きいて きもちが らくに なったよ。"],
+      ["Yes, sometimes. But small actions can make a big difference.", "うん、ときどき。でも ちいさな こうどうでも おおきな ちがいを うみだせるよ。", "You're right. That makes me feel better.", "そうだね。それを きいて きもちが らくに なったよ。"],
       ["Yes. Then I talk to a grown-up I trust.", "うん。そういう ときは しんらい できる おとなに はなすよ。", "That's a good idea. Talking helps.", "それは いい かんがえ だね。はなすと らくに なるよね。"],
       ["No, not really. I think kids can help, too.", "ううん、あまり。こどもにも てつだえると おもう。", "I like that. Kids can help!", "いいね。こどもにも てつだえる！"],
     ]),

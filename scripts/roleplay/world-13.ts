@@ -49,7 +49,7 @@ export const WORLD_13: LessonRolePlay[] = [
       ["Hello! Hello!", "こんにちは！ こんにちは！", "He waves again! Ha ha!", "また ふって くれた！ あはは！"],
     ]),
     T("The captain calls out. What can we say?", "せんちょうさんが よんでるよ。なんて いおうか？", [
-      ["All aboard!", "みなさん、のってください！", "Yes! Up we go!", "よし！ のりこもう！"],
+      ["All aboard!", "みんな のって！", "Yes! Up we go!", "よし！ のりこもう！"],
       ["Let's get on!", "のろう！", "OK! Watch your step!", "うん！ あしもとに きを つけて！"],
     ]),
   ], ["Next stop, a new world!", "つぎは、あたらしい せかいへ！"]),

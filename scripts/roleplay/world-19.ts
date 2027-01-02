@@ -697,9 +697,9 @@ export const WORLD_19: LessonRolePlay[] = [
     ]),
     T("What else should we do?", "ほかに なにを したら いい？", [
       ["We should say thank you.", "ありがとうを いった ほうが いいね。", "Yes! To the inventor!", "うん！ はつめいかに！"],
-      ["We should write a thank-you note.", "おれいの てがみを かいた ほうが いいね。", "Good idea! To the inventor!", "いい かんがえ！ はつめいかに！"],
+      ["We should write a thank-you note.", "おれいの メモを かいた ほうが いいね。", "Good idea! To the inventor!", "いい かんがえ！ はつめいかに！"],
     ]),
-    T("Let's write a thank-you note! How should it start?", "おれいの てがみを かこう！ どう はじめようか？", [
+    T("Let's write a thank-you note! How should it start?", "おれいの メモを かこう！ どう はじめようか？", [
       ["Dear Inventor, thank you for your wonderful workshop!", "はつめいかさんへ、すてきな こうぼうを ありがとう！", "Perfect start!", "ばっちりな はじまり！"],
       ["Dear Inventor, thank you for everything!", "はつめいかさんへ、いろいろ ありがとう！", "Short and sweet!", "みじかくて すてき！"],
     ]),
