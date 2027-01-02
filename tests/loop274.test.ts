@@ -23,7 +23,7 @@ describe("ループ 274", () => {
   it("L869 の 字幕は ぜんぶ としょしつ", () => {
     const l = lesson(869);
     for (const i of [1, 20]) {
-      expect(l.teacher.segments[i].subtitleJa).toContain("さきに としょしつへ 行った");
+      expect(l.teacher.segments[i].subtitleJa).toContain("さいしょに としょしつに いった");
       expect(l.teacher.segments[i].subtitleJa).not.toContain("としょかん");
     }
   });

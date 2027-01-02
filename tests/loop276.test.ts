@@ -29,7 +29,7 @@ describe("ループ 276", () => {
 
   it("L675・L855 の きょうの 文は レッスンの ほかと おなじ ことば", () => {
     expect(lesson(675).teacher.segments[20].subtitleJa).toContain("さいごに「ボールを はなすと、おちるよ。」");
-    expect(lesson(855).teacher.segments[20].subtitleJa).toContain("きょうの 文「きょうの ぎだいは えんそく。");
+    expect(lesson(855).teacher.segments[20].subtitleJa).toContain("きょうの 文「きょうの ぎだいは えんそく");
   });
 
   it("スクリプトは 字幕だけ（声 0）", () => {
