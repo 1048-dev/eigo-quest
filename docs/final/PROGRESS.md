@@ -10317,3 +10317,35 @@ owner-notes: あたらしい もの なし（さいごは 12/25・git fetch で 
 
 ### ほか
 - サーバー: たてて いない（vitest・tsc だけ）。
+
+## 改善ループ 345（2027-01-02）— 2 しゅうめ ランダム 22 レッスン → 字幕 9 op ＋ ロールプレイ 日本語 24 op（声 0） → ディスク 不足で check:all・デプロイ しない（本番 = ループ 262 の まま）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・git fetch で たしかめた）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 0.16 GB → check:all と デプロイは しない。
+
+### QA と 上位 10（BACKLOG の ループ 345）
+- 2 しゅうめ ランダム（`.tmp/qa345/pick.mjs`・種 20270347・ループ 300〜344 の notes に ない もの・プール 152）22 レッスン → サブエージェント 2 つ 前景（`.tmp/qa345a|b/notes.md`・約 2〜3 分）→ 9 op ＋ ロールプレイ 24 op・声が いる もの 0。L122／L174／L260／L271／L139／L182／L196／L286／L477 は なおす もの なし。
+
+### なおした こと（声 0・字幕 ＋ ロールプレイ 日本語）
+- 声が よむ 英語の 日本語: L350 s19（キャンプで ほしを たくさん みた。）・L494 s10／s17・L40 s17（さいごの 黒板）・L470 s19（おしまい！）。
+- ことばを レッスンと おなじに: L202 s20・L203 s20・L318 s8・L293 かいわ 0。
+- ロールプレイ 日本語 24: L40（ワールド 2）・L183（7）・L293（10）・L310（11）・L400（14）・L545（19）→ `roleplay-merge` 6 ワールド。
+- QA の L345 phonics tipJa op（Riko → Emma）は timeline の phonics セグメント（say に tipJa）と recap で 声に なる ので すてた（声が いる もの）。
+- もとの ループ 265／266 の op は `.tmp/qa345/oldfix.mjs` で。oldfix が loop239（L494 slide.items）と loop289（L545 s20）の from を かえた ので git checkout で もどした。160〜345 の スクリプト どれも dry 0（`.tmp/qa300/dryall.mjs`）。
+- あたらしい 漢字 0（`.tmp/qa345/kanji.mts`）。scripts/loop345-content.mjs（9 op ＋ RP 24・2かい うごかして 2かいめ 0）・tests/loop345.test.ts（3）。
+- ディスク: はじめ 70 MB → git repack -d で 167 MB。
+
+### たしかめた こと
+- vitest 4 shard 460 ファイル・6,678 テスト ぜんぶ PASS（さいしょから）・tsc PASS
+- **check:all・デプロイ・verify:prod は していない**（ディスク 約 0.16 GB < 1.5 GB）。**本番 = ループ 262 の まま**（ループ 263〜345 の なおしは コミット 済み）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- **つぎの ループの はじめ**: あきが 1.5 GB いじょう あるか みる。あれば ループ 263〜345 を check:all（build から）→ デプロイ → verify:prod。
+- 2 しゅうめ つづき: node `.tmp/cp346.mjs` で qa345 → qa346 に コピー（汎用・種 20270348・プール のこり 約 130・pick の b も L1〜600）。L28 s18 z の ブーン（声）・L1175 s7 2 かい よむ（声）・L1072 −2°C（声）・L654／L835 Think!（声）・L694 s20／L816 s20（声）・L1198・L954 s7（声）・L119 s17（声）・L1136 s17 ownAnswer・L186 ロールプレイ リコ July（声）・L669 s7 こたえの あとに しつもん（声）・L999 s15 黒板 2 かい（声）・L419 s18 クイズ 黒板（声）・L16 ロールプレイ キコ dogs／cats（声）・L456 ロールプレイ リコ hot milk（声）・L345 phonics tipJa My name is Riko.（声）は のこす。
+- テンプレート: `.tmp/qa345/{pick,setup,ed,mk,oldfix,merge,kanji,verify,body,docs}.mjs` ＋ `.tmp/cp346.mjs`。コピー のあと setup.mjs の レッスン リスト、ed.mjs（mk の あたま・merge の ワールド・kanji の レッスン リスト）、tests は tests/loop345.test.ts を コピーして 手で、**docs.mjs は あたまの const だけ**＋ body.mjs を 書きなおす（fixdocs は もう いらない）。**mk の あと 2 かい うごかして 2 かいめ 0**・**oldfix は 1 かいだけ（その あと git diff で from が かわって いないか みる。べつの セグメントの op に あたったら git checkout）**・dryall の エラーは 手で。
+- QA の プロンプト: 「.tmp/qa346-rules.md を ぜんぶ よむ・フォルダ .tmp/qa346a・11 レッスン・ops.mjs／skipped-ops.mjs／notes.md・check.mjs で OK」を 前景で 2 つ。
+
+### ほか
+- サーバー: たてて いない（vitest・tsc だけ）。
