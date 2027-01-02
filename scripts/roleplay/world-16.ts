@@ -574,15 +574,15 @@ export const WORLD_16: LessonRolePlay[] = [
       ["My best day was 〇〇.", "わたしの いちばんの ひは 〇〇。", "Oh, nice!", "へえ、いいね！"],
     ]),
     T("Nice! What did you do?", "いいね！ なにを したの？", [
-      ["I had a party. I was so happy!", "パーティーを したの。すごく うれしかった！", "A party! That sounds great!", "パーティー！ すてき！"],
-      ["I ran fast. I was so happy!", "はやく はしったの。すごく うれしかった！", "Wow! You're a fast runner!", "わあ！ はしるの はやいね！"],
+      ["I had a party. I was so happy!", "パーティーを したの。とても うれしかった！", "A party! That sounds great!", "パーティー！ すてき！"],
+      ["I ran fast. I was so happy!", "はやく はしったの。とても うれしかった！", "Wow! You're a fast runner!", "わあ！ はしるの はやいね！"],
     ]),
     T("My best day was our school play. Now you ask me!", "わたしの いちばんの ひは がっこうの げき。こんどは きみが きいてみて！", [
       ["Why was it your best day?", "どうして いちばん だったの？", "I practiced a lot, and I did it!", "たくさん れんしゅう して、やりとげたの！"],
       ["Riko, why was it your best day?", "リコ、どうして いちばん だったの？", "I was nervous, but I did it!", "どきどき したけど、やりとげたの！"],
     ]),
     T("Wow, how did you feel on your best day?", "わあ、いちばんの ひは どんな きもち だった？", [
-      ["I was so happy!", "すごく うれしかった！", "I can see your big smile!", "おおきな えがおが みえるよ！"],
+      ["I was so happy!", "とても うれしかった！", "I can see your big smile!", "おおきな えがおが みえるよ！"],
       ["I was excited!", "わくわく した！", "Me too! Best days are exciting!", "わたしも！ いちばんの ひって わくわく するよね！"],
     ]),
     T("Birimo says today is his best day! What about today?", "ビリモは きょうが いちばんの ひ だって！ きょうは どう？", [

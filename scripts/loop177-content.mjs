@@ -70,7 +70,7 @@ export const OPS = [
     ["no, not yet", "Our things can wait, but our safety comes first."]),
   ...A(972, 20,
     "It's A, a strap! Fix tall furniture to the wall so that it won't fall over. The strap holds it. Super!",
-    "こたえは A、ベルト！「せの たかい かぐは たおれない ように かべに とめよう。」 ベルトで とめるよ。すごい！",
+    "こたえは A、ベルト！「せの たかい かぐは たおれない ように かべに とめてね。」 ベルトで とめるよ。すごい！",
     ["a strap", "Fix tall furniture to the wall so that it won't fall over."]),
   ...A(910, 20,
     "It's A! It was found in the twentieth century. When goes with a time. Way to go!",

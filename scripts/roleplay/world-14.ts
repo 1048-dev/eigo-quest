@@ -140,7 +140,7 @@ export const WORLD_14: LessonRolePlay[] = [
       ["No, thank you. It's too big.", "ううん、いいです。おおきすぎる。", "OK! Maybe next time.", "わかった！ また こんどね。"],
     ]),
     T("Look at these socks, too. They're soft and warm! Ask me the price!", "この くつしたも みて。やわらかくて あたたかいよ！ ねだんを きいて！", [
-      ["How much are these socks?", "この くつしたは いくら？", "They're two hundred yen.", "200えんです。"],
+      ["How much are these socks?", "この くつしたは いくらですか？", "They're two hundred yen.", "200えんです。"],
       ["How much are they?", "いくらですか？", "Only two hundred yen!", "たった 200えん！"],
     ]),
     T("Now you're the clerk! How much is this bag?", "こんどは きみが おみせの ひと！ この かばんは いくら？", [
@@ -697,8 +697,8 @@ export const WORLD_14: LessonRolePlay[] = [
       ["How much are these peaches?", "この ももは いくら？", "They're a hundred yen each.", "1こ 100えんです。"],
     ]),
     T("They're fresh and sweet! How many do you want?", "しんせんで あまいよ！ いくつ ほしい？", [
-      ["Can I have five, please?", "5こ ください。", "Sure! Five for you!", "いいよ！ 5こね！"],
-      ["Can I have two, please?", "2こ ください。", "Of course! Two for you!", "もちろん！ 2こね！"],
+      ["Can I have five, please?", "5こ もらえますか？", "Sure! Five for you!", "いいよ！ 5こね！"],
+      ["Can I have two, please?", "2こ もらえますか？", "Of course! Two for you!", "もちろん！ 2こね！"],
     ]),
     T("Here you go!", "はい、どうぞ！", [
       ["Thank you!", "ありがとう！", "You're welcome!", "どういたしまして！"],
@@ -712,7 +712,7 @@ export const WORLD_14: LessonRolePlay[] = [
       ["It's a golden apple!", "きんの りんごだ！", "A golden apple! I can't believe it!", "きんの りんご！ しんじられない！"],
       ["Wow! It's shiny and gold!", "わあ！ キラキラの きんいろ！", "It's the golden apple!", "きんの りんごだよ！"],
     ]),
-    T("The map was right! We found it! How do you feel?", "ちずの とおりだった！ みつけたね！ どんな きもち？", [
+    T("The map was right! We found it! How do you feel?", "ちずは ただしかった！ みつけたね！ どんな きもち？", [
       ["I'm so happy!", "とても うれしい！", "Me too! Hooray!", "わたしも！ やったー！"],
       ["I'm so excited!", "すごく わくわくする！", "Me too! What an adventure!", "わたしも！ すごい ぼうけん！"],
     ]),

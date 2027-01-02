@@ -7308,7 +7308,7 @@
               "answers": [
                 {
                   "en": "Make sure you know where the exits are.",
-                  "ja": "でぐちが どこに あるか、かならず たしかめよう。",
+                  "ja": "でぐちが どこに あるか、かならず しって おいてね。",
                   "reply": {
                     "en": "Good! There's a front door and a back door.",
                     "ja": "いいね！ げんかんと うらぐちの ドアが あるよ。"
@@ -7316,7 +7316,7 @@
                 },
                 {
                   "en": "First, make sure you know where the exits are.",
-                  "ja": "まず、でぐちが どこに あるか、かならず たしかめよう。",
+                  "ja": "まず、でぐちが どこに あるか、かならず しって おいてね。",
                   "reply": {
                     "en": "Yes! Let's find the front door and the back door.",
                     "ja": "うん！ げんかんと うらぐちの ドアを さがそう。"
@@ -7356,7 +7356,7 @@
               "answers": [
                 {
                   "en": "No. Fix tall furniture to the wall so that it won't fall over.",
-                  "ja": "ううん。たおれない ように、たかい かぐは かべに とめよう。",
+                  "ja": "ううん。せの たかい かぐは たおれない ように かべに とめてね。",
                   "reply": {
                     "en": "Good thinking! Let's use a strap.",
                     "ja": "よく かんがえたね！ ベルトを つかおう。"
@@ -7364,7 +7364,7 @@
                 },
                 {
                   "en": "Not yet! Fix tall furniture to the wall so that it won't fall over.",
-                  "ja": "まだ だめ！ たおれない ように、たかい かぐは かべに とめよう。",
+                  "ja": "まだ だめ！ せの たかい かぐは たおれない ように かべに とめてね。",
                   "reply": {
                     "en": "Right! A strap can hold it.",
                     "ja": "そのとおり！ ベルトで とめられるよ。"
@@ -7772,7 +7772,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A, a strap! Fix tall furniture to the wall so that it won't fall over. The strap holds it. Super!",
-            "subtitleJa": "こたえは A、ベルト！「せの たかい かぐは たおれない ように かべに とめよう。」 ベルトで とめるよ。すごい！",
+            "subtitleJa": "こたえは A、ベルト！「せの たかい かぐは たおれない ように かべに とめてね。」 ベルトで とめるよ。すごい！",
             "subtitleEn": "It's A, a strap! Fix tall furniture to the wall so that it won't fall over. The strap holds it. Super!",
             "gesture": "clap",
             "slide": {

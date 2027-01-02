@@ -34,24 +34,24 @@ export const WORLD_19: LessonRolePlay[] = [
 
   L(542, "riko", [
     T("Look at this tool shelf! Here's a saw. Do you know what it's used for?", "この どうぐだなを みて！ これは のこぎり。なにに つかうか しってる？", [
-      ["Yes! It's used for cutting wood.", "うん！ きを きるのに つかうよ。", "That's right! It's very sharp!", "そのとおり！ とても するどいの！"],
-      ["I think it's used for cutting trees.", "きを きるのに つかうと おもう。", "Yes! Trees and big logs!", "そう！ きや おおきな まるた！"],
+      ["Yes! It's used for cutting wood.", "うん！ きを きる ために つかうよ。", "That's right! It's very sharp!", "そのとおり！ とても するどいの！"],
+      ["I think it's used for cutting trees.", "きを きる ために つかうと おもう。", "Yes! Trees and big logs!", "そう！ きや おおきな まるた！"],
     ]),
     T("Now point to a tool and ask me!", "こんどは どうぐを ゆびさして、わたしに きいてみて！", [
-      ["What's this tool?", "これは なんの どうぐ？", "It's a screwdriver! It's used for turning screws.", "ドライバーだよ！ ネジを まわすのに つかうの。"],
-      ["What's it used for?", "それは なにに つかうの？", "It's used for turning screws! It's a screwdriver.", "ネジを まわすのに つかうの！ ドライバーだよ。"],
+      ["What's this tool?", "これは なんの どうぐ？", "It's a screwdriver! It's used for turning screws.", "ドライバーだよ！ ネジを まわす ために つかうの。"],
+      ["What's it used for?", "それは なにに つかうの？", "It's used for turning screws! It's a screwdriver.", "ネジを まわす ために つかうの！ ドライバーだよ。"],
     ]),
     T("Here's a big one. It's a hammer! What do you think it's used for?", "これは おおきいね。かなづちだよ！ なにに つかうと おもう？", [
-      ["It's used for hitting nails.", "くぎを うつのに つかうよ。", "Yes! Bang, bang! Be careful!", "そう！ トン、トン！ きを つけてね！"],
-      ["It's used for fixing chairs.", "いすを なおすのに つかうよ。", "Yes! It can fix chairs and tables!", "そう！ いすや テーブルを なおせるね！"],
+      ["It's used for hitting nails.", "くぎを たたく ために つかうよ。", "Yes! Bang, bang! Be careful!", "そう！ トン、トン！ きを つけてね！"],
+      ["It's used for fixing chairs.", "いすを なおす ために つかうよ。", "Yes! It can fix chairs and tables!", "そう！ いすや テーブルを なおせるね！"],
     ]),
     T("This one is tricky. It's long and flat, and it has numbers. Guess!", "これは むずかしいよ。ながくて ひらたくて、すうじが ついてる。あててみて！", [
-      ["It's a ruler! It's used for drawing lines.", "じょうぎだ！ せんを ひくのに つかうよ。", "Right! It's great for straight lines!", "そのとおり！ まっすぐな せんに ぴったり！"],
-      ["A ruler? It's used for measuring.", "じょうぎ？ ながさを はかるのに つかうよ。", "Yes! It's a ruler!", "そう！ じょうぎだよ！"],
+      ["It's a ruler! It's used for drawing lines.", "じょうぎだ！ せんを ひく ために つかうよ。", "Right! It's great for straight lines!", "そのとおり！ まっすぐな せんに ぴったり！"],
+      ["A ruler? It's used for measuring.", "じょうぎ？ ながさを はかる ために つかうよ。", "Yes! It's a ruler!", "そう！ じょうぎだよ！"],
     ]),
     T("Which tool do you want to use first?", "どの どうぐを さいしょに つかいたい？", [
-      ["I want the brush. It's used for painting.", "ふでが いい。いろを ぬるのに つかうの。", "Painting! Let's make something pretty!", "いろぬり！ きれいな ものを つくろう！"],
-      ["I want the saw. It's used for cutting wood.", "のこぎりが いい。きを きるのに つかうの。", "OK! But let's ask a grown-up to help!", "いいよ！ でも おとなの ひとに てつだって もらおうね！"],
+      ["I want the brush. It's used for painting.", "ふでが いい。いろを ぬる ために つかうの。", "Painting! Let's make something pretty!", "いろぬり！ きれいな ものを つくろう！"],
+      ["I want the saw. It's used for cutting wood.", "のこぎりが いい。きを きる ために つかうの。", "OK! But let's ask a grown-up to help!", "いいよ！ でも おとなの ひとに てつだって もらおうね！"],
       ["I want 〇〇.", "〇〇 が いい。", "Good choice! Let's get it!", "いい えらびかた！ とって こよう！"],
     ]),
   ], ["Tools are so useful!", "どうぐって とても べんりだね！"]),

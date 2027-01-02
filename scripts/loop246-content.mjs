@@ -33,7 +33,7 @@ export const OPS = [
   [884,"teacher.segments.15.subtitleJa","いけなかったの？」","いけなかったの？ ― ネコに ついて いっちゃった！」"],
   [886,"teacher.segments.14.subtitleJa","いい ところは なに？」","いい ところは なに？ ― たいへんな しごとを かわりに して くれるよ。」"],
   [886,"teacher.segments.15.subtitleJa",null,"「いい ところは なに？ ― たいへんな しごとを かわりに して くれるよ。」"],
-  [892,"teacher.segments.16.subtitleJa",null,"「みらいの 学校は どんな ふうに なるかな？ ― じゅぎょうは そとで あるかも。」"],
+  [892,"teacher.segments.16.subtitleJa",null,"「みらいの がっこうは どう なって いるかな？ ― じゅぎょうは そとで あるかも。」"],
   [926,"teacher.segments.15.subtitleJa",null,"「かのじょの いちばん 大きな こんなんは なんだった？ ― おんなのこは かがくしゃに なれないと、たくさんの ひとに いわれた。」"],
   [995,"teacher.segments.15.subtitleJa","よい たびを！」","よい たびを！ あいに とんで いくね！」"],
   [1033,"teacher.segments.15.subtitleJa",null,"「いえでは なんの 係？ ― わたしは せんたくものを たたむ 係です。」"],

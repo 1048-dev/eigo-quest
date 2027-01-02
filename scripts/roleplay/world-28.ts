@@ -640,7 +640,7 @@ export const WORLD_28: LessonRolePlay[] = [
 
   L(836, "birimo", [
     T("Let's pretend I'm Leo. Hi! I hear you're writing letters. How do you start yours?", "ぼくが レオって ことに しよう。やあ！ てがみを かいてるんだって？ どう やって かきはじめるの？", [
-      ["Dear friend, thank you for sharing your culture with me.", "ともだちへ。あなたの ぶんかを おしえて くれて ありがとう。", "That's a lovely start!", "すてきな かきだしだね！"],
+      ["Dear friend, thank you for sharing your culture with me.", "ともだちへ。あなたの くにの ぶんかを おしえて くれて ありがとう。", "That's a lovely start!", "すてきな かきだしだね！"],
       ["Dear Leo, thank you for your letter.", "レオへ。てがみ ありがとう。", "What a nice start!", "いい かきだしだね！"],
     ]),
     T("What did you enjoy on the bridge?", "はしの うえで なにが たのしかった？", [
@@ -649,11 +649,11 @@ export const WORLD_28: LessonRolePlay[] = [
       ["I enjoyed 〇〇.", "〇〇 が たのしかった。", "That sounds fun!", "たのしそう！"],
     ]),
     T("How do you end a letter?", "てがみの さいごは どう かくの？", [
-      ["Please write back soon.", "また すぐ おへんじ ください。", "OK! I'll write back soon.", "うん！ すぐ へんじを かくね。"],
+      ["Please write back soon.", "また すぐ へんじを ちょうだいね。", "OK! I'll write back soon.", "うん！ すぐ へんじを かくね。"],
       ["I write, Bye for now!", "「またね！」って かくよ。", "Short and friendly!", "みじかくて やさしいね！"],
     ]),
     T("Haru's letter came, too! The writing at the end is tiny. Can you help me?", "ハルの てがみも きたよ！ さいごの じが とても ちいさいんだ。てつだって くれる？", [
-      ["Sure! It says, “Please write back soon. Your friend, Haru,” with a smiley face!", "いいよ！「また すぐ おへんじ ください。あなたの ともだち、ハル」って かいて あって、にこにこマークも あるよ！", "A smiley face! That's so nice.", "にこにこマーク！ すてきだね。"],
+      ["Sure! It says, “Please write back soon. Your friend, Haru,” with a smiley face!", "いいよ！「また すぐ へんじを ちょうだいね。あなたの ともだち、ハルより」って かいて あって、にこにこマークも あるよ！", "A smiley face! That's so nice.", "にこにこマーク！ すてきだね。"],
       ["OK! It ends with his name and a big smiley face.", "いいよ！ さいごは ハルの なまえと おおきな にこにこマークだよ。", "A smiley face! That's so nice.", "にこにこマーク！ すてきだね。"],
     ]),
     T("Will you write back to me, too?", "きみも ぼくに へんじを くれる？", [

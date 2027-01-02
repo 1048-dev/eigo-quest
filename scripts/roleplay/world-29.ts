@@ -310,8 +310,8 @@ export const WORLD_29: LessonRolePlay[] = [
 
   L(853, "haru", [
     T("Let's pretend I'm Captain Pell. Today, let's talk about decorations. I think we should put flags on the lighthouse!", "ぼくが ペルせんちょうって ことに しよう。きょうは かざりの はなしを しよう。とうだいに はたを つけると いいと おもう！", [
-      ["Can I say something?", "ちょっと いい？", "Of course! Go ahead.", "もちろん！ どうぞ。"],
-      ["Excuse me. Can I say something?", "すみません。ちょっと いい？", "Sure! Tell me.", "いいよ！ はなして。"],
+      ["Can I say something?", "ちょっと いっても いい？", "Of course! Go ahead.", "もちろん！ どうぞ。"],
+      ["Excuse me. Can I say something?", "すみません。ちょっと いっても いい？", "Sure! Tell me.", "いいよ！ はなして。"],
     ]),
     T("What's your idea?", "きみの アイデアは？", [
       ["I think lanterns on the boats are better because they shine at night.", "よるに ひかるから、ふねに ちょうちんを つける ほうが いいと おもう。", "Lanterns on the boats! I like that.", "ふねに ちょうちん！ いいね。"],
@@ -322,13 +322,13 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Because they look nice from the sea.", "うみから みて きれい だから。", "From the sea! The sailors will love them.", "うみから！ ふなのりさんたちが よろこぶね。"],
       ["Because everyone can see them from far away.", "とおくからでも みんなに みえる から。", "That's true! They're easy to see.", "ほんとうだね！ みつけやすいね。"],
     ]),
-    T("Oh, Gale is raising his wing. He says, “Can I say something?”", "あっ、ゲイルが はねを あげてる。「ちょっと いい？」だって。", [
-      ["Sure, go ahead.", "いいよ、どうぞ。", "Gale says seagulls can hang lanterns on the rocks!", "ゲイルは カモメが いわに ちょうちんを かけられるって！"],
-      ["Sure, go ahead, Gale.", "いいよ、ゲイル、どうぞ。", "Gale says seagulls can put lanterns on the rocks!", "ゲイルは カモメが いわに ちょうちんを おけるって！"],
+    T("Oh, Gale is raising his wing. He says, “Can I say something?”", "あっ、ゲイルが はねを あげてる。「ちょっと いっても いい？」だって。", [
+      ["Sure, go ahead.", "もちろん、どうぞ。", "Gale says seagulls can hang lanterns on the rocks!", "ゲイルは カモメが いわに ちょうちんを かけられるって！"],
+      ["Sure, go ahead, Gale.", "もちろん、ゲイル、どうぞ。", "Gale says seagulls can put lanterns on the rocks!", "ゲイルは カモメが いわに ちょうちんを おけるって！"],
     ]),
     T("So many ideas! Anything else?", "アイデアが いっぱい！ ほかには？", [
-      ["Can I add one more thing? Let's do both flags and lanterns!", "もう 1つ いい？ はたも ちょうちんも りょうほう やろう！", "Both! That's a great plan.", "りょうほう！ すてきな けいかく。"],
-      ["Can I add one more thing? We can make paper flags together.", "もう 1つ いい？ いっしょに かみの はたを つくれるよ。", "Together! I love that idea.", "いっしょに！ その アイデア だいすき。"],
+      ["Can I add one more thing? Let's do both flags and lanterns!", "もう 1つ つけたしても いい？ はたも ちょうちんも りょうほう やろう！", "Both! That's a great plan.", "りょうほう！ すてきな けいかく。"],
+      ["Can I add one more thing? We can make paper flags together.", "もう 1つ つけたしても いい？ いっしょに かみの はたを つくれるよ。", "Together! I love that idea.", "いっしょに！ その アイデア だいすき。"],
     ]),
   ], ["Our lighthouse will look so pretty!", "ぼくたちの とうだい、すごく きれいに なるね！"]),
 

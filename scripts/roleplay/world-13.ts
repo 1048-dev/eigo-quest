@@ -470,12 +470,12 @@ export const WORLD_13: LessonRolePlay[] = [
   ], ["What a busy market! Let's come again!", "にぎやかな いちばだね！ また こようね！"]),
 
   L(380, "riko", [
-    T("Let's pretend. I'm the lighthouse keeper. Hello, reporter! Ask me anything!", "ごっこあそびを しよう。わたしは とうだいもり。こんにちは、レポーターさん！ なんでも きいてね！", [
-      ["What do you do every day?", "まいにち なにを して いますか？", "I check the lamp every night. Ships need the light!", "まいばん あかりを しらべるの。ふねには あかりが ひつようなの！"],
+    T("Let's pretend. I'm the lighthouse keeper. Hello, reporter! Ask me anything!", "ごっこあそびを しよう。わたしは とうだいもり。こんにちは、きしゃさん！ なんでも きいてね！", [
+      ["What do you do every day?", "まいにち なにを しますか？", "I check the lamp every night. Ships need the light!", "まいばん あかりを てんけんするの。ふねには あかりが ひつようなの！"],
       ["Nice to meet you!", "はじめまして！", "Nice to meet you, too!", "こちらこそ、はじめまして！"],
     ]),
     T("Ask me more!", "もっと きいてね！", [
-      ["Do you like your job?", "この しごとが すきですか？", "Yes, I love it!", "ええ、だいすきよ！"],
+      ["Do you like your job?", "おしごとは すきですか？", "Yes, I love it!", "ええ、だいすきよ！"],
       ["Is your job hard?", "しごとは たいへんですか？", "Sometimes. But I love it!", "ときどきね。でも だいすきよ！"],
     ]),
     T("I watch the ships every night. Do you want to see the lamp?", "まいばん ふねを みまもるの。あかりを みて みたい？", [

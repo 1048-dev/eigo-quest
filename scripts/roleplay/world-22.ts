@@ -433,8 +433,8 @@ export const WORLD_22: LessonRolePlay[] = [
 
   L(648, "birimo", [
     T("Listen! The library clock is ringing! Look at that wall! What happened?", "きいて！ としょかんの とけいが なってる！ あの かべを みて！ なにが おこったの？", [
-      ["When the bell rang, the door opened!", "かねが なった とき、ドアが ひらいたよ！", "Wow! A secret door!", "わあ！ ひみつの ドア！"],
-      ["Look! A door opened when the bell rang!", "みて！ かねが なった とき、ドアが ひらいたよ！", "Yes! This library is magical!", "うん！ この としょかんは まほうの としょかん だね！"],
+      ["When the bell rang, the door opened!", "ベルが なった とき、ドアが ひらいたよ！", "Wow! A secret door!", "わあ！ ひみつの ドア！"],
+      ["Look! A door opened when the bell rang!", "みて！ ベルが なった とき、ドアが ひらいたよ！", "Yes! This library is magical!", "うん！ この としょかんは まほうの としょかん だね！"],
     ]),
     T("Let's go in together! What do you see?", "いっしょに はいろう！ なにが みえる？", [
       ["I see a big book on a table!", "テーブルの うえに おおきな ほんが ある！", "A big book! It looks very old!", "おおきな ほん！ すごく ふるそう！"],
@@ -444,10 +444,10 @@ export const WORLD_22: LessonRolePlay[] = [
       ["When it stops, let's open it!", "とまったら、あけて みよう！", "OK! We can wait and see!", "うん！ まって みようね！"],
       ["Let's ask the owl when it stops glowing.", "ひかるのが とまったら、ふくろうに きいて みよう。", "Good idea! Professor Quill knows everything!", "いい かんがえ！ クイルはかせは なんでも しってるよ！"],
     ]),
-    T("Now we can make our own story! When the bell rang, what happened?", "こんどは じぶんたちの おはなしを つくろう！ かねが なった とき、なにが おこった？", [
-      ["When the bell rang, a dragon came in!", "かねが なった とき、ドラゴンが はいって きた！", "A dragon? Oh my!", "ドラゴン？ たいへん！"],
-      ["When the bell rang, all the books flew!", "かねが なった とき、ほんが ぜんぶ とんだ！", "Flying books! So cool!", "とぶ ほん！ かっこいい！"],
-      ["When the bell rang, 〇〇.", "かねが なった とき、〇〇。", "Wow! What a story!", "わあ！ すごい おはなし！"],
+    T("Now we can make our own story! When the bell rang, what happened?", "こんどは じぶんたちの おはなしを つくろう！ ベルが なった とき、なにが おこった？", [
+      ["When the bell rang, a dragon came in!", "ベルが なった とき、ドラゴンが はいって きた！", "A dragon? Oh my!", "ドラゴン？ たいへん！"],
+      ["When the bell rang, all the books flew!", "ベルが なった とき、ほんが ぜんぶ とんだ！", "Flying books! So cool!", "とぶ ほん！ かっこいい！"],
+      ["When the bell rang, 〇〇.", "ベルが なった とき、〇〇。", "Wow! What a story!", "わあ！ すごい おはなし！"],
     ]),
     T("Tell me one more! What happens when the moon comes out?", "もう 1つ おしえて！ つきが でると なにが おこる？", [
       ["When the moon comes out, the owl wakes up!", "つきが でると、ふくろうが めを さますよ！", "Ha ha! Professor Quill is an owl!", "あはは！ クイルはかせも ふくろう だね！"],

@@ -383,7 +383,7 @@ export const WORLD_26: LessonRolePlay[] = [
   ], ["Thank you for a wonderful story!", "すばらしい おはなしを ありがとう！"]),
 
   L(766, "riko", [
-    T("Let's pretend I'm Mr. Hoot. Let's practice the princess's line. Listen. I'm free. How does that sound?", "わたしが フートさんって ことに しよう。おひめさまの セリフを れんしゅう しよう。きいて。わたしは じゆう。どう きこえる？", [
+    T("Let's pretend I'm Mr. Hoot. Let's practice the princess's line. Listen. I'm free. How does that sound?", "わたしが フートさんって ことに しよう。おひめさまの セリフを れんしゅう しよう。きいて。「じゆうだ。」 どう きこえる？", [
       ["It sounds a little boring.", "ちょっと たいくつに きこえる。", "You're right. It needs something.", "そうだね。なにかが たりないね。"],
       ["Say it with feeling.", "きもちを こめて いって。", "With feeling? OK, but which feeling?", "きもちを こめて？ わかった、でも どんな きもち？"],
     ]),
@@ -392,12 +392,12 @@ export const WORLD_26: LessonRolePlay[] = [
       ["She feels so excited!", "すごく わくわく してる！", "Yes! She's free at last!", "そう！ やっと じゆうに なれたんだものね！"],
     ]),
     T("Now let's switch! You're Mr. Hoot, and I'm the princess. Give me a line to say!", "こんどは こうたい しよう！ あなたが フートさんで、わたしが おひめさま。いう セリフを ちょうだい！", [
-      ["Try this line: \"I'm free!\"", "この セリフを いって みて。「じゆうだ！」", "OK. I'm free.", "わかった。わたしは じゆう。"],
-      ["Please say, \"I'm free!\"", "「じゆうだ！」って いって ください。", "OK. I'm free.", "わかった。わたしは じゆう。"],
+      ["Try this line: \"I'm free!\"", "この セリフを いって みて。「じゆうだ！」", "OK. I'm free.", "わかった。じゆうだ。"],
+      ["Please say, \"I'm free!\"", "「じゆうだ！」って いって ください。", "OK. I'm free.", "わかった。じゆうだ。"],
     ]),
     T("Was that good?", "いまの よかった？", [
-      ["Not quite. Say it with feeling!", "もう ちょっと！ きもちを こめて いって！", "OK! I'm free! I'm free!", "わかった！ わたしは じゆう！ じゆうよ！"],
-      ["Not yet. How does the princess feel here?", "まだまだ。ここで おひめさまは どんな きもち？", "Oh! Really happy! I'm free! I'm free!", "あっ！ とても うれしい！ わたしは じゆう！ じゆうよ！"],
+      ["Not quite. Say it with feeling!", "もう ちょっと！ きもちを こめて いって！", "OK! I'm free! I'm free!", "わかった！ じゆうだ！ じゆうだ！"],
+      ["Not yet. How does the princess feel here?", "まだまだ。ここで おひめさまは どんな きもち？", "Oh! Really happy! I'm free! I'm free!", "あっ！ とても うれしい！ じゆうだ！ じゆうだ！"],
     ]),
     T("How about that?", "これは どう？", [
       ["That was great!", "すばらしかった！", "Thank you! It was fun to say.", "ありがとう！ いうのが たのしかった。"],

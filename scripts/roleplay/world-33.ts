@@ -275,16 +275,16 @@ export const WORLD_33: LessonRolePlay[] = [
 
   L(972, "birimo", [
     T("Let's pretend I'm Ember. Welcome to the Safety House, safety detectives! What should we check first?", "ぼくは エンバーって ことに しよう。セーフティ・ハウスへ ようこそ、あんぜん たんていさん！ さいしょに なにを たしかめる？", [
-      ["Make sure you know where the exits are.", "でぐちが どこに あるか、かならず たしかめよう。", "Good! There's a front door and a back door.", "いいね！ げんかんと うらぐちの ドアが あるよ。"],
-      ["First, make sure you know where the exits are.", "まず、でぐちが どこに あるか、かならず たしかめよう。", "Yes! Let's find the front door and the back door.", "うん！ げんかんと うらぐちの ドアを さがそう。"],
+      ["Make sure you know where the exits are.", "でぐちが どこに あるか、かならず しって おいてね。", "Good! There's a front door and a back door.", "いいね！ げんかんと うらぐちの ドアが あるよ。"],
+      ["First, make sure you know where the exits are.", "まず、でぐちが どこに あるか、かならず しって おいてね。", "Yes! Let's find the front door and the back door.", "うん！ げんかんと うらぐちの ドアを さがそう。"],
     ]),
     T("Oh, look! There's a toy box in front of the back door! What should we do?", "あっ、みて！ うらぐちの ドアの まえに おもちゃばこが ある！ どう する？", [
       ["Let's move it out of the way.", "じゃまに ならない ところに うごかそう。", "Good idea! Now the exit is clear.", "いい かんがえ！ これで でぐちが すっきり。"],
       ["Move it! The exit must be clear.", "うごかそう！ でぐちは あけて おかないと。", "You're right! Now we can get out fast.", "そのとおり！ これで すぐに そとに でられるね。"],
     ]),
     T("Now look at this tall bookshelf. Is it safe?", "こんどは この たかい ほんだなを みて。あんぜん かな？", [
-      ["No. Fix tall furniture to the wall so that it won't fall over.", "ううん。たおれない ように、たかい かぐは かべに とめよう。", "Good thinking! Let's use a strap.", "よく かんがえたね！ ベルトを つかおう。"],
-      ["Not yet! Fix tall furniture to the wall so that it won't fall over.", "まだ だめ！ たおれない ように、たかい かぐは かべに とめよう。", "Right! A strap can hold it.", "そのとおり！ ベルトで とめられるよ。"],
+      ["No. Fix tall furniture to the wall so that it won't fall over.", "ううん。せの たかい かぐは たおれない ように かべに とめてね。", "Good thinking! Let's use a strap.", "よく かんがえたね！ ベルトを つかおう。"],
+      ["Not yet! Fix tall furniture to the wall so that it won't fall over.", "まだ だめ！ せの たかい かぐは たおれない ように かべに とめてね。", "Right! A strap can hold it.", "そのとおり！ ベルトで とめられるよ。"],
     ]),
     T("Next, the flashlight. Ask me where it is!", "つぎは かいちゅうでんとう。どこに あるか きいて みて！", [
       ["Where is the flashlight?", "かいちゅうでんとうは どこ？", "Look! Next to the bed!", "みて！ ベッドの となり！"],

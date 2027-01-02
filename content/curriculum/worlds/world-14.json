@@ -3427,7 +3427,7 @@
               "answers": [
                 {
                   "en": "How much are these socks?",
-                  "ja": "この くつしたは いくら？",
+                  "ja": "この くつしたは いくらですか？",
                   "reply": {
                     "en": "They're two hundred yen.",
                     "ja": "200えんです。"
@@ -3527,7 +3527,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Ask the price. How much is this hat? It's five hundred yen. For two or more, How much are these socks?",
-            "subtitleJa": "きょうの ゴール。ねだんを きこう。How much is this hat? It's five hundred yen。ふたつ いじょうなら How much are these socks?",
+            "subtitleJa": "きょうの ゴール。ねだんを きこう。How much is this hat?（この ぼうしは いくらですか？） It's five hundred yen.（500えんです。） ふたつ いじょうなら How much are these socks?（この くつしたは いくらですか？）",
             "subtitleEn": "Today's goal. Ask the price. How much is this hat? It's five hundred yen. For two or more, How much are these socks?",
             "gesture": "point",
             "slide": {
@@ -3626,7 +3626,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Then Haru picks up some socks. How much are these socks? They're two hundred yen. They're soft and warm.",
-            "subtitleJa": "つぎに ハルくんが くつしたを てに とる。「この くつしたは いくらですか？」「200えんです。やわらかくて あったかいわよ。」",
+            "subtitleJa": "つぎに ハルくんが くつしたを てに とる。ハルくん「この くつしたは いくらですか？」 わたし「200えんです。やわらかくて あったかいわよ。」",
             "subtitleEn": "Then Haru picks up some socks. How much are these socks? They're two hundred yen. They're soft and warm.",
             "gesture": "open_hands",
             "slide": {
@@ -18367,7 +18367,7 @@
               "answers": [
                 {
                   "en": "Can I have five, please?",
-                  "ja": "5こ ください。",
+                  "ja": "5こ もらえますか？",
                   "reply": {
                     "en": "Sure! Five for you!",
                     "ja": "いいよ！ 5こね！"
@@ -18375,7 +18375,7 @@
                 },
                 {
                   "en": "Can I have two, please?",
-                  "ja": "2こ ください。",
+                  "ja": "2こ もらえますか？",
                   "reply": {
                     "en": "Of course! Two for you!",
                     "ja": "もちろん！ 2こね！"
@@ -18458,7 +18458,7 @@
             {
               "partner": {
                 "en": "The map was right! We found it! How do you feel?",
-                "ja": "ちずの とおりだった！ みつけたね！ どんな きもち？"
+                "ja": "ちずは ただしかった！ みつけたね！ どんな きもち？"
               },
               "answers": [
                 {
@@ -18515,7 +18515,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Shop like a pro. Ask how much, ask for what you want, and count the yen. How much are these apples?",
-            "subtitleJa": "きょうの ゴール。かいものの プロに なろう。ねだんを きいて、ほしい ものを たのんで、えんを かぞえる。How much are these apples?",
+            "subtitleJa": "きょうの ゴール。かいものの プロに なろう。ねだんを きいて、ほしい ものを たのんで、えんを かぞえる。How much are these apples?（この りんごは いくらですか？）",
             "subtitleEn": "Today's goal. Shop like a pro. Ask how much, ask for what you want, and count the yen. How much are these apples?",
             "gesture": "point",
             "slide": {
@@ -18833,7 +18833,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Wonderful shopping! You can ask how much, buy things with yen, and count big numbers. And we found the golden apple! Next, talk with Kiko! キコちゃん と おはなし してね. Bye-bye!",
-            "subtitleJa": "すてきな おかいもの！ ねだんを きいて、えんで かって、おおきな かずも かぞえられるね。そして きんの りんごを みつけた！ このあと キコちゃんと おはなし してね。ばいばい！ きょうの 文「この りんごは いくら？」「ちずの とおりだった！」「きんの りんごが ここに ある！」",
+            "subtitleJa": "すてきな おかいもの！ ねだんを きいて、えんで かって、おおきな かずも かぞえられるね。そして きんの りんごを みつけた！ このあと キコちゃんと おはなし してね。ばいばい！ きょうの 文「この りんごは いくらですか？」「ちずは ただしかった！ きんの りんごは ここに あった！」",
             "subtitleEn": "Wonderful shopping! You can ask how much, buy things with yen, and count big numbers. And we found the golden apple! Next, talk with Kiko! Bye-bye!",
             "gesture": "wave",
             "slide": {
