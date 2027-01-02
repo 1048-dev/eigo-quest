@@ -10690,3 +10690,33 @@ owner-notes: あたらしい もの なし（さいごは 12/25・git fetch で 
 
 ### ほか
 - サーバー: たてて いない（vitest・tsc だけ）。
+
+## 改善ループ 357（2027-01-02）— 3 しゅうめ ランダム 22 レッスン → 字幕 11 op（ownAnswer 1 を ふくむ）＋ ロールプレイ 日本語 4 op（声 0） → ディスク 不足で check:all・デプロイ しない（本番 = ループ 262 の まま）
+
+owner-notes: あたらしい もの なし（さいごは 12/25・git fetch で たしかめた）。PLAN の あたらしい Update は なし。はじめの C: の あき 約 0.11 GB → check:all と デプロイは しない。
+
+### QA と 上位 10（BACKLOG の ループ 357）
+- 3 しゅうめ ランダム（`.tmp/qa357/pick.mjs`・種 20270359・プール 391）22 レッスン → サブエージェント 2 つ 前景（`.tmp/qa357a|b/notes.md`・約 2〜3 分）→ 11 op ＋ ロールプレイ 4 op・声が いる もの 0。L35／L70／L541／L566／L958／L1005／L1059／L450／L632／L709／L899／L965／L1012／L1114 は なおす もの なし。
+
+### なおした こと（声 0・字幕 ＋ ロールプレイ 日本語）
+- 字幕: L800 s1・L1037 s20・L997 s7・L1172 s8（2）・L1073 s7／s13・L1200 s7／s19・L907 s7（10 op）＋ L1200 s16 ownAnswer（1 op）。
+- ロールプレイ 日本語: L749 4 か所 → `roleplay-merge` 25。
+- もとの ループ 265／267／269／314 の op は `.tmp/qa357/oldfix.mjs` で（1 かい）。git diff で べつの セグメント（loop269 L1037 s1）に あたった 1 つは もどした。loop251 L1200 s7・loop304 L1172 s8 は 手で（to を いまの 字幕の 一部に）。160〜357 の スクリプト どれも dry 0（`.tmp/dryall215.mjs`）。
+- あたらしい 漢字 チェック OK（`.tmp/qa357/kanji.mts`）。scripts/loop357-content.mjs（11 op ＋ RP 4・2かい うごかして 2かいめ 0）・tests/loop357.test.ts（3）。
+- ディスク: 約 0.11 GB の まま。
+
+### たしかめた こと
+- tsc PASS・vitest 4 シャード 472 ファイル 6,714 テスト ぜんぶ PASS（1 かいめ）
+- **check:all・デプロイ・verify:prod は していない**（ディスク 約 0.11 GB < 1.5 GB）。**本番 = ループ 262 の まま**（ループ 263〜357 の なおしは コミット 済み）。
+
+### 声
+- つかわない（0 クレジット）。記録の のこり 20,105（予備を のぞくと 約 105）。
+
+### とまった ところ（つぎの ループへ）
+- **つぎの ループの はじめ**: あきが 1.5 GB いじょう あるか みる。あれば ループ 263〜357 を check:all（build から）→ デプロイ → verify:prod。
+- 3 しゅうめ つづき: node `.tmp/cp358.mjs` で qa357 → qa358 に コピー（汎用・種 20270360・pick.mjs は そのままで いい（2 しゅうめ の のこり 0 → a も b も 3 しゅうめ プール 約 369 から））。L331 s17 ニックネーム（声）・L28 s18 z の ブーン（声）・L1175 s7 2 かい よむ（声）・L1072 −2°C（声）・L654／L835 Think!（声）・L694 s20／L816 s20（声）・L1198・L954 s7（声）・L119 s17（声）・L1136 s17 ownAnswer・L186 ロールプレイ リコ July（声）・L669 s7 こたえの あとに しつもん（声）・L999 s15 黒板 2 かい（声）・L419 s18 クイズ 黒板（声）・L16 ロールプレイ キコ dogs／cats（声）・L456 ロールプレイ リコ hot milk（声）・L345 phonics tipJa My name is Riko.（声）・L508 s8 黒板 From me.（声）・L343 ロールプレイ キコ Tag is fun!（声）・L368 まとめ It's OK.（声）・L488 s6 ハルの 文を もう いちど よむ（声）・L325 tipJa クッド（声・tipJa は まとめで ビリモが よむ）・L142 ロールプレイ リコの パペット うさぎ（声・まよい）は のこす。L519 s16 How about you? の マイク（ownAnswer に するか）は まよい → のこした。
+- テンプレート: `.tmp/qa357/{pick,setup,ed,mk,oldfix,merge,kanji,verify,body,docs}.mjs` ＋ `.tmp/cp358.mjs`。コピー のあと setup.mjs の レッスン リスト、ed.mjs（mk の あたま・merge の ワールド・kanji の レッスン リスト）、tests は tests/loop357.test.ts を コピーして 手で、**docs.mjs は あたまの const だけ**＋ body.mjs を 書きなおす（fixdocs は もう いらない）。**mk の あと 2 かい うごかして 2 かいめ 0**・**oldfix は 1 かいだけ（その あと git diff で from が かわって いないか みる。べつの セグメントの op に あたったら git checkout）**・dryall の エラーは 手で。
+- QA の プロンプト: 「.tmp/qa358-rules.md を ぜんぶ よむ・フォルダ .tmp/qa358a・11 レッスン・ops.mjs／skipped-ops.mjs／notes.md・check.mjs で OK」を 前景で 2 つ。
+
+### ほか
+- サーバー: たてて いない（vitest・tsc だけ）。
