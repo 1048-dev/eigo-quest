@@ -42,8 +42,8 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Sure. Here you are.", "はい。どうぞ。", "Thank you. Oh, nice photo!", "ありがとう ございます。わあ、すてきな しゃしん！"],
     ]),
     T("How many bags are you checking?", "あずける にもつは いくつ ですか？", [
-      ["Two bags, please.", "2こ おねがいします。", "Two bags. Please put them on the scale.", "2こですね。はかりに のせて ください。"],
-      ["Two bags, please. They're a little heavy.", "2こ おねがいします。ちょっと おもいです。", "Let's see. Please put them on the scale.", "どれどれ。はかりに のせて ください。"],
+      ["Two bags, please.", "2つ おねがいします。", "Two bags. Please put them on the scale.", "2つですね。はかりに のせて ください。"],
+      ["Two bags, please. They're a little heavy.", "2つ おねがいします。ちょっと おもいです。", "Let's see. Please put them on the scale.", "どれどれ。はかりに のせて ください。"],
     ]),
     T("Great, they're not too heavy. Here are your baggage tags. Now wave to your bags. Bye, bags!", "よし、おもすぎ ないね。これが にもつの タグだよ。さあ、にもつに てを ふって。バイバイ、にもつ！", [
       ["Bye, bags! See you later!", "バイバイ、にもつ！ また あとでね！", "Ha ha! Your bags will be fine.", "あはは！ にもつは だいじょうぶ だよ。"],
@@ -51,7 +51,7 @@ export const WORLD_34: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're the clerk, and my family is checking in. Here are our tickets!", "こんどは こうたい！ きみが かかりの ひとで、ぼくの かぞくが チェックイン するよ。これが ぼくたちの チケット！", [
       ["Thank you. May I see your passports, please?", "ありがとう ございます。パスポートを みせて いただけますか？", "Here you are! Three passports.", "はい、どうぞ！ パスポート 3さつ です。"],
-      ["Thank you. How many bags are you checking?", "ありがとう ございます。あずける にもつは いくつ ですか？", "Three bags, please! You're a great clerk.", "3こ おねがいします！ きみは すてきな かかりの ひと だね。"],
+      ["Thank you. How many bags are you checking?", "ありがとう ございます。あずける にもつは いくつ ですか？", "Three bags, please! You're a great clerk.", "3つ おねがいします！ きみは すてきな かかりの ひと だね。"],
     ]),
   ], ["Check-in is all done! Now let's go to the gate!", "チェックインは ぜんぶ おわり！ さあ、ゲートへ いこう！"]),
 
@@ -714,8 +714,8 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Yes! Let's start the show!", "うん！ ショーを はじめよう！", "OK! Here's the microphone.", "よし！ はい、マイク。"],
     ]),
     T("Every trip is a story! What do you think about traveling?", "たびは どれも 1つの ものがたり！ たびの こと、どう おもう？", [
-      ["Traveling is the best way to learn!", "たびは いちばん いい まなびかた だよ！", "I think so, too! You learn something new every day.", "わたしも そう おもう！ まいにち あたらしい ことを まなべるね。"],
-      ["I think traveling is the best way to learn!", "たびは いちばん いい まなびかた だと おもう！", "Me too! Every trip teaches us something.", "わたしも！ どの たびも なにかを おしえて くれるね。"],
+      ["Traveling is the best way to learn!", "たびは いちばんの まなびかた だよ！", "I think so, too! You learn something new every day.", "わたしも そう おもう！ まいにち あたらしい ことを まなべるね。"],
+      ["I think traveling is the best way to learn!", "たびは いちばんの まなびかた だと おもう！", "Me too! Every trip teaches us something.", "わたしも！ どの たびも なにかを おしえて くれるね。"],
     ]),
     T("Which polite request helped you the most on our trip?", "たびで いちばん やくに たった ていねいな たのみかたは どれ？", [
       ["Could you take our picture? We got a great photo!", "「しゃしんを とって もらえますか？」 すてきな しゃしんが とれたよ！", "Yes! The Clock Tower picture is my favorite.", "そう！ とけいだいの しゃしんは わたしの おきにいり！"],
@@ -734,5 +734,5 @@ export const WORLD_34: LessonRolePlay[] = [
       ["It has a round roof!", "まるい やねが ある！", "That's right! It's the Hall of Wisdom!", "そのとおり！ ちえの ぎじどうだよ！"],
       ["It has a round roof! Is it the Hall of Wisdom?", "まるい やねが ある！ ちえの ぎじどう かな？", "Yes, it is! The Hall of Wisdom is waiting for you!", "そう！ ちえの ぎじどうが みんなを まってるよ！"],
     ]),
-  ], ["Traveling is the best way to learn! Let's go to the Hall of Wisdom together!", "たびは いちばん いい まなびかた！ いっしょに ちえの ぎじどうへ いこう！"]),
+  ], ["Traveling is the best way to learn! Let's go to the Hall of Wisdom together!", "たびは いちばんの まなびかた！ いっしょに ちえの ぎじどうへ いこう！"]),
 ];

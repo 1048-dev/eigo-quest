@@ -194,7 +194,7 @@ export const WORLD_22: LessonRolePlay[] = [
       ["It's Lord Grim!", "グリムきょう だよ！", "Right! He's a bad guy!", "そのとおり！ わるい やつ だよね！"],
     ]),
     T("What did he want?", "かれは なにが ほしかったの？", [
-      ["The villain wanted the magic stone.", "わるものは まほうの いしが ほしかったの。", "Right! It's very powerful!", "そのとおり！ とても つよい ちからが あるの！"],
+      ["The villain wanted the magic stone.", "わるものは まほうの いしを ほしがって いたの。", "Right! It's very powerful!", "そのとおり！ とても つよい ちからが あるの！"],
       ["He wanted the stone. It's magic!", "いしが ほしかったの。まほうの いし だから！", "Yes! He wanted to control the storms!", "そう！ あらしを あやつりたかったの！"],
     ]),
     T("What did he do at night?", "よるに なにを したの？", [
@@ -707,9 +707,9 @@ export const WORLD_22: LessonRolePlay[] = [
       ["The main character is Ember.", "しゅじんこうは エンバー。", "Yes! The shy dragon!", "そう！ はずかしがりの ドラゴン！"],
       ["It's a shy dragon named Ember.", "エンバーって いう はずかしがりの ドラゴン。", "That's right!", "そのとおり！"],
     ]),
-    T("What happened at the end?", "さいごは どう なった？", [
-      ["At the end, Ember and Lulu became friends.", "さいごに、エンバーと ルルは ともだちに なったの。", "Yes! I love that ending!", "そう！ あの おわりかた だいすき！"],
-      ["At the end, Ember took Lulu home.", "さいごに、エンバーが ルルを いえに つれて かえったの。", "On his back! So cute!", "せなかに のせて かえったんだよね！ かわいい！"],
+    T("What happened at the end?", "おわりは どう なった？", [
+      ["At the end, Ember and Lulu became friends.", "おわりに、エンバーと ルルは ともだちに なったの。", "Yes! I love that ending!", "そう！ あの おわりかた だいすき！"],
+      ["At the end, Ember took Lulu home.", "おわりに、エンバーが ルルを いえに つれて かえったの。", "On his back! So cute!", "せなかに のせて かえったんだよね！ かわいい！"],
     ]),
     T("Look, here's The Magic Stone! How did Kai feel after the storm?", "みて、『まほうの いし』が ある！ あらしの あと、カイは どんな きもち だった？", [
       ["I think she felt lonely because Rusty was gone.", "ラスティが いなく なったから、さびしかったと おもう。", "Yes. Poor Kai.", "うん。かわいそうな カイ。"],

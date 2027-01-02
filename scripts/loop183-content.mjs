@@ -152,7 +152,7 @@ export const OPS_GRADE4 = [
   [658,"teacher.segments.19.slide.items",null,["You should read it because it's exciting."]],
   [668,"teacher.segments.19.say",null,"It's A! At first, the egg sank to the bottom. After the salt, it floated. Great job keeping the order!"],
   [668,"teacher.segments.19.subtitleEn",null,"It's A! At first, the egg sank to the bottom. After the salt, it floated. Great job keeping the order!"],
-  [668,"teacher.segments.19.subtitleJa",null,"こたえは A！「さいしょ、たまごは そこに しずんだ。」 しおを 入れた あとで ういた。じゅんばん ばっちり！"],
+  [668,"teacher.segments.19.subtitleJa",null,"こたえは A！「さいしょ、たまごは そこまで しずんだ。」 しおを 入れた あとで ういた。じゅんばん ばっちり！"],
   [668,"teacher.segments.19.slide.items",null,["At first, the egg sank to the bottom."]],
   [697,"teacher.segments.19.say",null,"It's B! It was really cold, but fun. And she made a big snowman! Did you hear it?"],
   [697,"teacher.segments.19.subtitleEn",null,"It's B! It was really cold, but fun. And she made a big snowman! Did you hear it?"],

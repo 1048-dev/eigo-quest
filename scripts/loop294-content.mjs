@@ -28,7 +28,7 @@ export const OPS = [
   // L332 s20: today's sentence "They are my classmates." glossed 「みんな クラスメイトだよ。」 vs s16 「かれらは わたしの クラスメートです。」 (loop266 L151)
   [332, "teacher.segments.20.subtitleJa", "「みんな クラスメイトだよ。」", "「かれらは わたしの クラスメートです。」"],
   // L332 s8: "He is my friend" = かれは わたしの ともだち (expressions, s14, Kiko in s6); ぼくの here (loop265 L125)
-  [332, "teacher.segments.8.subtitleJa", "「かれは ぼくの ともだち。」", "「かれは わたしの ともだち。」"],
+  [332, "teacher.segments.8.subtitleJa", "「かれは ぼくの ともだち。」", "「かれは わたしの ともだちです。」"],
   // L223 s20: 「…たなばたが ある。」 half-plain; lesson says ある(よ)/あります — match the repeat lines s14/s15 (loop266 L94)
   [223, "teacher.segments.20.subtitleJa", "「7がつに たなばたが ある。」「はなびが たのしめるよ。」", "「7がつに たなばたが あります。」「はなびが たのしめます。」"],
   // L399 s1: 「よい 1にちを！」 vs 「よい いちにちを！」 everywhere else (s7, s16, conv, RP) (loop265 L160)

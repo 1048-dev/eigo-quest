@@ -82,8 +82,8 @@ export const WORLD_11: LessonRolePlay[] = [
   ], ["Great captions! Our album is so fun!", "すてきな ことばだね！ ぼくたちの アルバム、たのしい！"]),
 
   L(304, "kiko", [
-    T("Let's make album pages! Look at my photo. This is me at the music festival. Now show me your photo!", "アルバムの ページを つくろう！ わたしの しゃしんを みて。これは おんがくかいの わたし。こんどは きみの しゃしんを みせて！", [
-      ["This is me at sports day.", "これは うんどうかいの わたし。", "You look so fast!", "すごく はやそう！"],
+    T("Let's make album pages! Look at my photo. This is me at the music festival. Now show me your photo!", "アルバムの ページを つくろう！ わたしの しゃしんを みて。これは おんがくかいの ときの わたし。こんどは きみの しゃしんを みせて！", [
+      ["This is me at sports day.", "これは うんどうかいの ときの わたし。", "You look so fast!", "すごく はやそう！"],
       ["This is me at the beach.", "これは うみに いった ときの わたし。", "Fun! The sea looks blue!", "たのしそう！ うみが あおいね！"],
       ["This is me at 〇〇.", "これは 〇〇 の ときの わたし。", "Oh, nice!", "いいね！"],
     ]),
@@ -97,8 +97,8 @@ export const WORLD_11: LessonRolePlay[] = [
       ["Was it hard?", "たいへん だった？", "Yes! But it was fun!", "うん！ でも たのしかった！"],
     ]),
     T("Let's put another photo on your page. Which photo do you like?", "きみの ページに もう 1まい はろう。どの しゃしんが すき？", [
-      ["This is me at the zoo. It was fun!", "これは どうぶつえんの わたし。たのしかった！", "Cute! Look at the panda!", "かわいい！ パンダを みて！"],
-      ["This is me at the park. It was sunny.", "これは こうえんの わたし。はれてたよ。", "Nice! Let's glue it here!", "いいね！ ここに はろう！"],
+      ["This is me at the zoo. It was fun!", "これは どうぶつえんに いった ときの わたし。たのしかった！", "Cute! Look at the panda!", "かわいい！ パンダを みて！"],
+      ["This is me at the park. It was sunny.", "これは こうえんに いった ときの わたし。はれてたよ。", "Nice! Let's glue it here!", "いいね！ ここに はろう！"],
     ]),
     T("What can we write at the top?", "いちばん うえに なんて かこうか？", [
       ["My Happy Year!", "たのしい 1ねん！", "Nice title! I'll write it big!", "いい タイトル！ おおきく かくね！"],

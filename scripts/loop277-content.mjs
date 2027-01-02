@@ -28,7 +28,7 @@ export const OPS = [
   [688, "teacher.segments.20.subtitleJa", "「まだ はっきり いえない。」「もう いちど やって みよう。」", "「まだ たしかとは いえない。」「もう いちど ためす ひつようが ある。」"],
   [826, "teacher.segments.20.subtitleJa", "きょうの 文「きこえる？ ― うん、よく きこえるよ！」", "きょうの 文「きこえる？ ― うん、はっきり きこえるよ！」"],
   [1126, "teacher.segments.16.subtitleJa", "きょうの 文「早めに 出た", "きょうの 文「早く 出た"],
-  [456, "teacher.segments.1.subtitleJa", "あたたかい ぎゅうにゅうを のんだよ。", "あたたかい ミルクを のんだよ。"],
+  [456, "teacher.segments.1.subtitleJa", "あたたかい ぎゅうにゅうを のんだよ。", "あたたかい ミルクを のみました。"],
 ];
 
 function main() {

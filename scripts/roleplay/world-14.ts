@@ -668,7 +668,7 @@ export const WORLD_14: LessonRolePlay[] = [
   ], ["Food stories make me hungry!", "たべものの おはなしで おなかが すいて きた！"]),
 
   L(418, "riko", [
-    T("Let's make a recipe card! My recipe is strawberries and cream. What do I need?", "レシピカードを つくろう！ わたしの レシピは いちごと クリーム。なにが いる？", [
+    T("Let's make a recipe card! My recipe is strawberries and cream. What do I need?", "レシピカードを つくろう！ わたしの レシピは いちごクリーム。なにが いる？", [
       ["You need ten strawberries.", "いちごが 10こ いるよ。", "Yes! And some cream!", "そう！ それと クリーム！"],
       ["You need some cream.", "クリームが いるよ。", "Right! I have cream here.", "そうだね！ クリームは ここに あるよ。"],
     ]),

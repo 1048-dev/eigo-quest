@@ -175,7 +175,7 @@ export const WORLD_23: LessonRolePlay[] = [
 
   L(668, "birimo", [
     T("I was so busy stirring, I missed it! What happened at first?", "まぜるのに むちゅうで、みのがしちゃった！さいしょは どう なったの？", [
-      ["At first, the egg sank to the bottom.", "さいしょ、たまごは そこに しずんだよ。", "Oh, it sank!", "へえ、しずんだんだ！"],
+      ["At first, the egg sank to the bottom.", "さいしょ、たまごは そこまで しずんだよ。", "Oh, it sank!", "へえ、しずんだんだ！"],
       ["At first, it sank. It went down to the bottom.", "さいしょ、しずんだよ。そこまで いったの。", "Oh, all the way down!", "へえ、いちばん したまで！"],
     ]),
     T("Then what did you do?", "それから どう したの？", [
@@ -183,7 +183,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["We added lots of salt. Two spoons, three spoons!", "しおを たくさん いれたよ。2はい、3ばい！", "More salt! More salt!", "もっと しお！ もっと しお！"],
     ]),
     T("And then? What happened after that?", "それで？ その あと どう なったの？", [
-      ["After we added salt, it floated.", "しおを いれたら、うかんだよ。", "It floated? No way!", "ういたの？ うそ！"],
+      ["After we added salt, it floated.", "しおを いれたら、ういたよ。", "It floated? No way!", "ういたの？ うそ！"],
       ["The egg went up! It floated!", "たまごが あがって きた！ ういたよ！", "Up, up, up? No way!", "うえに うえに？ うそ！"],
     ]),
     T("So, how was the result?", "それで、けっかは どう だった？", [
