@@ -323,15 +323,15 @@ export const WORLD_10: LessonRolePlay[] = [
 
   L(284, "riko", [
     T("Look at this photo of Venice! The streets are rivers! How do people go places?", "ベネチアの しゃしんを みて！ みちが かわなの！ ひとは どうやって いどうする？", [
-      ["In Venice, people go by boat.", "ベネチアでは ふねで いくよ。", "That's right! Boats are like buses there!", "そのとおり！ そこでは ふねが バスみたいなの！"],
-      ["By boat! So cool!", "ふね！ かっこいい！", "Yes! I want to ride one!", "そう！ のって みたいな！"],
+      ["In Venice, people go by boat.", "ベネチアでは ボートで いくよ。", "That's right! Boats are like buses there!", "そのとおり！ そこでは ボートが バスみたいなの！"],
+      ["By boat! So cool!", "ボート！ かっこいい！", "Yes! I want to ride one!", "そう！ のって みたいな！"],
     ]),
     T("Next photo! These are round tents in Mongolia. Now you tell me!", "つぎの しゃしん！ これは モンゴルの まるい テント。こんどは きみが おしえて！", [
-      ["In Mongolia, some people live in round tents.", "モンゴルでは まるい テントに すむ ひとが いるよ。", "Yes! They can move the tents!", "そう！ テントを うごかせるの！"],
+      ["In Mongolia, some people live in round tents.", "モンゴルでは まるい テントに すむ ひとも いるよ。", "Yes! They can move the tents!", "そう！ テントを うごかせるの！"],
       ["In Mongolia, people ride horses.", "モンゴルでは うまに のるよ。", "Yes! Kids can ride horses, too!", "そう！ こどもも うまに のれるの！"],
     ]),
     T("Look at these red houses! They're in Norway. Do you like them?", "この あかい いえを みて！ ノルウェーに あるの。すき？", [
-      ["Yes! In Norway, many houses are red.", "うん！ ノルウェーでは あかい いえが おおいね。", "Yes! So cute!", "そう！ かわいいね！"],
+      ["Yes! In Norway, many houses are red.", "うん！ ノルウェーでは あかい いえが たくさん あるね。", "Yes! So cute!", "そう！ かわいいね！"],
       ["Yes! They're so pretty!", "うん！ とても きれい！", "I love them, too!", "わたしも だいすき！"],
       ["No. I like blue houses.", "ううん。あおい いえが すき。", "Blue is nice, too!", "あおも すてきね！"],
     ]),
@@ -341,7 +341,7 @@ export const WORLD_10: LessonRolePlay[] = [
     ]),
     T("Which home do you like?", "どの いえが すき？", [
       ["I like the round tents!", "まるい テントが すき！", "Me too! Like camping!", "わたしも！ キャンプみたい！"],
-      ["I like the boat town!", "ふねの まちが すき！", "Me too! Boats everywhere!", "わたしも！ どこでも ふね！"],
+      ["I like the boat town!", "ボートの まちが すき！", "Me too! Boats everywhere!", "わたしも！ どこでも ボート！"],
       ["I like the red houses.", "あかい いえが すき。", "They're so cute!", "とても かわいいよね！"],
     ]),
   ], ["Homes around the world are so fun!", "せかいの いえって おもしろいね！"]),

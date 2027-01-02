@@ -45,7 +45,7 @@ export const OPS = [
   ...A(1006, 18, "It's A! It's big and blue. Look like asks about color and size. Great!", "こたえは A！「大きくて あおいです。」 look like は いろや 大きさを きいて いるんだね。すごい！", ["It's big and blue."]),
   ...A(1010, 18, "It's A! Thank you for finding my passport. Add, That's very kind of you. Wonderful!", "こたえは A！「パスポートを 見つけて くれて ありがとう。」 That's very kind of you も つけよう。すばらしい！", ["Thank you for finding my passport."]),
   ...A(1016, 19, "It's A! Dear Front Desk. A polite email starts with Dear. Super writing!", "こたえは A！「フロントの みなさまへ。」 ていねいな メールは Dear で はじまるよ。じょうずに かけたね！", ["Dear Front Desk."]),
-  ...A(1027, 19, "It's B! How about taking turns? How about, plus ing. Wonderful!", "こたえは B！「こうたいで やるのは どう？」 How about の あとは ing。すばらしい！", ["How about taking turns?"]),
+  ...A(1027, 19, "It's B! How about taking turns? How about, plus ing. Wonderful!", "こたえは B！「じゅんばんに したら どう？」 How about の あとは ing。すばらしい！", ["How about taking turns?"]),
   ...A(1047, 19, "It's A! Dear Mayor. Dear starts a letter. And we end with, I look forward to hearing from you. Perfect!", "こたえは A！「しちょうさま」。Dear で てがみを はじめるよ。そして さいごは「おへんじを たのしみに して います」。かんぺき！", ["Dear Mayor", "I look forward to hearing from you."]),
   ...A(1071, 19, "It's A! That's a great question. It gives you time, and your friend feels happy. Great!", "こたえは A！「いい しつもんだね。」 かんがえる じかんが できるし、友だちも うれしく なるよ。すごい！", ["That's a great question."]),
   ...A(1082, 17, "It's B! She tricked him with a smart idea. She used her brain, not her legs. Clever!", "こたえは B！「かしこい アイデアで だました。」 あしじゃ なくて あたまを つかったんだ。かしこいね！", ["She tricked him with a smart idea."]),

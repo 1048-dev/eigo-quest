@@ -377,7 +377,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["It's big and blue, with a yellow ribbon on the handle.", "おおきくて あおくて、とってに きいろい リボンが ついて います。", "A yellow ribbon. That helps a lot!", "きいろい リボン ですね。とても たすかります！"],
       ["It's big and blue. It has a yellow ribbon.", "おおきくて あおい です。きいろい リボンが ついて います。", "Big and blue, with a yellow ribbon. Got it.", "おおきくて あおくて、きいろい リボン。わかりました。"],
     ]),
-    T("Could you fill out this form, please?", "この ようしに きにゅう して いただけますか？", [
+    T("Could you fill out this form, please?", "この ようしに かいて いただけますか？", [
       ["Sure. Do you have a pen?", "はい。ペンは ありますか？", "Yes. Here's a pen.", "はい。ペンを どうぞ。"],
       ["Of course. I'll fill it out now.", "もちろん。いま かきます。", "Thank you. Take your time.", "ありがとう ございます。ゆっくりで いいですよ。"],
     ]),
@@ -387,7 +387,7 @@ export const WORLD_34: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're the agent, and I'm the traveler. Oh no, my suitcase didn't arrive!", "こんどは こうたい！ きみが スタッフで、わたしが りょこうしゃ。たいへん、スーツケースが とどかなかったの！", [
       ["I'm very sorry. What does it look like?", "たいへん もうしわけ ありません。どんな スーツケース ですか？", "It's small and red, with a cat sticker.", "ちいさくて あかくて、ねこの シールが はって あるの。"],
-      ["Oh no! What does it look like? Could you fill out this form, please?", "たいへん！ どんな スーツケース ですか？ この ようしに きにゅう して いただけますか？", "Sure! It's small and red. I'll write it here.", "はい！ ちいさくて あかい の。ここに かきますね。"],
+      ["Oh no! What does it look like? Could you fill out this form, please?", "たいへん！ どんな スーツケース ですか？ この ようしに かいて いただけますか？", "Sure! It's small and red. I'll write it here.", "はい！ ちいさくて あかい の。ここに かきますね。"],
     ]),
   ], ["You stayed so calm! The suitcase will come soon.", "とても おちついて いたね！ スーツケースは すぐ とどくよ。"]),
 

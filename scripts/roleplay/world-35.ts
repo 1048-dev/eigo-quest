@@ -169,8 +169,8 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Then the older kids can teach them gently.", "それなら、うえの こが やさしく おしえて あげれば いいよ。", "Great! I can teach them how to kick.", "いいね！ ボールの けりかたを おしえて あげられる。"],
     ]),
     T("Now let's switch! You're Leo, and I'm on the council. How about taking turns?", "こんどは こうたい！ きみが レオで、わたしが ぎかいの メンバー。じゅんばんこに するのは どう？", [
-      ["That's a good idea.", "それは いい かんがえ だね。", "Thanks! Let's make a sign-up sheet.", "ありがとう！ もうしこみひょうを つくろう。"],
-      ["That's a good idea. Everyone should have a chance to try.", "それは いい かんがえ だね。みんなに やって みる チャンスが あるべき だもの。", "Exactly! Nobody will feel left out.", "そのとおり！ だれも なかまはずれに ならないね。"],
+      ["That's a good idea.", "それは いい アイデア だね。", "Thanks! Let's make a sign-up sheet.", "ありがとう！ もうしこみひょうを つくろう。"],
+      ["That's a good idea. Everyone should have a chance to try.", "それは いい アイデア だね。みんなに やって みる チャンスが あるべき だもの。", "Exactly! Nobody will feel left out.", "そのとおり！ だれも なかまはずれに ならないね。"],
     ]),
   ], ["Now recess is fair for everyone! Great job, everyone!", "これで やすみじかんは みんなに こうへい！ みんな、よく がんばったね！"]),
 
@@ -662,16 +662,16 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Sure. For example, we learn how tomatoes grow.", "はい。たとえば、トマトの そだちかたが まなべます。", "Tomatoes! And we can eat them, too.", "トマト！ しかも たべられるね。"],
     ]),
     T("OK. What's your second point?", "わかった。2つめの ポイントは？", [
-      ["Second, the flowers in a school garden help bees.", "2つめに、がっこうの はたけの はなは ミツバチを たすけます。", "Bees! That's a good point.", "ミツバチ！ いい ポイント だね。"],
-      ["Second, the flowers in a school garden help bees. Bees need flowers!", "2つめに、がっこうの はたけの はなは ミツバチを たすけます。ミツバチには はなが ひつよう です！", "Helping bees helps everyone!", "ミツバチを たすけると みんなが たすかるね！"],
+      ["Second, the flowers in a school garden help bees.", "つぎに、がっこうの はたけの はなは ミツバチを たすけます。", "Bees! That's a good point.", "ミツバチ！ いい ポイント だね。"],
+      ["Second, the flowers in a school garden help bees. Bees need flowers!", "つぎに、がっこうの はたけの はなは ミツバチを たすけます。ミツバチには はなが ひつよう です！", "Helping bees helps everyone!", "ミツバチを たすけると みんなが たすかるね！"],
     ]),
-    T("Now let's switch! You're on the No Team, and I'm on the Yes Team. Second, the flowers in a school garden help bees!", "こんどは こうたい！ きみが はんたい チームで、ぼくが さんせい チーム。2つめに、がっこうの はたけの はなは ミツバチを たすけます！", [
-      ["That's true, but who will water the plants during vacation?", "それは そう だけど、なつやすみ ちゅうは だれが みずを あげるの？", "Oh! Tough question. Maybe families can take turns during vacation.", "あっ！ むずかしい しつもん。やすみ ちゅうは かぞくで じゅんばんに できるかも。"],
-      ["That's true, but some schools have no space for a garden.", "それは そう だけど、はたけの ばしょが ない がっこうも あるよ。", "No space? Then maybe a plant box in each classroom.", "ばしょが ない？ それなら、きょうしつごとに プランター かな。"],
+    T("Now let's switch! You're on the No Team, and I'm on the Yes Team. Second, the flowers in a school garden help bees!", "こんどは こうたい！ きみが はんたい チームで、ぼくが さんせい チーム。つぎに、がっこうの はたけの はなは ミツバチを たすけます！", [
+      ["That's true, but who will water the plants during vacation?", "たしかに。でも やすみの あいだ だれが みずを やるの？", "Oh! Tough question. Maybe families can take turns during vacation.", "あっ！ むずかしい しつもん。やすみ ちゅうは かぞくで じゅんばんに できるかも。"],
+      ["That's true, but some schools have no space for a garden.", "たしかに。でも はたけの ばしょが ない がっこうも あるよ。", "No space? Then maybe a plant box in each classroom.", "ばしょが ない？ それなら、きょうしつごとに プランター かな。"],
     ]),
     T("Let's switch back! I'm Priya again. Good points! Now, can you end the debate?", "また こうたい！ ぼくが プリヤに もどるね。いい ポイント！ じゃあ、ディベートを しめくくって くれる？", [
-      ["Sure. To sum up, both teams made good points.", "はい。まとめると、どちらの チームも いい ポイントを あげました。", "Well said! Let's shake hands!", "よく いえたね！ あくしゅ しよう！"],
-      ["OK! To sum up, both teams made good points. Thank you, everyone!", "うん！ まとめると、どちらの チームも いい ポイントを あげました。みんな、ありがとう！", "Thank you! What a fair debate!", "ありがとう！ こうへいな ディベート だったね！"],
+      ["Sure. To sum up, both teams made good points.", "はい。まとめると、どちらの チームも いい いけんを だしました。", "Well said! Let's shake hands!", "よく いえたね！ あくしゅ しよう！"],
+      ["OK! To sum up, both teams made good points. Thank you, everyone!", "うん！ まとめると、どちらの チームも いい いけんを だしました。みんな、ありがとう！", "Thank you! What a fair debate!", "ありがとう！ こうへいな ディベート だったね！"],
     ]),
   ], ["Great debating! You listened and answered so well!", "すばらしい ディベート！ よく きいて、よく こたえられたね！"]),
 

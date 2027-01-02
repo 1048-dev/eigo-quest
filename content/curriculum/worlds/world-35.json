@@ -4128,7 +4128,7 @@
               "answers": [
                 {
                   "en": "That's a good idea.",
-                  "ja": "それは いい かんがえ だね。",
+                  "ja": "それは いい アイデア だね。",
                   "reply": {
                     "en": "Thanks! Let's make a sign-up sheet.",
                     "ja": "ありがとう！ もうしこみひょうを つくろう。"
@@ -4136,7 +4136,7 @@
                 },
                 {
                   "en": "That's a good idea. Everyone should have a chance to try.",
-                  "ja": "それは いい かんがえ だね。みんなに やって みる チャンスが あるべき だもの。",
+                  "ja": "それは いい アイデア だね。みんなに やって みる チャンスが あるべき だもの。",
                   "reply": {
                     "en": "Exactly! Nobody will feel left out.",
                     "ja": "そのとおり！ だれも なかまはずれに ならないね。"
@@ -4180,7 +4180,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Suggest ideas so everyone can join. Everyone should have a chance to try. How about taking turns?",
-            "subtitleJa": "きょうの ゴール。みんなが さんか できる アイデアを ていあん しよう。「みんなに やって みる チャンスが ある べきだよ。」「じゅんばんに したら どう？」 きょうの 文「じゅんばんに したら どう？ ― それは いい 考えだね。」",
+            "subtitleJa": "きょうの ゴール。みんなが さんか できる アイデアを ていあん しよう。「みんなに やって みる チャンスが ある べきだよ。」「じゅんばんに したら どう？」 きょうの 文「じゅんばんに したら どう？ ― それは いい アイデアだね。」",
             "subtitleEn": "Today's goal. Suggest ideas so everyone can join. Everyone should have a chance to try. How about taking turns?",
             "gesture": "point",
             "slide": {
@@ -4482,7 +4482,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! How about taking turns? How about, plus ing. Wonderful!",
-            "subtitleJa": "こたえは B！「こうたいで やるのは どう？」 How about の あとは ing。すばらしい！",
+            "subtitleJa": "こたえは B！「じゅんばんに したら どう？」 How about の あとは ing。すばらしい！",
             "subtitleEn": "It's B! How about taking turns? How about, plus ing. Wonderful!",
             "gesture": "clap",
             "slide": {
@@ -17655,7 +17655,7 @@
               "answers": [
                 {
                   "en": "Second, the flowers in a school garden help bees.",
-                  "ja": "2つめに、がっこうの はたけの はなは ミツバチを たすけます。",
+                  "ja": "つぎに、がっこうの はたけの はなは ミツバチを たすけます。",
                   "reply": {
                     "en": "Bees! That's a good point.",
                     "ja": "ミツバチ！ いい ポイント だね。"
@@ -17663,7 +17663,7 @@
                 },
                 {
                   "en": "Second, the flowers in a school garden help bees. Bees need flowers!",
-                  "ja": "2つめに、がっこうの はたけの はなは ミツバチを たすけます。ミツバチには はなが ひつよう です！",
+                  "ja": "つぎに、がっこうの はたけの はなは ミツバチを たすけます。ミツバチには はなが ひつよう です！",
                   "reply": {
                     "en": "Helping bees helps everyone!",
                     "ja": "ミツバチを たすけると みんなが たすかるね！"
@@ -17674,12 +17674,12 @@
             {
               "partner": {
                 "en": "Now let's switch! You're on the No Team, and I'm on the Yes Team. Second, the flowers in a school garden help bees!",
-                "ja": "こんどは こうたい！ きみが はんたい チームで、ぼくが さんせい チーム。2つめに、がっこうの はたけの はなは ミツバチを たすけます！"
+                "ja": "こんどは こうたい！ きみが はんたい チームで、ぼくが さんせい チーム。つぎに、がっこうの はたけの はなは ミツバチを たすけます！"
               },
               "answers": [
                 {
                   "en": "That's true, but who will water the plants during vacation?",
-                  "ja": "それは そう だけど、なつやすみ ちゅうは だれが みずを あげるの？",
+                  "ja": "たしかに。でも やすみの あいだ だれが みずを やるの？",
                   "reply": {
                     "en": "Oh! Tough question. Maybe families can take turns during vacation.",
                     "ja": "あっ！ むずかしい しつもん。やすみ ちゅうは かぞくで じゅんばんに できるかも。"
@@ -17687,7 +17687,7 @@
                 },
                 {
                   "en": "That's true, but some schools have no space for a garden.",
-                  "ja": "それは そう だけど、はたけの ばしょが ない がっこうも あるよ。",
+                  "ja": "たしかに。でも はたけの ばしょが ない がっこうも あるよ。",
                   "reply": {
                     "en": "No space? Then maybe a plant box in each classroom.",
                     "ja": "ばしょが ない？ それなら、きょうしつごとに プランター かな。"
@@ -17703,7 +17703,7 @@
               "answers": [
                 {
                   "en": "Sure. To sum up, both teams made good points.",
-                  "ja": "はい。まとめると、どちらの チームも いい ポイントを あげました。",
+                  "ja": "はい。まとめると、どちらの チームも いい いけんを だしました。",
                   "reply": {
                     "en": "Well said! Let's shake hands!",
                     "ja": "よく いえたね！ あくしゅ しよう！"
@@ -17711,7 +17711,7 @@
                 },
                 {
                   "en": "OK! To sum up, both teams made good points. Thank you, everyone!",
-                  "ja": "うん！ まとめると、どちらの チームも いい ポイントを あげました。みんな、ありがとう！",
+                  "ja": "うん！ まとめると、どちらの チームも いい いけんを だしました。みんな、ありがとう！",
                   "reply": {
                     "en": "Thank you! What a fair debate!",
                     "ja": "ありがとう！ こうへいな ディベート だったね！"
