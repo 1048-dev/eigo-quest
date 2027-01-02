@@ -37,8 +37,8 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Here's the first question. Should students wear uniforms?", "さいしょの しつもんは これ。せいとは せいふくを きるべき？", "Uniforms! I'm so curious about them.", "せいふく！ すごく きに なるわ。"],
     ]),
     T("What do you think? Why?", "きみは どう おもう？ どうして？", [
-      ["I think uniforms are good because we feel like one team.", "みんなが 1つの チームみたいに かんじるから、せいふくは いいと おもう。", "One team! That's a nice reason.", "1つの チーム！ すてきな りゆうね。"],
-      ["I think uniforms are good because mornings are quick and easy.", "あさが はやくて らくだから、せいふくは いいと おもう。", "Quick mornings! I never thought of that.", "あさが はやい！ それは かんがえた ことが なかったわ。"],
+      ["I think uniforms are good because we feel like one team.", "せいふくは いいと おもう。だって みんなが 1つの チームみたいに かんじるから。", "One team! That's a nice reason.", "1つの チーム！ すてきな りゆうね。"],
+      ["I think uniforms are good because mornings are quick and easy.", "せいふくは いいと おもう。だって あさが はやくて らくだから。", "Quick mornings! I never thought of that.", "あさが はやい！ それは かんがえた ことが なかったわ。"],
     ]),
     T("Interesting! Can you give me an example?", "おもしろい！ れいを あげて くれる？", [
       ["Sure. On sports day, we all wear the same color and cheer together.", "うん。うんどうかいでは、みんな おなじ いろを きて いっしょに おうえん するの。", "Wow, that sounds like a real team!", "わあ、ほんとうの チームみたい！"],
@@ -48,9 +48,9 @@ export const WORLD_35: LessonRolePlay[] = [
       ["I see your point, but uniforms can be comfortable, too.", "いいたい ことは わかるよ。でも、せいふくも きごこちが いい ことが あるよ。", "Comfortable? Maybe with summer uniforms!", "きごこちが いい？ なつの せいふくなら そうかもね！"],
       ["I see your point, but I still think uniforms are good.", "いいたい ことは わかるよ。でも、やっぱり せいふくは いいと おもう。", "That's OK. We can have different opinions.", "だいじょうぶ。ちがう いけんが あって いいのよ。"],
     ]),
-    T("Now let's switch! You're Priya, and I'm a student with a uniform. I think uniforms are good because we feel like one team!", "こんどは こうたい！ きみが プリヤで、わたしが せいふくの ある がっこうの こ。みんなが 1つの チームみたいに かんじるから、せいふくは いいと おもう！", [
-      ["I see your point, but I like choosing my own clothes.", "いいたい ことは わかるよ。でも、わたしは じぶんで ふくを えらぶのが すき。", "That's fair. Choosing clothes can be fun!", "それも そうね。ふくを えらぶのも たのしいよね！"],
-      ["I see your point, but I like choosing my own clothes. It shows my personality.", "いいたい ことは わかるよ。でも、わたしは じぶんで ふくを えらぶのが すき。わたしらしさが でるから。", "Your personality! What a good reason.", "きみらしさ！ いい りゆうね。"],
+    T("Now let's switch! You're Priya, and I'm a student with a uniform. I think uniforms are good because we feel like one team!", "こんどは こうたい！ きみが プリヤで、わたしが せいふくの ある がっこうの こ。せいふくは いいと おもう！ だって みんなが 1つの チームみたいに かんじるから！", [
+      ["I see your point, but I like choosing my own clothes.", "いいたい ことは わかるよ。でも、わたしは じぶんの ふくを えらぶのが すき。", "That's fair. Choosing clothes can be fun!", "それも そうね。ふくを えらぶのも たのしいよね！"],
+      ["I see your point, but I like choosing my own clothes. It shows my personality.", "いいたい ことは わかるよ。でも、わたしは じぶんの ふくを えらぶのが すき。わたしらしさが でるから。", "Your personality! What a good reason.", "きみらしさ！ いい りゆうね。"],
     ]),
   ], ["Both sides have good reasons! You listened so well.", "どちらの がわにも いい りゆうが あるね！ とても よく きいて いたよ。"]),
 

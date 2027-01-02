@@ -157,7 +157,7 @@ export const OPS_GRADE12 = [
   [322,"teacher.segments.19.subtitleJa",null,"こたえは B！「I would like to say thank you.」 とても ていねい！ わたし にっこにこ。ばっちり！"],
   [326,"teacher.segments.19.say",null,"It's A! My best memory is the school trip. Memory first, then dream, then because. You can be a speech pro! スピーチの プロに なれるね！"],
   [326,"teacher.segments.19.subtitleEn",null,"It's A! My best memory is the school trip. Memory first, then dream, then because. You can be a speech pro!"],
-  [326,"teacher.segments.19.subtitleJa",null,"こたえは A！「My best memory is the school trip.」 まず おもいで、つぎに ゆめ、そして because。スピーチの プロに なれるね！"],
+  [326,"teacher.segments.19.subtitleJa",null,"こたえは A！「いちばんの おもいでは えんそく。」 まず おもいで、つぎに ゆめ、そして because。スピーチの プロに なれるね！"],
   [327,"teacher.segments.19.say",null,"It's B! She wants to be a singer. Wants, with an S. If you got it, ten points! だいせいかい！"],
   [327,"teacher.segments.19.subtitleEn",null,"It's B! She wants to be a singer. Wants, with an S. If you got it, ten points!"],
   [327,"teacher.segments.19.subtitleJa",null,"こたえは B！「She wants to be a singer.」 wants、S が つくよ。あたったら 10てん！ だいせいかい！"],

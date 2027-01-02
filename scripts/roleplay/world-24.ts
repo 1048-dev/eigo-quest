@@ -711,7 +711,7 @@ export const WORLD_24: LessonRolePlay[] = [
       ["Did you like the cloud train?", "くもの れっしゃは すき だった？", "Yes! I loved the observation car!", "うん！ てんぼうしゃが だいすき だった！"],
     ]),
     T("I miss home a little. Ask me about the trip home!", "ちょっと おうちが こいしいな。かえりの たびの こと、きいて！", [
-      ["How long does it take to go home?", "おうちに かえるのに どのくらい かかるの？", "Good question! I'm not sure.", "いい しつもん！ わからないな。"],
+      ["How long does it take to go home?", "おうちまで どのくらい かかる？", "Good question! I'm not sure.", "いい しつもん！ わからないな。"],
       ["When do we go home?", "いつ おうちに かえるの？", "I don't know yet! Let's look at the map.", "まだ わからない！ ちずを みて みよう。"],
     ]),
     T("Here's the map. Can you guess how long it takes to go home?", "ちずが あるよ。おうちに かえるのに どのくらい かかるか あてられる？", [

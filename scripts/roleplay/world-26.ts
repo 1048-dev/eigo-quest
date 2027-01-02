@@ -484,7 +484,7 @@ export const WORLD_26: LessonRolePlay[] = [
       ["The dragon is very surprised! Say it louder!", "ドラゴンは すごく びっくり してるんだよ！ もっと おおきな こえで！", "I see. I'll try harder.", "そっか。もっと がんばるね。"],
     ]),
     T("Shall we do it again?", "もう いちど やる？", [
-      ["Let's try that scene again.", "その ばめんを もう いちど やって みよう。", "OK! I'm ready.", "うん！ じゅんび できたよ。"],
+      ["Let's try that scene again.", "その ばめんを もう いちど やろう。", "OK! I'm ready.", "うん！ じゅんび できたよ。"],
       ["Yes! One more time!", "うん！ もう いっかい！", "OK! I'm ready.", "うん！ じゅんび できたよ。"],
     ]),
     T("Here we go. Someone is knocking. Who's there?", "いくよ。だれかが ドアを たたいてる。だれ？", [

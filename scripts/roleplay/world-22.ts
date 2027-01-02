@@ -336,10 +336,10 @@ export const WORLD_22: LessonRolePlay[] = [
   L(644, "birimo", [
     T("Professor Quill has a new story. Let me tell you! A boy named Tom saw a tiny door!", "クイルはかせの あたらしい おはなし だよ。おしえて あげる！ トムって いう おとこのこが ちいさな ドアを みつけたんだ！", [
       ["What happened next?", "それから どう なったの？", "He found a golden handle on the door!", "ドアに きんいろの とってを みつけたんだ！"],
-      ["A tiny door? Can you tell me more?", "ちいさな ドア？ もっと おしえて くれる？", "Sure! The door had a golden handle!", "いいよ！ ドアには きんいろの とってが ついてたんだ！"],
+      ["A tiny door? Can you tell me more?", "ちいさな ドア？ もっと くわしく おしえて くれる？", "Sure! The door had a golden handle!", "いいよ！ ドアには きんいろの とってが ついてたんだ！"],
     ]),
     T("The handle was shiny! Ask me more!", "とっては ピカピカ だったよ！ もっと きいて！", [
-      ["Can you tell me more?", "もっと おしえて くれる？", "A cat was waiting by the door!", "ドアの そばで ネコが まって いたんだ！"],
+      ["Can you tell me more?", "もっと くわしく おしえて くれる？", "A cat was waiting by the door!", "ドアの そばで ネコが まって いたんだ！"],
       ["And then?", "それで？", "Then, Tom saw a cat by the door!", "それから、トムは ドアの そばに ネコを みつけたんだ！"],
     ]),
     T("The cat looked at Tom. Then it said, \"Come in!\"", "ネコは トムを みた。そして いったんだ。「はいって！」", [
@@ -347,7 +347,7 @@ export const WORLD_22: LessonRolePlay[] = [
       ["A talking cat? What happened next?", "しゃべる ネコ？ それから どう なったの？", "Yes! And Tom opened the door slowly!", "そう！ そして トムは ゆっくり ドアを あけたんだ！"],
     ]),
     T("Inside, there was a big library! It was full of books!", "なかには、おおきな としょかんが あったんだ！ ほんで いっぱい だったよ！", [
-      ["Can you tell me more?", "もっと おしえて くれる？", "The books were flying like birds!", "ほんが とりみたいに とんで いたんだ！"],
+      ["Can you tell me more?", "もっと くわしく おしえて くれる？", "The books were flying like birds!", "ほんが とりみたいに とんで いたんだ！"],
       ["Wow! What happened next?", "わあ！ それから どう なったの？", "The books started to fly!", "ほんが とびはじめたんだ！"],
     ]),
     T("Professor Quill stopped there! What do you think of the story?", "クイルはかせは そこで おわりに したんだ！ この おはなし、どう おもう？", [
@@ -483,9 +483,9 @@ export const WORLD_22: LessonRolePlay[] = [
       ["At first, she felt lonely.", "はじめは、さびしかったの。", "Yes. She was lost in the snow.", "うん。ゆきの なかで まいごに なってたもんね。"],
       ["At first, she felt scared.", "はじめは、こわかったの。", "Right. The snow was so deep.", "そうだね。ゆきが すごく ふかかったもんね。"],
     ]),
-    T("And how did she feel later?", "じゃあ、その あとは どんな きもち だった？", [
-      ["Later, she felt happy.", "その あと、うれしく なったの。", "Happy! I'll draw a big smile!", "うれしい！ おおきな えがおを かくね！"],
-      ["Later, she felt safe and warm.", "その あと、あんしんして あたたかく なったの。", "Safe and warm! Nice!", "あんしんして あたたかい！ いいね！"],
+    T("And how did she feel later?", "じゃあ、あとで どんな きもちに なった？", [
+      ["Later, she felt happy.", "あとで、しあわせに なったの。", "Happy! I'll draw a big smile!", "しあわせ！ おおきな えがおを かくね！"],
+      ["Later, she felt safe and warm.", "あとで、あんしんして あたたかく なったの。", "Safe and warm! Nice!", "あんしんして あたたかい！ いいね！"],
     ]),
     T("Why did her feelings change?", "どうして きもちが かわったの？", [
       ["Her feelings changed because she found a friend.", "ともだちが できたから、きもちが かわったの。", "Yes! Ember was a great friend!", "そう！ エンバーは すてきな ともだち だったね！"],
@@ -495,8 +495,8 @@ export const WORLD_22: LessonRolePlay[] = [
       ["At first, he felt shy and lonely.", "はじめは、はずかしくて さびしかったの。", "Yes. Nobody knew his name.", "うん。だれも なまえを しらなかったもんね。"],
       ["He felt sad.", "かなしかったの。", "Poor Ember.", "かわいそうな エンバー。"],
     ]),
-    T("And at the end?", "それで、さいごは？", [
-      ["At the end, he felt happy!", "さいごは、うれしく なったの！", "Yes! He had a friend!", "そう！ ともだちが できたもんね！"],
+    T("And at the end?", "それで、おわりには？", [
+      ["At the end, he felt happy!", "おわりには、しあわせに なったの！", "Yes! He had a friend!", "そう！ ともだちが できたもんね！"],
       ["He felt proud!", "ほこらしい きもち だったの！", "Proud! I like that word!", "ほこらしい！ その ことば すき！"],
     ]),
     T("Look! What's that on the back of the map? It's shiny!", "みて！ ちずの うらに ある あれは なに？ ピカピカ してる！", [

@@ -562,11 +562,11 @@ export const WORLD_39: LessonRolePlay[] = [
 
   L(1163, "kiko", [
     T("Let's pretend I'm Sam. It's your team's turn to present. The timer has started! What's your proposal?", "わたしは サムって ことに しよう。きみの チームの はっぴょうの ばんよ。タイマーが スタート した！ きみたちの ていあんは？", [
-      ["We propose that every school has a sharing shelf. This will help reduce food waste.", "どの がっこうにも わけあい だなを おく ことを ていあん します。これで たべものの むだを へらせます。", "A sharing shelf! Tell me more.", "わけあい だな！ もっと おしえて。"],
+      ["We propose that every school has a sharing shelf. This will help reduce food waste.", "どの がっこうにも わけあい だなを おく ことを ていあん します。たべものの むだを へらすのに やくだちます。", "A sharing shelf! Tell me more.", "わけあい だな！ もっと おしえて。"],
       ["We want to put a sharing shelf in every school.", "どの がっこうにも わけあい だなを おきたいの。", "Interesting! I want to hear more.", "おもしろい！ もっと ききたいわ。"],
     ]),
     T("How does it work?", "どう やって つかうの？", [
-      ["If you can't finish your food, you can put it on the shelf.", "たべきれない ときは、たなに おけば いいの。", "Oh, I see. Then someone hungry can take it.", "なるほど。そう したら おなかの すいた ひとが もらえるのね。"],
+      ["If you can't finish your food, you can put it on the shelf.", "たべきれない ものが あったら、たなに おけるよ。", "Oh, I see. Then someone hungry can take it.", "なるほど。そう したら おなかの すいた ひとが もらえるのね。"],
       ["If you have an extra banana, you can leave it for someone hungry.", "バナナが あまったら、おなかの すいた ひとの ために おいて おけるの。", "A banana for a hungry friend! Nice.", "おなかの すいた ともだちに バナナ！ いいわね。"],
     ]),
     T("Now let's switch! You're Sam, and I'm a presenter. Ask me about the shelf!", "こんどは こうたい！ きみが サムで、わたしが はっぴょうする ひと。たなの ことを きいて みて！", [

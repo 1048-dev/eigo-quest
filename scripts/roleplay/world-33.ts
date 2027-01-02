@@ -188,9 +188,9 @@ export const WORLD_33: LessonRolePlay[] = [
       ["If you hear a warning, go to high ground.", "けいほうが きこえたら、たかい ところへ いってね。", "High ground! Like Hilltop Park?", "たかい ところ！ ヒルトップ・パーク みたいな？"],
       ["If you hear a warning, go to high ground. Follow the green signs!", "けいほうが きこえたら、たかい ところへ いってね。みどりの かんばんに ついて いって！", "Green signs! I see one over there!", "みどりの かんばん！ あそこに 1つ みえる！"],
     ]),
-    T("Can I go to the beach to watch the waves?", "うみべに なみを みに いっても いい？", [
+    T("Can I go to the beach to watch the waves?", "はまべに なみを みに いっても いい？", [
       ["No, never. Stay on high ground until the warning is over.", "だめ、ぜったいに。けいほうが おわるまで たかい ところに いてね。", "OK! I'll stay here until it's over.", "わかった！ おわるまで ここに いるね。"],
-      ["No! Stay on high ground until the warning is over.", "だめ！ けいほうが おわるまで たかい ところに いてね。", "Got it. The beach is too dangerous.", "わかった。うみべは あぶなすぎるね。"],
+      ["No! Stay on high ground until the warning is over.", "だめ！ けいほうが おわるまで たかい ところに いてね。", "Got it. The beach is too dangerous.", "わかった。はまべは あぶなすぎるね。"],
     ]),
     T("Let's switch back! I'm Ember again. Look, a big tree! Where are we?", "もとに もどろう！ ぼくは また エンバー。みて、おおきな き！ ここは どこ？", [
       ["We're at Hilltop Park! I see the big camphor tree.", "ヒルトップ・パークに ついた！ おおきな クスノキが みえる。", "Yes! We made it to high ground.", "そう！ たかい ところに ついたね。"],
@@ -493,8 +493,8 @@ export const WORLD_33: LessonRolePlay[] = [
 
   L(981, "haru", [
     T("Let's pretend I'm Grandma Tomo. Welcome to the volunteer center! There's so much work today!", "わたしは トモおばあちゃんって ことに しよう。ボランティアセンターへ ようこそ！ きょうは しごとが たくさん あるのよ！", [
-      ["How can we help? We can carry water.", "なにを てつだえば いい？ みずを はこべるよ。", "Thank you! Please carry the bottles to the school gym.", "ありがとう！ ペットボトルを がっこうの たいいくかんへ はこんで ちょうだい。"],
-      ["Hello! How can we help? We can carry water.", "こんにちは！ なにを てつだえば いい？ みずを はこべるよ。", "Oh, thank you! Please take the bottles to the school gym.", "まあ、ありがとう！ ペットボトルを がっこうの たいいくかんへ もって いって ちょうだい。"],
+      ["How can we help? We can carry water.", "なにを てつだえる？ みずを はこべるよ。", "Thank you! Please carry the bottles to the school gym.", "ありがとう！ ペットボトルを がっこうの たいいくかんへ はこんで ちょうだい。"],
+      ["Hello! How can we help? We can carry water.", "こんにちは！ なにを てつだえる？ みずを はこべるよ。", "Oh, thank you! Please take the bottles to the school gym.", "まあ、ありがとう！ ペットボトルを がっこうの たいいくかんへ もって いって ちょうだい。"],
     ]),
     T("Wonderful! All the bottles are in the gym now. Do you want another job?", "すばらしい！ ペットボトルは ぜんぶ たいいくかんに とどいたわ。ほかの しごとも する？", [
       ["Yes! What can I do?", "うん！ わたしは なにが できる？", "Let's see. The blankets need folding.", "そうねえ。もうふを たたまないと いけないの。"],

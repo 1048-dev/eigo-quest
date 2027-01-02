@@ -8687,7 +8687,7 @@
           {
             "speaker": "Riko",
             "en": "Can you tell me more?",
-            "ja": "もっと くわしく おしえて？"
+            "ja": "もっと くわしく おしえて くれる？"
           },
           {
             "speaker": "Ms. Emma",
@@ -8733,7 +8733,7 @@
                 },
                 {
                   "en": "A tiny door? Can you tell me more?",
-                  "ja": "ちいさな ドア？ もっと おしえて くれる？",
+                  "ja": "ちいさな ドア？ もっと くわしく おしえて くれる？",
                   "reply": {
                     "en": "Sure! The door had a golden handle!",
                     "ja": "いいよ！ ドアには きんいろの とってが ついてたんだ！"
@@ -8749,7 +8749,7 @@
               "answers": [
                 {
                   "en": "Can you tell me more?",
-                  "ja": "もっと おしえて くれる？",
+                  "ja": "もっと くわしく おしえて くれる？",
                   "reply": {
                     "en": "A cat was waiting by the door!",
                     "ja": "ドアの そばで ネコが まって いたんだ！"
@@ -8797,7 +8797,7 @@
               "answers": [
                 {
                   "en": "Can you tell me more?",
-                  "ja": "もっと おしえて くれる？",
+                  "ja": "もっと くわしく おしえて くれる？",
                   "reply": {
                     "en": "The books were flying like birds!",
                     "ja": "ほんが とりみたいに とんで いたんだ！"
@@ -8881,7 +8881,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Ask for more of a story. What happened next? Can you tell me more? And then?",
-            "subtitleJa": "きょうの ゴール。おはなしの つづきを ききだそう。「それから どう なったの？」「もっと くわしく おしえて？」「それで？」",
+            "subtitleJa": "きょうの ゴール。おはなしの つづきを ききだそう。「それから どう なったの？」「もっと くわしく おしえて くれる？」「それで？」",
             "subtitleEn": "Today's goal. Ask for more of a story. What happened next? Can you tell me more? And then?",
             "gesture": "point",
             "slide": {
@@ -8979,7 +8979,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko leans in. Can you tell me more? I say, The door was very small, and a cat was waiting there. Haru asks, And then? I say, He opened it very slowly. But that's all for today! Oh, no!",
-            "subtitleJa": "リコちゃんが のりだす。「もっと くわしく おしえて？」 わたし「ドアは とても ちいさくて、ねこが そこで まって いたの。」 ハルくん「それで？」 わたし「とても ゆっくり あけたの。でも きょうは ここまで！」 えー！",
+            "subtitleJa": "リコちゃんが のりだす。「もっと くわしく おしえて くれる？」 わたし「ドアは とても ちいさくて、ねこが そこで まって いたの。」 ハルくん「それで？」 わたし「とても ゆっくり あけたの。でも きょうは ここまで！」 えー！",
             "subtitleEn": "Riko leans in. Can you tell me more? I say, The door was very small, and a cat was waiting there. Haru asks, And then? I say, He opened it very slowly. But that's all for today! Oh, no!",
             "gesture": "open_hands",
             "slide": {
@@ -9138,7 +9138,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "And then? He opened it very slowly.",
-            "subtitleJa": "「それで？」「とても ゆっくり あけたんだ。」",
+            "subtitleJa": "「それで？ ― とても ゆっくり あけたんだ。」",
             "subtitleEn": "And then? He opened it very slowly.",
             "gesture": "nod",
             "slide": {
@@ -12632,20 +12632,20 @@
             {
               "partner": {
                 "en": "And how did she feel later?",
-                "ja": "じゃあ、その あとは どんな きもち だった？"
+                "ja": "じゃあ、あとで どんな きもちに なった？"
               },
               "answers": [
                 {
                   "en": "Later, she felt happy.",
-                  "ja": "その あと、うれしく なったの。",
+                  "ja": "あとで、しあわせに なったの。",
                   "reply": {
                     "en": "Happy! I'll draw a big smile!",
-                    "ja": "うれしい！ おおきな えがおを かくね！"
+                    "ja": "しあわせ！ おおきな えがおを かくね！"
                   }
                 },
                 {
                   "en": "Later, she felt safe and warm.",
-                  "ja": "その あと、あんしんして あたたかく なったの。",
+                  "ja": "あとで、あんしんして あたたかく なったの。",
                   "reply": {
                     "en": "Safe and warm! Nice!",
                     "ja": "あんしんして あたたかい！ いいね！"
@@ -12704,12 +12704,12 @@
             {
               "partner": {
                 "en": "And at the end?",
-                "ja": "それで、さいごは？"
+                "ja": "それで、おわりには？"
               },
               "answers": [
                 {
                   "en": "At the end, he felt happy!",
-                  "ja": "さいごは、うれしく なったの！",
+                  "ja": "おわりには、しあわせに なったの！",
                   "reply": {
                     "en": "Yes! He had a friend!",
                     "ja": "そう！ ともだちが できたもんね！"
@@ -12833,7 +12833,7 @@
             "kind": "words",
             "lang": "en",
             "say": "At first. At the start. At first, I was nervous. Then I was fine. At first!",
-            "subtitleJa": "at first。さいしょは。さいしょは どきどきした。そのあと へいきに なった。at first！",
+            "subtitleJa": "at first。はじめは。はじめは どきどきした。そのあと へいきに なった。at first！",
             "subtitleEn": "At first. At the start. At first, I was nervous. Then I was fine. At first!",
             "gesture": "nod",
             "slide": {

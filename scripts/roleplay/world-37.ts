@@ -231,8 +231,8 @@ export const WORLD_37: LessonRolePlay[] = [
 
   L(1090, "riko", [
     T("Let's pretend I'm Nib. Welcome to the Story Lab! Would you like to read first?", "わたしは ニブって ことに しよう。ストーリー・ラボへ ようこそ！ さいしょに よんで みる？", [
-      ["Sure. The forest was so quiet that she could hear her heartbeat.", "うん。もりは とても しずかで、じぶんの しんぞうの おとが きこえる ほど だった。", "Wow! I can almost hear it, too.", "わあ！ わたしにも きこえそう。"],
-      ["Yes! The forest was so quiet that she could hear her heartbeat. Thump, thump!", "うん！ もりは とても しずかで、じぶんの しんぞうの おとが きこえる ほど だった。ドキン、ドキン！", "Ooh, I got goosebumps!", "わあ、とりはだが たった！"],
+      ["Sure. The forest was so quiet that she could hear her heartbeat.", "うん。もりは とても しずかで、かのじょは じぶんの しんぞうの おとが きこえた。", "Wow! I can almost hear it, too.", "わあ！ わたしにも きこえそう。"],
+      ["Yes! The forest was so quiet that she could hear her heartbeat. Thump, thump!", "うん！ もりは とても しずかで、かのじょは じぶんの しんぞうの おとが きこえた。ドキン、ドキン！", "Ooh, I got goosebumps!", "わあ、とりはだが たった！"],
     ]),
     T("What a great sentence! What did you use in your paragraph?", "すてきな ぶん！ きみの ぶんしょうでは なにを つかったの？", [
       ["I used a simile and a sound word.", "たとえと おとの ことばを つかったよ。", "Smart! Those make a paragraph come alive.", "かしこい！ それで ぶんしょうが いきいき するのね。"],

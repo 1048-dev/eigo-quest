@@ -36,7 +36,7 @@ export const OPS_GRADE3 = [
   [522,"teacher.segments.19.slide.items",null,["I'm not as fast as a horse."]],
   [531,"teacher.segments.18.say",null,"It's B! A kangaroo can jump higher than a car. Don't forget the E R. You've got super brains, too!"],
   [531,"teacher.segments.18.subtitleEn",null,"It's B! A kangaroo can jump higher than a car. Don't forget the E R. You've got super brains, too!"],
-  [531,"teacher.segments.18.subtitleJa",null,"こたえは B！「カンガルーは 車より 高く とべる。」 er を わすれずに。あたまの スーパーパワーも ばっちり！"],
+  [531,"teacher.segments.18.subtitleJa",null,"こたえは B！「カンガルーは くるまより たかく とべる。」 er を わすれずに。あたまの スーパーパワーも ばっちり！"],
   [531,"teacher.segments.18.slide.items",null,["A kangaroo can jump higher than a car."]],
   [541,"teacher.segments.19.say",null,"It's B! This machine makes toys. One machine, so makes with an S. Tick, tock, perfect!"],
   [541,"teacher.segments.19.subtitleEn",null,"It's B! This machine makes toys. One machine, so makes with an S. Tick, tock, perfect!"],
