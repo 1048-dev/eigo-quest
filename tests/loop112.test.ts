@@ -31,7 +31,7 @@ describe("ループ 112: ロールプレイと おはなしの くいちがい",
     expect(rp(92)).toContain("S は sun の S");
     expect(rp(207)).toContain("えを かくのが とくい");
     expect(rp(410)).toContain("こひつじの クッキー");
-    expect(rp(811)).toContain("しろい つるの イリス");
+    expect(rp(811)).toContain("しろい ツルの イリス");
     expect(rp(887)).toContain("It's different for every family.");
     expect(rp(962)).toContain("はくぶつかんに きて くれて");
     expect(conv(193).scene).toBe("Comparing schedules online");
