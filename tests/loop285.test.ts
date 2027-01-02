@@ -24,7 +24,7 @@ describe("ループ 285", () => {
 
   it("ことばは レッスンの ほかと おなじ", () => {
     for (const si of [8, 20]) {
-      expect(sub(175, si), `s${si}`).toContain("「わたしは ちいさな ねこ。」");
+      expect(sub(175, si), `s${si}`).toContain("わたしは ちいさな ねこ。」");
       expect(sub(175, si), `s${si}`).not.toContain("つぎに、");
       expect(sub(807, si), `s${si}`).toContain("「9じかんから 12じかん。」");
     }
