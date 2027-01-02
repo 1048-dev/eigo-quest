@@ -1283,7 +1283,7 @@
               "answers": [
                 {
                   "en": "That's nice!",
-                  "ja": "すてきだね！",
+                  "ja": "いいね！",
                   "reply": {
                     "en": "Thank you! It's a cat.",
                     "ja": "ありがとう！ ねこだよ。"
@@ -1291,7 +1291,7 @@
                 },
                 {
                   "en": "Wow! That's nice!",
-                  "ja": "わあ！ すてきだね！",
+                  "ja": "わあ！ いいね！",
                   "reply": {
                     "en": "Thanks! I like cats.",
                     "ja": "ありがとう！ ねこが すきなの。"
@@ -1687,7 +1687,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "こたえは swimming！ I like swimming. と いえるね。That's nice!",
-            "subtitleJa": "こたえは「およぐこと（swimming）」。いいね！",
+            "subtitleJa": "こたえは「およぐこと（swimming）」。I like swimming.（およぐのが すき）と いえるね。いいね！",
             "subtitleEn": "swimming! I like swimming. That's nice!",
             "gesture": "clap",
             "slide": {

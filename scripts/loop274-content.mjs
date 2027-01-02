@@ -18,8 +18,8 @@ export const FILE_OPS = [];
 /** [lesson, path, from, to] */
 export const OPS = [
   [318, "teacher.segments.5.subtitleJa", "にじを かこう！ art club！", "にじを かこう！ art club は「びじゅつぶ」。art club！"],
-  [869, "teacher.segments.1.subtitleJa", "さきに としょかんへ 行った", "さきに としょしつへ 行った"],
-  [869, "teacher.segments.20.subtitleJa", "さきに としょかんへ 行った", "さきに としょしつへ 行った"],
+  [869, "teacher.segments.1.subtitleJa", "さきに としょかんへ 行った", "さいしょに としょしつに いった"],
+  [869, "teacher.segments.20.subtitleJa", "さきに としょかんへ 行った", "さいしょに としょしつに いった"],
 ];
 
 function main() {

@@ -22,7 +22,7 @@ export const OPS = [
   [53, "teacher.segments.17.subtitleJa", "あんぜん たいしょう！", "あんぜん ばっちり！"],
   [249, "teacher.segments.8.subtitleJa", "たとえば「いつも ピアノを れんしゅう する。」", "たとえば「たいてい ピアノの れんしゅうを する。」"],
   [675, "teacher.segments.20.subtitleJa", "さいごに「ボールを おとすと、おちるよ。」", "さいごに「ボールを はなすと、おちるよ。」"],
-  [855, "teacher.segments.20.subtitleJa", "きょうの 文「きょうの テーマは えんそく。", "きょうの 文「きょうの ぎだいは えんそく。"],
+  [855, "teacher.segments.20.subtitleJa", "きょうの 文「きょうの テーマは えんそく。", "きょうの 文「きょうの ぎだいは えんそく"],
 ];
 
 function main() {

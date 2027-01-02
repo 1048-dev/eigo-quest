@@ -367,8 +367,8 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Because my friends want to go, too.", "ともだちも いきたがってる から。", "Going with friends is the best!", "ともだちと いくのが いちばん！"],
     ]),
     T("Now you can be the chair! How do you start the meeting?", "こんどは きみが しかいだよ！ かいぎを どう はじめる？", [
-      ["Today's topic is our school trip. What do you think?", "きょうの テーマは えんそくです。みなさんは どう おもいますか？", "Nice start! Hands are going up.", "いい はじまり！ てが あがって きたよ。"],
-      ["Hello, everyone! Today's topic is our school trip. What do you think?", "みなさん、こんにちは！ きょうの テーマは えんそくです。どう おもいますか？", "What a friendly start!", "すごく やさしい はじまりかた！"],
+      ["Today's topic is our school trip. What do you think?", "きょうの ぎだいは えんそくです。みなさんは どう おもいますか？", "Nice start! Hands are going up.", "いい はじまり！ てが あがって きたよ。"],
+      ["Hello, everyone! Today's topic is our school trip. What do you think?", "みなさん、こんにちは！ きょうの ぎだいは えんそくです。どう おもいますか？", "What a friendly start!", "すごく やさしい はじまりかた！"],
     ]),
     T("Many people want to talk. Who should talk next?", "はなしたい ひとが たくさん いるよ。つぎは だれに する？", [
       ["Let's hear from Kiko.", "キコの いけんを きこう。", "Oh, me? OK, I'll be myself for a minute! I like the science museum.", "えっ、わたし？ よし、ちょっとだけ もとの わたしに もどるね！ わたしは かがくかんが いいな。"],
@@ -714,7 +714,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Yes! It's next to the front door.", "うん！ げんかんの となりだよ。", "Right! It's easy to find.", "そうだね！ すぐ みつかるね。"],
     ]),
     T("OK! Books first, then tea in the galley, then the lamp room!", "よし！ まず ほん、それから ギャレーで おちゃ、さいごに ランプの へや！", [
-      ["So you mean we should visit the library first?", "つまり、としょしつを さいしょに たずねるって こと？", "Yes, that's right! Your idea was great.", "そう、そのとおり！ きみの アイデアは すてき だったよ。"],
+      ["So you mean we should visit the library first?", "つまり、さいしょに としょしつに いった ほうが いいって こと？", "Yes, that's right! Your idea was great.", "そう、そのとおり！ きみの アイデアは すてき だったよ。"],
       ["So you mean the lamp room is last?", "つまり、ランプの へやは さいご なの？", "Yes! The best view comes last.", "そう！ いちばんの ながめは さいごに ね。"],
     ]),
     T("Here we are in the library! What do you want to see?", "としょしつに ついたよ！ なにが みたい？", [

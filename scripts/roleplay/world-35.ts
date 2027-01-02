@@ -258,7 +258,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["I think the right to 〇〇 is the most important.", "〇〇 けんりが いちばん たいせつだと おもう。", "Thank you for sharing your idea!", "かんがえを おしえて くれて ありがとう！"],
     ]),
     T("The poster also talks about responsibilities. Can you ask me about that word?", "ポスターには「やくわり」の ことも かいて あるの。その ことばに ついて きいて くれる？", [
-      ["Sure. What do you mean by responsibilities?", "うん。やくわりって どういう いみ？", "They're things we should do. For example, helping at home.", "しなければ ならない こと だよ。たとえば、いえの おてつだい。"],
+      ["Sure. What do you mean by responsibilities?", "うん。やくわりって どういう いみ？", "They're things we should do. For example, helping at home.", "するべき こと だよ。たとえば、いえの おてつだい。"],
       ["Sure. What are responsibilities?", "うん。やくわりって なに？", "Good question! They're things we should do for others.", "いい しつもん！ ほかの ひとの ために するべき こと だよ。"],
     ]),
     T("Now let's switch! You're Olive, and I'm a new member. What do you mean by responsibilities?", "こんどは こうたい！ きみが オリーブで、わたしが あたらしい メンバー。やくわりって どういう いみ？", [

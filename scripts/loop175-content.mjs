@@ -62,7 +62,7 @@ export const OPS = [
   ja(1157, 18, "こたえは A！ もし みんなが ～ したら、～ できる。", "こたえは A！「もし みんなが 電気を けしたら、エネルギーを せつやく できる。」 "),
   // 3. 6年の こたえ: 先生が こたえの 文を いう ＋ 黒板を こたえに（声 あり）
   ...sayEn(1053, 19, "It's B! Sorry, Birimo", "It's B! The reason why it's dark is that sunlight can't reach this deep. Sorry, Birimo"),
-  ja(1053, 19, "こたえは B！ ごめんね", "こたえは B！ くらいのは、日の ひかりが ここまで とどかない から。ごめんね"),
+  ja(1053, 19, "こたえは B！ ごめんね", "こたえは B！ くらい りゆうは、日の ひかりが こんなに ふかくまで とどかない から。ごめんね"),
   ...sayEn(1043, 19, "It's B! We can disagree", "It's B! I see your point, but I think differently. We can disagree"),
   ja(1043, 19, "こたえは B！ いけんが", "こたえは B！「いいたい ことは わかるけど、わたしは こう おもう。」 いけんが"),
   B(1043, 19, ["I see your point, but I think differently."]),

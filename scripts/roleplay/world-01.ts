@@ -414,8 +414,8 @@ export const WORLD_01: LessonRolePlay[] = [
       ["It's a circle!", "まる だよ！", "Wow! A big circle!", "わあ！ おおきな まる！"],
     ]),
     T("The card is ready! Who is it for?", "カードが できた！ だれに あげる？", [
-      ["This is for you.", "これ、きみに あげる。", "For me? Thank you!", "わたしに？ ありがとう！"],
-      ["This is for you, Kiko!", "キコに あげる！", "Wow! Thank you so much!", "わあ！ ほんとうに ありがとう！"],
+      ["This is for you.", "これ、どうぞ。", "For me? Thank you!", "わたしに？ ありがとう！"],
+      ["This is for you, Kiko!", "キコ、これ どうぞ！", "Wow! Thank you so much!", "わあ！ ほんとうに ありがとう！"],
     ]),
     T("I made a card for you, too! Here you are.", "わたしも きみに カードを つくったよ！ はい、どうぞ。", [
       ["Thank you!", "ありがとう！", "You're welcome!", "どういたしまして！"],

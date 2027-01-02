@@ -48,8 +48,8 @@ export const WORLD_02: LessonRolePlay[] = [
 
   L(33, "riko", [
     T("I like drawing! Look at my picture!", "わたし、えを かくのが すき！ わたしの え、みて！", [
-      ["That's nice!", "すてきだね！", "Thank you! It's a cat.", "ありがとう！ ねこだよ。"],
-      ["Wow! That's nice!", "わあ！ すてきだね！", "Thanks! I like cats.", "ありがとう！ ねこが すきなの。"],
+      ["That's nice!", "いいね！", "Thank you! It's a cat.", "ありがとう！ ねこだよ。"],
+      ["Wow! That's nice!", "わあ！ いいね！", "Thanks! I like cats.", "ありがとう！ ねこが すきなの。"],
     ]),
     T("What do you like?", "きみは なにが すき？", [
       ["I like singing.", "うたうのが すき。", "Oh, sing for me!", "わあ、うたって みせて！"],
