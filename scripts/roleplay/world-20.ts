@@ -693,7 +693,7 @@ export const WORLD_20: LessonRolePlay[] = [
       ["Ready! Speak slowly and smile!", "いいよ！ ゆっくり はなして、にっこりね！", "Hello, everyone. Welcome to our show!", "みなさん、こんにちは。わたしたちの ショーへ ようこそ！"],
       ["Yes! You can do it!", "うん！ きみなら できるよ！", "Thanks! Here I go!", "ありがとう！ いくよ！"],
     ]),
-  ], ["Thank you! I'm ready for the show now!", "ありがとう！ これで はっぴょうかいの じゅんび ばっちり！"]),
+  ], ["Thank you! I'm ready for the show now!", "ありがとう！ これで ショーの じゅんび ばっちり！"]),
 
   L(599, "kiko", [
     T("The costumes are ready. The lanterns are ready, too! How do you feel?", "いしょうは できた。ランタンも できた！ どんな きもち？", [

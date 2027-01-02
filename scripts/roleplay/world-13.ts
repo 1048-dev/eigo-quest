@@ -280,7 +280,7 @@ export const WORLD_13: LessonRolePlay[] = [
   L(372, "riko", [
     T("Let's pretend. I'm a student here. I sometimes forget my hat!", "ごっこあそびを しよう。わたしは この がっこうの せいと。ときどき ぼうしを わすれちゃうの！", [
       ["Really? Me too!", "ほんとう？ わたしも！", "Ha ha! We're the same!", "あはは！ おなじだね！"],
-      ["Oh no! I never forget my hat.", "あらら！ わたしは ぼうしを わすれないよ。", "Wow! You're so careful!", "わあ！ しっかり してるね！"],
+      ["Oh no! I never forget my hat.", "あらら！ わたしは ぼうしを ぜったい わすれないよ。", "Wow! You're so careful!", "わあ！ しっかり してるね！"],
     ]),
     T("What do you sometimes forget?", "きみは ときどき なにを わすれる？", [
       ["I sometimes forget my water bottle.", "ときどき すいとうを わすれるよ。", "Oh no! You get thirsty!", "たいへん！ のどが かわいちゃう！"],
@@ -291,13 +291,13 @@ export const WORLD_13: LessonRolePlay[] = [
       ["I never forget my school bag.", "ランドセルは ぜったい わすれないよ。", "Good! You need it!", "いいね！ ひつようだもんね！"],
       ["I never forget my lunch.", "おべんとうは ぜったい わすれないよ。", "Ha ha! Food is important!", "あはは！ たべものは だいじ！"],
     ]),
-    T("I never eat breakfast in bed. Do you?", "わたしは ベッドで あさごはんを たべないの。きみは？", [
-      ["No! I never eat in bed.", "ううん！ ベッドでは たべないよ。", "Me neither! Crumbs everywhere!", "わたしも！ パンくずだらけに なるもんね！"],
+    T("I never eat breakfast in bed. Do you?", "わたしは ベッドで あさごはんを ぜったい たべないの。きみは？", [
+      ["No! I never eat in bed.", "ううん！ ベッドでは ぜったい たべないよ。", "Me neither! Crumbs everywhere!", "わたしも！ パンくずだらけに なるもんね！"],
       ["Yes! I sometimes do it on Sundays.", "うん！ にちようびに ときどき するよ。", "Wow, lucky you!", "わあ、いいなあ！"],
     ]),
     T("Birimo often hurries in the morning. Do you hurry, too?", "ビリモは あさ よく いそいでるの。きみも いそぐ？", [
       ["Yes! I sometimes wake up late.", "うん！ ときどき ねぼうするよ。", "Hurry, hurry! Ha ha!", "いそげ、いそげ！ あはは！"],
-      ["No. I never wake up late.", "ううん。ねぼうは しないよ。", "Wow! You're an early bird!", "わあ！ はやおきさんだね！"],
+      ["No. I never wake up late.", "ううん。ねぼうは ぜったい しないよ。", "Wow! You're an early bird!", "わあ！ はやおきさんだね！"],
     ]),
   ], ["Let's all remember our hats!", "みんな、ぼうしを わすれないようにね！"]),
 

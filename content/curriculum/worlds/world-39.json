@@ -855,7 +855,7 @@
               "answers": [
                 {
                   "en": "Yes. About one third of food is wasted.",
-                  "ja": "うん。たべものの およそ 3ぶんの 1が むだに なって いるんだよ。",
+                  "ja": "うん。たべものの やく 3ぶんの 1が むだに なって いるんだよ。",
                   "reply": {
                     "en": "That's right. That's so much food!",
                     "ja": "そのとおり。すごい りょうよね！"
@@ -866,7 +866,7 @@
                   "ja": "ううん。たくさん なの？",
                   "reply": {
                     "en": "Yes. About one third of all food is wasted!",
-                    "ja": "そうなの。たべもの ぜんたいの およそ 3ぶんの 1が むだに なって いるのよ！"
+                    "ja": "そうなの。たべもの ぜんたいの やく 3ぶんの 1が むだに なって いるのよ！"
                   }
                 }
               ]
@@ -879,7 +879,7 @@
               "answers": [
                 {
                   "en": "No. Can I have a smaller serving, please?",
-                  "ja": "ううん。もっと すくなめに して もらえますか？",
+                  "ja": "ううん。すこし へらして もらえますか？",
                   "reply": {
                     "en": "Of course! Here's a smaller plate.",
                     "ja": "もちろん！ はい、すくなめの おさらよ。"
@@ -922,12 +922,12 @@
             {
               "partner": {
                 "en": "Now let's switch! You're the lunch helper, and I'm a kid in line. Can I have a smaller serving, please?",
-                "ja": "こんどは こうたい！ きみが きゅうしょくの かかりで、わたしが ならんで いる こ。すくなめに して もらえますか？"
+                "ja": "こんどは こうたい！ きみが きゅうしょくの かかりで、わたしが ならんで いる こ。すこし へらして もらえますか？"
               },
               "answers": [
                 {
                   "en": "Sure. You can come back for more.",
-                  "ja": "いいよ。おかわりに また きてね。",
+                  "ja": "いいよ。おかわり しに きてね。",
                   "reply": {
                     "en": "Thanks! I'll finish every bite.",
                     "ja": "ありがとう！ ひとくちも のこさないね。"
@@ -951,7 +951,7 @@
               "answers": [
                 {
                   "en": "What can we do with leftovers?",
-                  "ja": "のこりものは どう したら いい？",
+                  "ja": "のこりもので なにが できる？",
                   "reply": {
                     "en": "Good question! Let's think together.",
                     "ja": "いい しつもん！ いっしょに かんがえよう。"
@@ -994,7 +994,7 @@
           ],
           "closing": {
             "en": "About one third of food is wasted, but we can help. Let's start at home and at school!",
-            "ja": "たべものの およそ 3ぶんの 1が むだに なって いるけど、わたしたちにも できる ことが ある。いえと がっこうから はじめよう！"
+            "ja": "たべものの やく 3ぶんの 1が むだに なって いるけど、わたしたちにも できる ことが ある。いえと がっこうから はじめよう！"
           }
         }
       },

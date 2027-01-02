@@ -41,30 +41,30 @@ export const WORLD_39: LessonRolePlay[] = [
 
   L(1142, "riko", [
     T("Let's pretend I'm Sam. Look at this buffet lunch! People leave so much food on their plates. Do you know how much food is wasted?", "わたしは サムって ことに しよう。この バイキングの ランチを みて！ みんな おさらに たくさん のこして いるの。どのくらいの たべものが すてられて いるか しってる？", [
-      ["Yes. About one third of food is wasted.", "うん。たべものの およそ 3ぶんの 1が むだに なって いるんだよ。", "That's right. That's so much food!", "そのとおり。すごい りょうよね！"],
-      ["No. Is it a lot?", "ううん。たくさん なの？", "Yes. About one third of all food is wasted!", "そうなの。たべもの ぜんたいの およそ 3ぶんの 1が むだに なって いるのよ！"],
+      ["Yes. About one third of food is wasted.", "うん。たべものの やく 3ぶんの 1が むだに なって いるんだよ。", "That's right. That's so much food!", "そのとおり。すごい りょうよね！"],
+      ["No. Is it a lot?", "ううん。たくさん なの？", "Yes. About one third of all food is wasted!", "そうなの。たべもの ぜんたいの やく 3ぶんの 1が むだに なって いるのよ！"],
     ]),
     T("Let's try to waste less today. I'm the lunch helper. Here are your noodles. This plate is really full. Is this OK for you?", "きょうは むだを へらして みよう。わたしは きゅうしょくの かかり。はい、めんよ。この おさら、すごく もりもり なの。これで いい？", [
-      ["No. Can I have a smaller serving, please?", "ううん。もっと すくなめに して もらえますか？", "Of course! Here's a smaller plate.", "もちろん！ はい、すくなめの おさらよ。"],
+      ["No. Can I have a smaller serving, please?", "ううん。すこし へらして もらえますか？", "Of course! Here's a smaller plate.", "もちろん！ はい、すくなめの おさらよ。"],
       ["Yes, thank you! I'm really hungry today.", "うん、ありがとう！ きょうは すごく おなかが すいて いるの。", "OK! But next time, try a smaller serving.", "わかった！ でも つぎは すくなめも ためして みてね。"],
     ]),
     T("Why is a smaller serving a good idea?", "どうして すくなめに するのは いい かんがえ なの？", [
       ["Because I can finish it all.", "ぜんぶ たべきれる から。", "Right! Then nothing goes to waste.", "そうね！ そう すれば なにも むだに ならないわ。"],
       ["Because I can get more later if I'm still hungry.", "まだ おなかが すいて いたら、あとで おかわり できる から。", "Exactly! Seconds are always OK.", "そのとおり！ おかわりは いつでも だいじょうぶ。"],
     ]),
-    T("Now let's switch! You're the lunch helper, and I'm a kid in line. Can I have a smaller serving, please?", "こんどは こうたい！ きみが きゅうしょくの かかりで、わたしが ならんで いる こ。すくなめに して もらえますか？", [
-      ["Sure. You can come back for more.", "いいよ。おかわりに また きてね。", "Thanks! I'll finish every bite.", "ありがとう！ ひとくちも のこさないね。"],
+    T("Now let's switch! You're the lunch helper, and I'm a kid in line. Can I have a smaller serving, please?", "こんどは こうたい！ きみが きゅうしょくの かかりで、わたしが ならんで いる こ。すこし へらして もらえますか？", [
+      ["Sure. You can come back for more.", "いいよ。おかわり しに きてね。", "Thanks! I'll finish every bite.", "ありがとう！ ひとくちも のこさないね。"],
       ["Of course! Here you go. Enjoy your lunch.", "もちろん！ はい どうぞ。ランチを たのしんでね。", "Thanks! This is just right for me.", "ありがとう！ わたしに ちょうど いい りょうだわ。"],
     ]),
     T("Let's switch back! I'm Sam again. Look, there's still some rice left in the pot. Ask me a question about it!", "また こうたい！ わたしは また サム。みて、おなべに まだ ごはんが のこって いるわ。それに ついて しつもん して みて！", [
-      ["What can we do with leftovers?", "のこりものは どう したら いい？", "Good question! Let's think together.", "いい しつもん！ いっしょに かんがえよう。"],
+      ["What can we do with leftovers?", "のこりもので なにが できる？", "Good question! Let's think together.", "いい しつもん！ いっしょに かんがえよう。"],
       ["Can we eat the rice tomorrow?", "その ごはん、あした たべられる？", "Yes, we can! But plain rice is a little boring.", "ええ、たべられるわ！ でも しろい ごはん だけだと ちょっと あきちゃう。"],
     ]),
     T("What can we cook with leftover rice?", "のこった ごはんで なにが つくれる？", [
       ["We can make fried rice!", "チャーハンが つくれるよ！", "Yum! My grandma makes it all the time.", "おいしそう！ わたしの おばあちゃんも よく つくるの。"],
       ["We can make rice balls for lunch!", "おべんとうに おにぎりが つくれるよ！", "Great idea! Rice balls are easy to carry.", "いい かんがえ！ おにぎりは もちはこびやすいものね。"],
     ]),
-  ], ["About one third of food is wasted, but we can help. Let's start at home and at school!", "たべものの およそ 3ぶんの 1が むだに なって いるけど、わたしたちにも できる ことが ある。いえと がっこうから はじめよう！"]),
+  ], ["About one third of food is wasted, but we can help. Let's start at home and at school!", "たべものの やく 3ぶんの 1が むだに なって いるけど、わたしたちにも できる ことが ある。いえと がっこうから はじめよう！"]),
 
   L(1143, "kiko", [
     T("Let's pretend I'm Amina. This is a photo of my town. When my mom was a girl, she walked for water every morning. Ask me about it!", "わたしは アミナって ことに しよう。これは わたしの まちの しゃしん。おかあさんが こどもの ころ、まいあさ みずを くみに あるいて いたの。それに ついて きいて みて！", [

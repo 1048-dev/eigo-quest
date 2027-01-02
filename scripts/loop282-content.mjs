@@ -29,7 +29,7 @@ export const OPS = [
     "たとえば「ウミガメは うみに すんでいる。」"],
   // L881 s6: the voice appends Kiko's board line "Look at Mr. Shell. He's stopping again." - subtitle never translates it
   // (loop 265 skipped it as a "Mr." split scanner artifact; the real app reads it whole)
-  [881, "teacher.segments.6.subtitleJa", "ハルくん「なにが こまって いるの？ さかの せい？」", "ハルくん「なにが こまって いるの？ さかの せい？」 キコ「シェルさんを 見て。また とまって いるよ。」"],
+  [881, "teacher.segments.6.subtitleJa", "ハルくん「なにが こまって いるの？ さかの せい？」", "ハルくん「なにが こまって いるの？ さかの せい？」 キコちゃん「シェルさんを 見て。また とまって いるよ。」"],
   // L881 s21: today's sentences say にもつ / さがそう, the rest of the lesson says ふくろ / 見つけよう (owner: loop267)
   [881, "teacher.segments.21.subtitleJa", "さかが きゅうで、にもつが おもいんだ。", "さかが きゅうで、ふくろが おもいんだ。"],
   [881, "teacher.segments.21.subtitleJa", "「たすける ほうほうを さがそう。」", "「たすける ほうほうを 見つけよう。」"],

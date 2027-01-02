@@ -132,7 +132,7 @@ export const WORLD_25: LessonRolePlay[] = [
 
   L(726, "riko", [
     T("Listen! Flap, flap, flap. Do you hear that?", "きいて！ パタ、パタ、パタ。きこえる？", [
-      ["Yes! What's that sound?", "うん！ あれは なんの おと？", "I don't know. It's coming from up there.", "わからない。うえの ほうから きこえるよ。"],
+      ["Yes! What's that sound?", "うん！ あの おとは なに？", "I don't know. It's coming from up there.", "わからない。うえの ほうから きこえるよ。"],
       ["Yes! It's coming from up there.", "うん！ うえの ほうから きこえる。", "Up there? Let's listen again.", "うえの ほう？ もう いちど きいて みよう。"],
     ]),
     T("Flap, flap, flap. What do you think it is?", "パタ、パタ、パタ。なんだと おもう？", [
@@ -147,7 +147,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["I'm not sure. It might be the wind.", "よく わからない。かぜ かもしれない。", "The wind? Maybe! It's coming from the tunnel.", "かぜ？ そうかも！ トンネルから きこえるね。"],
       ["It might be a river.", "かわ かもしれない。", "A river? Maybe! It's coming from the tunnel.", "かわ？ そうかも！ トンネルから きこえるね。"],
     ]),
-    T("One more! Drip, drip, drip. What's that sound? Guess!", "もう 1つ！ ポタ、ポタ、ポタ。あれは なんの おと？ あてて みて！", [
+    T("One more! Drip, drip, drip. What's that sound? Guess!", "もう 1つ！ ポタ、ポタ、ポタ。あの おとは なに？ あてて みて！", [
       ["It might be water. It's dripping from the ceiling.", "みず かもしれない。てんじょうから たれてるんだ。", "I think so, too! Look, the rocks are wet.", "わたしも そう おもう！ みて、いわが ぬれてる。"],
       ["It might be rain. Maybe it's raining outside!", "あめ かもしれない。そとで あめが ふってるのかも！", "Maybe! Look, the rocks are wet.", "そうかも！ みて、いわが ぬれてる。"],
     ]),

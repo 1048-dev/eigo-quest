@@ -212,7 +212,7 @@ export const OPS_GRADE4 = [
   [792,"teacher.segments.19.slide.items",null,["I've done karate since I was seven."]],
   [793,"teacher.segments.19.say",null,"It's A! We've been friends for five years. Five years is how long, so for. Wonderful!"],
   [793,"teacher.segments.19.subtitleEn",null,"It's A! We've been friends for five years. Five years is how long, so for. Wonderful!"],
-  [793,"teacher.segments.19.subtitleJa",null,"こたえは A！「5年 ずっと ともだちだよ。」 5年は 長さ だから for を つかうよ。すばらしい！"],
+  [793,"teacher.segments.19.subtitleJa",null,"こたえは A！「5ねん ともだちなの。」 5ねんは ながさ だから for を つかうよ。すばらしい！"],
   [793,"teacher.segments.19.slide.items",null,["We've been friends for five years."]],
   [796,"teacher.segments.19.say",null,"It's A! You should drink more water. Small sips are best. You're a great helper!"],
   [796,"teacher.segments.19.subtitleEn",null,"It's A! You should drink more water. Small sips are best. You're a great helper!"],

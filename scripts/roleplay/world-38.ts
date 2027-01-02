@@ -396,7 +396,7 @@ export const WORLD_38: LessonRolePlay[] = [
 
   L(1126, "riko", [
     T("Let's pretend I'm your sleepy friend. Tomorrow we're climbing Heart Hill. I want to sleep late and go in the afternoon!", "わたしは ねぼすけの ともだちって ことに しよう。あしたは ハートの おかに のぼるのよね。わたしは ゆっくり ねて、ごごに いきたいな！", [
-      ["Wouldn't it be better if we left early?", "はやく でかけた ほうが よくない？", "Early? But I love sleeping!", "はやく？ でも ねるのが だいすき なのに！"],
+      ["Wouldn't it be better if we left early?", "はやく でた ほうが よくない？", "Early? But I love sleeping!", "はやく？ でも ねるのが だいすき なのに！"],
       ["But the afternoon will be too warm. Let's go in the morning!", "でも ごごは あたたかく なりすぎるよ。あさ いこう！", "The morning? But I love sleeping!", "あさ？ でも ねるのが だいすき なのに！"],
     ]),
     T("Why is the morning better?", "どうして あさの ほうが いいの？", [
@@ -407,16 +407,16 @@ export const WORLD_38: LessonRolePlay[] = [
       ["We can take pancakes and have a picnic on the hilltop!", "パンケーキを もって いって、おかの てっぺんで ピクニック できるよ！", "A pancake picnic? Now you're talking!", "パンケーキ ピクニック？ それ いいわね！"],
       ["Go to bed early tonight. I'll wake you up!", "こんやは はやく ねて。わたしが おこして あげる！", "You'll wake me up? That helps.", "おこして くれるの？ たすかるわ。"],
     ]),
-    T("OK, you've persuaded me! I'll set my alarm clock!", "わかった、まけたわ！ めざましどけいを セット するね！", [
+    T("OK, you've persuaded me! I'll set my alarm clock!", "わかった、きみの いう とおりに するね！ めざましどけいを セット するね！", [
       ["Yay! Thank you!", "やった！ ありがとう！", "You're welcome! I'll be ready at dawn.", "どういたしまして！ よあけまでに じゅんび して おくね。"],
       ["Great! You won't be sorry.", "よかった！ ぜったい こうかい しないよ。", "I hope so! See you at dawn.", "そう だと いいな！ よあけに あおう。"],
     ]),
-    T("Now let's switch! You're the sleepy one, and I'll persuade you. Wouldn't it be better if we left early?", "こんどは こうたい！ きみが ねぼすけで、わたしが せっとく する。はやく でかけた ほうが よくない？", [
+    T("Now let's switch! You're the sleepy one, and I'll persuade you. Wouldn't it be better if we left early?", "こんどは こうたい！ きみが ねぼすけで、わたしが せっとく する。はやく でた ほうが よくない？", [
       ["Why do you think so?", "どうして そう おもうの？", "Because we can watch the sunrise, and the air is cool!", "ひのでが みられて、くうきも すずしいから！"],
       ["No way! I want to sleep late!", "いやだ！ ゆっくり ねたい！", "But then we'll miss the sunrise!", "でも それだと ひのでを みのがしちゃう！"],
     ]),
     T("And we can have a pancake picnic on the hilltop. Please come!", "それに おかの てっぺんで パンケーキ ピクニックも できるよ。いっしょに いこう！", [
-      ["OK, you've persuaded me!", "わかった、まけたよ！", "Yay! Thank you! See you at half past four!", "やった！ ありがとう！ 4じはんに あおうね！"],
+      ["OK, you've persuaded me!", "わかった、きみの いう とおりに するよ！", "Yay! Thank you! See you at half past four!", "やった！ ありがとう！ 4じはんに あおうね！"],
       ["Pancakes? OK, I'll come!", "パンケーキ？ じゃあ いく！", "Ha ha! Pancakes work every time!", "あはは！ パンケーキは いつでも きくわね！"],
     ]),
   ], ["Let's switch back! I'm your sleepy friend again. Half past four, here I come!", "また こうたい！ わたしは また ねぼすけの ともだち。4じはんに ちゃんと いくからね！"]),
@@ -473,7 +473,7 @@ export const WORLD_38: LessonRolePlay[] = [
 
   L(1129, "haru", [
     T("Let's pretend I'm a village kid. Let's swim in the icy lake! Come on!", "ぼくは むらの こどもって ことに しよう。つめたい みずうみで およごうよ！ ほら！", [
-      ["Thanks for asking, but I'd rather not.", "さそって くれて ありがとう。でも えんりょ しとくね。", "Oh, OK. That's fine!", "そっか、わかった。いいよ！"],
+      ["Thanks for asking, but I'd rather not.", "さそって くれて ありがとう。でも えんりょ しておくね。", "Oh, OK. That's fine!", "そっか、わかった。いいよ！"],
       ["No, thank you. Maybe another time!", "ううん、やめとく。また こんどね！", "Oh, OK!", "そっか、わかった！"],
     ]),
     T("But I'm curious. Why not?", "でも きに なるな。どうして？", [

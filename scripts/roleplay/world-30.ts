@@ -82,7 +82,7 @@ export const WORLD_30: LessonRolePlay[] = [
 
   L(874, "riko", [
     T("Let's pretend I'm Nova. Beep! Look at that tall, shiny tower. It's the Sun Tower! What does the guidebook say about it?", "わたしが ノバの つもりね。ピッ！ あの たかくて ぴかぴかの タワーを みて。サンタワーよ！ ガイドブックには なんて かいて ある？", [
-      ["That building makes its own energy.", "あの ビルは じぶんで エネルギーを つくります。", "Yes! It doesn't need power from outside. Beep!", "そう！ そとから でんきを もらわなくて いいの。ピッ！"],
+      ["That building makes its own energy.", "あの ビルは じぶんで エネルギーを つくって いるんだ。", "Yes! It doesn't need power from outside. Beep!", "そう！ そとから でんきを もらわなくて いいの。ピッ！"],
       ["It makes its own energy! Wow!", "じぶんで エネルギーを つくるんだって！ すごい！", "Yes! It's a very smart building. Beep!", "そう！ とても かしこい ビル なの。ピッ！"],
     ]),
     T("How does it make energy? Look at the solar panels and the wind turbines!", "どう やって エネルギーを つくるの かな？ ソーラーパネルと ふうしゃを みて！", [
@@ -94,7 +94,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["How tall is this building?", "この ビルは どれくらい たかいの？", "It's one hundred meters tall! Beep!", "100メートル あるのよ！ ピッ！"],
     ]),
     T("Here's a quiz. The tower makes extra energy. What happens to it?", "クイズよ。タワーは エネルギーを たくさん つくるの。あまった ぶんは どう なる？", [
-      ["It goes to the houses.", "いえに おくられるよ。", "Right! It goes to three hundred homes today!", "せいかい！ きょうは 300けんの いえに おくられるの！"],
+      ["It goes to the houses.", "いえに いくんだよ。", "Right! It goes to three hundred homes today!", "せいかい！ きょうは 300けんの いえに おくられるの！"],
       ["It goes to the school!", "がっこうに おくられるよ！", "Good guess! But it goes to the houses. Three hundred homes today!", "いい よそう！ でも いえに おくられるの。きょうは 300けん！"],
     ]),
     T("What do you think about this building?", "この ビルを どう おもう？", [
@@ -272,8 +272,8 @@ export const WORLD_30: LessonRolePlay[] = [
       ["I think the bags are the problem because he walks fine without them.", "ふくろが ないと ふつうに あるけるから、ふくろが もんだいだと おもう。", "Good point! The bags are too heavy.", "いい ところに きが ついたね！ ふくろが おもすぎるんだ。"],
     ]),
     T("Let's think bigger. Many older people live on this hill. What's the big problem?", "もっと ひろく かんがえよう。この さかには おとしよりが たくさん すんで いるよ。おおきな もんだいは なに？", [
-      ["The problem is that older people can't carry heavy bags.", "もんだいは、おとしよりが おもい ふくろを はこべない ことだよ。", "Yes! That's a big problem for our city.", "そう！ まちに とって おおきな もんだい だね。"],
-      ["The problem is that the hill is too steep for them.", "もんだいは、さかが おとしよりには きゅう すぎる ことだよ。", "That's true. Walking up is hard for them.", "そうだね。のぼるのは たいへん だよね。"],
+      ["The problem is that older people can't carry heavy bags.", "こまって いるのは、おとしよりが おもい にもつを はこべない ことだよ。", "Yes! That's a big problem for our city.", "そう！ まちに とって おおきな もんだい だね。"],
+      ["The problem is that the hill is too steep for them.", "こまって いるのは、さかが おとしよりには きゅう すぎる ことだよ。", "That's true. Walking up is hard for them.", "そうだね。のぼるのは たいへん だよね。"],
     ]),
     T("Can you give me an example?", "れいを 1つ おしえて くれる？", [
       ["Sure! My grandma can't carry heavy rice bags.", "いいよ！ うちの おばあちゃんは おもい おこめの ふくろが はこべないの。", "Oh, that's hard for her.", "そうか、それは たいへん だね。"],

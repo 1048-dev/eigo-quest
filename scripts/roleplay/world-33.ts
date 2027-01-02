@@ -134,8 +134,8 @@ export const WORLD_33: LessonRolePlay[] = [
       ["Yes! I want to know. Why do earthquakes happen?", "うん！ しりたいな。じしんは どうして おきるの？", "Let's find out! Plates are pushing under the ground.", "しらべて みよう！ じめんの したで プレートが おしあって いるの。"],
     ]),
     T("Now let's switch! You're Dr. Mori, and I'm a visitor. Why do earthquakes happen?", "こんどは こうたい！ きみが モリ はかせで、わたしが おきゃくさん。じしんは どうして おきるの？", [
-      ["Because plates push against each other.", "プレートが おしあう からです。", "Plates push? Like this? Push, push!", "プレートが おしあうの？ こんな かんじ？ ぎゅっ、ぎゅっ！"],
-      ["Because plates push against each other. Then the rocks break and move suddenly.", "プレートが おしあう からです。それで いわが われて、きゅうに うごくんです。", "Suddenly? That sounds scary!", "きゅうに？ こわそう！"],
+      ["Because plates push against each other.", "プレートどうしが おしあう からです。", "Plates push? Like this? Push, push!", "プレートが おしあうの？ こんな かんじ？ ぎゅっ、ぎゅっ！"],
+      ["Because plates push against each other. Then the rocks break and move suddenly.", "プレートどうしが おしあう からです。それで いわが われて、きゅうに うごくんです。", "Suddenly? That sounds scary!", "きゅうに？ こわそう！"],
     ]),
     T("So, what is an earthquake?", "じゃあ、じしんって なに？", [
       ["An earthquake happens when the ground moves.", "じしんは じめんが うごく ときに おきるんです。", "When the ground moves! Now I understand.", "じめんが うごく とき！ これで わかった。"],
