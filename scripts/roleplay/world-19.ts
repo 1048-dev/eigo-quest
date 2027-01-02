@@ -715,16 +715,16 @@ export const WORLD_19: LessonRolePlay[] = [
       ["We made a music robot together!", "みんなで おんがく ロボットを つくったよ！", "A music robot! So cool!", "おんがく ロボット！ かっこいい！"],
     ]),
     T("What's it used for?", "なにに つかうの？", [
-      ["It's used for making people smile.", "みんなを えがおに するのに つかうよ。", "Making people smile! I love that!", "みんなを えがおに！ すてき！"],
-      ["It's used for painting rainbows.", "にじを かくのに つかうよ。", "Rainbows! How pretty!", "にじ！ きれい！"],
+      ["It's used for making people smile.", "ひとを えがおに する ために つかうよ。", "Making people smile! I love that!", "ひとを えがおに！ すてき！"],
+      ["It's used for painting rainbows.", "にじを かく ために つかうよ。", "Rainbows! How pretty!", "にじ！ きれい！"],
     ]),
     T("What parts does it have?", "どんな パーツが あるの？", [
       ["It has two long arms and a music box.", "ながい うでが 2ほんと、オルゴールが あるよ。", "Two arms! It can hug people!", "うでが 2ほん！ ひとを ぎゅっと できるね！"],
       ["It has a big paintbrush.", "おおきな ふでが あるよ。", "A paintbrush! Let's paint!", "ふで！ えを かこう！"],
     ]),
     T("How do you start it?", "どうやって うごかすの？", [
-      ["You can start it by turning this handle.", "この ハンドルを まわせば うごかせるよ。", "Turn... It's moving!", "まわして… うごいた！"],
-      ["You can start it by pushing this button.", "この ボタンを おせば うごかせるよ。", "Push... It's moving!", "おして… うごいた！"],
+      ["You can start it by turning this handle.", "この ハンドルを まわす ことで うごかせるよ。", "Turn... It's moving!", "まわして… うごいた！"],
+      ["You can start it by pushing this button.", "この ボタンを おす ことで うごかせるよ。", "Push... It's moving!", "おして… うごいた！"],
     ]),
     T("Can you tell us the steps?", "てじゅんを おしえて くれる？", [
       ["Sure! First, turn it on. Then, pull the lever.", "いいよ！ まず、スイッチを いれる。それから、レバーを ひく。", "Look! It's painting a rainbow!", "みて！ にじを かいてる！"],

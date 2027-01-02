@@ -498,7 +498,7 @@ export const WORLD_11: LessonRolePlay[] = [
       ["Let's draw a paintbrush!", "ふでを かこう！", "Nice! So colorful!", "いいね！ カラフル！"],
     ]),
     T("What's a good title?", "どんな タイトルが いい？", [
-      ["It's the best club for me!", "わたしに いちばん いい ぶかつ！", "I love it!", "だいすき！"],
+      ["It's the best club for me!", "わたしに いちばん あう ぶかつ！", "I love it!", "だいすき！"],
       ["Join us! It's fun!", "はいって！ たのしいよ！", "Great! Big letters!", "いいね！ おおきな もじで！"],
     ]),
     T("Now present your poster! Go!", "さあ、ポスターを はっぴょう して！ どうぞ！", [

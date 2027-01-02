@@ -238,7 +238,7 @@ export const WORLD_09: LessonRolePlay[] = [
 
   L(250, "riko", [
     T("Look at the world map! In Australia, students wear hats at school. What do you do at your school?", "せかいちずを みて！ オーストラリアでは がっこうで ぼうしを かぶるよ。きみの がっこうでは なにを する？", [
-      ["In Japan, we clean our classroom.", "にほんでは きょうしつを そうじするよ。", "Yes! We clean every day!", "そう！ まいにち そうじするね！"],
+      ["In Japan, we clean our classroom.", "にほんでは じぶんたちで きょうしつを そうじするよ。", "Yes! We clean every day!", "そう！ まいにち そうじするね！"],
       ["In Japan, we eat lunch in our classroom.", "にほんでは きょうしつで きゅうしょくを たべるよ。", "Right! Lunch at our desks!", "そう！ じぶんの つくえで たべるね！"],
       ["In Japan, we wear indoor shoes.", "にほんでは うわばきを はくよ。", "Yes! Indoor shoes are comfy!", "そう！ うわばきは らくだね！"],
     ]),

@@ -356,7 +356,7 @@ export const OPS = [
   [523,"teacher.segments.8.subtitleJa","peak、softly。","peak、softly。 たとえば「まどを ゆっくり あけて。」"],
   [526,"teacher.segments.1.subtitleJa"," は「〜に きこえる」。"," は「〜に きこえる」。 きょうの 文「どうしたの？ かなしそう だね。」"],
   [527,"teacher.segments.1.subtitleJa","で「〜に ならないで」。","で「〜に ならないで」。 きょうの 文「りょうてで ロープを もってね。」"],
-  [552,"teacher.segments.1.subtitleJa","」は must not。","」は must not。 きょうの 文「さめるまで またなきゃ だめ。」"],
+  [552,"teacher.segments.1.subtitleJa","」は must not。","」は must not。 きょうの 文「さめるまで またなければ いけないよ。」"],
   [552,"teacher.segments.8.subtitleJa","も おとなに きこうね。","も おとなに きこうね。 たとえば「さわっては だめ。」「またなきゃ だめ。」"],
   [553,"teacher.segments.8.subtitleJa"," ともだちが にっこり。"," ともだちが にっこり。 たとえば「いそがなくて いいよ。」「かんぺきじゃ なくて いいよ。」"],
   [559,"teacher.segments.8.subtitleJa","れたら It's OK。","れたら It's OK。 たとえば「ただの ゲームだよ。」"],

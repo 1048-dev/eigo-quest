@@ -7475,7 +7475,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Warn your friends. You must not touch it. It's hot. You must wait. だめ は must not.",
-            "subtitleJa": "きょうの ゴール。ともだちに ちゅういしよう。You must not touch it. It's hot。You must wait。「だめ」は must not。 きょうの 文「さめるまで またなきゃ だめ。」",
+            "subtitleJa": "きょうの ゴール。ともだちに ちゅういしよう。You must not touch it. It's hot。You must wait。「だめ」は must not。 きょうの 文「さめるまで またなければ いけないよ。」",
             "subtitleEn": "Today's goal. Warn your friends. You must not touch it. It's hot. You must wait.",
             "gesture": "point",
             "slide": {
@@ -7744,7 +7744,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! A little friend wants to touch a hot iron. Tell him!",
-            "subtitleJa": "あなたの ばん！ ちいさな ともだちが あつい アイロンに さわろうと してる。いって あげて！ たとえば「さわっちゃ だめ。あついよ。」",
+            "subtitleJa": "あなたの ばん！ ちいさな ともだちが あつい アイロンに さわろうと してる。いって あげて！ たとえば「さわっては いけないよ。あついから。」",
             "subtitleEn": "Your turn! A little friend wants to touch a hot iron. Tell him!",
             "gesture": "open_hands",
             "slide": {
@@ -7778,7 +7778,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! You must not touch it. You kept everyone safe!",
-            "subtitleJa": "こたえは B！ You must not touch it。みんなを まもったね！ たとえば「あついよ。」",
+            "subtitleJa": "こたえは B！ You must not touch it。みんなを まもったね！ きょうの 文「さわっては いけないよ。あついから。」",
             "subtitleEn": "It's B! You must not touch it. You kept everyone safe!",
             "gesture": "clap",
             "slide": {
@@ -7793,7 +7793,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Wonderful! You can say must not for danger, and must for things you need to do. Next, talk with Birimo! ビリモ と おはなし してね. Walk, don't run! Bye-bye!",
-            "subtitleJa": "すばらしい！ きけんな ことには must not、ぜったい する ことには must が いえるね。このあと ビリモと おはなし してね。はしらないで、あるいてね！ ばいばい！ きょうの 文「さわっては いけません。」「あついよ。」「さめるまで またないと いけないよ。」",
+            "subtitleJa": "すばらしい！ きけんな ことには must not、ぜったい する ことには must が いえるね。このあと ビリモと おはなし してね。はしらないで、あるいてね！ ばいばい！ きょうの 文「さわっては いけないよ。あついから。」「さめるまで またなければ いけないよ。」",
             "subtitleEn": "Wonderful! You can say must not for danger, and must for things you need to do. Next, talk with Birimo! Walk, don't run! Bye-bye!",
             "gesture": "clap",
             "slide": {
@@ -19171,15 +19171,15 @@
               "answers": [
                 {
                   "en": "It's used for making people smile.",
-                  "ja": "みんなを えがおに するのに つかうよ。",
+                  "ja": "ひとを えがおに する ために つかうよ。",
                   "reply": {
                     "en": "Making people smile! I love that!",
-                    "ja": "みんなを えがおに！ すてき！"
+                    "ja": "ひとを えがおに！ すてき！"
                   }
                 },
                 {
                   "en": "It's used for painting rainbows.",
-                  "ja": "にじを かくのに つかうよ。",
+                  "ja": "にじを かく ために つかうよ。",
                   "reply": {
                     "en": "Rainbows! How pretty!",
                     "ja": "にじ！ きれい！"
@@ -19219,7 +19219,7 @@
               "answers": [
                 {
                   "en": "You can start it by turning this handle.",
-                  "ja": "この ハンドルを まわせば うごかせるよ。",
+                  "ja": "この ハンドルを まわす ことで うごかせるよ。",
                   "reply": {
                     "en": "Turn... It's moving!",
                     "ja": "まわして… うごいた！"
@@ -19227,7 +19227,7 @@
                 },
                 {
                   "en": "You can start it by pushing this button.",
-                  "ja": "この ボタンを おせば うごかせるよ。",
+                  "ja": "この ボタンを おす ことで うごかせるよ。",
                   "reply": {
                     "en": "Push... It's moving!",
                     "ja": "おして… うごいた！"

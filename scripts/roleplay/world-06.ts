@@ -431,7 +431,7 @@ export const WORLD_06: LessonRolePlay[] = [
     ]),
     T("And then?", "それから？", [
       ["Then, I eat a cabbage.", "それから、キャベツを たべる。", "Wow! You're so hungry!", "わあ！ はらぺこだね！"],
-      ["Then, I take a nap.", "それから、おひるねする。", "Zzz... Me too!", "すやすや… ぼくも！"],
+      ["Then, I take a nap.", "それから、ひるねを する。", "Zzz... Me too!", "すやすや… ぼくも！"],
     ]),
     T("Are you still hungry?", "まだ おなか すいてる？", [
       ["No, I'm full!", "ううん、おなか いっぱい！", "Me too! What a big lunch!", "ぼくも！ たくさん たべたね！"],
