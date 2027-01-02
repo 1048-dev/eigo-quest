@@ -66,7 +66,7 @@ export const WORLD_38: LessonRolePlay[] = [
 
   L(1113, "haru", [
     T("Let's pretend I'm Puff. Oh no! Biscuit the sheepdog just ran off with your sock! How are you really feeling?", "ぼくは パフって ことに しよう。たいへん！ ぼくようけんの ビスケットが きみの くつしたを もって いっちゃった！ ほんとうは どんな きもち？", [
-      ["I'm a little annoyed, not angry.", "ちょっと イライラ してる。おこっては いないよ。", "I see. He thinks it's a game!", "そうか。ビスケットは あそびだと おもって いるんだね！"],
+      ["I'm a little annoyed, not angry.", "ちょっと イライラ してる だけ。おこっては ないよ。", "I see. He thinks it's a game!", "そうか。ビスケットは あそびだと おもって いるんだね！"],
       ["I'm angry! That's my favorite sock!", "おこってる！ いちばん すきな くつした なのに！", "Oh dear. Look, a little cloud is rumbling over you!", "あらら。みて、きみの うえで ちいさな くもが ゴロゴロ いってる！"],
     ]),
     T("How annoyed are you? Show me on the thermometer!", "どのくらい イライラ してる？ おんどけいで おしえて！", [

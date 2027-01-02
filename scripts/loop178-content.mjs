@@ -77,7 +77,7 @@ export const OPS = [
     "こたえは B！「すみません。23B ばんゲートが どこか ごぞんじですか？」 Excuse me と Do you know で、とても ていねい。かんぺき！"),
   ...A(988, 19,
     "It's A! I promise to check my flashlight. I promise to, plus check. Don't forget the to! Wonderful!",
-    "こたえは A！「かいちゅうでんとうを たしかめると やくそくします。」 I promise to の あとに check。to を わすれないでね！ すばらしい！",
+    "こたえは A！「かいちゅうでんとうを チェックする ことを やくそくします。」 I promise to の あとに check。to を わすれないでね！ すばらしい！",
     ["I promise to check my flashlight."]),
   ...A(940, 19,
     "It's B! A camel has wide feet so that it can walk on sand. Wide feet don't sink. And look! Click! The second crystal is shining!",

@@ -716,7 +716,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["I ate watermelon with my grandma.", "おばあちゃんと すいかを たべました。", "Yum! Nice and slow!", "おいしそう！ ゆっくりで いいね！"],
     ]),
     T("My turn! Let me tell you about my summer. I went to a summer fair!", "ぼくの ばん！ ぼくの なつやすみの ことを はなします。なつまつりに いきました！", [
-      ["Good job, Birimo!", "ビリモ、じょうず！", "Thank you! I was so nervous!", "ありがとう！ すごく どきどきした！"],
+      ["Good job, Birimo!", "ビリモ、よく できたね！", "Thank you! I was so nervous!", "ありがとう！ すごく どきどきした！"],
       ["Your voice is so clear!", "こえが とても はっきりしてる！", "Thanks! I spoke slowly!", "ありがとう！ ゆっくり はなしたよ！"],
       ["A little slower, please!", "もう すこし ゆっくり！", "Oops! OK! Thank you!", "おっと！ わかった！ ありがとう！"],
     ]),

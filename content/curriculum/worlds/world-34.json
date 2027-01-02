@@ -2563,7 +2563,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Fantastic! You can catch an announcement and read gate numbers. Next, go and talk with Riko! See you!",
-            "subtitleJa": "すばらしい！ アナウンスを ききとれるし、ゲートの ばんごうも よめるね。このあと リコちゃんと おはなし してね！ またね！ きょうの 文「205びんは ただいま 23B ゲートで とうじょう ちゅうです。」「わたしたちの ひこうきは なんじに 出るの？ ― 10じ45ふんに 出るよ。」",
+            "subtitleJa": "すばらしい！ アナウンスを ききとれるし、ゲートの ばんごうも よめるね。このあと リコちゃんと おはなし してね！ またね！ きょうの 文「205びんは ただいま 23B ばんゲートで ごとうじょう いただいて います。」「わたしたちの ひこうきは なんじに でるの？ ― 10じ45ふんに でるよ。」",
             "subtitleEn": "Fantastic! You can catch an announcement and read gate numbers. Next, go and talk with Riko! See you!",
             "gesture": "clap",
             "slide": {
@@ -3412,7 +3412,7 @@
             {
               "partner": {
                 "en": "Is everything all right? Are you warm enough?",
-                "ja": "だいじょうぶ ですか？ さむく ないですか？"
+                "ja": "だいじょうぶ ですか？ じゅうぶん あたたかい ですか？"
               },
               "answers": [
                 {
@@ -3839,7 +3839,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Nice job! You can ask for things politely on a plane and help your ears feel better. Next, go and talk with Birimo! See you!",
-            "subtitleJa": "すてき！ ひこうきで ほしい ものを ていねいに たのめるし、みみが へんな ときの こつも わかったね。このあと ビリモと おはなし してね！ バイバイ！ きょうの 文「お水を いただけますか？」「みみが へんな かんじ。 ― あくびを したり、ものを かんだり して みて。」",
+            "subtitleJa": "すてき！ ひこうきで ほしい ものを ていねいに たのめるし、みみが へんな ときの こつも わかったね。このあと ビリモと おはなし してね！ バイバイ！ きょうの 文「お水を いただけますか？」「みみが へんな かんじ。 ― あくびを したり、かんだり して みて。」",
             "subtitleEn": "Nice job! You can ask for things politely on a plane and help your ears feel better. Next, go and talk with Birimo! See you!",
             "gesture": "clap",
             "slide": {
@@ -10317,7 +10317,7 @@
               "answers": [
                 {
                   "en": "Hello, this is Room 512. I'm afraid the air conditioner is broken.",
-                  "ja": "もしもし、512ごうしつ です。ざんねん ですが、エアコンが こわれて いるようです。",
+                  "ja": "もしもし、512ごうしつ です。ざんねん ですが、エアコンが こわれて います。",
                   "reply": {
                     "en": "Room 512? Oh no! I'm sorry to hear that.",
                     "ja": "512ごうしつ ですね？ あら！ それは たいへん です。"
@@ -10325,7 +10325,7 @@
                 },
                 {
                   "en": "Hello. I'm afraid the air conditioner is broken.",
-                  "ja": "もしもし。ざんねん ですが、エアコンが こわれて いるようです。",
+                  "ja": "もしもし。ざんねん ですが、エアコンが こわれて います。",
                   "reply": {
                     "en": "Oh no! I'm sorry to hear that.",
                     "ja": "あら！ それは たいへん です。"
@@ -10365,7 +10365,7 @@
               "answers": [
                 {
                   "en": "Yes, it's very hot. Could you check it for us, please?",
-                  "ja": "はい、とても あつい です。みに きて もらえますか？",
+                  "ja": "はい、とても あつい です。しらべて いただけますか？",
                   "reply": {
                     "en": "Of course.",
                     "ja": "もちろん です。"
@@ -10373,7 +10373,7 @@
                 },
                 {
                   "en": "Yes. Could you check it for us, please?",
-                  "ja": "はい。みに きて もらえますか？",
+                  "ja": "はい。しらべて いただけますか？",
                   "reply": {
                     "en": "Certainly.",
                     "ja": "かしこまりました。"
@@ -10384,7 +10384,7 @@
             {
               "partner": {
                 "en": "I'm sorry. We'll send someone right away!",
-                "ja": "もうしわけ ありません。すぐに だれかを むかわせます！"
+                "ja": "もうしわけ ありません。すぐに ひとを いかせます！"
               },
               "answers": [
                 {
@@ -10413,7 +10413,7 @@
               "answers": [
                 {
                   "en": "I'm sorry. We'll send someone right away.",
-                  "ja": "もうしわけ ありません。すぐに だれかを むかわせます。",
+                  "ja": "もうしわけ ありません。すぐに ひとを いかせます。",
                   "reply": {
                     "en": "Thank you! That's very kind.",
                     "ja": "ありがとう！ とても しんせつ ですね。"
@@ -10421,7 +10421,7 @@
                 },
                 {
                   "en": "Oh no! I'm sorry. We'll send someone right away.",
-                  "ja": "たいへん！ もうしわけ ありません。すぐに だれかを むかわせます。",
+                  "ja": "たいへん！ もうしわけ ありません。すぐに ひとを いかせます。",
                   "reply": {
                     "en": "Thank you so much!",
                     "ja": "ほんとうに ありがとう！"

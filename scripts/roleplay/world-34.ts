@@ -134,7 +134,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Yes. Could I have some water, please?", "はい。おみずを いただけますか？", "Of course. Here you are.", "もちろん。どうぞ。"],
       ["Yes. Could I have some apple juice, please?", "はい。りんごジュースを いただけますか？", "Of course. Here's your apple juice.", "もちろん。りんごジュースを どうぞ。"],
     ]),
-    T("Is everything all right? Are you warm enough?", "だいじょうぶ ですか？ さむく ないですか？", [
+    T("Is everything all right? Are you warm enough?", "だいじょうぶ ですか？ じゅうぶん あたたかい ですか？", [
       ["No, it's a little cold. Could I have a blanket, please?", "ううん、ちょっと さむいです。もうふを いただけますか？", "Of course. Here's a warm blanket.", "もちろん。あたたかい もうふを どうぞ。"],
       ["Not really. Could I have a blanket, please?", "あんまり あたたかく ないです。もうふを いただけますか？", "Sure! Here's a soft blue blanket.", "はい！ ふわふわの あおい もうふを どうぞ。"],
     ]),
@@ -393,24 +393,24 @@ export const WORLD_34: LessonRolePlay[] = [
 
   L(1007, "kiko", [
     T("Let's pretend I'm Mr. Lee at the front desk. Ring, ring! Front desk. How can I help you?", "わたしは フロントの リーさんって ことに しよう。リン、リン！ フロント です。どう なさいましたか？", [
-      ["Hello, this is Room 512. I'm afraid the air conditioner is broken.", "もしもし、512ごうしつ です。ざんねん ですが、エアコンが こわれて いるようです。", "Room 512? Oh no! I'm sorry to hear that.", "512ごうしつ ですね？ あら！ それは たいへん です。"],
-      ["Hello. I'm afraid the air conditioner is broken.", "もしもし。ざんねん ですが、エアコンが こわれて いるようです。", "Oh no! I'm sorry to hear that.", "あら！ それは たいへん です。"],
+      ["Hello, this is Room 512. I'm afraid the air conditioner is broken.", "もしもし、512ごうしつ です。ざんねん ですが、エアコンが こわれて います。", "Room 512? Oh no! I'm sorry to hear that.", "512ごうしつ ですね？ あら！ それは たいへん です。"],
+      ["Hello. I'm afraid the air conditioner is broken.", "もしもし。ざんねん ですが、エアコンが こわれて います。", "Oh no! I'm sorry to hear that.", "あら！ それは たいへん です。"],
     ]),
     T("What's the problem?", "どう なって いますか？", [
       ["It's making a strange noise.", "へんな おとが して います。", "A strange noise? That's not good.", "へんな おと？ それは よく ないですね。"],
       ["It's making a strange noise. It's very loud!", "へんな おとが して います。とても うるさいんです！", "A loud noise? Oh dear!", "おおきな おと？ たいへん！"],
     ]),
     T("Is the room very hot?", "おへやは とても あつい ですか？", [
-      ["Yes, it's very hot. Could you check it for us, please?", "はい、とても あつい です。みに きて もらえますか？", "Of course.", "もちろん です。"],
-      ["Yes. Could you check it for us, please?", "はい。みに きて もらえますか？", "Certainly.", "かしこまりました。"],
+      ["Yes, it's very hot. Could you check it for us, please?", "はい、とても あつい です。しらべて いただけますか？", "Of course.", "もちろん です。"],
+      ["Yes. Could you check it for us, please?", "はい。しらべて いただけますか？", "Certainly.", "かしこまりました。"],
     ]),
-    T("I'm sorry. We'll send someone right away!", "もうしわけ ありません。すぐに だれかを むかわせます！", [
+    T("I'm sorry. We'll send someone right away!", "もうしわけ ありません。すぐに ひとを いかせます！", [
       ["Thank you so much!", "ほんとうに ありがとう ございます！", "You're welcome. Please wait a moment.", "どういたしまして。すこし おまち ください。"],
       ["Thank you! We'll wait in the room.", "ありがとう！ へやで まって います。", "Thank you. Help is on the way!", "ありがとう ございます。いま むかって いますよ！"],
     ]),
     T("Now let's switch! You're Mr. Lee, and I'm the guest. Hello? The air conditioner is making a strange noise!", "こんどは こうたい！ きみが リーさんで、わたしが おきゃくさん。もしもし？ エアコンから へんな おとが するの！", [
-      ["I'm sorry. We'll send someone right away.", "もうしわけ ありません。すぐに だれかを むかわせます。", "Thank you! That's very kind.", "ありがとう！ とても しんせつ ですね。"],
-      ["Oh no! I'm sorry. We'll send someone right away.", "たいへん！ もうしわけ ありません。すぐに だれかを むかわせます。", "Thank you so much!", "ほんとうに ありがとう！"],
+      ["I'm sorry. We'll send someone right away.", "もうしわけ ありません。すぐに ひとを いかせます。", "Thank you! That's very kind.", "ありがとう！ とても しんせつ ですね。"],
+      ["Oh no! I'm sorry. We'll send someone right away.", "たいへん！ もうしわけ ありません。すぐに ひとを いかせます。", "Thank you so much!", "ほんとうに ありがとう！"],
     ]),
   ], ["Phew! Help is coming. Let's drink some cold water!", "ふう！ しゅうりの 人が きて くれるよ。つめたい おみずを のもう！"]),
 

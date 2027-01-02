@@ -28,10 +28,10 @@ export const OPS = [
   // L294 s8: broken 「あるくか、じてんしゃに のれるよ。」 -> lesson wording (s1, s14, school, CONV); owner scripts/loop265-content.mjs line 103
   [294, "teacher.segments.8.subtitleJa", "「あるくか、じてんしゃに のれるよ。」", "「あるいたり じてんしゃに のったり できるよ。」"],
   // L335 s8/s20: You are my good friend. = わたしの なかよし (school, s15); owners scripts/loop265-content.mjs line 127, scripts/loop266-content.mjs line 152
-  [335, "teacher.segments.8.subtitleJa", "「あなたは いい ともだち。」", "「あなたは わたしの なかよし。」"],
-  [335, "teacher.segments.20.subtitleJa", "「あなたは いい ともだち。」", "「あなたは わたしの なかよし。」"],
+  [335, "teacher.segments.8.subtitleJa", "「あなたは いい ともだち。」", "「あなたは わたしの なかよしです。」"],
+  [335, "teacher.segments.20.subtitleJa", "「あなたは いい ともだち。」", "「あなたは わたしの なかよしです。」"],
   // L369 s8: milk = ミルク everywhere else (vocab, school, s6, s16, tpr, CONV, RP); owner scripts/loop267-content.mjs line 93
-  [369, "teacher.segments.8.subtitleJa", "「かれは ぎゅうにゅうを のむ？", "「かれは ミルクを のむ？"],
+  [369, "teacher.segments.8.subtitleJa", "「かれは ぎゅうにゅうを のむ？", "「かれは ミルクを のみますか。"],
   // L570 s20: wrap ending says まわすと うごくよ / するのに / いっしょに…つくったね, but the lesson teaches by ～ing = 「〜する ことで」 (s1)
   // and s14/s15/s16 + school ja say みんなで…つくったよ / する ために / まわす ことで うごかせるよ (owned by loop266:288)
   [570, "teacher.segments.20.subtitleJa", "「いっしょに ゆめの きかいを つくったね！」「ひとを えがおに するのに つかうよ。」「この ハンドルを まわすと うごくよ。」", "「みんなで ゆめの きかいを つくったよ！」「ひとを えがおに する ために つかうよ。」「この ハンドルを まわす ことで うごかせるよ。」"],

@@ -118,8 +118,8 @@ export const WORLD_12: LessonRolePlay[] = [
       ["I am good at running.", "はしるのが とくい。", "Wow! You are fast!", "すごい！ はやいのね！"],
     ]),
     T("Great! Now introduce a friend!", "いいね！ こんどは ともだちを しょうかいして！", [
-      ["This is my friend. He is very kind.", "これは わたしの ともだち。とても やさしいよ。", "A kind friend! Nice!", "やさしい ともだち！ いいね！"],
-      ["This is my friend. She is a great singer.", "これは わたしの ともだち。うたが とても じょうずなの。", "I want to hear her song!", "その こが うたうのを ききたい！"],
+      ["This is my friend. He is very kind.", "こちらは わたしの ともだち。とても やさしいよ。", "A kind friend! Nice!", "やさしい ともだち！ いいね！"],
+      ["This is my friend. She is a great singer.", "こちらは わたしの ともだち。うたが とても じょうずなの。", "I want to hear her song!", "その こが うたうのを ききたい！"],
     ]),
     T("Now let's say it all! Go!", "さあ、ぜんぶ いってみよう！ どうぞ！", [
       ["Hello, I am a new student. I like music.", "こんにちは、しんにゅうせい です。おんがくが すきです。", "Perfect! Everyone is clapping!", "かんぺき！ みんな はくしゅ してる！"],

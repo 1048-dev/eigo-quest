@@ -346,11 +346,11 @@ export const WORLD_04: LessonRolePlay[] = [
       ["No, I'm not!", "ううん、こわくない！", "Wow! You're brave!", "わあ！ ゆうきが あるね！"],
     ]),
     T("I want to go with you! What do you say?", "ぼくも いっしょに いきたいな！ なんて いう？", [
-      ["Come with me!", "いっしょに きて！", "OK! Let's go together!", "いいよ！ いっしょに いこう！"],
-      ["Come with me, Owl!", "ふくろうさん、いっしょに きて！", "Hoo, hoo! Let's go together!", "ホー ホー！ いっしょに いこう！"],
+      ["Come with me!", "いっしょに おいで！", "OK! Let's go together!", "いいよ！ いっしょに いこう！"],
+      ["Come with me, Owl!", "ふくろうさん、いっしょに おいで！", "Hoo, hoo! Let's go together!", "ホー ホー！ いっしょに いこう！"],
     ]),
     T("Oh! Now I'm a big bear! Roar! Who are you?", "おっと！ こんどは ぼく、おおきな くま！ ガオー！ きみは だれ？", [
-      ["I'm a mouse. Come with me!", "ねずみだよ。いっしょに きて！", "OK! Let's go together!", "いいよ！ いっしょに いこう！"],
+      ["I'm a mouse. Come with me!", "ねずみだよ。いっしょに おいで！", "OK! Let's go together!", "いいよ！ いっしょに いこう！"],
       ["I'm a little mouse!", "ちいさな ねずみだよ！", "Don't be scared! I'm a nice bear!", "こわがらないで！ やさしい くまだよ！"],
     ]),
   ], ["The end! What a fun story!", "おしまい！ たのしい おはなしだったね！"]),
@@ -529,7 +529,7 @@ export const WORLD_04: LessonRolePlay[] = [
   ], ["We can do it together!", "いっしょなら できるね！"]),
 
   L(119, "haru", [
-    T("I'm Haru. I like animals. Any questions?", "ぼくは ハル。どうぶつが すき。しつもんは ある？", [
+    T("I'm Haru. I like animals. Any questions?", "ぼくは ハル。どうぶつが すき。しつもんは ありますか？", [
       ["Do you like frogs?", "かえるは すき？", "Yes, I do! Frogs are cute!", "うん、すき！ かえる かわいい！"],
       ["Do you like snakes?", "へびは すき？", "No, I don't. They're scary!", "ううん、すきじゃない。こわいもん！"],
       ["Do you like 〇〇?", "〇〇 は すき？", "Good question! Hmm... yes, I do!", "いい しつもん！ うーん… すきだよ！"],

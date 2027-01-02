@@ -8,7 +8,7 @@ import { L, T, type LessonRolePlay } from "./helpers";
 
 export const WORLD_11: LessonRolePlay[] = [
   L(301, "haru", [
-    T("Welcome to the City of Dreams! Let's make our memory album! What's your best memory?", "ゆめのみやこへ ようこそ！ おもいでアルバムを つくろう！ きみの いちばんの おもいでは？", [
+    T("Welcome to the City of Dreams! Let's make our memory album! What's your best memory?", "ゆめのみやこへ ようこそ！ おもいでアルバムを つくろう！ きみの いちばんの おもいでは なに？", [
       ["My best memory is our school trip.", "いちばんの おもいでは えんそく。", "Me too! The trip was so fun!", "ぼくも！ えんそく、すごく たのしかったね！"],
       ["My best memory is sports day.", "いちばんの おもいでは うんどうかい。", "Nice! You ran so fast!", "いいね！ すごく はやく はしってたね！"],
       ["My best memory is 〇〇.", "いちばんの おもいでは 〇〇。", "Oh, nice!", "いいね！"],
@@ -18,7 +18,7 @@ export const WORLD_11: LessonRolePlay[] = [
       ["Yes! The castle was big!", "うん！ おしろが おおきかった！", "Yes! It was so tall!", "そう！ とても たかかったね！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
-      ["What's your best memory?", "いちばんの おもいでは？", "My best memory is the school trip. I loved the castle!", "ぼくの いちばんの おもいでは えんそく。おしろが だいすき！"],
+      ["What's your best memory?", "いちばんの おもいでは なに？", "My best memory is the school trip. I loved the castle!", "ぼくの いちばんの おもいでは えんそく。おしろが だいすき！"],
       ["Is your best memory the school trip?", "いちばんの おもいでは えんそく？", "Yes! We walked to an old castle!", "うん！ ふるい おしろまで あるいたね！"],
     ]),
     T("Let's pick a photo for the album! Which photo do you like?", "アルバムに いれる しゃしんを えらぼう！ どの しゃしんが すき？", [

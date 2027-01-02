@@ -599,12 +599,12 @@ export const WORLD_24: LessonRolePlay[] = [
       ["First, we'll take the train. It takes twenty minutes.", "まず、れっしゃに のります。20ぷん かかります。", "OK! A short ride!", "うん！ すぐ つくね！"],
       ["First, we'll take the subway. It takes ten minutes.", "まず、ちかてつに のります。10ぷん かかります。", "OK! A short ride!", "うん！ すぐ つくね！"],
     ]),
-    T("What will you do then?", "それから なにを する？", [
-      ["Then, we'll visit the Ice Palace.", "それから、こおりの きゅうでんに いきます。", "The Ice Palace! Bring a warm jacket!", "こおりの きゅうでん！ あたたかい ジャケットを もって いってね！"],
-      ["Then, we'll visit the Crystal Museum.", "それから、クリスタル・ミュージアムに いきます。", "The Crystal Museum! I love crystals!", "クリスタル・ミュージアム！ クリスタル だいすき！"],
+    T("What will you do then?", "つぎに なにを する？", [
+      ["Then, we'll visit the Ice Palace.", "つぎに、こおりの きゅうでんに いきます。", "The Ice Palace! Bring a warm jacket!", "こおりの きゅうでん！ あたたかい ジャケットを もって いってね！"],
+      ["Then, we'll visit the Crystal Museum.", "つぎに、クリスタル・ミュージアムに いきます。", "The Crystal Museum! I love crystals!", "クリスタル・ミュージアム！ クリスタル だいすき！"],
     ]),
     T("And finally?", "そして さいごは？", [
-      ["Finally, we'll have lunch at the market.", "さいごに、いちばで おひるごはんを たべます。", "Lunch at the market! Yum!", "いちばで おひるごはん！ おいしそう！"],
+      ["Finally, we'll have lunch at the market.", "さいごに、マーケットで おひるを たべます。", "Lunch at the market! Yum!", "マーケットで おひるごはん！ おいしそう！"],
       ["Finally, we'll go up the tower.", "さいごに、タワーに のぼります。", "The tower! What a view!", "タワー！ ながめが よさそう！"],
     ]),
     T("I have a question! How long does it take from there to the station?", "しつもん です！ そこから えきまで どのくらい かかりますか？", [
