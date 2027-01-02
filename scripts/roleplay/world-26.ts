@@ -411,7 +411,7 @@ export const WORLD_26: LessonRolePlay[] = [
       ["It was too quiet. I can't hear you.", "ちいさすぎた。きこえないよ。", "Oh, sorry! I'll use a bigger voice.", "あ、ごめんね！ もっと おおきな こえで いうね。"],
     ]),
     T("Now listen to my next line. Help me I'm in the tower please come quickly! How was that?", "つぎの セリフを きいて。たすけて とうに いるの はやく きて！ いまのは どうだった？", [
-      ["You're speaking too fast. Speak more slowly.", "はやすぎるよ。もっと ゆっくり はなして。", "I see. I'll slow down.", "そっか。ゆっくり いうね。"],
+      ["You're speaking too fast. Speak more slowly.", "はなすのが はやすぎるよ。もっと ゆっくり はなして。", "I see. I'll slow down.", "そっか。ゆっくり いうね。"],
       ["That was too fast! I couldn't understand.", "はやすぎた！ わからなかったよ。", "Oh, sorry! I'll slow down.", "あ、ごめんね！ ゆっくり いうね。"],
     ]),
     T("Let's practice together. Now you're on the stage, and I'm at the back. Ask me something!", "いっしょに れんしゅう しよう。こんどは きみが ステージで、わたしが うしろの せき。なにか きいて！", [

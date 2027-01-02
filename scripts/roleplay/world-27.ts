@@ -708,7 +708,7 @@ export const WORLD_27: LessonRolePlay[] = [
 
   L(809, "haru", [
     T("Let's pretend I'm Granny Capy. Your trip is almost over, dear. How was your stay?", "ぼくが カピーおばあちゃんって ことに しよう。たびも もうすぐ おわりね。ここでの くらしは どう だった？", [
-      ["We've been here for two weeks, and I feel great!", "ここに 2しゅうかん いて、すごく げんきに なったよ！", "I'm so happy to hear that!", "それを きいて とても うれしいわ！"],
+      ["We've been here for two weeks, and I feel great!", "ここに きて 2しゅうかん。とても げんきだよ！", "I'm so happy to hear that!", "それを きいて とても うれしいわ！"],
       ["It was wonderful! I love this village.", "すばらしかった！ この さとが だいすき。", "Thank you, dear!", "ありがとう！"],
     ]),
     T("We climbed so many stairs today. How do you feel?", "きょうは かいだんを たくさん のぼったわね。きぶんは どう？", [

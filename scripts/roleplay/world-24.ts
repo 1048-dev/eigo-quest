@@ -722,7 +722,7 @@ export const WORLD_24: LessonRolePlay[] = [
 
   L(720, "birimo", [
     T("Welcome to our travel show! Tell us about your trip!", "たびの はっぴょうかいへ ようこそ！ きみの たびの こと、おしえて！", [
-      ["I've had the best trip ever!", "いままでで いちばん いい たび だった！", "The best trip ever! Me too!", "いままでで いちばん いい たび！ ぼくも！"],
+      ["I've had the best trip ever!", "いままでで さいこうの たび だった！", "The best trip ever! Me too!", "いままでで さいこうの たび！ ぼくも！"],
       ["It was so much fun! I loved every day!", "すごく たのしかった！ まいにち だいすき だった！", "Every day was fun for me, too!", "ぼくも まいにち たのしかった！"],
     ]),
     T("What was your favorite part?", "いちばん すきな ところは どこ だった？", [

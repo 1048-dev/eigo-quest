@@ -100,7 +100,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["I like 〇〇.", "〇〇 が すき。", "Yum! Let's eat!", "おいしそう！ たべよう！"],
     ]),
     T("That was fun! Bye!", "たのしかった！ バイバイ！", [
-      ["See you later.", "またね。", "See you later! Have a nice day!", "またね！ いい 1にちを！"],
+      ["See you later.", "またあとでね。", "See you later! Have a nice day!", "またあとでね！ いい 1にちを！"],
       ["Goodbye, Riko! Thank you!", "さようなら、リコ！ ありがとう！", "You're welcome! See you!", "どういたしまして！ またね！"],
     ]),
   ], ["What a fun party!", "たのしい パーティーだったね！"]),
