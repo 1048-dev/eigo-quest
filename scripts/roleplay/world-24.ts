@@ -259,14 +259,14 @@ export const WORLD_24: LessonRolePlay[] = [
 
   L(701, "haru", [
     T("Let's pretend I'm the station staff at Sky Harbor. Hello! Do you need help?", "ぼくが スカイ・ハーバーの えきいんさんって ことに しよう。こんにちは！ おこまり ですか？", [
-      ["Yes. Excuse me. I'm lost. Could you help me?", "はい。すみません。みちに まよいました。たすけて もらえますか？", "Of course!", "もちろん！"],
+      ["Yes. Excuse me. I'm lost. Could you help me?", "はい。すみません。まいごに なりました。たすけて もらえますか？", "Of course!", "もちろん！"],
       ["Yes, please. I can't find my train.", "はい、おねがいします。のる れっしゃが みつからないんです。", "Don't worry. I can help!", "だいじょうぶ。おてつだい しますよ！"],
     ]),
     T("Where do you want to go?", "どこに いきたい ですか？", [
       ["I want to go to the Rainbow Line. How can I get there?", "レインボー・ラインに いきたいです。どうやって いけますか？", "Go up those stairs. It's platform 12.", "あの かいだんを のぼって ください。12ばんせん です。"],
       ["I want to go to Rainbow Falls. Which train goes there?", "レインボー・フォールズに いきたいです。どの れっしゃが いきますか？", "Take the Rainbow Line on platform 12.", "12ばんせんの レインボー・ラインに のって ください。"],
     ]),
-    T("Now let's switch! You're the staff. Excuse me. I'm lost!", "こんどは こうたい しよう！ きみが えきいんさん。すみません。みちに まよいました！", [
+    T("Now let's switch! You're the staff. Excuse me. I'm lost!", "こんどは こうたい しよう！ きみが えきいんさん。すみません。まいごに なりました！", [
       ["Don't worry. Where do you want to go?", "だいじょうぶ ですよ。どこに いきたい ですか？", "I want to go to the Rainbow Line.", "レインボー・ラインに いきたいです。"],
       ["Stay calm. How can I help you?", "おちついて。どう しましたか？", "I can't find the Rainbow Line.", "レインボー・ラインが みつからないんです。"],
     ]),

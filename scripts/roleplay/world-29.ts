@@ -335,16 +335,16 @@ export const WORLD_29: LessonRolePlay[] = [
   L(854, "riko", [
     T("Let's pretend I'm Captain Pell. Let's choose a place for our picnic. Where do you want to go?", "わたしが ペルせんちょうって ことに しよう。ピクニックの ばしょを きめよう。どこに いきたい？", [
       ["I want to go to the park because we can sit in the shade.", "こかげに すわれるから、こうえんに いきたい。", "The park! It has big trees.", "こうえん！ おおきな きが あるね。"],
-      ["I like the beach because we can play in the sand.", "すなで あそべるから、すなはまが すき。", "The beach! Sandcastles!", "すなはま！ すなの おしろ！"],
+      ["I like the beach because we can play in the sand.", "すなで あそべるから、うみべが すき。", "The beach! Sandcastles!", "うみべ！ すなの おしろ！"],
       ["I like the garden because there are lots of flowers.", "はなが たくさん あるから、にわが すき。", "The garden! It smells so sweet.", "にわ！ あまい においが するね。"],
     ]),
-    T("We have three ideas: the park, the beach, and the garden. How can we decide?", "アイデアは 3つ。こうえん、すなはま、にわ。どう やって きめる？", [
+    T("We have three ideas: the park, the beach, and the garden. How can we decide?", "アイデアは 3つ。こうえん、うみべ、にわ。どう やって きめる？", [
       ["Let's vote!", "たすうけつで きめよう！", "Good idea! First, the park. Six hands!", "いい かんがえ！ まず こうえん。6にん！"],
       ["Let's vote. Raise your hand if you like the park.", "たすうけつで きめよう。こうえんが いい ひとは てを あげて。", "Six hands for the park!", "こうえんは 6にん！"],
     ]),
-    T("Now ask about the beach!", "こんどは すなはまに ついて きいて。", [
-      ["Raise your hand if you like the beach.", "すなはまが いい ひとは てを あげて。", "Three hands for the beach. And one for the garden.", "すなはまは 3にん。にわは ひとり。"],
-      ["Next, raise your hand if you like the beach.", "つぎは、すなはまが いい ひとは てを あげて。", "Three for the beach, and one for the garden.", "すなはまは 3にん、にわは ひとり。"],
+    T("Now ask about the beach!", "こんどは うみべに ついて きいて。", [
+      ["Raise your hand if you like the beach.", "うみべが いい ひとは てを あげて。", "Three hands for the beach. And one for the garden.", "うみべは 3にん。にわは ひとり。"],
+      ["Next, raise your hand if you like the beach.", "つぎは、うみべが いい ひとは てを あげて。", "Three for the beach, and one for the garden.", "うみべは 3にん、にわは ひとり。"],
     ]),
     T("Oh, Anchor was sleeping! Can you tell him what happened?", "あっ、アンカーが ねてたの！ なにが あったか おしえて あげて くれる？", [
       ["Sure! We said, “Let's vote.” Most people chose the park.", "いいよ！「たすうけつで きめよう」って いったの。いちばん おおかったのは こうえん。", "Woof! Anchor looks happy.", "ワン！ アンカー、うれしそう。"],
@@ -354,7 +354,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Hooray!", "やったー！", "I'll bring the rice balls!", "わたしは おにぎりを もって いくね！"],
       ["Hooray! I can't wait!", "やったー！ まちきれない！", "Me neither! It'll be fun.", "わたしも！ たのしく なるね。"],
     ]),
-  ], ["The beach was a good idea, too. Maybe next time!", "すなはまも いい アイデア だったね。また こんどね！"]),
+  ], ["The beach was a good idea, too. Maybe next time!", "うみべも いい アイデア だったね。また こんどね！"]),
 
   L(855, "kiko", [
     T("Let's pretend I'm Captain Pell. Let's have a class meeting! What's your idea for the school trip?", "わたしが ペルせんちょうって ことに しよう。クラス かいぎを しよう！ えんそくの いきさき、きみの アイデアは？", [

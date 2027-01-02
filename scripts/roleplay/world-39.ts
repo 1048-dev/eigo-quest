@@ -107,7 +107,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Some have to help their families at home.", "いえで かぞくの てつだいを しなければ ならない こが いるの。", "That's hard. They want to learn, too.", "たいへんだね。その こたちも まなびたいのに。"],
     ]),
     T("Let's switch back! I'm Priya again. Do you think it's fair that some kids can't go to school?", "また こうたい！ ぼくは また プリヤ。がっこうに いけない こが いるのって こうへい だと おもう？", [
-      ["No. Every child should be able to go to school.", "ううん。どの こどもも がっこうに いける べき だよ。", "I agree! That's why I help on this bus.", "ぼくも そう おもう！ だから この バスで てつだって いるんだ。"],
+      ["No. Every child should be able to go to school.", "ううん。どの こどもも がっこうに いけるように するべき だよ。", "I agree! That's why I help on this bus.", "ぼくも そう おもう！ だから この バスで てつだって いるんだ。"],
       ["No, it's not fair. Everyone wants to learn.", "ううん、こうへい じゃ ない。みんな まなびたいもの。", "You're right. Learning is for everyone.", "そのとおり。まなぶ ことは みんなの もの だよ。"],
     ]),
     T("Kids borrow books from my bus every week. Ask me a question!", "こどもたちは まいしゅう ぼくの バスで ほんを かりるんだ。しつもん して みて！", [
@@ -535,7 +535,7 @@ export const WORLD_39: LessonRolePlay[] = [
 
   L(1162, "riko", [
     T("Let's pretend I'm Orbit. The hall is full of delegates. Are you ready to begin?", "わたしは オービットって ことに しよう。かいぎじょうは だいひょうで いっぱい。はじめる じゅんびは できた？", [
-      ["Yes. I'm a little nervous, but I'm ready.", "うん。ちょっと きんちょう して いるけど、じゅんびは できたよ。", "That's normal. Just look at a friendly face.", "ふつうの ことよ。やさしい かおを みると いいわ。"],
+      ["Yes. I'm a little nervous, but I'm ready.", "うん。ちょっと きんちょう してる けど、だいじょうぶ。", "That's normal. Just look at a friendly face.", "ふつうの ことよ。やさしい かおを みると いいわ。"],
       ["Yes! I practiced a lot.", "うん！ たくさん れんしゅう したよ。", "Great! You'll do well.", "いいわね！ きっと うまく いくわ。"],
     ]),
     T("OK, the conference starts now. Say your opening words!", "では、かいぎを はじめます。かいかいの ことばを いって！", [

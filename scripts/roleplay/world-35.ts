@@ -462,10 +462,10 @@ export const WORLD_35: LessonRolePlay[] = [
 
   L(1040, "birimo", [
     T("Let's pretend I'm Mayor Hart. Hello, Children's Council! What is your proposal?", "ぼくは ハート しちょうって ことに しよう。こんにちは、こども ぎかいの みなさん！ ていあんは なんですか？", [
-      ["Thank you for coming. Our proposal is to make a map for visitors. It will help people find their way.", "きて くださって ありがとう ございます。わたしたちの ていあんは、おとずれる ひとの ための ちずを つくる ことです。みちが わかる ように なります。", "A map for visitors! Tell me more.", "おとずれる ひとの ための ちず！ もっと きかせて ください。"],
-      ["Our proposal is to make a map for visitors. It will help people find their way.", "わたしたちの ていあんは、おとずれる ひとの ための ちずを つくる ことです。みちが わかる ように なります。", "Very clear! I'm listening.", "とても わかりやすい！ きいて いますよ。"],
+      ["Thank you for coming. Our proposal is to make a map for visitors. It will help people find their way.", "きて くださって ありがとう ございます。わたしたちの ていあんは、まちに くる ひとの ための ちずを つくる ことです。みんなが みちを みつけやすく なります。", "A map for visitors! Tell me more.", "まちに くる ひとの ための ちず！ もっと きかせて ください。"],
+      ["Our proposal is to make a map for visitors. It will help people find their way.", "わたしたちの ていあんは、まちに くる ひとの ための ちずを つくる ことです。みんなが みちを みつけやすく なります。", "Very clear! I'm listening.", "とても わかりやすい！ きいて いますよ。"],
     ]),
-    T("Why do you think visitors need a map?", "どうして おとずれる ひとに ちずが いると おもうの ですか？", [
+    T("Why do you think visitors need a map?", "どうして まちに くる ひとに ちずが いると おもうの ですか？", [
       ["Because many people get lost at the station.", "えきで まよう ひとが たくさん いる からです。", "I see. The station is a little confusing.", "なるほど。えきは ちょっと わかりにくい ですね。"],
       ["Because many people get lost at the station. It happens every day.", "えきで まよう ひとが たくさん いる からです。まいにち ある ことです。", "Every day? That's a real problem.", "まいにち？ それは ほんとうに こまりますね。"],
     ]),
@@ -477,12 +477,12 @@ export const WORLD_35: LessonRolePlay[] = [
       ["I see your point, but not everyone has a phone.", "いいたい ことは わかります。でも、みんなが スマートフォンを もって いる わけでは ありません。", "That's a very good answer.", "とても いい こたえ ですね。"],
       ["I see your point, but not everyone has a phone. A paper map is easy for everyone.", "いいたい ことは わかります。でも、みんなが スマートフォンを もって いる わけでは ありません。かみの ちずなら だれでも かんたん です。", "Easy for everyone. I agree!", "だれでも かんたん。さんせい です！"],
     ]),
-    T("Now let's switch! You're Mayor Hart, and I'm on the council. Our proposal is to make a map for visitors!", "こんどは こうたい！ きみが ハート しちょうで、ぼくが ぎかいの メンバー。ぼくたちの ていあんは、おとずれる ひとの ための ちずを つくる ことです！", [
-      ["Why do you think visitors need a map?", "どうして おとずれる ひとに ちずが いると おもうの ですか？", "Because many people get lost at the station!", "えきで まよう ひとが たくさん いる からです！"],
+    T("Now let's switch! You're Mayor Hart, and I'm on the council. Our proposal is to make a map for visitors!", "こんどは こうたい！ きみが ハート しちょうで、ぼくが ぎかいの メンバー。ぼくたちの ていあんは、まちに くる ひとの ための ちずを つくる ことです！", [
+      ["Why do you think visitors need a map?", "どうして まちに くる ひとに ちずが いると おもうの ですか？", "Because many people get lost at the station!", "えきで まよう ひとが たくさん いる からです！"],
       ["Why not use a phone instead?", "かわりに スマートフォンを つかえば いいのでは？", "I see your point, but not everyone has a phone!", "いいたい ことは わかります。でも、みんなが スマートフォンを もって いる わけでは ありません！"],
     ]),
     T("Let's switch back! I'm Mayor Hart again. Yes! We will make your map! Oh, look at the Tree of Voices!", "また こうたい！ ぼくが ハート しちょうに もどるね。よし！ きみたちの ちずを つくりましょう！ あっ、こえの きを みて！", [
-      ["A fourth golden leaf! Every voice matters!", "4まいめの きんの はっぱ！ みんなの こえが たいせつ！", "Yes! Your voices changed the town.", "そう！ きみたちの こえが まちを かえたんだね。"],
+      ["A fourth golden leaf! Every voice matters!", "4まいめの きんの はっぱ！ どの こえも たいせつ！", "Yes! Your voices changed the town.", "そう！ きみたちの こえが まちを かえたんだね。"],
       ["Wow! It's glowing! A fourth golden leaf!", "わあ！ ひかってる！ 4まいめの きんの はっぱ！", "Four golden leaves! How wonderful!", "きんの はっぱが 4まい！ すばらしい！"],
     ]),
   ], ["Your proposal was a big success! I'm so proud of you!", "きみたちの ていあんは だいせいこう！ ほんとうに すごいよ！"]),

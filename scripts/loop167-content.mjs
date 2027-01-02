@@ -47,7 +47,7 @@ export const RP_OPS = [
     `["I enjoy acting on the stage.", "ステージで えんじるのが すき。", "Wow! You can be a star!", "わあ！ スターに なれるね！"]`],
   // L1017: たびびとが「いちばの ツアー」を えらんだ すぐ あとに「おしろ ウォークは どのくらい？」
   [34, 1017, `"Let me see. I'd choose the Market Food Tour because I love food!", "えーと。たべものが だいすき だから、いちばの たべもの ツアーに する！"`,
-    `"Let me see. I'd choose the Castle Walk because I love great views!", "えーと。ながめが だいすき だから、おしろ ウォークに する！"`],
+    `"Let me see. I'd choose the Castle Walk because I love great views!", "えーと。ながめが だいすき だから、キャッスル・ウォークに する！"`],
   // L31: 「ゲームは すき？」「ううん、ほんが すき」→ すぐ「ゲームを しよう！」
   // （ループ 178: 「わたしも！」を とった ので from も いまの 文に）
   [2, 31, `"Books are the best! But let's try a game, too!", "ほん さいこう！ でも ゲームも して みよう！"`,

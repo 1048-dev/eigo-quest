@@ -100,9 +100,9 @@ export const WORLD_07: LessonRolePlay[] = [
       ["How do you spell it?", "どう つづるの？", "R-I-K-O!", "R-I-K-O！"],
       ["How do you spell your name?", "なまえは どう つづるの？", "It's easy! R-I-K-O!", "かんたん！ R-I-K-O！"],
     ]),
-    T("Here's my card! I like swimming. Your turn!", "わたしの カードだよ！ およぐのが すき。きみの ばん！", [
+    T("Here's my card! I like swimming. Your turn!", "わたしの カードだよ！ すいえいが すき。きみの ばん！", [
       ["Here's my card! I like cats.", "カードだよ！ ねこが すき。", "Thank you! Cats are cute!", "ありがとう！ ねこ、かわいいね！"],
-      ["Thank you! I like swimming, too!", "ありがとう！ およぐのが すき！ おなじだね！", "Let's swim together!", "いっしょに およごう！"],
+      ["Thank you! I like swimming, too!", "ありがとう！ すいえいが すき！ おなじだね！", "Let's swim together!", "いっしょに およごう！"],
       ["I like 〇〇. Here's my card!", "〇〇 が すき。カードを どうぞ！", "Thank you! Nice card!", "ありがとう！ すてきな カード！"],
     ]),
   ], ["Swapping cards on the beach is fun!", "すなはまで カードこうかん、たのしいね！"]),

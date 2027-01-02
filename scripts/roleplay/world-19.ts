@@ -86,14 +86,14 @@ export const WORLD_19: LessonRolePlay[] = [
     ]),
     T("Now turn the screwdriver this way. Try it!", "こんどは ドライバーを こっちに まわして。やってみて！", [
       ["Is this right?", "これで あってる？", "Not quite. Turn it the other way.", "ちょっと ちがう。はんたいに まわして。"],
-      ["Like this? Is this right?", "こう？ これで あってる？", "Oh, not quite. Try the other way.", "あ、ちょっと ちがう。はんたいに まわして みて。"],
+      ["Like this? Is this right?", "こんな かんじ？ これで あってる？", "Oh, not quite. Try the other way.", "あ、ちょっと ちがう。はんたいに まわして みて。"],
     ]),
     T("Try one more time!", "もう いちど やってみて！", [
-      ["Is this right now?", "これで あってる？", "Yes, that's right! It's tight now!", "うん、あってる！ しっかり しまったよ！"],
+      ["Is this right now?", "これで あってる？", "Yes, that's right! It's tight now!", "うん、その とおり！ しっかり しまったよ！"],
       ["OK! How about this?", "いいよ！ これは どう？", "Perfect! It's tight now!", "ばっちり！ しっかり しまったよ！"],
     ]),
     T("My turn! I'll fix the other wheel. Like this?", "わたしの ばん！ もう 1つの タイヤを なおすね。こんな かんじ？", [
-      ["Yes, that's right!", "うん、あってるよ！", "Thanks! The wheel is on now!", "ありがとう！ タイヤが ついたよ！"],
+      ["Yes, that's right!", "うん、その とおり！", "Thanks! The wheel is on now!", "ありがとう！ タイヤが ついたよ！"],
       ["Not quite. Turn it the other way.", "ちょっと ちがう。はんたいに まわして。", "Oops! OK, the other way. Got it!", "おっと！ はんたいね。できた！"],
     ]),
     T("All done! Let's test our car. Ready?", "ぜんぶ できた！ くるまを ためして みよう。いい？", [

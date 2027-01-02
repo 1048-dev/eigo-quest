@@ -665,11 +665,11 @@ export const WORLD_38: LessonRolePlay[] = [
       ["I feel blue when my friend is away.", "ともだちが いない とき、かなしく なる。", "Missing a friend is hard.", "ともだちに あえないのは つらいね。"],
     ]),
     T("Next question! You have a big test tomorrow. Do you have butterflies in your stomach?", "つぎの もんだい！ あしたは だいじな テスト。おなかに ちょうちょが いるかい？", [
-      ["Yes, I'm so nervous!", "うん、すごく どきどき してる！", "Correct! That's what it means.", "せいかい！ そういう いみ だよ。"],
+      ["Yes, I'm so nervous!", "うん、すごく きんちょう してる！", "Correct! That's what it means.", "せいかい！ そういう いみ だよ。"],
       ["No, I feel calm. I studied a lot.", "ううん、おちついてる。たくさん べんきょう したから。", "Ho ho! You're well prepared.", "ほっほっ！ じゅんび ばんたん だね。"],
     ]),
     T("Here's a tricky one. Is learning English a piece of cake now?", "むずかしい もんだい だよ。えいごの べんきょうは もう かんたん かい？", [
-      ["Learning English is a piece of cake now? Not yet!", "えいごは もう かんたん？ まだまだ！", "Ha ha! But you're getting better every day.", "あはは！ でも まいにち じょうずに なって いるよ。"],
+      ["Learning English is a piece of cake now? Not yet!", "えいごの べんきょうは もう かんたん？ まだまだ！", "Ha ha! But you're getting better every day.", "あはは！ でも まいにち じょうずに なって いるよ。"],
       ["Not yet, but it's getting easier.", "まだ だけど、だんだん かんたんに なって きた。", "That's the spirit!", "その ちょうし！"],
     ]),
     T("Now let's switch! You're Grandma Rowan, and I'm the player. Quiz me!", "こんどは こうたい！ きみが ローワンおばあさんで、ぼくが かいとうしゃ。クイズを だして！", [

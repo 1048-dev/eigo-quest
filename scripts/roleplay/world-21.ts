@@ -592,7 +592,7 @@ export const WORLD_21: LessonRolePlay[] = [
 
   L(625, "haru", [
     T("Hi! You're writing me an email! What's it about?", "やあ！ ぼくに メールを かいてるんだね！ なんの こと？", [
-      ["I'm writing to tell you about my trip.", "わたしの りょこうの ことを つたえたくて かいてるよ。", "Your trip! Tell me more!", "りょこう！ もっと おしえて！"],
+      ["I'm writing to tell you about my trip.", "わたしの たびの ことを つたえたくて かいてるよ。", "Your trip! Tell me more!", "たび！ もっと おしえて！"],
       ["I'm writing to tell you about my school.", "わたしの がっこうの ことを つたえたくて かいてるよ。", "Your school! Cool!", "きみの がっこう！ いいね！"],
       ["I'm writing to tell you about 〇〇.", "〇〇 の ことを つたえたくて かいてるよ。", "Oh, that sounds interesting!", "へえ、おもしろそう！"],
     ]),

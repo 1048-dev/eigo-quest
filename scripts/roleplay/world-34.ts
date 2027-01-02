@@ -633,23 +633,23 @@ export const WORLD_34: LessonRolePlay[] = [
 
   L(1017, "haru", [
     T("Let's pretend I'm the tour guide. Welcome! Here's our brochure. We have three tours. Which tour would you choose?", "ぼくは ツアー ガイドって ことに しよう。ようこそ！ これが パンフレット です。ツアーは 3つ あります。どの ツアーを えらぶ？", [
-      ["I'd choose the River Boat Tour because I love boats.", "ボートが だいすき だから、かわの ボート ツアーを えらぶよ。", "Great choice! You can see the whole town from the river.", "いい えらび！ かわから まちじゅうが みえるよ。"],
-      ["I'd choose the Castle Walk because I love castles.", "おしろが だいすき だから、おしろ ウォークを えらぶよ。", "Nice! The castle is on top of the hill.", "いいね！ おしろは おかの うえに あるんだ。"],
-      ["I'd choose the Market Food Tour because I love fish soup.", "フィッシュスープが だいすき だから、いちばの たべもの ツアーを えらぶよ。", "Yum! The food stalls are so much fun.", "おいしそう！ やたいは すごく たのしいよ。"],
+      ["I'd choose the River Boat Tour because I love boats.", "ボートが だいすき だから、リバー・ボート・ツアーを えらぶよ。", "Great choice! You can see the whole town from the river.", "いい えらび！ かわから まちじゅうが みえるよ。"],
+      ["I'd choose the Castle Walk because I love castles.", "おしろが だいすき だから、キャッスル・ウォークを えらぶよ。", "Nice! The castle is on top of the hill.", "いいね！ おしろは おかの うえに あるんだ。"],
+      ["I'd choose the Market Food Tour because I love fish soup.", "さかなの スープが だいすき だから、マーケット・フード・ツアーを えらぶよ。", "Yum! The food stalls are so much fun.", "おいしそう！ やたいは すごく たのしいよ。"],
     ]),
     T("Do you have any questions about the tours?", "ツアーに ついて しつもんは ある？", [
-      ["Yes. How long is the Castle Walk?", "うん。おしろ ウォークは どのくらい かかるの？", "It takes about two hours. The view from the top is the best in town!", "やく 2じかん だよ。てっぺんからの ながめは まちで いちばん！"],
-      ["Yes! How long is the River Boat Tour?", "うん！ かわの ボート ツアーは どのくらい かかるの？", "It takes about one hour. You can see the whole city!", "やく 1じかん だよ。まちじゅうが みえるよ！"],
+      ["Yes. How long is the Castle Walk?", "うん。キャッスル・ウォークは どのくらい かかるの？", "It takes about two hours. The view from the top is the best in town!", "やく 2じかん だよ。てっぺんからの ながめは まちで いちばん！"],
+      ["Yes! How long is the River Boat Tour?", "うん！ リバー・ボート・ツアーは どのくらい かかるの？", "It takes about one hour. You can see the whole city!", "やく 1じかん だよ。まちじゅうが みえるよ！"],
     ]),
     T("Here's a fun fact. At the top of the castle, there's a great viewpoint. Do you like high places?", "おもしろい はなしが あるよ。おしろの てっぺんには けしきが よく みえる ばしょが あるんだ。たかい ところは すき？", [
       ["Yes! I love high places.", "うん！ たかい ところ だいすき。", "Then you'll love the view!", "それなら きっと ながめが きに いるよ！"],
       ["Not really. They're a little scary.", "あまり。ちょっと こわいんだ。", "That's OK. There are walls, so it's safe.", "だいじょうぶ。かべが あるから あんぜん だよ。"],
     ]),
     T("Now let's switch! You're the tour guide, and I'm the traveler. Hello! What do you say first?", "こんどは こうたい！ きみが ツアー ガイドで、ぼくが りょこうしゃ。こんにちは！ さいしょに なんて いう？", [
-      ["Welcome! Read the brochure. Which tour would you choose?", "ようこそ！ パンフレットを よんで ください。どの ツアーを えらびますか？", "Let me see. I'd choose the Castle Walk because I love great views!", "えーと。ながめが だいすき だから、おしろ ウォークに する！"],
-      ["Hello! Read the brochure. Which tour would you choose?", "こんにちは！ パンフレットを よんで ください。どの ツアーを えらびますか？", "I'd choose the Castle Walk because I love old castles.", "ふるい おしろが だいすき だから、おしろ ウォークに する。"],
+      ["Welcome! Read the brochure. Which tour would you choose?", "ようこそ！ パンフレットを よんで ください。どの ツアーを えらびますか？", "Let me see. I'd choose the Castle Walk because I love great views!", "えーと。ながめが だいすき だから、キャッスル・ウォークに する！"],
+      ["Hello! Read the brochure. Which tour would you choose?", "こんにちは！ パンフレットを よんで ください。どの ツアーを えらびますか？", "I'd choose the Castle Walk because I love old castles.", "ふるい おしろが だいすき だから、キャッスル・ウォークに する。"],
     ]),
-    T("Wait, how long is the Castle Walk?", "まって、おしろ ウォークは どのくらい かかるの？", [
+    T("Wait, how long is the Castle Walk?", "まって、キャッスル・ウォークは どのくらい かかるの？", [
       ["It takes about two hours.", "やく 2じかん です。", "Two hours? That's a long walk! Thank you!", "2じかん？ ながい さんぽ だね！ ありがとう！"],
       ["It takes about two hours. The view from the top is great!", "やく 2じかん です。てっぺんからの ながめが すばらしい ですよ！", "A great view? I can't wait!", "すばらしい ながめ？ まちきれない！"],
     ]),

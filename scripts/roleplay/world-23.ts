@@ -389,13 +389,13 @@ export const WORLD_23: LessonRolePlay[] = [
   ], ["Everything is made of something!", "どんな ものも なにかで できてるんだね！"]),
 
   L(677, "haru", [
-    T("Look at this model of a paper factory! What's paper made from?", "この かみの こうじょうの もけいを みて！ かみは なにから できてる？", [
-      ["Paper is made from trees.", "かみは きから できてるよ。", "Right! But it doesn't look like wood!", "そのとおり！ でも きには みえないね！"],
-      ["It's made from trees! Wow!", "きから できてるんだ！ すごい！", "Yes! But it doesn't look like wood!", "そう！ でも きには みえないね！"],
+    T("Look at this model of a paper factory! What's paper made from?", "この かみの こうじょうの もけいを みて！ かみは なにから つくられる？", [
+      ["Paper is made from trees.", "かみは きから つくられるよ。", "Right! But it doesn't look like wood!", "そのとおり！ でも きには みえないね！"],
+      ["It's made from trees! Wow!", "きから つくられるんだ！ すごい！", "Yes! But it doesn't look like wood!", "そう！ でも きには みえないね！"],
     ]),
-    T("The wood changes a lot. What about glass? What's glass made from?", "きは すごく かわるんだね。ガラスは どう？ ガラスは なにから できてる？", [
-      ["Glass is made from sand.", "ガラスは すなから できてるよ。", "Sand! It changes a lot, too.", "すな！ それも すごく かわるね。"],
-      ["It's made from sand. Amazing!", "すなから できてるんだよ。すごい！", "Yes! The sand changes a lot.", "うん！ すなが すごく かわるんだ。"],
+    T("The wood changes a lot. What about glass? What's glass made from?", "きは すごく かわるんだね。ガラスは どう？ ガラスは なにから つくられる？", [
+      ["Glass is made from sand.", "ガラスは すなから つくられるよ。", "Sand! It changes a lot, too.", "すな！ それも すごく かわるね。"],
+      ["It's made from sand. Amazing!", "すなから つくられるんだよ。すごい！", "Yes! The sand changes a lot.", "うん！ すなが すごく かわるんだ。"],
     ]),
     T("This machine is so noisy! What is it doing?", "この きかい、すごく うるさい！ なにを してるの？", [
       ["It's making shiny paper!", "ぴかぴかの かみを つくってるよ！", "Shiny! I can see my face in it!", "ぴかぴか！ かおが うつってる！"],
@@ -668,7 +668,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["The result was a small difference. Only one centimeter.", "けっかは ちいさな ちがい。たった 1センチメートル。", "Only one centimeter!", "たった 1センチ！"],
     ]),
     T("So plants like music, right?", "じゃあ、しょくぶつは おんがくが すき なんだよね？", [
-      ["We can't be sure yet. We need to try again.", "まだ たしかとは いえない。もう いちど ためさないと。", "You're right. Let's use more plants next time.", "そうだね。つぎは もっと たくさんの しょくぶつで やろう。"],
+      ["We can't be sure yet. We need to try again.", "まだ たしかとは いえない。もう いちど ためす ひつようが あるね。", "You're right. Let's use more plants next time.", "そうだね。つぎは もっと たくさんの しょくぶつで やろう。"],
       ["Maybe. But we only used two plants.", "かもね。でも しょくぶつは 2つ だけ だったよ。", "Good point. Let's use more plants next time.", "いい ところに きづいたね。つぎは もっと たくさんの しょくぶつで やろう。"],
     ]),
   ], ["Honest scientists always try again!", "しょうじきな かがくしゃは いつも もう いちど ためすんだ！"]),

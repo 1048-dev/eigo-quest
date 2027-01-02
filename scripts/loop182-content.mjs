@@ -58,7 +58,7 @@ export const OPS = [
   ...A(471, 18, "It's B! It was great! I went to the beach. Summer is over, so we say was. Fantastic!", "こたえは B！「さいこう だった！ うみに いったよ。」 なつは おわったから was。すばらしい！", ["It was great! I went to the beach."]),
   ...A(472, 18, "It's B! How long did you stay? How long asks about time. Who asks about people. Did you hear it?", "こたえは B！「どのくらい いたの？」 How long は じかんを きくよ。Who は 人を きくよ。よく きけたかな？", ["How long did you stay?"]),
   ...A(474, 19, "It's B! My best day was my birthday. That day is over, so we say was. Fantastic!", "こたえは B！「いちばんの 日は たんじょうびでした。」 その 日は もう おわったから was。おみごと！", ["My best day was my birthday."]),
-  ...A(478, 18, "It's B! Last Sunday, I went to the library. Sunday is over, so go becomes went. Excellent diary writer!", "こたえは B！「この前の 日ようび、としょかんに 行きました。」 もう おわったから、go は went に なるよ。すばらしい にっきの かきて！", ["Last Sunday, I went to the library."]),
+  ...A(478, 18, "It's B! Last Sunday, I went to the library. Sunday is over, so go becomes went. Excellent diary writer!", "こたえは B！「このまえの 日ようび、としょかんに いきました。」 もう おわったから、go は went に なるよ。すばらしい にっきの かきて！", ["Last Sunday, I went to the library."]),
   ...A(482, 18, "It's A! I'm going to read a book. For a what question, answer with your plan. Perfect catch!", "こたえは A！「本を よむ つもりです。」 what の しつもんには、yes や no じゃ なくて よていで こたえるよ。ナイスキャッチ！", ["I'm going to read a book."]),
   ...A(487, 19, "It's B! It will rain in the afternoon. After will, no S. You're ready for TV!", "こたえは B！「ごごは あめが ふるでしょう。」 will の あとは s なし。テレビに でられるね！", ["It will rain in the afternoon."]),
   ...A(489, 19, "It's A! I'll open the door. You decide right now, so say I'll. Next week is way too late! You're a hero!", "こたえは A！「ドアを あけるね。」 いま きめた ことだから I'll。らいしゅうじゃ おそすぎるね！ あなたは ヒーロー！", ["I'll open the door."]),

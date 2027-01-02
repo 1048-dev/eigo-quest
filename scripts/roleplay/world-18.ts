@@ -361,15 +361,15 @@ export const WORLD_18: LessonRolePlay[] = [
       ["It can 〇〇.", "〇〇 が できるよ。", "Wow! Amazing!", "わあ！ すごい！"],
     ]),
     T("Is it a special animal?", "とくべつな どうぶつ？", [
-      ["Yes! It's one of the best hunters.", "うん！ かりが とても じょうずな どうぶつの 1つだよ。", "Wow! A super hunter!", "わあ！ スーパー ハンター！"],
-      ["Yes! It's one of the cutest animals.", "うん！ とても かわいい どうぶつの 1つだよ。", "Yes! So cute!", "うん！ かわいいよね！"],
-      ["Yes! It's one of the fastest animals.", "うん！ とても はやい どうぶつの 1つだよ。", "Wow! A speedy animal!", "わあ！ はやい どうぶつ！"],
+      ["Yes! It's one of the best hunters.", "うん！ かりが いちばん じょうずな どうぶつの 1つだよ。", "Wow! A super hunter!", "わあ！ スーパー ハンター！"],
+      ["Yes! It's one of the cutest animals.", "うん！ いちばん かわいい どうぶつの 1つだよ。", "Yes! So cute!", "うん！ かわいいよね！"],
+      ["Yes! It's one of the fastest animals.", "うん！ いちばん はやい どうぶつの 1つだよ。", "Wow! A speedy animal!", "わあ！ はやい どうぶつ！"],
     ]),
     T("Great! Now say your report in three sentences!", "いいね！ じゃあ レポートを 3つの ぶんで いって みて！", [
-      ["It's an owl. It moves quietly. It's one of the best hunters.", "フクロウです。しずかに うごきます。かりが とても じょうずな どうぶつの 1つです。", "Wonderful report!", "すばらしい レポート！"],
+      ["It's an owl. It moves quietly. It's one of the best hunters.", "フクロウです。しずかに うごきます。かりが いちばん じょうずな どうぶつの 1つです。", "Wonderful report!", "すばらしい レポート！"],
       ["It's a rabbit. It moves quickly. It can jump high.", "ウサギです。すばやく うごきます。たかく とべます。", "Great report! Hop, hop!", "いい レポート！ ぴょん、ぴょん！"],
     ]),
-    T("Now listen to my report! I watched a woodpecker. It's one of the loudest birds! Ask me a question!", "ぼくの レポートも きいて！ キツツキを かんさつ したよ。とても おとが おおきい とりの 1つなんだ！ しつもん してみて！", [
+    T("Now listen to my report! I watched a woodpecker. It's one of the loudest birds! Ask me a question!", "ぼくの レポートも きいて！ キツツキを かんさつ したよ。いちばん おとが おおきい とりの 1つなんだ！ しつもん してみて！", [
       ["How does it move?", "どんなふうに うごくの？", "It moves quickly up the tree!", "きを すばやく のぼって いくんだ！"],
       ["What can it do?", "なにが できるの？", "It can make holes in trees! Knock, knock!", "きに あなを あけられるんだ！ コン、コン！"],
     ]),

@@ -361,7 +361,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["They go to the water!", "みずの ほうに つづいてる！", "Yes! Let's add that to the board.", "うん！ それも ボードに たそう。"],
     ]),
     T("Mr. Mole has big paws. Is it Mr. Mole?", "モグラさんは おおきな てを してるよ。モグラさん かな？", [
-      ["No. It might be Pip, but it can't be Mr. Mole.", "ちがう。ピップ かもしれないけど、モグラさんの はずが ない。", "Right! Mr. Mole doesn't have three toes.", "そうだね！ モグラさんの ゆびは 3ぼん じゃない。"],
+      ["No. It might be Pip, but it can't be Mr. Mole.", "ちがう。ピップ かもしれないけど、モグラさんの はずは ない。", "Right! Mr. Mole doesn't have three toes.", "そうだね！ モグラさんの ゆびは 3ぼん じゃない。"],
       ["No! Mr. Mole has paws, not three toes.", "ちがう！ モグラさんの あしは ゆびが 3ぼん じゃないよ。", "Right! So it's not Mr. Mole.", "そうだね！ だから モグラさん じゃない。"],
     ]),
     T("Pip is blue, and the feather is blue. Is it Pip?", "ピップは あおくて、はねも あおい。ピップ かな？", [
