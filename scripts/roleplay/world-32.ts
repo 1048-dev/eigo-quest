@@ -446,17 +446,17 @@ export const WORLD_32: LessonRolePlay[] = [
   ], ["Twice as many, half, and one quarter. You're great with numbers!", "2ばい、はんぶん、4ぶんの 1。かずが とくい だね！"]),
 
   L(949, "haru", [
-    T("Let's pretend I'm Dr. Mira. Look at this pie chart! The whole circle is all the land on Earth. Ask me about it!", "わたしは ミラはかせって ことに しよう。この えんグラフを みて！ まる ぜんたいが ちきゅうの りく ぜんぶ なの。きいて みて！", [
+    T("Let's pretend I'm Dr. Mira. Look at this pie chart! The whole circle is all the land on Earth. Ask me about it!", "わたしは ミラはかせって ことに しよう。この えんグラフを みて！ まる ぜんたいが ちきゅうの りくち ぜんぶ なの。きいて みて！", [
       ["What does the yellow part show?", "きいろい ところは なにを あらわして いるの？", "Good question! Read the label and see.", "いい しつもん！ ラベルを よんで みて。"],
       ["It looks like a pizza! What does the yellow part show?", "ピザ みたい！ きいろい ところは なにを あらわして いるの？", "Ha ha! Read the label and see.", "あはは！ ラベルを よんで みて。"],
     ]),
     T("Here's the label. What does the yellow part show?", "これが ラベルよ。きいろい ところは なにを あらわして いる？", [
       ["It shows the deserts.", "さばくを あらわして いるよ。", "That's right!", "そのとおり！"],
-      ["It shows the deserts. Look, it's a big part!", "さばくを あらわして いるよ。みて、おおきい ぶぶん だね！", "Yes! A big part of the land.", "そう！ りくの おおきな ぶぶん なの。"],
+      ["It shows the deserts. Look, it's a big part!", "さばくを あらわして いるよ。みて、おおきい ぶぶん だね！", "Yes! A big part of the land.", "そう！ りくちの おおきな ぶぶん なの。"],
     ]),
     T("How big is the yellow part? Read the number!", "きいろい ところは どのくらい？ すうじを よんで！", [
-      ["About thirty percent of the land is desert.", "りくの やく 30パーセントが さばく です。", "That's right! That's almost one third!", "そのとおり！ ほぼ 3ぶんの 1 ね！"],
-      ["Wow! About thirty percent of the land is desert.", "わあ！ りくの やく 30パーセントが さばく です。", "Yes! There are deserts all over the world.", "そう！ さばくは せかいじゅうに あるの。"],
+      ["About thirty percent of the land is desert.", "りくちの やく 30パーセントが さばく です。", "That's right! That's almost one third!", "そのとおり！ ほぼ 3ぶんの 1 ね！"],
+      ["Wow! About thirty percent of the land is desert.", "わあ！ りくちの やく 30パーセントが さばく です。", "Yes! There are deserts all over the world.", "そう！ さばくは せかいじゅうに あるの。"],
     ]),
     T("Now look at this blue circle. The blue part shows water. Can you read the number?", "こんどは この あおい えんグラフを みて。あおい ところは みずよ。すうじを よめる？", [
       ["Sure! About seventy percent of Earth's surface is water.", "いいよ！ ちきゅうの ひょうめんの やく 70パーセントが みず です。", "That's right! So much water!", "そのとおり！ みずが いっぱい！"],

@@ -315,7 +315,7 @@ export const WORLD_38: LessonRolePlay[] = [
 
   L(1123, "kiko", [
     T("Let's pretend I'm Puff. Yesterday I had a little argument with the wind. Here's my Think-Back Card. Ask me the first question!", "わたしは パフって ことに しよう。きのう、かぜと ちょっと いいあいを したの。これが わたしの ふりかえり カード。さいしょの しつもんを して！", [
-      ["What could you have done differently?", "ちがう やりかたで できた ことは ある？", "I could have listened to the wind. It was trying to help me!", "かぜの はなしを きけば よかった。わたしを たすけようと して いたの！"],
+      ["What could you have done differently?", "どう すれば よかったと おもう？", "I could have listened to the wind. It was trying to help me!", "かぜの はなしを きけば よかった。わたしを たすけようと して いたの！"],
       ["What happened between you and the wind?", "かぜと なにが あったの？", "The wind pushed me, and I got grumpy. But it was trying to help me!", "かぜが わたしを おして、ふきげんに なったの。でも たすけようと して くれて いたのよ！"],
     ]),
     T("Now it's your turn. Let's pretend you and a friend argued about a game. What happened?", "こんどは きみの ばん。きみと ともだちが ゲームの ことで いいあいを した ことに しよう。なにが あったの？", [
@@ -326,7 +326,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["I felt angry at first, but then I felt bad.", "さいしょは おこって いたけど、そのあと いやな きもちに なった。", "That's honest. Thank you for sharing.", "すなおね。はなして くれて ありがとう。"],
       ["I was upset, because it didn't feel fair.", "むかむか した。ずるいって かんじたから。", "I understand. Fair play matters.", "わかるわ。ルールを まもるのは たいせつ だもの。"],
     ]),
-    T("Look at the card again. What could you have done differently?", "もう いちど カードを みて。ちがう やりかたで できた ことは ある？", [
+    T("Look at the card again. What could you have done differently?", "もう いちど カードを みて。どう すれば よかったと おもう？", [
       ["I could have asked first.", "さきに きけば よかった。", "Asking first is a great idea.", "さきに きくのは いい かんがえね。"],
       ["I could have taken a deep breath.", "しんこきゅう すれば よかった。", "Yes! A deep breath helps a lot.", "そう！ しんこきゅうは とても きくわ。"],
     ]),

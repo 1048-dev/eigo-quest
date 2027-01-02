@@ -71,17 +71,17 @@ export const WORLD_05: LessonRolePlay[] = [
       ["Goodbye.", "さようなら。", "Goodbye! Wave, wave!", "さようなら！ ふり ふり！"],
       ["Goodbye, Birimo!", "さようなら、ビリモ！", "Goodbye! See you soon!", "さようなら！ また すぐ あおうね！"],
     ]),
-    T("Now I'm in Spain! People say adios. Adios! See you later!", "こんどは スペイン！ アディオスって いうよ。アディオス！ またね！", [
-      ["See you later.", "またね。", "Adios! See you!", "アディオス！ またね！"],
-      ["Adios! See you later!", "アディオス！ またね！", "Ha ha! You speak Spanish!", "あはは！ スペインごが はなせるね！"],
+    T("Now I'm in Spain! People say adios. Adios! See you later!", "こんどは スペイン！ アディオスって いうよ。アディオス！ またあとでね！", [
+      ["See you later.", "またあとでね。", "Adios! See you!", "アディオス！ またね！"],
+      ["Adios! See you later!", "アディオス！ またあとでね！", "Ha ha! You speak Spanish!", "あはは！ スペインごが はなせるね！"],
     ]),
     T("Now I'm going to the park!", "こんどは こうえんに いくよ！", [
       ["Have a nice day!", "いい 1にちを！", "Thank you! You, too!", "ありがとう！ きみもね！"],
-      ["Have fun! See you later!", "たのしんでね！ またね！", "Thanks! See you later!", "ありがとう！ またね！"],
+      ["Have fun! See you later!", "たのしんでね！ またあとでね！", "Thanks! See you later!", "ありがとう！ またあとでね！"],
     ]),
     T("Now you go home! What do you say?", "こんどは きみが かえる ばん！ なんて いう？", [
       ["Goodbye! Have a nice day!", "さようなら！ いい 1にちを！", "You, too! Bye!", "きみもね！ バイバイ！"],
-      ["See you later, Birimo!", "またね、ビリモ！", "See you later! Come back soon!", "またね！ また きてね！"],
+      ["See you later, Birimo!", "またあとでね、ビリモ！", "See you later! Come back soon!", "またあとでね！ また きてね！"],
     ]),
   ], ["Goodbye, my friend! Come back soon!", "さようなら、ともだち！ また きてね！"]),
 

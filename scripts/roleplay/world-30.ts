@@ -361,15 +361,15 @@ export const WORLD_30: LessonRolePlay[] = [
       ["Yes, but I'm a little nervous.", "うん、でも ちょっと きんちょう してる。", "Take a deep breath. You can do it!", "おおきく いきを すって。きみなら できるよ！"],
     ]),
     T("Beep! Tell me about your invention!", "ピッ！ きみの はつめいを おしえて！", [
-      ["Hello, judges! This is an invention that helps older people carry bags.", "しんさいんの みなさん、こんにちは！ これは おとしよりが ふくろを はこぶのを たすける はつめいです。", "Interesting! Beep!", "おもしろい！ ピッ！"],
+      ["Hello, judges! This is an invention that helps older people carry bags.", "しんさいんの みなさん、こんにちは！ これは おとしよりが にもつを はこぶのを たすける はつめいです。", "Interesting! Beep!", "おもしろい！ ピッ！"],
       ["This is the Follow-Me Bag. It follows you up the hill!", "これは「ついて くる かばん」です。さかを ついて のぼります！", "A bag that follows you? Wow!", "ついて くる かばん？ すごい！"],
     ]),
     T("How does it work?", "どう やって うごくの？", [
-      ["Let me show you how it works. Mr. Shell, please walk.", "うごきかたを おみせします。シェルさん、あるいて ください。", "Wow! It's following him up the hill!", "わあ！ シェルさんに ついて さかを のぼってる！"],
+      ["Let me show you how it works. Mr. Shell, please walk.", "どう うごくか おみせします。シェルさん、あるいて ください。", "Wow! It's following him up the hill!", "わあ！ シェルさんに ついて さかを のぼってる！"],
       ["It uses sensors to find you. When you walk, it moves.", "センサーで ひとを みつけます。あるくと うごきます。", "Very clever! Beep!", "とても かしこい！ ピッ！"],
     ]),
     T("Why is your invention important?", "どうして きみの はつめいは たいせつ なの？", [
-      ["Because older people can't carry heavy bags up the hill.", "おとしよりは おもい ふくろを もって さかを のぼれない から。", "I see. That's a real problem.", "なるほど。それは ほんとうに こまるね。"],
+      ["Because older people can't carry heavy bags up the hill.", "おとしよりは おもい にもつを もって さかを のぼれない から。", "I see. That's a real problem.", "なるほど。それは ほんとうに こまるね。"],
       ["I think it's important because older people can go out more.", "おとしよりが もっと でかけられるから、たいせつだと おもいます。", "That's a kind idea. Beep!", "やさしい かんがえ だね。ピッ！"],
     ]),
     T("Beep! I see. Is there anything else?", "ピッ！ なるほど。ほかに なにか ある？", [

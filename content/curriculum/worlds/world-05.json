@@ -1975,7 +1975,7 @@
           {
             "speaker": "Kiko",
             "en": "See you later! Come back soon!",
-            "ja": "またね！また きてね！"
+            "ja": "またあとでね！また きてね！"
           }
         ],
         "aiTask": {
@@ -2017,12 +2017,12 @@
             {
               "partner": {
                 "en": "Now I'm in Spain! People say adios. Adios! See you later!",
-                "ja": "こんどは スペイン！ アディオスって いうよ。アディオス！ またね！"
+                "ja": "こんどは スペイン！ アディオスって いうよ。アディオス！ またあとでね！"
               },
               "answers": [
                 {
                   "en": "See you later.",
-                  "ja": "またね。",
+                  "ja": "またあとでね。",
                   "reply": {
                     "en": "Adios! See you!",
                     "ja": "アディオス！ またね！"
@@ -2030,7 +2030,7 @@
                 },
                 {
                   "en": "Adios! See you later!",
-                  "ja": "アディオス！ またね！",
+                  "ja": "アディオス！ またあとでね！",
                   "reply": {
                     "en": "Ha ha! You speak Spanish!",
                     "ja": "あはは！ スペインごが はなせるね！"
@@ -2054,10 +2054,10 @@
                 },
                 {
                   "en": "Have fun! See you later!",
-                  "ja": "たのしんでね！ またね！",
+                  "ja": "たのしんでね！ またあとでね！",
                   "reply": {
                     "en": "Thanks! See you later!",
-                    "ja": "ありがとう！ またね！"
+                    "ja": "ありがとう！ またあとでね！"
                   }
                 }
               ]
@@ -2078,10 +2078,10 @@
                 },
                 {
                   "en": "See you later, Birimo!",
-                  "ja": "またね、ビリモ！",
+                  "ja": "またあとでね、ビリモ！",
                   "reply": {
                     "en": "See you later! Come back soon!",
-                    "ja": "またね！ また きてね！"
+                    "ja": "またあとでね！ また きてね！"
                   }
                 }
               ]
@@ -2217,7 +2217,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "In Spain, people say Adios. Adios! See you later! See you later! Come back soon! スペインの さようならは アディオス。ハルくんと キコちゃんは、また あとでね、また きてねって いったね。",
-            "subtitleJa": "エマせんせい「スペインでは アディオスと いうよ。」 ハルくん「アディオス！ またあとでね！」 キコちゃん「またね！ また きてね！」",
+            "subtitleJa": "エマせんせい「スペインでは アディオスと いうよ。」 ハルくん「アディオス！ またあとでね！」 キコちゃん「またあとでね！ また きてね！」",
             "subtitleEn": "In Spain, people say Adios. / Adios! See you later! / See you later! Come back soon!",
             "gesture": "wave",
             "slide": {
@@ -2388,7 +2388,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn. ともだちが かえるよ。てを ふって、すきな さようならを ふたつ つなげて いってみよう。",
-            "subtitleJa": "あなたの ばん。ともだちが かえるよ。てを ふって、さようならの あいさつを 2つ つなげて いおう。 たとえば「またね。」「よい いちにちを！」",
+            "subtitleJa": "あなたの ばん。ともだちが かえるよ。てを ふって、さようならの あいさつを 2つ つなげて いおう。 たとえば「またあとでね。」「いい 1にちを！」",
             "subtitleEn": "Your turn. See you later. Have a nice day!",
             "gesture": "open_hands",
             "slide": {
@@ -2437,7 +2437,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "You said See you later and Have a nice day! You know Adios, too. おわりの おとの ききくらべも ばっちり。このあと ビリモと おはなし してみてね。See you later!",
-            "subtitleJa": "See you later. と Have a nice day! が いえたね。アディオスも しったよ。st・nd・mp も ばっちり。このあと ビリモと おはなし してみてね。またあとでね！ さいごに「スペインの さようならだよ。」",
+            "subtitleJa": "See you later. と Have a nice day! が いえたね。アディオスも しったよ。st・nd・mp も ばっちり。このあと ビリモと おはなし してみてね。またあとでね！ さいごに「アディオス！ スペインの さようならだよ。」",
             "subtitleEn": "You said See you later and Have a nice day! You know Adios, too. See you later!",
             "gesture": "wave",
             "slide": {

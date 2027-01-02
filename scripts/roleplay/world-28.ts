@@ -746,7 +746,7 @@ export const WORLD_28: LessonRolePlay[] = [
       ["It's so beautiful! Violet is my favorite color!", "とても きれい！ むらさきは わたしの すきな いろ！", "Yes! It's so beautiful!", "そう！ とても きれい！"],
     ]),
     T("You made so many friends. What did you learn on the bridge?", "たくさん ともだちが できたね。はしの うえで なにを まなんだ？", [
-      ["Our languages are different, but our hearts are the same.", "ことばは ちがうけど、こころは おなじ。", "What a wonderful thing to learn!", "なんて すてきな まなび！"],
+      ["Our languages are different, but our hearts are the same.", "わたしたちの ことばは ちがうけど、こころは おなじだよ。", "What a wonderful thing to learn!", "なんて すてきな まなび！"],
       ["I learned Moi, Jambo, and Hola!", "モイ、ジャンボ、オラを おぼえたよ！", "Three new words! Wonderful!", "あたらしい ことばが 3つ！ すてき！"],
     ]),
     T("Can you say hello in three languages?", "3つの ことばで こんにちはって いえる？", [
