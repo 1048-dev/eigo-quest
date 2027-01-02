@@ -64,7 +64,7 @@ export const OPS = [
   // L904 s6: appended board = Birimo's line "Look! My top is spinning! Round and round!" — subtitle called it きょうの 文「くるくる まわる！」
   [904, S(6), " きょうの 文「くるくる まわる！」", " ビリモ「見て！ ぼくの こまが まわってる！ くるくる くるくる！」"],
   // L1037 s20: today's sentences worded unlike school/s1/s14/s15/s16 (かんこうきゃく / のせよう？ / としょかん)
-  [1037, S(20), "きょうの 文「かんこうきゃくの ための 地図を つくるのは どう？」「地図に なにを のせよう？ ― としょかんと 公園を のせよう。」", "きょうの 文「まちに くる 人の ために 地図を つくるのは どう？」「地図に なにを のせる？ ― 図書館と 公園を のせよう。」"],
+  [1037, S(20), "きょうの 文「かんこうきゃくの ための 地図を つくるのは どう？」「地図に なにを のせよう？ ― としょかんと 公園を のせよう。」", "きょうの 文「まちに くる 人の ために 地図を つくるのは どう？」「地図に なにを のせる？ ― 図書館と 公園を のせよう。」 purchase（buy の かしこまった ことば）"],
   // L1178 s17: today's sentence split into two sentences unlike school/s1/s14/s20
   [1178, S(17), "きょうの 文「いちばん むずかしかったのは 人の まえで 話す こと。だけど、つづけたんだ。」", "きょうの 文「いちばん むずかしかったのは 人の まえで 話す ことだったけど、つづけたんだ。」"],
   // L723 s20: bat = こうもり everywhere in the lesson (school/vocab-free steps/s1/s6/s8/s14/s19/CONV/RP); only the wrap wrote コウモリ (owner loop267:127)

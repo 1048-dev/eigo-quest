@@ -55,7 +55,7 @@ export const OPS = [
   // L1112 s18: today's sentence worded differently (おばあちゃん vs おばあさん everywhere) (owner loop264:140)
   [1112, "teacher.segments.18.subtitleJa", "きょうの 文「あなたの やさしさに かんしゃ して いるよ、ローワンおばあちゃん。」", "きょうの 文「ローワンおばあさん、やさしく して くれて、ほんとうに ありがとう。」"],
   // L1172 s8: "Hello! I'm Haru." split into 3 quotes; words differ from the rest (owner loop265:476)
-  [1172, "teacher.segments.8.subtitleJa", "「さいしょの じゅぎょうを おぼえてる？」「ぼくたち、Hello! って いったね。」「ぼくは ハル。」「その ころ", "「さいしょの レッスン、おぼえてる？ ぼくたち『Hello! I'm Haru.』って いったんだよ。」「その ころ"],
+  [1172, "teacher.segments.8.subtitleJa", "「さいしょの じゅぎょうを おぼえてる？」「ぼくたち、Hello! って いったね。」「ぼくは ハル。」「その ころ", "「さいしょの レッスン、おぼえてる？ ぼくたち『Hello! I'm Haru.』って いったんだよ。」ビリモ「その ころ"],
   // L860 wrap: today's sentences half-quoted / worded differently (owner loop266:446)
   [860, "teacher.segments.20.subtitleJa", "きょうの 文「もっと おしえて くれる？」「おもしろいね！」「つぎに なにが あったの？」", "きょうの 文「どうして そう おもうの？ もっと おしえて くれる？」「おもしろいですね！ それから どう なったんですか？」"],
   // L895 goal + wrap: today's sentences worded differently from s14/s15/s6 (owner loop265:392, loop266:455)

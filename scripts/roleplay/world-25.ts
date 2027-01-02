@@ -683,8 +683,8 @@ export const WORLD_25: LessonRolePlay[] = [
 
   L(749, "haru", [
     T("This is our last walk in the cave. Look ahead! What do you see?", "どうくつの さいごの たんけん だよ。まえを みて！ なにが みえる？", [
-      ["There's a light at the end of the tunnel.", "トンネルの おわりに ひかりが ある。", "A light! Let's walk to it.", "ひかり！ そこまで あるこう。"],
-      ["There's a light! It's so bright!", "ひかりが ある！ すごく あかるい！", "A light! Let's walk to it.", "ひかり！ そこまで あるこう。"],
+      ["There's a light at the end of the tunnel.", "トンネルの おわりに あかりが ある。", "A light! Let's walk to it.", "あかり！ そこまで あるこう。"],
+      ["There's a light! It's so bright!", "あかりが ある！ すごく あかるい！", "A light! Let's walk to it.", "あかり！ そこまで あるこう。"],
     ]),
     T("Listen! Whoooo. What do you think it is?", "きいて！ ヒューー。なんだと おもう？", [
       ["It might be a bat.", "こうもり かもしれない。", "A bat? Maybe. But I think it's a ghost!", "こうもり？ そうかも。でも ぼくは おばけ だと おもう！"],
@@ -695,8 +695,8 @@ export const WORLD_25: LessonRolePlay[] = [
       ["It can't be a ghost! Ghosts aren't real.", "おばけの はずが ない！ おばけは ほんとは いないよ。", "OK, OK!", "わかった、わかった！"],
     ]),
     T("Let me guess again. It might be a bat!", "もう いちど あてて みるね。こうもり かもしれない！", [
-      ["No, it must be the wind.", "ううん、きっと かぜだよ。", "You're right! I can feel the wind.", "ほんとだ！ かぜを かんじる。"],
-      ["No, it must be the wind. Feel the air!", "ううん、きっと かぜだよ。くうきを かんじて！", "You're right! The air is moving.", "ほんとだ！ くうきが うごいてる。"],
+      ["No, it must be the wind.", "ううん、かぜに ちがいないよ。", "You're right! I can feel the wind.", "ほんとだ！ かぜを かんじる。"],
+      ["No, it must be the wind. Feel the air!", "ううん、かぜに ちがいないよ。くうきを かんじて！", "You're right! The air is moving.", "ほんとだ！ くうきが うごいてる。"],
     ]),
     T("Look! Luma gave us something. It's an invitation! What does it say?", "みて！ ルーマが なにか くれたよ。しょうたいじょう だ！ なんて かいて ある？", [
       ["Follow the echoes to the Theater of Echoes.", "こだまを たどって、ひびきの げきじょうへ。", "The Theater of Echoes! It sounds fun!", "ひびきの げきじょう！ たのしそう！"],

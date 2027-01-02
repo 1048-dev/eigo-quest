@@ -191,7 +191,7 @@ export const OPS = [
   [1195,"teacher.segments.9.subtitleJa","ありがとうの ひかりが ともったよ！","ありがとうの ひかりが ともったよ！ セレストが「かがやきつづけて！」って。"],
   [1198,"teacher.segments.7.subtitleJa","ハルくん「ことばが あると、","ハルくん「いい れいだね。ぼくの りゆうは すこし ちがうよ。ことばが あると、"],
   [1199,"teacher.segments.6.subtitleJa","ハルくん「そつぎょうの","ハルくん「見て、星が いっぱい。そつぎょうの"],
-  [1200,"teacher.segments.7.subtitleJa","6 本目の すじが ひかった！","6 本目の すじ、はじまりの ひかりが ともった！"],
+  [1200,"teacher.segments.7.subtitleJa","6 本目の すじが ひかった！","6 つめの 光の 先、はじまりの 光が ともった！"],
   [1109,"teacher.segments.10.slide.items",null,["stumble","whoosh","nervously","as quiet as a mouse","The thing under the bed was not a monster, but a puppy"]],
   [1106,"teacher.segments.10.slide.items",null,["glance","sizzle","gently","as cold as ice","She had never seen the sea before, and now it was right in front of her"]],
   [1107,"teacher.segments.10.slide.items",null,["wander","rustle","curiously","as light as a feather","Little by little, the fog cleared, and they saw the castle"]],
