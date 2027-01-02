@@ -706,7 +706,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["Hello, everyone! Welcome to the Green Laboratory Science Fair!", "みなさん、こんにちは！ みどりの けんきゅうじょ かがくフェアへ ようこそ！", "Everyone is smiling!", "みんな にこにこ してる！"],
     ]),
     T("Now tell us about your team. What was your question?", "じゃあ、きみの チームの ことを おしえて。しつもんは なに だった？", [
-      ["Our question was \"Why is the Sleeping Seed still sleeping?\"", "わたしたちの しつもんは「どうして ねむる たねは まだ ねむってるの？」でした。", "Everyone wants to know that!", "みんな それを しりたいよね！"],
+      ["Our question was \"Why is the Sleeping Seed still sleeping?\"", "わたしたちの しつもんは「ねむる たねは どうして まだ ねて いるの？」でした。", "Everyone wants to know that!", "みんな それを しりたいよね！"],
       ["We wanted to know why the seed didn't wake up.", "たねが どうして めを さまさないのか しりたかったんです。", "A big mystery!", "おおきな なぞ！"],
     ]),
     T("What did you predict?", "どう よそうしたの？", [
@@ -723,7 +723,7 @@ export const WORLD_23: LessonRolePlay[] = [
     ]),
     T("Wait, there's something on the first leaf. What is it?", "まって、さいしょの はっぱに なにか ついてる。なにかな？", [
       ["It's a silver ticket!", "ぎんいろの きっぷだ！", "A silver ticket! It says Cloudtop Railway!", "ぎんいろの きっぷ！「くもの うえの てつどう」って かいて ある！"],
-      ["It's a ticket! It says Cloudtop Railway.", "きっぷだ！「くもの うえの てつどう」って かいて ある。", "Cloudtop Railway! The station is on the roof!", "くもの うえの てつどう！ えきは やねの うえ だって！"],
+      ["It's a ticket! It says Cloudtop Railway.", "きっぷだ！「くもの うえの てつどう」って かいて ある。", "Cloudtop Railway! The station is on the roof!", "くもの うえの てつどう！ えきは けんきゅうじょの おくじょう だって！"],
     ]),
   ], ["This was the best science fair ever!", "さいこうの かがくフェア だったね！"]),
 ];

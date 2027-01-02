@@ -356,8 +356,8 @@ export const WORLD_28: LessonRolePlay[] = [
 
   L(825, "haru", [
     T("Let's pretend I'm Iris. Welcome to Opinion Corner! You're first. Please start!", "ぼくが イリスって ことに しよう。いけん はっぴょう コーナーへ ようこそ！ きみが さいしょ。はじめて！", [
-      ["I think picnics are the best. First, the food is tasty. Second, we can play outside.", "ピクニックが いちばんだと おもう。1つめ、ごはんが おいしい。2つめ、そとで あそべる。", "Two good reasons!", "いい りゆうが 2つ！"],
-      ["I think picnics are the best. The food is tasty!", "ピクニックが いちばんだと おもう。ごはんが おいしいの！", "Tasty food! Yes!", "おいしい ごはん！ そうだね！"],
+      ["I think picnics are the best. First, the food is tasty. Second, we can play outside.", "ピクニックが いちばんだと おもう。1つめ、たべものが おいしい。2つめ、そとで あそべる。", "Two good reasons!", "いい りゆうが 2つ！"],
+      ["I think picnics are the best. The food is tasty!", "ピクニックが いちばんだと おもう。たべものが おいしいの！", "Tasty food! Yes!", "おいしい たべもの！ そうだね！"],
     ]),
     T("How do you end your speech?", "スピーチの おわりは どう する？", [
       ["Thank you for listening. Do you agree?", "きいて くれて ありがとう。さんせい ですか？", "Yes, I agree! Your speech was great.", "うん、さんせい！ すばらしい スピーチ だったよ。"],

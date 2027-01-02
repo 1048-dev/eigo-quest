@@ -27,7 +27,7 @@ export const OPS = [
   [419,"teacher.segments.8.slide.items",null,["80 yen each","400 yen","That's too expensive."]],
   [437,"teacher.segments.17.say","there's a window!","there's a window! On the right, there's a door!"],
   [437,"teacher.segments.17.subtitleEn","there's a window!","there's a window! On the right, there's a door!"],
-  [437,"teacher.segments.17.subtitleJa","there's a window！","there's a window！ On the right, there's a door！"],
+  [437,"teacher.segments.17.subtitleJa","there's a window！","there's a window！（ひだりには まどが ある！） On the right, there's a door！"],
   [538,"teacher.segments.7.slide.items.0",null,"You can see colorful birds here. It's quieter in the morning."],
   [538,"teacher.segments.8.slide.items",null,["the biggest rock","the most beautiful place","You can ～."]],
   [538,"teacher.segments.16.slide.items.0",null,"This is the most ～ place."],

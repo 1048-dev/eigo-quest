@@ -468,12 +468,12 @@ export const WORLD_25: LessonRolePlay[] = [
 
   L(740, "birimo", [
     T("Welcome to the Riddle Contest! You're first. Tell me your riddle!", "なぞなぞ たいかいへ ようこそ！ きみが いちばん。なぞなぞを だして！", [
-      ["I'm round. I have a face, but no eyes.", "わたしは まるいよ。かおが あるけど、めは ない。", "Round, with a face. Let me think!", "まるくて、かおが ある。かんがえさせて！"],
-      ["I'm round. I have a face, but no eyes. What am I?", "わたしは まるいよ。かおが あるけど、めは ない。なーんだ？", "Round, with a face. Let me think!", "まるくて、かおが ある。かんがえさせて！"],
+      ["I'm round. I have a face, but no eyes.", "わたしは まるいよ。かおは あるけど、めは ない。", "Round, with a face. Let me think!", "まるくて、かおが ある。かんがえさせて！"],
+      ["I'm round. I have a face, but no eyes. What am I?", "わたしは まるいよ。かおは あるけど、めは ない。なーんだ？", "Round, with a face. Let me think!", "まるくて、かおが ある。かんがえさせて！"],
     ]),
     T("Are you a giant cookie?", "きみは きょだいな クッキー？", [
-      ["No, I'm not! Here's a tiny hint. You look at me in the morning.", "ちがうよ！ ちょっとだけ ヒント。あさ わたしを みるよ。", "In the morning? Let me think!", "あさ？ かんがえさせて！"],
-      ["No, I'm not! Here's a tiny hint. You look at me every day.", "ちがうよ！ ちょっとだけ ヒント。まいにち わたしを みるよ。", "Every day? Let me think!", "まいにち？ かんがえさせて！"],
+      ["No, I'm not! Here's a tiny hint. You look at me in the morning.", "ちがうよ！ ちいさな ヒントだよ。あさ わたしを みるよ。", "In the morning? Let me think!", "あさ？ かんがえさせて！"],
+      ["No, I'm not! Here's a tiny hint. You look at me every day.", "ちがうよ！ ちいさな ヒントだよ。まいにち わたしを みるよ。", "Every day? Let me think!", "まいにち？ かんがえさせて！"],
     ]),
     T("Are you a clock?", "きみは とけい？", [
       ["Yes, I am!", "うん、そうだよ！", "Hooray! I get a point!", "やったー！ ぼくに 1てん！"],

@@ -21,9 +21,9 @@ export const OPS = [
   // L165 s20 wrap: voice appends "Go straight. Turn right. Here it is!" (board item 2) but the subtitle skipped it
   [165, "teacher.segments.20.subtitleJa", "「わたしたちの がっこうへ ようこそ！」「ここが", "「わたしたちの がっこうへ ようこそ！」「まっすぐ いって。みぎに まがって。ここだよ！」「ここが"],
   // L175 s8: today's sentences worded differently from the rest of the lesson (ちいさな ねこ / それから)
-  [175, "teacher.segments.8.subtitleJa", "たとえば「むかしむかし…」「わたしは こねこ。」「まず、こうえんに いく。」「つぎに、おにごっこを する。」", "たとえば「むかし むかし…」「わたしは ちいさな ねこ。」「まず、こうえんに いく。」「それから、おにごっこを する。」"],
+  [175, "teacher.segments.8.subtitleJa", "たとえば「むかしむかし…」「わたしは こねこ。」「まず、こうえんに いく。」「つぎに、おにごっこを する。」", "たとえば「むかし むかし、わたしは ちいさな ねこ。」「まず、こうえんに いく。それから、おにごっこを する。」"],
   // L175 s20 wrap: same wording fix + the appended "The end. Thank you for listening." board sentence
-  [175, "teacher.segments.20.subtitleJa", "「わたしは こねこ。」「まず、こうえんに いく。」「つぎに、おにごっこを する。」", "「わたしは ちいさな ねこ。」「まず、こうえんに いく。」「それから、おにごっこを する。」「おしまい。きいてくれて ありがとう。」"],
+  [175, "teacher.segments.20.subtitleJa", "「わたしは こねこ。」「まず、こうえんに いく。」「つぎに、おにごっこを する。」", "「まず、こうえんに いく。それから、おにごっこを する。」「おしまい。きいてくれて ありがとう。」"],
   // words differ from the rest of the SAME lesson (today's sentence / たとえば endings)
   [421, J(8), "「くさが うごいて いる。」", "「くさが ゆれて いる。」"],
   [807, J(8), "「こどもは なんじかん ねむると いい？」「9から 12じかん。」", "「こどもは なんじかん ねると いい？」「9じかんから 12じかん。」"],

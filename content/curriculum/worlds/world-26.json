@@ -1422,7 +1422,7 @@
             {
               "partner": {
                 "en": "Let's pretend I'm Mr. Hoot. Our play has four roles. Which role do you want?",
-                "ja": "ぼくが フートさんって ことに しよう。この げきには やくが 4つ あるよ。きみは どの やくが いい？"
+                "ja": "ぼくが フートさんって ことに しよう。この げきには やくが 4つ あるよ。きみは どの やくが やりたい？"
               },
               "answers": [
                 {
@@ -1491,18 +1491,18 @@
               "answers": [
                 {
                   "en": "Which role do you want?",
-                  "ja": "どの やくが いい？",
+                  "ja": "どの やくが やりたい？",
                   "reply": {
                     "en": "I want to be the knight! He's so brave.",
-                    "ja": "きしの やくが いい！ とても ゆうかん だから。"
+                    "ja": "きしの やくが やりたい！ とても ゆうかん だから。"
                   }
                 },
                 {
                   "en": "Hello, actor! Which role do you want?",
-                  "ja": "こんにちは、やくしゃさん！ どの やくが いい？",
+                  "ja": "こんにちは、やくしゃさん！ どの やくが やりたい？",
                   "reply": {
                     "en": "Hello! I want to be the knight!",
-                    "ja": "こんにちは！ きしの やくが いい！"
+                    "ja": "こんにちは！ きしの やくが やりたい！"
                   }
                 }
               ]
@@ -1711,7 +1711,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the point. Kiko says it softly. I'd like to try the little bird. I'd like to try is polite!",
-            "subtitleJa": "ポイント。キコちゃんは やさしく いうよ。「わたしは ことりの やくを やって みたい。」 I'd like to try は ていねいな いいかた！ たとえば「ちいさいけど、かしこいの。」「げきで ドラゴンの やくを やりたい。」",
+            "subtitleJa": "ポイント。キコちゃんは やさしく いうよ。「わたしは ことりの やくを やって みたい。」 I'd like to try は ていねいな いいかた！ キコちゃん「わたしは ことりの やくを やって みたい。ちいさいけど、かしこいの。」 きょうの 文「げきで ドラゴンの やくを やりたい。」",
             "subtitleEn": "Here's the point. Kiko says it softly. I'd like to try the little bird. I'd like to try is polite!",
             "gesture": "nod",
             "slide": {
@@ -1833,7 +1833,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Which role do you want? I want to be the princess.",
-            "subtitleJa": "「どの やくが やりたい？」「おひめさまの やくが やりたい。」",
+            "subtitleJa": "「どの やくが やりたい？ ― おひめさまの やくが やりたい。」",
             "subtitleEn": "Which role do you want? I want to be the princess.",
             "gesture": "nod",
             "slide": {

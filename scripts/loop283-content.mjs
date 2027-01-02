@@ -37,7 +37,7 @@ export const OPS = [
   // L938 wrap: ふとい/とげ/へらさない -> ぶあつい/トゲ/にがさない as in the rest of the lesson
   [938, "teacher.segments.20.subtitleJa", "きょうの 文「サボテンは ふとい くきに 水を ためる。」「サボテンの とげは とくべつな はっぱ。」「どうして サボテンには とげが あるの？ ― 水を へらさない ためと、どうぶつを 近づけない ため。」", "きょうの 文「サボテンは ぶあつい くきに みずを ためて いる。」「サボテンの トゲは とくべつな はっぱ。」「どうして サボテンには トゲが あるの？ ― みずを にがさない ためと、どうぶつを ちかづけない ため。」"],
   // L565 wrap: voice ends with "Any questions?" (board item 3) but the subtitle stops before it
-  [565, "teacher.segments.20.subtitleJa", "「この ひもを ひっぱって つかう。」", "「この ひもを ひっぱって つかう。」「しつもんは ありますか？」"],
+  [565, "teacher.segments.20.subtitleJa", "「この ひもを ひっぱって つかう。」", "「この ひもを ひいて つかいます。」「しつもんは ありますか？」"],
   // L1075 s20: same sentence "You first, and then you." glossed differently from s19 one line earlier
   [1075, "teacher.segments.20.subtitleJa", "「さきに きみ、その あとで きみ」。", "「あなたが さき、つぎは あなた。」"],
 ];

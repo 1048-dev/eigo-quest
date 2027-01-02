@@ -56,7 +56,7 @@ export const WORLD_26: LessonRolePlay[] = [
   ], ["Let's enjoy the play together!", "いっしょに げきを たのしもうね！"]),
 
   L(753, "haru", [
-    T("Let's pretend I'm Mr. Hoot. Our play has four roles. Which role do you want?", "ぼくが フートさんって ことに しよう。この げきには やくが 4つ あるよ。きみは どの やくが いい？", [
+    T("Let's pretend I'm Mr. Hoot. Our play has four roles. Which role do you want?", "ぼくが フートさんって ことに しよう。この げきには やくが 4つ あるよ。きみは どの やくが やりたい？", [
       ["I want to be the dragon in the play.", "げきで ドラゴンの やくを やりたい。", "The dragon! That's a big role!", "ドラゴン！ おおきな やく だね！"],
       ["I want to be the princess.", "おひめさまの やくを やりたい。", "The princess! That's a lovely role!", "おひめさま！ すてきな やく だね！"],
       ["I want to be the 〇〇 in the play.", "げきで 〇〇 の やくを やりたい。", "Oh, that's a fun role!", "わあ、たのしい やく だね！"],
@@ -67,8 +67,8 @@ export const WORLD_26: LessonRolePlay[] = [
       ["Because 〇〇.", "〇〇 だから。", "That's a good reason!", "いい りゆう だね！"],
     ]),
     T("Now let's switch! You're Mr. Hoot, and I'm an actor. Ask me a question!", "こんどは こうたい しよう！ きみが フートさんで、ぼくは やくしゃ。しつもん して みて！", [
-      ["Which role do you want?", "どの やくが いい？", "I want to be the knight! He's so brave.", "きしの やくが いい！ とても ゆうかん だから。"],
-      ["Hello, actor! Which role do you want?", "こんにちは、やくしゃさん！ どの やくが いい？", "Hello! I want to be the knight!", "こんにちは！ きしの やくが いい！"],
+      ["Which role do you want?", "どの やくが やりたい？", "I want to be the knight! He's so brave.", "きしの やくが やりたい！ とても ゆうかん だから。"],
+      ["Hello, actor! Which role do you want?", "こんにちは、やくしゃさん！ どの やくが やりたい？", "Hello! I want to be the knight!", "こんにちは！ きしの やくが やりたい！"],
     ]),
     T("Let's switch back! I'm Mr. Hoot again. Oh no! Lots of kids want to be the dragon! I want to choose fairly. How about you?", "やくを もどそう！ ぼくは また フートさん。たいへん！ ドラゴンを やりたい こが たくさん いる！ こうへいに えらびたいな。きみは どう？", [
       ["Me too! Let's have an audition.", "わたしも！ オーディションを しよう。", "Good idea! An audition is fair.", "いい かんがえ！ オーディションなら こうへい だね。"],
