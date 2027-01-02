@@ -454,7 +454,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["I'd like to teach English to young children.", "ちいさな こどもたちに えいごを おしえたいな。", "You'd be a kind teacher.", "やさしい せんせいに なりそうね。"],
     ]),
     T("Now let's switch! You're Celeste, and I'm a traveler. Ask me about my future!", "こんどは こうたい！ あなたが セレストで、わたしが りょこうしゃ。わたしの みらいの ことを きいて！", [
-      ["What would you like to do when you're older?", "おとなに なったら なにを したい？", "I'd like to teach music to young children.", "ちいさな こどもたちに おんがくを おしえたいの。"],
+      ["What would you like to do when you're older?", "おおきく なったら なにを したい？", "I'd like to teach music to young children.", "ちいさな こどもたちに おんがくを おしえたいの。"],
       ["What will you be like?", "どんな ふうに なってると おもう？", "I'll probably be taller, but I'll still love the flute!", "たぶん せが たかく なってるけど、フルートは ずっと すきだと おもう！"],
     ]),
   ], ["Let's switch back! I'm Celeste again. Remember, dreams can grow and change, just like you!", "また こうたい！ わたしは また セレスト。ゆめは あなたと おなじように、そだったり かわったり するのよ！"]),

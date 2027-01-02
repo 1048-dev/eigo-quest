@@ -414,21 +414,21 @@ export const WORLD_04: LessonRolePlay[] = [
   ], ["You're a great zoo guide!", "すてきな どうぶつえんガイドだね！"]),
 
   L(113, "haru", [
-    T("Look at the video! A cheetah! Is it fast or slow?", "ビデオを みて！ チーター！ はやい？ おそい？", [
+    T("Look at the video! A cheetah! Is it fast or slow?", "ビデオを みて！ チーター！ はやい？ ゆっくり？", [
       ["It's fast.", "はやい。", "Yes! Zoom!", "そう！ ビューン！"],
       ["It's super fast!", "すごく はやい！", "Yes! Zoom, zoom!", "そう！ ビューン ビューン！"],
     ]),
-    T("Now the turtle! Fast or slow?", "こんどは かめ！ はやい？ おそい？", [
-      ["It's slow.", "おそい。", "Yes! Go, turtle, go!", "そう！ がんばれ、かめさん！"],
-      ["It's very slow!", "とっても おそい！", "Ha ha! Slow and steady!", "あはは！ ゆっくり こつこつ！"],
+    T("Now the turtle! Fast or slow?", "こんどは かめ！ はやい？ ゆっくり？", [
+      ["It's slow.", "ゆっくり。", "Yes! Go, turtle, go!", "そう！ がんばれ、かめさん！"],
+      ["It's very slow!", "とっても ゆっくり！", "Ha ha! Slow and steady!", "あはは！ ゆっくり こつこつ！"],
     ]),
     T("Look at the elephant! It can lift a log!", "ぞうを みて！ まるたを もちあげられるよ！", [
-      ["It's strong!", "ちからもち！", "Yes! So strong!", "そう！ すごい ちからもち！"],
-      ["Wow! It's strong!", "わあ！ ちからもち！", "Yes! Very strong!", "そう！ とっても つよい！"],
+      ["It's strong!", "つよい！", "Yes! So strong!", "そう！ すごく つよい！"],
+      ["Wow! It's strong!", "わあ！ つよい！", "Yes! Very strong!", "そう！ とっても つよい！"],
     ]),
     T("Now me! Zoom! Am I fast?", "こんどは ぼく！ ビューン！ ぼく、はやい？", [
       ["Yes! You're fast!", "うん！ はやい！", "Yay! Thank you!", "やった！ ありがとう！"],
-      ["No! You're slow!", "ううん！ おそい！", "Oh no! Ha ha!", "えー！ あはは！"],
+      ["No! You're slow!", "ううん！ ゆっくり！", "Oh no! Ha ha!", "えー！ あはは！"],
     ]),
   ], ["Animals are amazing!", "どうぶつって すごいね！"]),
 

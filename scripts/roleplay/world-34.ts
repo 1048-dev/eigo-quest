@@ -536,22 +536,22 @@ export const WORLD_34: LessonRolePlay[] = [
 
   L(1013, "haru", [
     T("Let's pretend I'm Mr. Green, a traveler at the hotel. Ding! Here's the elevator. Which floor are you going to?", "ぼくは ホテルに とまって いる りょこうしゃの グリーンさんって ことに しよう。チン！ エレベーターが きたよ。なんがいに いきますか？", [
-      ["The fifth floor, please.", "5かいを おねがいします。", "Sure. I'll press it for you. Beep!", "いいですよ。おしますね。ピッ！"],
+      ["The fifth floor, please.", "5かいを おねがいします。", "Sure. I'll press it for you. Beep!", "はい。おして おきますね。ピッ！"],
       ["The fifth floor, please. Thank you!", "5かいを おねがいします。ありがとう！", "You're welcome. Beep!", "どういたしまして。ピッ！"],
     ]),
     T("Oh, someone is coming. It's Mrs. Brown with a big bag!", "あっ、だれか くるよ。おおきな かばんを もった ブラウンさんだ！", [
-      ["Could you hold the door, please?", "ドアを おさえて もらえますか？", "Of course. After you, Mrs. Brown!", "もちろん。おさきに どうぞ、ブラウンさん！"],
-      ["Wait! Could you hold the door, please?", "まって！ ドアを おさえて もらえますか？", "Sure! There, the door is open.", "いいですよ！ ほら、ドアは あいて います。"],
+      ["Could you hold the door, please?", "ドアを おさえて いただけますか？", "Of course. After you, Mrs. Brown!", "もちろん。おさきに どうぞ、ブラウンさん！"],
+      ["Wait! Could you hold the door, please?", "まって！ ドアを おさえて いただけますか？", "Sure! There, the door is open.", "いいですよ！ ほら、ドアは あいて います。"],
     ]),
     T("Mrs. Brown is in, too. Can you ask her where she's going?", "ブラウンさんも のったね。どこへ いくか きいて くれる？", [
       ["Sure! Which floor are you going to?", "いいよ！ なんがいに いきますか？", "She says, “The seventh floor, please.”", "ブラウンさんは「7かいを おねがいします」だって。"],
       ["OK! Excuse me, which floor are you going to?", "うん！ すみません、なんがいに いきますか？", "She says, “The seventh floor. Thank you!”", "ブラウンさんは「7かいです。ありがとう！」だって。"],
     ]),
     T("Now let's switch! You're Mr. Green, and I'm a new traveler. The fifth floor, please!", "こんどは こうたい！ きみが グリーンさんで、ぼくが あたらしい りょこうしゃ。5かいを おねがいします！", [
-      ["Sure. I'll press it for you.", "いいですよ。おしますね。", "Thank you so much!", "ほんとうに ありがとう！"],
-      ["Sure. I'll press it for you. Beep!", "いいですよ。おしますね。ピッ！", "Ha ha! Beep! Thank you!", "あはは！ ピッ！ ありがとう！"],
+      ["Sure. I'll press it for you.", "はい。おして おきますね。", "Thank you so much!", "ほんとうに ありがとう！"],
+      ["Sure. I'll press it for you. Beep!", "はい。おして おきますね。ピッ！", "Ha ha! Beep! Thank you!", "あはは！ ピッ！ ありがとう！"],
     ]),
-    T("Oh, a man with a luggage cart is coming. Could you hold the door, please?", "あっ、にもつの カートを おして いる ひとが くるよ。ドアを おさえて もらえますか？", [
+    T("Oh, a man with a luggage cart is coming. Could you hold the door, please?", "あっ、にもつの カートを おして いる ひとが くるよ。ドアを おさえて いただけますか？", [
       ["Of course. After you!", "もちろん。おさきに どうぞ！", "How kind! He's smiling at you.", "やさしいね！ その ひと、きみに にっこり してるよ。"],
       ["Of course. After you! Take your time.", "もちろん。おさきに どうぞ！ ゆっくりで いいですよ。", "He says, “Thank you! You're very kind.”", "その ひとは「ありがとう！ とても しんせつ ですね」だって。"],
     ]),

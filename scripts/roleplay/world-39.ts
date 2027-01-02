@@ -270,8 +270,8 @@ export const WORLD_39: LessonRolePlay[] = [
   ], ["Two lanterns are shining! Let's look at the world from many points of view!", "ランタンが 2つ かがやいて いるわ！ これからも いろいろな たちばから せかいを みて みよう！"]),
   L(1151, "kiko", [
     T("Let's pretend I'm Orbit. Today we'll learn about debates! Do you know what a debate is?", "わたしは オービットって ことに しよう。きょうは ディベートに ついて まなぶわよ！ ディベートって なにか しってる？", [
-      ["Yes. In a debate, two teams share different opinions.", "うん。ディベートでは 2つの チームが ちがう いけんを いいあうんだよ。", "That's right! One team says yes, and the other team says no.", "そのとおり！ かたほうの チームは さんせい、もう かたほうは はんたい なの。"],
-      ["No. Is it the same as an argument?", "ううん。けんかと おなじ なの？", "Not at all! In a debate, we listen and take turns.", "ぜんぜん ちがうわ！ ディベートでは よく きいて、じゅんばんに はなすの。"],
+      ["Yes. In a debate, two teams share different opinions.", "うん。ディベートでは 2つの チームが ちがう いけんを つたえあうんだよ。", "That's right! One team says yes, and the other team says no.", "そのとおり！ かたほうの チームは さんせい、もう かたほうは はんたい なの。"],
+      ["No. Is it the same as an argument?", "ううん。くちげんかと おなじ なの？", "Not at all! In a debate, we listen and take turns.", "ぜんぜん ちがうわ！ ディベートでは よく きいて、じゅんばんに はなすの。"],
     ]),
     T("Rule two: take turns. Rule four: always give a reason. Do you have a question about the rules?", "ルール2、じゅんばんに はなす。ルール4、かならず りゆうを いう。ルールに ついて しつもんは ある？", [
       ["Yes. How long can each person speak?", "うん。ひとりが どのくらい はなせるの？", "Good question! Look at my timer.", "いい しつもん！ わたしの タイマーを みて。"],
@@ -607,7 +607,7 @@ export const WORLD_39: LessonRolePlay[] = [
   ], ["Great answers! Your sharing shelf plan is ready for the whole world.", "すばらしい こたえ！ きみたちの わけあい だなの けいかくは せかいに むけて じゅんび ばんたん だね。"]),
 
   L(1165, "haru", [
-    T("Let's pretend I'm Orbit. Every team had a different plan: water, books, beaches and food. Is there one thing we can all agree on?", "ぼくは オービットって ことに しよう。どの チームも ちがう けいかくだったね。みず、ほん、はまべ、たべもの。みんなが さんせい できる ことは 1つ ある？", [
+    T("Let's pretend I'm Orbit. Every team had a different plan: water, books, beaches and food. Is there one thing we can all agree on?", "ぼくは オービットって ことに しよう。どの チームも ちがう けいかくだったね。みず、ほん、ビーチ、たべもの。みんなが さんせい できる ことは 1つ ある？", [
       ["Yes. No food should go to waste.", "うん。たべものは 1つも むだに しては いけない。", "Good idea! Let's check with everyone.", "いい かんがえ！ みんなに きいて みよう。"],
       ["Yes! We all agree that pancakes are delicious!", "うん！ パンケーキが おいしいって ことには みんな さんせい！", "Ha ha! Nice try, but let's think bigger.", "あはは！ おしいけど、もっと おおきく かんがえよう。"],
     ]),
@@ -624,7 +624,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Will you sign the promise?", "やくそくに サインして くれる？", "Sure! I'll write my name right here.", "もちろん！ ここに なまえを かくね。"],
     ]),
     T("Let's switch back! I'm Orbit again. Here's the Round Table Promise. Will you sign the promise?", "また こうたい！ ぼくは また オービット。これが「えんたくの やくそく」だよ。やくそくに サインして くれる？", [
-      ["Of course! Here's my signature.", "もちろん！ はい、わたしの サイン。", "Wonderful! It looks great on the scroll.", "すてき！ まきものに よく にあって いるよ。"],
+      ["Of course! Here's my signature.", "もちろん！ はい、サインだよ。", "Wonderful! It looks great on the scroll.", "すてき！ まきものに よく にあって いるよ。"],
       ["Sure! I'll draw a big smiley face, too.", "いいよ！ おおきな にこにこ マークも かくね。", "Ha ha! That's a happy promise.", "あはは！ たのしい やくそく だね。"],
     ]),
     T("Oh, look! The fifth lantern is glowing! What's happening?", "あっ、みて！ 5つめの ランタンが ひかって いる！ なにが おきて いるの？", [

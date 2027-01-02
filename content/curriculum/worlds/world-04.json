@@ -13422,7 +13422,7 @@
             {
               "partner": {
                 "en": "Look at the video! A cheetah! Is it fast or slow?",
-                "ja": "ビデオを みて！ チーター！ はやい？ おそい？"
+                "ja": "ビデオを みて！ チーター！ はやい？ ゆっくり？"
               },
               "answers": [
                 {
@@ -13446,12 +13446,12 @@
             {
               "partner": {
                 "en": "Now the turtle! Fast or slow?",
-                "ja": "こんどは かめ！ はやい？ おそい？"
+                "ja": "こんどは かめ！ はやい？ ゆっくり？"
               },
               "answers": [
                 {
                   "en": "It's slow.",
-                  "ja": "おそい。",
+                  "ja": "ゆっくり。",
                   "reply": {
                     "en": "Yes! Go, turtle, go!",
                     "ja": "そう！ がんばれ、かめさん！"
@@ -13459,7 +13459,7 @@
                 },
                 {
                   "en": "It's very slow!",
-                  "ja": "とっても おそい！",
+                  "ja": "とっても ゆっくり！",
                   "reply": {
                     "en": "Ha ha! Slow and steady!",
                     "ja": "あはは！ ゆっくり こつこつ！"
@@ -13475,15 +13475,15 @@
               "answers": [
                 {
                   "en": "It's strong!",
-                  "ja": "ちからもち！",
+                  "ja": "つよい！",
                   "reply": {
                     "en": "Yes! So strong!",
-                    "ja": "そう！ すごい ちからもち！"
+                    "ja": "そう！ すごく つよい！"
                   }
                 },
                 {
                   "en": "Wow! It's strong!",
-                  "ja": "わあ！ ちからもち！",
+                  "ja": "わあ！ つよい！",
                   "reply": {
                     "en": "Yes! Very strong!",
                     "ja": "そう！ とっても つよい！"
@@ -13507,7 +13507,7 @@
                 },
                 {
                   "en": "No! You're slow!",
-                  "ja": "ううん！ おそい！",
+                  "ja": "ううん！ ゆっくり！",
                   "reply": {
                     "en": "Oh no! Ha ha!",
                     "ja": "えー！ あはは！"

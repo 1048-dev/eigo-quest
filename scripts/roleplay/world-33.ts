@@ -539,10 +539,10 @@ export const WORLD_33: LessonRolePlay[] = [
 
   L(983, "kiko", [
     T("Let's pretend I'm a traveler at the harbor. I just got off the ferry. Excuse me!", "わたしは みなとに いる りょこうしゃって ことに しよう。フェリーを おりた ところ。すみません！", [
-      ["Hello! Do you speak English?", "こんにちは！ えいごを はなしますか？", "Yes, a little.", "はい、すこし。"],
-      ["Hi! Can I help you? Do you speak English?", "こんにちは！ おてつだい しましょうか？ えいごを はなしますか？", "Yes, a little. Thank you!", "はい、すこし。ありがとう！"],
+      ["Hello! Do you speak English?", "こんにちは！ えいごを はなせますか？", "Yes, a little.", "はい、すこし。"],
+      ["Hi! Can I help you? Do you speak English?", "こんにちは！ おてつだい しましょうか？ えいごを はなせますか？", "Yes, a little. Thank you!", "はい、すこし。ありがとう！"],
     ]),
-    T("What is that announcement?", "あの ほうそうは なに？", [
+    T("What is that announcement?", "あの アナウンスは なに？", [
       ["Don't worry. It's a drill.", "しんぱい しないで。くんれん です。", "A drill? Phew! But I don't know where to go.", "くんれん？ よかった！ でも どこへ いけば いいか わからないの。"],
       ["It's a drill. Everyone is going to the shelter.", "くんれん です。みんな ひなんじょへ いきます。", "The shelter? I don't know where it is.", "ひなんじょ？ どこに あるか わからないの。"],
     ]),
@@ -554,7 +554,7 @@ export const WORLD_33: LessonRolePlay[] = [
       ["Follow me. Let's walk together.", "ついて きて ください。いっしょに あるきましょう。", "Thank you. I feel better now.", "ありがとう。すこし あんしん した。"],
       ["Don't worry. Follow me. Let's walk together.", "しんぱい しないで。ついて きて ください。いっしょに あるきましょう。", "OK! Walking together is nice.", "うん！ いっしょに あるくと いいね。"],
     ]),
-    T("Now let's switch! You're the traveler, and I'm the helper. Do you speak English?", "こんどは こうたい！ きみが りょこうしゃで、わたしが おてつだいの ひと。えいごを はなしますか？", [
+    T("Now let's switch! You're the traveler, and I'm the helper. Do you speak English?", "こんどは こうたい！ きみが りょこうしゃで、わたしが おてつだいの ひと。えいごを はなせますか？", [
       ["Yes, a little.", "はい、すこし。", "Great! Don't worry. I'll help you.", "よかった！ しんぱい しないで。たすけますね。"],
       ["Yes, a little. Thank you for helping me.", "はい、すこし。たすけて くれて ありがとう。", "You're welcome! The shelter is this way.", "どういたしまして！ ひなんじょは こっち です。"],
     ]),

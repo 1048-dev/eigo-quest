@@ -361,7 +361,7 @@ export const WORLD_07: LessonRolePlay[] = [
       ["She can cook.", "りょうりが できるよ。", "Yum! Lucky you!", "おいしそう！ いいなあ！"],
       ["She can 〇〇.", "〇〇 が できるよ。", "Wow! Cool!", "わあ！ すごい！"],
     ]),
-    T("This is Kiko. She can dance. Now you ask me!", "これは キコ。ダンスが できるよ。こんどは きみが きいてみて！", [
+    T("This is Kiko. She can dance. Now you ask me!", "こちらは キコ。ダンスが できるよ。こんどは きみが きいてみて！", [
       ["Can she sing?", "かのじょは うたえる？", "Yes, she can! She sings well!", "うん、できる！ うたが じょうず！"],
       ["Can she swim?", "かのじょは およげる？", "No, she can't. But she can draw!", "ううん、できない。でも えが かけるよ！"],
     ]),
@@ -489,16 +489,16 @@ export const WORLD_07: LessonRolePlay[] = [
       ["Who is this? Show me!", "これは だれ？ みせて！", "Not yet! Guess!", "まだ だめ！ あててね！"],
     ]),
     T("It's a person in our town. Guess!", "まちに いる ひとだよ。あててね！", [
-      ["Hint, please.", "ヒントを ちょうだい。", "She works at a zoo!", "どうぶつえんで はたらいているよ！"],
+      ["Hint, please.", "ヒント ちょうだい。", "She works at a zoo!", "どうぶつえんで はたらいているよ！"],
       ["Is it a teacher?", "せんせい かな？", "Not a teacher! Here's a hint. She works at a zoo!", "せんせいじゃ ないよ！ ヒント。どうぶつえんで はたらいているよ！"],
     ]),
     T("She can feed the animals. What's her job?", "どうぶつに えさを あげるよ。なんの しごと？", [
       ["She is a zookeeper!", "しいくいんさんだ！", "That's right! One point!", "あたり！ 1てん！"],
-      ["Hint, please.", "ヒントを ちょうだい。", "She takes care of pandas! She's a zookeeper!", "パンダの おせわを するよ！ しいくいんさんだよ！"],
+      ["Hint, please.", "ヒント ちょうだい。", "She takes care of pandas! She's a zookeeper!", "パンダの おせわを するよ！ しいくいんさんだよ！"],
     ]),
     T("Next one! He works at a police station. What's his job?", "つぎ！ けいさつしょで はたらいているよ。なんの しごと？", [
       ["He is a police officer!", "けいさつかんだ！", "That's right! Two points!", "あたり！ 2てん！"],
-      ["Hint, please.", "ヒントを ちょうだい。", "His car goes woo, woo! He's a police officer!", "かれの くるまは ウー ウー！ けいさつかんだよ！"],
+      ["Hint, please.", "ヒント ちょうだい。", "His car goes woo, woo! He's a police officer!", "かれの くるまは ウー ウー！ けいさつかんだよ！"],
     ]),
     T("Your turn! Give me a quiz!", "きみの ばん！ クイズを だして！", [
       ["Who is this? She works at a school.", "これは だれ？ がっこうで はたらいているよ。", "I know! She is a teacher!", "わかった！ せんせいだ！"],

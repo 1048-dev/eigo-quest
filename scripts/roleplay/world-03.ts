@@ -259,17 +259,17 @@ export const WORLD_03: LessonRolePlay[] = [
 
   L(75, "kiko", [
     T("My turn! Go, ball, go! Crash!", "わたしの ばん！ いけ、ボール！ ガシャーン！", [
-      ["How many pins?", "なんぼん たおれた？", "Let's see... seven pins!", "えーと… 7ほん！"],
-      ["Wow! How many pins?", "わあ！ なんぼん？", "Seven pins! Yay!", "7ほん！ やった！"],
+      ["How many pins?", "ピンは なんぼん？", "Let's see... seven pins!", "えーと… 7ほん！"],
+      ["Wow! How many pins?", "わあ！ ピンは なんぼん？", "Seven pins! Yay!", "7ほん！ やった！"],
     ]),
-    T("Now it's your turn! Roll! Wow! How many pins?", "こんどは きみの ばん！ ころがして！ わあ！ なんぼん？", [
+    T("Now it's your turn! Roll! Wow! How many pins?", "こんどは きみの ばん！ ころがして！ わあ！ ピンは なんぼん？", [
       ["Ten pins!", "10ぽん！", "A strike! Super!", "ストライク！ すごい！"],
       ["Eight pins.", "8ぽん。", "Eight! Nice!", "8ぽん！ いいね！"],
       ["Five pins.", "5ほん。", "Five! Great!", "5ほん！ やったね！"],
     ]),
     T("My turn again! Look! I got ten pins!", "また わたしの ばん！ みて！ 10ぽん たおれた！", [
-      ["Good job!", "やったね！", "Thank you!", "ありがとう！"],
-      ["Wow! Good job, Kiko!", "わあ！ キコ、やったね！", "Thanks! I'm so happy!", "ありがとう！ すごく うれしい！"],
+      ["Good job!", "よく がんばったね！", "Thank you!", "ありがとう！"],
+      ["Wow! Good job, Kiko!", "わあ！ キコ、よく がんばったね！", "Thanks! I'm so happy!", "ありがとう！ すごく うれしい！"],
     ]),
   ], ["Bowling is so fun! Let's play again!", "ボウリング たのしい！ また やろうね！"]),
 

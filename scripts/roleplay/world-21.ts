@@ -549,8 +549,8 @@ export const WORLD_21: LessonRolePlay[] = [
       ["End it with Best wishes, and your name.", "「ベスト ウィッシズ」と じぶんの なまえで おわらせてね。", "Got it! Best wishes, then my name.", "わかった！ ベスト ウィッシズ、それから わたしの なまえね。"],
     ]),
     T("Now I'm writing to my friend. What about this one?", "こんどは ともだちに かいてるの。これは どう する？", [
-      ["You can write See you soon.", "「また すぐにね」って かけば いいよ。", "That's friendly! We're meeting next week!", "したしみが ある かんじ！ らいしゅう あうんだ！"],
-      ["How about See you soon?", "「また すぐにね」は どう？", "Perfect! I'll see her on Monday!", "ぴったり！ げつようびに あうの！"],
+      ["You can write See you soon.", "「また すぐ あおうね」って かけば いいよ。", "That's friendly! We're meeting next week!", "したしみが ある かんじ！ らいしゅう あうんだ！"],
+      ["How about See you soon?", "「また すぐ あおうね」は どう？", "Perfect! I'll see her on Monday!", "ぴったり！ げつようびに あうの！"],
     ]),
     T("My friend has a cold. What can I write?", "ともだちが かぜを ひいてるの。なんて かけば いい？", [
       ["Write Take care.", "「おだいじに」って かいて。", "Take care. That's kind!", "おだいじに。やさしいね！"],

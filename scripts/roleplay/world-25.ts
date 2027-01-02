@@ -721,18 +721,18 @@ export const WORLD_25: LessonRolePlay[] = [
       ["It has four legs, but it can't walk. What is it?", "あしが 4ほん あるけど、あるけない。なーんだ？", "I know! It's a table!", "わかった！ テーブル だね！"],
       ["The more you take, the more you leave behind. What are they?", "とれば とるほど、うしろに のこして いく。なーんだ？", "I know! Footsteps!", "わかった！ あしあと だね！"],
     ]),
-    T("Now, the crown mystery! Tell the audience the answer!", "つぎは おうかんの じけん！ おきゃくさんに こたえを いって！", [
-      ["The thief was the crow! The case is closed!", "どろぼうは カラス だった！ じけん かいけつ！", "Yes! The crown is back with Luma.", "そう！ おうかんは ルーマの ところに もどったよ。"],
+    T("Now, the crown mystery! Tell the audience the answer!", "つぎは おうかんの なぞ！ おきゃくさんに こたえを いって！", [
+      ["The thief was the crow! The case is closed!", "どろぼうは カラス だった！ じけんは かいけつ！", "Yes! The crown is back with Luma.", "そう！ おうかんは ルーマの ところに もどったよ。"],
       ["So, the thief was the crow. Crow feathers look blue!", "だから、どろぼうは カラス。カラスの はねは あおく みえるんだ！", "Yes! The crown is back with Luma.", "そう！ おうかんは ルーマの ところに もどったよ。"],
     ]),
     T("The audience loved our show! What do you want to say to our team?", "おきゃくさん、ショーを すごく よろこんで くれたね！ チームの みんなに なんて いいたい？", [
-      ["Great detective work!", "すばらしい たんていの しごと だったね！", "Thank you! You're a great detective, too!", "ありがとう！ きみも すごい たんてい だよ！"],
-      ["Great detective work, everyone!", "みんな、すばらしい たんていの しごと だったね！", "Thank you! You're a great detective, too!", "ありがとう！ きみも すごい たんてい だよ！"],
+      ["Great detective work!", "みごとな たんていの しごと だったね！", "Thank you! You're a great detective, too!", "ありがとう！ きみも すごい たんてい だよ！"],
+      ["Great detective work, everyone!", "みんな、みごとな たんていの しごと だったね！", "Thank you! You're a great detective, too!", "ありがとう！ きみも すごい たんてい だよ！"],
       ["We make a great team!", "わたしたち、いい チームだね！", "Yes, we do! You're a great detective!", "うん、そうだね！ きみは すごい たんてい だよ！"],
     ]),
     T("The show is almost over. What do we say to the audience?", "ショーは もうすぐ おわり。おきゃくさんに なんて いう？", [
       ["Thank you for coming to our riddle show!", "なぞときショーに きて くれて ありがとう！", "Everyone is cheering!", "みんな かんせいを あげてるよ！"],
-      ["The case is closed! Thank you, everyone!", "じけん かいけつ！ みなさん、ありがとう！", "Everyone is cheering!", "みんな かんせいを あげてるよ！"],
+      ["The case is closed! Thank you, everyone!", "じけんは かいけつ！ みなさん、ありがとう！", "Everyone is cheering!", "みんな かんせいを あげてるよ！"],
     ]),
   ], ["That was the best show ever! Listen, the echoes are calling!", "さいこうの ショー だったね！ きいて、こだまが よんでるよ！"]),
 ];
