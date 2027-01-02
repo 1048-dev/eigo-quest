@@ -94,7 +94,7 @@ export const WORLD_14: LessonRolePlay[] = [
       ["Two glasses of orange juice, please.", "オレンジジュースを 2はい ください。", "Sure! Two glasses of orange juice!", "いいよ！ オレンジジュース 2はい！"],
     ]),
     T("Our teacher wants a hot drink. What can I make?", "せんせいは あたたかい のみものが ほしいって。なにを つくろうか？", [
-      ["A cup of tea, please.", "こうちゃを 1ぱい ください。", "Sure! A hot cup of tea!", "いいよ！ あつい こうちゃ！"],
+      ["A cup of tea, please.", "おちゃを 1ぱい ください。", "Sure! A hot cup of tea!", "いいよ！ あつい おちゃ！"],
       ["A cup of hot milk, please.", "ホットミルクを 1ぱい ください。", "OK! Warm milk is nice!", "いいよ！ あたたかい ミルクって いいよね！"],
     ]),
     T("How about tomato juice? Try a glass!", "トマトジュースは どう？ 1ぱい のんでみて！", [

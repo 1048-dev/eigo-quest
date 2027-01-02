@@ -53,7 +53,7 @@ export const OPS = [
   ...A(460, 19, "It's A! What did you do there? He went last weekend, so we use did. Nice catch!", "こたえは A！「そこで なにを したの？」 せんしゅうまつの ことだから did を つかうよ。ナイス キャッチ！", ["What did you do there?"]),
   ...A(461, 19, "It's B! I bought a map. Yesterday is the past, so buy becomes bought. You're a shopping star!", "こたえは B！「ちずを かいました。」 きのうは すぎた こと。だから buy は bought。おかいもの スター だね！", ["I bought a map."]),
   ...A(462, 19, "It's A! Yes, I was. With I, we say was. You weren't fooled by the ghost or the quiz. Fantastic!", "こたえは A！「うん、こわかった。」 I の ときは was。おばけにも クイズにも だまされなかったね。すばらしい！", ["Yes, I was."]),
-  ...A(468, 19, "It's A! He wasn't lonely anymore. Anymore goes with not. You're a story star!", "こたえは A！「王さまは もう さびしく なかった。」 anymore は not と いっしょ。おはなしの スター だね！", ["He wasn't lonely anymore."]),
+  ...A(468, 19, "It's A! He wasn't lonely anymore. Anymore goes with not. You're a story star!", "こたえは A！「王さまは もう さびしく ありませんでした。」 anymore は not と いっしょ。おはなしの スター だね！", ["He wasn't lonely anymore."]),
   ...A(469, 19, "It's B! How did he feel? After did, feel stays feel. I feel so proud of you!", "こたえは B！「かれは どんな きもち だった？」 did の あとは feel の まま。せんせい、とっても ほこらしい きもち！", ["How did he feel?"]),
   ...A(471, 18, "It's B! It was great! I went to the beach. Summer is over, so we say was. Fantastic!", "こたえは B！「さいこう だった！ うみに いったよ。」 なつは おわったから was。すばらしい！", ["It was great! I went to the beach."]),
   ...A(472, 18, "It's B! How long did you stay? How long asks about time. Who asks about people. Did you hear it?", "こたえは B！「どのくらい いたの？」 How long は じかんを きくよ。Who は 人を きくよ。よく きけたかな？", ["How long did you stay?"]),

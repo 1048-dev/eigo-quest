@@ -321,7 +321,7 @@ export const WORLD_04: LessonRolePlay[] = [
   ], ["Masks are so fun!", "おめんって たのしいね！"]),
 
   L(108, "kiko", [
-    T("Behind the curtain... Quack, quack! Guess who!", "カーテンの うしろ… ガー ガー！ だれだ？", [
+    T("Behind the curtain... Quack, quack! Guess who!", "カーテンの うしろ… ガー ガー！ だれでしょう？", [
       ["Are you a duck?", "あひる？", "Yes, I am! Flap, flap!", "そうだよ！ パタ パタ！"],
       ["Are you a pig?", "ぶた？", "No, I'm not! I'm a duck! Quack!", "ううん、ちがう！ あひるだよ！ ガー！"],
     ]),

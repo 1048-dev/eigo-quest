@@ -62,7 +62,7 @@ export const OPS = [
   ja(1183, 20, "こたえは B！ いけんと", "こたえは B！「そう 思います。じてんしゃは 空気を きれいに たもつから。」 いけんと"),
   B(1183, 20, ["I think so, because bikes keep the air fresh."]),
   ...sayEn(1080, 19, "It's A! Honest answers", "It's A! I'm not sure. Scientists are still finding out. Honest answers"),
-  ja(1080, 19, "こたえは A！ しょうじきな", "こたえは A！ わからない。かがくしゃも まだ しらべて いるところ。しょうじきな"),
+  ja(1080, 19, "こたえは A！ しょうじきな", "こたえは A！ わからないな。科学者たちも まだ 調べて いる ところ。しょうじきな"),
   B(1080, 19, ["I'm not sure. Scientists are still finding out."]),
   ...sayEn(1029, 19, "It's B! We listen", "It's B! It's OK. Maybe next time! We listen"),
   ja(1029, 19, "こたえは B！ ケンの", "こたえは B！ いいよ。また こんどね！ ケンの"),

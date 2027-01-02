@@ -290,7 +290,7 @@ export const WORLD_26: LessonRolePlay[] = [
       ["Suddenly, 〇〇.", "とつぜん、〇〇。", "Wow! I didn't expect that!", "わあ！ おもって なかった！"],
     ]),
     T("I'm scared! What happened next?", "こわい！ つぎに なにが おきたの？", [
-      ["They heard a strange sound.", "へんな おとが きこえた。", "A strange sound! Now I'm really scared.", "へんな おと！ ほんとに こわく なって きた。"],
+      ["They heard a strange sound.", "ふしぎな おとが きこえた。", "A strange sound! Now I'm really scared.", "ふしぎな おと！ ほんとに こわく なって きた。"],
       ["They saw a little light.", "ちいさな ひかりが みえた。", "A little light! I wonder what it is.", "ちいさな ひかり！ なんだろう。"],
     ]),
     T("Let's keep going. Now you ask me!", "つづけよう。こんどは あなたが きいて！", [

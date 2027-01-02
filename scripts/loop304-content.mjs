@@ -62,7 +62,7 @@ export const OPS = [
   [895, "teacher.segments.1.subtitleJa", "きょうの 文「みらいの まちには、公園と しずかな バスが たくさん あるでしょう。」「ひとつの りゆうは、きれいな 空気は みんなに いいからです。」", "きょうの 文「わたしたちの みらいの まちには、こうえんと しずかな バスが たくさん あるよ。」「りゆうの 1つは、きれいな くうきは みんなに いいから。」"],
   [895, "teacher.segments.19.subtitleJa", "きょうの 文「みらいの まちには、公園と しずかな バスが たくさん あるでしょう。」「ひとつの りゆうは、きれいな 空気は みんなに いいからです。」", "きょうの 文「わたしたちの みらいの まちには、こうえんと しずかな バスが たくさん あるよ。」「りゆうの 1つは、きれいな くうきは みんなに いいから。」"],
   // L916 wrap: "a market was built" = いちばが つくられた in s7/s16, wrap says できた (owner loop266:466)
-  [916, "teacher.segments.20.subtitleJa", "「そのあと、1950年に いちばが できた。」", "「そのあと、1950年に いちばが つくられた。」"],
+  [916, "teacher.segments.20.subtitleJa", "「そのあと、1950ねんに いちばが できた。」", "「そのあと、1950ねんに いちばが つくられた。」"],
   // L818 s17: Your-turn example "I think spring is the best!" has no translation (no owner)
   [818, "teacher.segments.17.subtitleJa", "「わたしは ～が いちばんだと おもう！」と いってね。", "たとえば「はるが いちばんだと おもう！」 じぶんの きせつを いってね。"],
   // L818 wrap: today's sentences worded differently from s14/s15 (owner loop266:425)
