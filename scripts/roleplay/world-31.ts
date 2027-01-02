@@ -206,14 +206,14 @@ export const WORLD_31: LessonRolePlay[] = [
       ["It's beautiful! Who was it made by?", "きれい！ だれが つくったの？", "Thank you for asking! People who lived here long ago made it.", "きいて くれて ありがとう！ むかし ここに すんで いた ひとたちが つくったんだ。"],
     ]),
     T("Look at the patterns. They look like ropes! Ask me another question!", "もようを みて。ロープ みたいでしょ！ もう 1つ しつもん して！", [
-      ["How old is it?", "どのくらい むかしの もの？", "It's very old. About 5,000 years!", "すごく ふるいよ。やく 5000ねん！"],
-      ["Rope patterns! How old is it?", "ロープの もよう！ どのくらい むかしの もの？", "About 5,000 years! That's so old!", "やく 5000ねん！ すごく ふるいよね！"],
+      ["How old is it?", "どのくらい ふるいの？", "It's very old. About 5,000 years!", "すごく ふるいよ。やく 5000ねん！"],
+      ["Rope patterns! How old is it?", "ロープの もよう！ どのくらい ふるいの？", "About 5,000 years! That's so old!", "やく 5000ねん！ すごく ふるいよね！"],
     ]),
     T("Now let's switch! You're the guide, and I'm a visitor. Who was it made by?", "こんどは こうたい！ きみが ガイドで、ぼくが おきゃくさん。だれが つくったの？", [
       ["It was made by people who lived here long ago.", "むかし ここに すんで いた ひとたちが つくりました。", "Long ago? Wow!", "むかし？ わあ！"],
       ["It was made by people who lived here long ago, with no machines.", "むかし ここに すんで いた ひとたちが、きかいを つかわずに つくりました。", "No machines? They were so clever!", "きかいなしで？ すごく かしこいね！"],
     ]),
-    T("And how old is it?", "それで、どのくらい むかしの もの？", [
+    T("And how old is it?", "それで、どのくらい ふるいの？", [
       ["It's about 5,000 years old.", "やく 5000ねん まえの ものです。", "5,000 years? That's older than my great-great-grandpa!", "5000ねん？ ぼくの ひいひいおじいちゃん より むかしだ！"],
       ["It's about 5,000 years old. That's really old!", "やく 5000ねん まえの ものです。すごく ふるいでしょ！", "Really old! I can't believe it!", "すごく ふるい！ しんじられない！"],
     ]),

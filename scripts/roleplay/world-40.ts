@@ -246,7 +246,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["It's OK! Mistakes help you learn.", "だいじょうぶ！ まちがいから まなべるよ。", "Really? Then I'll try my best.", "ほんとう？ じゃあ がんばって みる。"],
     ]),
     T("Thank you so much! Can you write an advice card for my whole class?", "ほんとうに ありがとう！ クラスの みんなに アドバイスカードを かいて くれる？", [
-      ["Sure! What should new learners do? They should read aloud and sing songs.", "いいよ！ はじめたばかりの ひとは なにを したら いい？ こえに だして よんだり、うたを うたったり すると いいよ。", "Read aloud and sing! We can do that!", "こえに だして よんで、うたう！ それなら できる！"],
+      ["Sure! What should new learners do? They should read aloud and sing songs.", "いいよ！ えいごを はじめた こは なにを したら いい？ こえに だして よんだり、うたを うたったり すると いいよ。", "Read aloud and sing! We can do that!", "こえに だして よんで、うたう！ それなら できる！"],
       ["Sure! Be brave, and have fun with English!", "いいよ！ ゆうきを だして、えいごを たのしんでね！", "Be brave and have fun! I love it!", "ゆうきを だして たのしむ！ だいすき！"],
     ]),
   ], ["I'll read your card every day. I'm not so nervous anymore!", "あなたの カードを まいにち よむね。もう そんなに きんちょう してないよ！"]),

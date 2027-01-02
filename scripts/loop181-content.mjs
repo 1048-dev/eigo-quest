@@ -58,7 +58,7 @@ export const OPS = [
   ...A(824, 19, "It's A! Do you have another reason? Another means one more. Great thinking!", "こたえは A！「ほかにも りゆうは ある？」 another は「もう 1つ」。よく かんがえたね！", ["Do you have another reason?"]),
   ...A(830, 19, "It's A! You should practice every day. Practice makes it easier. Well done!", "こたえは A！「まいにち れんしゅう した ほうが いいよ。」 れんしゅう すると かんたんに なるよ。よく できました！", ["You should practice every day."]),
   ...A(852, 19, "It's A! Thank you, Gus. Next, Gale, please. You're a great chair!", "こたえは A！「ありがとう、ガス。つぎは ゲイル、おねがい。」 すてきな しかいさんだね！", ["Thank you, Gus. Next, Gale, please."]),
-  ...A(860, 19, "It's B! That's interesting! What happened next? Look, the fourth lens is shining!", "こたえは B！「おもしろいね！ それから どう なったの？」 見て、4つめの レンズが ひかって いる！", ["That's interesting! What happened next?"]),
+  ...A(860, 19, "It's B! That's interesting! What happened next? Look, the fourth lens is shining!", "こたえは B！「おもしろいですね！ それから どう なったんですか？」 見て、4つめの レンズが ひかって いる！", ["That's interesting! What happened next?"]),
   ...A(885, 20, "It's A! Thank you for listening. Perfect ending!", "こたえは A！「きいて くれて ありがとう。」 かんぺきな おわりかた！", ["Thank you for listening."]),
   ...A(902, 19, "It's A! People used to walk to faraway towns. Airplanes came much later. Did you hear it?", "こたえは A！「人は とおくの まちまで あるいて いった。」 ひこうきは ずっと あとに できたよ。よく きけたかな？", ["People used to walk to faraway towns."]),
   ...A(904, 20, "It's A! They used to make their own toys. With wood, paper, and cloth!", "こたえは A！「じぶんで おもちゃを つくって いた。」 木や かみや ぬので つくったんだ！", ["They used to make their own toys."]),
