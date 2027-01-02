@@ -12697,7 +12697,7 @@
               "answers": [
                 {
                   "en": "I think technology is helpful because it saves time. However, we shouldn't use it too much.",
-                  "ja": "じかんを せつやく できるから、テクノロジーは やくに たつと おもう。でも、つかいすぎない ほうが いいね。",
+                  "ja": "テクノロジーは じかんの せつやくに なるから やくに たつと おもう。でも、つかいすぎない ほうが いいね。",
                   "reply": {
                     "en": "Good point! Beep!",
                     "ja": "いい ところに きが ついたね！ ピッ！"
@@ -13141,7 +13141,8 @@
               ],
               "emoji": "🎤"
             },
-            "pauseMs": 4500
+            "pauseMs": 4500,
+            "ownAnswer": true
           },
           {
             "kind": "check",

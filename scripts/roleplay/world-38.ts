@@ -51,7 +51,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Yum! They're even better with syrup!", "おいしい！ シロップを かけると もっと おいしい！", "I knew you'd like that!", "きっと きに いると おもったよ！"],
     ]),
     T("Everyone in this village is happy you came. How do you feel about staying here?", "この むらの みんなが きみが きて くれて よろこんで いるよ。ここに いるのは どんな きもち だい？", [
-      ["I'm grateful for your kindness, Grandma Rowan.", "ローワンおばあさん、やさしく して くれて ありがとう。", "Oh my, what kind words!", "おやまあ、なんて やさしい ことば だろう！"],
+      ["I'm grateful for your kindness, Grandma Rowan.", "ローワンおばあさん、やさしく して くれて、ほんとうに ありがとう。", "Oh my, what kind words!", "おやまあ、なんて やさしい ことば だろう！"],
       ["I'm so happy here. Everyone is so nice to us.", "ここに いられて とても うれしい。みんな とても やさしいから。", "That warms my old heart.", "わたしの こころが ぽかぽか するよ。"],
     ]),
     T("Now let's switch! You're Grandma Rowan, and I'm a hungry guest. Here I am at your table!", "こんどは こうたい！ きみが ローワンおばあさんで、ぼくが おなかを すかせた おきゃくさん。テーブルに すわったよ！", [
@@ -59,7 +59,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Welcome, dear! How do you feel about the pancakes?", "いらっしゃい！ パンケーキは どう？", "I'm over the moon! They look perfect.", "さいこうに しあわせ！ とっても おいしそう。"],
     ]),
     T("Let's switch back! I'm Grandma Rowan again. Would you like another pancake, dear?", "また こうたい！ ぼくは また ローワンおばあさん。パンケーキを もう 1まい どう だい？", [
-      ["Yes, please! I'm thrilled about these pancakes.", "うん、おねがい！ この パンケーキ、ほんとうに さいこう。", "Here you go. Eat as much as you like!", "はい どうぞ。たくさん おたべ！"],
+      ["Yes, please! I'm thrilled about these pancakes.", "うん、おねがい！ この パンケーキに すごく わくわく してるよ。", "Here you go. Eat as much as you like!", "はい どうぞ。たくさん おたべ！"],
       ["No, thank you. I'm full, but I'm so happy.", "ううん、だいじょうぶ。おなかいっぱい。でも とても しあわせ。", "That's OK, dear. I'll save one for later.", "いいんだよ。あとで たべられる ように 1まい とって おくね。"],
     ]),
   ], ["Look, the whole kitchen is full of sunshine now!", "みて、だいどころ じゅうが おひさまで いっぱいだよ！"]),

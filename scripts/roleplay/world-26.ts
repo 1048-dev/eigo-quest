@@ -708,9 +708,9 @@ export const WORLD_26: LessonRolePlay[] = [
       ["What did you enjoy?", "なにが たのしかった？", "I enjoyed being the little bird!", "ことりの やくが たのしかった！"],
       ["What was the most fun for you?", "なにが いちばん たのしかった？", "Being the little bird! Tweet, tweet!", "ことりの やく！ ピピッ、ピピッ！"],
     ]),
-    T("Birimo was a dragon for the first time. Did you try anything new?", "ビリモは はじめて ドラゴンに なったよ。きみは なにか あたらしい ことに ちょうせん した？", [
-      ["Yes! I decided to try something new.", "うん！ あたらしい ことに ちょうせん する ことに したの。", "Wow! That's brave.", "わあ！ ゆうかん だね。"],
-      ["Yes! I tried acting for the first time.", "うん！ はじめて えんぎに ちょうせん したの。", "Wow! That's brave.", "わあ！ ゆうかん だね。"],
+    T("Birimo was a dragon for the first time. Did you try anything new?", "ビリモは はじめて ドラゴンに なったよ。きみは なにか あたらしい ことに チャレンジ した？", [
+      ["Yes! I decided to try something new.", "うん！ あたらしい ことに チャレンジ する ことに したの。", "Wow! That's brave.", "わあ！ ゆうかん だね。"],
+      ["Yes! I tried acting for the first time.", "うん！ はじめて えんぎに チャレンジ したの。", "Wow! That's brave.", "わあ！ ゆうかん だね。"],
     ]),
     T("Mr. Hoot says there's a Village of Springs over the mountain. Do you want to go?", "フートさんが、やまの むこうに いずみの さとが あるって。いって みたい？", [
       ["Yes! I want to see the springs!", "うん！ いずみを みて みたい！", "Me too! Soon, we'll go there.", "わたしも！ もうすぐ いこうね。"],

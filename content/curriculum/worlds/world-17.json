@@ -4433,7 +4433,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn, reporter! What will the weather be like tomorrow? It will be... Sunny? Snowy? You choose!",
-            "subtitleJa": "あなたの ばん、キャスターさん！ あしたの てんきは どう なる？ It will be… はれ？ ゆき？ じゆうに えらんでね！ たとえば「あめが ふるよ。」",
+            "subtitleJa": "あなたの ばん、キャスターさん！ あしたの てんきは どう なる？ It will be… はれ？ ゆき？ じゆうに えらんでね！ たとえば「あめが ふるでしょう。」",
             "subtitleEn": "Your turn, reporter! What will the weather be like tomorrow? It will be... Sunny? Snowy? You choose!",
             "gesture": "open_hands",
             "slide": {
@@ -4651,7 +4651,7 @@
               "answers": [
                 {
                   "en": "It won't be cold. Don't worry.",
-                  "ja": "さむく ないよ。しんぱい しないで。",
+                  "ja": "さむく ならないよ。しんぱい しないで。",
                   "reply": {
                     "en": "Really? That's good!",
                     "ja": "ほんとう？ よかった！"
@@ -4675,7 +4675,7 @@
               "answers": [
                 {
                   "en": "No, it won't.",
-                  "ja": "ううん、つよく ないよ。",
+                  "ja": "ううん、つよく ならないよ。",
                   "reply": {
                     "en": "Good! I don't like wind.",
                     "ja": "よかった！ かぜは にがて。"
@@ -4755,7 +4755,7 @@
                 },
                 {
                   "en": "Yes! It won't be cold, but it's cozy!",
-                  "ja": "うん！ さむく ないけど、ぽかぽかだよ！",
+                  "ja": "うん！ さむく ならないけど、ぽかぽかだよ！",
                   "reply": {
                     "en": "Ha ha! Cozy is nice!",
                     "ja": "あはは！ ぽかぽかは いいね！"
@@ -4799,7 +4799,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Help a friend feel better. It won't be cold. Don't worry. won't は will not.",
-            "subtitleJa": "きょうの ゴール。ともだちを あんしん させよう。It won't be cold。Don't worry。won't は will not の ことだよ。 たとえば「こんや、かぜは つよく なる？ ― ううん、ならないよ。」",
+            "subtitleJa": "きょうの ゴール。ともだちを あんしん させよう。It won't be cold。Don't worry。won't は will not の ことだよ。 たとえば「こんや かぜは つよいかな？ ― ううん、つよく ならないよ。」",
             "subtitleEn": "Today's goal. Help a friend feel better. It won't be cold. Don't worry.",
             "gesture": "point",
             "slide": {

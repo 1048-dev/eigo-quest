@@ -240,7 +240,7 @@ export const WORLD_28: LessonRolePlay[] = [
       ["It's a shrine. People pray here.", "じんじゃだよ。みんな ここで おいのり するの。", "Let me pray, too. I wish for snacks!", "ぼくも おいのり しよう。おかしが ほしい！"],
     ]),
     T("Oops! The camera is upside down! Can you fix it?", "あっ！ カメラが さかさま！ なおして くれる？", [
-      ["Sure! There you go. It's OK now.", "いいよ！ はい、どうぞ。もう だいじょうぶ。", "Thanks! The picture looks good again.", "ありがとう！ また きれいに うつってる。"],
+      ["Sure! There you go. It's OK now.", "いいよ！ ほら、これで よし。もう だいじょうぶ。", "Thanks! The picture looks good again.", "ありがとう！ また きれいに うつってる。"],
       ["OK! Let me fix it. Done!", "うん！ なおすね。できた！", "Thanks! The picture looks good again.", "ありがとう！ また きれいに うつってる。"],
     ]),
     T("Now let's show some food. What's on this plate?", "こんどは たべものを みせよう。この おさらには なにが ある？", [

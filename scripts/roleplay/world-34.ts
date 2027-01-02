@@ -177,8 +177,8 @@ export const WORLD_34: LessonRolePlay[] = [
 
   L(998, "riko", [
     T("Let's pretend I'm the clerk at the transfer desk. Hello! Can I help you?", "わたしは のりつぎ カウンターの かかりの ひとって ことに しよう。こんにちは！ なにか おこまり ですか？", [
-      ["Excuse me. How do I transfer to my next flight?", "すみません。つぎの ひこうきには どうやって のりつげば いいですか？", "Follow the Connecting Flights signs. They're green.", "のりつぎびんの かんばんに そって いって ください。みどりいろ ですよ。"],
-      ["Yes, please. How do I transfer to my next flight?", "はい、おねがいします。つぎの ひこうきには どうやって のりつげば いいですか？", "Just follow the Connecting Flights signs. They're green!", "のりつぎびんの かんばんに そって いけば いいですよ。みどりいろ です！"],
+      ["Excuse me. How do I transfer to my next flight?", "すみません。つぎの びんには どうやって のりつげば いいですか？", "Follow the Connecting Flights signs. They're green.", "のりつぎびんの かんばんに そって いって ください。みどりいろ ですよ。"],
+      ["Yes, please. How do I transfer to my next flight?", "はい、おねがいします。つぎの びんには どうやって のりつげば いいですか？", "Just follow the Connecting Flights signs. They're green!", "のりつぎびんの かんばんに そって いけば いいですよ。みどりいろ です！"],
     ]),
     T("Look over there. Can you see the green signs?", "あそこを みて。みどりの かんばんが みえる？", [
       ["Yes! Thank you!", "うん！ ありがとう！", "You're welcome! Follow them all the way.", "どういたしまして！ さいごまで そって いってね。"],
@@ -188,7 +188,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Where does Flight 1120 leave from?", "1120びんは どこから でますか？", "It leaves from gate 41C, at 4:20.", "41Cばん ゲートから、4じ20ぷんに でます。"],
       ["What time does Flight 1120 leave?", "1120びんは なんじに でますか？", "It leaves at 4:20, from gate 41C.", "4じ20ぷんに、41Cばん ゲートから でます。"],
     ]),
-    T("Now let's switch! You're the clerk, and I'm a traveler. How do I transfer to my next flight?", "こんどは こうたい！ きみが かかりの ひとで、わたしが りょこうしゃ。つぎの ひこうきには どうやって のりつげば いいですか？", [
+    T("Now let's switch! You're the clerk, and I'm a traveler. How do I transfer to my next flight?", "こんどは こうたい！ きみが かかりの ひとで、わたしが りょこうしゃ。つぎの びんには どうやって のりつげば いいですか？", [
       ["Follow the Connecting Flights signs.", "のりつぎびんの かんばんに そって いって ください。", "Thank you! Oh, I see them!", "ありがとう！ あっ、みえた！"],
       ["Follow the Connecting Flights signs. They're green!", "のりつぎびんの かんばんに そって いって ください。みどりいろ です！", "Green signs! Thank you!", "みどりの かんばん ですね！ ありがとう！"],
     ]),

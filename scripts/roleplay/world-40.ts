@@ -614,15 +614,15 @@ export const WORLD_40: LessonRolePlay[] = [
 
   L(1194, "riko", [
     T("Let's pretend I'm your teacher. Welcome to the little stage of starlight! How are you feeling?", "わたしは あなたの せんせいって ことに しよう。ほしの ひかりの ちいさな ステージへ ようこそ！ いまの きもちは どう？", [
-      ["I'm so nervous.", "すごく きんちょう してる。", "It's OK to be nervous. Take a deep breath.", "きんちょう しても いいのよ。しんこきゅう してね。"],
+      ["I'm so nervous.", "すごく きんちょう してる。", "It's OK to be nervous. Take a deep breath.", "きんちょう しても だいじょうぶよ。しんこきゅう してね。"],
       ["I'm excited, but my hands are shaking.", "わくわく してるけど、てが ふるえてる。", "That's normal. Take a deep breath.", "それは ふつうよ。しんこきゅう してね。"],
     ]),
     T("Let's hear the first line of your speech. Go ahead!", "スピーチの さいしょの 1ぶんを きかせて。どうぞ！", [
       ["Six years ago, I didn't know any English.", "6ねんまえ、わたしは えいごを ぜんぜん しらなかった。", "Good start! Now let's make it even better.", "いい はじまり！ もっと よく して みよう。"],
       ["Hello, everyone. Today, I want to talk about our journey.", "みなさん、こんにちは。きょうは わたしたちの たびの ことを はなします。", "Good start! Now let's make it even better.", "いい はじまり！ もっと よく して みよう。"],
     ]),
-    T("Here's a tip. Pause here. Smile. Look at the audience. Now try again!", "アドバイスよ。ここで ひと いき おいて。にっこり して。きいて いる ひとを みて。もう いちど やって みて！", [
-      ["Six years ago, I didn't know any English. Now I love it! How was that?", "6ねんまえ、わたしは えいごを ぜんぜん しらなかった。いまは だいすき です！ いまの、どう だった？", "Much better! I heard every word.", "ずっと よく なった！ ひとことも のこさず きこえたわ。"],
+    T("Here's a tip. Pause here. Smile. Look at the audience. Now try again!", "アドバイスよ。ここで ひとやすみ。にっこり。みんなを みて。もう いちど やって みて！", [
+      ["Six years ago, I didn't know any English. Now I love it! How was that?", "6ねんまえ、わたしは えいごを ぜんぜん しらなかった。いまは だいすき です！ いまの、どう だった？", "Much better! I heard every word.", "ずっと よく なった！ ぜんぶの ことばが きこえたわ。"],
       ["Hello, everyone. Today, I want to talk about our journey. How was that?", "みなさん、こんにちは。きょうは わたしたちの たびの ことを はなします。いまの、どう だった？", "Much better! Your smile was beautiful.", "ずっと よく なった！ えがおが すてき だったわ。"],
     ]),
     T("How did that feel?", "やって みて どう だった？", [
@@ -630,11 +630,11 @@ export const WORLD_40: LessonRolePlay[] = [
       ["I felt calmer when I looked at the audience.", "きいて いる ひとを みたら、おちついたよ。", "Their faces can give you courage.", "みんなの かおが ゆうきを くれるのね。"],
     ]),
     T("Now let's switch! You're the teacher, and I'm the speaker. Oh no, I'm so nervous!", "こんどは こうたい！ あなたが せんせいで、わたしが スピーチを する ひと。どうしよう、すごく きんちょう してる！", [
-      ["It's OK to be nervous. Take a deep breath.", "きんちょう しても いいんだよ。しんこきゅう してね。", "OK. I feel a little better now.", "うん。すこし らくに なった。"],
-      ["Don't worry! Pause here. Smile. Look at the audience.", "だいじょうぶ！ ここで ひと いき おいて。にっこり して。きいて いる ひとを みて。", "OK! I'll try that.", "わかった！ やって みる。"],
+      ["It's OK to be nervous. Take a deep breath.", "きんちょう しても だいじょうぶだよ。しんこきゅう してね。", "OK. I feel a little better now.", "うん。すこし らくに なった。"],
+      ["Don't worry! Pause here. Smile. Look at the audience.", "だいじょうぶ！ ここで ひとやすみ。にっこり。みんなを みて。", "OK! I'll try that.", "わかった！ やって みる。"],
     ]),
     T("Six years ago, I didn't know any English. How was that?", "6ねんまえ、わたしは えいごを ぜんぜん しらなかった。いまの、どう だった？", [
-      ["Much better! I heard every word.", "ずっと よく なった！ ひとことも のこさず きこえたよ。", "Yay! Thank you for the tip!", "やった！ アドバイス ありがとう！"],
+      ["Much better! I heard every word.", "ずっと よく なった！ ぜんぶの ことばが きこえたよ。", "Yay! Thank you for the tip!", "やった！ アドバイス ありがとう！"],
       ["Great! You smiled, and you spoke slowly.", "すごく いい！ にっこり して、ゆっくり はなせてたよ。", "Yay! I feel ready now!", "やった！ これで じゅんび ばっちり！"],
     ]),
   ], ["Let's switch back! I'm your teacher again. You looked up and smiled. You're ready for the big day!", "また こうたい！ わたしは また せんせい。かおを あげて、にっこり できたわね。ほんばんの じゅんびは ばっちりよ！"]),

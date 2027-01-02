@@ -486,7 +486,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["Hello, everyone! Today's topic is technology.", "みなさん、こんにちは！ きょうの テーマは テクノロジーです。", "Everyone is clapping! Beep!", "みんな はくしゅ してるよ！ ピッ！"],
     ]),
     T("Now I'll ask you. What do you think about technology?", "こんどは わたしが きくね。テクノロジーの こと、どう おもう？", [
-      ["I think technology is helpful because it saves time. However, we shouldn't use it too much.", "じかんを せつやく できるから、テクノロジーは やくに たつと おもう。でも、つかいすぎない ほうが いいね。", "Good point! Beep!", "いい ところに きが ついたね！ ピッ！"],
+      ["I think technology is helpful because it saves time. However, we shouldn't use it too much.", "テクノロジーは じかんの せつやくに なるから やくに たつと おもう。でも、つかいすぎない ほうが いいね。", "Good point! Beep!", "いい ところに きが ついたね！ ピッ！"],
       ["I think technology is fun because we can make new things.", "あたらしい ものが つくれるから、テクノロジーは たのしいと おもう。", "Yes! Like the Follow-Me Bag!", "うん！「ついて くる かばん」みたいにね！"],
     ]),
     T("Can you give me an example?", "れいを 1つ おしえて くれる？", [

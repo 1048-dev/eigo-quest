@@ -179,11 +179,11 @@ export const WORLD_17: LessonRolePlay[] = [
 
   L(488, "kiko", [
     T("Will it be cold on the roof tonight? I'm a little worried.", "こんや やねの うえは さむいかな？ ちょっと しんぱい。", [
-      ["It won't be cold. Don't worry.", "さむく ないよ。しんぱい しないで。", "Really? That's good!", "ほんとう？ よかった！"],
+      ["It won't be cold. Don't worry.", "さむく ならないよ。しんぱい しないで。", "Really? That's good!", "ほんとう？ よかった！"],
       ["Don't worry. It will be warm tonight.", "しんぱい しないで。こんやは あたたかいよ。", "Warm? Oh, good!", "あたたかい？ よかった！"],
     ]),
     T("Will it be windy?", "かぜは つよいかな？", [
-      ["No, it won't.", "ううん、つよく ないよ。", "Good! I don't like wind.", "よかった！ かぜは にがて。"],
+      ["No, it won't.", "ううん、つよく ならないよ。", "Good! I don't like wind.", "よかった！ かぜは にがて。"],
       ["I don't think so. Look at the trees.", "つよく ないと おもう。きを みて。", "You're right! They aren't moving.", "ほんとうだ！ うごいて ない。"],
     ]),
     T("Will it rain?", "あめは ふるかな？", [
@@ -196,7 +196,7 @@ export const WORLD_17: LessonRolePlay[] = [
     ]),
     T("Should I bring a blanket, just in case?", "ねんのため、もうふを もって いこうかな？", [
       ["Sure! Let's bring one.", "いいね！ もって いこう。", "OK! A warm blanket!", "うん！ あたたかい もうふ！"],
-      ["Yes! It won't be cold, but it's cozy!", "うん！ さむく ないけど、ぽかぽかだよ！", "Ha ha! Cozy is nice!", "あはは！ ぽかぽかは いいね！"],
+      ["Yes! It won't be cold, but it's cozy!", "うん！ さむく ならないけど、ぽかぽかだよ！", "Ha ha! Cozy is nice!", "あはは！ ぽかぽかは いいね！"],
     ]),
   ], ["Thanks! I feel much better now!", "ありがとう！ すごく あんしん した！"]),
 

@@ -717,20 +717,20 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Good point, but the debate taught us to listen.", "いい ポイント だけど、ディベートで きく ことを まなんだよ。", "Fair enough! Both were important.", "たしかに！ どっちも たいせつ だったね。"],
       ["Good point, but the action plan was important, too.", "いい ポイント だけど、こうどう けいかくも たいせつ だったよ。", "You're right. Without a plan, nothing happens.", "そうだね。けいかくが なければ なにも はじまらないね。"],
     ]),
-    T("So, what do we believe now?", "それで、いま ぼくたちは どう かんがえて いる？", [
-      ["We believe that every point of view matters.", "どの みかたも たいせつだと、わたしたちは かんがえて いるよ。", "That's the most important lesson of the Round Table.", "それが えんたくで いちばん たいせつな まなび だね。"],
-      ["We believe that kids can make a difference.", "こどもでも せかいを かえられると、わたしたちは かんがえて いるよ。", "Yes! Small actions add up.", "そう！ ちいさな こうどうが つみかさなるんだ。"],
+    T("So, what do we believe now?", "それで、いま ぼくたちは なにを しんじて いる？", [
+      ["We believe that every point of view matters.", "わたしたちは、どの みかたも だいじだと しんじて いるよ。", "That's the most important lesson of the Round Table.", "それが えんたくで いちばん だいじな まなび だね。"],
+      ["We believe that kids can make a difference.", "わたしたちは、こどもでも せかいを かえられると しんじて いるよ。", "Yes! Small actions add up.", "そう！ ちいさな こうどうが つみかさなるんだ。"],
     ]),
     T("Now let's switch! You're Tiago, and I'm a visitor. Thank you for sharing your story. It was really amazing!", "こんどは こうたい！ きみが ティアゴで、ぼくが おきゃくさん。おはなしを きかせて くれて ありがとう。ほんとうに すばらしかったよ！", [
-      ["It was a pleasure.", "こちらこそ、たのしかったよ。", "I'll never forget your story.", "きみの おはなし、ぜったい わすれないよ。"],
+      ["It was a pleasure.", "どう いたしまして、うれしかったよ。", "I'll never forget your story.", "きみの おはなし、ぜったい わすれないよ。"],
       ["Thanks for listening! Come visit my town someday.", "きいて くれて ありがとう！ いつか まちに あそびに きてね。", "I'd love to!", "ぜひ いきたい！"],
     ]),
     T("Let's switch back! I'm Tiago again. I'm going home tomorrow. Do you want to ask me or tell me anything?", "また こうたい！ ぼくは また ティアゴ。あした いえに かえるんだ。ぼくに ききたい ことや いいたい ことは ある？", [
       ["Yes. What did you learn here?", "うん。ここで なにを まなんだ？", "I learned that every voice counts!", "みんなの こえが たいせつ だって ことを まなんだよ！"],
-      ["Yes. Thank you for sharing your story.", "うん。おはなしを きかせて くれて ありがとう。", "It was a pleasure! I'll miss you.", "こちらこそ！ さみしく なるよ。"],
+      ["Yes. Thank you for sharing your story.", "うん。おはなしを きかせて くれて ありがとう。", "It was a pleasure! I'll miss you.", "どう いたしまして、うれしかったよ！ さみしく なるよ。"],
       ["Yes! I'll miss you. Let's write letters.", "うん！ さみしく なるよ。てがみを かこうね。", "Yes! I'll send you a photo of my uncle's carrots.", "うん！ おじさんの にんじんの しゃしんを おくるね。"],
     ]),
-  ], ["Every point of view matters. Goodbye for now, Round Table!", "どの みかたも たいせつ。またね、えんたく！"]),
+  ], ["Every point of view matters. Goodbye for now, Round Table!", "どの みかたも だいじ。またね、えんたく！"]),
 
   L(1170, "riko", [
     T("Let's pretend I'm Orbit. Welcome to the closing ceremony! What's your hope for the future?", "わたしは オービットって ことに しよう。へいかいしきへ ようこそ！ きみの みらいへの ねがいは なに？", [

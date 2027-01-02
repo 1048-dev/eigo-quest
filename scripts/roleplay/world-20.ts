@@ -397,7 +397,7 @@ export const WORLD_20: LessonRolePlay[] = [
       ["If it rains, I'll bring my raincoat.", "あめが ふったら、レインコートを もって いくよ。", "Good thinking!", "よく かんがえたね！"],
       ["I'll bring 〇〇.", "〇〇 を もって いくよ。", "Good idea!", "いい かんがえ！"],
     ]),
-  ], ["Rain or sun, we will dance!", "あめでも はれでも、おどろうね！"]),
+  ], ["Rain or sun, we will dance!", "あめでも はれでも、おどるよ！"]),
 
   L(587, "kiko", [
     T("Good news! We can join the island show! But what do we need?", "いい しらせ！ しまの はっぴょうかいに でられるの！ でも なにが いるかな？", [
